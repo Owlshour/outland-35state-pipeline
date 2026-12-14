@@ -4,7 +4,7 @@
   "metadata": {
     "title": "Outland Nevada Adventure Guide",
     "stateCode": "nv",
-    "pinCount": 43,
+    "pinCount": 45,
     "source": "Outland Backcountry Research — Nevada",
     "regions": [
       "Ruby Mountains & Northeast",
@@ -1258,6 +1258,64 @@
         "gearTips": "High-clearance rig if pulling close to soft sand margins (2WD is fine on hard-packed main flats), plenty of water, sandboard, heavy wind stakes, and a flashlight.",
         "secondaryCoords": "US-95 / Valley View Rd turnoff: 36.68214, -116.61245",
         "warning": "Stay outside fenced beetle habitat, watch fast weekend sand rails, avoid 115°F summer heat.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.81794,
+          39.1551
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-46-kings-canyon-waterfall",
+        "order": 46,
+        "title": "Kings Canyon Waterfall (Carson Range)",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Canyon",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 46",
+        "accessLevel": "Open / Public",
+        "highlights": "25–30 ft year-round Sierra snowmelt cascade • Shaded granite gorge in Carson City Open Space & USFS land • Connects to Ash-to-Kings singletrack",
+        "directions": "From downtown Carson City (US-395 / Carson St), head west on W. King St as it becomes Kings Canyon Rd for 2.2 mi straight to the signed Kings Canyon Trailhead parking lot (39.15355, -119.81541) at the pavement end. Hike 0.35 mi up the well-marked dirt switchbacks (+170 ft gain) into the pine-shaded canyon right to the base of the falls, or continue past the drop onto the Upper Waterfall Loop.",
+        "notes": "Tucked ten minutes off downtown Carson City, spring snowmelt sends icy Sierra water spilling down a sculpted granite chute framed by ponderosa pine and boulders. Hit early mornings May–June for peak flow, or extend up the Ash-to-Kings Trail for wide Washoe Valley views.",
+        "gearTips": "Grippy trail shoes for slick spray-wet granite and steep switchbacks, light jacket in the cool canyon shade, water, and microspikes in winter ice.",
+        "secondaryCoords": "Kings Canyon Trailhead parking: 39.15355, -119.81541",
+        "warning": "Slick mossy rocks below the drop and winter ice; watch for black bears and rattlesnakes May–Oct.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.91769,
+          39.46511
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-47-hunter-creek-falls",
+        "order": 47,
+        "title": "Hunter Creek Falls (Mt. Rose Wilderness)",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 47",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft alpine cascade inside Humboldt-Toiyabe NF's Mt. Rose Wilderness • 6-mi RT canyon hike from Reno foothills • Shaded pine gorge above sage steppe",
+        "directions": "From I-80 in west Reno, take Exit 10 south onto N. McCarran Blvd, turn right (west) onto Mayberry Dr, left onto Plateau Rd, and right onto Woodchuck Cir to its paved dead-end at the signed Michael D. Thompson Trailhead (39.49291, -119.89477). Hike 3.0 mi southwest (+1,200 ft gain) along the open sage bench and then into shaded Hunter Creek Canyon—crossing sturdy log footbridges—straight to the 30-ft wilderness falls.",
+        "notes": "Few hikes show off Nevada's abrupt Basin-to-Sierra contrast better: you leave exposed Reno sagebrush and climb three miles into a cool, fern-lined Mt. Rose Wilderness gorge echoing with snowmelt. Flow peaks late April through July, while October lights the canyon aspen golden.",
+        "gearTips": "Lugged boots or trail runners for rocky granite tread, 2+ liters of water (exposed first two miles), trekking poles for the descent, and sun protection.",
+        "secondaryCoords": "Michael D. Thompson Trailhead (Woodchuck Cir): 39.49291, -119.89477",
+        "warning": "Exposed lower canyon bakes in summer heat—start early; watch rattlesnakes, bears, and wet log crossings.",
         "sourceCredit": "Outland Adventure Guide (Nevada)",
         "stateCode": "nv"
       }

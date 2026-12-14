@@ -4,7 +4,7 @@
   "metadata": {
     "title": "Outland Oklahoma Adventure Guide",
     "stateCode": "ok",
-    "pinCount": 38,
+    "pinCount": 37,
     "source": "Outland Backcountry Research — Oklahoma",
     "regions": [
       "Ouachita & Kiamichi Mountains",
@@ -1055,35 +1055,6 @@
         "gearTips": "High clearance helpful on broken asphalt and sandy WMA side tracks, binoculars (mule deer, burrowing owls, ferruginous hawks), and a camera.",
         "secondaryCoords": "",
         "warning": "Broken glass, crumbling concrete, and rattlers in old foundations; fall/winter WMA hunting.",
-        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
-        "stateCode": "ok"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -102.926432,
-          36.753954
-        ]
-      },
-      "properties": {
-        "id": "ok-ag-38-camp-nichols-fort-ruins",
-        "order": 38,
-        "title": "Camp Nichols (1865 Kit Carson Fort Ruins)",
-        "region": "Oklahoma Panhandle & Black Mesa",
-        "category": "RUINS_MINE",
-        "categoryLabel": "Historic Fort Ruins",
-        "guideSection": "Ghost Towns & Ruins",
-        "guidePage": "Spot 38",
-        "accessLevel": "Verify Land Access",
-        "highlights": "Low stacked-sandstone fort walls built by Col. Kit Carson in May 1865 • National Historic Landmark on the Santa Fe Trail's Cimarron Cutoff • Preserved covered-wagon ruts across neighboring shortgrass prairie",
-        "directions": "From Boise City, drive 18.0 mi west on US-56/412 to Felt, turn north on County Road N0120 for 13.5 mi toward Wheeless, then go 3.0 mi northwest on county gravel roads toward the signed Camp Nichols corridor. The stone ruins sit on private ranchland—stop at the Cimarron Heritage Center in Boise City first to confirm landowner permission or seasonal guided tour access.",
-        "notes": "Col. Kit Carson and 300 volunteers stacked these sandstone ramparts in two weeks in May 1865 to guard Santa Fe Trail wagons, then abandoned them four months later. Low stone walls, dugout outlines, and covered-wagon ruts remain.",
-        "gearTips": "High-clearance vehicle for remote Cimarron County gravel roads, binoculars, offline maps, and check in with Cimarron Heritage Center in Boise City before heading out.",
-        "secondaryCoords": "Cimarron Heritage Center (Boise City access info): 36.73184, -102.50152",
-        "warning": "Private ranchland—verify access with Cimarron Heritage Center first; never disturb artifacts.",
         "sourceCredit": "Outland Adventure Guide (Oklahoma)",
         "stateCode": "ok"
       }

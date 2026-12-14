@@ -386,6 +386,38 @@ class TestEngCoreContractAndBugChecks(unittest.TestCase):
             if str(p.get("id", "")) == "mi-up-46c-lake-mine-spring":
                 self.assertEqual(str(p.get("guideSection", "")), "General Cool Places")
                 self.assertEqual(str(p.get("secondaryCoords", "")).strip(), "")
+            if str(p.get("id", "")) in ("mi-up-26-mesnard-mine", "mi-up-36-the-dredger"):
+                self.assertIn("right-of-way", str(p.get("directions", "")).lower())
+                self.assertIn("private", str(p.get("warning", "")).lower())
+                self.assertNotIn("water tunnels", str(p.get("directions", "")).lower())
+
+        # All 50 state adventure guides in catalog/: 2,097 pins, 50/50 states have WATERFALL, ok-ag-38 purged
+        cat_dir = Path(__file__).resolve().parents[2] / "catalog"
+        guide_files = sorted(cat_dir.glob("*_adventure_guide.json"))
+        self.assertEqual(len(guide_files), 50)
+        total_pins = 0
+        for gf in guide_files:
+            g = json.loads(gf.read_text(encoding="utf-8"))
+            feats = g["features"]
+            self.assertEqual(g["metadata"]["pinCount"], len(feats), gf.name)
+            total_pins += len(feats)
+            wf_count = sum(1 for f in feats if f["properties"]["category"] == "WATERFALL")
+            self.assertGreaterEqual(wf_count, 1, f"{gf.name} missing WATERFALL spot")
+            if gf.name == "nv_adventure_guide.json":
+                self.assertEqual(len(feats), 45)
+                self.assertGreaterEqual(wf_count, 2)
+                nv_ids = {f["properties"]["id"] for f in feats}
+                self.assertIn("nv-ag-46-kings-canyon-waterfall", nv_ids)
+                self.assertIn("nv-ag-47-hunter-creek-falls", nv_ids)
+            if gf.name == "ok_adventure_guide.json":
+                self.assertEqual(len(feats), 37)
+                ok_ids = {f["properties"]["id"] for f in feats}
+                self.assertNotIn("ok-ag-38-camp-nichols-fort-ruins", ok_ids)
+            if gf.name == "sd_adventure_guide.json":
+                sd24 = next(f["properties"] for f in feats if f["properties"]["id"] == "sd-ag-24-scenic-badlands-ghost-town")
+                self.assertIn("right-of-way", sd24["directions"].lower())
+                self.assertIn("private", sd24["warning"].lower())
+        self.assertEqual(total_pins, 2097)
 
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as td:
             work = Path(td)
