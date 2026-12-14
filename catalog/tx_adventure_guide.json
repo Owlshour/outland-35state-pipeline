@@ -1,0 +1,1411 @@
+{
+  "type": "FeatureCollection",
+  "name": "tx_adventure_guide",
+  "metadata": {
+    "title": "Outland Texas Adventure Guide",
+    "stateCode": "tx",
+    "pinCount": 48,
+    "source": "Outland Backcountry Research — Texas",
+    "regions": [
+      "Big Bend & Trans-Pecos",
+      "Texas Hill Country",
+      "Panhandle, Caprock & Palo Duro",
+      "Piney Woods & Big Thicket",
+      "Coastal Bend & South Texas"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.187535,
+          29.095364
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-01-mariscal-mine-ruins",
+        "order": 1,
+        "title": "Mariscal Quicksilver Mine Ruins",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Adobe and brick cinnabar smelter complex on a remote desert ridge • WWI-era mercury retorts, Scott furnace, and hilltop tramway ruins • Quiet 4WD stop deep on River Road",
+        "directions": "From Panther Junction in Big Bend National Park, drive 15.7 mi southeast on Rio Grande Village Rd and turn right onto unpaved River Road East. Follow washboard dirt, rocky arroyos, and sand washes west for 19.8 mi to the signed Mariscal Mine spur on the left; climb 0.4 mi up the rocky grade to the turnout by the lower brick smelter ruins.",
+        "notes": "Mariscal produced nearly a quarter of U.S. WWI mercury from cinnabar hauled down the ridge by tram. Wander around the brick Scott furnace and stone bunkhouses in late afternoon sun—just keep hands off the kiln soot inside.",
+        "gearTips": "High-clearance 4WD with 10-ply AT tires, full-size spare, plug kit, 2+ gallons of water per person, and closed-toe boots for rusted scrap and loose brick.",
+        "secondaryCoords": "River Road East junction off Rio Grande Village Rd: 29.22264, -103.00382",
+        "warning": "Mercury soot coats kilns and open shafts sit upslope—don't touch; River Rd muds wet.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.009789,
+          29.257487
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-02-ernst-tinaja-slot",
+        "order": 2,
+        "title": "Ernst Tinaja Desert Slot Canyon",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Tilted banded limestone slot canyon off Old Ore Road • Deep bedrock rainwater tinaja pools • Short 0.5-mi wash hike after a rocky 4x4 approach",
+        "directions": "From Panther Junction in Big Bend National Park, drive 16.5 mi southeast on Rio Grande Village Rd and turn left (north) onto Old Ore Road just before the Boquillas Canyon junction. Drive 4.8 mi north over exposed limestone ledges and rocky washes to the signed Ernst Tinaja turnout on the right, then hike 0.5 mi east up the white-rock drainage into the narrow slot.",
+        "notes": "Cream and ochre banded Boquillas limestone funnels straight down to a deep natural bedrock water pocket where bighorn and mountain lions leave dawn tracks. Enjoy the view from the rim and turn around at the main tinaja.",
+        "gearTips": "High-clearance 4WD for Old Ore Road, grippy trail shoes for polished limestone, plenty of water, and sun hat.",
+        "secondaryCoords": "Old Ore Road South entrance: 29.20542, -102.98735",
+        "warning": "Flash-flood trap in distant storms; never drop into the deep undercut bedrock pool.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.88404,
+          29.3798
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-03-madrid-falls",
+        "order": 3,
+        "title": "Madrid Falls (Chorro Canyon)",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Second-highest waterfall in Texas (~100-ft sheer desert drop) • Rough 5.2-mi 4WD climb up Cuesta de los Mexicanos beyond Sauceda • Rim overlook above Chorro and Mexicano Canyons",
+        "directions": "From FM 170 (River Road) 3 mi east of Presidio or west from Lajitas, turn north onto the main gravel entrance road into Big Bend Ranch State Park and drive 27.0 mi north to Sauceda Ranger Station to check in. Continue west-southwest 5.2 mi down rugged Madrid Falls Road—climbing the steep loose-rock pitch of Cuesta de los Mexicanos—to the Chorro Vista trailhead, then hike 0.3 mi (0.5 mi loop) to the canyon rim overlook.",
+        "notes": "Volcanic springs in the Bofecillos Mountains feed Texas's second-tallest waterfall, dropping 100 feet into a maidenhair-fern gorge miles from pavement. Flow peaks August–October after monsoons; add the short upper Mexicano Falls spur.",
+        "gearTips": "True high-clearance 4WD with 8-to-10-ply tires (no crossovers), full-size spare, air compressor, offline topo maps, and 3+ liters of water.",
+        "secondaryCoords": "Sauceda Ranger Station check-in: 29.47068, -103.95652",
+        "warning": "Zero cell, long 4WD recovery, and unguarded 100-ft cliffs—check road at Sauceda HQ.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.031125,
+          29.328514
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-04-closed-canyon-slot",
+        "order": 4,
+        "title": "Closed Canyon Slot",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow dark-walled volcanic slot canyon off FM 170 • Shaded canyon floor running 15–20°F cooler than the river road • Short 0.7-mi wash hike right from a highway pullout",
+        "directions": "Drive FM 170 (River Road) through Big Bend Ranch State Park about 25.5 mi southeast of Presidio (or 23.0 mi west of Lajitas) to the signed Closed Canyon Trailhead pullout with shaded picnic tables on the north side of the highway. Pay the TPWD self-pay day-use fee at the kiosk and hike 0.7 mi down the dry rocky wash straight into the narrow vertical slot until dry pour-offs stop foot travel.",
+        "notes": "Slicing straight toward the Rio Grande off FM 170, this volcanic slot pinches to shoulder width and stays 15–20°F cooler than the highway. Late morning sun drops straight into the walls; most hikers turn back at the first 12-foot dryfall.",
+        "gearTips": "Grippy approach shoes or lugged boots, headlamp for shadowed alcoves, cash or card for the TPWD self-pay kiosk, and water.",
+        "secondaryCoords": "",
+        "warning": "Severe flash-flood trap—stay out whenever storm clouds build north over Bofecillos.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.769985,
+          29.477117
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-05-solitario-tres-papalotes",
+        "order": 5,
+        "title": "The Solitario & Tres Papalotes Camp",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Camp inside a 10-mile-wide collapsed volcanic dome • Old windmills, stone corrals, and silver prospect trenches • Very dark desert night skies",
+        "directions": "From Sauceda Ranger Station inside Big Bend Ranch State Park, drive east along the main interior park road for 11.4 mi toward the Solitario eastern rim, passing the Solitario Overlook spur. Turn north onto the signed Tres Papalotes 4x4 track and grind 3.8 mi across limestone ledges and creek beds through the Shutup gap into the interior basin to the old windmill camp.",
+        "notes": "Camp inside a 10-mile collapsed magma dome ringed by upturned Paleozoic flatirons. Tres Papalotes still holds old windmills, stone corrals, and roaming wild burros under pitch-black skies—book your TPWD drive-in permit before leaving pavement.",
+        "gearTips": "High-clearance 4WD with heavy-duty sidewalls, extra fuel can, 3+ gallons of water per day, red-light headlamp for stargazing, and TPWD backcountry permit.",
+        "secondaryCoords": "Solitario Dome geographic center: 29.45083, -103.80889",
+        "warning": "No cell or water and tire-slicing volcanic rock—carry sat comm, repair kit, and permit.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.998611,
+          29.177512
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-06-langford-hot-springs",
+        "order": 6,
+        "title": "Langford (Boquillas) Hot Springs",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "105°F geothermal spring inside 1909 stone bathhouse walls • Soak right next to the cold Rio Grande • Faint red-ochre Indigenous pictographs along the approach cliff",
+        "directions": "From Panther Junction in Big Bend National Park, drive 18.2 mi southeast on Rio Grande Village Rd and turn right onto signed Hot Springs Road. Creep 2.0 mi down the narrow one-lane gravel canyon road to the Hot Springs Historic District parking lot (trailers and RVs prohibited). Walk 0.25 mi east on the flat river path past the old adobe post office and pictograph cliff face to the stone foundation pool.",
+        "notes": "Submerged 1909 bathhouse stones hold a 105°F geothermal soak right beside the chilly Rio Grande. Slip in at dawn or after dark for elbow room, keep your head above the warm water, stay on the U.S. bank, and spot red pictographs overhead.",
+        "gearTips": "Swimwear, slip-on water sandals for gritty river mud, headlamp for dawn or night soaks, towel, and drinking water.",
+        "secondaryCoords": "Hot Springs Historic Trailhead parking: 29.18024, -103.00188",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.22797,
+          29.2671
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-07-pine-canyon-falls",
+        "order": 7,
+        "title": "Pine Canyon Falls (Chisos Sky-Island Pouroff)",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "WATERFALL",
+        "categoryLabel": "High-Clearance Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "200-ft seasonal volcanic cliff pouroff in a shaded Chisos box canyon • 6.5 miles of rocky high-clearance desert dirt to the trailhead • Bigtooth maples and Ponderosa pines above sotol flats",
+        "directions": "From Panther Junction in Big Bend National Park, drive 4.5 mi southeast on Rio Grande Village Rd and turn right (south) onto unpaved Glenn Springs Rd. Follow Glenn Springs Rd 2.3 mi to the signed right (west) turn onto rocky Pine Canyon Rd, then bounce 4.2 mi west across desert washes (high-clearance vehicle required) to the Pine Canyon Trailhead turnaround. Hike 2.0 mi west (1,000 ft climb) across sotol flats into the shaded oak-pine-maple box canyon ending below the 200-ft cliff pouroff.",
+        "notes": "Four rocky miles keep sedans out and trail traffic thin. The last half-mile flips abruptly from dry sotol desert into cool ponderosa shade and bigtooth maples—the 200-foot pouroff runs after late-summer rains and maples turn red in November.",
+        "gearTips": "High-clearance vehicle (4WD/AWD helpful on rocky pitches of Pine Canyon Rd), 3L water, lugged boots for loose canyon gravel, and bear-smart food storage.",
+        "secondaryCoords": "Panther Junction Visitor Center (check road/bear alerts): 29.32806, -103.20556",
+        "warning": "High-clearance dirt road and dense black bears—make noise on bends; no pets on trail.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.147514,
+          29.161122
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-08-glenn-spring-ruins",
+        "order": 8,
+        "title": "Glenn Spring Wax Camp Ruins",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 1916 border-raid battlefield and candelilla wax camp ruins • Adobe foundations, rusted boiling vats, and small fenced cemetery • Rough 4WD backcountry camp zone off Glenn Springs Road",
+        "directions": "From Panther Junction in Big Bend National Park, drive 4.5 mi southeast on Rio Grande Village Rd and turn right (south) onto unpaved Glenn Springs Road. Grind slowly 8.8 mi over rocky ledges, dry washes, and rutted track (about 45–60 minutes) until you pass Campsite GS-2 on the right; pull off near the low adobe ruins and stone markers beside the spring drainage.",
+        "notes": "A May 1916 border raid hit nine cavalrymen guarding a candelilla wax camp here, triggering Pershing's buildup. Rusted acid-boiling vats, low adobe walls, and a fenced graveyard still sit right next to backcountry camp GS-2 (permit).",
+        "gearTips": "High-clearance 4WD with tough sidewalls, extra water, tire repair tools, and binoculars for scanning the Chisos foothills.",
+        "secondaryCoords": "Glenn Springs Backcountry Campsite GS-2: 29.17304, -103.15502",
+        "warning": "Protected ruins—leave glass/iron intact; skip Glenn Springs Rd when washes flood.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.303334,
+          29.820282
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-09-shafter-silver-ghost-town",
+        "order": 9,
+        "title": "Shafter Ghost Town & Presidio Silver Mine",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Eroding adobe ghost town at the foot of the Chinati Mountains • Historic Presidio Mine produced over 35 million ounces of silver • Hilltop cemetery and Cibolo Creek stone ruins",
+        "directions": "From Marfa, drive 41.2 mi south on US-67 toward Presidio (or 19.5 mi north from Presidio on US-67) into the small adobe settlement of Shafter along Cibolo Creek. Pull off along the public highway shoulder and county lane near the stone church ruins and Texas Historical Commission marker; view the old silver mine headframes and mill slopes to the west from public right-of-way.",
+        "notes": "Shafter grew to 4,000 people and pulled 35 million ounces of silver from Cibolo Creek before closing in 1942. Eroding adobe arches and the hilltop graveyard sit right beneath the volcanic Chinati slopes—early light hits them best.",
+        "gearTips": "Telephoto lens for shooting distant mine tailings from public roads, sturdy boots, and fuel up in Marfa or Presidio (no gas in Shafter).",
+        "secondaryCoords": "",
+        "warning": "Mixed private yards and mine leases—stay strictly on US-67, public lanes, and graveyard.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.281042,
+          30.076815
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-10-pinto-canyon-rim-overlook",
+        "order": 10,
+        "title": "Pinto Canyon Rim Overlook (RM 2810)",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,000-ft high-desert escarpment dropping into the Chinati Mountains • 19.6-mi unpaved switchback grade continuing down to Ruidosa • Open views across Sierra Vieja into Chihuahua, Mexico",
+        "directions": "From downtown Marfa, turn southwest onto Ranch to Market Road 2810 (Pinto Canyon Road) and drive 32.1 mi across pronghorn grassland to the abrupt end of pavement. Pull completely off onto the gravel shoulder at the escarpment crest overlooking Pinto Canyon. High-clearance rigs can continue 19.6 mi down loose-gravel switchbacks (grades up to 14%) and creek crossings to meet FM 170 in Ruidosa.",
+        "notes": "Pinto Canyon drops 2,000 feet off the Marfa Plateau past sheer rhyolite walls and ocotillo slopes. Even in a sedan, driving to the end of pavement for late shadows over Sierra Vieja and golden eagles riding thermals is worth the detour.",
+        "gearTips": "High-clearance AWD/4WD with AT tires if descending to Ruidosa, full-size spare, offline maps (no cell service), extra fuel, and a wind layer.",
+        "secondaryCoords": "Southern terminus at Ruidosa / FM 170: 29.92814, -104.65422",
+        "warning": "Private ranches line RM 2810—stay in the road corridor; skip dirt grade in rain.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.860512,
+          31.891224
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-11-guadalupe-peak-highpoint",
+        "order": 11,
+        "title": "Guadalupe Peak (Texas Highpoint)",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest point in Texas at 8,751 ft atop a Permian limestone reef • 1958 stainless-steel American Airlines pyramid at the summit • 360-degree views over El Capitan and the Salt Basin",
+        "directions": "From Carlsbad, NM drive 55.6 mi southwest on US-62/180 (or 110 mi east from El Paso) into Guadalupe Mountains National Park and turn north toward Pine Springs Visitor Center. Drive 0.6 mi past the visitor center to the Pine Springs Trailhead lot by the campground, then climb the signed Guadalupe Peak Trail 4.2 mi (3,000 ft gain) up rocky switchbacks, Douglas-fir forest, and a short wooden cliff bridge to the summit pyramid.",
+        "notes": "Texas's 8,751-foot roof sits atop a 265-million-year-old marine reef. Start before dawn in late October or November to watch El Capitan's shadow cross the Salt Basin, spot red canyon maples, and sign the ammo-can register under the steel pyramid.",
+        "gearTips": "Windproof shell even on calm mornings, trekking poles for the rocky 3,000-ft descent, 4 liters of water (none on trail), and headlamp.",
+        "secondaryCoords": "Pine Springs Trailhead parking: 31.89614, -104.82592",
+        "warning": "Exposed ridges pack 50–70 mph gusts with zero trail water—check Pine Springs wind.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.970332,
+          29.923015
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-12-dolan-falls-devils-river",
+        "order": 12,
+        "title": "Dolan Falls & Devils River Del Norte",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "10-ft spring-fed travertine shelf waterfall on the remote Devils River • Clear limestone bedrock pools along 47 miles of undeveloped canyon • Permit-only paddle access keeps crowds near zero",
+        "directions": "From Del Rio, drive 44.5 mi north on US-277 and turn left (west) onto unpaved Dolan Creek Road; bounce 20.5 mi over rocky limestone washes and low-water crossings (8-ply tires recommended) to Devils River State Natural Area (Del Norte Unit, advance reservation required). Note: Dolan Falls sits immediately upriver inside The Nature Conservancy's closed Dolan Falls Preserve and can ONLY be reached legally by paddling downriver within the navigable streambed on a permitted Devils River trip (launching upstream at Baker's Crossing on TX-163).",
+        "notes": "Karst springs keep the Devils River gin-clear through 47 miles of empty limestone canyon. Paddlers running or lining around the 10-foot travertine shelf at Dolan Falls get Texas's loneliest river—camp strictly at designated TPWD river sites.",
+        "gearTips": "High-clearance 4WD with 8-ply tires for Dolan Creek Rd, tough rotomolded kayak or canoe for dragging over shallow limestone ledges, dry bags, and TPWD Devils River Access Permit.",
+        "secondaryCoords": "Devils River SNA Del Norte HQ: 29.93514, -100.97032",
+        "warning": "Private banks (Dolan Preserve closed)—stay in the river corridor on permitted trips.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.312875,
+          29.700094
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-13-fate-bell-shelter-rock-art",
+        "order": 13,
+        "title": "Fate Bell Shelter & Seminole Canyon",
+        "region": "Big Bend & Trans-Pecos",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "4,000-year-old polychrome shaman pictographs in a deep limestone overhang • Box canyon meeting the Rio Grande near the Pecos High Bridge • Self-guided rim trail out to Panther Cave Overlook",
+        "directions": "From Del Rio, drive 40.8 mi northwest on US-90 past Comstock to signed Park Road 67 on the left (south), just east of the Pecos River High Bridge. Follow Park Road 67 south 0.8 mi to Seminole Canyon State Park & Historic Site headquarters. Entering Fate Bell Shelter requires booking the ranger-guided canyon tour (1.5 mi round trip, 100+ stone stairs); the Rio Grande Trail rim hike to Panther Cave Overlook is open daily self-guided.",
+        "notes": "Lower Pecos hunters painted 10-foot polychrome shaman figures across this smoked limestone ceiling up to 4,000 years ago. After the morning tour, walk 6 miles out the Rio Grande Trail with binoculars to spot Panther Cave's leaping red lion.",
+        "gearTips": "Binoculars (10x42 or stronger) for Panther Cave Overlook, lugged boots for slick limestone steps, 2+ liters of water, and sun protection.",
+        "secondaryCoords": "Panther Cave Overlook canyon rim: 29.67185, -101.33742",
+        "warning": "Ranger-guided entry only into canyon shelters; watch heat and rattlers on bare rims.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.482192,
+          31.058433
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-15-gorman-falls",
+        "order": 15,
+        "title": "Gorman Falls Travertine Cascade",
+        "region": "Texas Hill Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "70-ft spring-fed living travertine waterfall draped in maidenhair ferns • Steep cable-assisted limestone chute down to the viewing deck • Year-round flow in dry cactus and juniper uplands",
+        "directions": "From Lampasas, drive 24.0 mi west on FM 580 to Bend, then follow signs south onto unpaved County Road 442 for 4.0 mi to the Colorado Bend State Park gate. Check in at headquarters (weekend reservations recommended), drive 5.6 mi back north/west up the gravel park road to the Gorman Falls Trailhead lot, and hike 1.5 mi across juniper-cactus flats to the steep cable-assisted descent into the falls deck.",
+        "notes": "Ellenburger aquifer springs flow year-round over maidenhair ferns, slowly building living calcium-carbonate curtains outward. Hit the flat upland trail early to beat midday glare while canyon wrens echo off the Colorado River below.",
+        "gearTips": "Sturdy lugged boots for loose cobbles on the final descent, 2 liters of water, and TPWD reservation or entry cash.",
+        "secondaryCoords": "Gorman Falls Trailhead parking: 31.05736, -98.48386",
+        "warning": "Steep slick limestone chute (use cable); swimming or climbing living travertine banned.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.457228,
+          31.014419
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-16-spicewood-springs-pools",
+        "order": 16,
+        "title": "Spicewood Springs & Travertine Pools",
+        "region": "Texas Hill Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Swimming Hole & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Chain of clear 70°F spring-fed swimming holes and small travertine waterfalls • Shaded limestone creek canyon south of Colorado Bend HQ • Link with Spicewood Canyon rim trail for river views",
+        "directions": "Enter Colorado Bend State Park via FM 580 to Bend and south 4.0 mi on CR 442, then drive 6.0 mi down the unpaved park road to Park Headquarters along the Colorado River. Park in the day-use lot just south of HQ and take the Spicewood Springs Trail south 0.5 mi along the river bottom before turning west up the spring creek across multiple rock crossings and tiered travertine pools.",
+        "notes": "Since swimming is off-limits at Gorman Falls, this is where you jump into chilly 70°F travertine basins under small cascades. Hike 1.2 miles upstream past day-trippers for quiet sycamore ledges—check low-water crossings at HQ after big rains.",
+        "gearTips": "Strapped water shoes or wettable trail runners for slick mossy rock, quick-dry towel, and 2 liters of water.",
+        "secondaryCoords": "Colorado Bend Park HQ parking: 31.02297, -98.44240",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7255,
+          30.6556
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-17-crockett-gardens-falls",
+        "order": 17,
+        "title": "Crockett Gardens & Falls (Good Water Loop)",
+        "region": "Texas Hill Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft moss-draped travertine seepage waterfall along Lake Georgetown • 1880s dry-stacked stone springhouse ruins of homesteader John Crockett • 5-mi round-trip rocky Good Water Loop hike or kayak paddle-in",
+        "directions": "From I-35 in Georgetown, take Exit 262 (Williams Dr / RM 2338) west 3.4 mi, turn left (south) onto DB Wood Rd for 1.8 mi, then right onto Cedar Breaks Rd into USACE Cedar Breaks Park ($5 day-use fee). Park near the Good Water Loop trailhead at the north end of the lot and hike 2.5 mi west-northwest along rocky limestone bluff singletrack above Lake Georgetown down into the mossy cove beneath Crockett Gardens Falls.",
+        "notes": "In the 1880s John Crockett tapped these cold springs to irrigate terraced gardens; his dry-stacked stone springhouse still stands beside a 30-foot fern curtain. Hike the rocky 5-mile bluff trail or paddle straight into the cove by kayak.",
+        "gearTips": "Ankle-supporting hiking boots (rolling limestone cobbles along Good Water Trail), 2.5L water, trekking poles, and $5 USACE day fee or America the Beautiful pass.",
+        "secondaryCoords": "Cedar Breaks Park Trailhead (USACE): 30.65120, -97.73010",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.2481,
+          30.3079
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-18-pedernales-twin-falls",
+        "order": 18,
+        "title": "Twin Falls & Wolf Mountain Primitive Loop",
+        "region": "Texas Hill Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Trail",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin spring-fed limestone cascades dropping into a deep Bee Creek basin • 5.5-mi rocky Wolf Mountain backcountry loop past Tobacco Mountain • Primitive hike-in camps along Mescal Creek",
+        "directions": "From Johnson City, drive 9.2 mi east on RM 2766 straight into Pedernales Falls State Park. Check in at headquarters, drive 1.4 mi past the campground junction, and turn left to the Twin Falls Nature Trail / Wolf Mountain trailhead along Bee Creek. Follow the shaded 0.5-mi Twin Falls trail to the overlook deck above the cascades, or push west onto the 5.5-mi Wolf Mountain Loop toward the primitive backcountry camps.",
+        "notes": "Easy to miss if you only visit the main river slabs, two spring ribbons drop over mossy travertine ledges up Bee Creek. Beyond the deck, rocky Wolf Mountain Trail loops cedar ridges out to quiet Mescal Creek backpacking pads.",
+        "gearTips": "Sturdy boots for jagged limestone tread, 2–3 liters of water, and TPWD day-use or primitive backcountry permit.",
+        "secondaryCoords": "Pedernales Falls Park HQ: 30.30982, -98.24641",
+        "warning": "No swimming/climbing into Twin Falls; upstream rain triggers deadly Pedernales floods.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.65833,
+          30.89028
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-19-llanite-blue-quartz-dike",
+        "order": 19,
+        "title": "Llanite Blue-Quartz Dike Roadcut",
+        "region": "Texas Hill Country",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare 1.1-billion-year-old blue-quartz llanite porphyry exposure • Sky-blue quartz crystals speckled through dark reddish-brown rhyolite • Free legal surface float collecting inside the TX-16 highway easement",
+        "directions": "From the courthouse square in Llano, drive 9.1 mi north on State Highway 16 toward Cherokee and San Saba, passing just north of the Baby Head Cemetery turnoff. Watch for a prominent dark reddish-brown rock ridge cut cleanly by the highway and pull completely off the pavement onto the wide east gravel shoulder directly beside the dike roadcut.",
+        "notes": "Found nowhere outside the Llano Uplift, this dense Precambrian porphyry sparkles with opalescent sky-blue quartz grains. Hunt the ditch for fist-sized float (solid boulders laugh at hammers) and splash rocks with water to make the blue pop.",
+        "gearTips": "3-to-4 lb crack hammer, cold chisel, wraparound safety glasses (razor-sharp splinters), heavy leather gloves, and water spray bottle.",
+        "secondaryCoords": "Historic Baby Head Cemetery (0.5 mi S on TX-16): 30.88352, -98.65614",
+        "warning": "Collect loose float in TxDOT easement only (Miller Mine is private); watch 70-mph cars.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.820714,
+          30.101082
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-20-old-tunnel-railroad-bore",
+        "order": 20,
+        "title": "Old Tunnel 1913 Railroad Bore",
+        "region": "Texas Hill Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "920-ft abandoned 1913 Fredericksburg & Northern Railway limestone bore • Up to 3 million Mexican free-tailed bats emerging at dusk (May–Oct) • Hand-drilled limestone rail cut and short nature trail",
+        "directions": "From Fredericksburg, drive 0.5 mi east on US-290 and turn right (south) onto Old San Antonio Road (Old Highway 9). Wind 10.6 mi south across low-water crossings and limestone hills to the small Old Tunnel State Park entrance on the left just past Alamo Road and Alamo Springs Cafe. Follow the 0.5-mi trail downhill into the 1913 rock cut to the lower viewing deck facing the arched portal.",
+        "notes": "Blasted in 1913 to haul Hill Country peaches until rails went to WWII scrap, Texas's smallest state park now shelters up to 3 million free-tailed bats May–October. Arrive before dusk to spot hand-drill scars before the bat spiral lifts off.",
+        "gearTips": "Binoculars, light jacket for cool evening canyon air, red-light headlamp for dusk, and pre-booked TPWD lower viewing deck ticket May–Oct.",
+        "secondaryCoords": "",
+        "warning": "Tunnel entry is strictly banned year-round for ammonia fumes, rockfall, and bats.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.253115,
+          30.647914
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-21-james-river-granite-crossing",
+        "order": 21,
+        "title": "James River Granite Low-Water Crossing",
+        "region": "Texas Hill Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD River Crossing",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Pink-granite low-water crossing at the James–Llano River confluence • Public gravel bars for Guadalupe bass fishing and swimming • Classic Mason County gravel backroad overland corridor",
+        "directions": "From the Mason courthouse square, head south 1.0 mi on US-87, turn right (southwest) onto Ranch Road 1723 for 2.4 mi, then turn right (south) onto Ranch Road 2389 (James River Road). Follow RM 2389 roughly 4.5 mi through pink-granite ranch country straight down to the concrete low-water slab spanning the Llano River just below the James River confluence.",
+        "notes": "A favorite Mason County gravel stop in blue-topaz country, with wide pink-granite bars for Guadalupe bass fishing and cool low-water dips. Stick strictly to unvegetated rock and sand bars inside the signed county crossing zone.",
+        "gearTips": "High-clearance 4WD helpful in loose granite gravel, wading shoes, ultralight fly rod for Guadalupe bass, and check the LCRA Hydromet Llano River gauge first.",
+        "secondaryCoords": "",
+        "warning": "Never cross when water tops the slab (fast Llano floods); no glass or in-water driving.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.569612,
+          29.828714
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-22-lost-maples-monkey-rock",
+        "order": 22,
+        "title": "Lost Maples — Monkey Rock & East Trail",
+        "region": "Texas Hill Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Ice-Age relict stand of Uvalde bigtooth maples in Sabinal Canyon • Balanced limestone Monkey Rock bluff and cliffside Grotto spur • Primitive hike-in camps up on the 2,200-ft Edwards Plateau rim",
+        "directions": "From Vanderpool, drive 4.8 mi north on RM 187 along the Sabinal River to the Lost Maples State Natural Area entrance on the left (37221 FM 187). Park at the main trailhead lot past headquarters and hike 1.7 mi north up the East Trail past clear spring-fed ponds to the Monkey Rock limestone formation, then climb steep rocky switchbacks onto the 2,200-ft plateau rim toward primitive Campsite C.",
+        "notes": "Steep 400-foot canyon walls shelter an Ice Age pocket of bigtooth maples that blaze red in mid-November (book fall passes weeks ahead). Skip foliage crowds in crisp February or wildflower spring, and detour into The Grotto past Monkey Rock.",
+        "gearTips": "Lugged boots for loose limestone cobbles on the plateau climb, trekking poles, 2+ liters of water, and advance TPWD day-use or backcountry permit.",
+        "secondaryCoords": "Lost Maples HQ trailhead: 29.80969, -99.57314",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.195442,
+          29.633508
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-23-hill-country-west-peak",
+        "order": 23,
+        "title": "Hill Country SNA — West Peak Overlook",
+        "region": "Texas Hill Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep loose-limestone climb to an unfenced Hill Country mesa top • Wide 360-degree views over Bandera Creek canyons and ranchland • Remote Hermit's Shack primitive backpack camp 3.2 mi farther in",
+        "directions": "From Bandera, drive 2.1 mi south on TX-173 and turn right (west) onto RM 1077 for 9.5 mi to the end of pavement at a sharp corner; continue 0.4 mi down unpaved Bandera Creek Road into Hill Country State Natural Area (10600 Bandera Creek Rd). Park at the Chapa/Twin Peaks trailhead west of headquarters and climb 1.2 mi straight up the steep, rocky West Peak Overlook Trail to the summit bench.",
+        "notes": "Kept intentionally rugged with no paved trails, this former ranch stays far quieter than neighboring parks. West Peak's loose climb pays off with 360-degree cedar-canyon views—yield to horses, or push 3.2 miles on to Hermit's Shack camp.",
+        "gearTips": "Ankle-supporting boots for rolling limestone scree, trekking poles, 3 liters of water (no potable water on backcountry trails), and TPWD reservation.",
+        "secondaryCoords": "Hermit's Shack primitive backcountry camp: 29.65972, -99.21404",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.696686,
+          34.935864
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-25-palo-duro-lighthouse-hoodoo",
+        "order": 25,
+        "title": "The Lighthouse Hoodoo Formation",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "310-ft red sandstone spire rising above Palo Duro Canyon floor • Steep gypsum-and-clay scramble up to the bench right beneath the hoodoo • 6.2-mi round-trip desert badlands hike",
+        "directions": "From Canyon, drive 12.2 mi east on TX-217 into Palo Duro Canyon State Park (Park Road 5). Descend the 800-ft canyon rim switchbacks 4.6 mi past the visitor center and turn right into the signed Lighthouse Trailhead lot just past the low-water bridge. Hike 2.9 mi west across mesquite flats and juniper washes, then scramble up the final steep 0.2-mi red-clay pitch onto the bench below the spire.",
+        "notes": "Capped by hard Trujillo sandstone over red Permian clay, this 310-foot spire glows brightest right after sunrise. Start at dawn in warm months to beat heat, spot white gypsum veins along the trail, and scan the rims for aoudad sheep.",
+        "gearTips": "Minimum 3 liters of water per hiker (none on trail), grippy shoes for slick gypsum-clay slopes, sun hat, and electrolytes.",
+        "secondaryCoords": "Lighthouse Trailhead parking: 34.95118, -101.66807",
+        "warning": "110°F+ canyon heat May–Sept; trails close automatically whenever red clay turns wet.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.651442,
+          34.940484
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-26-palo-duro-rock-garden-rim",
+        "order": 26,
+        "title": "Palo Duro Rock Garden & Rim Climb",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbs 600+ vertical feet through a prehistoric Caprock boulder slide • Quiet upper-rim views far above the crowded Lighthouse floor trail • Links onto the 6-mi Givens, Spicer & Lowry loop",
+        "directions": "Inside Palo Duro Canyon State Park off TX-217, drive 4.1 mi down Park Road 5 from the rim visitor center past the Hackberry camp turnoff to the small signed Rock Garden Trailhead gravel pullout on the west side of the road. Climb the rocky singletrack 2.5 mi up through house-sized tumbled sandstone blocks and tight switchbacks to the rim junction overlooking the Prairie Dog Town Fork valley.",
+        "notes": "While crowds stay flat on the Lighthouse Trail, Rock Garden climbs 600 feet straight through an ancient Caprock boulder slide where roadrunners and ringtails hide. Top out for 20-mile canyon views or link onto the GSL loop.",
+        "gearTips": "Ankle-supporting boots or full-suspension MTB with tubeless tires (cactus thorns everywhere), 3 liters of water, and TPWD day pass.",
+        "secondaryCoords": "",
+        "warning": "Exposed cliff rims, rattlers in warm boulders, and closed slick clay mud after rain.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.122514,
+          34.241812
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-27-clarity-tunnel-caprock",
+        "order": 27,
+        "title": "Clarity Tunnel (Caprock Trailway)",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "742-ft abandoned 1928 railroad tunnel cut through the Caprock Escarpment • Last active railroad tunnel in Texas before closing in 1989; now hosts 500,000 bats • 9-mi round-trip rail-trail hike or gravel ride over wooden trestles",
+        "directions": "From Quitaque, drive south on FM 1065 and turn right (west) onto FM 689 for roughly 2.0 mi to the signed Monk's Crossing Trailhead parking lot on the south side of the road (self-pay TPWD kiosk on site). From Monk's Crossing, hike or ride gravel bikes 4.5 mi west along the 1928 Fort Worth & Denver South Plains railbed—crossing old timber trestles and deep red-earth cuts—straight to the timber-lined Clarity Tunnel portal.",
+        "notes": "Texas's last active rail tunnel (1928–1989) now sits along a lonely 64-mile rail-trail with 500,000 bats roosting inside April–October. Pack extra water for the 9-mile round trip, keep bright lights off the ceiling, and run 40mm+ bike tires.",
+        "gearTips": "Gravel bike or MTB with 40mm+ tubeless tires (relentless goathead thorns), headlamp, 3 liters of water, and TPWD day fee (self-pay at Monk's Crossing or Quitaque HQ).",
+        "secondaryCoords": "Monk's Crossing Trailhead: 34.24628, -101.03152",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.105412,
+          34.455915
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-28-haynes-ridge-fern-cave",
+        "order": 28,
+        "title": "Haynes Ridge Overlook & Fern Cave",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Knife-edge 600-ft red-rock ridge above unfenced Texas State Bison Herd canyons • Shaded spring-fed Fern Cave sandstone overhang in North Prong gorge • White satin-spar gypsum veins threading red Permian shale",
+        "directions": "From Quitaque, drive 3.5 mi north on RM 1065 straight into Caprock Canyons State Park. Continue 3.4 mi past headquarters through free-roaming bison pastures to the Upper North Prong Trailhead lot at the end of the paved canyon road. Follow the Upper Canyon Trail 1.4 mi northwest to Fern Cave, then loop clockwise up the steep 600-ft switchbacks onto Haynes Ridge Overlook and back down to the lot (4.8 mi total).",
+        "notes": "This 4.8-mile loop jumps from a cool maidenhair-fern overhang straight up a gypsum-striped knife-edge ridge. Below on the flats, descendants of Charles Goodnight's 1878 southern plains bison herd graze completely unfenced.",
+        "gearTips": "Lugged boots, trekking poles for steep loose gypsum-clay ridge grades, 3 liters of water, and binoculars for bison and golden eagles.",
+        "secondaryCoords": "Fern Cave canyon overhang: 34.46312, -101.11474",
+        "warning": "Give wild bison 50+ yards (they sprint 35 mph); watch cliff drops and summer heat.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.671704,
+          35.581972
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-29-alibates-flint-quarries",
+        "order": 29,
+        "title": "Alibates Flint Quarries National Monument",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Quarries",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "700+ hand-dug prehistoric quarry pits worked for 13,000 years • Banded red, white, and purple agatized dolomite across a Canadian River mesa • Guided ranger walk past Antelope Creek stone pueblo ruins",
+        "directions": "From Fritch, drive 6.8 mi southwest on TX-136 to signed Cas Johnson Road on the right (west); follow Cas Johnson Road 5.1 mi through Canadian River breaks straight to the Alibates Flint Quarries Visitor Center. Self-guided walking onto the quarry mesa is prohibited—reserve the free 2-hour ranger-guided hike (1.0 mi round trip, 170 ft climb) with NPS before arrival.",
+        "notes": "Clovis spear points knapped from this exact banded red-and-purple dolomite turn up from Montana to central Mexico. The guided mesa walk threads 700+ prehistoric hand-dug quarry pits alongside Antelope Creek stone ruins over Lake Meredith.",
+        "gearTips": "Sturdy walking shoes, windbreaker for strong Panhandle mesa gusts, water bottle, and advance free ranger tour booking via Recreation.gov or NPS.",
+        "secondaryCoords": "",
+        "warning": "Ranger-guided access only onto the mesa—taking even one flint flake is a felony.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.748692,
+          34.107094
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-30-copper-breaks-bull-canyon",
+        "order": 30,
+        "title": "Copper Breaks — Bull Canyon Dark-Sky Camp",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Certified International Dark Sky Park in the Pease River breaks • Quiet 1.1-mi hike-in Bull Canyon primitive camp in red clay badlands • Green malachite copper seams exposed along Permian bluffs",
+        "directions": "From Quanah, drive 12.6 mi south on TX-6 across open mesquite flats to the Copper Breaks State Park entrance on the right (west) just north of the Pease River bridge. Check in at headquarters, drive 1.8 mi west past Lake Copper Breaks to the Juniper Ridge / Bull Canyon trailhead lot, and hike 1.1 mi south into the eroded red canyons to the Bull Canyon primitive tent pads.",
+        "notes": "Named for green malachite veins that drew 1870s prospectors into the Pease River breaks, this certified Dark Sky Park stays quiet even on holidays. Pack water into Bull Canyon's 1.1-mile hike-in camp and walk Juniper Ridge at dusk for horned lizards.",
+        "gearTips": "Red-light headlamp for stargazing, 3+ liters of water (pack in all water to Bull Canyon), solid tent stakes for sandy clay, and star chart.",
+        "secondaryCoords": "Copper Breaks Park HQ: 34.11352, -99.75184",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.162042,
+          35.893684
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-31-adobe-walls-battlefield",
+        "order": 31,
+        "title": "Adobe Walls Battlefield & Trading Post Site",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Remote Canadian River valley site of the June 1874 buffalo hunters' siege • Stone monuments and graves over the old sod-and-picket stockade site • Mile-away bluff where Billy Dixon made his 1,538-yard Sharps shot",
+        "directions": "From Stinnett, drive 11.2 mi north on State Highway 207, then turn right (east) onto the county road (Turkey Track Ranch Rd / CR 23) and wind roughly 15–17 mi east-northeast through rolling Canadian River breaks (leave any cattle gates exactly as found) to the small fenced Panhandle-Plains Historical Society monument enclosure near Bent Creek.",
+        "notes": "Bent Creek looks much as it did in June 1874 when 700 warriors under Quanah Parker besieged 28 buffalo hunters—including young Bat Masterson—inside sod posts. Pack binoculars to spot the bluff 1,538 yards east of Billy Dixon's famous Sharps shot.",
+        "gearTips": "High-clearance vehicle helpful on unpaved caliche/dirt county roads after rain, binoculars for Billy Dixon's distant bluff, water, and full fuel tank in Stinnett.",
+        "secondaryCoords": "",
+        "warning": "Surrounded by private ranchland—stay inside the fenced monument and road; never dig.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.255562,
+          35.531114
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-32-old-tascosa-boot-hill",
+        "order": 32,
+        "title": "Old Tascosa Ghost Town & Boot Hill",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Former 1880s Panhandle cowtown overlooking the Canadian River breaks • Hillside Boot Hill Cemetery holding early gunfight victims • 1884 sandstone Oldham County Courthouse preserved among cottonwoods",
+        "directions": "From Amarillo, drive northwest on FM 1061 (Tascosa Rd / Boys Ranch Rd) for roughly 30 mi to its junction with US-385, then turn right (north) on US-385 across the Canadian River bridge into Cal Farley's Boys Ranch (Spur 233). Turn right onto the signed Tascosa / Julian Bivins Museum loop road (0.4 mi) to park by the 1884 sandstone courthouse and walk the short hill lane up to Boot Hill Cemetery.",
+        "notes": "Once a wild adobe cowtown where Billy the Kid traded cattle until an 1887 rail bypass killed it, Tascosa still holds its 1884 sandstone courthouse and windswept Boot Hill graveyard. Drive slowly and respect the working Boys Ranch community.",
+        "gearTips": "Camera, windbreaker for Canadian River valley gusts, and check seasonal hours for the free courthouse museum (Boot Hill exterior is open daily in daylight).",
+        "secondaryCoords": "Boot Hill Cemetery hilltop: 35.53056, -102.25112",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.180322,
+          35.885864
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-33-lake-marvin-black-kettle",
+        "order": 33,
+        "title": "Lake Marvin Primitive Camp (Black Kettle)",
+        "region": "Panhandle, Caprock & Palo Duro",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "576-acre Texas unit of Black Kettle National Grassland in sandhill country • Quiet lakeside cottonwood camping with low traffic • 3-mi perimeter trail through sand sage, marsh, and winter bald-eagle habitat",
+        "directions": "From Canadian in the northeast Panhandle, drive 0.2 mi south on US-83/US-60, turn left (east) onto signed FM 2266, and follow the quiet paved road 11.1 mi east across rolling sandhills. At the Y-junction signed for Lake Marvin Recreation Area, bear right onto the gravel USFS access road and drop 1.1 mi into the cottonwood basin surrounding the spring-fed lake.",
+        "notes": "Mostly known to local hunters and birders, this quiet 576-acre slice of Black Kettle National Grassland sits right off the Canadian River. Big cottonwoods and cattail marshes draw wild turkeys and winter bald eagles—a peaceful High Plains camp.",
+        "gearTips": "Binoculars for waterfowl and raptors, fishing rod for largemouth bass and channel cat, mosquito spray in summer, and pack in your own drinking water.",
+        "secondaryCoords": "",
+        "warning": "Water spigots aren't guaranteed year-round; wear orange in fall deer/quail hunts.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.277514,
+          31.059112
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-34-boykin-springs-angelina",
+        "order": 34,
+        "title": "Boykin Springs Cold Spring & CCC Dam",
+        "region": "Piney Woods & Big Thicket",
+        "category": "SCENIC",
+        "categoryLabel": "Cold Spring & CCC Dam",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold artesian spring bubbling beneath old longleaf pines • 1937 CCC hand-laid ironstone bathhouse and stone spillway dam • Direct trailhead for the 5.5-mi Sawmill Hiking Trail",
+        "directions": "From Zavalla in East Texas, drive 11.2 mi southeast on TX-63 into Angelina National Forest and turn right (south) onto signed Forest Service Road 313 (Boykin Springs Rd). Follow the paved-then-gravel forest road 2.4 mi downhill to the Boykin Springs Recreation Area parking lot right beside the stone spillway and 1930s ironstone CCC shelter.",
+        "notes": "Built from local ironstone by the CCC in 1937, this cold artesian spring spills over a stone dam into a quiet pine pond where red-cockaded woodpeckers drum overhead. Camp first-come in the pines and hike south to Aldridge Sawmill ruins.",
+        "gearTips": "Tick and chigger repellent (permethrin on socks and pants), water shoes for wading below the spillway, cash for the USFS iron ranger, and hammock.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.2801,
+          31.0403
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-35-aldridge-sawmill-ruins",
+        "order": 35,
+        "title": "Aldridge Sawmill Concrete Ruins",
+        "region": "Piney Woods & Big Thicket",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Poured reinforced-concrete ruins of a 1911 pine sawmill deep in Angelina NF • Standing powerhouse, fuel house, and vaulted dry kilns overgrown with vines • Reached via 2.8-mi creek hike or gravel FS 313A spur",
+        "directions": "From Boykin Springs Recreation Area off FS 313 in Angelina National Forest, hike 2.8 mi south on the blazed Sawmill Hiking Trail along Boykin Creek and old tram grades straight into the concrete mill complex. Alternatively, drive 12.6 mi southeast of Zavalla on TX-63, turn south on FS 313 for 1.8 mi, then left onto unpaved FS 313A for 1.9 mi to the small Aldridge Sawmill clearing.",
+        "notes": "After two wooden mills burned, Hal Aldridge built East Texas's first concrete sawmill in 1911, cutting 125,000 board feet of virgin pine daily until 1923. Vine-draped kiln arches look best when morning mist hangs between the pines.",
+        "gearTips": "Sturdy boots for wet clay creek trails and broken concrete, insect repellent, wide-angle lens, and flashlight to look into dark kiln bays from doorways.",
+        "secondaryCoords": "FS 313A trailhead parking lot: 31.04125, -94.27912",
+        "warning": "Crumbling concrete, rebar, and flooded boiler pits—don't climb; watch for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.550465,
+          30.350975
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-36-bragg-road-ghost-road",
+        "order": 36,
+        "title": "Bragg Road (Big Thicket Ghost Road)",
+        "region": "Piney Woods & Big Thicket",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Arrow-straight 7.8-mi unpaved railbed through dense Big Thicket swamp • 1901 Santa Fe logging spur behind local 'Saratoga Light' folklore • Prime night-prowling dirt drive through cypress sloughs",
+        "directions": "From Saratoga in Hardin County, drive 0.8 mi west on FM 787 to the signed County Road 1293 / Bragg Road turnoff heading north into the trees. Follow the ruler-straight 7.8-mi sand-and-gravel railbed north through cypress sloughs and palmetto thickets until it meets FM 1293 near the vanished logging town of Bragg.",
+        "notes": "This arrow-straight 1901 Santa Fe logging grade runs 7.8 miles under thick sweetgum and cypress canopy, famous for bobbing 'Saratoga Light' folklore after dark. Stay on the county lane and pull off only on firm ground—the ditches run deep.",
+        "gearTips": "AWD or high-clearance vehicle helpful when deep rain puddles rut the sand roadbed, bug spray, flashlight, and offline maps (spotty cell service).",
+        "secondaryCoords": "Southern entrance off FM 787 near Saratoga: 30.29514, -94.54462",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.341104,
+          30.583192
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-37-big-thicket-pitcher-plant-bog",
+        "order": 37,
+        "title": "Big Thicket Carnivorous Pitcher Plant Bog",
+        "region": "Piney Woods & Big Thicket",
+        "category": "SCENIC",
+        "categoryLabel": "Botanical Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Acidic seepage savanna packed with carnivorous pale pitcher plants • Four insect-eating plant genera including pink sundews and bladderworts • Easy 1.0-mi boardwalk loop linking onto the 15-mi Turkey Creek Trail",
+        "directions": "From Kountze, drive 18.2 mi north on US-69 to Warren, turn right (east) onto FM 1943 for 4.8 mi, then turn left (north) onto gravel County Road 4850 for 0.9 mi to the signed Pitcher Plant Trailhead lot on the right. Walk the flat 1.0-mi sandy loop and wooden boardwalk overlooking the open seepage bog, or continue onto the 15-mi Turkey Creek backcountry trail.",
+        "notes": "Acidic, nitrogen-poor savanna forces plants to hunt bugs: late April and May fill this prescribed-burn clearing with yellow-green pale pitcher plants. Stay on the easy 1-mile boardwalk and look right beside the edge for sticky pink sundews.",
+        "gearTips": "Macro camera lens, waterproof trail shoes (low sandy paths stay boggy after rain), insect repellent, and binoculars.",
+        "secondaryCoords": "Big Thicket Visitor Center (US-69 / FM 420): 30.45782, -94.38714",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.164392,
+          31.566844
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-38-neches-bluff-four-c-trail",
+        "order": 38,
+        "title": "Neches Bluff Overlook & Four C Trail",
+        "region": "Piney Woods & Big Thicket",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "High sandy bluff overlooking miles of Neches River bottomland hardwoods • Northern terminus of the 20-mi Four C National Recreation Trail • 1930s CCC stone overlook steps and free ridge camping",
+        "directions": "From Crockett, drive roughly 24 mi northeast on State Highway 21 through Weches toward the Neches River bridge. About 1 mi southwest of the river bridge, turn left (north) onto signed gravel Forest Service Road 511 (FR 511 / 511-A) and follow the narrow dirt forest road roughly 1.2 mi north to the Neches Bluff Overlook parking loop and dispersed camping area.",
+        "notes": "East Texas is mostly flat canopy, so stepping onto Neches Bluff's CCC steps for a wide view over hardwood bottomlands catches you off guard. Sweetgums and hickories peak late November, with free first-come pine camps right behind the rim.",
+        "gearTips": "Binoculars, tick spray, hammock or tent for dispersed USFS camping along FR 511, and 3+ liters of water (none at the overlook).",
+        "secondaryCoords": "Ratcliff Lake Southern Four C Trailhead: 31.38945, -95.14562",
+        "warning": "Unfenced sandy bluff drop and rutted wet roads; wear blaze orange Nov–Jan deer hunts.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.741812,
+          31.340214
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-39-indian-mounds-wilderness",
+        "order": 39,
+        "title": "Indian Mounds Old-Growth Wilderness",
+        "region": "Piney Woods & Big Thicket",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "12,369-acre federally designated wilderness near Toledo Bend • Old-growth American beech and southern magnolia ravines along Bull Creek • Free Leave-No-Trace dispersed camping on lightly blazed foot trails",
+        "directions": "From Hemphill in Sabine County, drive 6.8 mi east on TX-83 toward the Louisiana line and turn right (south) onto FM 3382 for 2.4 mi, then turn left onto unpaved Forest Service Road 115 (or continue south on FM 3382 to the southern FS 114 access). Park at the small unmarked trailhead clearing at the wilderness boundary on FS 115 and walk south along the faint old-road foot trail into the Bull Creek hardwood ravines.",
+        "notes": "Tucked against the Louisiana line in Sabine NF, these old-growth beech and magnolia hollows stay miles from Houston weekenders. Wild azaleas bloom in April along sandy Bull Creek bends where river otters and barred owls hang out.",
+        "gearTips": "Offline GPS topo maps (sparse blazes), waterproof boots for muddy creek bottoms, water filter, permethrin tick spray, and compass.",
+        "secondaryCoords": "Eastern boundary access near FS 115: 31.35142, -93.72615",
+        "warning": "Sparsely blazed trails with blowdowns and zero cell; wear orange in fall/winter hunts.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.162412,
+          32.723514
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-40-caddo-lake-hells-half-acre",
+        "order": 40,
+        "title": "Caddo Lake — Hell's Half Acre Bayou",
+        "region": "Piney Woods & Big Thicket",
+        "category": "SCENIC",
+        "categoryLabel": "Cypress Bayou Labyrinth",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Flooded bald-cypress swamp draped in Spanish moss on Texas's only large natural lake • 8.6-mi Hell's Half Acre marked paddling trail through dark sloughs and boat roads • Prime November foliage and alligator watching",
+        "directions": "From Marshall, drive 14.2 mi northeast on TX-43 to Karnack, turn right (east) on FM 2198 for 1.0 mi, and enter Caddo Lake State Park on Park Road 2. Drive 1.2 mi down to the CCC-built Saw Mill Pond boat ramp (32.6942, -94.1758) to launch kayaks or canoes, then paddle northeast down Big Cypress Bayou following numbered TPWD boat-road markers into Hell's Half Acre and Government Ditch.",
+        "notes": "Dammed centuries ago by the Great Raft logjam, Caddo spreads 26,800 acres of blackwater sloughs and Spanish-moss cypress. Launch at dawn in early November when cypress needles turn rust-orange over glass water and gators cruise lily pads.",
+        "gearTips": "Kayak or canoe with PFD, whistle, offline GPS map (essential in the cypress maze), headlamp, bug spray, and dry bag.",
+        "secondaryCoords": "Saw Mill Pond kayak launch (Caddo Lake SP): 32.69421, -94.17582",
+        "warning": "Easy to lose bearings in identical sloughs—follow numbered boat roads; active gators.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.203914,
+          30.334508
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-41-village-creek-sandbars",
+        "order": 41,
+        "title": "Village Creek Sandbar Paddle Camp",
+        "region": "Piney Woods & Big Thicket",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Paddle & Sandbar Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "White quartz sandbars lining a slow tannin-stained Big Thicket cypress creek • Free permitted backcountry tent camping directly on river beaches • 21-mi shaded paddle corridor through tupelo and magnolia bottomlands",
+        "directions": "From Silsbee, head south 1.8 mi on US-96 Business, turn west onto Lindsey Road for 1.4 mi, then south onto Baby Galvez Road to its dead-end gravel launch at the Baby Galvez boat access inside Big Thicket National Preserve. Pick up a free backcountry camping permit at the Big Thicket Visitor Center (US-69 & FM 420 near Kountze) before paddling 8.0 mi downstream past white sandbars toward Village Creek State Park.",
+        "notes": "Dark tannin water bends past bright white quartz sandbars lined with tupelos and wild hibiscus—a top East Texas overnight paddle. Ideal levels run 3.5–7 feet; pull boats high on an inside bend and listen for barred owls at dusk.",
+        "gearTips": "Canoe or touring kayak, dry bags, free NPS backcountry permit (required overnight), mosquito headnet, water filter, and sand tent stakes.",
+        "secondaryCoords": "Big Thicket Visitor Center (free permit pickup): 30.45782, -94.38714",
+        "warning": "Check Kountze USGS gauge first (high water hides sandbars/strainers); camp Preserve only.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.366112,
+          27.203934
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-42-yarborough-pass-padre",
+        "order": 42,
+        "title": "Yarborough Pass (Padre Island 4x4 Camp)",
+        "region": "Coastal Bend & South Texas",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Beach Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 42",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4WD backcountry sand cut crossing Padre Island from Gulf surf to Laguna Madre • Free primitive beach and bay-flat camping miles past pavement • Shallow Laguna Madre flats for wade-fishing speckled trout and redfish",
+        "directions": "From Corpus Christi, cross the JFK Causeway onto Padre Island, drive 14.5 mi south on Park Road 22 into Padre Island National Seashore, and pass Malaquite Visitor Center onto South Beach. Drive 5.0 mi on packed sand to the 'Four-Wheel Drive Only' sign, shift to 4-High, and run 10.5 mi south through shell ruts to Mile Marker 15.5, then turn right (west) onto the signed Yarborough Pass sand track for 1.8 mi across tall dunes to Laguna Madre.",
+        "notes": "Dredged in the 1940s until Gulf storms closed it, Yarborough cuts straight from surf across to waist-deep Laguna Madre flats. Air down to 18 PSI at Mile 5, pitch camp by the bay for dawn redfish sight-casting, and soak in dark skies.",
+        "gearTips": "True 4WD (not AWD crossover), air compressor and deflator (drop to 18 PSI), traction boards, shovel, kinetic recovery strap, 5+ gallons fresh water, and full fuel tank in Corpus Christi.",
+        "secondaryCoords": "South Beach 4WD boundary (Mile 5): 27.34218, -97.33142",
+        "warning": "Beach tows past Mile 15 run $1,000–$2,500+; check daily NPS driving and tide reports.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.374982,
+          27.116734
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-43-big-shell-beach-padre",
+        "order": 43,
+        "title": "Big Shell Beach (Padre Island Deep Sand)",
+        "region": "Coastal Bend & South Texas",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Wild Beach",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Steep surfline piled deep with coarse Gulf shell between Mile Markers 18 and 30 • Remote beachcombing and surf-fishing corridor on a 60+ mi wild barrier island • Free primitive camping above the high-tide wrack line",
+        "directions": "Enter Padre Island National Seashore via Park Road 22 south of Corpus Christi and drive down South Beach past the Mile 5 four-wheel-drive boundary. Push south through Little Shell (Miles 5–15) and past Yarborough Pass (Mile 15.5) into Big Shell Beach around Mile Markers 18–22 (about 20 mi south of pavement), where colliding coastal currents pile coarse broken shell into steep, axle-grabbing drifts.",
+        "notes": "Converging Gulf currents pile deep shell and flotsam here—whelks, sea beans, glass floats, and occasional storm-washed relics from old shipwrecks. Surf casters hook bull redfish right off the deep drop, with free camping above the wrack line.",
+        "gearTips": "True 4WD aired down to 15–18 PSI, full recovery kit (shovel, traction boards, tow strap), extra 5-gallon fuel can, surf rod, and satellite beacon.",
+        "secondaryCoords": "Malaquite Visitor Center (last fuel/water check): 27.42415, -97.29812",
+        "warning": "Expert 4WD only—dry shell buries rigs like marbles; skip high tide and zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.423889,
+          28.337512
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-44-matagorda-island-lighthouse",
+        "order": 44,
+        "title": "Matagorda Island Lighthouse & WWII Airbase",
+        "region": "Coastal Bend & South Texas",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 44",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "91-ft cast-iron Gulf lighthouse first lit in 1852 and rebuilt in 1873 • Cracked concrete runways and ammo bunkers of a WWII Army Air Forces base • Boat-only 38-mi uninhabited island WMA with primitive camping",
+        "directions": "Matagorda Island Wildlife Management Area has no bridge and no commercial ferry—access is strictly by private shallow-draft boat or chartered bay skiff across Espiritu Santo Bay from Port O'Connor (about 7.5 mi southwest across open bay water to the Army Hole public dock). From Army Hole dock, walk or bike 1.8 mi north/northwest along the crushed-shell island road past old WWII airfield concrete slabs to the black cast-iron lighthouse.",
+        "notes": "First lit in 1852 and rebuilt in cast iron in 1873, this tower anchors 38 miles of uninhabited barrier island alongside cracked WWII bomber runways and bunkers. Toss a folding fat-tire bike on your skiff to cruise miles of empty concrete.",
+        "gearTips": "Shallow-draft bay boat or licensed Port O'Connor water taxi, fat-tire bike, Texas Annual Public Hunting Permit or TPWD Limited Public Use Permit, and heavy mosquito repellent.",
+        "secondaryCoords": "Army Hole public boat dock & primitive camp: 28.32145, -96.44182",
+        "warning": "Boat-only across choppy bay (check marine forecast); zero water, rattlers, mosquitoes.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.979953,
+          28.594788
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-45-matagorda-peninsula-4wd-beach",
+        "order": 45,
+        "title": "Matagorda Peninsula 22-Mile 4WD Beach",
+        "region": "Coastal Bend & South Texas",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Beach Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 45",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "22+ miles of undeveloped barrier-peninsula surf open to 4WD east of FM 2031 • Free dispersed beach camping with bay wade-fishing just across the dunes • Quiet alternative to packed upper-coast beaches",
+        "directions": "From Bay City, drive 20.8 mi south on TX-60 through the fishing town of Matagorda, pick up a Matagorda County Beach Vehicle Permit (~$10 at local convenience/bait shops), and cross the Gulf Intracoastal Waterway bridge onto FM 2031. Continue 6.9 mi south on FM 2031 to the beach access near Jetty Park, drop onto the sand ramp east of the jetties, and run 4WD east down 22–23 miles of empty dune-backed surf toward Mitchell's Cut.",
+        "notes": "Past Mile 4 sugar sand stops 2WD cars, opening 22 miles of quiet Gulf surf backed by wild East Matagorda Bay marsh. Driftwood campfires are fine below the dunes, and you can walk straight across to wade-fish trout and redfish.",
+        "gearTips": "True 4WD aired down to 20 PSI, Matagorda County Beach Vehicle Permit sticker, shovel and recovery strap, shade canopy, and plenty of water.",
+        "secondaryCoords": "Jetty Park / FM 2031 beach ramp entry: 28.59882, -95.96754",
+        "warning": "Watch tides/surges (high water pins trucks at dunes); zero cell past Mile 6, no glass.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.78628,
+          29.34425
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-46-ss-selma-concrete-shipwreck",
+        "order": 46,
+        "title": "SS Selma WWI Concrete Shipwreck",
+        "region": "Coastal Bend & South Texas",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Shipwreck",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 46",
+        "accessLevel": "Open / Public",
+        "highlights": "434-ft WWI experimental poured-concrete tanker hull in Galveston Bay • Scuttled upright in 1922 after steel shortages led to America's 'Concrete Fleet' • Close shoreline view from Seawolf Park or calm-water sea kayak paddle",
+        "directions": "From downtown Galveston, take 51st Street north across the Pelican Island Causeway onto Pelican Island, turn right on Seawolf Parkway, and drive 2.8 mi east to Seawolf Park at the island tip. Look roughly 600 yards northwest of the fishing pier across the shoals to see the jagged concrete hull rising out of the bay; experienced sea kayakers launch from Pelican Island's north shore (staying out of ship channel lanes) on dead-calm mornings.",
+        "notes": "Poured during WWI steel rationing in 1919, the 434-foot SS Selma cracked on a jetty and was scuttled upright in Galveston Bay in 1922. Hurricanes split her midships, leaving a hollow concrete brown-pelican roost right off Seawolf Park.",
+        "gearTips": "Binoculars or telephoto lens from Seawolf Park shore; if paddling out, use a stable sit-on-top kayak, PFD, marine VHF, and pick a flat-calm slack-tide morning.",
+        "secondaryCoords": "Seawolf Park viewing shoreline: 29.33524, -94.77985",
+        "warning": "Never board the wreck—razor oysters, rebar, and heavy tanker wakes make it lethal.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.758056,
+          29.364722
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-47-fort-travis-wwii-batteries",
+        "order": 47,
+        "title": "Fort Travis WWII Coastal Batteries",
+        "region": "Coastal Bend & South Texas",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 47",
+        "accessLevel": "Open / Public",
+        "highlights": "Reinforced-concrete 1899 and WWII coastal artillery batteries guarding Galveston Bay • Walk directly around Battery Ernst (1899) and casemated Battery 236 (1943) • Ship-channel overlook right off the free Bolivar Ferry",
+        "directions": "From East Galveston Island, board the free 24-hour TxDOT Galveston–Port Bolivar Ferry across Bolivar Roads (18-minute crossing). Roll off the ferry onto TX-87 north for 1.6 mi, then turn right (south) onto signed Loop 108 / Fort Travis Road for 0.4 mi straight into Fort Travis Seashore Park behind the concrete seawall facing the Houston Ship Channel.",
+        "notes": "Built in 1898—surviving the 1900 Galveston Hurricane—and fortified in WWII against U-boats, these concrete magazines and Battery 236 casemates sit right off the free Bolivar Ferry. Stay off fenced bunker roofs; park gates close at dusk.",
+        "gearTips": "Headlamp for looking into shadowed gun bays, binoculars for watching container ships and bottlenose dolphins in the channel, and windbreaker.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.14497,
+          25.95619
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-48-boca-chica-rio-grande-mouth",
+        "order": 48,
+        "title": "Boca Chica Dunes & Rio Grande Mouth",
+        "region": "Coastal Bend & South Texas",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Beach & Dunes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 48",
+        "accessLevel": "Open / Public",
+        "highlights": "Southernmost undeveloped Texas Gulf beach meeting the Rio Grande mouth • Wild tidal mudflats and clay dunes right past SpaceX Starbase launch towers • 2.5-mi 4WD sand run south to the Mexican river border",
+        "directions": "From Brownsville, drive 22.8 mi east on State Highway 4 (Boca Chica Blvd) across wind-swept lomas clay dunes and tidal mudflats—passing directly under SpaceX Starbase towers—until pavement ends on Boca Chica Beach. Drive south along the firm surfline (4WD or high clearance strongly advised when wind piles soft sand) about 2.5 mi to the shallow sandbar outlet where the Rio Grande meets the Gulf.",
+        "notes": "Roll past gleaming Starship towers, then stand totally alone ten minutes down empty surf where the Rio Grande trickles into the Gulf. Aplomado falcons and Kemp's ridley turtles haunt the adjacent mudflats—zero shade or water out here.",
+        "gearTips": "4WD or high-clearance rig for soft sand toward the river mouth, binoculars for coastal raptors, full fuel tank in Brownsville, and shade.",
+        "secondaryCoords": "End of TX-4 beach ramp: 25.99642, -97.15185",
+        "warning": "Frequent Starbase beach closures (text BEACH to 1-866-513-3475); never cross into Mexico.",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.798952,
+          28.276604
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-49-aransas-dagger-point-bluffs",
+        "order": 49,
+        "title": "Aransas NWR — Dagger Point Coastal Bluffs",
+        "region": "Coastal Bend & South Texas",
+        "category": "OVERLOOK",
+        "categoryLabel": "Coastal Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 49",
+        "accessLevel": "Open / Public",
+        "highlights": "Wind-sculpted live-oak shell bluffs facing San Antonio Bay • Wintering grounds of the last wild migratory Whooping Crane flock (Nov–Mar) • Quiet 16-mi refuge wildlife loop, observation tower, javelinas, and alligators",
+        "directions": "From Rockport, drive 27.5 mi north on TX-35 across Copano Bay, turn right (east) onto FM 774 for 5.2 mi, then right onto FM 2040 for 6.4 mi straight into Aransas National Wildlife Refuge. From the visitor center, follow the one-way 16-mi paved-and-shell Auto Tour Loop about 6.5 mi south past Heron Flats to the Dagger Point parking pullout and short wooded bluff trail overlooking San Antonio Bay.",
+        "notes": "November through March brings the last wild migratory flock of five-foot Whooping Cranes down from Canada to these saltmarshes. Walk the wind-bent live-oak tunnel at sunrise for javelinas and spoonbills—give marsh gators wide space.",
+        "gearTips": "Spotting scope or 10x42 binoculars (essential for distant Whooping Cranes), bug spray, sun hat, and pack lunch/water (no concessions inside refuge).",
+        "secondaryCoords": "Aransas NWR Observation Tower: 28.26674, -96.81668",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.018056,
+          26.404815
+        ]
+      },
+      "properties": {
+        "id": "tx-ag-50-roma-bluffs-suspension-bridge",
+        "order": 50,
+        "title": "Roma Bluffs & 1928 Suspension Bridge",
+        "region": "Coastal Bend & South Texas",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bluff Overlook & Ruins",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 50",
+        "accessLevel": "Open / Public",
+        "highlights": "Sandstone river bluff lined with 1880s handcrafted brick border buildings • Retired 1928 Roma–Miguel Alemán steel suspension bridge over the Rio Grande • Prime Lower Rio Grande birding deck for green jays, brown jays, and red-billed pigeons",
+        "directions": "From McAllen, drive 51.4 mi west on US-83 into downtown Roma in Starr County. Turn left (south) on N. Estrella St for 0.3 mi onto historic Plaza Principal atop the sandstone bluff; park near the World Birding Center Roma Bluffs overlook deck on Portscheller St (610 N. Portscheller St) overlooking the retired 1928 steel suspension bridge and Rio Grande directly below.",
+        "notes": "Handcrafted 1880s brick storefronts line this sandstone bluff beside the retired 1928 Rio Grande suspension bridge (fenced off—admire from the plaza deck). Show up at dawn as green jays, brown jays, and chachalacas work the cane below.",
+        "gearTips": "Binoculars for Rio Grande border birds, camera for 1880s brick facades and bridge cables, and water.",
+        "secondaryCoords": "Roma Bluffs World Birding Center deck: 26.40524, -99.01728",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Texas)",
+        "stateCode": "tx"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "oh_adventure_guide",
+  "metadata": {
+    "title": "Outland Ohio Adventure Guide",
+    "stateCode": "oh",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — Ohio",
+    "regions": [
+      "Hocking Hills & Wayne National Forest",
+      "Southeast & Appalachian Furnaces",
+      "Cuyahoga & Northeast Gorges & Waterfalls",
+      "Southern Ohio, Shawnee & Edge of Appalachia",
+      "Lake Erie Islands & Northwest Ohio"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.499417,
+          39.566367
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-01-rockbridge-natural-bridge",
+        "order": 1,
+        "title": "Rockbridge State Nature Preserve (Natural Arch)",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Ohio's largest natural rock bridge, spanning 100 ft over a wooded hollow • Seasonal waterfall drops right behind the Black Hand Sandstone arch • Way quieter than Old Man's Cave",
+        "directions": "From US-33 between Lancaster and Logan in Hocking County, take the exit for Dalton Rd (look for the small brown ODNR preserve sign). Drive north on Dalton Rd parallel to US-33 for 0.75 mi to the gravel parking lot on the left, keeping vehicles on the preserve meadow side. Walk the 0.5-mi mowed Connector Trail through the prairie and boardwalk before dropping into the 1.75-mi gorge loop to the arch.",
+        "notes": "Ohio's largest natural bridge stretches 100 ft of Black Hand Sandstone over a hemlock hollow with far fewer crowds than Old Man's Cave. Go within 48 hours of heavy spring rain to catch the side creek plunging right behind the arch.",
+        "gearTips": "Lugged boots for slick sandstone steps and ravine mud, plus a headlamp for the recessed shelter walls.",
+        "secondaryCoords": "Dalton Rd Preserve parking lot: 39.57611, -82.50194",
+        "warning": "No dogs or off-trail scrambling in preserve; unfenced 40-ft drops line the narrow arch top.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.423905,
+          39.633553
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-02-boch-hollow-corkscrew-falls",
+        "order": 2,
+        "title": "Boch Hollow Preserve & Corkscrew Falls Permit Area",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "WATERFALL",
+        "categoryLabel": "Permit-Only Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Corkscrewing sandstone gorge waterfall kept off public trail maps • Free advance ODNR permit gets you to the Robinson Falls overlook • Quiet beech-maple ridges and sandstone hollows",
+        "directions": "For the public Boch Hollow North Trailhead (7 mi of open trails, no permit), drive north from Logan on SR-664, turn right onto SR-312, then right onto Beach Camp Rd to the gravel lot at 7000 Beach Camp Rd. For Corkscrew Falls (officially Robinson Falls / Laurel Falls), apply online with the ODNR Division of Natural Areas and Preserves at least 14 days ahead; the approved date-specific permit emails exact parking and the short off-trail overlook route near SR-664.",
+        "notes": "Locals call Robinson Falls 'Corkscrew' because the creek spirals through Black Hand Sandstone into a deep pool—kept off public maps to prevent erosion. This Beach Camp Rd lot opens 7 mi of no-permit trails; permits unlock falls directions.",
+        "gearTips": "Printed ODNR access permit, waterproof boots for muddy hillside approaches, tripod and polarizer for dim canyon light.",
+        "secondaryCoords": "West Trailhead corridor (SR-664): 39.61940, -82.44460",
+        "warning": "Free ODNR permit required 14+ days ahead for falls; no pets, and adjacent parcels are private.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.56797,
+          39.46043
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-03-airplane-rock-overlook",
+        "order": 3,
+        "title": "Airplane Rock Overlook (Hocking State Forest)",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow sandstone fin sticking out over the Crane Hollow valley • Reached on state forest bridle trails, away from Hocking Hills State Park crowds • Wide sunrise views over the tree canopy",
+        "directions": "From Conkle's Hollow State Nature Preserve on Big Pine Rd (CR-11) west of Rockbridge, continue driving down Big Pine Rd past the entrance and across the small bridge over Big Pine Creek. Immediately after the bridge, squeeze into the small car-width pull-off on the right (overflow lot is 0.5 mi further at the Rock Climbing & Rappelling Area). Cross to the orange gate on the left and hike ~1 mi uphill on orange-blazed bridle trails to the wooden horse-barrier fence and overlook spur.",
+        "notes": "A narrow, fuselage-shaped sandstone fin jutting out above protected old-growth Crane Hollow. Approaching via Hocking State Forest horse trails means muddy footing after rain—and a peaceful sunrise far from state park rim crowds.",
+        "gearTips": "Waterproof mud boots or gaiters for chewed-up horse trails, trekking poles, grippy soles for the sandstone ledge.",
+        "secondaryCoords": "Hockman Rd alternate lot: 39.47343, -82.55539 | Big Pine Climbing Lot: 39.45888, -82.55852",
+        "warning": "Unfenced sheer cliff drops on three sides (skip tip wet/icy); yield calmly to horses on bridle trails.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.55859,
+          39.4681
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-04-chapel-cave-21-horse-cave",
+        "order": 4,
+        "title": "Chapel Cave (21 Horse Cave)",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "SCENIC",
+        "categoryLabel": "Recess Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Large Black Hand Sandstone recess shelter in a side box canyon • Local name comes from sheltering 21 horses and riders in a storm • Seasonal Twin Falls sits a bit farther up the hollow",
+        "directions": "From South Bloomingville, take SR-664 north, turn left on SR-374, then follow local connectors to Big Pine Rd (CR-11) roughly 1 mi east of Conkle's Hollow to the Hocking State Forest Rock Climbing & Rappelling Area gravel lot (24798 Big Pine Rd). Start from the north kiosk on the orange/white-blazed bridle trail along Long Hollow Creek for just under 1 mi; after the orange arrow creek crossing, watch right for the spur climbing into the box canyon.",
+        "notes": "Called 21 Horse Cave for local lore that 21 riders sheltered dry beneath its huge sandstone overhang—step downhill politely if horses pass on the bridle trail. Push farther up the box canyon after spring rain to catch seasonal Twin Falls.",
+        "gearTips": "Grippy waterproof boots for muddy creek crossings and rooty bridle trails, plus a headlamp for the back of the shelter.",
+        "secondaryCoords": "Rock Climbing & Rappelling Lot (Big Pine Rd): 39.45888, -82.55852",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.351596,
+          39.315993
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-05-zaleski-backpack-trail-hope-schoolhouse",
+        "order": 5,
+        "title": "Zaleski State Forest Backpacking Loop",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "28-mi ridge-and-hollow backpacking loop in Zaleski State Forest • Free ridge-top backcountry camps with seasonal potable water tanks • Passes old iron-furnace stonework and King Hollow ridges",
+        "directions": "From US-33 at Nelsonville, drive south on SR-278 for 14.2 mi past Lake Hope State Park. Directly across from the Lake Hope dam, turn left onto Wheelabout Rd, follow it through a sharp right bend at 0.2 mi, and cross the small bridge. The historic Hope Schoolhouse and designated backpacker lot sit immediately on your left (27961 Wheelabout Rd).",
+        "notes": "Ohio's classic 10-to-28-mi backpacking circuit across iron-furnace hollows and ridges. Camp only at the three designated ridge sites (North, South, Main), which provide latrines and filled seasonal water tanks so you never touch tainted creeks.",
+        "gearTips": "Backpacking pack, 3-liter water capacity (use the camp water tanks, not the orange mine-drainage creeks), tick repellent, offline topo map.",
+        "secondaryCoords": "Moonville Tunnel eastern loop spur: 39.30836, -82.32425",
+        "warning": "Never drink creek water (coal-mine heavy metals); wear blaze orange in fall hunting seasons.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.32425,
+          39.30836
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-06-moonville-tunnel-ghost-town",
+        "order": 6,
+        "title": "Moonville Tunnel & Ghost Town Ruins",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "1856 brick-lined Marietta & Cincinnati Railroad tunnel in the Zaleski hollows • Abandoned coal-town cemetery and stone footings • Steel truss footbridge across Raccoon Creek",
+        "directions": "From US-33 near Nelsonville, take SR-278 south past Lake Hope State Park and turn left onto Hope-Moonville Rd (or Wheelabout Rd past the dam). Follow narrow, winding gravel Hope-Moonville Rd ~3.5 mi through dense Zaleski State Forest hollows to the gravel Moonville Rail Trail parking area on Raccoon Creek, then cross the metal pedestrian bridge straight to the tunnel mouth.",
+        "notes": "An 1856 brick-lined railroad bore built to haul coal and charcoal iron out of Raccoon Creek valley; Moonville died out by 1947 after the mines quit. Stroll uphill past the tunnel to Moonville Cemetery and mossy foundation stones.",
+        "gearTips": "Bright headlamp or flashlight for the dark brick tunnel, sturdy boots, offline maps—no cell signal in the valley.",
+        "secondaryCoords": "King's Hollow Timber Tunnel (2.5 mi east): 39.31981, -82.28456",
+        "warning": "Gravel Hope-Moonville and Wheelabout roads flood often—never drive flooded low-water bridges.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.284561,
+          39.319811
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-07-kings-hollow-timber-tunnel",
+        "order": 7,
+        "title": "King's Hollow Wooden Timber Tunnel",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Rail Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "1850s heavy-timber-lined rail tunnel 2.5 mi east of Moonville • Sees a fraction of the foot traffic that Moonville Tunnel gets • Wet sandstone cuts along the old B&O rail grade",
+        "directions": "From US-50 west of Athens, turn south on SR-356 past Mineral, then turn right onto King Hollow Trail (unpaved forest gravel road) and follow it down to the junction with Rockcamp Rd. Park neatly at the small pull-off where the old Moonville Rail Trail grade intersects Rockcamp Rd and King Hollow Trail, then hike 0.5 mi east along the wooded rail bed straight to the timber portal.",
+        "notes": "Most visitors stop at brick-lined Moonville Tunnel and skip the 2.5-mi drive east to King's Hollow, where massive hand-hewn timber bents still shore up the 1850s rock cut. Link both tunnels in a flat 5-mi hike or gravel ride.",
+        "gearTips": "Bright headlamp, gravel bike or boots, and a vehicle with decent clearance for rutted gravel on King Hollow Trail.",
+        "secondaryCoords": "Moonville Tunnel (2.5 mi west on rail grade): 39.30836, -82.32425",
+        "warning": "No cell service; watch for loose overhead sandstone and decaying 1850s timber framing inside the bore.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.032666,
+          39.572303
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-08-wildcat-hollow-dispersed-loop",
+        "order": 8,
+        "title": "Wildcat Hollow Backpacking Loop & Dispersed Camp",
+        "region": "Hocking Hills & Wayne National Forest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Free, no-permit dispersed backpacking in Wayne National Forest • 5-mi and 15-mi loops through pine stands and old coal-country ridges • Gravel trailhead camp spots available",
+        "directions": "From SR-13 between Corning and Glouster in Perry/Morgan County, turn east onto Irish Ridge Rd (CR-16), then turn right onto Dew Rd (CR-69), which becomes Sunday Creek Rd at the Morgan County line. Follow Wayne National Forest signs to the gravel Wildcat Hollow Trailhead lot (pit toilet, kiosk, boot-brush station).",
+        "notes": "One of Ohio's rare free, no-permit dispersed backpacking routes: 5-mi and 15-mi loops over reclaimed coal hollows, pine stands, and sandstone outcrops north of Burr Oak Lake. Plenty of ridge clearings—plus free gravel-pad trailhead camping.",
+        "gearTips": "Carry water or cache jugs at Irish Ridge Rd crossings (creeks run dry or pick up oil and mine runoff), stove, tick spray.",
+        "secondaryCoords": "",
+        "warning": "No water at trailhead; Wayne NF warns against treating creek water due to old mines and oil/gas.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.457222,
+          39.056389
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-09-buckeye-charcoal-iron-furnace",
+        "order": 9,
+        "title": "Buckeye Charcoal Iron Furnace",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Iron Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Restored 1851 Hanging Rock sandstone blast furnace with timber casting shed • Rebuilt charging bridge, charcoal house, and company store shell • Quiet Jackson County hollow",
+        "directions": "From US-35 near Wellston or Jackson, take SR-327 south toward Wellston/Milton Township, then turn east onto SR-124 and follow brown Ohio History Connection signs onto Buckeye Furnace Rd (CR-58) for ~2.5 mi into the wooded valley. A free gravel parking lot sits directly beside the stone furnace stack and timber charging trestle.",
+        "notes": "Built in 1851 during Hanging Rock's iron boom, burning an acre of hardwood charcoal daily to cast 10–12 tons of pig iron (including Civil War ironclad plate). Unlike collapsed woods stacks, Buckeye keeps its charging bridge and casting shed (grounds open daily).",
+        "gearTips": "Walking shoes for poking around the hillside slag piles and creek bed—look for glassy blue-green iron slag.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.629379,
+          38.605036
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-10-vesuvius-iron-furnace-rock-house",
+        "order": 10,
+        "title": "Vesuvius Iron Furnace & Sandstone Rock House",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Iron Furnace & Cave",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "1833 hot-blast sandstone iron furnace stack below the Lake Vesuvius dam • Sandstone overhang caves along the Rock House cliff line • Wayne National Forest Ironton Unit",
+        "directions": "From US-52 in Ironton, drive north on SR-93 for 6.0 mi to brown Wayne National Forest signs for Lake Vesuvius Recreation Area. Turn right onto CR-29 (Paddle Creek Rd); the 1833 stone Vesuvius Furnace stack sits immediately on the right below the dam near Furnace Shelter. Continue north past the lake to the boat dock lot for the 0.75-mi Rock House overhang trail.",
+        "notes": "William Firmstone fired up Vesuvius in 1833 as one of America's earliest hot-blast iron furnaces, running until 1906. Pair the stack beside Lake Vesuvius dam with the 0.75-mi Rock House trail under honeycombed sandstone cliff shelters.",
+        "gearTips": "Hiking boots, headlamp for looking into the furnace arches and rock overhangs, kayak if you want to paddle the cliff coves.",
+        "secondaryCoords": "Rock House Trailhead (boat dock lot): 38.609956, -82.634852",
+        "warning": "Never climb the unstable 1833 stone furnace stack; Lakeshore Trail cliffs have steep unfenced drops.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.238783,
+          39.577721
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-11-robinsons-cave-new-straitsville",
+        "order": 11,
+        "title": "Robinson's Cave (Secret Coal Miners' Cave)",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Rock Shelter",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-sq-ft sandstone shelter where Hocking Valley coal miners met in secret to organize the UMWA • Short, steep stone-step climb right off Main St • Part of the Little Cities of Black Diamonds coal corridor",
+        "directions": "From Logan on US-33, take SR-93 north roughly 11 mi into the historic coal village of New Straitsville in Perry County. Watch the west (left) side of Main St (SR-93) just west of Clark St for the Ohio Historical Marker and pull-off parking. Climb the short hillside footpath and steps through the woods directly into the wide sandstone rock shelter.",
+        "notes": "A short climb up stone steps right off Main St (watch wet leaves and stick to the public path) leads to the 1,000-sq-ft sandstone overhang where 1880s blacklisted coal miners posted Pinkerton lookouts and organized what became the UMWA.",
+        "gearTips": "Sturdy shoes for damp hillside steps and loose sandstone grit. Pair it with the New Straitsville Mine Fire pull-off 1 mi north.",
+        "secondaryCoords": "New Straitsville Mine Fire pullout (1 mi NE): 39.58673, -82.22360",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2236,
+          39.586733
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-12-new-straitsville-mine-fire-rock-run",
+        "order": 12,
+        "title": "New Straitsville Underground Mine Fire (Rock Run)",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Underground coal-seam fire burning beneath Wayne NF since 1884 • Public Rock Run Reclamation pull-off right on SR-93 • Occasional steam plumes on frosty mornings and relocated highway history",
+        "directions": "From downtown New Straitsville, drive ~1.0 mi northeast on SR-93 toward Shawnee to the intersection of SR-93 (Clark St) and Rock Run Rd (CR-41). Pull into the public Wayne National Forest Rock Run Reclamation Site lot right at the junction to view the 'World's Greatest Mine Fire' monument and the reclaimed burn valley.",
+        "notes": "Ignited in Oct 1884 when striking miners rolled burning coal cars into five portals, this underground fire has smoldered 140+ years and forced SR-216's relocation in the 1970s. Pull off at Rock Run on frosty mornings to catch wisps of distant hillside steam.",
+        "gearTips": "Binoculars to scan the far hillsides for steam vents from the public lot, plus warm layers in winter when plumes show up best.",
+        "secondaryCoords": "Robinson's Cave (1 mi SW on SR-93): 39.57772, -82.23878",
+        "warning": "Stay on public corridors—burn slopes carry ground collapse, subsidence pits, and CO vents.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.73112,
+          39.69925
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-14-big-muskie-bucket-jesse-owens",
+        "order": 14,
+        "title": "Big Muskie Bucket & Reclaimed Strip-Mine Camps",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Industrial Relic & Camp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "230-ton, 220-cubic-yard Bucyrus-Erie dragline bucket you can walk inside • Last major piece of the largest single-bucket earthmover built • Next to free primitive campgrounds in Jesse Owens State Park",
+        "directions": "From McConnelsville in Morgan County, drive east on SR-78 for ~10.0 mi (just east of Reinersville and the SR-284 junction) straight to Miners' Memorial Park on the north side of SR-78 (4470 NE State Route 78). Free primitive camping at Jesse Owens State Park's Maple Grove Campground sits barely 0.6 mi northeast off SR-284.",
+        "notes": "The last major piece of the 13,500-ton, 22-story dragline that stripped coal here 1969–1991—walk straight inside the 230-ton bucket (big enough for two Greyhound buses), then camp free at designated Jesse Owens State Park campgrounds nearby.",
+        "gearTips": "Wide-angle lens to get the whole bucket in frame. Self-register at park kiosks if camping overnight at Maple Grove or Sand Hollow.",
+        "secondaryCoords": "Maple Grove free primitive camp (0.6 mi NE): 39.70700, -81.72460",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.181011,
+          39.523783
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-15-irish-run-natural-bridge-archers-fork",
+        "order": 15,
+        "title": "Irish Run Natural Bridge & Archers Fork Trail",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Backcountry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "51-ft-long, 39-ft-high sandstone natural bridge in Wayne NF's Marietta Unit • 13-mi Archers Fork loop passing the Great Cave rockhouse • Quiet Ohio River hill country near the WV line",
+        "directions": "From Marietta, drive northeast along the Ohio River on SR-7 to New Matamoras, then head northwest into Washington County's Marietta Unit of Wayne National Forest via SR-260 and CR-9/CR-411 toward historic St. Patrick's Cemetery (5–6 car gravel lot). Pick up the yellow-blazed Archers Fork Loop just left of the cemetery (counterclockwise reaches Great Cave and the signed Irish Run Natural Bridge spur); high-clearance drivers can also cut the walk via rough gravel Twp Rd T411.",
+        "notes": "Far from Hocking Hills near the West Virginia line, a 51-ft sandstone natural bridge tucks inside Wayne NF hardwood hollows alongside Great Cave rockhouse, old cemeteries, and seasonal falls. Free dispersed camping along the 13-mi Archers Fork loop.",
+        "gearTips": "Offline topo maps (no signal in the hollows), waterproof boots for creek crossings, high-clearance vehicle if taking rough Twp Rd T411.",
+        "secondaryCoords": "Natural Bridge arch area: 39.5235, -81.1800",
+        "warning": "Never ford T411's low concrete crossing after heavy rain; expect deadfall and thick ticks.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.0008,
+          39.9821
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-16-dysart-woods-old-growth",
+        "order": 16,
+        "title": "Dysart Woods Virgin Old-Growth Forest",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "50-acre unglaciated old-growth mixed hardwood stand in Belmont County • 300-to-400-year-old white oaks and tulip poplars reaching 140+ ft • National Natural Landmark down a quiet gravel lane",
+        "directions": "From I-70 Exit 208 (Belmont / SR-149), drive south on SR-149 through the village of Belmont, continue south/southeast on SR-147 for ~5 mi, then turn onto Dysart Woods Rd to 61961 Dysart Woods Rd. Park in the small gravel lot near the historic Dysart homestead farmhouse to access the 1.7-mi Blue and Red Loop trails.",
+        "notes": "Generations of the Dysart family kept these 50 unglaciated acres unlogged since European settlement—stick to marked Blue/Red trails beneath 4-ft-thick, 300-to-400-year-old white oaks and tulip poplars, carpeted in trillium and bluebells every April–May.",
+        "gearTips": "Boots for steep, muddy clay ravine grades, binoculars for canopy birds, macro lens for April–May wildflowers.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.59368,
+          40.70784
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-17-gretchens-lock-sprucevale-ghost-town",
+        "order": 17,
+        "title": "Gretchen's Lock & Sprucevale Canal Ghost Town",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Canal Ruins & Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "1840s cut-sandstone lock from the abandoned Sandy & Beaver Canal • Stone foundations of vanished Sprucevale mill town on Little Beaver Creek • Local ghost lore tied to the lock engineer",
+        "directions": "From SR-7 near Calcutta/East Liverpool in Columbiana County, follow signs into Beaver Creek State Park onto Sprucevale Rd to the Group Camp parking lot across from Hambleton's Mill (12374 Sprucevale Rd). Follow the signed canal towpath trail ~1 mi east along Little Beaver Creek through rocky ravine terrain directly to Gretchen's Lock and adjacent Sprucevale foundations.",
+        "notes": "Hand-dressed 1840s sandstone lock from the short-lived Sandy & Beaver Canal beside vanished Sprucevale mill ruins (skip narrow Echo Dell bridge with big trailers, and stay off loose stone). Folklore says engineer E.H. Gill sealed daughter Gretchen in the wall.",
+        "gearTips": "Boots for rooty, muddy banks and slick cut stone. Bring a fishing rod or kayak for Little Beaver Creek.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.624872,
+          40.610349
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-18-dundee-falls-beach-city-gorge",
+        "order": 18,
+        "title": "Dundee Falls & Sandstone Gorge",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "15-ft sandstone gorge waterfall and deep plunge pool in Beach City Wildlife Area • Honeycombed Sharon Sandstone bouldering ledges and upper creek cascades • Freezes into heavy ice curtains in midwinter",
+        "directions": "From I-77 at Strasburg in Tuscarawas County, take US-250 west toward Wooster, then turn left onto Chestnut Ridge Rd NW (CR-97) before the railroad tracks. Drive 2.1 mi, turn left onto narrow curving Camp Rd past Camp Buckeye, and descend into the valley to the Beach City Wildlife Area gravel lot (8525 Dundee Wilmot Rd NW). Walk 0.2 mi into the gorge to the falls.",
+        "notes": "On the quiet edge of Amish Country, a 15-ft cascade drops through honeycombed Sharon Sandstone ledges prized by boulderers and freezes into heavy winter ice curtains. Walk the 2-mi rim loop past quiet overhangs and upper cascades.",
+        "gearTips": "Grippy boots—or microspikes in winter when the sandstone bowl freezes over. Bring strong bug spray in humid summer months.",
+        "secondaryCoords": "",
+        "warning": "Active wildlife area (wear orange in hunting season); submerged boulders make plunge-pool jumping dangerous.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.11349,
+          41.68716
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-19-hell-hollow-wilderness-gorge",
+        "order": 19,
+        "title": "Hell Hollow Wilderness Area & Paine Creek Gorge",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild Gorge Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "262-step wooden staircase dropping 150+ ft into a Chagrin Shale gorge • Primitive Wildcat floodplain trail and seasonal Angel Falls side cascades • Lake Erie snowbelt hemlock ravine",
+        "directions": "From I-90 in Lake County, exit south onto Vrooman Rd, follow Carter, Paine, Blair, and Brockway Rds into Leroy Township, and turn onto Leroy Center Rd to 14437 Leroy Center Rd (marked Lake Metroparks paved lot). Hike the Beech Ridge Loop to the gorge rim overlook, then descend the 262 wooden stairs down into Paine Creek canyon.",
+        "notes": "Carved deep into brittle Devonian Chagrin Shale by draining glacial lakes, this snowbelt hemlock ravine stays surprisingly rugged near Lake Erie suburbs. Follow the creek-bottom Wildcat trail to gravel bars and seasonal Angel Falls side drops.",
+        "gearTips": "Trekking poles for the 262-step climb back out, water shoes for wading Paine Creek in summer, traction cleats in snowbelt winter.",
+        "secondaryCoords": "Leroy Center Rd main lot: 41.68958, -81.11858 | Paine Falls (2.5 mi NW): 41.71739, -81.14425",
+        "warning": "The 262 steps ice over in winter freeze-thaw; flash floods surge fast inside the shale gorge.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.14425,
+          41.71739
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-20-paine-falls-leroy-gorge",
+        "order": 20,
+        "title": "Paine Falls (Fan-Shaped Shale Cascade)",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Shale Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Two-tiered, fan-shaped waterfall over stepped Devonian Chagrin Shale • Steep hemlock ravine 2.5 mi downstream from Hell Hollow • Runs heavy during spring snowmelt and after storms",
+        "directions": "From I-90 near Painesville in Lake County, head south into Leroy Township via SR-86 or Vrooman Rd to Paine Rd, pulling into the small Lake Metroparks Paine Falls Park lot at 5570 Paine Rd. Walk the short 0.1-mi wooded path and wooden staircases down to the rim platform overlooking the terraced falls.",
+        "notes": "Two miles downstream from Hell Hollow in the same shale cut, Paine Creek fans across stepped Devonian ledges into a mossy ravine. Go within 48 hours of spring rain or snowbelt melt when water sheets bank-to-bank down the staircase.",
+        "gearTips": "Polarizer and tripod for the overlook deck; sturdy shoes for wet wooden stairs.",
+        "secondaryCoords": "Paine Rd lot: 41.71812, -81.14356 | Hell Hollow Gorge (2.5 mi SE): 41.68716, -81.11349",
+        "warning": "Stay behind platform railings—wet Chagrin Shale crumbles easily above sheer drops into the hemlock gorge.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.03815,
+          41.32579
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-21-devils-icebox-nelson-kennedy-ledges",
+        "order": 21,
+        "title": "Devil's Icebox & Nelson-Kennedy Ledges",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "SCENIC",
+        "categoryLabel": "Slot Chasms & Ledges",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow Sharon Conglomerate rock crevices including Devil's Icebox and Fat Man's Squeeze • Small recess falls like Minnehaha and Sylvan Falls • Snow and ice linger inside the crevices into May",
+        "directions": "From Cleveland, take I-480 east to SR-82 east, then turn south onto SR-282 (Nelson Ledge Rd) near Garrettsville in Portage County to the ODNR Nelson-Kennedy Ledges State Park lot (separate from the private quarry park next door). Take the Red and White trails straight into the cliff crevices to Devil's Icebox and Old Maid's Kitchen.",
+        "notes": "Quartz-pebble Sharon Conglomerate blocks slumped off the plateau into deep shadowy slots like Devil's Icebox and Fat Man's Squeeze that hold winter snow into May. Expect genuine hands-on chimney scrambling along the Red Trail.",
+        "gearTips": "Grippy boots or approach shoes, a slim daypack (bulky packs jam in the squeezes), headlamp for dark crevices.",
+        "secondaryCoords": "",
+        "warning": "Red Trail crevices are tight and slick—skip scrambling in ice and keep kids back from unfenced upper slots.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.71693,
+          41.20248
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-22-wordens-ledges-rock-carvings",
+        "order": 22,
+        "title": "Worden's Ledges Folk-Art Sandstone Carvings",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "1940s faces, ships, and a sphinx chiseled into mossy woods cliffs • Quiet Hinckley Reservation sandstone ledges • 1.5 mi from Whipps Ledges crags",
+        "directions": "From I-71 or I-77 south of Cleveland, head into Hinckley Township in Medina County and follow Ledge Rd inside Cleveland Metroparks Hinckley Reservation to the Worden's Ledges Trailhead lot near 895 Ledge Rd. Walk the 0.7-mi loop into the hemlock woods, scanning every moss-coated cliff face carefully to spot all the scattered carvings.",
+        "notes": "In the 1940s craftsman Noble Stuart chiseled Ty Cobb, George Washington, a sailing ship, and a giant sphinx into mossy sandstone cliffs before selling to Hinckley Reservation (look, never touch or chalk). Pair with Whipps Ledges 1.5 mi northeast.",
+        "gearTips": "Good walking boots for muddy paths. Low morning or late-afternoon sun makes the shallow weathered carvings much easier to read.",
+        "secondaryCoords": "Whipps Ledges (Top O' Ledges trailhead): 41.21894, -81.70291",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5325,
+          41.3836
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-23-great-falls-tinkers-creek-viaduct",
+        "order": 23,
+        "title": "Great Falls of Tinkers Creek & Millrace Ruins",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Mill Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "80-ft-wide, 20-ft-tall gorge falls framed by an 1865 rail viaduct and a 1901 stone arch • Hand-cut 1800s stone millrace tunnel and abandoned hydro ruins • Right below downtown Bedford",
+        "directions": "From I-480 east of Cleveland, exit toward Bedford and follow Broadway Ave southeast into historic downtown Bedford. Turn onto Willis St to the dedicated Cleveland Metroparks Viaduct Park parking lot near the intersection of Willis St and Taylor Rd. Descend the paved path and staircases ~0.3 mi into Tinkers Creek Gorge to the falls and stone ruins.",
+        "notes": "Framed by an 1865 rail viaduct and 1901 stone arch right below downtown Bedford, Tinkers Creek spills 80 ft wide past layers of 1800s mill and hydro stonework. Stroll the lower path by arched cuts and the blasted stone millrace tunnel mouth.",
+        "gearTips": "Walking shoes for damp stone steps, wide-angle lens, headlamp if looking into the millrace portals.",
+        "secondaryCoords": "",
+        "warning": "Stay off wet stone dam ledges and strictly out of the active railroad viaduct corridor above the gorge.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.30457,
+          40.60468
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-24-mohican-fire-tower-clear-fork",
+        "order": 24,
+        "title": "Mohican Fire Tower & Clear Fork Gorge",
+        "region": "Cuyahoga & Northeast Gorges & Waterfalls",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 1934 CCC 80-ft steel fire tower above old-growth hemlocks • 360° view over Clear Fork Gorge • Minutes from 80-ft Big Lyons Falls",
+        "directions": "From I-71 near Bellville, head east on SR-97 toward Loudonville into Mohican-Memorial State Forest in Ashland County. Turn onto CR-3275 (Hog Hollow Trail / ODNR Mohican Rd 51) and follow forest signage up the ridge to the small gravel turnaround parking pad directly beneath the steel tower. For Big Lyons Falls, drop into the gorge via CR-939 (Park Rd) to the Covered Bridge lot.",
+        "notes": "Built by the CCC in 1934 above Mohican's old-growth hemlocks and still legally climbable up to the landing just under the cab. Pair the 360-degree Clear Fork Gorge panorama with the nearby 2-mi hike to 80-ft overhang Big Lyons Falls.",
+        "gearTips": "Binoculars for fall foliage, windbreaker for the top landing, boots if adding the Lyons Falls loop.",
+        "secondaryCoords": "Big Lyons Falls gorge cascade: 40.6162, -82.3289",
+        "warning": "Climb open 80-ft steel stairs at your own risk (cab stays locked)—vacate in wind, ice, or thunderstorms.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.171014,
+          38.772575
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-25-copperhead-fire-tower-shawnee",
+        "order": 25,
+        "title": "Copperhead Fire Tower (Ohio's First Fire Lookout)",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Restored 1924 steel fire tower—the first built in Ohio • 360° ridge views across 63,000-acre Shawnee State Forest • Reached by unpaved forest roads or a spur off the backpack trail",
+        "directions": "From Portsmouth, drive west on US-52 for 6.8 mi, turn right onto SR-125 west into Shawnee State Forest, and head north on the unpaved forest road network (Forest Rd 6 / Pond Lick corridors) to Copperhead Hill (1,246 ft), with a short walk up to the base. Alternatively, take the side spur from the Shawnee Backpack Trail South Loop.",
+        "notes": "Ohio's very first fire tower (1924) and the last one standing in 63,000-acre Shawnee State Forest. Perched on 1,246-ft Copperhead Hill, its restored 60-ft steel frame serves up unbroken Scioto County knob panoramas—magic at an October sunrise.",
+        "gearTips": "Offline topo maps (almost no signal in Shawnee), AWD or high-clearance vehicle for rutted gravel forest roads, binoculars.",
+        "secondaryCoords": "Shawnee Backpack Trailhead (SR-125): 38.74130, -83.19720",
+        "warning": "Rough unpaved forest roads glaze over in winter; climb open steel stairs at your own risk, never in storms.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.1972,
+          38.7413
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-26-shawnee-state-forest-backpack-loop",
+        "order": 26,
+        "title": "Shawnee State Forest 40-Mile Backpacking Loop",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Backpack Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 40-to-50-mi backpacking circuit across 63,000 acres of Scioto County knobs • Eight backcountry camps on narrow ridges • Quiet woods in Ohio's 'Little Smokies'",
+        "directions": "From Portsmouth, head west on US-52 for 6.8 mi to SR-125, turn right onto SR-125 west, and drive 6.7 mi to the Shawnee State Park Lodge entrance on the left. Make an immediate right into the designated Shawnee Backpack Trailhead parking area near the pond; self-register at the trailhead kiosk before heading up the North or South Loop.",
+        "notes": "Ohio's 'Little Smokies' shakedown loop: 40–50 miles hammering repeatedly up and down 500-ft wooded knobs with almost zero switchbacks. Eight designated backcountry ridge camps keep you deep in silent forest far from any highway.",
+        "gearTips": "Trekking poles for steep descents, water filter plus 3–4L carry capacity (ridges dry out in late summer), gaiters and snake awareness.",
+        "secondaryCoords": "",
+        "warning": "Rattlesnakes and copperheads bask on rocky ledges; dry summer ridges require caching water at forest roads.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.425814,
+          38.770605
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-27-buzzardroost-rock-edge-of-appalachia",
+        "order": 27,
+        "title": "Buzzardroost Rock (Edge of Appalachia Preserve)",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "OVERLOOK",
+        "categoryLabel": "Dolomite Promontory",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Exposed Silurian dolomite headland 500 ft above the Ohio Brush Creek valley • Unglaciated cedar barrens and relict prairie openings • Wooden bridge crosses onto the isolated rock point",
+        "directions": "From West Union in Adams County, drive east on SR-125 for ~7 mi toward Lynx. Watch closely on the right (south) side of SR-125 as you climb a steep hill near 16300 State Route 125 for the signed gravel Buzzardroost Rock Trailhead lot and kiosk. Hike the 4.4-mi round-trip woodland and ridge trail straight out to the narrow dolomite rock promontory.",
+        "notes": "Cross a short wooden footbridge onto an isolated Silurian dolomite prow 500 ft above Ohio Brush Creek, right where two geological plateaus collide. Turkey and black vultures glide past at eye level above rare relict cedar barrens.",
+        "gearTips": "Hiking boots, 2 liters of water, binoculars for vultures riding the valley thermals.",
+        "secondaryCoords": "Nearby Lynx Prairie trailhead: 38.7593, -83.4071",
+        "warning": "No dogs allowed in the preserve; unfenced sheer 500-ft dolomite drops surround the narrow rock headland.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.05089,
+          38.71896
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-28-raven-rock-state-nature-preserve",
+        "order": 28,
+        "title": "Raven Rock State Nature Preserve Overlook",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "OVERLOOK",
+        "categoryLabel": "Permit-Only Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Mississippian sandstone cliff rising 500 ft over the Ohio River and Kentucky hills • Free advance ODNR permit limits daily foot traffic • Steep 500-ft switchback climb from an unmarked hollow",
+        "directions": "Apply online through ODNR Division of Natural Areas and Preserves at least 14 days in advance for a free access permit; your emailed permit packet supplies the exact unmarked route off US-52 in West Portsmouth (~2 mi west of Portsmouth) to the tiny two-car pull-off at the end of Malone Cox Rd, followed by a steep 1.5-mi round-trip switchback ascent.",
+        "notes": "Once a landmark for Ohio River steamboat pilots, this 500-ft sandstone promontory drops straight over the river bottoms and Kentucky hills. ODNR keeps parking unmarked and caps visits via free permit to shield fragile cliff-top pines.",
+        "gearTips": "Printed ODNR permit on your person, grippy boots for steep leaf-strewn switchbacks, trekking poles for the trip down.",
+        "secondaryCoords": "",
+        "warning": "Free ODNR permit required 14 days ahead—no entry without authorization; unfenced 500-ft cliffs.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.4063,
+          39.1131
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-29-fort-hill-earthworks-baker-fork-gorge",
+        "order": 29,
+        "title": "Fort Hill Prehistoric Earthworks & Baker Fork Gorge",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prehistoric Earthworks & Gorge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "2,000-year-old Hopewell hilltop stone-and-earth enclosure with 1.5 mi of wall • Baker Fork Gorge cut through Peebles Dolomite with old-growth timber and overhangs • 11+ mi of preserve trails",
+        "directions": "From Bainbridge on US-50, drive south on SR-41 for 12 mi (or north 11 mi from Locust Grove), then turn west onto Fort Hill Rd following Arc of Appalachia signs directly to the parking area and kiosk at 13614 Fort Hill Rd, Hillsboro. Hike the steep Fort Trail up to the 35-acre prehistoric hilltop walls, then drop down the 4.1-mi Gorge Trail along Baker Fork.",
+        "notes": "Around 2,000 years ago Hopewell builders hauled stone and clay atop this hill for a 1.5-mi walled enclosure with 33 gateways—one of the eastern US's best-preserved earthworks (stay on trail, no dogs). Below lies wildflower-rich Baker Fork Gorge.",
+        "gearTips": "Hiking boots for steep climbs and rocky gorge ledges, wildflower guide in April when snow trillium covers the dolomite talus.",
+        "secondaryCoords": "Baker Fork Gorge northern corridor: 39.12219, -83.39638",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.674803,
+          39.150808
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-30-leo-petroglyph-sandstone-carvings",
+        "order": 30,
+        "title": "Leo Petroglyph Ancient Rock Carvings",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "SCENIC",
+        "categoryLabel": "Prehistoric Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "37 Fort Ancient rock carvings pecked into a single Sharon Sandstone slab • Half-mile hemlock gorge loop behind the shelter with rock overhangs • Quiet Jackson County backroad site",
+        "directions": "From US-35 roughly 5 mi northwest of Jackson, exit north onto CR-28 toward the tiny hamlet of Leo, then turn onto Twp Rd 224 (Park Rd) to 357 Park Rd, Ray. Park in the small gravel lot on the left; the sheltered sandstone petroglyph slab sits a few paces away, with a rugged 0.5-mi ravine loop descending behind it.",
+        "notes": "37 Fort Ancient carvings (AD 1200–1650)—faces, bird tracks, fish, and a horned serpent—pecked into a sandstone slab under a sheltered boardwalk (never chalk or rub). Don't skip the 0.5-mi hemlock box canyon loop behind it with umbrella magnolias.",
+        "gearTips": "Low-angle flashlight, or go near dawn or dusk; raking side light makes the shallow peck marks much easier to see.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8342,
+          39.7943
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-31-clifton-gorge-dolomite-slot",
+        "order": 31,
+        "title": "Clifton Gorge Dolomite Slot Canyon",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "SCENIC",
+        "categoryLabel": "Dolomite Slot Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Little Miami River squeezed through a 10-ft-wide Silurian dolomite chute • Undercut limestone walls and house-sized slumped boulders • Northern glacial-relict cliff plants",
+        "directions": "From Yellow Springs on US-68 in Greene County, turn east onto SR-343 and drive ~2 mi toward the village of Clifton; turn right into the ODNR Clifton Gorge State Nature Preserve lot at 2381 SR-343. Take the Gorge Trail steps down to the narrow slot channel and continue west into John Bryan State Park.",
+        "notes": "Glacial meltwater sliced this Silurian dolomite cleft so tight that folklore claims Daniel Boone leaped it in 1778 escaping Shawnee captors. Cool shade under house-sized slumped boulders preserves glacial-relict snow trillium and mountain maple.",
+        "gearTips": "Grippy boots for damp limestone stairs and muddy boardwalks; macro lens in March for early snow trillium.",
+        "secondaryCoords": "",
+        "warning": "No dogs, wading, or off-trail climbing—fast whitewater surging through the 10-ft rock chute is lethal.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0605,
+          39.4862
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-32-caesar-creek-spillway-fossil-bed",
+        "order": 32,
+        "title": "Caesar Creek Emergency Spillway Fossil Bed",
+        "region": "Southern Ohio, Shawnee & Edge of Appalachia",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Fossils",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Public collecting site for ~450-million-year-old Ordovician marine fossils • Brachiopods, horn corals, crinoids, and occasional Flexicalymene or Isotelus trilobites • Free USACE permit required first",
+        "directions": "From I-71 Exit 45, head west on SR-73 toward Waynesville, turn onto N. Clarksville Rd, and stop FIRST at the US Army Corps of Engineers Visitor Center (4020 N. Clarksville Rd) to sign your mandatory free fossil permit. Staff will direct you ~1.5 mi north to the Emergency Spillway parking pull-off overlooking the weathered gray limestone benches.",
+        "notes": "Excavated in the 1970s for Caesar Creek Dam, the spillway exposes 450-million-year-old Ordovician seabed shale. Winter freeze-thaw pops fresh fossils loose every spring—expect brachiopods, horn corals, cephalopods, and the lucky rolled trilobite.",
+        "gearTips": "Ziploc bags, knee pads, hand lens, sun hat, sturdy boots—no shade on the bright limestone benches. Leave hammers and tools in the car.",
+        "secondaryCoords": "USACE Visitor Center (mandatory permit pickup): 39.4678, -84.0722",
+        "warning": "Free Visitor Center permit mandatory; hand-pick palm-sized surface fossils only (no tools) off steep walls.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.70578,
+          41.61761
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-33-kelleys-island-north-shore-alvar",
+        "order": 33,
+        "title": "Kelleys Island North Shore Alvar & Glacial Grooves",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "SCENIC",
+        "categoryLabel": "Glacial Geology & Alvar",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare flat limestone alvar shore scraped bare by Ice Age glaciers • Next to the 400-ft Columbus Limestone Glacial Grooves • Cobble coast with dark night skies over Lake Erie",
+        "directions": "Board the Kelleys Island Ferry Boat Line out of Marblehead on the Marblehead Peninsula (auto/bike/foot ferry). From the island dock, ride or drive north on Division St for 1.5 mi past the Glacial Grooves Geological Preserve lot (Division St & Titus Rd) to the Kelleys Island State Park boat ramp turnaround, where the North Shore Loop Trail enters the limestone alvar.",
+        "notes": "Most ferry riders peek at the 400-ft Glacial Grooves and head back to town (ferries run seasonally). Walk two minutes north onto bare wave-scoured limestone alvar studded with stunted cedars, rare lakeside daisies, and look-only Devonian corals.",
+        "gearTips": "Windbreaker for Lake Erie north wind, tough soles for sharp karst limestone slabs, and a bike if you want to skip the car ferry.",
+        "secondaryCoords": "Glacial Grooves Preserve lot: 41.61616, -82.70713",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.6949,
+          41.6064
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-34-kelleys-island-east-quarry-horseshoe-lake",
+        "order": 34,
+        "title": "Kelleys Island East Quarry & Horseshoe Lake",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Limestone Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Flooded 19th-century limestone quarry pits and Horseshoe Lake • Miles of quiet interior rock-shelf trails with Devonian horn corals • Old stone-crusher and lime-kiln remnants",
+        "directions": "From the Kelleys Island ferry dock, head north on Division St, turn east onto Ward Rd past the North Pond Boardwalk entrance, and park at the main East Quarry Trails trailhead lot on Ward Rd (secondary connectors cross Monagan and Woodford Rds). Follow the rugged limestone shelf footpaths around flooded Horseshoe Lake and the abandoned quarry faces.",
+        "notes": "From the 1830s to 1940s, crews blasted millions of tons of limestone from Kelleys Island's heart for Great Lakes steel mills. Today quiet interior trails wind past old crusher remnants, vernal pools, horn-coral shelves, and cliff-ringed Horseshoe Lake.",
+        "gearTips": "Mountain bike or tough-soled hiking shoes (crushed limestone chews up sandals), water, binoculars for migrating warblers.",
+        "secondaryCoords": "North Shore Alvar & Glacial Grooves (1 mi NW): 41.61761, -82.70578",
+        "warning": "Unfenced quarry drops and deep water (no swimming); watch shore rocks for protected Lake Erie watersnakes.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.82278,
+          41.71574
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-35-north-bass-island-primitive-camp",
+        "order": 35,
+        "title": "North Bass Island Primitive Backcountry Camp",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Ohio's quietest Lake Erie island—no ferry, bars, or golf carts • Primitive cove camping • 1800s vineyard hedgerows near Canada",
+        "directions": "North Bass Island (Isle St. George) sits 1.5 mi south of the Canadian maritime border in western Lake Erie with no commercial auto or passenger ferry. Reach the state park marina and primitive campground on the southern tip by private boat, sea kayak from Middle Bass (experienced paddlers only), water-taxi charter, or small plane into the island airstrip.",
+        "notes": "Mostly state-owned after generations as an isolated Catawba grape-growing outpost right near the Canadian border. Pitch camp first-come along wooded limestone coves, stroll overgrown vineyard rows, and catch Lake Erie's darkest night skies.",
+        "gearTips": "Self-contained camp kit, all potable water (no stores or restaurants), VHF marine radio, dry bags for boat or kayak transit.",
+        "secondaryCoords": "",
+        "warning": "Shallow western Lake Erie builds steep 4–6 ft chop fast—check NOAA marine forecasts before crossing.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.90797,
+          41.40533
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-36-miller-blue-hole-karst-spring",
+        "order": 36,
+        "title": "Miller Blue Hole (Resthaven Karst Spring)",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "SCENIC",
+        "categoryLabel": "Artesian Karst Blue Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft-deep blue artesian karst sinkhole on a small ODNR wildlife tract • Constant ~50°F mineral water stays ice-free all winter • Public spot 6 mi west of the closed commercial Castalia Blue Hole",
+        "directions": "From Castalia in Erie County, drive ~6.0 mi west on US-6 into Sandusky County toward Vickery, then turn south into Townsend Township onto Whitmore Rd (TR-247) following ODNR Division of Wildlife boundary signs to the 13-acre Miller Blue Hole tract. Park neatly on the gravel roadside pull-off without blocking farm gates and walk the short wooded path to the spring.",
+        "notes": "While touristy Castalia Blue Hole six miles east turned private in 1990, this 13-acre ODNR tract stays open. Pressurized dolomite groundwater keeps the 30-ft sinkhole glowing turquoise and ice-free even in January, edged with wetland orchids.",
+        "gearTips": "Polarized sunglasses to see down into the spring throat, waterproof boots after rain. Pair with Castalia Quarry Reserve ~4.5 mi east.",
+        "secondaryCoords": "Resthaven Wildlife Area main marl marshes (5 mi E): 41.40328, -82.81747",
+        "warning": "No swimming—abrupt 30-ft drop into cold oxygen-poor water off slick marl; orange in hunting season.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.84351,
+          41.54925
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-37-oak-openings-inland-sand-dunes",
+        "order": 37,
+        "title": "Oak Openings Preserve — The Inland Sand Dunes",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "SCENIC",
+        "categoryLabel": "Ice Age Sand Dunes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Open yellow sand dunes stranded inland in northwest Ohio • Rare black-oak savanna left by glacial Lake Warren • High concentration of rare Ohio plants, including prickly pear cactus and lupine",
+        "directions": "From Toledo or Whitehouse in Lucas County, drive west on SR-64 toward Swanton, turn north onto SR-295, and turn left onto Wilkins Rd to the Oak Openings Preserve Metropark main entrance (5402 Wilkins Rd). To start directly at the exposed inland dunes, continue into the park to the Mallard Lake Area or Girdham Rd lots and hike the 2.5-mi Sand Dunes Trail.",
+        "notes": "Ten thousand years ago glacial Lake Warren stranded yellow sandbars amid northwest Ohio swamp forest. Stay on marked sand tracks through rare black-oak savanna to spot prickly pear cactus, wild blue lupine, and Karner blue butterflies.",
+        "gearTips": "Gaiters or high-top trail shoes to keep fine sand out of your socks, extra water in exposed sun, binoculars.",
+        "secondaryCoords": "Mallard Lake lot: 41.55400, -83.85300 | Wilkins Rd entrance: 41.54452, -83.83953",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3615,
+          41.55358
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-38-goll-woods-virgin-swamp-forest",
+        "order": 38,
+        "title": "Goll Woods Virgin Bur Oak Swamp Forest",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "320-acre intact remnant of the Great Black Swamp in far NW Ohio • 400-year-old bur oaks and cottonwoods over 4 ft across • Flooded vernal pools in spring",
+        "directions": "From Archbold in western Fulton County, drive ~3 mi northwest on local county roads toward County Rd F and Township Rd 26 (roughly 10 mi from the Indiana/Michigan corner). Park in the main ODNR Goll Woods State Nature Preserve gravel lot off Township Rd 26, which splits the Bur Oak, Toadshade, Tuliptree, and Cottonwood trail loops.",
+        "notes": "A 320-acre living snapshot of the vanished Great Black Swamp, spared from logging since Peter Goll bought it in 1836. Stroll marked paths (no dogs, pack bug spray in spring) beneath 400-year-old bur oaks over 4 ft across and vernal pools.",
+        "gearTips": "Waterproof rubber boots in spring when vernal pools flood the low trails, strong mosquito repellent June–August, binoculars.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.8295,
+          41.3906
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-39-castalia-quarry-reserve-overlook",
+        "order": 39,
+        "title": "Castalia Quarry Reserve & Glacial Striations",
+        "region": "Lake Erie Islands & Northwest Ohio",
+        "category": "OVERLOOK",
+        "categoryLabel": "Quarry Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Blue flooded limestone quarry cut into an old Lake Erie beach ridge • High rim overlook toward Sandusky Bay and Lake Erie • Exposed Ice Age glacial striations and bedrock fossils",
+        "directions": "From Sandusky or Castalia in Erie County, head southwest out of downtown Castalia on SR-101 (Sandusky-Clyde Rd) for ~1 mi toward Herr Rd. Turn into the Erie MetroParks Castalia Quarry Reserve gravel lot at 8404 OH-101, then hike the rugged 2-mile rim and quarry-floor trail loop up to the high limestone bluff overlook.",
+        "notes": "Worked over a century by Wagner Quarries before becoming a public Erie MetroParks reserve. Walk fossil-rich limestone benches past clear blue quarry lakes and Ice Age glacial grooves, with north-rim views sweeping to Sandusky Bay.",
+        "gearTips": "Sturdy boots for loose crushed limestone, sun protection on the open benches, binoculars for Lake Erie views.",
+        "secondaryCoords": "",
+        "warning": "Unfenced sheer quarry drop-offs and deep cold water—no swimming, cliff jumping, or climbing blasted walls.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.23412,
+          40.05412
+        ]
+      },
+      "properties": {
+        "id": "oh-ag-40-blackhand-gorge-interurban-tunnel",
+        "order": 40,
+        "title": "Blackhand Gorge & 1903 Interurban Rock-Cut Tunnel",
+        "region": "Southeast & Appalachian Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Tunnel & Canal",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft sandstone tunnel blasted in 1903 for an electric interurban railway • 1820s Ohio & Erie Canal Lock 16 stonework along the Licking River • Steep Black Hand Sandstone gorge walls",
+        "directions": "From Newark in Licking County, drive east on OH-16 and south onto OH-146 toward Toboso, then turn onto Gratiot Rd SE (CR-273) to the main Blackhand Gorge State Nature Preserve lot at 2200 Gratiot Rd SE (40.05600, -82.21830). Skip the flat paved south-bank bike path: cross the Licking River to the north-bank Canal Lock Trail, which passes 1820s stone canal locks and runs straight into the dark, wet 300-ft bore of the 1903 Ohio Electric Railway tunnel.",
+        "notes": "Four transport eras jammed into one narrow Licking River cut: Native trails, the 1828 Ohio & Erie Canal (Lock 16 stonework still stands), the B&O rail line, and a 300-ft 1903 electric interurban rock tunnel you can walk straight through with a headlamp.",
+        "gearTips": "Bright headlamp for the dark, dripping 300-ft tunnel, waterproof boots for muddy clay on the north-bank trail, gravel bike if riding the 4.2-mi gorge corridor.",
+        "secondaryCoords": "Toboso Main Trailhead (2200 Gratiot Rd SE): 40.05600, -82.21830 | Canal Lock Trail access: 40.05720, -82.22100",
+        "warning": "No dogs, wading, or cliff climbing; watch loose rock, mud, and roosting bats in the 1903 tunnel.",
+        "sourceCredit": "Outland Adventure Guide (Ohio)",
+        "stateCode": "oh"
+      }
+    }
+  ]
+}

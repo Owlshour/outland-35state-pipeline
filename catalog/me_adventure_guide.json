@@ -1,0 +1,1324 @@
+{
+  "type": "FeatureCollection",
+  "name": "me_adventure_guide",
+  "metadata": {
+    "title": "Outland Maine Adventure Guide",
+    "stateCode": "me",
+    "pinCount": 45,
+    "source": "Outland Backcountry Research — Maine",
+    "regions": [
+      "North Maine Woods & Allagash",
+      "Katahdin, Baxter & Moosehead",
+      "Western Mountains & Rangeley",
+      "Downeast & Bold Coast",
+      "Midcoast & Acadia Backcountry"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.374991,
+          46.322455
+        ]
+      },
+      "properties": {
+        "id": "me-ag-01-eagle-lake-locomotives",
+        "order": 1,
+        "title": "Eagle Lake & West Branch Steam Locomotives",
+        "region": "North Maine Woods & Allagash",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Railroad & Trains",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Two 90-ton 1920s Baldwin steam locomotives abandoned in the woods • Collapsed timber engine house and rusted tender cars • Old cable tramway linking Chamberlain and Eagle Lakes",
+        "directions": "From Millinocket, drive northwest on the paved/gravel Golden Rd toward Baxter State Park, turn north onto Telos Rd across Telos Checkpoint into North Maine Woods (day-use gate fee required), and continue roughly 34 mi via Telos/Chamberlain logging roads to the signed Tramway Trailhead parking area near Chamberlain Lake. Hike 1.7 mi flat through spruce-fir forest along the old rail bed (or paddle across Eagle Lake) to the twin rusted locomotives.",
+        "notes": "Hauled across frozen lakes in pieces in 1927 to pull pulpwood 13 miles, two 90-ton Baldwin steam engines ran just six winters before the Depression halted work. Too costly to scrap out of the Allagash, they still sit side by side in spruce.",
+        "gearTips": "Two full-size spare tires recommended on sharp North Maine Woods shale roads, offline DeLorme/Outland topo maps, cash/card for NMW checkpoint fees, and blackfly head-net May–July.",
+        "secondaryCoords": "Eagle Lake Tramway Historic District: 46.31944, -69.37750",
+        "warning": "Remote logging roads with zero cell (yield to 100-ton trucks); stay off thin rusted boilers.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.552038,
+          46.331824
+        ]
+      },
+      "properties": {
+        "id": "me-ag-02-allagash-lake-ice-cave",
+        "order": 2,
+        "title": "Allagash Lake Ice Cave",
+        "region": "North Maine Woods & Allagash",
+        "category": "SCENIC",
+        "categoryLabel": "Paddle-In Ice Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Pitch-black 100-foot talus cave holding ice well into July • Motor-free canoe-only wilderness lake in the Allagash headwaters • Spruce-rimmed backcountry campsites on the northwest cove",
+        "directions": "Enter North Maine Woods via Caribou or Telos Checkpoint (NMW fee required) and drive gravel logging roads to the Johnson Pond carry trailhead north of Caucomgomoc Lake (or approach by canoe from Chamberlain Lake via Allagash Stream). Paddle across motor-free Allagash Lake to the northwest shoreline cove, beach at the signed Ice Caves campsite trailhead, and follow the 0.4-mi forest path uphill to the gaping dark rock fissure.",
+        "notes": "Outboards are banned across 4,200-acre Allagash Lake, leaving pure loon-call solitude. Bring a real headlamp to descend past wet ferns into this pitch-black 100-ft rock chamber where trapped cold freezes groundwater into July ice shelves.",
+        "gearTips": "Touring canoe, PFD, bright headlamp plus backup light, warm fleece for inside the cave, helmet if scrambling deep, and water filter.",
+        "secondaryCoords": "Allagash Lake South Carry access: 46.29814, -69.59142",
+        "warning": "No-motor lake with AWW registration rules; slick wet talus and frigid air inside the cave.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.87332,
+          46.97155
+        ]
+      },
+      "properties": {
+        "id": "me-ag-03-deboullie-tower-ice-caves",
+        "order": 3,
+        "title": "Deboullie Mountain Fire Tower & Ice Caves",
+        "region": "North Maine Woods & Allagash",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Fire Tower & Ice Caves",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Restored 1940s steel fire lookout above 15 trout ponds • Deep talus Ice Caves along Black Pond holding snow into August • 21,871-acre roadless Deboullie Public Reserved Land",
+        "directions": "From Portage Lake on ME-11, drive north 11.4 mi toward St. Francis, turn west onto gravel Red River Rd at the signed Deboullie Public Lands turnoff, and follow rough dirt logging roads 18.2 mi west into the Deboullie basin past Gardner Pond to the Deboullie Pond trailhead clearing. Hike the 1.2-mi steep Deboullie Trail to the summit fire tower, then drive or walk east to the Ice Caves Trailhead (46.96415, -68.83842) for a 0.8-mi loop into the frozen boulder crevices.",
+        "notes": "Named from French for rockslides, Aroostook's Deboullie pairs a restored 1940s fire tower above 15 Arctic-char trout ponds with deep talus Ice Caves along Black Pond where chilled drafts guard blue ice even on 85°F July days.",
+        "gearTips": "High-clearance 4WD/AWD with solid tires (rough unmaintained gravel/rocky culverts), full fuel tank in Portage or Fort Kent, fly rod, and headlamp for the ice caves.",
+        "secondaryCoords": "Deboullie Ice Caves Trailhead: 46.96415, -68.83842",
+        "warning": "Zero cell signal—road fails in winter/mud; active logging trucks share Red River Rd.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.13443,
+          46.95017
+        ]
+      },
+      "properties": {
+        "id": "me-ag-04-allagash-falls",
+        "order": 4,
+        "title": "Allagash Falls",
+        "region": "North Maine Woods & Allagash",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness River Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "40-foot river waterfall splitting the Allagash • Basalt island wedged right in the middle of the drop • Backcountry portage trail and riverside tent sites",
+        "directions": "Accessible either on a classic multi-day canoe trip down the Allagash Wilderness Waterway (13 miles upstream from Allagash village) or by land via North Maine Woods: enter at Allagash or Dickey Checkpoint off ME-161, pay the NMW fee, and drive roughly 15 mi south along gravel Allagash River West logging roads to the signed Falls Trailhead clearing, then hike 0.7 mi to the riverside portage and falls ledges.",
+        "notes": "The dramatic pinch point of the 92-mi Allagash Waterway: the river splits around a spruce-topped basalt island and drops 40 ft into mist-damp shale ledges. Look along the portage trail for old axe blazes left by 1800s river drivers.",
+        "gearTips": "Sturdy river shoes for wet shale ledges, spare tire for NMW gravel, bug spray, and dry bags if running the river by canoe.",
+        "secondaryCoords": "Allagash Falls canoe portage put-in: 46.95184, -69.13312",
+        "warning": "Never run the falls by canoe (deadly hydraulics); NMW fees, AWW rules, and zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.28812,
+          46.49281
+        ]
+      },
+      "properties": {
+        "id": "me-ag-05-churchill-dam-logging-depot",
+        "order": 5,
+        "title": "Churchill Dam & Historic Logging Depot",
+        "region": "North Maine Woods & Allagash",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Timber Dam & Logging Ghost Depot",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Timber-crib dam above Class II–III Chase Rapids • Restored 1925 logging depot, blacksmith shop, and boarding house • North Maine Woods ranger outpost and canoe put-in",
+        "directions": "From Ashland on ME-11, head west on the Realty Rd (American Realty Rd) past Six Mile Checkpoint into North Maine Woods (day-use fee required). Continue west 46 mi along high-speed commercial gravel haul roads to Umsaskis/Churchill signage, turn south onto Churchill Dam Rd for 14 mi, and arrive at the historic Churchill Depot clearing overlooking the wooden spillway of Churchill Lake.",
+        "notes": "A bustling 1920s Lacroix pulpwood hub beside the Allagash headwaters, Churchill's open historic sheds still house wooden logging sleighs, iron bateaux, and steam tractors—with paddlers putting straight into Class II–III Chase Rapids below.",
+        "gearTips": "Full gas tank leaving Ashland or Millinocket (zero fuel stations for 60+ miles), spare tire, paper NMW road map, and bug repellent.",
+        "secondaryCoords": "Chase Rapids canoe put-in below dam: 46.49382, -69.28741",
+        "warning": "NMW timber-road fees apply; yield to dusty logging trucks and obey dam release sirens.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.56849,
+          46.29212
+        ]
+      },
+      "properties": {
+        "id": "me-ag-06-allagash-mountain-tower",
+        "order": 6,
+        "title": "Allagash Mountain Fire Tower",
+        "region": "North Maine Woods & Allagash",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Canoe-In Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1930s steel fire lookout above Allagash Lake • Paddle-in access only across motor-free water • Boreal lake country stretching out to Katahdin",
+        "directions": "Enter North Maine Woods via Caribou or Telos Checkpoint and drive logging roads to the Allagash Lake canoe launch at Johnson Pond carry (or paddle upstream from Chamberlain Lake). Launch on motor-free Allagash Lake and paddle to the southern bay near Sandy Point campsite, then pick up the steep, rugged 1.2-mi Allagash Mountain Trail climbing 700 ft through mossy spruce woods to the 1,747-ft summit cab.",
+        "notes": "Among the remotest fire towers left in the East: paddle motor-free water, then climb into a 1930s cab with zero pavement, powerlines, or houses in sight—just Allagash Lake, Mount Katahdin 35 miles southeast, and spruce to Quebec.",
+        "gearTips": "Canoe + safety gear, hiking boots for steep roots, binoculars, and windbreaker for the open cab.",
+        "secondaryCoords": "Allagash Mountain south-bay trailhead landing: 46.30612, -69.56484",
+        "warning": "Stiff west winds whip heavy lake waves—paddle early; test wooden tower rungs carefully.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.05742,
+          46.35304
+        ]
+      },
+      "properties": {
+        "id": "me-ag-07-big-reed-forest-reserve",
+        "order": 7,
+        "title": "Big Reed Forest Reserve Old-Growth Sanctuary",
+        "region": "North Maine Woods & Allagash",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Virgin Old-Growth Forest",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Largest contiguous old-growth stand left in New England (5,000 acres) • Never-logged yellow birch, northern white cedar, and spruce up to 300 years old • Native Arctic char in Big Reed Pond",
+        "directions": "Enter North Maine Woods via Ashland/Six Mile Checkpoint or Millinocket/Telos Checkpoint (NMW fee required). Navigate active gravel logging haul roads east of Chamberlain Lake (Pinkham/Telos/Munsungan corridor) to the remote Nature Conservancy pedestrian access point on the western perimeter of Big Reed Reserve. Park cleanly off haul roads and explore strictly on foot via unmaintained compass routes or the subtle footpath toward Big Reed Pond.",
+        "notes": "Spared by absentee ownership, Big Reed preserves New England's largest contiguous old-growth forest (5,000 acres)—three-foot nurse logs, 300-year-old cedars, and Big Reed Pond, one of just 14 lower-48 waters holding native Arctic char.",
+        "gearTips": "Compass, offline topo map, gaiters, and waterproof boots; strictly foot-access day use (no motorized vehicles, bikes, fires, or camping inside the preserve).",
+        "secondaryCoords": "Big Reed Reserve geographic midpoint: 46.34820, -69.07040",
+        "warning": "No marked trails (map-and-compass required); zero cell, NMW fees, and preserve fishing rules.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.41056,
+          46.06002
+        ]
+      },
+      "properties": {
+        "id": "me-ag-08-chesuncook-village",
+        "order": 8,
+        "title": "Chesuncook Village Remote Logging Settlement",
+        "region": "North Maine Woods & Allagash",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Roadless Historic Village",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1849 logging village cut off from the road network • White-clapboard church, graveyard, and 1864 Chesuncook Lake House • Reached only by boat, canoe, floatplane, or winter snowmobile",
+        "directions": "From Greenville, drive north on Lily Bay Rd / Golden Rd for 38 mi to the Chesuncook Lake public boat launch at the mouth of Umbazooksus Stream (accessed via Telos/Chesuncook gravel spurs off the Golden Rd), OR launch at Caribou Lake / Ripogenus Dam. Paddle or motor 2.5 mi west across the broad head of Chesuncook Lake to the grassy hillside clearing of Chesuncook Village (also reachable via the historic 3-mi walk-in trail from Chesuncook Boom).",
+        "notes": "Visited by Thoreau in 1853 and partly flooded by Ripogenus Dam in 1916, this roadless village reachable only by boat, floatplane, or sled keeps a white clapboard church and river-driver graveyard gazing 20 miles across at Katahdin.",
+        "gearTips": "Touring canoe or motorboat with marine VHF/safety kit, wind gear (Chesuncook builds fierce 3-foot whitecaps quickly), and camera.",
+        "secondaryCoords": "Chesuncook Boom public parking & carry: 46.08412, -69.37644",
+        "warning": "Big lake builds sudden afternoon chop—hug shore paddling; respect private off-grid cabins.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.58587,
+          47.20458
+        ]
+      },
+      "properties": {
+        "id": "me-ag-09-fish-river-falls",
+        "order": 9,
+        "title": "Fish River Falls",
+        "region": "North Maine Woods & Allagash",
+        "category": "WATERFALL",
+        "categoryLabel": "Far-North Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "40-foot stepped slate waterfall near the Canadian border • Sun-warmed ledges and a deep summer swimming eddy in far Aroostook • Old Acadian log-driving bend on the Fish River",
+        "directions": "From Fort Kent near the St. John River border crossing, drive south on ME-11 for 4.2 mi into Wallagrass, then turn left onto dirt Fish River Falls Rd (just past the river overlook). Follow the gravel woods lane 0.6 mi to the small public turnaround clearing and walk 150 yards down the short hemlock path directly to the slate ledges and deep swimming basin.",
+        "notes": "Way up at 47.2°N in Aroostook's French-speaking St. John Valley, the Fish River drops 40 ft in a dark slate horseshoe—watch violent May snowmelt and unplowed winter dirt, then swim calmer pools below on warm July evenings while ospreys dive.",
+        "gearTips": "Water shoes for sharp fractured slate, swimsuit, fly rod in late spring/fall, and insect repellent.",
+        "secondaryCoords": "Fish River Falls parking clearing: 47.20437, -68.58582",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.43472,
+          45.52778
+        ]
+      },
+      "properties": {
+        "id": "me-ag-10-elephant-mountain-b52-crash",
+        "order": 10,
+        "title": "Elephant Mountain B-52 Crash Site",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Bomber Crash",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1963 USAF B-52C Stratofortress crash site in spruce woods • Intact vertical tail fin, cockpit debris, and landing gear • Cold War memorial off Moosehead logging roads",
+        "directions": "From Greenville, drive north on Lily Bay Rd for 3.6 mi, turn right onto unpaved Scammon Rd (becomes Prong Pond Rd / KI Rd), and follow active logging gravel roads east 8.4 mi toward Elephant Mountain (watch for wooden B-52 Memorial signs at key forks). Park at the signed dirt pullout on the south slope and walk 0.3 mi along a marked wooded trail into the aluminum debris field.",
+        "notes": "In January 1963 a B-52C lost its vertical stabilizer in severe turbulence and went down here—only two of nine survived -30°F cold after ejecting. Riveted wings, jet nacelles, an ejection seat frame, and the giant tail fin still rest in spruce.",
+        "gearTips": "High-clearance vehicle for rutted timber roads, offline GPS (logging road junctions change frequently), sturdy boots, and bug repellent.",
+        "secondaryCoords": "B-52 Trailhead pullout off KI logging road: 45.52418, -69.43846",
+        "warning": "Crash memorial (7 died)—leave wreckage untouched; active logging roads, zero cell, mud gates.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.30644,
+          45.48449
+        ]
+      },
+      "properties": {
+        "id": "me-ag-11-gulf-hagas-screw-auger",
+        "order": 11,
+        "title": "Gulf Hagas Gorge & Screw Auger Falls",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "WATERFALL",
+        "categoryLabel": "Slate Canyon & Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Three-mile slate gorge on the West Branch Pleasant River • 400-foot dark slate walls, Screw Auger Falls, and The Jaws • Cold swimming pools along the Appalachian Trail",
+        "directions": "From Brownville Junction on ME-11, drive north 5.5 mi, turn left onto unpaved Katahdin Iron Works Rd for 6.5 mi to the KI-Jo Mary Checkpoint (NMW day-use fee required). Continue 6.9 mi west along rough logging gravel to the Gulf Hagas East Trailhead lot. Ford the unbridged West Branch Pleasant River (knee-to-thigh deep) on the Appalachian Trail, then hike the 8.5-mi Rim Trail loop past Screw Auger Falls, Hammond Street Pitch, and Billings Falls.",
+        "notes": "The West Branch Pleasant River plunges 370 ft through three miles of vertically tilted slate cliffs and stacked falls along the AT. At The Jaws it squeezes through a 15-ft slot; below Screw Auger Falls, warm ledges frame brisk summer swims.",
+        "gearTips": "Dedicated water shoes/sandals for the slick cobblestone river ford, trekking poles, 3L water, and cash/card for the KI-Jo Mary gate fee.",
+        "secondaryCoords": "KI-Jo Mary Gatehouse (Katahdin Iron Works Rd): 45.44618, -69.17184",
+        "warning": "River ford turns lethally swift after rain/melt (check gatehouse); sheer unfenced 300-ft rims.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.17504,
+          45.44444
+        ]
+      },
+      "properties": {
+        "id": "me-ag-12-katahdin-iron-works",
+        "order": 12,
+        "title": "Katahdin Iron Works Blast Furnace & Kiln",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1843 Iron Furnace & Kiln",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "1843 granite blast furnace stack in the Piscataquis woods • Intact brick beehive charcoal kiln you can walk into • Rust-red bog iron ore banks along Silver Lake",
+        "directions": "From Brownville Junction, drive north on ME-11 for 5.5 mi, then turn left onto gravel Katahdin Iron Works Rd. Drive 6.2 mi west along the rushing West Branch Pleasant River (stopping right BEFORE the KI-Jo Mary private checkpoint) and pull into the signed Katahdin Iron Works State Historic Site parking lot on the left beside the stone furnace stack.",
+        "notes": "From 1843 to 1890, 200 workers mined local ore and burned hardwood in 16 brick kilns to smelt pig iron until PA steel won out. Walk right inside the intact beehive kiln beside the 30-ft stone blast stack (stay off masonry; watch gravel logging trucks).",
+        "gearTips": "Headlamp to peek inside the brick kiln dome and furnace tuyere arches, camera, and bug repellent in June.",
+        "secondaryCoords": "Katahdin Iron Works Rd junction off ME-11: 45.42412, -69.06284",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.73395,
+          45.69978
+        ]
+      },
+      "properties": {
+        "id": "me-ag-13-mt-kineo-flint-cliffs",
+        "order": 13,
+        "title": "Mount Kineo Flint Cliffs & Fire Tower",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rhyolite Cliff & Ancient Quarry",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "700-foot flint-rhyolite cliff rising straight out of Moosehead Lake • 10,000-year-old Native American arrowhead quarry talus • Climbable 1917 steel fire tower with full lake views",
+        "directions": "From Greenville, drive north on ME-6/15 for 20 mi to Rockwood village, park at the public dock (45.66418, -69.74982), and take either the seasonal 10-minute Kineo Shuttle boat or paddle a sea kayak 1.0 mi across the narrow channel to Mount Kineo State Park. Climb the exposed Indian Trail 1.1 mi directly along the 700-foot cliff rim to the 1,789-ft summit and steel lookout cab, descending via the gentler Bridle Trail.",
+        "notes": "Paleo-Indian toolmakers paddled hundreds of miles 10,000 years ago to quarry green-speckled Kineo rhyolite from the base of this sheer 700-ft cliff. Climb the open 1917 steel fire tower cab for sweeping views down 40-mile Moosehead Lake.",
+        "gearTips": "Sturdy boots for steep rocky Indian Trail ledges, binoculars, windbreaker, and cash for the seasonal Rockwood shuttle (or touring kayak/PFD).",
+        "secondaryCoords": "Rockwood public boat launch & shuttle dock: 45.66418, -69.74982",
+        "warning": "Collecting prehistoric flint is illegal; open Moosehead gets very choppy in afternoon wind.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.84483,
+          46.07283
+        ]
+      },
+      "properties": {
+        "id": "me-ag-14-traveler-mountain-baxter",
+        "order": 14,
+        "title": "Traveler Mountain Loop (North Baxter)",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Alpine Ridge Loop",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "10.6-mile alpine rhyolite ridge loop in quiet North Baxter • No Katahdin day-use parking scramble, with 4,000 ft of climbing • Wide-open views of South Branch Ponds and Katahdin",
+        "directions": "From Patten on ME-11, drive west on ME-159 (Grand Lake Rd) for 25.4 mi through Shin Pond to Baxter State Park's Matagamon Gate (seasonal entry fee for non-residents). Follow the narrow dirt Park Tote Rd 7.5 mi southwest, turn left onto South Branch Pond Rd for 2.2 mi to the campground day-use lot, and hike the grueling 10.6-mi Traveler Loop clockwise up Peak of the Ridges, Traveler Mountain (3,541 ft), and North Traveler.",
+        "notes": "Skip Katahdin's south-gate parking scramble for North Baxter's stellar 10.6-mi Traveler Loop from South Branch Pond: nearly four straight miles above treeline across loose orange rhyolite scree overlooking Pogy Notch and Katahdin.",
+        "gearTips": "Carry 3–4L water (zero water sources along the entire 6-mile upper ridge), rugged boots (sharp rhyolite shreds soft trail runners), wind shell, and headlamp.",
+        "secondaryCoords": "South Branch Pond Campground trailhead: 46.09842, -68.89814",
+        "warning": "Baxter bans pets, drones, and oversized rigs; severe alpine lightning and hypothermia exposure.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.74576,
+          46.05751
+        ]
+      },
+      "properties": {
+        "id": "me-ag-15-grand-pitch-kwwnm",
+        "order": 15,
+        "title": "Grand Pitch (Katahdin Woods & Waters)",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "WATERFALL",
+        "categoryLabel": "National Monument Cataract",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "15-foot gorge waterfall on the East Branch of the Penobscot • Cedar backcountry lean-to beside the falls • Quiet stretch inside 87,500-acre Katahdin Woods & Waters National Monument",
+        "directions": "From Patten, drive west on ME-159 (Grand Lake Rd) for 17.5 mi to the northern entrance of Katahdin Woods & Waters National Monument near Grand Lake Matagamon. Turn south onto rough gravel Messer Pond / East Branch access roads to the Stair Falls / Haskell Deadwater trailhead, then follow the International Appalachian Trail (IAT) south roughly 3.8 mi along the East Branch Penobscot River to the granite chute and backcountry lean-to at Grand Pitch.",
+        "notes": "Paddled by Thoreau in 1857, the East Branch of the Penobscot funnels through a cedar-framed granite chute at Grand Pitch inside 87,500-acre national monument lands, complete with a sweet riverside lean-to and rocky swimming eddies.",
+        "gearTips": "High-clearance vehicle for northern monument dirt roads, full-size spare tire, water filter, bear-safe food hang, and fly rod for native brook trout.",
+        "secondaryCoords": "Matagamon / North Gate Monument turnoff (ME-159): 46.12742, -68.76514",
+        "warning": "Zero gas, stores, or cell in monument; unrunnable Class IV–V falls—use 0.3-mi canoe carry.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.40389,
+          45.37694
+        ]
+      },
+      "properties": {
+        "id": "me-ag-16-borestone-mountain-sanctuary",
+        "order": 16,
+        "title": "Borestone Mountain Twin Peaks & Mid-Mountain Ponds",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Sanctuary & Ponds",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Twin bare granite peaks above Lake Onawa • Three clear trout ponds halfway up the mountain • 1920s silver-fox farm lodges now run as a Maine Audubon sanctuary",
+        "directions": "From Monson on ME-15, drive north 3.6 mi, turn right onto paved/gravel Elliottsville Rd for 8.6 mi (crossing the high Onawa railroad trestle valley), and turn left onto Bodfish Farm Rd for 0.8 mi to the Maine Audubon Borestone Mountain Sanctuary gate and trailhead parking lot. Hike 1.2 mi up the old carriage road past Sunrise Pond and the old stone lodges, then climb the iron-rung Summit Trail 0.9 mi to the West and East granite peaks.",
+        "notes": "Once a 1920s silver-fox ranch whose stone lodges still line three clear mid-mountain trout ponds, this 1,600-acre sanctuary uses iron rebar rungs up a steep granite pitch to twin bare peaks overlooking Lake Onawa and Barren-Chairback.",
+        "gearTips": "Small cash/electronic sanctuary trail fee, hiking boots for slick upper granite slabs, and binoculars for peregrine falcons nesting on the south cliffs.",
+        "secondaryCoords": "Borestone Mountain Sanctuary Gate (Bodfish Rd): 45.36142, -69.38918",
+        "warning": "No dogs in Audubon sanctuary; iron summit handholds get slick wet/icy; check winter access.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.50412,
+          45.84861
+        ]
+      },
+      "properties": {
+        "id": "me-ag-17-lobster-lake-wilderness-beaches",
+        "order": 17,
+        "title": "Lobster Lake Remote Paddle-In Beaches",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Beach Paddle Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "White-sand beaches on an undeveloped 3,500-acre lake • Free first-come Maine Public Lands campsites • Paddle-in access up winding Lobster Stream",
+        "directions": "From Greenville, drive north on Lily Bay Rd for 29.5 mi to Kokadjo, continue north on gravel Sias Hill / Golden Rd spurs 14.5 mi to the Northeast Carry / Lobster Trip put-in on the West Branch Penobscot River (follow signs for Lobster Trip Launch). Launch a canoe or kayak, paddle 2.5 mi downstream on the calm West Branch, then turn right up winding Lobster Stream for 1.8 mi straight into the expansive sandy bays of Lobster Lake.",
+        "notes": "Shaped like a lobster claw with zero cottages and long white-sand points at Ogden Point and Little Claw, Lobster Lake is pure Maine paddle-camping magic—mornings bring mist, distant Katahdin views, and moose along winding Lobster Stream.",
+        "gearTips": "Touring canoe, dry bags, PFD, bear-safe food hang, wind-resistant tent stakes for sandy beaches, and paper map of the West Branch.",
+        "secondaryCoords": "Lobster Trip Launch (West Branch Penobscot): 45.87642, -69.58912",
+        "warning": "Central lake builds heavy waves fast in midday wind—cross early and use numbered sites only.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.15004,
+          45.87583
+        ]
+      },
+      "properties": {
+        "id": "me-ag-18-ripogenus-gorge-big-eddy",
+        "order": 18,
+        "title": "Ripogenus Gorge & Big Eddy",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Chasm & Whitewater",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "100-foot-deep granite chasm on the West Branch Penobscot • Class V Cribworks and Exterminator rapids below Ripogenus Dam • Top landlocked salmon water and Katahdin view off the Golden Rd",
+        "directions": "From Millinocket, drive northwest on the paved/gravel Golden Rd for 34.5 mi past Abol Bridge and Debsconeag checkpoints to the concrete crest of Ripogenus Dam. Cross the dam bridge carefully and pull into the public gravel overlook clearings along the south gorge rim (0.5–1.5 mi east of the dam) to look down into the 100-foot granite canyon and walk the fisherman paths around Big Eddy.",
+        "notes": "Hydro releases below 1916 Ripogenus Dam fire 2,400 cfs down a dramatic three-mile granite chasm packed with big whitewater and prime landlocked salmon water. Stroll rim ledges above The Cribworks to watch rafts drop beneath Katahdin.",
+        "gearTips": "Sturdy hiking shoes for blocky gorge ledges, telephoto lens for whitewater action, fly rod (strict artificial lures/fly-fishing-only rules on upper stretches), and spare tire for the Golden Rd.",
+        "secondaryCoords": "Ripogenus Dam bridge crossing: 45.87684, -69.13918",
+        "warning": "Lethal Class V rapids and dam surges (stay out of water); unfenced 100-ft cliffs; logging trucks.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.98933,
+          44.53817
+        ]
+      },
+      "properties": {
+        "id": "me-ag-19-mahoosuc-notch",
+        "order": 19,
+        "title": "Mahoosuc Notch Boulder Caves",
+        "region": "Western Mountains & Rangeley",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boulder Labyrinth & Ice Caves",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Known as the 'hardest mile on the Appalachian Trail' • House-sized tumbled granite boulders with ice lasting into August • Gravel-road approach up Success Pond Rd",
+        "directions": "From Berlin, NH, cross the Androscoggin River and drive northeast 10.6 mi up rough, washboarded logging gravel Success Pond Rd into Maine's Riley Township to the signed Mahoosuc Notch Trailhead pullout on the right. Hike 2.5 mi steady uphill along the Mahoosuc Notch Trail to the AT junction at the base of the notch, then spend 1–2 slow hours climbing over, under, and between the boulders through the 1.0-mi notch.",
+        "notes": "Called the hardest mile on the Appalachian Trail, frost-wedging stuffed this mile-long cleft between 600-ft cliffs with stacked house-sized granite blocks. Sunlight never reaches the bottom tunnels, keeping cold drafts and ice into August.",
+        "gearTips": "High-clearance vehicle with spare tire for Success Pond Rd, grippy gloves, slim daypack (you will pass it ahead through squeezes), headlamp, and sturdy boots.",
+        "secondaryCoords": "Mahoosuc Notch Trailhead (Success Pond Rd): 44.54912, -71.02846",
+        "warning": "Active timber road (yield to trucks); wet mossy boulders and 15-ft hidden pits get treacherous.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.86561,
+          44.57581
+        ]
+      },
+      "properties": {
+        "id": "me-ag-20-step-falls-preserve",
+        "order": 20,
+        "title": "Step Falls Natural Granite Waterslide",
+        "region": "Western Mountains & Rangeley",
+        "category": "WATERFALL",
+        "categoryLabel": "Rock Waterslide & Pools",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Quarter-mile run of smooth granite cascades and deep potholes • Rock chutes and cold mountain swimming pools • Nature Conservancy preserve just south of Grafton Notch",
+        "directions": "From Bethel, drive north on US-2 for 6.1 mi to Newry, then turn left (north) onto ME-26 toward Grafton Notch for 8.6 mi to the small signed Step Falls Preserve gravel parking lot on the right (east) side of the highway (1.4 mi south of Grafton Notch State Park). Follow the shaded 0.5-mi footpath through white birch woods directly to the lower granite pools and climb beside the stepped bedrock ledges.",
+        "notes": "Protected by The Nature Conservancy south of Grafton Notch, Wight Brook tumbles 250 ft down a quarter-mile run of glacier-smoothed chutes and potholes. Walk past the main lower pool to sunny upper rock shelves facing the Mahoosucs.",
+        "gearTips": "Grippy water sandals or old sneakers for slick granite steps, swimsuit, towel, and dry bag.",
+        "secondaryCoords": "Step Falls Preserve parking (ME-26): 44.57312, -70.87584",
+        "warning": "Deadly swift chutes in spring melt or storms—swim only in calm flow; wet rock is glass-slick.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.99117,
+          44.25204
+        ]
+      },
+      "properties": {
+        "id": "me-ag-21-rattlesnake-pool-evans-notch",
+        "order": 21,
+        "title": "Rattlesnake Pool & Blueberry Mountain",
+        "region": "Western Mountains & Rangeley",
+        "category": "SCENIC",
+        "categoryLabel": "Glacial Pool & Flume",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear green-blue swimming cauldron in the Maine WMNF • 10–20 ft bedrock flume feeding a boulder-ringed glacial pothole • Optional loop up open ledges on Blueberry Mountain",
+        "directions": "From Fryeburg on US-302, drive north on ME-113 (Evans Notch Rd) for 18.2 mi through Stow into the Maine portion of the White Mountain National Forest, then turn left onto dirt Shell Pond Rd for 0.2 mi to the Stone House Trailhead parking lot on the left. Hike 1.0 mi along Stone House Trail, turn right onto Rattlesnake Flume Trail for 0.4 mi, and drop down the steep rooty spur to the pothole basin.",
+        "notes": "Fed by Rattlesnake Flume, this 18-ft-deep circular granite cauldron glows vivid green-blue under hemlocks—and stays bracingly cold all summer. Push 1.6 mi higher onto Blueberry Mountain's bare ledges for August berries and Evans Notch views.",
+        "gearTips": "Sturdy hiking shoes, swimsuit (the spring-fed water stays very cold all summer), and a WMNF parking pass or $5 day fee.",
+        "secondaryCoords": "Stone House Trailhead parking (Shell Pond Rd): 44.25610, -70.97580",
+        "warning": "No cliff-jumping (hidden rocks, slick ledges); respect private borders; ME-113 closes winter.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.70962,
+          44.78291
+        ]
+      },
+      "properties": {
+        "id": "me-ag-22-angel-falls-rangeley",
+        "order": 22,
+        "title": "Angel Falls",
+        "region": "Western Mountains & Rangeley",
+        "category": "WATERFALL",
+        "categoryLabel": "90-Foot Backcountry Chute",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "90-foot horsetail waterfall dropping through a tight granite slot • Chiseled amphitheater miles down Bemis logging roads • Unbridged rock-hop crossings on Mountain Brook",
+        "directions": "From Rumford, drive north on ME-17 for 26.5 mi past Coos Canyon (or 11 mi south from Oquossoc/Rangeley), then turn west onto rough gravel Bemis Rd at the wooden sign for Angel Falls. Drive 4.6 mi up bumpy dirt timber roads (bear right at 0.3 mi, cross the wooden bridge at 4.0 mi, then bear left at 4.3 mi) to the dead-end trailhead clearing. Hike 0.5 mi upstream across two unbridged brook crossings into the shadowy gorge.",
+        "notes": "Tied with Moxie as Maine's tallest single drop, Angel Falls squeezes Mountain Brook through a wedged boulder arch and drops 90 ft down a dark concave granite wall—fanning like spread wings in late May or right after heavy summer rain.",
+        "gearTips": "High-clearance vehicle for rutted Bemis Rd, waterproof boots or sandals for the rock-hop brook crossings, and tripod.",
+        "secondaryCoords": "Bemis Rd turnoff from ME-17: 44.79842, -70.64218",
+        "warning": "Unmaintained Bemis gravel fails in winter/mud; brook crossings turn deep/swift after storms.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.53121,
+          44.90492
+        ]
+      },
+      "properties": {
+        "id": "me-ag-23-piazza-rock-ice-cave",
+        "order": 23,
+        "title": "Piazza Rock & Boulder Caves",
+        "region": "Western Mountains & Rangeley",
+        "category": "SCENIC",
+        "categoryLabel": "Cantilevered Megalith & Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Cantilevered granite slab jutting 20 ft out like a porch roof • Adjacent boulder caves and cold-air pockets • Appalachian Trail lean-to nearby",
+        "directions": "From Rangeley village, drive south on ME-4 for 10.6 mi to the signed Appalachian Trail parking lot on the left (east) side of the highway (1.4 mi south of Smalls Falls). Hike north on the white-blazed AT 2.4 mi steadily upward through maple and mossy spruce woods, then turn left onto the signed 0.2-mi blue-blazed spur leading directly beneath the overhanging stone shelf of Piazza Rock and its tumbled boulder caves.",
+        "notes": "Cantilevered 20 ft out like a giant stone porch roof, Piazza Rock shelters a dozen hikers completely dry in a downpour—bring a headlamp for mossy adjacent talus caves holding early-summer ice, and share the AT lean-to with Aug–Sept thru-hikers.",
+        "gearTips": "Headlamp for inspecting the boulder caves, sturdy boots, and rain shell; optional overnight at the nearby Piazza Rock AT Lean-To.",
+        "secondaryCoords": "Appalachian Trail parking on ME-4: 44.88142, -70.55618",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.27585,
+          45.14664
+        ]
+      },
+      "properties": {
+        "id": "me-ag-24-bigelow-avery-peak-horns-pond",
+        "order": 24,
+        "title": "Bigelow Range — Avery Peak & Horns Pond",
+        "region": "Western Mountains & Rangeley",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Tundra & Tarn Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "4,088-ft alpine tundra ridge overlooking Flagstaff Lake • Concrete fire-tower footings and stone cabin ruins on Avery Peak • 3,100-ft Horns Pond backcountry lean-tos on the ridge",
+        "directions": "From Stratton on ME-27, drive south 0.4 mi, turn left onto ME-16/27 for 0.8 mi, then turn left onto Stratton Brook Pond Rd (gravel) for 1.8 mi to the Fire Warden's Trailhead lot. Climb 4.6 mi (2,900 ft gain) up the rocky Fire Warden's Trail to Bigelow Col tent site, push 0.4 mi east to bare Avery Peak (4,088 ft), and traverse 3.2 mi west across West Peak to camp beside quiet subalpine Horns Pond.",
+        "notes": "Saved from a 1970s ski-resort plan by Maine voters, 36,000-acre Bigelow Preserve runs one of the East's grandest alpine ridges. Old fire-tower footings on 4,088-ft Avery Peak drop 3,000 ft straight toward Flagstaff Lake, with Horns Pond lean-tos nearby.",
+        "gearTips": "Full alpine layers and rain shell, 3L water, bear hang kit, and stove (strict Leave No Trace along fragile alpine tundra above treeline).",
+        "secondaryCoords": "Fire Warden's Trailhead (Stratton Brook Pond Rd): 45.10618, -70.32642",
+        "warning": "Zero storm shelter above treeline on West & Avery Peaks; gravel access closes winter/mud.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.2222,
+          45.1617
+        ]
+      },
+      "properties": {
+        "id": "me-ag-25-flagstaff-drowned-ghost-town",
+        "order": 25,
+        "title": "Flagstaff Drowned Ghost Town",
+        "region": "Western Mountains & Rangeley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Submerged Reservoir Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1950 flooded logging village under Flagstaff Lake • Cellar stones, old roads, and bleached stumps show during fall drawdowns • Public boat launch and lakeside wilderness campsites",
+        "directions": "From Stratton, drive east on ME-16/27 for 1.5 mi, turn left (north) onto Flagstaff Rd toward Eustis/Dead River Township, and follow public access signs to the Flagstaff Lake boat launch (45.16886, -70.23623; or use the eastern Bog Brook Rd ramp near Long Falls Dam). Paddle east/southeast 0.8 mi across the broad shoals over the submerged site of Flagstaff village (45.16170, -70.22220) — best explored during late-September/October hydro drawdowns when cellar stones and bleached stumps resurface.",
+        "notes": "Finished in 1950, Long Falls Dam drowned three Dead River towns along Benedict Arnold's 1775 Quebec route. Fall hydro drawdowns lower the lake 10–15 ft to expose bleached stumps, stone cellars, and old lanes—watch submerged stumps and wind paddling.",
+        "gearTips": "Touring kayak or canoe (watch closely for submerged pine stumps just inches below the surface!), waterproof boots for walking autumn drawdown flats, and camera.",
+        "secondaryCoords": "Flagstaff Lake Public Boat Access (Dead River Twp): 45.16886, -70.23623",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.54212,
+          44.74971
+        ]
+      },
+      "properties": {
+        "id": "me-ag-26-tumbledown-mountain-crater-pond",
+        "order": 26,
+        "title": "Tumbledown Mountain & Crater Pond",
+        "region": "Western Mountains & Rangeley",
+        "category": "OVERLOOK",
+        "categoryLabel": "Iron-Rung Scramble & Alpine Pond",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Iron-rung chimney squeeze ('Fat Man's Misery') up granite ledges • 2,650-foot alpine Crater Pond ringed by three bare peaks • 360-degree Western Maine views from West Peak",
+        "directions": "From Weld village on ME-142, drive west on Byron Rd for 4.2 mi (crossing rough dirt stretches along the Swift River watershed) to the signed Loop Trail / Brook Trail gravel parking areas on the right. Climb the rugged 1.9-mi Loop Trail straight up talus caves and iron rungs wedged inside a narrow rock chimney ('Fat Man's Misery') to emerge beside hidden alpine Tumbledown (Crater) Pond, then climb 0.4 mi up West Peak (3,068 ft).",
+        "notes": "Short climb, huge payoff: wriggle up iron rungs through 'Fat Man's Misery' straight onto a 9-acre alpine tarn ringed by pink granite cliffs and wild cranberries. Swim icy Crater Pond in July, then save your knees descending Brook Trail.",
+        "gearTips": "Slim pack for the tight Fat Man's Misery rock chimney, grippy boots, swimsuit, and windbreaker; arrive before 8 AM on summer weekends.",
+        "secondaryCoords": "Loop Trailhead parking (Byron Rd, Weld): 44.73642, -70.53184",
+        "warning": "Skip the iron-rung Loop chimney in rain, ice, or snow (use Brook Trail); Byron Rd unplowed.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.63204,
+          44.72031
+        ]
+      },
+      "properties": {
+        "id": "me-ag-27-coos-canyon-gold-gorge",
+        "order": 27,
+        "title": "Coos Canyon Recreational Gold Gorge",
+        "region": "Western Mountains & Rangeley",
+        "category": "SCENIC",
+        "categoryLabel": "Gold Panning Gorge & Swimming",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Well-known legal recreational gold-panning gorge on the Swift River • 40-foot carved schist ledges and waterfalls • Deep swimming pools right off ME-17",
+        "directions": "From Rumford on US-2, drive north on ME-17 for 15.8 mi through Roxbury into Byron village. Pull directly into the paved/gravel public Coos Canyon turnout on the left (west) side of ME-17 right beside the Swift River gorge. Scramble down smooth schist steps to see the 40-foot falls and walk upstream/downstream along public river bars to pan for placer gold flakes.",
+        "notes": "Prospectors have panned flour gold and tiny nuggets out of Swift River schist cracks since the 1850s. Even if you only catch glints of gold dust and black-sand garnets, the 40-ft carved gorge and swimming pools right off ME-17 are a blast.",
+        "gearTips": "Gold pan, crevice pick, classifier screen, vial for flakes, and grippy water shoes (hand panning and small non-motorized sluicing only; verify local landowner signs upstream).",
+        "secondaryCoords": "Coos Canyon pullout (ME-17, Byron): 44.72018, -70.63112",
+        "warning": "Hand-pan free only on public rest-area cobbles (upstream banks private); fast storm surges.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.16942,
+          44.66261
+        ]
+      },
+      "properties": {
+        "id": "me-ag-28-cutler-coast-fairy-head",
+        "order": 28,
+        "title": "Cutler Coast — Fairy Head & Black Point Cove",
+        "region": "Downeast & Bold Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Ocean-Cliff Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "150-foot volcanic sea cliffs dropping into the Bay of Fundy • Three free first-come oceanfront tent sites at Fairy Head • Coastal peat bogs, fog-draped spruce, and passing whales",
+        "directions": "From Machias on US-1, turn southeast onto ME-191 through Cutler village for 18.6 mi (4.2 mi northeast of Cutler harbor) to the signed Cutler Coast Public Reserved Land gravel parking lot on the left (north) side of the road. Cross ME-191 carefully onto the Coastal Trail and hike 2.8 mi east through mossy boreal spruce to the sea cliffs of Black Point Cove and Fairy Head (9.6-mi full loop via Inland Trail).",
+        "notes": "On 12,234 wild Bold Coast acres, 20-ft Bay of Fundy tides pound dark volcanic headlands where minke whales and seals feed close offshore. Three free first-come tent pads perch right above the surf near Fairy Head amid coastal peat bogs.",
+        "gearTips": "Waterproof boots (inland bog sections stay perpetually soggy), stove, wind-sturdy tent, warm wool layers even in July, and water filter (carry water—streams dry up late summer).",
+        "secondaryCoords": "Cutler Coast Trailhead parking (ME-191): 44.67782, -67.18814",
+        "warning": "Unfenced sheer 150-ft sea cliffs slick with fog; only 3 first-come tent sites—have a backup.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.98042,
+          44.80841
+        ]
+      },
+      "properties": {
+        "id": "me-ag-29-west-quoddy-carrying-place-bog",
+        "order": 29,
+        "title": "West Quoddy Cliffs & Carrying Place Cove Bog",
+        "region": "Downeast & Bold Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Peat Bog & Sea Cliffs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Raised coastal plateau peat bog sliced open by ocean surf • Easternmost coastal cliff trail in the lower 48 • Carnivorous pitcher plants, cloudberries, and 20-ft Fundy tides",
+        "directions": "From Whiting on US-1, drive east on ME-189 for 8.6 mi toward Lubec, turn right onto South Lubec Rd for 2.4 mi, then bear left onto Quoddy Head Rd for 2.2 mi into Quoddy Head State Park. Skip the lighthouse parking crowd and take the rugged 2.5-mi Coastal Trail south past High Ledge and Green Point down to Carrying Place Cove, where a short boardwalk crosses the rare raised coastal peat bog.",
+        "notes": "Don't stop at the lighthouse photo—hike past it to Carrying Place Cove, where Bay of Fundy storms sliced open a 10,000-year-old raised bog into a 12-ft peat cliff. Stay on the boardwalk for summer cloudberries and pitcher plants (park fee; watch surf).",
+        "gearTips": "Windproof jacket (cold Fundy fog rolls in within minutes), sturdy hiking boots, binoculars for whales and Grand Manan Island across the channel, and tide chart.",
+        "secondaryCoords": "Quoddy Head State Park parking: 44.81512, -66.95142",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.02492,
+          44.77412
+        ]
+      },
+      "properties": {
+        "id": "me-ag-30-boot-head-preserve",
+        "order": 30,
+        "title": "Boot Head Preserve & Hamilton Cove",
+        "region": "Downeast & Bold Coast",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bold Coast Headland Cliffs",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet 670-acre Maine Coast Heritage Trust coastal preserve • Basalt sea stacks and loud cobble pocket coves • Far less foot traffic than Quoddy Head or Cutler",
+        "directions": "From Whiting on US-1, drive east on ME-189 for 5.2 mi, turn right onto Boot Cove Rd (paved turning to narrow gravel) and follow it south 4.1 mi nearly to the ocean until the small signed Boot Head Preserve trailhead parking area appears on the left. Hike the 2.2-mi Boot Head Loop out to rugged basalt promontories overhanging Boot Cove, or link the neighboring Hamilton Cove trail south along the Bold Coast.",
+        "notes": "Tucked between Quoddy Head and Cutler Coast, this 670-acre MCHT preserve delivers the same spruce headlands and basalt sea stacks with tiny crowds. Drop into the cobble cove at low tide to hear waves rattle granite stones while eagles patrol.",
+        "gearTips": "Waterproof boots (muddy root bridges through coastal peat), warm fleece, binoculars, and tide chart for exploring the cobble beaches.",
+        "secondaryCoords": "Boot Head Preserve trailhead (Boot Cove Rd): 44.77642, -67.02984",
+        "warning": "Day-use only (no camping); slick cliffs and rising 20-ft Fundy tides trap hikers in coves.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.38974,
+          44.62688
+        ]
+      },
+      "properties": {
+        "id": "me-ag-31-jasper-beach-machiasport",
+        "order": 31,
+        "title": "Jasper Beach Volcanic Pebble Shore",
+        "region": "Downeast & Bold Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Pebble Shoreline",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Half-mile shore of red, burgundy, and violet volcanic rhyolite cobbles • Loud rattling roar as waves roll millions of smooth stones • Freshwater lagoon right behind the cobble berm",
+        "directions": "From Machias on US-1, turn south onto ME-92 through Machiasport for 7.6 mi past Fort O'Brien to Bucks Harbor village, then turn right onto Jasper Beach Rd (just past the harbor). Drive 1.2 mi along Howard Cove to the small gravel public parking pullout right beside the 12-foot berm of burgundy stones.",
+        "notes": "Covered in red, burgundy, and violet Devonian volcanic rhyolite cobbles rather than true jasper, this half-mile crescent booms and clicks with an unforgettable rolling roar as swells pull back—please take photos only so the storm berm stays intact.",
+        "gearTips": "Sturdy shoes (steep loose cobbles are hard on calves), windbreaker, and camera — go right after rain or at mid-tide when the wet stone colors show best.",
+        "secondaryCoords": "Jasper Beach Rd junction in Bucks Harbor: 44.63612, -67.37648",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.59004,
+          44.48341
+        ]
+      },
+      "properties": {
+        "id": "me-ag-32-great-wass-island-preserve",
+        "order": 32,
+        "title": "Great Wass Island Preserve",
+        "region": "Downeast & Bold Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Subarctic Coastal Island Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "1,576-acre Nature Conservancy coastal wilderness island • Rare coastal jack pine barrens, peat heath, and pink granite ledges • 4.6-mile loop out to Little Cape Point",
+        "directions": "From Columbia Falls on US-1, turn south onto ME-187 for 11.4 mi into Jonesport, cross the concrete bridge onto Beals Island, and follow Black Duck Cove Rd south 3.8 mi across the causeway onto Great Wass Island (pavement turns to rough narrow gravel past the lobster shacks). Park at the small Nature Conservancy lot on the left and hike the 4.6-mi Mud Hole / Little Cape Point coastal loop.",
+        "notes": "Jutting deep into cold Gulf of Maine fog, Great Wass grows Labrador subarctic plants—crowberry, bakeapple, and stunted jack pines—yards from pink granite surf (no dogs/bikes/camping; drive slow through town). Walk counterclockwise at low tide.",
+        "gearTips": "Waterproof boots (boggy inland trail crossings), wind/rain shell even on sunny inland mornings, binoculars, and plenty of water.",
+        "secondaryCoords": "Great Wass Island TNC Trailhead parking: 44.49218, -67.59142",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.66034,
+          44.39084
+        ]
+      },
+      "properties": {
+        "id": "me-ag-33-lake-christopher-spring",
+        "order": 33,
+        "title": "Lake Christopher Roadside Artesian Spring (Bryant Pond)",
+        "region": "Western Mountains & Rangeley",
+        "category": "SCENIC",
+        "categoryLabel": "Roadside Artesian Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Year-round cold roadside spring marked with an orange 'Spring Parking' sign • Gravity-fed hillside pipes locals use for 5-gallon jugs and camp coffee • Easy water fill on the way to Grafton Notch or Mahoosuc Notch",
+        "directions": "From Bethel on US-2, drive south on ME-26 for 7.6 mi toward Bryant Pond/Woodstock (or north 1.5 mi from Bryant Pond village at 44.37840, -70.64590 along Lake Christopher). Watch closely along the roadside shoulder for the unmistakable orange highway sign reading 'Spring Parking' and pull cleanly into the gravel turnout beside the flowing iron pipes (44.39084, -70.66034).",
+        "notes": "Marked by an orange 'Spring Parking' sign along ME-26, Oxford County locals haul truck beds of five-gallon jugs here year-round for cold Mahoosuc foothill water (untreated; pull fully off traffic and mind winter pipe ice). Ideal camp coffee fill-up.",
+        "gearTips": "Bring wide-mouth water jugs and a funnel; natural roadside springs are untested by state health agencies — filter, boil, or drink at your own discretion.",
+        "secondaryCoords": "Bryant Pond Village Landmark (ME-26): 44.37840, -70.64590",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.13501,
+          44.57924
+        ]
+      },
+      "properties": {
+        "id": "me-ag-34-donnell-pond-schoodic-beach",
+        "order": 34,
+        "title": "Donnell Pond — Schoodic Beach Backcountry",
+        "region": "Downeast & Bold Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Sand Beach Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Half-mile white-sand beach on a clear Downeast mountain lake • Free walk-in and paddle-in Maine Public Lands campsites in the pines • Direct trail from the beach up bare 1,069-ft Schoodic Mountain",
+        "directions": "From Ellsworth, drive east on US-1 for 11.4 mi into Sullivan, turn left onto ME-183 north for 4.2 mi, then turn right onto gravel Schoodic Beach Rd (unsigned/small wooden Maine Public Lands sign). Follow the bumpy dirt woods road 1.8 mi to the dead-end lot, then hike 0.5 mi flat through tall white pines straight out onto the wide sand crescent of Schoodic Beach (or climb 1.3 mi up Schoodic Mountain Trail right from the beach).",
+        "notes": "Half an hour north of Acadia's August gridlock, this 15,000-acre reserve pairs a half-mile white-sand mountain beach with free first-come pine campsites (pack out all trash; unplowed rough road). Climb bare Schoodic Mtn for Cadillac sunsets.",
+        "gearTips": "Backpacking gear for first-come shoreline campsites, swimsuit, canoe/kayak (best launched from north end), and water filter.",
+        "secondaryCoords": "Donnell Pond North End Launch (Redman's Beach): 44.62412, -68.13648",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.09371,
+          44.63962
+        ]
+      },
+      "properties": {
+        "id": "me-ag-35-tunk-mountain-ridge",
+        "order": 35,
+        "title": "Tunk Mountain Pink-Granite Ridge",
+        "region": "Downeast & Bold Coast",
+        "category": "OVERLOOK",
+        "categoryLabel": "Pink-Granite Mountain & Tarn",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Bare pink-granite summit dome at 1,157 ft • Backcountry Salmon Pond tucked under steep cliffs • Open views over Tunk Lake, Donnell Pond, and Acadia's peaks",
+        "directions": "From Ellsworth, head northeast on ME-182 (Black Woods Scenic Byway) for 19.6 mi through Franklin and T10 SD (passing Tunk Lake's north shore) to the signed Hidden Ponds / Tunk Mountain Trailhead lot on the right (south) side of the highway. Hike 2.1 mi south past clear Little Long Pond and Mud Pond, climbing granite rock ladders and open pink ledges to the bare summit crest.",
+        "notes": "Glacier-polished pink granite just like Mount Desert Island, minus tour buses or parking reservations (zero cell signal; skip bare rock in storms). Late summer blankets the 1,157-ft crest in wild blueberries over 220-ft-deep Tunk Lake.",
+        "gearTips": "Grippy hiking shoes for steep boulder scrambles and wooden ladders, swimsuit for dipping in hidden Salmon Pond on the way down, and windbreaker.",
+        "secondaryCoords": "Tunk Mountain / Hidden Ponds Trailhead (ME-182): 44.65412, -68.10684",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.9783,
+          45.7915
+        ]
+      },
+      "properties": {
+        "id": "me-ag-36-debsconeag-ice-caves",
+        "order": 36,
+        "title": "Debsconeag Ice Caves (North Maine Woods)",
+        "region": "Katahdin, Baxter & Moosehead",
+        "category": "SCENIC",
+        "categoryLabel": "Wilderness Ice Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "p. 36",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Pitch-black granite talus cave with a wooden ladder inside 46,000-acre TNC land • Natural cold-air trap holding blue ice through August • Logging-road access just south of Abol Bridge",
+        "directions": "From Millinocket, drive northwest on the Golden Rd for 19.5 mi to Abol Bridge (45.83527, -68.96720), cross the West Branch Penobscot, and turn left onto rough unpaved Hurd Pond / Debsconeag Ice Caves access roads (follow Nature Conservancy wooden arrows closely for ~4.2 mi of rocky dirt track). Park at the small TNC clearing and hike 1.1 mi through spruce and beech woods to the gaping moss-draped boulder fissure (45.79150, -68.97830).",
+        "notes": "Winter cold sinks between house-sized Debsconeag granite blocks and stays locked in all summer. Switch on your headlamp, climb down the wooden ladder into the 100-ft cavern, and watch your breath fog beside blue ice during August heat.",
+        "gearTips": "High-clearance vehicle with full-size spare for rutted TNC logging spurs, bright headlamp PLUS backup light, warm fleece, grippy boots, and offline topo map (zero cell coverage).",
+        "secondaryCoords": "Abol Bridge / Golden Rd Turnoff Corridor: 45.83527, -68.96720",
+        "warning": "Slick ice, wet wooden ladder, and loose talus (don't go solo); logging trucks and muddy roads.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.093,
+          43.6814
+        ]
+      },
+      "properties": {
+        "id": "me-ag-37-jewell-island-wwii-camp",
+        "order": 37,
+        "title": "Jewell Island WWII Bunkers, Towers & Punchbowl Camp",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In WWII Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "p. 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Uninhabited 220-acre outer Casco Bay island, boat or sea kayak only (no ferry) • Abandoned WWII 5-story concrete fire-control towers, radar bunkers, and Battery 202 • Free first-come cliffside camping and The Punchbowl cove",
+        "directions": "No commercial ferry runs to Jewell Island — launch a touring sea kayak (15+ ft, experienced paddlers only; 7.5-mi open-bay island-hopping route) from Portland's East End Beach (43.66841, -70.24042) or private boat/water taxi from Casco Bay, landing inside sheltered Cocktail Cove on the northwest shore (43.68203, -70.09255). Climb the stone stairs into the spruce forest to reach free cliffside campsites, five-story concrete WWII observation towers, underground communications bunkers, and The Punchbowl rocky cove.",
+        "notes": "Portland Harbor's abandoned outer WWII defense ring now belongs to spruce, swells, and Maine Island Trail paddlers. Pack a bright headlamp for dark radar rooms and five-story spotting towers, then camp free on the cliff above The Punchbowl.",
+        "gearTips": "Sea kayak + spray skirt + VHF radio + marine chart, ALL fresh drinking water (zero potable water on the island), human-waste pack-out bags (Wag Bags per MITA rules), bright headlamp for underground bunkers, and stove.",
+        "secondaryCoords": "Cocktail Cove Boater Landing: 43.68203, -70.09255 | East End Beach Kayak Launch (Portland): 43.66841, -70.24042",
+        "warning": "Exposed Casco Bay crossing (55°F water, ferries, fog, tides); unlit WWII bunker drops/rebar.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.78504,
+          43.75002
+        ]
+      },
+      "properties": {
+        "id": "me-ag-38-fort-baldwin-wwii-batteries",
+        "order": 38,
+        "title": "Fort Baldwin WWII Batteries & Lookout",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Three concrete Endicott/WWII artillery batteries in coastal woods • Climbable WWII fire-control tower over the mouth of the Kennebec • Quieter hilltop site right above Fort Popham",
+        "directions": "From Bath on US-1, drive south on ME-209 for 14.8 mi all the way to Popham Beach village, then turn right onto Fort Baldwin Rd (just before Fort Popham). Drive 0.3 mi up the narrow paved hill to the small Fort Baldwin State Historic Site gate/lot, then walk 0.4 mi uphill along the old military road past mossy Batteries Cogan, Hawley, and Hardman to the tall concrete WWII observation tower on Sabino Hill.",
+        "notes": "Built in 1905 and revived in WWII to guard Bath Iron Works, three concrete batteries sit tucked in quiet Sabino Hill spruce right above Fort Popham. Climb the 5-story fire-control tower (bring a light, skip rusty rails, check ticks) for Kennebec views.",
+        "gearTips": "Flashlight for inspecting damp interior ammunition rooms, sturdy shoes for broken concrete and roots, and binoculars.",
+        "secondaryCoords": "Fort Baldwin Rd trailhead gate: 43.75182, -69.78742",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.6399,
+          44.17945
+        ]
+      },
+      "properties": {
+        "id": "me-ag-39-settlement-quarry-deer-isle",
+        "order": 39,
+        "title": "Settlement Quarry Preserve (Deer Isle)",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Granite Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "1900s pink-granite quarry cut into a Stonington hilltop • Stepped granite walls, rusted derrick iron, and flooded quarry pits • Ocean views over Stonington's Merchant Row islands",
+        "directions": "From Bucksport on US-1, drive south on ME-15 for 29.5 mi across the high Deer Isle Suspension Bridge to the southern tip of Deer Isle in Stonington. Turn left (east) onto Oceanville Rd for 0.6 mi to the signed Island Heritage Trust Settlement Quarry Preserve parking lot on the right. Walk 0.3 mi up the wide granite haul road straight into the amphitheater of split pink stone blocks and climb the upper rim trail.",
+        "notes": "Cut from 1902 into the 1980s for New York's Williamsburg Bridge, Grand Central, and the JFK Memorial, this sunlit Stonington hilltop preserve lets you wander towering pink-granite grout piles and drill seams overlooking Merchant Row islands.",
+        "gearTips": "Hiking shoes with firm soles for sharp granite grout tailings, binoculars for scanning Isle au Haut across the bay, and camera for golden-hour light on the pink stone.",
+        "secondaryCoords": "Settlement Quarry Parking (Oceanville Rd): 44.17536, -68.63975",
+        "warning": "Sheer unfenced quarry drops and cold flooded pits—stay off grout piles and never swim pits.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.6531,
+          44.0282
+        ]
+      },
+      "properties": {
+        "id": "me-ag-40-isle-au-haut-duck-harbor",
+        "order": 40,
+        "title": "Isle au Haut Backcountry & Duck Harbor",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-Only Island Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Acadia National Park's passenger-ferry-only outer island • Five oceanfront timber lean-tos at Duck Harbor • 18 miles of quiet sea-cliff trails facing open Atlantic",
+        "directions": "Drive ME-15 south to Stonington harbor on Deer Isle, park in the long-term ferry lot, and board the seasonal Isle au Haut Mail Boat passenger ferry (no cars allowed) for the 45-minute crossing across Merchant Row to Duck Harbor Landing (late June–early October; off-season land at Town Landing and hike 4.5 mi south). Follow the Western Head and Cliff Trails 4.2 mi around ocean headlands and rocky chasms.",
+        "notes": "Barely 1% of Acadia visitors take the Stonington mail boat out to Isle au Haut, keeping 18 miles of rail-free granite sea cliffs blissfully quiet. Book one of five oceanfront Duck Harbor lean-tos early or day-hike wild Western Head.",
+        "gearTips": "Carry all food and stove fuel from Stonington (virtually no stores on the island), water filter/purification, warm layers for sea fog, and rugged hiking boots.",
+        "secondaryCoords": "Stonington Mail Boat Pier: 44.15582, -68.66742",
+        "warning": "Mind the Stonington mail-boat return (missing it strands you); lean-tos require May–Oct booking.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.26975,
+          44.33448
+        ]
+      },
+      "properties": {
+        "id": "me-ag-41-sargent-mountain-pond-acadia",
+        "order": 41,
+        "title": "Sargent Mountain Pond & Giant Slide (Acadia)",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Tarn & Boulder Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 41",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Maine's first glacial lake uncovered after the Ice Age, at 1,100 ft • Steep Giant Slide boulder-canyon climb on MDI's quieter north slope • 1,373-ft bare granite summit without Cadillac Mountain crowds",
+        "directions": "On Mount Desert Island, drive ME-198 south from Somesville for 1.8 mi to the quiet gravel Parkman Mountain / Giant Slide parking lot on the left (east) side of the highway (Acadia park pass required). Hike the Giant Slide Trail 1.7 mi straight up a moss-choked boulder canyon and granite ledges to Sargent Mountain Pond on the high saddle, then climb 0.5 mi south to 1,373-ft Sargent Mountain's bare ocean-view dome.",
+        "notes": "Widely cited as Maine's very first lake uncovered as Ice Age glaciers retreated 15,000 years ago, this 1,100-ft granite tarn sits far from Jordan Pond traffic. Climb up MDI's rugged Giant Slide boulder canyon for crisp Somes Sound views.",
+        "gearTips": "Grippy approach shoes or hiking boots for steep boulder scrambles inside Giant Slide, Acadia park pass, 2L water, and wind shell.",
+        "secondaryCoords": "Parkman Mountain / Giant Slide parking (ME-198): 44.34218, -68.29542",
+        "warning": "No swimming in fragile glacial-relic pond; steep Giant Slide boulders get slick in rain.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.09337,
+          44.25619
+        ]
+      },
+      "properties": {
+        "id": "me-ag-42-maiden-cliff-camden-hills",
+        "order": 42,
+        "title": "Maiden Cliff & Megunticook Backcountry",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "OVERLOOK",
+        "categoryLabel": "800-Foot Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "800-foot vertical rock wall dropping to Megunticook Lake • 18-foot white wooden cross marking an 1864 cliff fall • Quiet 20-mile Camden Hills trail network away from the Mt. Battie auto road",
+        "directions": "From Camden on US-1, drive northwest on ME-52 (Mountain St) for 3.6 mi along the rocky shore of Megunticook Lake to the free Maiden Cliff Trailhead parking lot on the right (east) side of the highway. Climb the steep, rocky Maiden Cliff Trail 1.0 mi (800 ft gain) up tight switchbacks directly onto the cliff brink, then continue 1.8 mi east along the Ridge Trail to Ocean Lookout.",
+        "notes": "While tour buses grind up Mount Battie's auto road, this trail climbs an 800-ft quartzite wall above Megunticook Lake to an 18-ft white cross marking Elenora French's 1864 fall. Continue east on the Ridge Trail for quiet Penobscot Bay views.",
+        "gearTips": "Sturdy hiking boots, 2L water, and trekking poles for the steep rocky descent; pack a headlamp if catching sunset over Megunticook Lake.",
+        "secondaryCoords": "Maiden Cliff Trailhead Parking (ME-52): 44.24708, -69.08751",
+        "warning": "Unfenced sheer 800-ft drop beside the cross (hold kids/pets); icy ledges need spikes Nov–Apr.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.83646,
+          44.0572
+        ]
+      },
+      "properties": {
+        "id": "me-ag-43-lawsons-quarry-vinalhaven",
+        "order": 43,
+        "title": "Lawson's Quarry Swimming Hole (Vinalhaven)",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "SCENIC",
+        "categoryLabel": "Flooded Island Granite Quarry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep freshwater lake filling an abandoned 1800s granite quarry • Stepped cut-granite ledges for sunbathing and jumping in • Reached via the 75-minute Maine State Ferry across Penobscot Bay",
+        "directions": "From Rockland harbor, board the Maine State Ferry Service vessel (walk-on with bicycle or reserve vehicle spot ahead) for the 75-minute ride across Penobscot Bay to Vinalhaven Island. From Carver's Harbor village, bike or drive 1.1 mi east along Main St / East Main St, turn left onto Old Harbor / Quarry Rd (follow small town park signs for Lawson's Quarry), and walk 100 yards into the cut-stone swimming basin.",
+        "notes": "After Vinalhaven cut giant granite columns for NYC's St. John the Divine in the 1880s, springs flooded this stepped town quarry into an irresistible cold island swim hole (no lifeguard—scout submerged ledges first; respect neighbors). Bike to Lane's Island nearby.",
+        "gearTips": "Bicycle (bringing a bike on the Rockland ferry avoids steep car-reservation waitlists), swimsuit, water shoes for submerged cut ledges, and cash for island lobster rolls.",
+        "secondaryCoords": "Rockland Maine State Ferry Terminal: 44.10184, -69.10742",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.81694,
+          43.72873
+        ]
+      },
+      "properties": {
+        "id": "me-ag-44-morse-mountain-seawall-beach",
+        "order": 44,
+        "title": "Morse Mountain & Seawall Beach",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild Hike-In Barrier Beach",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Undeveloped 1.5-mile Atlantic barrier beach, foot access only • Two-mile walk across tidal salt marshes and forested Morse Mountain • Protected piping plover dunes with no condos, boardwalks, or cars",
+        "directions": "From Bath on US-1, drive south on ME-209 for 11.2 mi into Phippsburg, continue straight onto ME-216 (Small Point Rd) for 1.8 mi, and turn left onto Morse Mountain Rd 350 ft to the Bates-Morse Mountain Conservation Area gatehouse lot (43.74317, -69.82648; check live lot capacity at bmmparking.com before driving down!). Walk 2.0 mi south along the gravel conservation lane across the Sprague River tidal marsh and over forested Morse Mountain straight onto wild Seawall Beach (43.72873, -69.81694).",
+        "notes": "Protected by Bates College, a scenic two-mile foot walk over salt marshes and a 170-ft forested ridge filters out casual crowds, rewarding you with 1.5 miles of raw, condo-free Atlantic quartz sandbars and rolling surf at Seawall Beach.",
+        "gearTips": "Walking shoes plus sandals for the 4-mile round trip, plenty of drinking water (zero facilities on the beach), bug spray for greenhead flies in July, and binoculars.",
+        "secondaryCoords": "Bates-Morse Mountain Parking Lot (Morse Mtn Rd off ME-216): 43.74317, -69.82648",
+        "warning": "Marsh lane floods on 9.5+ ft tides; lot closes full (bmmparking.com); no dogs/bikes; plovers.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8836,
+          44.5905
+        ]
+      },
+      "properties": {
+        "id": "me-ag-45-mount-waldo-granite-quarry",
+        "order": 45,
+        "title": "Mount Waldo Abandoned Granite Quarry",
+        "region": "Midcoast & Acadia Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Mountain Granite Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1853 granite quarry high on a 1,064-ft mountain • Source of the cut stone used for nearby Fort Knox • Cut blocks, iron quarry spikes, and Penobscot Valley views",
+        "directions": "From Bucksport on US-1, cross the Penobscot Narrows Bridge into Prospect/Frankfort and drive north on US-1A 4.8 mi into Frankfort village. For the town-owned quarry pit, follow Mt. Waldo Rd to its gated dead-end (44.59365, -68.87538) and hike 0.5 mi steeply up the loose-shale quarry haul road straight into the 1853 granite works (44.59050, -68.88360). For the summit views, park at Maine Coast Heritage Trust's newer Murray Ln trailhead off Spout Hill Rd (44.57402, -68.88748) and climb 1.2 mi up blue-then-yellow blazes to the 1,060-ft open granite ledges.",
+        "notes": "Worked from 1853 for nearly a century, Mount Waldo supplied gray granite down the Penobscot for nearby Fort Knox and the Washington Monument. Sun-warmed benches still show black-powder drill seams facing east toward Mount Desert Island.",
+        "gearTips": "Sturdy boots for uneven fractured granite rubble, windbreaker for the open 1,000-foot summit ledges, and camera.",
+        "secondaryCoords": "Gated Mt. Waldo Rd Town Quarry Trailhead: 44.59365, -68.87538 | MCHT Mount Waldo Preserve (Murray Ln): 44.57402, -68.88748",
+        "warning": "Quarry swimming banned (submerged iron/rescues); respect upper private land; loose winter road.",
+        "sourceCredit": "Outland Adventure Guide (Maine)",
+        "stateCode": "me"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "nm_adventure_guide",
+  "metadata": {
+    "title": "Outland New Mexico Adventure Guide",
+    "stateCode": "nm",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — New Mexico",
+    "regions": [
+      "Gila Wilderness & Southwest",
+      "Jemez & Sangre de Cristo",
+      "Bisti & San Juan Basin",
+      "Lincoln, Sacramento & Guadalupe",
+      "El Malpais, Zuni & Central"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.26942,
+          33.29281
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-01-jordan-hot-springs-gila",
+        "order": 1,
+        "title": "Jordan Hot Springs (Middle Fork Gila)",
+        "region": "Gila Wilderness & Southwest",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear 94°F rock-walled soaking pool inside the Gila Wilderness (designated 1924) • 13-mile round-trip canyon trek with 20+ river crossings • Giant ponderosa and cottonwood riverside camping",
+        "directions": "From Silver City, take NM-15 north 43.2 mi up the winding mountain grades past Pinos Altos to the Gila Visitor Center / Middle Fork Trailhead (#157) near Gila Cliff Dwellings. Hike 6.5 mi upstream along Middle Fork Trail #157 (or take the higher mesa shortcut via Little Bear Canyon Trail #729 from TJ Corral to cut off river crossings) to the rock-walled travertine pool perched right above the north bank.",
+        "notes": "Aldo Leopold championed the Gila as America's first wilderness in 1924. Jordan pours out at 94°F into a chest-deep gravel pool under 400-foot volcanic cliffs—go in October when Middle Fork cottonwoods blaze solid yellow.",
+        "gearTips": "Quick-drying trail runners or closed-toe sandals for repeated knee-deep Gila crossings, trekking poles, backpacking gear for overnight stay, and water filter.",
+        "secondaryCoords": "TJ Corral / Little Bear Trailhead (#729): 33.21892, -108.25741",
+        "warning": "Check Middle Fork river gauges (melt/monsoons run deep); keep head above warm water.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.26832,
+          33.22721
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-02-lightfeather-hot-springs-gila",
+        "order": 2,
+        "title": "Lightfeather Hot Springs (Gila River)",
+        "region": "Gila Wilderness & Southwest",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Steaming 130°F hillside geothermal vents cooled in cobble-built river-edge pools • Accessible 1.5-mile round-trip river-wading hike • Gila volcanic cliffs a short hike from the Gila Cliff Dwellings corridor",
+        "directions": "From Silver City, drive 43.2 mi north on NM-15 to the Gila Visitor Center and park at the Middle Fork Trailhead (#157) just south of the Visitor Center bridge. Hike ~0.75 mi upstream along Trail #157, wading 3–4 shallow crossings of the Middle Fork Gila River until you smell sulfur and spot steam rising from mossy travertine ledges along the east canyon bank.",
+        "notes": "Skip Jordan's 13-mile haul: Lightfeather gets you soaking deep in Gila canyon country in under 30 minutes of wet-foot hiking. Locals stack river cobbles to mix scalding 130°F seeps with icy Gila current into a sweet 103°F soak.",
+        "gearTips": "Neoprene booties or sturdy river sandals for slippery mossy cobbles, trekking pole for icy river crossings, headlamp for dusk soaks, and dry towel.",
+        "secondaryCoords": "Middle Fork Trailhead (#157): 33.22541, -108.26612",
+        "warning": "Upper vents top 130°F—test pools first, and skip river crossings in high runoff.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.83204,
+          33.37702
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-03-catwalk-canyon-whitewater-gorge",
+        "order": 3,
+        "title": "Catwalk Canyon & Whitewater Creek Gorge",
+        "region": "Gila Wilderness & Southwest",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Gorge & Cascades",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Suspended steel catwalk bolted 25 feet above foaming Whitewater Creek cascades • Follows an 1897 gold-and-silver mill water pipeline through a sheer 250-foot rhyolite slot • Trail #207 continues into wild Gila backcountry beyond the catwalk",
+        "directions": "From Glenwood on US-180 (64 mi northwest of Silver City), turn east onto paved NM-174 (Catwalk Rd) and drive 5.0 mi straight up the narrowing forested canyon to the Gila NF Catwalk Recreation Area parking lot ($3 day-use fee). Follow the 1.1-mile steel catwalk bolted to the canyon walls above Whitewater Creek cascades, then keep hiking past the metal end-gate onto dirt Whitewater Trail (#207) toward Gold Dust Trail.",
+        "notes": "1893 miners bolted an 18-inch iron mill pipeline straight to these vertical cliffs and walked the wet pipe to patch leaks. Most folks stop where the steel catwalk ends; push 1.5 miles up Trail #207 for quiet swimming holes.",
+        "gearTips": "Grippy trail shoes (steel grating gets slick with waterfall spray), light rain shell during high spring runoff, and water filter if continuing up Trail #207.",
+        "secondaryCoords": "Catwalk Recreation Area Trailhead: 33.37302, -108.84171",
+        "warning": "Narrow gorge funnels monsoon flash floods fast—leave if water muddies ($3 fee).",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.79417,
+          33.39667
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-04-mogollon-ghost-town-fannie-mill",
+        "order": 4,
+        "title": "Mogollon Ghost Town & Fannie Mill Ruins",
+        "region": "Gila Wilderness & Southwest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1880s gold-and-silver boomtown wedged inside a tight 6,700-foot Mogollon canyon • Rusted corrugated-iron ruins of the Little Fannie Mill up on the hillside • Gateway to rugged Bursum Road (NM-159) high-country overland",
+        "directions": "From Alma on US-180 (5 mi north of Glenwood), turn east onto NM-159 (Bursum Rd). Climb 8.9 mi up narrow, cliff-hugging paved switchbacks with zero guardrails (not suitable for trailers or large RVs) until the road plunges straight down into the wooden false-front ghost canyon of Mogollon; continue 1.5 mi up rough dirt NM-159 past town to view the hillside Fannie Mill ruins from the public highway.",
+        "notes": "Mogollon pulled $20 million in silver and gold while dodging Apache raids, floods, and five fires, leaving stone vaults and a hilltop cemetery. Eastbound unpaved NM-159 climbs over 9,000-foot Sandy Point into piney Gila trailheads.",
+        "gearTips": "High-clearance vehicle if continuing east past Mogollon up dirt NM-159 toward Willow Creek/Snow Lake, camera, and warm layers.",
+        "secondaryCoords": "Little Fannie Mill roadside viewpoint: 33.40412, -108.78634",
+        "warning": "Stay on public NM-159—cabins and Fannie Mill/shafts are private; closes in winter snow.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.77861,
+          32.95251
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-05-hillsboro-peak-fire-lookout",
+        "order": 5,
+        "title": "Hillsboro Peak Fire Lookout (Black Range)",
+        "region": "Gila Wilderness & Southwest",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Historic 1933 steel fire lookout perched atop the 10,011-ft Black Range crest • 10.6-mile ridge-top hike along the scenic Crest Trail (#79) from Emory Pass • Wide views across both the Rio Grande Valley and the Gila Wilderness",
+        "directions": "From Hillsboro on NM-152, climb west 16.4 mi up the twisting paved switchbacks to Emory Pass Vista (8,228 ft) and park at the Crest Trailhead (#79) on the north side of the pass. Hike north 5.3 mi along Black Range Crest Trail #79 — passing through aspen groves, fire-regenerating meadows, and open ridge overlooks — straight to the 10,011-ft summit and steel lookout tower.",
+        "notes": "This unstaffed 1933 steel lookout somehow survived both the 2013 Silver Fire and 2022 Black Fire on the Aldo Leopold Wilderness spine. Crest Trail #79 runs through bright burn-scar aspens with elk, hawks, and 360-degree views.",
+        "gearTips": "3L+ water (trail ridge is completely dry), trekking poles, sun protection across open burn sections, and rain shell for summer monsoons.",
+        "secondaryCoords": "Emory Pass Trailhead (NM-152): 32.91254, -107.76642",
+        "warning": "Watch 2022 burn dead snags in wind and severe lightning July–Sept—descend early.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.56751,
+          32.71498
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-06-lake-valley-ghost-town-blm",
+        "order": 6,
+        "title": "Lake Valley Ghost Town & Bridal Chamber",
+        "region": "Gila Wilderness & Southwest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "BLM Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Completely public BLM-managed 1880s silver boomtown with preserved schoolhouse, chapel, and assay ruins • Site of the 1881 'Bridal Chamber' — a single cave pocket that yielded 2.5 million oz of silver • Zero crowds along lonely NM-27",
+        "directions": "From Hatch on I-25, drive west on NM-26 for 14.5 mi to Nutt, then turn north onto paved NM-27 (Lake Valley Back Country Byway) for 12.8 mi to the signed BLM Lake Valley Historic Townsite turnoff on the right. Drive 0.4 mi up the gravel entry lane to the restored 1904 schoolhouse parking lot and self-guided walking trail through the ruins.",
+        "notes": "In 1881 miners broke into the 'Bridal Chamber'—a cave lined with pure silver sawed out in blocks—before the 1893 crash emptied town. The BLM opens the free chapel and schoolhouse Thu–Mon (9–4); stay outside fenced shafts.",
+        "gearTips": "Sturdy walking shoes, wide-brimmed hat, binoculars for scanning nearby Cookes Peak, and extra fuel (zero services along NM-27).",
+        "secondaryCoords": "NM-27 / Lake Valley gravel entrance: 32.71241, -107.57182",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.64583,
+          32.46556
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-07-fort-cummings-ruins-cookes-spring",
+        "order": 7,
+        "title": "Fort Cummings Ruins & Cooke's Spring",
+        "region": "Gila Wilderness & Southwest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Frontier Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Crumbling 1863 adobe walls of New Mexico's only fully walled U.S. Cavalry fort • Perennial desert spring along the old Butterfield Overland Stage route • 8,408-ft Cookes Peak rising straight overhead",
+        "directions": "From Deming, drive northeast on NM-26 for 13.8 mi to Florida (milepost 14) and turn left (north) onto graded dirt County Road A019 (Cookes Canyon / Fort Cummings Rd). Follow CR A019 north-northwest for 6.4 mi past rocky cattle guards and sandy arroyos (high-clearance recommended beyond the ranch crossing) straight to the BLM Fort Cummings interpretive kiosk, standing adobe quadrangle walls, and spring ruins.",
+        "notes": "Buffalo Soldiers of the 9th Cavalry garrisoned this walled 1863 adobe fort beside the only reliable spring for 60 miles. Walk 200 yards southwest to find Butterfield Stage station stone ruins and carved pioneer graffiti.",
+        "gearTips": "High-clearance vehicle for washboard and sandy dips on CR A019, sturdy boots, plenty of water, and offline BLM parcel maps.",
+        "secondaryCoords": "Cooke's Spring & Butterfield Station ruins: 32.46278, -107.64861",
+        "warning": "CR A019 washes turn impassable in monsoons; never climb adobe walls or take relics.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.96472,
+          31.97194
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-08-kilbourne-hole-volcanic-maar",
+        "order": 8,
+        "title": "Kilbourne Hole Volcanic Maar & Peridot Dig",
+        "region": "Gila Wilderness & Southwest",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Crater & Rockhounding",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1.7-mile-wide volcanic maar crater where Apollo astronauts ran geology training • Public BLM rockhounding for green mantle peridot (olivine) bombs • Stark Chihuahuan Desert dispersed rim camping",
+        "directions": "From Las Cruces, take I-10 west 21 mi to Exit 116 (NM-549 / Corralitos), or head west from El Paso/Santa Teresa via County Rd A011 / A003 (Aden/Kilbourne dirt road, ~25 mi rough washboard and deep sand). Follow BLM signs northwest along County Rd A011 across the Potrillo Volcanic Field to the eastern basalt rim overlooking the 300-foot-deep crater floor.",
+        "notes": "An 80,000-year-old magma-groundwater steam blast hurled chunks of Earth's upper mantle straight onto this crater rim where Apollo crews trained. Crack weathered black basalt bombs on the east rim for bright green peridot crystals.",
+        "gearTips": "High-clearance 4WD for deep sand drifts along CR A011/A003, 3-lb crack hammer, safety glasses (basalt splinters like razor glass), tough gloves, and full spare tire.",
+        "secondaryCoords": "Kilbourne Hole East Rim Peridot Slope: 31.96942, -106.95981",
+        "warning": "Deep sand traps, zero cell, and Mojave rattlers; personal hand-tool collecting only.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.92196,
+          33.47918
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-09-cosmic-campground-dark-sky",
+        "order": 9,
+        "title": "Cosmic Campground Dark Sky Sanctuary",
+        "region": "Gila Wilderness & Southwest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dark Sky Sanctuary Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "North America's FIRST certified International Dark Sky Sanctuary (Bortle Class 1) • 360-degree unobstructed horizon with four concrete telescope pads • Free primitive Gila National Forest camping miles from the nearest town glow",
+        "directions": "From Alma on US-180 (69 mi northwest of Silver City), drive north on US-180 for 8.2 mi to just north of milepost 35 and turn west onto the signed gravel access road for Cosmic Campground. Follow the short 0.3-mile dirt loop onto the open juniper plateau with designated primitive campsites and concrete observing pads.",
+        "notes": "Over 40 miles from the nearest stoplight, North America's first certified Dark Sky Sanctuary runs true Bortle Class 1—the Milky Way casts shadows on moonless fall nights. Bring your own water and use red lights only after dusk.",
+        "gearTips": "Red-beam headlamp (never shine white lights at night), binoculars or portable telescope, warm sleeping bag (5,600 ft desert nights drop sharply), and self-contained water.",
+        "secondaryCoords": "US-180 / Cosmic Campground turnoff: 33.47852, -108.91841",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.64592,
+          35.93811
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-10-san-antonio-hot-springs-jemez",
+        "order": 10,
+        "title": "San Antonio Hot Springs (Jemez NF)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Tiered 100–105°F rock-lined soaking pools perched high on a pine-forested volcanic mountainside • Wide views down across the San Antonio Creek canyon • Quiet 5-mile walk/bike when FR 376 winter gate is locked",
+        "directions": "From Jemez Springs, drive north on NM-4 for 11.4 mi to La Cueva and turn left (west) onto NM-126 for 7.2 mi to FR 376 (signed San Antonio / Porter Landing). Turn left onto dirt FR 376 and drive 5.2 mi south to the trailhead pullout (when the winter gate at NM-126 is locked, park at the gate and hike/mountain bike/ski 5.0 mi each way). From the FR 376 parking lot, hike 0.6 mi up the steep rocky switchback path straight to the steaming hillside pools.",
+        "notes": "Perched at 8,300 feet on Valles Caldera's western flank, mossy stone pools cascade down the slope from 106°F at the top vent to 98°F below. Skiing or snowshoeing the quiet 5-mile closed road in winter is a classic local outing.",
+        "gearTips": "High-clearance vehicle for rutted FR 376 (open roughly May–Nov), mountain bike or snowshoes when gated, headlamp, and microspikes for icy trail steps in winter.",
+        "secondaryCoords": "NM-126 / FR 376 gate parking: 35.99342, -106.67891",
+        "warning": "FR 376 gates close in winter snow/mud (5-mi hike/ski); keep head above warm water.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.60661,
+          35.81261
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-11-jemez-falls-east-fork-gorge",
+        "order": 11,
+        "title": "Jemez Falls & East Fork Volcanic Gorge",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "WATERFALL",
+        "categoryLabel": "Volcanic Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "70-foot drop into a volcanic tuff canyon — tallest waterfall in the Jemez Mountains • Hidden cold-water swimming pools right above the brink • Connected via East Fork Trail (#137) to McCauley Warm Springs",
+        "directions": "From Jemez Springs, drive northeast on NM-4 past La Cueva for 14.5 mi to milepost 32 and turn right (south) onto FR 133 (Jemez Falls Rd). Drive 1.2 mi to the Jemez Falls Campground / Trailhead parking lot, then hike 0.3 mi through tall ponderosas to the canyon rim overlook; follow the rugged user paths upstream above the brink for secret cascades or link 2.5 mi west along East Fork Trail #137.",
+        "notes": "Carved straight into 1.2-million-year-old Bandelier volcanic tuff, Jemez Falls booms in May snowmelt and glows yellow with aspen in October. Link East Fork Trail #137 downstream past clear basalt pools to McCauley Warm Springs.",
+        "gearTips": "Grippy trail shoes for wet volcanic tuff ledges, light jacket at 8,000 ft elevation, and swimwear if continuing downstream along East Fork pools.",
+        "secondaryCoords": "McCauley Warm Springs (via Trail #137): 35.82001, -106.62702",
+        "warning": "Unfenced 70-ft slick volcanic brink with fatal slips—stay well back from ledges.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.76399,
+          35.7317
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-12-gilman-tunnels-guadalupe-box",
+        "order": 12,
+        "title": "Gilman Tunnels & Guadalupe Box (FR 376)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Tunnels & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin 1920s logging railroad tunnels blasted straight through vertical pink Precambrian granite cliffs • Sheer granite walls of the Guadalupe Box dropping straight to a clear trout creek • Backcountry shelf road climbing into the Jemez high country",
+        "directions": "From San Ysidro on US-550, drive north on NM-4 for 5.2 mi and turn left (west) onto NM-485 just past Jemez Pueblo. Follow paved NM-485 northwest 6.8 mi through red mesa canyons as it transitions seamlessly into Forest Road 376 (Guadalupe Box) and plunges directly through both dynamited rock tunnels perched right above the rushing Rio Guadalupe.",
+        "notes": "Blasted in 1924 to haul old-growth ponderosa logs down the Jemez, these twin granite bores carry one-lane dirt traffic right above the Guadalupe Box. Pull off past the second tunnel to wade cool trout pools under sheer pink walls.",
+        "gearTips": "High-clearance vehicle if continuing north on unpaved FR 376 all the way toward San Antonio Hot Springs, headlamp for walking the tunnel edges, and fly rod for brown trout.",
+        "secondaryCoords": "NM-4 / NM-485 turnoff near Jemez Pueblo: 35.65421, -106.73184",
+        "warning": "Blind one-lane tunnels—honk first; watch rockfall and winter snow north on FR 376.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.63716,
+          35.99311
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-13-trampas-lakes-pecos-wilderness",
+        "order": 13,
+        "title": "Trampas Lakes Alpine Basin (Pecos Wilderness)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Wilderness Lakes",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin glacial cirque lakes at 11,420 feet below 12,800-foot Truchas ridges • Fraction of the crowds found at Lake Katherine or Williams Lake • Prime Rio Grande cutthroat trout fishing and alpine camping",
+        "directions": "From Las Trampas on NM-76 (High Road to Taos), turn east onto dirt FR 207 (Trampas Canyon Rd) right beside the historic adobe church. Follow rocky, washboarded FR 207 east 7.2 mi up the forested canyon to the Trampas Lakes Trailhead (#31) at 8,700 ft. Hike 5.8 mi one-way (2,700 ft climb) up steep spruce-fir switchbacks through Pecos Wilderness straight into the twin glacial bowls.",
+        "notes": "On the quieter north edge of Pecos Wilderness, a 2,700-foot climb reaches twin snowmelt basins where bighorn sheep work the talus. Camp 200+ feet back in the firs, dodge afternoon storms, or push 0.5 mile up to lonely Hidden Lake.",
+        "gearTips": "High-clearance vehicle helpful for rocky final miles of FR 207, 20°F sleeping bag (freezing nights even in July), bear-hang food bag, ultralight fly rod, and rain shell.",
+        "secondaryCoords": "Trampas Lakes Trailhead (#31): 36.04682, -105.69412",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.41695,
+          36.55686
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-14-wheeler-peak-nm-highpoint",
+        "order": 14,
+        "title": "Wheeler Peak — New Mexico Highpoint (13,161 ft)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest peak in New Mexico (13,161 ft) on the Sangre de Cristo crest • Glacial basin of Williams Lake plus marmots and bighorn sheep on the ridge • Views north into southern Colorado's San Juans",
+        "directions": "From Taos, take US-64 north 4.5 mi, turn right onto NM-150 for 14.8 mi up Taos Ski Valley canyon to the top parking area (9,350 ft). Follow signed Williams Lake Trail (#62) 2.0 mi to the glacial basin, then climb the steep rocky Wheeler Peak Trail (#90) 2.1 mi up talus switchbacks to the 13,161-ft summit (alternate longer 7.3-mi ridge route climbs via Bull-of-the-Woods Trail #90).",
+        "notes": "New Mexico's highpoint runs along an airy ridge above 12,000 feet where bighorn sheep regularly bed right beside the path. Start around 5:30 AM to beat midday storms and catch sunrise over the Taos Plateau and Rio Grande Gorge.",
+        "gearTips": "Windproof jacket, fleece, gloves/beanie year-round, trekking poles for steep scree descents, 3.5L water, and microspikes if climbing before late June.",
+        "secondaryCoords": "Williams Lake Trailhead (#62): 36.59312, -105.45484",
+        "warning": "Clear the 13,161-ft ridge before noon July–Sept lightning; pace for altitude.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.72556,
+          36.51333
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-15-manby-stagecoach-hot-springs",
+        "order": 15,
+        "title": "Manby (Stagecoach) Hot Springs Ruins (Rio Grande)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "SCENIC",
+        "categoryLabel": "Gorge Hot Spring & Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear 97°F rock pools framed by 1900s stone bathhouse ruins right on the Rio Grande • Scenic 2-mile riverside boulder hike south from John Dunn Bridge (passing Black Rock Hot Springs) • Colorful history of eccentric British promoter Arthur Manby",
+        "directions": "From Taos, head north on NM-522 for 9.5 mi to Arroyo Hondo (near milepost 5.3 north of US-64) and turn left (west) onto County Rd B007 (John Dunn Bridge Rd). Wind 3.6 mi down steep gorge switchbacks to the BLM John Dunn Bridge parking area at river level. Hike ~2.0 mi south along the rocky east-bank riverside fisherman's trail (moderate boulder scrambling) straight to the stone bathhouse ruins — DO NOT attempt the older Tune Dr rim shortcut, which crosses closed private land.",
+        "notes": "Eccentric promoter Arthur Manby built a stone spa here around 1900 before his bizarre 1929 decapitation in Taos. Three clear 97°F stone-walled pools sit right beside the Rio Grande—hit nearby Black Rock Hot Springs on the walk in.",
+        "gearTips": "Sturdy lugged hiking boots for the 4-mile round-trip basalt boulder scramble along the river, headlamp for dusk return hikes, swimwear, and 2L water.",
+        "secondaryCoords": "John Dunn Bridge BLM parking: 36.53495, -105.70871",
+        "warning": "Tune Dr rim trail is closed private land—use BLM John Dunn trail; don't dunk head.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.68512,
+          36.65714
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-16-la-junta-point-wild-rivers",
+        "order": 16,
+        "title": "La Junta Point Rim Overlook (Wild Rivers)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Rim Overlook & Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer 800-foot black basalt prow overlooking the roaring confluence of the Red River and Rio Grande • Primitive rim-edge BLM campgrounds right above the gorge • Steep 1.2-mile trail dropping straight down to hidden Big Arsenic Springs",
+        "directions": "From Questa on NM-522, drive north 3.0 mi to Cerro and turn west onto NM-378 (Wild Rivers Back Country Byway). Follow paved NM-378 across flat sagebrush mesa for 12.6 mi to the BLM Wild Rivers visitor kiosk, then loop south 3.4 mi out to La Junta Point Campground and Overlook at the tip of the volcanic peninsula.",
+        "notes": "At the nose of La Junta Point, the Taos Plateau splits 800 feet straight down where the Red River crashes into the Rio Grande. Hike nearby Big Arsenic Trail to cold springs pouring out of basalt beside Archaic petroglyphs.",
+        "gearTips": "Windproof tent stakes for exposed basalt rim gusts, binoculars for spotting bighorn sheep and golden eagles below, sturdy hiking boots for gorge trails, and water supply.",
+        "secondaryCoords": "Big Arsenic Springs Trailhead: 36.68841, -105.68215",
+        "warning": "Unfenced sheer 800-ft basalt drops—keep kids/dogs close; snow closes outer loop.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.21528,
+          35.86194
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-17-tsankawi-mesa-ruins-bandelier",
+        "order": 17,
+        "title": "Tsankawi Mesa Ruins & Prehistoric Cavates",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Unexcavated Mesa Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Centuries-old human footpaths worn 18 inches deep straight into solid white volcanic tuff • Unexcavated 350-room Ancestral Puebloan village on an open mesa top • Wooden ladders climbing sheer cliff bands past carved cavate dwellings and petroglyphs",
+        "directions": "From Pojoaque on US-84/285, drive west on NM-502 for 11.8 mi climbing toward Los Alamos to the junction with NM-4 (White Rock). Turn south onto NM-4 for just 0.3 mi and pull into the signed Tsankawi gravel parking lot on the east side (Bandelier NM entrance fee/pass applies). Walk the quiet 1.5-mile loop climbing three wooden ladders up onto the mesa top.",
+        "notes": "While buses pack Frijoles Canyon, this ancestral San Ildefonso Pueblo mesa stays unexcavated with sherds and obsidian lying right where people left them 500 years ago. Stay on the knee-deep tuff footpaths and check Bandelier alerts.",
+        "gearTips": "Grippy closed-toe shoes for steep wooden ladders and slick sandy tuff grooves, sun hat, and America the Beautiful / Bandelier pass.",
+        "secondaryCoords": "NM-4 Tsankawi Trailhead parking: 35.86012, -106.22481",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.68052,
+          36.37801
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-18-chama-river-canyon-fr151",
+        "order": 18,
+        "title": "Chama River Canyon Wilderness Portal (FR 151)",
+        "region": "Jemez & Sangre de Cristo",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon Road & River Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "13-mile remote canyon dirt road winding beneath 1,500-foot crimson, gold, and purple Jurassic cliffs • Wild & Scenic Rio Chama river camping and fly-fishing access • Secluded Benedictine Monastery of Christ in the Desert tucked at road's end",
+        "directions": "From Abiquiu on US-84, drive northwest 12.8 mi past Ghost Ranch toward Chama and turn left (west) onto signed Forest Road 151 (between mileposts 224 and 225, just past Big Eddy). Follow unpaved FR 151 for 13.0 mi winding deep inside the rainbow-walled Rio Chama gorge past dispersed river clearings and canyon trailheads all the way to the wilderness boundary near the Monastery.",
+        "notes": "Towering red, purple, and gold Jurassic cliffs rise straight over the slow bends of the Rio Chama while rafters pull out upstream. Camp free in signed Santa Fe NF river clearings and keep noise low near the monastery at road's end.",
+        "gearTips": "High-clearance vehicle (4WD essential if rain hits the slick clay bends), fly-fishing rod for wild brown trout, plenty of drinking water, and offline Santa Fe NF MVUM maps.",
+        "secondaryCoords": "US-84 / FR 151 turnoff: 36.34082, -106.51241",
+        "warning": "FR 151 turns grease-slick wet—skip past Big Eddy in rain; respect monastery grounds.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.25194,
+          36.25912
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-19-bisti-denazin-cracked-eggs",
+        "order": 19,
+        "title": "Bisti / De-Na-Zin Badlands & Cracked Eggs",
+        "region": "Bisti & San Juan Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Hoodoo Badlands Wilderness",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "45,000 acres of trailless hoodoo fins, petrified logs, and the 'Cracked Eggs' concretions • Free public BLM wilderness with no permits or gates • Pitch-black night skies for backcountry camping",
+        "directions": "From Farmington, drive south on NM-371 for 36.5 mi (just past milepost 70) and turn left (east) onto graded gravel San Juan County Rd 7297 (signed Bisti Badlands). Follow CR 7297 east 2.0 mi to a T-junction, turn left (north) for 1.1 mi to the BLM South Trailhead parking loop and kiosk (pin location). Cross the wooden fence stile and navigate east ~1.5 mi into the main wash toward the 'Cracked Eggs' concretions (~36.2674, -108.2237).",
+        "notes": "Once a swampy dinosaur delta 70 million years ago, Bisti's eroded shale and coal seams sculpt mushroom hoodoos and hollowed 'cracked eggs.' There are zero signs inside—drop offline GPS pins before wandering into the washes.",
+        "gearTips": "Offline GPS/Outland Maps pin-drop breadcrumbing, sturdy boots, 3L+ water, tripod + headlamp for sunset-to-starlight hikes, and windproof tent if camping in the open washes.",
+        "secondaryCoords": "Cracked Eggs Hatchery formation: 36.26745, -108.22365",
+        "warning": "Zero trails and tire-locking wet clay; taking fossils or petrified wood is illegal.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.92068,
+          36.13967
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-20-ah-shi-sle-pah-hoodoos",
+        "order": 20,
+        "title": "Ah-Shi-Sle-Pah Wilderness Hoodoo Badlands",
+        "region": "Bisti & San Juan Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Badlands & Fossils",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Banded clay badlands and mushroom hoodoos with a fraction of Bisti's foot traffic • Cretaceous dinosaur fossil beds (where Pentaceratops was excavated) • Vivid purple, ochre, and ivory eroded hills",
+        "directions": "From Bloomfield on US-550, drive south 41.5 mi to County Rd 7900 (Chaco Canyon turnoff) and turn right (west). Follow CR 7900 for 5.0 mi, turn right (north) onto dirt CR 7870 for 9.4 mi, then turn west onto rough two-track CR 7650 for 4.2 mi (crossing sandy arroyos) straight to the tiny BLM fence pullout overlooking the Ah-Shi-Sle-Pah basin; hike north 0.6 mi into the primary hoodoo amphitheater.",
+        "notes": "Tucked halfway between Bisti and Chaco, Ah-Shi-Sle-Pah stays nearly empty thanks to unsigned sandy gas-field tracks. Drop off the rim into white-capped hoodoos, petrified stumps, and striped clay domes that glow orange late in the day.",
+        "gearTips": "High-clearance 4WD for sandy ruts on CR 7870/7650, offline maps (zero cell reception), spare tire, plenty of water, and wide-angle camera lens.",
+        "secondaryCoords": "Ah-Shi-Sle-Pah Hoodoo Basin core: 36.16668, -107.91729",
+        "warning": "Never drive these dirt roads if rain threatens (clay locks wheels); leave fossils.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.11521,
+          36.30332
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-21-de-na-zin-badlands-petrified-forest",
+        "order": 21,
+        "title": "De-Na-Zin Badlands & Giant Petrified Forest",
+        "region": "Bisti & San Juan Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Badlands & Fossils",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Wilder, near-empty eastern unit of Bisti/De-Na-Zin Wilderness with crimson-and-black banded cliffs • Giant 60-foot Cretaceous petrified logs weathering straight out of shale hillsides • Free primitive BLM backcountry camping with zero trails",
+        "directions": "From Bloomfield on US-550, drive south 23.0 mi to Huerfano Trading Post (milepost 126) and turn right (west) onto graded gravel San Juan County Rd 7500. Follow CR 7500 west-southwest 11.4 mi across oil-patch flats and sandy arroyos (high-clearance strongly advised after rain) to the small signed BLM De-Na-Zin Trailhead gate on the south side; cross the fence stile and hike cross-country south and west 1.5–3 mi into the striped shale washes.",
+        "notes": "Bisti South draws the crowds (and Alien Throne collapsed in Oct 2026 storms), while De-Na-Zin stays wide open. Drop off the north bench into red, gray, and charcoal badlands strewn with 60-foot Cretaceous petrified logs and fins.",
+        "gearTips": "High-clearance 4WD for sandy/rutted CR 7500, offline GPS breadcrumb navigation (zero trails or cairns), sturdy boots, 3L+ water, and windproof tent if camping free inside the wilderness.",
+        "secondaryCoords": "De-Na-Zin western petrified log wash: 36.28642, -108.13815",
+        "warning": "CR 7500 turns axle-deep clay mud in any rain; taking petrified wood is illegal.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.90923,
+          36.99778
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-22-cox-canyon-natural-arch",
+        "order": 22,
+        "title": "Cox Canyon Natural Arch (Aztec Arches)",
+        "region": "Bisti & San Juan Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Hidden Natural Arch",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Massive 70-foot free-standing sandstone arch perched high on a cedar ridge right along the Colorado border • Part of the little-known BLM Aztec Arches backcountry cluster (300+ arches) • Few visitors and wide views across the Animas Valley",
+        "directions": "From Aztec, drive north on US-550 for 12.1 mi past Cedar Hill to milepost 173.4 (just 0.4 mi south of the Colorado state line) and turn right (east) onto graded dirt BLM Road 2300 (Cox Canyon Rd). Follow BLM 2300/2310 winding east ~4.2 mi across sandy oil-field service roads to the signed Cox Canyon Arch pullout, then hike 0.4 mi steeply up the rocky slickrock cedar slope straight to the arch.",
+        "notes": "This BLM oil-and-gas country hides 300+ sandstone arches with none of Moab's crowds, and 70-foot Cox Canyon Arch is a standout. Link it with nearby Octopus Arch or Rooftop Arch off the same dirt network for a full 4x4 day.",
+        "gearTips": "High-clearance 4WD for sandy ruts and ledges on BLM 2300/2310, offline BLM maps (gas-well road maze is confusing), sturdy hiking shoes, and water.",
+        "secondaryCoords": "US-550 / BLM 2300 turnoff: 36.99412, -107.87124",
+        "warning": "Watch fast oil-field trucks on blind BLM 2300 hills; clay turns slick when wet.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.61671,
+          36.54702
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-23-crow-canyon-petroglyphs-dinetah",
+        "order": 23,
+        "title": "Crow Canyon Petroglyphs & Dinétah Pueblitos",
+        "region": "Bisti & San Juan Basin",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Petroglyphs & Stone Pueblitos",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Sandstone canyon walls covered in 1700s Navajo Ye'ii panels and Ancestral Puebloan petroglyphs • Defensive hilltop stone fortress 'pueblitos' built during the Pueblo Revolt era • Heart of sacred ancestral Dinétah homeland",
+        "directions": "From Bloomfield, drive east on US-64 for 11.4 mi to Blanco and turn south onto NM-575 / County Rd 4450 across the San Juan River. Follow CR 4450 south-southeast ~19 mi down Largo Canyon (passing sandy washes and signed BLM Largo/Crow Canyon junctions) to the mouth of Crow Canyon; high-clearance 4WD is required to push ~2.5 mi up sandy Crow Canyon wash to the main BLM interpretive panels and rock-art cliff walls.",
+        "notes": "In the heart of Dinétah, 17th- and 18th-century Navajo artists pecked horned Ye'ii figures, warriors, and star panels into sandstone canyon walls. Look for nearby hilltop masonry pueblitos perched on narrow cliff outcrops.",
+        "gearTips": "High-clearance 4WD for deep sandy washes in Largo and Crow canyons, binoculars for upper cliff panels, offline maps, full spare tire, and 4L water.",
+        "secondaryCoords": "Largo Canyon / Crow Canyon wash turnoff: 36.57842, -107.62415",
+        "warning": "Washes flash flood and trap tires in sand; sacred site—never touch rock art.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.00271,
+          36.08161
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-24-penasco-blanco-supernova-chaco",
+        "order": 24,
+        "title": "Peñasco Blanco & Supernova Pictograph (Chaco)",
+        "region": "Bisti & San Juan Basin",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ancient Great House & Rock Art",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Famous AD 1054 Crab Nebula supernova pictograph painted beneath a sandstone overhang • Unexcavated oval Chacoan Great House commanding 360-degree badland views • 7.4-mile quiet backcountry canyon & rim hike far past the main loop crowd",
+        "directions": "From US-550 near Nageezi (milepost 112.5), turn southwest onto County Rd 7900 (signed Chaco Culture NHP) and drive 21 mi (final 13 mi are washboard dirt CR 7950) into the national park. Leave your vehicle at the Casa Chiquita / Peñasco Blanco Trailhead at the northwest corner of the paved canyon loop, register for the free trail permit at the box, and hike 3.7 mi one-way west along the canyon floor past the Supernova Pictograph panel before climbing the slickrock switchbacks to the mesa-top ruin.",
+        "notes": "Skip Pueblo Bonito's crowds for this quiet 7.4-mile canyon hike to an unexcavated oval Great House. Halfway out, crane your neck under a high overhang for the AD 1054 supernova pictograph—avoid dirt CR 7950 after heavy rain.",
+        "gearTips": "High-clearance vehicle helpful for notorious washboard on CR 7950, binoculars to view the high supernova overhang clearly, sun hat, and 3L+ water.",
+        "secondaryCoords": "Supernova Pictograph Overhang: 36.07782, -107.98841",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.86261,
+          36.54561
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-25-angel-peak-scenic-area-rim",
+        "order": 25,
+        "title": "Angel Peak Scenic Area & Rim Camp",
+        "region": "Bisti & San Juan Basin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Badlands Overlook & Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "600-foot sheer drop-off staring down into the multicolored labyrinth of Kutz Canyon badlands • 6,988-ft jagged Angel Peak spire rising off the canyon floor • Free primitive BLM rim-edge camping",
+        "directions": "From Bloomfield, drive south on US-550 for 12.2 mi (near milepost 138) and turn left (east) onto signed County Rd 7175 (Angel Peak Scenic Area Rd). Follow the graded gravel road 6.4 mi along the narrow mesa rim past three scenic overlooks to the primitive BLM campground perched directly above the Kutz Canyon badlands.",
+        "notes": "Most US-550 drivers zoom right past this 600-foot drop into striped Nacimiento clay badlands below Angel Peak spire. Camp free near the rim (watch kids by the crumbling clay lip) and watch eagles ride morning canyon thermals.",
+        "gearTips": "Windproof tent stakes (exposed 6,800-ft mesa gusts), camera tripod for dawn badland light, and self-contained camp water (zero water on site).",
+        "secondaryCoords": "US-550 / CR 7175 entrance: 36.54412, -107.96182",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.09591,
+          35.59951
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-26-cabezon-peak-volcanic-plug",
+        "order": 26,
+        "title": "Cabezon Peak Volcanic Plug Scramble",
+        "region": "Bisti & San Juan Basin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Neck & Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,785-foot basalt volcanic plug rising 2,000 feet above the Rio Puerco desert • Exposed Class 3 rock chimney scramble up the final 400 feet • Sacred Navajo landmark ('Giant's Head') with 100-mile desert views",
+        "directions": "From San Ysidro on US-550, drive northwest 19.6 mi to milepost 44.5 and turn left (southwest) onto graded dirt County Rd 279 (Cabezon Rd). Follow CR 279 for 11.4 mi past San Luis toward the tiny ghost settlement of Cabezon, then turn left onto signed rough BLM Cabezon Trailhead Rd for 3.6 mi to the rocky trailhead clearing (high-clearance required). Hike 2.5 mi round-trip (1,400 ft gain), finishing with an exposed Class 3 basalt chimney scramble to the flat crown.",
+        "notes": "This solidified magma throat of a 3-million-year-old volcano towers 2,000 feet above the Rio Puerco. The last 300 feet demand hands-on scrambling up cairned basalt chutes—skip in wind or wet rock, and honor its sacred status.",
+        "gearTips": "High-clearance 4WD for rocky trailhead spur, climbing helmet (rockfall from hikers above is a real hazard in the chimney), sticky approach shoes, and 3L water.",
+        "secondaryCoords": "Cabezon Peak BLM Trailhead: 35.59691, -107.10522",
+        "warning": "Exposed Class 3 basalt chimney with rockfall (wear a helmet); dirt muds out wet.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.90653,
+          35.49559
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-27-ojito-wilderness-seismosaurus",
+        "order": 27,
+        "title": "Ojito Wilderness & Seismosaurus Badlands",
+        "region": "Bisti & San Juan Basin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Badlands & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Colorful Jurassic red-and-white hoodoo badlands where the 110-foot Seismosaurus dinosaur was excavated • Massive petrified conifer trunks and natural sandstone arches • Free primitive BLM camping just 45 miles from Albuquerque",
+        "directions": "From San Ysidro on US-550, drive north 5.8 mi to milepost 30.8 and turn left (west) onto signed Cabezon / Ojito Rd (dirt CR 906 / White Mesa Rd). Follow the main graded dirt road west 6.2 mi past White Mesa gypsum quarry turnoff to the signed BLM Seismosaurus Trailhead parking loop and kiosk on the south side; hike the 5.5-mile cairned Seismosaurus Loop across badland mesas and dry slot washes.",
+        "notes": "Hikers spotted giant vertebrae weathering out of Morrison sandstone here in 1979, unearthing the 110-foot Seismosaurus. Visit in spring or fall to beat the heat and poke up side washes off the Hoodoo and Seismosaurus loops.",
+        "gearTips": "High-clearance vehicle helpful if exploring back dirt spurs toward Hoodoo Trailhead, offline topo map, sturdy shoes, and 3L+ water.",
+        "secondaryCoords": "Ojito Wilderness Hoodoo Basin: 35.52994, -106.89933",
+        "warning": "Gypsum clay roads slick up wet; leave fossils and stay off Zia Pueblo tribal land.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.69639,
+          32.24528
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-28-sitting-bull-falls-last-chance",
+        "order": 28,
+        "title": "Sitting Bull Falls & Last Chance Canyon",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "WATERFALL",
+        "categoryLabel": "Desert Travertine Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "150-foot spring-fed desert waterfall plunging over lacy travertine curtains inside a sheer limestone canyon • Secret mossy upper springs and hidden caverns above the falls via Trail #68 • Cool desert swimming grotto in the Guadalupe Mountains",
+        "directions": "From Carlsbad, drive north on US-285 for 12.2 mi and turn left (west) onto NM-137 (Queen Highway / Guadalupe Backcountry Byway). Follow NM-137 southwest 21.8 mi into the rocky desert foothills, then turn right (west) onto signed County Rd 409 / FR 276 for 7.6 mi straight to the Lincoln National Forest Sitting Bull Falls parking area ($5 day-use fee). Walk 0.3 mi to the main falls grotto, or climb Sitting Bull Trail (#68) 1.5 mi up to the wild springhead pools on the upper canyon bench.",
+        "notes": "Perennial karst springs spill 150 feet down mossy travertine curtains while Chihuahuan cactus bakes on the rim overhead. Verify Lincoln NF gate hours (usually 8:30–5), skip storm days, and climb Trail #68 above the brink to clear cave springs.",
+        "gearTips": "Water shoes for slippery travertine canyon slabs, headlamp for peeking into the limestone alcove behind the falls, sun hat, and Lincoln NF day-use cash/pass.",
+        "secondaryCoords": "NM-137 / CR 409 turnoff: 32.30912, -104.60241",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.73961,
+          32.08167
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-29-dark-canyon-lookout-guadalupe-ridge",
+        "order": 29,
+        "title": "Dark Canyon Lookout & Guadalupe Ridge (FR 540)",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Lookout & Rim Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 1934 steel fire lookout perched at 6,900 ft atop the wild Guadalupe Mountain reef • Miles of free rim-edge dispersed camps along rocky FR 540 staring straight into Texas's Guadalupe Peak • Gateway to hidden limestone backcountry canyons and wild caves",
+        "directions": "From Carlsbad, drive north 12.2 mi on US-285, turn southwest onto NM-137 (Queen Hwy) and climb 39.5 mi past Sitting Bull Falls turnoff and Queen Cafe to Forest Road 540 (Guadalupe Ridge Rd). Turn left (southeast) onto rocky limestone FR 540 and crawl 12.4 mi past remote canyon overlooks and Telephone Ridge trailheads to the final rocky spur climbing to historic Dark Canyon Lookout tower.",
+        "notes": "While crowds queue at Carlsbad Caverns 15 miles east, FR 540's high limestone rim stays empty, looking straight across Big Canyon to Texas's El Capitan. Camp free in the piñons and watch for Barbary sheep clattering down the ledges.",
+        "gearTips": "High-clearance 4WD with 10-ply LT tires (sharp limestone bedrock chews passenger tires quickly), full-size spare, 5+ gal water (zero water anywhere on the ridge), and windproof tent.",
+        "secondaryCoords": "NM-137 / FR 540 Queen junction: 32.19421, -104.74284",
+        "warning": "Zero cell/gas past Queen and sharp rock on FR 540; permits required for wild caves.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.73731,
+          33.74975
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-30-white-oaks-gold-rush-ghost-town",
+        "order": 30,
+        "title": "White Oaks Gold-Rush Ghost Town",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1879 gold-rush ghost town tied to Billy the Kid and Pat Garrett • 1895 red-brick schoolhouse, Cedarvale Cemetery, and the 'No Scum Allowed Saloon' • Looming Old Abe gold mine tailings on Baxter Mountain",
+        "directions": "From Carrizozo, drive north on US-54 for 3.2 mi and turn right (east) onto paved NM-349 (White Oaks Rd). Follow NM-349 east 8.8 mi into the pinyon-studded flanks of Baxter Mountain directly into the quiet dirt streets of White Oaks; visit Cedarvale Cemetery 0.5 mi east along the public county road and view the massive Old Abe mine dumps climbing the ridge north of town.",
+        "notes": "Gold on Baxter Mountain turned White Oaks into a 4,000-person boomtown before an 1899 rail bypass killed it overnight. Billy the Kid once fought a posse just outside town, and Cedarvale Cemetery holds miners, gunfighters, and a governor.",
+        "gearTips": "Camera, sturdy walking shoes, and cash if stopping at the historic Miner's Cabin / No Scum Allowed Saloon on weekends.",
+        "secondaryCoords": "Cedarvale Historic Cemetery: 33.74782, -105.72441",
+        "warning": "Mixed private town—stay on public lanes and cemetery; Old Abe shafts are private.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.92243,
+          33.68226
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-31-valley-of-fires-carrizozo-malpais",
+        "order": 31,
+        "title": "Valley of Fires & Carrizozo Malpais Lava Flow",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Lava Field",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "44-mile-long jet-black basalt lava river — one of the youngest volcanic flows in the continental U.S. (~5,000 years old) • Collapsed lava tubes, jagged pressure ridges, and desert cacti blooming straight out of black cracks • Dark-sky BLM camping on a raised island inside the lava flow",
+        "directions": "From Carrizozo, drive west on US-380 for 3.8 mi straight into the dark jagged wall of black basalt and turn south into the BLM Valley of Fires Recreation Area entrance. Explore the Malpais Nature Trail winding across collapsed lava tubes and squeeze-ups, or step carefully onto public BLM sections further south off NM-37/US-380 to photograph endless untouched ropy pahoehoe flows beneath towering Sierra Blanca.",
+        "notes": "One of the youngest lava rivers in the Lower 48 (~5,000 years old), where local pocket mice literally evolved jet-black fur to hide from hawks. Camp on the BLM kipuka island for sunrise lighting snowy Sierra Blanca behind black basalt.",
+        "gearTips": "Thick-soled leather hiking boots and heavy gloves (fresh basalt blisters shred rubber soles and skin on a fall), headlamp for peering into collapsed skylights, and plenty of water.",
+        "secondaryCoords": "Little Black Peak source vent (12 mi north): 33.80641, -105.91822",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.01201,
+          33.34691
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-32-three-rivers-petroglyph-ridge",
+        "order": 32,
+        "title": "Three Rivers Petroglyph Ridge (21,000+ Glyphs)",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Over 21,000 crisp Jornada Mogollon petroglyphs blanketing a remote mile-long volcanic ridge • Goggle-eyed Tlaloc masks, bighorn sheep, macaws, and geometric designs • Quiet BLM desert overlook facing 12,000-foot Sierra Blanca",
+        "directions": "From Tularosa on US-54, drive north 17.4 mi (or 27.5 mi south of Carrizozo) to the tiny settlement of Three Rivers and turn right (east) onto paved County Rd B30 (Three Rivers Rd). Follow CR B30 east 5.0 mi straight toward Sierra Blanca to the BLM Three Rivers Petroglyph Site parking area ($5 day-use fee) and trail climbing directly up the dark boulder spine.",
+        "notes": "Over 21,000 crisp Jornada Mogollon masks, macaws, and bighorn sheep cover this sunny volcanic ridge facing Sierra Blanca. Go early to beat glare, look without touching, and walk past 300 yards to leave everyone else behind.",
+        "gearTips": "Binoculars for spotting high boulder glyphs, sturdy trail shoes for rocky ridge walking, sun protection, and BLM $5 cash/pass.",
+        "secondaryCoords": "Jornada Mogollon Village ruins trailhead: 33.34212, -106.01784",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.85751,
+          32.88278
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-33-west-side-road-fr90-rim-camps",
+        "order": 33,
+        "title": "West Side Road (FR 90) Rim Camps & Overlooks",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Shelf Road & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "22-mile Lincoln NF backcountry shelf road carved along an 1898 logging railway grade • Free rim-edge dispersed camps perched 4,000 feet straight above White Sands National Park • Historic timber trestle footprints and Rim Trail (#105) access",
+        "directions": "From Cloudcroft, drive south on NM-6563 (Sunspot Hwy) for 2.1 mi to the signed right (west) turn onto Forest Road 90 (West Side Rd) right near the High Rolls/Karr Canyon overlook. Follow the narrow, rocky dirt shelf road south 22.4 mi contouring along the steep western escarpment of the Sacramento Mountains — passing endless dispersed cliffside camp pullouts — until looping back to NM-6563 near Timberon/Sacramento Canyon.",
+        "notes": "Carved along an 1898 logging railbed, FR 90 puts you at 8,500 feet in cool Douglas firs staring 4,500 vertical feet straight down onto White Sands' bright gypsum dunes and the Organ Mountains—with free rim-edge camps all along.",
+        "gearTips": "High-clearance 4WD for rutted limestone sections and narrow pullouts, cold-weather sleep gear, camp water, and offline Lincoln NF MVUM maps.",
+        "secondaryCoords": "North FR 90 entrance off NM-6563: 32.93182, -105.75412",
+        "warning": "Narrow shelf road with steep drops (no trailers); snowbound winter, slick clay wet.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.73833,
+          32.83056
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-34-bluff-springs-travertine-waterfall",
+        "order": 34,
+        "title": "Bluff Springs Travertine Waterfall (Cloudcroft)",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Mountain Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Moss-draped 50-foot spring-fed waterfall cascading down layered limestone travertine shelves • Cool shaded glen at 8,000 feet in Lincoln National Forest • Peaceful pine-meadow dispersed camping nearby along Rio Peñasco",
+        "directions": "From Cloudcroft, drive south on NM-6563 (Sunspot Scenic Byway) for 13.8 mi and turn left (east) onto paved-then-gravel FR 64 (Rio Peñasco Rd). Drive 1.9 mi down FR 64 to the signed Bluff Springs Recreation Area gravel pullout on the right; cross the wooden footbridge and hike 0.3 mi along the shaded limestone canyon stream directly to the mossy cascading falls.",
+        "notes": "While Alamogordo bakes 4,000 feet below, cold karst groundwater keeps this 8,000-foot mossy travertine glen green and shaded all summer. Skip climbing the slick living moss curtains and follow the faint left path to columbine meadows.",
+        "gearTips": "Grippy shoes for mossy wet travertine steps, light rain jacket for afternoon Sacramento Mountain showers, and camp chairs for nearby FR 64 dispersed meadows.",
+        "secondaryCoords": "Bluff Springs Trailhead parking (FR 64): 32.82889, -105.75583",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.73139,
+          33.43083
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-35-monjeau-ccc-stone-fire-lookout",
+        "order": 35,
+        "title": "Monjeau 1940 CCC Stone Fire Lookout",
+        "region": "Lincoln, Sacramento & Guadalupe",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic CCC Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Hand-quarried 1940 Civilian Conservation Corps native-stone fire lookout tower at 9,641 feet • Close-up views of 11,981-ft Sierra Blanca and White Mountain Wilderness • Narrow, rocky shelf road climbing out of Alto",
+        "directions": "From Ruidoso, drive north on NM-48 for 6.5 mi to Alto and turn left (west) onto NM-532 (Ski Run Rd). Climb 5.3 mi up NM-532, then turn right (north) onto Forest Road 117 (Monjeau Lookout Rd). Follow narrow, rocky FR 117 north 4.6 mi along steep forested switchbacks (high-clearance strongly recommended) straight to the stone lookout sitting right on top of Monjeau Peak.",
+        "notes": "Hand-quarried by CCC crews in 1940 as New Mexico's only all-stone fire lookout, Monjeau remarkably survived both the 2012 Little Bear and 2024 South Fork fires. At 9,641 feet it commands 360-degree views over Sierra Blanca.",
+        "gearTips": "High-clearance 4WD for rocky washouts on FR 117, windbreaker (gusty 9,641-ft crest), binoculars, and camera for sunset light on Sierra Blanca.",
+        "secondaryCoords": "NM-532 / FR 117 turnoff: 33.39412, -105.73891",
+        "warning": "Narrow FR 117 closes Nov–May for snow and post-fire hazards—check Smokey Bear USFS.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.05083,
+          34.87722
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-37-el-malpais-big-tubes-lava-caves",
+        "order": 37,
+        "title": "El Malpais Big Tubes & Junction Lava Cave",
+        "region": "El Malpais, Zuni & Central",
+        "category": "SCENIC",
+        "categoryLabel": "Lava Tubes & Ice Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "17-mile collapsed volcanic lava-tube system including Four Windows, Junction Bridge, and Giant Ice Cave • Year-round underground ice floors beneath hot desert basalt • Free NPS backcountry caving permit required for subterranean entry",
+        "directions": "From Grants, take I-40 west 4 mi to Exit 81 (NM-53 south toward El Morro) and drive southwest 25.8 mi to County Rd 42 (Chain of Craters). Turn left (south) onto rough dirt CR 42 for 7.8 mi, then turn left onto rocky NPS Road 300 (Big Tubes Rd — high-clearance required) for 3.2 mi to the Big Tubes trailhead lot. Follow cairns 1.0 mi across fractured black lava to the massive collapsed skylights of Caterpillar Collapse, Four Windows, and Junction Cave.",
+        "notes": "This 17-mile collapsed lava-tube system hides rock bridges, four-skylight vaults, and deep cold traps holding permanent blue ice floors even on 95°F July afternoons. Grab your free cave permit and WNS check in Grants first.",
+        "gearTips": "High-clearance 4WD for jagged basalt on NPS Rd 300, THREE independent light sources per caver, climbing helmet, heavy leather gloves, sturdy boots, and clean cave gear.",
+        "secondaryCoords": "CR 42 / NPS Rd 300 Big Tubes turnoff: 34.88912, -108.09481",
+        "warning": "Free NPS cave permit required; seasonal bat closures and sharp lava shreds gear.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.88917,
+          34.86917
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-38-la-ventana-arch-narrows-rim",
+        "order": 38,
+        "title": "La Ventana Natural Arch & Narrows Rim Trail",
+        "region": "El Malpais, Zuni & Central",
+        "category": "OVERLOOK",
+        "categoryLabel": "Natural Arch & Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "135-foot free-standing Dakota sandstone arch — second-largest natural arch in New Mexico • 8-mile Narrows Rim Trail perched on 500-foot sheer golden cliffs directly above a sea of black volcanic lava • Free BLM primitive camping along the Sandstone Bluffs corridor",
+        "directions": "From I-40 Exit 89 (7 mi east of Grants), drive south on paved NM-117 for 17.5 mi past Sandstone Bluffs to the signed BLM La Ventana Natural Arch paved turnoff on the left (east). Hike 0.3 mi to stand beneath the 135-foot sandstone span, then drive 5.2 mi further south on NM-117 to the Narrows Picnic Area and hike 4.0 mi north along the sheer mesa-top Narrows Rim Trail staring down at the McCartys lava ocean.",
+        "notes": "Golden Dakota sandstone cliffs meet the jet-black 3,000-year-old McCartys lava flow head-on at New Mexico's second-largest arch. Arrive 45 minutes before sunset for glowing sandstone—watch unfenced drops on the upper Narrows Rim Trail.",
+        "gearTips": "Sturdy hiking shoes for slickrock slabs on the Narrows Rim Trail, wind jacket, 3L water, and binoculars to scan the lava cracks below for mule deer.",
+        "secondaryCoords": "The Narrows Rim Trailhead (NM-117): 34.79842, -107.90124",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.08333,
+          35.00111
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-39-chain-of-craters-byway-cr42",
+        "order": 39,
+        "title": "Chain of Craters Back Country Byway (CR 42)",
+        "region": "El Malpais, Zuni & Central",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Volcanic Overland",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "35-mile rugged BLM volcanic track threading past 30+ ancient cinder cones along the Continental Divide • Completely secluded pine-rimmed crater dispersed camping • Direct overland link between El Morro (NM-53) and southern El Malpais (NM-117)",
+        "directions": "From I-40 Exit 81 west of Grants, take NM-53 southwest 25.8 mi (just past Bandera Ice Cave) and turn left (south) onto signed Cibola County Rd 42 (Chain of Craters Back Country Byway). Follow unpaved CR 42 south 35.2 mi — winding across basalt ledges, sandy flats, and deep cinder saddles past Cerro Candelaria and Hole-in-the-Wall — until rejoining paved NM-117 at the southern tip of El Malpais.",
+        "notes": "Tracing 30+ dormant cinder cones along the Continental Divide west of El Malpais, this lonely dirt track winds past grassy crater bowls where elk graze. Hike unmarked Cerro Chato or camp under tall pines without hearing another car.",
+        "gearTips": "High-clearance 4WD with sturdy all-terrain tires, full spare, 5+ gallons extra water, offline Cibola/BLM maps, and warm camp gear (7,800 ft elevation).",
+        "secondaryCoords": "NM-53 / CR 42 northern entrance: 35.02182, -108.07941",
+        "warning": "CR 42 turns axle-deep clay mud in rain/snowmelt with zero cell—check BLM first.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.60852,
+          35.23869
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-40-mount-taylor-stratovolcano-summit",
+        "order": 40,
+        "title": "Mount Taylor Stratovolcano Summit (11,301 ft)",
+        "region": "El Malpais, Zuni & Central",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 40",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "11,301-foot extinct volcanic dome rising 5,000 feet straight above the Colorado Plateau • Sacred southern turquoise peak (Tsoodził) of Navajo cosmology • 100-mile views from Sandia Crest to Shiprock",
+        "directions": "From Grants, drive north on NM-547 (Lobo Canyon Rd) for 13.8 mi climbing through sandstone cliffs into Cibola National Forest, then turn right onto gravel FR 193 (Coal Mine Rd) for 3.8 mi and bear onto rocky FR 501 for 2.2 mi to Gooseberry Springs Trailhead (9,280 ft). Hike 3.0 mi one-way (2,020 ft climb) up steep aspen and alpine-meadow switchbacks along Gooseberry Trail (#77) to the windswept volcanic crater rim summit.",
+        "notes": "Revered as the Navajo sacred southern turquoise peak (Tsoodził), this 11,301-foot extinct volcano holds snow into June and blazes gold with aspen in late September. From the bare crest you peer straight into its breached caldera.",
+        "gearTips": "High-clearance vehicle for rocky FR 193/501, windproof shell and warm layers (11,300 ft ridge gusts), 3L water, and trekking poles.",
+        "secondaryCoords": "Gooseberry Springs Trailhead (#77): 35.24982, -107.63841",
+        "warning": "FR 193/501 close in snow and slick wet; dodge noon lightning and respect offerings.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.02833,
+          35.29333
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-41-bluewater-creek-box-canyon",
+        "order": 41,
+        "title": "Bluewater Creek Box Canyon (Zuni Mountains)",
+        "region": "El Malpais, Zuni & Central",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon Gorge & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Hidden 300-foot sheer sandstone-and-limestone box canyon carved through the remote Zuni Mountains • Historic stone ruins of the collapsed 1894 earthen dam and current 1927 concrete arch dam • Wild rainbow trout pockets and pine-rimmed creek crossings",
+        "directions": "From I-40 Exit 63 (Prewitt, 18 mi west of Grants), drive south on NM-412 for 7.2 mi toward Bluewater Lake State Park, then turn left (east) onto graded dirt FR 178 / Las Tuces access road (or approach from the east off I-40 Exit 72 via Bluewater Village onto FR 178 / Canyon Rd) to the Cibola NF Bluewater Canyon access trailhead. Drop down into the narrow rocky canyon floor and hike 2–4 mi along the winding perennial creek beneath sheer red-and-buff walls.",
+        "notes": "Just seven miles off I-40, Bluewater Creek slices a 300-foot sandstone canyon through the Zuni Mountains. Below the 1927 concrete arch dam, the creek winds year-round past giant boulders, cottonwood shade, and quiet rainbow trout pockets.",
+        "gearTips": "Quick-drying hiking shoes for repeated wet creek crossings, fly rod for pocket-water trout, offline Cibola NF parcel map (check private vs. USFS edges near village), and water filter.",
+        "secondaryCoords": "Bluewater Dam overlook access: 35.29812, -108.10641",
+        "warning": "Private ranches border the east mouth—stay on public land; gorge floods fast in rain.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.35333,
+          35.03833
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-42-el-morro-inscription-rock-atsinna",
+        "order": 42,
+        "title": "El Morro — Inscription Rock & Atsinna Pueblo",
+        "region": "El Malpais, Zuni & Central",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Inscriptions & Pueblo",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "200-foot golden sandstone promontory concealing a perennial desert oasis waterhole • Over 2,000 authentic carvings from 1605 Spanish conquistadors, U.S. Camel Corps, and Ancestral Puebloans • Mesa-top ruins of 875-room Atsinna Pueblo",
+        "directions": "From Grants, drive west on I-40 to Exit 81 and follow scenic NM-53 southwest 42.5 mi past Bandera Volcano and Ramah directly to the El Morro National Monument entrance on the south side. Walk the 2.0-mile Headland Trail past the shaded base pool and centuries-old cliff signatures — including Juan de Oñate's 1605 'Pasó por aquí' — then climb the carved stone switchbacks onto the mesa top to explore Atsinna Pueblo.",
+        "notes": "For 800 years, Ancestral Puebloans, 1605 Spanish explorers, and the U.S. Camel Corps stopped at this shaded desert waterhole and carved their names in soft sandstone. Climb the mesa loop past 875-room Atsinna—admire without touching.",
+        "gearTips": "Sturdy walking shoes for uneven sandstone slickrock steps on the Headland Loop, binoculars for scanning distant cinder cones, and sun protection.",
+        "secondaryCoords": "El Morro NM Visitor Center / Trailhead: 35.03891, -108.34642",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.77472,
+          34.05542
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-43-quebradas-byway-arroyo-del-tajo",
+        "order": 43,
+        "title": "Quebradas Back Country Byway & Arroyo del Tajo",
+        "region": "El Malpais, Zuni & Central",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Badlands & Box Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "24-mile rugged BLM red-rock overland byway slicing through tilted Permian badlands east of the Rio Grande • Vertical multicolored box canyon walls and hidden pictographs inside Arroyo del Tajo • Free secluded desert dispersed camping far off I-25",
+        "directions": "From Socorro, take I-25 north 2.5 mi to Exit 152 (Escondida), cross east over the Rio Grande into Pueblito, and follow signed BLM Quebradas Back Country Byway (County Rd A129) south ~10.0 mi across gravelly desert ridges and sandy arroyo dips straight to the vertical gorge crossing of Arroyo del Tajo (or enter north from US-380 ~14 mi south near San Antonio). Pull into the wide sandy clearing and scramble east up-canyon on foot.",
+        "notes": "Running between Sevilleta and Bosque del Apache refuges, 'the breaks' twist past upturned red siltstone and bright gypsum folds. Quiet Arroyo del Tajo hides faint pictographs and bedrock tinajas, with free BLM camping off A129.",
+        "gearTips": "High-clearance vehicle (4WD advised for deep sandy arroyo crossings and washboarded rocky pitches), full spare tire, 3L+ water, and offline BLM Socorro maps.",
+        "secondaryCoords": "Northern Quebradas Byway entrance (Pueblito): 34.11081, -106.87177",
+        "warning": "Never enter Arroyo del Tajo when rain threatens (flash floods); zero cell or water.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.99391,
+          34.24351
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-44-san-lorenzo-canyon-socorro-blm",
+        "order": 44,
+        "title": "San Lorenzo Canyon Slot Gorge & Camp (BLM)",
+        "region": "El Malpais, Zuni & Central",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Slot Canyon & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Eroded conglomerate canyon narrows with tall rock overhangs and side slots • Drive straight up the sandy dry-wash floor to free BLM canyon camps • Just 15 minutes off I-25 north of Socorro",
+        "directions": "From Socorro, take I-25 north 12.2 mi to Exit 163 (San Acacia). Cross west over the interstate, turn left (south) onto the paved frontage road for 0.6 mi, then turn right (west) onto dirt San Lorenzo Canyon Rd (unsigned cattle-guard track; watch for BLM brown signage). Follow the graded dirt 5.2 mi west across open desert before dropping down into the high-walled sandy arroyo of San Lorenzo Canyon (4WD essential once inside the deep wash sand).",
+        "notes": "Fifteen minutes off I-25 north of Socorro, eroded conglomerate walls deliver Utah-style narrows with free BLM wash camping. Tuck camp under 150-foot scalloped overhangs and scramble unmarked tight north-wall side slots in the morning.",
+        "gearTips": "High-clearance 4WD (air down slightly if wash sand is churned up), recovery shovel/boards, headlamp for tight side alcoves, and self-contained camp water.",
+        "secondaryCoords": "I-25 Exit 163 / San Lorenzo dirt turnoff: 34.24412, -106.90684",
+        "warning": "Deep wash sand traps 2WD cars; never camp/drive inside if storms threaten upstream.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.19511,
+          34.06897
+        ]
+      },
+      "properties": {
+        "id": "nm-ag-45-kelly-ghost-town-carnegie-headframe",
+        "order": 45,
+        "title": "Kelly Ghost Town & 121-Ft Carnegie Headframe",
+        "region": "El Malpais, Zuni & Central",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Verify Land Access",
+        "highlights": "121-foot 1907 Carnegie Steel mine headframe rising above the Magdalena Mountains • Whitewashed St. John the Baptist adobe church overlooking the Plains of San Agustin • Famous blue-green smithsonite mineral locality",
+        "directions": "From Socorro, drive west on US-60 for 26.5 mi to Magdalena; at the east end of town near the historic train depot, turn left (south) onto Kelly Rd (County Rd / dirt mountain road). Climb 3.1 mi south into the rugged western flanks of the Magdalena Mountains straight to the hilltop white St. John the Baptist Church clearing and open view of the tall steel headframe and sprawling tailings slopes.",
+        "notes": "Kelly's lead-zinc mines yielded $28 million in ore and museum-grade sky-blue smithsonite crystals before closing in the 1940s. Park respectfully by the whitewashed adobe church to shoot the 121-foot riveted steel headframe against the plains.",
+        "gearTips": "Camera with telephoto lens, sturdy boots, and check in at Magdalena's local rock shop/museum before attempting any mineral collecting (private fee/permission required).",
+        "secondaryCoords": "Magdalena US-60 / Kelly Rd turnoff: 34.11541, -107.24282",
+        "warning": "Headframe, tailings, and shafts are private—do not cross fences, climb, or enter.",
+        "sourceCredit": "Outland Adventure Guide (New Mexico)",
+        "stateCode": "nm"
+      }
+    }
+  ]
+}

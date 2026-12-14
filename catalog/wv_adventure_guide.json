@@ -1,0 +1,1237 @@
+{
+  "type": "FeatureCollection",
+  "name": "wv_adventure_guide",
+  "metadata": {
+    "title": "Outland West Virginia Adventure Guide",
+    "stateCode": "wv",
+    "pinCount": 42,
+    "source": "Outland Backcountry Research — West Virginia",
+    "regions": [
+      "Monongahela NF — Dolly Sods & Otter Creek",
+      "New River Gorge & Gauley Coal Ghost Towns",
+      "Seneca Rocks, Spruce Knob & Smoke Hole",
+      "Cranberry Backcountry, Blackwater & Canaan",
+      "Eastern Panhandle, Lost River & Cacapon"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35621,
+          39.01704
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-01-lions-head-dolly-sods",
+        "order": 1,
+        "title": "Lion's Head Overlook (Dolly Sods Wilderness)",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Cairn-marked off-trail sandstone prow over Red Creek Canyon • 270-degree views across subalpine heath barrens • Zero trail blazes anywhere inside the wilderness",
+        "directions": "From Seneca Rocks, drive north on WV-28 for 12 mi, turn left onto Jordan Run Rd for 1.0 mi, then left onto Forest Road 19 for 6.0 mi to the T-junction with Forest Road 75. Turn right onto gravel FR 75 north and drive ~6.8 mi to the Red Creek / Rocky Ridge trailhead pullout. Hike Red Creek Trail (TR 514) and Rocky Point Trail (TR 554) up the western flank of Breathed Mountain; watch carefully for stacked sandstone cairns marking the steep, unofficial 0.2-mi spur out to the Lion's Head outcrop.",
+        "notes": "This bare sandstone prow hangs straight over Red Creek Canyon. Dolly Sods trails stay unblazed on purpose and hold boot-sucking bog mud after rain—go late September when huckleberry and blueberry brush turns deep crimson.",
+        "gearTips": "Trail runners or boots you do not mind soaking in peat bogs, offline GPS topo, compass, and a windproof shell even in July.",
+        "secondaryCoords": "FR 75 Red Creek Trailhead: 38.96204, -79.35502",
+        "warning": "Zero cell, unguarded sheer drops on wet sandstone, and FR 75 closes seasonally Jan–Apr.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.29806,
+          39.07306
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-02-bear-rocks-allegheny-front",
+        "order": 2,
+        "title": "Bear Rocks & Dolly Sods UXO Plateau",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "SCENIC",
+        "categoryLabel": "Subalpine Barrens",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "4,000-ft subalpine heath barrens and wind-flagged red spruce • 1943–44 WWII artillery and mortar range with live UXO risk • East-facing sandstone rim along the Allegheny Front",
+        "directions": "From Petersburg, take WV-28/WV-55 west 10.5 mi to Jordan Run Rd, turn right for 1.0 mi, then left up winding gravel FR 19 for 6.0 mi to FR 75. Turn right onto FR 75 north and follow the washboarded ridge road 9.8 mi all the way to the Bear Rocks Preserve pullout at the northeast rim of the plateau. Step straight onto the fractured Pottsville sandstone slabs or head west on Bear Rocks Trail (TR 522) into the open bog.",
+        "notes": "Logging fires and 1943–44 WWII artillery training shaped this 4,000-ft heath barren, where west winds shear red spruce into one-sided flag trees. Reach the sandstone rim before dawn for cloud inversions sitting 2,500 ft below.",
+        "gearTips": "Warm fleece and wind shell year-round (summit temps run 15–20°F colder than Petersburg), headlamp for sunrise hikes, and spare tire for sharp FR 75 gravel.",
+        "secondaryCoords": "FR 19 / FR 75 Junction: 38.95312, -79.35684",
+        "warning": "Live WWII UXO mortar zone—never touch or dig suspicious metal (report to USFS); FR 75 gated winter.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.35712,
+          39.01968
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-03-forks-of-red-creek",
+        "order": 3,
+        "title": "Forks of Red Creek Swimming Hole & Camp",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Swim",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Tannin-stained swimming holes and sandstone ledges at the Red Creek forks • Spruce- and birch-shaded wilderness tent pads • 3.2-mi backcountry hike from Laneville",
+        "directions": "From Davis, take WV-32 south 8.2 mi into Canaan Valley, turn left onto Laneville Rd (CR 45) for 6.2 mi past Laneville to the end of the road at the Red Creek Trailhead (TR 514; 38.97214, -79.39935) just inside Monongahela NF. Hike northeast up Red Creek Trail 3.2 mi along the boulder-choked river corridor (or descend 3.5 mi south from Bear Rocks via Blackbird Knob TR 511 and Red Creek TR 514) to the Forks confluence (39.01968, -79.35712).",
+        "notes": "Upstream peat bogs stain Red Creek like iced tea, yet water runs crystal-clear over broad sandstone slabs framing deep cold plunge pools. Mossy birch-and-rhododendron tent pads wait nearby—hit midweek to beat D.C. weekenders.",
+        "gearTips": "Wading sandals with ankle straps for wet unbridged creek crossings, bear hang bag or canister, water filter, and quick-dry layers.",
+        "secondaryCoords": "Laneville Red Creek Trailhead: 38.97214, -79.39935",
+        "warning": "Red Creek rises fast in storms—never attempt waist-deep swift crossings; wait out high water.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.77732,
+          38.77249
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-04-high-falls-of-the-cheat",
+        "order": 4,
+        "title": "High Falls of the Cheat (Shavers Fork)",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "150-ft-wide, 18-ft-high horseshoe waterfall across Shavers Fork • 7.6-mi round-trip hike over Shavers Mountain saddle • Deep wild trout pool and riverside camp flats",
+        "directions": "From Elkins, head east on US-33 for 13.5 mi to Alpena, turn right onto County Route 12 (Glady Rd) south for 10.2 mi to Glady (38.79640, -79.71550). Continue south out of Glady onto gravel Forest Road 44 (Beulah Rd) for ~4.0 mi to the signed High Falls / Allegheny Trailhead pullout on the right. Hike the blue-blazed High Falls Trail 3.8 mi one-way (7.6 mi RT), climbing over Shavers Mountain saddle and dropping steeply through rhododendron tunnels to the Shavers Fork horseshoe falls (38.77249, -79.77732).",
+        "notes": "No public road reaches this 150-ft-wide Shavers Fork horseshoe—just the occasional excursion train across the river (stay off active tracks; FR 44 unplowed winter). Cast to wild trout off the broad rock shelf and save legs for the 1,000-ft climb back.",
+        "gearTips": "High-clearance vehicle helpful on rutted FR 44; trekking poles for the steep 1,000-ft return climb out of the gorge; packable fly rod if angling.",
+        "secondaryCoords": "Glady Village / FR 44 Turnoff: 38.79640, -79.71550",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.61997,
+          38.96315
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-05-otter-creek-mylius-hollow",
+        "order": 5,
+        "title": "Otter Creek Wilderness — Mylius Trail & Old-Growth Hollow",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "20,000-acre roadless basin between Shavers and McGowan mountains • 1900s logging railroad grades under big hemlocks • Creekside tent pads along Moore Run and Otter Creek",
+        "directions": "From Elkins, drive east on US-33 for 13.5 mi to Alpena, turn left (north) onto County Route 27 (Alpena-Glady/Middle Mtn Rd) and follow gravel Forest Road 162 north along Glady Fork roughly 7.5 mi past Lower Glady dispersed sites to the Mylius Trailhead (TR 128) on the left. Hike TR 128 west over Mylius Gap 2.6 mi to drop into the mossy Otter Creek basin and intersect Otter Creek Trail (TR 131).",
+        "notes": "Carved as a 1900s logging railroad spur, Otter Creek sees a fraction of Dolly Sods traffic. Damp yellow birch and small cascades line the hollow—scan TR 131 banks for rusted iron spikes and old timber trestle cribbing.",
+        "gearTips": "Sturdy lugged boots for slick moss-covered roots and cobbles, water shoes for wet Otter Creek crossings, offline topo map, and bear-safe food storage.",
+        "secondaryCoords": "Lower Glady FR 162 Dispersed Sites: 38.96462, -79.60641",
+        "warning": "Unbridged Otter Creek and Moore Run fords turn impassable in snowmelt or rain; zero cell service.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.60336,
+          39.10681
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-06-olson-observation-tower",
+        "order": 6,
+        "title": "Olson Fire Tower (Backbone Mountain)",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "133-step steel USFS fire tower at 3,736 ft on Backbone Mountain • 360-degree views over Blackwater Canyon, Otter Creek, and Canaan Mountain • 2.6-mi gravel ridge drive off US-219",
+        "directions": "From Parsons, take US-219 north 4.5 mi up Backbone Mountain (or from Thomas, take US-219 south 6.2 mi) and turn onto Forest Road 717 (Olson Tower Rd) at the signed forest junction. Follow narrow gravel FR 717 roughly 2.6 mi along the ridge crest through dense hardwoods to the small gravel parking loop directly below the tower.",
+        "notes": "Put up in 1962 honoring Monongahela ranger Ernst Olson, this 133-step steel tower opens its lower wooden deck to 360-degree Cheat River foliage views with almost zero hiking (FR 717 gated in snow; skip climbs in lightning or high wind).",
+        "gearTips": "Windbreaker for the exposed 100-ft steel deck, binoculars, and moderate clearance for occasional FR 717 washouts.",
+        "secondaryCoords": "US-219 / FR 717 Turnoff: 39.13124, -79.56682",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.73143,
+          38.93445
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-07-bickle-knob-fire-tower",
+        "order": 7,
+        "title": "Bickle Knob Observation Tower (FR 91)",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "4,012-ft wooden lookout tower above Otter Creek Wilderness • Narrow 8.6-mi Stuart Memorial Drive (FR 91) ridge climb • Open dark-sky deck for night viewing",
+        "directions": "From Elkins, head east on US-33 for 6.0 mi to Stuart Recreation Area and turn left onto Stuart Memorial Drive (Forest Road 91). Climb the narrow, winding one-lane paved/gravel mountain road for 8.6 mi to the signed spur Forest Road 91A on the right. Drive 0.4 mi up steep FR 91A to the tiny summit turnaround and walk 150 yards to the wooden observation tower.",
+        "notes": "Perched on Otter Creek Wilderness's western rim, this 4,012-ft wooden deck gazes straight down into 20,000 roadless acres and east toward Dolly Sods. Narrow Stuart Memorial Drive also links quiet high meadows along Shavers Mountain.",
+        "gearTips": "High-clearance or AWD preferred on steep gravel FR 91A; red-light headlamp for sunset/night-sky viewing; extra warm layer.",
+        "secondaryCoords": "Stuart Recreation Area FR 91 Gate: 38.92412, -79.77854",
+        "warning": "FR 91 closes Dec–Apr for snow and runs narrow blind cliff curves—drive slowly for oncoming rigs.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.43222,
+          38.93806
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-08-roaring-plains-canyon-rim",
+        "order": 8,
+        "title": "Roaring Plains West Wilderness — Canyon Rim",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "SCENIC",
+        "categoryLabel": "Wilderness Plateau",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,794-acre high plateau directly south of Dolly Sods with a fraction of the traffic • Windswept sedge meadows and cantilevered sandstone rims • Unblazed, minimally maintained wilderness trails",
+        "directions": "From Seneca Rocks, head north on WV-28 for 12 mi, turn left on Jordan Run Rd for 1.0 mi, then left on Forest Road 19 for 6.0 mi past the FR 75 junction. Continue west on rough FR 19 another 3.2 mi, then turn left onto rugged gravel Forest Road 70 (watch for low clearance ruts) to the Roaring Plains Trailhead (TR 552). Hike 1.8 mi up the steep rocky grade onto the 4,600-ft plateau and follow the unblazed Canyon Rim spur east.",
+        "notes": "When Dolly Sods overflows on fall weekends, Roaring Plains stays quiet. This 4,600-ft plateau packs spruce bogs, wild cranberries, and cantilevered sandstone rims dropping into Long Run—expect wet boots and faint tread.",
+        "gearTips": "High-clearance vehicle for FR 19/FR 70, gaiters and waterproof boots for shin-deep mud, offline topo/compass (minimal signage).",
+        "secondaryCoords": "FR 19 / FR 70 Turnoff: 38.89306, -79.39583",
+        "warning": "FR 70 is gated in winter with deep washouts; unblazed trails vanish in 30-ft fog within minutes.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.84391,
+          38.62892
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-09-gaudineer-virgin-spruce",
+        "order": 9,
+        "title": "Gaudineer Knob & Virgin Red Spruce Sanctuary",
+        "region": "Monongahela NF — Dolly Sods & Otter Creek",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "50 acres of 300-year-old virgin red spruce spared by a 19th-century survey error • Mossy 4,400-ft old-growth forest floor • Adjacent 4,432-ft Gaudineer Knob sunset overlook",
+        "directions": "From Elkins, drive south on US-250 for 28.5 mi over Cheat Mountain (4.2 mi past Cheat Bridge) and turn left onto Forest Road 27 (Gaudineer Knob Rd). Follow gravel FR 27 north along the high spine of Shavers Mountain for 3.6 mi to the Gaudineer Scenic Area trailhead pullout on the right (the 0.6-mi FR 27A spur to Gaudineer Knob Overlook branches left 0.9 mi earlier).",
+        "notes": "A 19th-century survey dispute spared this 50-acre wedge of 300-year-old red spruce while loggers cleared the rest of the state. Stay on paths among four-foot lichen-draped trunks for rare Cheat Mountain salamanders (FR 27 unplowed into April).",
+        "gearTips": "Light rain jacket (Cheat Mountain catches heavy orographic mist), macro lens for fungi/mosses, and binoculars for winter wrens and crossbills.",
+        "secondaryCoords": "Gaudineer Knob Overlook (FR 27A): 38.61528, -79.84417",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.04028,
+          38.05004
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-10-nuttallburg-coal-tipple",
+        "order": 10,
+        "title": "Nuttallburg Coal Tipple & Conveyor Complex",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Coal Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,400-ft steel button-and-rope coal conveyor running down the gorge wall • Long battery of stone beehive coke ovens • Henry Ford's 1920s coal complex at the bottom of a one-lane switchback road",
+        "directions": "From US-19 near the New River Gorge Bridge, take Lansing-Edmond Rd (CR 82) east 5.2 mi toward Winona, then turn right onto Keeneys Creek Rd (CR 85/2). Descend 4.6 mi down the steep, one-lane gravel road hugging the canyon wall with tight hairpin switchbacks to the small NPS trailhead lot along the river; walk 0.3 mi along the signed trail straight into the steel tipple and beehive oven battery.",
+        "notes": "Opened in 1873 and bought by Henry Ford in 1920 for Detroit smokeless coal, Nuttallburg keeps more intact mining iron than anywhere in the gorge—hike the Headhouse Trail under the 1,400-ft conveyor chute and stop at Keeneys Creek Falls en route.",
+        "gearTips": "Compact high-clearance AWD/4WD strongly recommended for narrow single-lane Keeneys Creek Rd (NO RVs or trailers); sturdy boots and headlamp for photographing oven interiors.",
+        "secondaryCoords": "Keeneys Creek Rd Turnoff (Winona): 38.06742, -80.98621",
+        "warning": "Steep, narrow unpaved Keeneys Creek Rd has sheer unguarded drops; stay off ironwork and mine portals.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06757,
+          38.04521
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-11-kaymoor-miners-coke-ovens",
+        "order": 11,
+        "title": "Kaymoor No. 1 Mine & 821-Step Coke Ovens",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Coal Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Brick powerhouse, lamp house, and sealed Sewell-seam portal on a cliff bench • 821 wooden steps dropping to 200+ stone coke ovens • 1900–1962 coal operation that pulled 17+ million tons",
+        "directions": "From Fayetteville, take WV-16 south 0.4 mi, turn left onto Gatewood Rd (CR 9) for 1.8 mi, then turn left onto Kaymoor No. 1 Rd (CR 9/2) and follow the winding gravel road 1.1 mi to the Kaymoor Top trailhead parking area. Hike 1.0 mi down steep switchbacks to the mid-gorge mine bench ruins, then descend the 821-step wooden staircase straight down to the riverside coke ovens and coal-town foundations.",
+        "notes": "Kaymoor No. 1 pulled 17+ million tons of coal from this wall between 1900 and 1962. Trees now shoot through the brick fan house and 200+ river-level beehive ovens—most hikers quit at the mine bench, so push down all 821 steps if legs allow.",
+        "gearTips": "Trekking poles for the 821-step ascent, 2 liters of water, sturdy boots, and a flashlight to peer into concrete foundations and brick arches.",
+        "secondaryCoords": "Kaymoor Bottom (Cunard access): 38.04912, -81.06418",
+        "warning": "Brutal 900-ft climb back up in summer heat and slick wooden steps; stay off crumbling ovens and portals.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.02083,
+          37.99722
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-12-sewell-ghost-town-coke-ovens",
+        "order": 12,
+        "title": "Sewell Ghost Town & Manns Creek Coke Ovens",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Roadless river-level ghost town reached by 5.5-mi rail grade or raft • Vine-covered 1874 stone beehive coke ovens • Former terminus of the narrow-gauge Manns Creek Railway",
+        "directions": "From US-19 near Clifftop, take WV-41 south into Babcock State Park and park at the Narrow Gauge Trailhead near the lower campground (the Southside Trail from Cunard sits across the river; the Babcock side puts you straight on Sewell's river-right bank). Hike or mountain-bike 5.5 mi one-way (11 mi RT) down the abandoned Manns Creek narrow-gauge rail grade to the New River confluence and stone coke ovens.",
+        "notes": "Once the C&O junction for narrow-gauge Shay locomotives hauling coal and lumber down Manns Creek Gorge, roadless Sewell leaves collapsed company stores, powerhouse arches, and 1874 mossy beehive ovens far quieter than Thurmond.",
+        "gearTips": "Gravel or mountain bike cuts the 11-mi RT rail grade down to an easy cruise; pack a flat kit, water filter, and tick repellent in warm months.",
+        "secondaryCoords": "Babcock Narrow Gauge Trailhead: 37.98861, -80.95642",
+        "warning": "Stay strictly clear of active CSX mainline tracks beside the ruins—freight trains run fast and quiet.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.03289,
+          38.00121
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-13-brooklyn-mine-red-ash-trail",
+        "order": 13,
+        "title": "Brooklyn Coal Mine & Red Ash Ghost Town Ruins",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Mine & Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete substation & tipple piers on Southside Trail • Site of 1900 & 1905 Red Ash mine disasters • Flat river hike or bike from Cunard",
+        "directions": "From Fayetteville, head south on WV-16 for 0.4 mi, turn left onto Gatewood Rd (CR 9) for 5.0 mi, then turn left onto Cunard Rd (CR 9/4) and wind 3.4 mi down into the gorge to the Cunard River Access parking lot. Pick up the Southside Trail heading upriver (south) from the boat launch; the Brooklyn Mine ruins appear within 0.6 mi, and continuing 2.8 mi south reaches Rush Run and the Red Ash ghost town foundations.",
+        "notes": "Stone walls, rusted rail, and sycamores mark where two explosions at Red Ash Mine killed 70 miners in 1900 and 1905. Today the flat river-level Southside Trail from Cunard makes an easy bike or wildflower walk in April (stay out of portals; watch summer copperheads).",
+        "gearTips": "Mountain bike or sturdy hiking boots, headlamp for peering at intact masonry arches, and insect repellent along the river bottoms.",
+        "secondaryCoords": "Red Ash Ghost Town Site: 37.96151, -81.03926",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.02437,
+          38.04598
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-14-beauty-mountain-gorge-ledges",
+        "order": 14,
+        "title": "Beauty Mountain Unbarricaded Gorge Ledges",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliffside Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Unguarded Nuttall sandstone ledges 1,000 ft above the New River • Sunset sightlines across to Endless Wall and Nuttallburg • Small 6-car pullout with a fraction of Long Point's traffic",
+        "directions": "From US-19 just north of the New River Gorge Bridge, turn east onto Lansing-Edmond Rd (CR 82) and drive 5.6 mi to Edmond. Turn right onto Beauty Mountain Rd (CR 82/3) for 1.8 mi, then bear left at the junction with Buckhorn Rd to the small gravel trailhead pullout on the right (space for ~6 vehicles). Follow the rugged, root-tangled footpath 0.5 mi through rhododendron and oak woods to the abrupt sandstone cliff rim.",
+        "notes": "Fayetteville climbers love these bare Nuttall sandstone ledges 1,000 ft above the New River—no railings, no boardwalks, and a fraction of Long Point's crowd. Walk 200 yards northwest past the main nose for quieter views straight across to Nuttallburg.",
+        "gearTips": "Sticky-soled approach shoes or grippy trail runners, headlamp for walking out after sunset, and a warm layer for rim breezes.",
+        "secondaryCoords": "Edmond CR 82 / Beauty Mountain Rd Turn: 38.05582, -81.00741",
+        "warning": "Completely unguarded 100+ ft sheer drops with slick damp sandstone; leash dogs and stay off overhangs.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.04294,
+          37.76464
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-15-kates-falls-glade-creek",
+        "order": 15,
+        "title": "Kate's Falls & Glade Creek Backcountry Gorge",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Swim",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-tiered mossy shale falls off logging grade • 5.6-mi trout stream with boulder swim holes • Quiet rhododendron hollow off US-19",
+        "directions": "From I-64 Exit 129 (Bragg/Grandview), take County Route 22 (Glade Creek Rd) east ~1.2 mi to the upper Glade Creek Trailhead pullout (37.76515, -81.04419; rough dirt road, high-clearance 4WD recommended, ~1.3 mi one-way hike)—or approach from the lower New River end via WV-41 south from Prince to Glade Creek Campground (37.82700, -81.01054; ~4.8 mi one-way). Follow the old narrow-gauge logging railroad grade of Glade Creek Trail and watch for the steep 0.2-mi rocky side spur climbing directly to Kate's Falls (37.76464, -81.04294).",
+        "notes": "Not to be mixed up with Babcock's mill falls, this 5.6-mi boulder-choked trout stream hides deep swimming holes and mossy shale tiers at Kate's Falls—best right after spring rain (narrow rough gravel road; watch sunny boulders for copperheads).",
+        "gearTips": "Water shoes for wading Glade Creek's swimming holes below the trail, fly rod for stocked and wild rainbow trout, and a dry bag for camera gear.",
+        "secondaryCoords": "Lower Glade Creek Trailhead (Campground): 37.82700, -81.01054 | Upper Trailhead: 37.76515, -81.04419",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06232,
+          37.93678
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-16-stone-cliff-ghost-town-camp",
+        "order": 16,
+        "title": "Stone Cliff Ghost Town & Riverfront Dispersed Camp",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Primitive Camp & Ruins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Free primitive NPS campsites right on the New River bank • 2.7-mi rail-grade trail past big tulip poplars and Stone Cliff foundations • Easy launch for kayaks and smallmouth bass",
+        "directions": "From US-19 south of Oak Hill, take WV-25 (Thurmond Rd) east 6.8 mi down into Thurmond, cross the narrow one-lane road-and-rail bridge over the New River, and immediately turn right onto McKendree Rd (CR 25/2). Follow rough gravel McKendree Rd upriver 2.5 mi to the Stone Cliff Beach / Campground clearing and trailhead along the water.",
+        "notes": "Only mossy bridge abutments and quiet eddies remain from 1880s Stone Cliff's coke ovens and hillside miner rows. Grab a free first-come NPS riverfront tent pad for dawn fog, smallmouth casting, and train horns echoing down from Thurmond.",
+        "gearTips": "Higher-clearance vehicle helpful for potholed McKendree Rd; pack in all drinking water (no potable water on site); kayak or spinning rod for smallmouth bass.",
+        "secondaryCoords": "Thurmond One-Lane Bridge Turnoff: 37.95714, -81.07892",
+        "warning": "Cross active rail lines only at legal crossings; river levels surge fast with Bluestone Dam releases.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.85751,
+          38.20418
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-17-long-point-summersville-cliff",
+        "order": 17,
+        "title": "Long Point Sandstone Peninsula (Summersville Lake)",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peninsula Cliff & Swim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "2.0-mi wooded ridge hike to a bare sandstone prow over Summersville Lake • Clear water over flooded Gauley River canyon walls • Sandstone sport climbing along the Orange Oswald flanks",
+        "directions": "From US-19 south of Summersville, turn east onto WV-129 (Summersville Lake Rd) for 1.8 mi, then turn left onto Airport Rd (CR 129/2) toward Summersville Airport. Follow Airport Rd 1.7 mi to the Long Point Trailhead gravel lot on the right just past the airstrip. Hike 2.0 mi one-way (4.0 mi RT) south down the wooded peninsula ridge, keeping straight past side paths to the abrupt sun-baked sandstone tip.",
+        "notes": "Clear water over flooded Gauley walls earned Summersville the 'Little Bahamas of the East' tag. Visit late Sep–Oct during Gauley Season drawdown when the lake drops 70+ ft, uncovering low caves and pre-dam roadbeds you can walk right across.",
+        "gearTips": "Grippy footwear for smooth sandstone ledges, headlamp if catching sunset over the water, and climbing rack/crash pad if exploring the Orange Oswald walls.",
+        "secondaryCoords": "Airport Rd Trailhead Parking: 38.23387, -80.86593",
+        "warning": "Cliff jumping is strictly banned and patrolled due to submerged boulders; steep unguarded ledges.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.98518,
+          37.84526
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-18-war-ridge-backus-mountain",
+        "order": 18,
+        "title": "War Ridge Primitive Ridgetop Camp (Backus Mountain)",
+        "region": "New River Gorge & Gauley Coal Ghost Towns",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Primitive Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Free primitive NPS ridgetop campground high above the upper New River • Dark skies and oak-shaded tent pads with no RV hookups • Access to Backus Mountain gravel tracks and southern gorge trails",
+        "directions": "From I-64 Exit 139 (Sandstone), head north on WV-20 for 2.1 mi, turn left onto Meadow Creek Rd (CR 7) for 4.2 mi, then turn right onto steep gravel Backus Mountain Rd (CR 25/1) climbing switchbacks roughly 3.8 mi to the War Ridge ridge crest and NPS primitive camp loop. High-clearance vehicles can also approach from the Prince/Quinnimont side via Backus Mountain Rd.",
+        "notes": "While river-level New River campgrounds jam by Friday afternoon, War Ridge atop Backus Mountain stays quiet—wide oak-shaded free NPS tent pads, fire rings, barred owls, and zero RV generators near Glade Creek and Sandstone Falls.",
+        "gearTips": "High-clearance AWD/4WD strongly recommended for steep, washboarded gravel Backus Mountain Rd; bring all drinking water and firewood (local only).",
+        "secondaryCoords": "Meadow Creek Rd / Backus Mtn Turnoff: 37.82641, -80.94128",
+        "warning": "No water, power, or reliable cell signal; steep gravel switchbacks get slick in rain or winter ice.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.53311,
+          38.69988
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-19-spruce-knob-huckleberry-trail",
+        "order": 19,
+        "title": "Spruce Knob Summit & Huckleberry Ridge",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "West Virginia's 4,863-ft highpoint with Bortle Class 2–3 dark skies • Wind-sheared red spruce and quartzite boulder fields • Access to the 5.8-mi Huckleberry Trail ridge walk",
+        "directions": "From Seneca Rocks, drive south on WV-28/US-33 for 9.5 mi to Briery Gap Rd (CR 28/10), turn right and climb 2.8 mi to Forest Road 112. Turn left onto narrow paved FR 112 for 6.0 mi, then turn right onto Forest Road 104 (Spruce Knob Rd) and wind 2.1 mi up to the summit lot. Pass the main summit loop and drop straight onto the Huckleberry Trail (TR 533) heading north along the quartzite rim.",
+        "notes": "Skip stopping at the stone tower and hike Huckleberry Trail north along Spruce Mountain's quartzite spine. Within a mile crowds fade into wild blueberry brush, stunted spruce, and some of the Mid-Atlantic's cleanest Bortle 2–3 Milky Way skies.",
+        "gearTips": "Red headlamp and tripod for astrophotography, insulated puffy jacket even in August nights, and tire chains/AWD outside summer.",
+        "secondaryCoords": "FR 112 / FR 104 Junction: 38.69142, -79.55821",
+        "warning": "FR 104 goes unplowed in winter (snow hits Oct–May); high lightning exposure along the bare crest.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.50843,
+          38.76784
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-20-upper-falls-seneca-creek",
+        "order": 20,
+        "title": "Upper Falls of Seneca Creek & Swimming Hole",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft stepped sandstone falls with a deep cold swimming hole • 10.2-mi round-trip hike on an old 1920s logging grade • Wild native brook trout stream",
+        "directions": "From Seneca Rocks, drive south on US-33/WV-28 for 4.2 mi to Whites Run Rd (CR 28/6, just south of Onego), turn right and follow narrow paved/gravel Whites Run Rd 4.8 mi up to the Seneca Creek Trailhead (TR 515) parking area. Hike 5.1 mi upstream along Seneca Creek Trail—crossing several unbridged feeder streams and passing old homestead chimneys—to the Upper Falls basin.",
+        "notes": "An old 1920s logging rail grade keeps the 5.1-mi walk surprisingly gentle past mossy walls, rhododendron tunnels, and wild brook trout pools. The 40-ft stepped falls fills a brisk swimming hole even in June—pack a suit and water shoes.",
+        "gearTips": "Water sandals for slick creek crossings, quick-dry swim gear, water filter, and lightweight tarp or hammock for afternoon hangs by the falls.",
+        "secondaryCoords": "Whites Run Seneca Creek Trailhead: 38.80754, -79.46128",
+        "warning": "Multiple unbridged creek crossings turn impassable after heavy rain; zero cell throughout the valley.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51727,
+          38.75122
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-21-judy-springs-meadow-camp",
+        "order": 21,
+        "title": "Judy Springs Dispersed Meadow Camp",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Open high-elevation meadow ringed by spruce and cold spring-fed creeks • Backpacker junction for Huckleberry, Lumberjack, and Seneca Creek trails • 1.5 mi upstream from Upper Seneca Creek Falls",
+        "directions": "From the Spruce Knob summit access via FR 112, park at the Judy Springs Trailhead (TR 511) on FR 112 roughly 1.4 mi south of the FR 104 turnoff (or hike 5.8 mi north from Spruce Knob along Huckleberry Trail TR 533). Descend 2.2 mi down Judy Springs Trail (1,100 ft drop) through beech and birch forest straight into the open grass meadow and established dispersed fire rings at the creek fork.",
+        "notes": "Once an 1800s livestock clearing, this spruce-ringed high meadow makes a prime backpacker hub. Drop your pack here, day-hike 1.5 mi down to cool off at Upper Seneca Creek Falls, and pack an extra layer—cold air pools fast after sunset.",
+        "gearTips": "Bear canister or reliable PCT bear hang (black bears patrol Judy Springs regularly), water filter, and warm sleeping bag (meadow frost happens even in late September).",
+        "secondaryCoords": "FR 112 Judy Springs Trailhead: 38.73114, -79.53892",
+        "warning": "Active black bear territory—hang all food cleanly; the 1,100-ft climb back to FR 112 is steep.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.25528,
+          38.97299
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-22-chimney-top-north-fork-mtn",
+        "order": 22,
+        "title": "Chimney Top (North Fork Mountain Ridge)",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "OVERLOOK",
+        "categoryLabel": "Razorback Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "360-degree Tuscarora quartzite pinnacle 1,800 ft above Smoke Hole Canyon • Northern highlight of the 24-mi dry North Fork Mountain Trail • Direct sightlines west to Dolly Sods and Seneca Rocks",
+        "directions": "From Petersburg, drive west on WV-28/WV-55 for 7.8 mi through the Smoke Hole gap and turn left (south) immediately after crossing the North Fork South Branch Potomac bridge onto narrow paved/gravel Smokehole Rd (CR 28/11) or continue 0.4 mi to the signed North Fork Mountain Trail (North Trailhead) pullout on the left along WV-28. Climb 2.6 mi (1,500 ft elevation gain) up steep switchbacks along the rocky spine straight to Chimney Top.",
+        "notes": "North Fork Mountain Trail rides dry white Tuscarora quartzite fins for 24 miles. Chimney Top caps the north end with jaw-dropping vertical views into Smoke Hole Canyon and Germany Valley—start early in summer before bare rock bakes.",
+        "gearTips": "Carry AT LEAST 3 liters of water (zero water sources on the entire ridge), trekking poles for the rocky 1,500-ft climb, and binoculars for golden eagles and ravens.",
+        "secondaryCoords": "WV-28 North Fork Mtn North Trailhead: 38.99012, -79.25314",
+        "warning": "Zero water on the 24-mi ridge, unguarded sheer quartzite drops, lightning, and sunny-ledge rattlers.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28887,
+          38.82449
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-23-smoke-hole-eagle-rock",
+        "order": 23,
+        "title": "Smoke Hole Canyon — Eagle Rock Limestone Spire",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon Spire & River",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft tilted limestone fin rising straight out of the South Branch Potomac • Southern entrance to 20 miles of old canyon moonshine country • Deep bedrock trout and smallmouth holes below the cliff",
+        "directions": "From Petersburg, drive south on US-220 for 13.4 mi to Upper Tract, then turn right onto Smoke Hole Rd (CR 2) heading north into the narrow gorge. Follow winding Smoke Hole Rd roughly 3.5 mi along the South Branch Potomac River until the 300-ft vertical fin of Eagle Rock rises directly across the water on your right; park at the small public gravel pullout beside the river.",
+        "notes": "Isolated enough during Prohibition to hide 'Smoke Hole corn' moonshine stills in limestone caves while lookouts watched the lone wagon trace, Eagle Rock's 300-ft limestone fin shades deep bedrock pools holding big brown trout and smallmouth.",
+        "gearTips": "Polarized sunglasses for spotting trout in the clear pools, fly rod or packraft, and wide-angle camera lens for framing the vertical cliff wall.",
+        "secondaryCoords": "Upper Tract US-220 / Smoke Hole Rd Turnoff: 38.79814, -79.28612",
+        "warning": "Narrow Smoke Hole Rd has blind rock-wall bends; stay on public USFS river corridors off private lots.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.23948,
+          38.88956
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-24-big-bend-smoke-hole-camp",
+        "order": 24,
+        "title": "Big Bend Remote River Camp (Smoke Hole)",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon River Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Dead-end USFS camp in a Smoke Hole horseshoe • Walk-in gravel bars & Class II–III takeout • 4-mi trail climb to North Fork Mtn",
+        "directions": "From Petersburg, take US-220 south 13.4 mi to Upper Tract, turn right onto Smoke Hole Rd (CR 2), and follow the twisting canyon road 9.8 mi north past Eagle Rock and historic log cabins all the way to the dead-end USFS Big Bend Campground inside the tight river bend (alternatively drop down steep Smoke Hole Rd from WV-28 near Cabins/Petersburg).",
+        "notes": "The South Branch wraps three sides of this dead-end USFS camp under 1,500-ft walls with zero cell bars (watch heavy-rain river floods and dry-slope snakes). Walk past the lower loop for quiet swim boulders, or grind 4 steep miles up to North Fork Mountain.",
+        "gearTips": "Kayak or inflatable canoe for running the scenic Smoke Hole stretch, fishing waders, cash/card for USFS camp fee envelope, and bear-safe cooler storage.",
+        "secondaryCoords": "Smoke Hole Picnic Area (North Access): 38.94812, -79.20541",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.45617,
+          38.92889
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-25-mount-porte-crayon-bushwhack",
+        "order": 25,
+        "title": "Mount Porte Crayon (Trailless Bushwhack Summit)",
+        "region": "Seneca Rocks, Spruce Knob & Smoke Hole",
+        "category": "OVERLOOK",
+        "categoryLabel": "Trailless High Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "4,770-ft trailless peak—West Virginia's hardest off-trail bushwhack • Camouflaged ammo-can summit register hung in thick red spruce • Open rock-ledge views along the southern approach",
+        "directions": "From Seneca Rocks, take WV-28 north 12 mi, left on Jordan Run Rd 1.0 mi, left on FR 19 for 9.2 mi, then left on FR 70 to the Flatrock Run / Roaring Plains Trailhead (or approach from the Laneville side via FR 19). Hike ~4.5 mi along the Roaring Plains / Boars Nest ridgeline to the saddle west of the summit, then leave all trails behind for a 0.8-mi compass-and-GPS bushwhack through thick red spruce, blowdowns, and knee-deep moss to the 4,770-ft crest.",
+        "notes": "Named for 1800s Harper's Weekly illustrator 'Porte Crayon,' West Virginia's toughest trailless summit takes a slow push through tight red spruce and blowdowns on Roaring Plains' edge to find the camouflaged ammo-can register hung in the timber.",
+        "gearTips": "Tough ripstop pants, long sleeves, safety glasses (spruce twigs whip eyes constantly), leather gloves, baseplate compass, and offline topographic map.",
+        "secondaryCoords": "Boars Nest Saddle Bushwhack Entry: 38.93142, -79.44218",
+        "warning": "Expert off-trail navigation only—dense spruce kills sightlines and 4,700-ft weather turns cold fast.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51931,
+          39.12375
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-28-douglas-falls-blackwater",
+        "order": 28,
+        "title": "Douglas Falls (North Fork Blackwater River)",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "35-ft falls dropping over iron-orange sandstone ledges • Reached via a rough 1.8-mi coal-town dirt road off US-219 • Zero guardrails and a short steep scramble to the base",
+        "directions": "From Thomas on US-219, turn south onto Douglas Rd (CR 27/3, also signed Rail Falls Rd) right at the western edge of town beside the North Fork Blackwater River. Follow the narrow pavement past the Coketon coke ovens as it turns into rough, potholed gravel descending along the canyon wall for 1.8 mi to the flat clearing at the Blackwater Canyon Rail Trail gate. Park here and walk ~200 yards down the steep rocky footpath on the right to the falls base.",
+        "notes": "Two miles down-canyon from Blackwater's crowded boardwalk, Douglas drops 35 ft over sandstone dyed bright rust-orange by old mine drainage (upstream limestone dosers have restored pH). Hit early morning for the cleanest gorge light.",
+        "gearTips": "Higher-clearance vehicle strongly recommended for deep potholes on Douglas/Rail Falls Rd; waterproof boots and lens cloth for heavy spray at the base.",
+        "secondaryCoords": "Blackwater Canyon Rail Trail Gate Parking: 39.12462, -79.51794",
+        "warning": "Rough dirt Rail Falls Rd stops low sedans after rain; steep muddy scramble and slick wet boulders.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.51194,
+          39.14004
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-29-coketon-beehive-coke-ovens",
+        "order": 29,
+        "title": "Coketon Beehive Coke Ovens & Mine Ruins",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Coke Ovens",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "1880s Davis Coal & Coke stone-and-brick beehive oven batteries • Smokestack foundations and stone retaining walls along the old rail grade • Easy 0.6-mi stop south of Thomas en route to Douglas Falls",
+        "directions": "From downtown Thomas on US-219, turn south onto Douglas Rd / Rail Falls Rd (CR 27/3) just west of the bridge over the North Fork Blackwater River. Drive 0.6 mi down the valley to the small signed Coketon Historic Site pullout on the left, where massive stone oven batteries line both sides of the old Western Maryland railroad grade.",
+        "notes": "Around 1900 Coketon fired 1,000+ beehive ovens nonstop, cloaking the valley in sulfur smoke to bake coke for Pittsburgh steel. Now young birches poke out of the brick domes right off the trail to Douglas Falls—stay off crumbling 130-yr-old roofs and private lots.",
+        "gearTips": "Sturdy boots for uneven slag and masonry rubble, headlamp for peering into brick oven arches, and camera tripod for moody overcast photography.",
+        "secondaryCoords": "Thomas US-219 / Douglas Rd Turnoff: 39.14892, -79.50341",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.50124,
+          39.10552
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-30-lower-elakala-falls-scramble",
+        "order": 30,
+        "title": "Lower Elakala Falls (Shays Run Gorge Scramble)",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "WATERFALL",
+        "categoryLabel": "Bushwhack Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "2nd, 3rd, and 4th waterfall tiers of Shays Run below the lodge footbridge • Deep hemlock gorge pools with tannin foam swirls • Steep unmaintained root-and-rock scramble",
+        "directions": "From Davis, take WV-32 south 0.3 mi, turn right onto Blackwater Falls Rd (CR 29) and follow signs 2.4 mi to Blackwater Lodge parking. Walk 0.2 mi west down the Elakala Trail to the wooden footbridge above the 35-ft first waterfall. From there, a steep, unmaintained root-and-rock climber's trace drops down the right bank toward the 2nd and 3rd tiers deep inside Shays Run gorge.",
+        "notes": "Lodge traffic stops at Elakala #1's footbridge, leaving three lower Shays Run drops quiet in a deep hemlock gorge. Autumn packs swirling tannin foam into the pools, and spring storms push peak flow—respect the slick root slope.",
+        "gearTips": "Sticky-soled hiking boots or approach shoes (wet hemlock roots are ice-slick), waterproof camera dry bag, and trekking poles (pack away when using hands).",
+        "secondaryCoords": "Elakala #1 Footbridge: 39.10731, -79.49934",
+        "warning": "Unmaintained steep gorge scramble with slick roots and frequent rescues—skip if wet or unsure.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.56894,
+          39.10744
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-31-big-run-falls-blackwater-canyon",
+        "order": 31,
+        "title": "Big Run Falls (Blackwater Canyon Backcountry)",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Forest Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Secluded 18-ft boulder-framed falls on the rim of Blackwater Canyon • Reached by rough FR 18 off US-219 or 4.2-mi bike on the Rail Trail • Quiet hemlock hollow beside an old logging rail grade",
+        "directions": "From Thomas, drive south on US-219 roughly 7.0 mi toward Parsons (or north 4.0 mi from Parsons past the Olson Tower turn) and turn south onto rugged gravel Forest Road 18 (Big Run Rd) dropping toward the canyon rim. Follow rough FR 18 ~1.8 mi down to the Big Run crossing and pullout (alternatively bike 4.2 mi down the scenic Blackwater Canyon Rail Trail from the Douglas gate to the Big Run trestle).",
+        "notes": "Big Run tumbles 18 ft off Blackwater Canyon's north rim right beside the old Western Maryland grade where Shay locomotives hauled Tucker County timber. Rough FR 18 keeps sedans away—or pedal 4.2 mi in along the Rail Trail.",
+        "gearTips": "High-clearance AWD/4WD for rough FR 18 (or gravel/MTB bike if coming via the Blackwater Canyon Rail Trail), wading boots, and offline map.",
+        "secondaryCoords": "Blackwater Canyon Rail Trail / Big Run Junction: 39.10482, -79.56641",
+        "warning": "Rough rocky FR 18 goes unplowed in winter; watch footing on mossy sandstone slabs by the falls.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.52514,
+          39.03018
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-32-table-rock-canaan-loop",
+        "order": 32,
+        "title": "Table Rock & Canaan Loop Road (FR 13) Dispersed Ridge",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook & Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "14-mi rough gravel 4x4 traverse across 3,800-ft Canaan Mountain • Cantilevered Table Rock sandstone cliff above Dry Fork • Free numbered USFS dispersed campsites along FR 13",
+        "directions": "From Davis, take WV-32 south 1.8 mi (just past the Blackwater Falls entrance) and turn right onto Canaan Loop Rd (Forest Road 13) by the state park sled run (39.10412, -79.48681)—or enter from the south off WV-32 near Cortland. Drive ~6.4 mi along rocky, puddle-pocked FR 13 to the signed Table Rock Trail (FT 113) pullout on the western rim of Canaan Mountain. Hike 1.2 mi one-way (2.4 mi RT) through hardwoods and rhododendron to the cantilevered sandstone overlook above Dry Fork (39.03018, -79.52514).",
+        "notes": "A classic 14-mi West Virginia 4x4 and MTB traverse through 3,800-ft spruce bogs and rhododendron. Pull off for cantilevered Table Rock's sunset views above Dry Fork, and grab one of the free numbered USFS dispersed clearings along FR 13.",
+        "gearTips": "High-clearance 4WD/AWD with good tires (rocky shelves and mud holes swallow low sedans), full-size spare, camp stove, and offline topo.",
+        "secondaryCoords": "North FR 13 Entrance (near Davis): 39.10412, -79.48681",
+        "warning": "FR 13 hides deep water-filled rock ruts and stays gated all winter; zero cell on the south half.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.73383,
+          38.68862
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-33-middle-mountain-cabins-laurel-fork",
+        "order": 33,
+        "title": "Middle Mountain Remote USFS Cabins & Laurel Fork",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote USFS Cabins & Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1931 off-grid USFS log cabin compound at 3,700 ft on gravel FR 14 • Woodstoves, hand-pumped well water, no power, and no cell service • Direct access to 12,200-acre Laurel Fork Wilderness",
+        "directions": "From Bartow on US-250/WV-28, drive north on WV-28 for 1.5 mi, turn left onto US-250 West for 4.8 mi over Burner Mountain, then turn right onto gravel Middle Mountain Rd (Forest Road 14) climbing north through Monongahela National Forest for ~11.5 mi directly to the Middle Mountain Cabins clearing (38.68862, -79.73383). Overnight stays inside the three-cabin compound require an advance Recreation.gov reservation (combination lock gate/cabin code issued upon booking); surrounding FR 14 dispersed camping and Laurel Fork Wilderness trails stay open public forest.",
+        "notes": "Built in 1931 inside the Radio Quiet Zone, this three-cabin USFS outpost runs on woodstoves and a hand-pumped well next to Laurel Fork Wilderness's beaver meadows and native brook trout. Even without a cabin, FR 14 dispersed sites stay open.",
+        "gearTips": "Advance Recreation.gov reservation (open mid-April through mid-December) if staying inside cabins, high-clearance vehicle for rough gravel FR 14, sleeping bags/linens, offline topo map, and full groceries.",
+        "secondaryCoords": "Glady / FR 14 Northern Approach: 38.79640, -79.71550",
+        "warning": "Cabins open Apr 15–Dec 15 by Recreation.gov permit only; FR 14 unplowed into April, zero cell.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.32431,
+          38.25839
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-34-cranberry-river-north-fork-shelter",
+        "order": 34,
+        "title": "Cranberry River Backcountry Shelters (FR 76)",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Adirondack Shelter & Bike",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Free Adirondack shelters on 15 mi of gated gravel • Catch-and-release trout along Cranberry Wilderness • Prime bikepacking & backpacking",
+        "directions": "From Richwood, take WV-39 east 1.2 mi, turn left onto North Fork Rd / Forest Road 76 (Cranberry Rd) and drive 11.8 mi past Cranberry Campground to the locked lower USFS vehicle gate (38.29561, -80.51592)—or approach from the east via Highland Scenic Highway WV-150 and Forest Road 102 to the upper gate. Bike or hike ~11 mi upstream along the gated gravel road beside the Cranberry River past Dogway, House Log, and Tumbling Rock shelters directly to the North Fork Confluence Shelter (38.25839, -80.32431).",
+        "notes": "Gating FR 76 to public cars turned 15 miles of riverside gravel into prime bikepacking and catch-and-release trout water. Free first-come Adirondack shelters with fire rings and vault toilets line the rhododendron bends.",
+        "gearTips": "Gravel or mountain bike with bikepacking bags for easy shelter-hopping, fly rod plus WV trout stamp, water filter, and bear-proof food storage.",
+        "secondaryCoords": "FR 76 Lower Gate Parking (near Richwood): 38.29561, -80.51592",
+        "warning": "Heavy black bear sanctuary—hang food cleanly; zero cell, bikes allowed on FR 76/102 only (not wilderness).",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9457,
+          38.31321
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-35-thorny-mountain-fire-tower",
+        "order": 35,
+        "title": "Thorny Mountain 1935 CCC Fire Tower (Seneca SF)",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "OVERLOOK",
+        "categoryLabel": "Overnight Fire Lookout Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "65-ft 1935 CCC steel fire tower rentable for legal overnight stays • 360-degree ridge views over 11,684-acre Seneca State Forest • Bortle-2 dark skies inside the National Radio Quiet Zone",
+        "directions": "From Marlinton, take WV-28 north 14.5 mi to Dunmore, turn left onto Browns Creek Rd / Seneca State Forest Rd (CR 11) and wind 4.2 mi to the Seneca State Forest Office (38.29602, -79.93564; check in here if staying overnight). Follow steep, narrow forest gravel roads ~2.1 mi up Thorny Mountain to the summit clearing and 65-foot steel lookout (38.31321, -79.94570).",
+        "notes": "Built by the CCC in 1935 in West Virginia's oldest state forest, this 65-ft steel tower is one of the rare eastern lookouts you can legally sleep in—two cots, zero power, Bortle-2 skies. Day hikers can climb the catwalk when unbooked.",
+        "gearTips": "Bring ALL drinking water, warm sleeping bag (wind whistles through the 65-ft steel cab at night), red-light headlamp for stargazing, binoculars, and offline maps (zero cell reception inside National Radio Quiet Zone).",
+        "secondaryCoords": "Seneca State Forest Office Check-In: 38.29602, -79.93564",
+        "warning": "Overnight cab books 12 months ahead (May–Oct); never climb in storms and respect renters' privacy.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.09833,
+          38.63861
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-36-kumbrabow-mill-creek-falls",
+        "order": 36,
+        "title": "Kumbrabow State Forest & Mill Creek Falls",
+        "region": "Cranberry Backcountry, Blackwater & Canaan",
+        "category": "WATERFALL",
+        "categoryLabel": "Secluded Forest Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "West Virginia's highest state forest (up to 3,900 ft) with 1930s CCC cabins • 20-ft cascading Mill Creek Falls and cold trout pool • High-elevation native brook trout streams and Potato Knob clearing",
+        "directions": "From Elkins, drive south on US-219 for 22.8 mi to the tiny hamlet of Elkwater (just north of Huttonsville/Valley Head), then turn right (west) onto narrow winding Kumbrabow State Forest Rd (CR 219/16). Climb 4.8 mi up the forested mountainside to the park headquarters and follow signs roughly 1.2 mi north along Mill Creek Rd to the Mill Creek picnic/camping pullout and short staircase trail down to Mill Creek Falls.",
+        "notes": "Built by the CCC in 1934 up to 3,900 ft, WV's highest state forest keeps rustic stone-and-chestnut cabins (zero TV, Wi-Fi, or cell; icy Nov–Apr access). Cast for brook trout below 20-ft Mill Creek Falls or wander up to quiet Potato Knob.",
+        "gearTips": "Ultralight fly rod for native brook trout in Mill Creek, swimsuit for the icy plunge below the cascade, and extra groceries (no stores anywhere nearby).",
+        "secondaryCoords": "US-219 / Kumbrabow Forest Rd Turnoff: 38.64782, -80.02541",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.90561,
+          38.90122
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-37-cranny-crow-lost-river",
+        "order": 37,
+        "title": "Cranny Crow Overlook (Lost River Ridge)",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "3,200-ft CCC stone overlook perched on Big Ridge above Lost River Valley • Five-county sightlines reaching 30 mi west to Dolly Sods • 1.8-mi steep switchback climb up White Oak Trail",
+        "directions": "From Mathias on WV-259, turn west onto Howard Lick Rd (CR 12) and drive 4.2 mi into Lost River State Park. Park near the historic Lee Cabin / White Oak Trailhead (skip driving the bumpy rough spur road unless in high-clearance) and hike 1.8 mi up the steep, switchbacking White Oak Trail to the 3,200-ft Big Ridge crest and Cranny Crow Overlook.",
+        "notes": "Named for ravens riding Big Ridge thermals and topped with 1935 CCC stonework, this 3,200-ft perch caps Lost River State Park's 23-mi trail web. Clear fall mornings reach 30 miles west to Dolly Sods—watch steep drops beyond the wall and summer snakes.",
+        "gearTips": "Sturdy hiking boots for rocky ridge trails, windbreaker for the exposed crest, and binoculars for migrating raptors in September–October.",
+        "secondaryCoords": "Lost River State Park Main Trailhead: 38.89641, -78.91312",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.66651,
+          38.94082
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-38-big-schloss-quartzite-crest",
+        "order": 38,
+        "title": "Big Schloss White Quartzite Outcrop",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Quartzite Peak Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "2,964-ft bleached white quartzite outcrop straddling the WV/VA border • Wooden footbridge spanning a rock gap to the summit slabs • 360-degree views over Trout Run Valley and Great North Mountain",
+        "directions": "From Wardensville, take WV-259 south 12.2 mi to Baker/Lost River area, turn left onto Trout Run Rd (CR 23/12) and follow the valley road roughly 6.0 mi to Wolf Gap Recreation Area right on the state-line saddle (alternatively approach from Edinburg, VA via SR 675 west 11.5 mi to Wolf Gap). From the Wolf Gap trailhead, hike north 2.2 mi along the rolling, rocky Mill Mountain Trail (TR 1018) and turn left onto the short 0.3-mi Big Schloss spur across the wooden rock-gap bridge.",
+        "notes": "Shenandoah German settlers dubbed this 2,964-ft white quartzite mass 'Great Castle.' Park on the VA/WV line at Wolf Gap, cross the little rock-gap footbridge onto Hardy County slabs, and add Stony Creek Trail to escape D.C. weekend crowds.",
+        "gearTips": "Grippy trail shoes for scrambling smooth quartzite blocks, headlamp for twilight descents, and wind layer.",
+        "secondaryCoords": "Wolf Gap Trailhead Parking: 38.92614, -78.68692",
+        "warning": "Unguarded sheer 100-ft cliffs drop off every side; Wolf Gap gravel gets rough and snow-packed in winter.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.73612,
+          38.95511
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-39-trout-pond-karst-lake",
+        "order": 39,
+        "title": "Trout Pond (West Virginia's Only Natural Lake)",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Sinkhole Lake",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "West Virginia's only natural lake—a 2-acre limestone sinkhole pond • Underground karst drainage feeding Trout Run • Adjacent GWNF camping, Rock Cliff Lake, and 4-mi Long Mountain trail",
+        "directions": "From Wardensville, drive south on WV-259 for 3.6 mi, turn left onto Trout Run Rd (CR 23/12) and follow the quiet wooded valley road 9.8 mi south to the signed Trout Pond Recreation Area entrance on the right. Park near the lower day-use lot (small USFS fee in season) and walk the easy 0.4-mi loop trail around the quiet, mirror-still sinkhole pond (separate from man-made Rock Cliff Lake just uphill).",
+        "notes": "West Virginia's lone natural lake is a clay-plugged limestone sinkhole whose water swings wildly from spring highs to late-summer lows (no swimming here—swim next door at Rock Cliff Lake; Nov–Apr walk-in gate). Pair the 0.4-mi loop with 4-mi Long Mountain.",
+        "gearTips": "Polarized sunglasses, walking shoes, day-use fee cash/pass, and fishing tackle if also casting at adjacent Rock Cliff Lake.",
+        "secondaryCoords": "Trout Pond Rec Area Entrance: 38.95742, -78.73981",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.46694,
+          39.36333
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-41-ice-mountain-algific-vents",
+        "order": 41,
+        "title": "Ice Mountain Preserve Algific Talus Vents",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Ice-Vent Preserve",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 41",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Natural talus vents blowing 38–42°F air even in 95°F July heat • Boreal plants like twinflower surviving at 700 ft elevation • Guided-only Nature Conservancy National Natural Landmark",
+        "directions": "From Romney, drive east on US-50 for 13.8 mi to Augusta, turn left (north) onto Ford Hill Rd (CR 45/10) for 4.1 mi, then turn right onto North River Rd / Cold Stream Rd (CR 45/20) to North River Mills (approx. 39.33655, -78.50337). Public entry into the Nature Conservancy preserve is STRICTLY by guided docent hike — reserve a free permit slot online through The Nature Conservancy WV / Ice Mountain Docents before driving out.",
+        "notes": "Underground ice pockets trapped in fractured sandstone talus push 38–42°F air out of ankle-level vents even in 95°F July heat, sustaining boreal plants like twinflower at just 700 ft elevation below Raven Rocks.",
+        "gearTips": "Sturdy hiking shoes, water, pocket thermometer (to check 40°F vent air against 90°F summer temps), and a printed or saved TNC tour confirmation.",
+        "secondaryCoords": "North River Mills Docent Meeting Area: 39.33655, -78.50337",
+        "warning": "Guided access only—unguided entry prohibited to protect fragile ice-age flora; book free TNC docent (Apr–Nov).",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.63194,
+          39.00056
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-42-halfmoon-lookout-gwnf",
+        "order": 42,
+        "title": "Halfmoon Lookout (George Washington NF)",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Ridge Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Former 1930s USFS fire-tower site with 360-degree sandstone ledges • Quiet alternative 4 mi northeast of Big Schloss • Steep 3.2-mi, 1,500-ft climb through Waites Run mountain laurel",
+        "directions": "From Wardensville, head south on WV-259 for 3.6 mi, turn left onto Trout Run Rd (CR 23/12) for 0.8 mi, then turn left onto gravel Waites Run Rd (Forest Road 502). Drive 3.1 mi up quiet FR 502 along the creek to the signed Halfmoon Trailhead pullout on the right. Hike steep blue-blazed Halfmoon Trail 3.2 mi (1,500 ft climb) up the mountain flank to the exposed rocky knob and concrete footings of the vanished fire tower.",
+        "notes": "Just four miles northeast of busy Big Schloss across Trout Run Valley, Halfmoon often gives you the summit to yourself. The 1930s tower is gone, leaving concrete piers and open sandstone ledges after a dry 1,500-ft climb (wear orange in fall hunts; watch warm-rock snakes).",
+        "gearTips": "High-clearance helpful on washboarded FR 502, 2.5 liters of water (dry ridge climb), and trekking poles.",
+        "secondaryCoords": "FR 502 Halfmoon Trailhead: 39.01982, -78.64714",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.85751,
+          39.22372
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-43-the-trough-south-branch-gorge",
+        "order": 43,
+        "title": "The Trough — Roadless South Branch Potomac Gorge",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "SCENIC",
+        "categoryLabel": "Roadless River Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "6-mi roadless canyon reached only by canoe, kayak, or excursion rail • Active bald eagle and osprey corridor on the South Branch Potomac • Clear smallmouth bass pools and gravel-bar stops",
+        "directions": "From Moorefield, drive north on US-220 for 6.5 mi to Old Fields, turn right onto Trough Rd (CR 6) and follow it 4.2 mi to the WVDNR Sycamore Bridge Public River Access put-in (approx. 39.18012, -78.89841). Launch your kayak or canoe and paddle 6.5 mi north through the completely roadless gorge of The Trough to the WVDNR Harmons / Romney Bridge takeout off US-50 (11.5 mi full float to Romney).",
+        "notes": "Pinched between steep ridges for six roadless miles with only an active rail shelf hugging the east wall (stay off tracks; check Springfield/Petersburg flood gauges), The Trough is prime bald eagle, osprey, and smallmouth water—plan a shuttle for the 11.5-mi float to Romney.",
+        "gearTips": "Kayak or canoe, shuttle setup between Sycamore Bridge and Romney, dry bag, binoculars, and light spinning tackle for chunky smallmouth bass.",
+        "secondaryCoords": "Sycamore Bridge Put-In (WVDNR): 39.18012, -78.89841",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.15528,
+          39.5076
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-44-sleepy-creek-wma-primitive-lake",
+        "order": 44,
+        "title": "Sleepy Creek WMA & Primitive Backcountry Lake",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD WMA Camp & Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "22,928-acre WMA wedged between Third Hill and Sleepy Creek mountains • 205-acre stump-filled reservoir with primitive lakefront camps • 30+ mi of rough gravel tracks and Tuscarora Trail access",
+        "directions": "From Martinsburg, drive west on WV-9 for 9.2 mi to Back Creek Valley Rd (CR 7), turn left (south) for 7.1 mi to Shanghai, then turn right onto gravel Sleepy Creek Rd (CR 7/12) climbing west into the WMA for 3.6 mi to Sleepy Creek Lake and the primitive lakefront camp sites (from Berkeley Springs, enter from the west via US-522 south, Winchester Grade Rd, and Shanghai Rd).",
+        "notes": "Just 90 minutes from the D.C. Beltway, this 22,928-acre mountain WMA sees mostly local hunters and paddlers. Slip a canoe into stump-filled coves at dawn, grab a free primitive WVDNR site (permit/registration needed), or climb the Tuscarora Trail.",
+        "gearTips": "High-clearance vehicle helpful for rutted WMA ridge roads, canoe/kayak (electric trolling motors only), water filter/jugs, and tick spray.",
+        "secondaryCoords": "Third Hill Mountain Ridge (Tuscarora Trail): 39.43871, -78.19452",
+        "warning": "Active public hunt ground—wear blaze orange Oct–May; no potable water and seasonal side-road gates.",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.53528,
+          39.15833
+        ]
+      },
+      "properties": {
+        "id": "wv-ag-45-capon-lake-whipple-truss-sinks",
+        "order": 45,
+        "title": "Capon Lake 1874 Whipple Truss Bridge & Lost River Sinks",
+        "region": "Eastern Panhandle, Lost River & Cacapon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Iron Bridge & Karst",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "1874 Whipple iron truss—WV's oldest metal bridge • Reassembled over the Cacapon River in 1938 • Pairs with Lost River Sinks 10 mi SW",
+        "directions": "From Wardensville, head NORTHEAST on WV-259 (Carpers Pike) for 6.5 mi through Capon Lake; immediately beside the modern Cacapon River bridge on the left sits the preserved 1874 pin-connected iron Whipple through-truss span with a small gravel pullout (39.15833, -78.53528). To pair it with the Lost River Sinks—where the river dives underground beneath Sandy Ridge to re-emerge as the Cacapon—head 3.5 mi SOUTHWEST of Wardensville along WV-259 / Old WV-55 toward Baker/McCauley (39.06361, -78.65444).",
+        "notes": "Built in 1874 over the South Branch and reassembled here piece by piece in 1938, WV's oldest metal truss bridge keeps rare cast-iron joint blocks (foot-only aged deck; stay in public right-of-way). Ten miles southwest, Lost River Sinks swallow the same stream underground.",
+        "gearTips": "Camera for architectural ironwork detail shots, wading sandals if exploring the public river gravel bars beneath the old bridge, and binoculars.",
+        "secondaryCoords": "Lost River Sinks (WV-259 / Old WV-55): 39.06361, -78.65444",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (West Virginia)",
+        "stateCode": "wv"
+      }
+    }
+  ]
+}

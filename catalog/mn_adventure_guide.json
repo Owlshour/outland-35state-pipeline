@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "mn_adventure_guide",
+  "metadata": {
+    "title": "Outland Minnesota Adventure Guide",
+    "stateCode": "mn",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Minnesota",
+    "regions": [
+      "North Shore & Arrowhead",
+      "Boundary Waters & Iron Range",
+      "Driftless Area & Southeast Bluffs",
+      "Northwest & Bog Country",
+      "St. Croix & Minnesota River Valley"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.15551,
+          47.79958
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-01-kadunce-river-canyon",
+        "order": 1,
+        "title": "Kadunce River Slot Canyon",
+        "region": "North Shore & Arrowhead",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Wadeable volcanic basalt slot canyon with tiered falls • 40-foot rhyolite walls above cold pools • Superior Hiking Trail rim option in high water",
+        "directions": "From Grand Marais, drive ~9.5 mi northeast on MN-61 (near mile marker 119) to the paved Kadunce (Kodonce) River State Wayside lot on the lake side of the highway (47.79414, -90.15446) beside the bridge. Cross MN-61 on foot to the inland trailhead and follow the Superior Hiking Trail 0.2 mi upstream, then drop into the rocky streambed to wade into the slot canyon.",
+        "notes": "In mid-to-late summer low water, wade straight up this dark volcanic slot past blind bends, ledges, and chilly cascades even in August. When high water rolls through, take the Superior Hiking Trail along the east rim instead.",
+        "gearTips": "Sticky-soled wading shoes or old trail runners, dry bag for electronics, trekking poles for slick cobbles, and wool socks for cold tributary water.",
+        "secondaryCoords": "MN-61 Kadunce Wayside Parking: 47.79414, -90.15446",
+        "warning": "Skip the canyon floor in spring melt or rain—fast surges and slick basalt cause falls.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.29489,
+          47.78141
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-02-devil-track-river-canyon",
+        "order": 2,
+        "title": "Devil Track River Canyon",
+        "region": "North Shore & Arrowhead",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Gorge Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "100-foot volcanic gorge cut through Sawtooth ridges • SHT backcountry campsite above the rapids • Light foot traffic past Pincushion overlook",
+        "directions": "From MN-61 in Grand Marais, head north on Cook County Rd 12 (Gunflint Trail) for 2.0 mi, then turn right onto Cook County Rd 53 (Pincushion Drive) for 0.4 mi to the Pincushion Mountain Trailhead lot. Take the blue-blazed Superior Hiking Trail northeast 1.8 mi across birch ridges before dropping steeply into the Devil Track River gorge and footbridge.",
+        "notes": "Most hikers stop at Pincushion overlook 0.3 mile in, leaving this 100-foot cedar-and-pine volcanic gorge peacefully empty. A primitive SHT backcountry campsite sits perched right above the rapids for a quiet overnight.",
+        "gearTips": "Lugged boots for steep root-laced descents, water filter for river water, and bear hang cord if staying overnight at the SHT site.",
+        "secondaryCoords": "Pincushion Trailhead parking: 47.77452, -90.31504",
+        "warning": "Steep unguarded canyon drops and slick slabs by the footbridge; leash dogs on rim.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.41399,
+          48.05628
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-03-honeymoon-bluff",
+        "order": 3,
+        "title": "Honeymoon Bluff",
+        "region": "North Shore & Arrowhead",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliffside Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "200-foot gabbro cliff above Hungry Jack Lake • West-facing sunset views over Boundary Waters ridges • Short steep climb through old white cedar",
+        "directions": "From Grand Marais, drive 27.0 mi northwest on Cook County Rd 12 (Gunflint Trail) past Flour Lake signs and turn right onto Cook County Rd 66 (Clearwater Road). Go 3.25 mi down Clearwater Rd to the small gravel trailhead pullout on the left (easy to miss until you are right on it). Climb the steep 0.25-mi timber-stair and root trail to the cliff ledge.",
+        "notes": "Facing straight west over Hungry Jack Lake and Boundary Waters ridges, this short white-cedar climb is a classic sunset stop. Arrive 45 minutes before dusk with a headlamp for the walk down—late September maples light up the basin.",
+        "gearTips": "Headlamp for the walk down after dark, windbreaker for the exposed ledge, and offline maps before heading up the Gunflint Trail.",
+        "secondaryCoords": "Trailhead pullout: 48.05582, -90.41265",
+        "warning": "Unguarded 200-ft cliff edge with loose scree; watch wet footing and Gunflint moose.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.80072,
+          48.09921
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-04-magnetic-rock",
+        "order": 4,
+        "title": "Magnetic Rock",
+        "region": "North Shore & Arrowhead",
+        "category": "SCENIC",
+        "categoryLabel": "Geological Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "30-to-60-foot magnetite-rich iron monolith that pulls compass needles • Open Canadian Shield ledges cleared by the 2007 Ham Lake Fire • Wild blueberries in late July",
+        "directions": "From Grand Marais, drive 46.5 mi northwest on Cook County Rd 12 (Gunflint Trail) to the Magnetic Rock Trailhead gravel lot on the east (right) side of the road near the Centennial Trail junction. Hike 1.5 mi north across open bedrock and young jack pine, following rock cairns over bare granite slabs to the freestanding monolith.",
+        "notes": "This upright Gunflint Iron monolith holds enough magnetite to spin a compass needle right off north. The 2007 Ham Lake Fire cleared wide bedrock views and heavy late-July blueberry patches along the 3-mile hike—tiny cairns vanish under snow.",
+        "gearTips": "Physical magnetic compass to test the rock face, sun hat and extra water (minimal shade on the burn scar), and tick/blackfly spray.",
+        "secondaryCoords": "Trailhead parking: 48.08195, -90.80684",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.4451,
+          48.09239
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-05-rose-falls-stairway-portage",
+        "order": 5,
+        "title": "Rose Falls & Stairway Portage",
+        "region": "North Shore & Arrowhead",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "80-rod stone-step portage dropping 138 feet beside 30-foot Rose Falls • Border Route Trail cliffs overlooking Rose Lake and Ontario • True BWCAW paddle or rugged ridge hike",
+        "directions": "From Grand Marais, drive 27.0 mi northwest on Cook County Rd 12 (Gunflint Trail), turn right on Cook County Rd 66 (Clearwater Rd) for 5.0 mi, then left on County Rd 67 (West Bearskin Rd) to BWCA Entry Point 60 (Duncan Lake) or the Border Route Trail access near Daniels Lake. Paddle West Bearskin and Duncan Lake (about 1 mi across Duncan after the short entry portage), or hike 4.5 mi via the Border Route Trail, to the 80-rod Stairway Portage descending to Rose Lake.",
+        "notes": "Stairway Portage drops 138 feet down ~80 fitted stone steps beside 30-foot Rose Falls—easy heading down to Rose Lake, a lung-burner hauling canoes back up. Follow the Border Route Trail east 0.8 mile for high basalt cliffs facing Ontario.",
+        "gearTips": "BWCAW self-issued day permit (mandatory at entry kiosks) or overnight quota permit, topo map/compass, canoe portage pack, and grippy soles for wet rock steps.",
+        "secondaryCoords": "West Bearskin EP 60 parking: 48.06318, -90.41524",
+        "warning": "Inside BWCAW—permit required, no cans/glass, and unguarded Border Route cliff drops.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.56051,
+          47.89742
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-06-eagle-mountain-summit",
+        "order": 6,
+        "title": "Eagle Mountain Summit",
+        "region": "North Shore & Arrowhead",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Minnesota's highest natural point at 2,301 feet inside the BWCAW • South-facing granite ledge above Whale Lake • 7-mile round-trip backcountry hike",
+        "directions": "From MN-61 in Lutsen, turn inland onto Cook County Rd 4 (Caribou Trail) for 4.2 mi, turn right onto Cook County Rd 27 (Bally Creek Rd / Forest Rd 158) for 9.5 mi, then left onto Forest Rd 170 ('The Grade') for 3.8 mi to the signed Eagle Mountain Trailhead (BWCA Entry Point 79). Fill out a free self-issued day permit at the kiosk and hike 3.5 mi north to the summit.",
+        "notes": "Minnesota's 2,301-foot highpoint sits wooded with a USGS plaque—walk 100 yards south to the open granite ledge over Whale Lake. Dawn hikers sometimes catch moose browsing marshy beaver ponds along the boardwalks early on.",
+        "gearTips": "Waterproof boots for bog boardwalks and rock scrambles, bug headnet in June/July, 2 liters of water, and a good spare tire for rough gravel on FR 170.",
+        "secondaryCoords": "Eagle Mountain EP 79 trailhead: 47.85826, -90.57845",
+        "warning": "Free self-issue BWCAW day permit required (quota to camp); FR 170 snowbound Nov–May.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.65917,
+          47.98333
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-07-mount-josephine",
+        "order": 7,
+        "title": "Mount Josephine",
+        "region": "North Shore & Arrowhead",
+        "category": "OVERLOOK",
+        "categoryLabel": "Coastal Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "1,342-foot basalt ridge overlooking the Susie Islands and Isle Royale • Clear sightlines down Grand Portage Bay and Pigeon Point • Steep 700-foot climb from an unmarked pullout",
+        "directions": "From Grand Marais, drive ~35.5 mi northeast on MN-61 to mile marker 144 in Grand Portage and turn right onto Cook County Rd 17 (Store Rd). At the 4-way stop past the Trading Post, turn left onto Mile Creek Rd for 0.9 mi past Grand Portage National Monument, then turn left onto Upper Rd (CR 17) and go 0.9 mi past the holding ponds to a small unmarked gravel pullout on the left between fire numbers 183 and 193. Hike 1.2 mi steeply uphill through maple and spruce to the open rock outcrops.",
+        "notes": "Clear spring and fall days give razor-sharp views across the Susie Islands straight out to Isle Royale 22 miles over Lake Superior, with Pigeon Point stretching east toward Ontario. Watch closely for the small unsigned roadside pullout.",
+        "gearTips": "Binoculars for Isle Royale and fall raptors, trekking poles for the steep 700-foot gain and descent, and a windbreaker for cold updrafts off Lake Superior.",
+        "secondaryCoords": "Upper Rd unmarked pullout: 47.97745, -89.66912",
+        "warning": "On Grand Portage Reservation—trail needs no permit; stay strictly off tribal lands.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.81762,
+          47.84431
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-08-baker-lake-rustic-camp",
+        "order": 8,
+        "title": "Baker Lake Rustic Backcountry Camp",
+        "region": "North Shore & Arrowhead",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "5 free first-come USFS campsites under mature red pines • Direct canoe launch at BWCAW Entry Point 39 • Dark skies well off the Sawbill Trail",
+        "directions": "From MN-61 in Tofte, turn inland onto Cook County Rd 2 (Sawbill Trail) and drive 16.0 mi north to Forest Rd 170 ('The Grade'). Turn right (east) onto FR 170 for 6.0 mi of winding gravel, then turn left onto Forest Rd 1272 and go 0.8 mi straight to the Baker Lake Rustic Campground and gravel boat landing.",
+        "notes": "While Sawbill Lake books out months ahead, these five free first-come red-pine sites stay wonderfully quiet even in July. Lock coolers inside hard-sided vehicles for Sawbill bears, and use it to launch early into Kelly and Jack lakes.",
+        "gearTips": "Water jugs or filter (no potable well), bear-proof food storage, leveling blocks for uneven gravel pads, and bug net for evening mosquitoes.",
+        "secondaryCoords": "FR 170 / FR 1272 turnoff: 47.83415, -90.81692",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.15504,
+          47.42402
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-09-section-13-cliffs",
+        "order": 9,
+        "title": "Section 13 Cliffs & Backcountry Camp",
+        "region": "North Shore & Arrowhead",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "60-foot north-facing basalt cliff above Baptism River and Sawmill Creek valleys • Primitive SHT ridge campsite just past the overlook • Local North Shore trad climbing crag",
+        "directions": "From MN-61 northeast of Silver Bay and Little Marais (just north of Tettegouche), turn inland onto Lake County Rd 6 and drive ~2.1 mi north to the Superior Hiking Trail County Rd 6 parking lot on the right. Follow the blue-blazed SHT north ~1.3 mi (about 2.7–3.0 mi round-trip), climbing steadily through sugar maples until the trail opens onto the cliff crest above Section 13.",
+        "notes": "Named for its USGS section grid, this basalt edge overlooks the Baptism River and Sawmill Creek valleys toward Lake Superior. A primitive SHT ridge camp sits right past the overlook—pack all water in, since none sits on top.",
+        "gearTips": "Sturdy hiking shoes, wind layer for the exposed ridge, and at least 2 liters of water (nearest seasonal creek sits well below the crest).",
+        "secondaryCoords": "SHT County Rd 6 trailhead: 47.41068, -91.15182",
+        "warning": "Exposed 60-ft unguarded basalt drop—stay back from loose rim rock and climbers below.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.18542,
+          47.34711
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-10-crystal-beach-sea-caves",
+        "order": 10,
+        "title": "Crystal Beach & Sea Caves",
+        "region": "North Shore & Arrowhead",
+        "category": "SCENIC",
+        "categoryLabel": "Hidden Agate Beach",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Cobble cove with small basalt sea caves below MN-61 • 1902 3M corundum prospecting site along the cliffs • Steep unmarked dirt scramble off a narrow shoulder",
+        "directions": "From Silver Bay, drive 5.0 mi northeast on MN-61 past Palisade Head and cross the Crystal Creek bridge (look for the small green creek sign). Pull immediately onto the narrow lake-side gravel shoulder on the right past the bridge. Find the steep, narrow dirt footpath beside the guardrail and work carefully down the bluff to the cobble beach.",
+        "notes": "Down where Crystal Creek meets Lake Superior, 3M originally prospected for corundum in 1902—finding low-grade rock instead and nearly folding before pivoting to sandpaper. Today it's a quiet cobble cove for small sea caves and post-storm agates.",
+        "gearTips": "Grippy trail shoes for the steep dirt descent, wind shell, and a spray bottle to wet dry beach cobbles when scanning for agates.",
+        "secondaryCoords": "MN-61 Crystal Creek bridge pullout: 47.34785, -91.18695",
+        "warning": "Steep eroded bluff path turns slick wet/icy; watch fast MN-61 cars off tight shoulder.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.35981,
+          47.20781
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-11-madeira-shipwreck-gold-rock",
+        "order": 11,
+        "title": "Madeira Shipwreck & Gold Rock Point",
+        "region": "North Shore & Arrowhead",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Lake Superior Shipwreck",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "436-foot steel schooner-barge wrecked in the 1905 Mataafa Gale • Shore dive right off Gold Rock Point in 25 to 110 feet • Clear water showing shallow hull plates from the cliffs",
+        "directions": "From Two Harbors, drive 20.5 mi northeast on MN-61 just past the Split Rock Lighthouse State Park entrance to the gated diver access road on the lake side. Scuba divers check in at the park office with certification cards for the gate code. Non-divers park at the Split Rock Lighthouse State Park Trail Center (state park pass required) and hike 0.9 mi northeast on the Day Hill / Gitchi-Gami trail to Gold Rock Point.",
+        "notes": "Driven into Gold Rock cliffs during the fierce November 1905 gale—prompting Split Rock Lighthouse—the broken 436-foot steel schooner-barge still rests just offshore in clear water, making Minnesota's premier shore dive and quiet cliff overlook.",
+        "gearTips": "Drysuit or 7mm cold-water wetsuit for divers (Superior stays 38–50°F below the thermocline), surface marker buoy, or polarized sunglasses to spot shallow wreckage from the rock ledges.",
+        "secondaryCoords": "Madeira Shipwreck offshore dive site: 47.20601, -91.35802 | Split Rock Trail Center: 47.19842, -91.37418",
+        "warning": "State Park sticker required; diving takes cold gear and flat seas; no MN-61 parking.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.90403,
+          48.05318
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-13-hegman-lake-pictographs",
+        "order": 13,
+        "title": "Hegman Lake Ancient Pictographs",
+        "region": "Boundary Waters & Iron Range",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Centuries-old red ochre Ojibwe rock art on sheer granite cliffs • Moose, canoe paddlers, and spirit figures painted over clear water • Reachable by short summer paddle or winter ski",
+        "directions": "From Ely, take MN-169 east 1.0 mi, turn north onto Lake County Rd 88 (Grant McMahan Blvd) for 2.5 mi, then turn right onto St. Louis County Rd 116 (Echo Trail) and drive 12.8 mi to BWCA Entry Point 77 (South Hegman Lake) on the right. Fill out a free day permit, portage 80 rods to South Hegman Lake, paddle 1.2 mi north through the narrow channel into North Hegman Lake, and follow the west granite cliff wall.",
+        "notes": "Among northern Minnesota's sharpest red-ochre Ojibwe paintings, showing moose, canoes, and spirit figures over clear granite water. Solid February–March ice lets you ski or snowshoe right up to the panel without hauling a canoe.",
+        "gearTips": "BWCAW self-issue day permit (overnight quota permit if camping), canoe/kayak or backcountry skis in winter, polarized sunglasses, and binoculars to study the rock art from offshore.",
+        "secondaryCoords": "EP 77 South Hegman parking: 48.03362, -91.92504",
+        "warning": "Sacred rock art—never touch, wet, or tie boats to cliffs; check winter ice thickness.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.2507,
+          48.2049
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-14-devils-cascade",
+        "order": 14,
+        "title": "Devil's Cascade",
+        "region": "Boundary Waters & Iron Range",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "75-foot staircase of granite waterfalls deep in the BWCAW • Reached via 12-to-13-mile round-trip Sioux-Hustler hike or canoe route • Cliffside backcountry camp above the gorge",
+        "directions": "From Ely, drive ~39 mi northwest on St. Louis County Rd 116 (Echo Trail) to BWCA Entry Point 14 (Little Indian Sioux River North) or Entry Point 15 (Sioux-Hustler Trailhead) on the right. On foot, hike ~6.0–6.4 mi north on the rugged, lightly marked Sioux-Hustler Trail to the Lower Pauness Lake outflow. By canoe, paddle ~6 mi down the Little Indian Sioux River through Upper and Lower Pauness Lakes to the 160-rod portage bypassing the falls.",
+        "notes": "Where the Little Indian Sioux River drops from Lower Pauness toward Loon Lake, the entire flow pinches down a 75-foot granite staircase few highway travelers ever see. Short rock spurs off the 160-rod portage look straight into whitewater.",
+        "gearTips": "Paper topo map (Fisher F-11 or McKenzie #12) and compass, BWCAW permit, waterproof boots for blowdowns and mud, and water filter.",
+        "secondaryCoords": "EP 14/15 Echo Trail access: 48.12715, -92.21284",
+        "warning": "Remote wilderness with light blazing and zero cell; May–Sept camps need quota permit.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.56582,
+          48.26471
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-15-vermilion-falls-the-chute",
+        "order": 15,
+        "title": "Vermilion Falls & The Chute",
+        "region": "Boundary Waters & Iron Range",
+        "category": "WATERFALL",
+        "categoryLabel": "Granite Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Entire Vermilion River pinched through a 10-foot granite slot • Rough rock shoreline down to Class IV 'Chute' rapids • Quiet Superior National Forest gravel road stop",
+        "directions": "From US-53 near Orr, head east on St. Louis County Rd 23 for 15.8 mi to Buyck, then continue northeast on County Rd 24 (Crane Lake Rd) for 8.4 mi. Turn left (west) onto Superior National Forest Rd 491 and drive 1.5 mi on wide gravel to the signed Vermilion Falls USFS parking loop on the right. Walk 0.3 mi to the gorge overlook and follow the rock shoreline downstream.",
+        "notes": "Easy to pass on the run to Voyageurs, gravel FR 491 leads straight to the whole tannin-stained Vermilion River squeezing through a 10-foot Canadian Shield crack into heavy Class IV rapids. Free primitive USFS camps sit just up the road.",
+        "gearTips": "High-traction boots for smooth wet granite, bug repellent in early summer, and a fishing rod for walleye and smallmouth bass in the deep eddy below the chute.",
+        "secondaryCoords": "CR 24 / FR 491 junction: 48.25914, -92.54182",
+        "warning": "Lethal undertow and hydraulics inside the rock chute—never wade or swim near the drop.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.64031,
+          48.50142
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-16-kettle-falls-historic-dam",
+        "order": 16,
+        "title": "Kettle Falls Historic Dam & Border Outpost",
+        "region": "Boundary Waters & Iron Range",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Frontier Dam & Outpost",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Boat-only 1913 concrete hydropower dam on the Canadian border • Historic frontier hotel with a noticeably tilted barroom floor • Only place in the lower 48 where you look due south into Canada",
+        "directions": "Accessible only by boat, canoe, seaplane, or winter snowmobile inside Voyageurs National Park. Launch from the Ash River Visitor Center ramp (end of St. Louis County Rd 129 off US-53, 14 mi east of Kabetogama) and run 13 mi east across Namakan Lake following NPS channel buoys to the Kettle Falls public dock on the southern tip of the Kabetogama Peninsula.",
+        "notes": "Built 1910–1914 between Namakan and Rainy Lakes, this border hydropower dam sits right below the 1913 Kettle Falls Hotel—famous for its tilted saloon floor and being the lone spot in the Lower 48 where you look due south into Canada.",
+        "gearTips": "Marine GPS or Voyageurs lake chart (submerged granite reefs everywhere), rain gear for big-water crossings, and cash/card for the mechanical boat portage if crossing between Rainy and Namakan Lakes.",
+        "secondaryCoords": "Ash River boat launch: 48.42395, -92.84214",
+        "warning": "Boat-only—big lakes build 4-ft swells fast; Canadian waters require CBSA/CBP report.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.23611,
+          47.82639
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-17-stuntz-bay-boathouses",
+        "order": 17,
+        "title": "Stuntz Bay Historic Boathouses",
+        "region": "Boundary Waters & Iron Range",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mining District",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "143 century-old miner boathouses built on stilts along Lake Vermilion • Vernacular tamarack-log and corrugated-metal shacks • Directly below the 1882 Soudan Underground Mine",
+        "directions": "From MN-169 / MN-1 in Soudan (2 mi east of Tower), turn north into Lake Vermilion-Soudan Underground Mine State Park and follow Stuntz Bay Rd 1.4 mi north down to the lakeshore parking lot and public boat landing. Walk the shoreline path beside the public ramp to look down the row of boathouses lining the bay.",
+        "notes": "Starting in the 1890s, Soudan Iron Mine workers built ~140 cedar-shingled and corrugated-metal skiff shacks on pilings right below the mine headframe. Now on the National Register, the sagging timber row photographs cleanest in morning mist.",
+        "gearTips": "MN State Park vehicle permit, camera, and a canoe or kayak to paddle quietly past the boathouse fronts from the public launch.",
+        "secondaryCoords": "Soudan Underground Mine headframe: 47.82462, -92.25634",
+        "warning": "Shoreline and launch are public, but boathouses are privately leased—stay off docks.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.86321,
+          47.96012
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-18-bass-lake-dry-falls-blowout",
+        "order": 18,
+        "title": "Bass Lake Dry Falls & 1925 Blowout Canyon",
+        "region": "Boundary Waters & Iron Range",
+        "category": "WATERFALL",
+        "categoryLabel": "Blowout Gorge & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "250-foot-wide gorge carved in 10 hours when a logging sluiceway blew out in 1925 • Seasonal Dry Falls cascade and summer wading pool between Dry Lake and Bass Lake • Free 6-mile Superior National Forest loop with no BWCA quota permit",
+        "directions": "From Ely, take MN-169 east 1.0 mi, turn north onto Lake County Rd 88 (Grant McMahan Blvd) for 2.5 mi, then turn right onto St. Louis County Rd 116 (Echo Trail) and drive 2.6 mi to the signed Bass Lake / Dry Lake Loop Trailhead on the north side (47.94902, -91.87513). Hike ~1.0 mi northeast up and over the steep 60-ft Vermilion Fault ridge on the western leg (~2.0 mi round-trip out-and-back) to reach Dry Falls.",
+        "notes": "Spring 1925 snowmelt blew out an old timber logging sluice here, dropping Bass Lake 55 feet in 10 hours and carving a 250-foot boulder canyon. Dry Falls roars in spring melt, settles into a cool late-summer wading pool, and requires no BWCA permit.",
+        "gearTips": "Lugged boots for the steep rocky fault-ridge climb, bug headnet in June–July, 2 liters of water, and offline topo map (no cell signal past CR 88).",
+        "secondaryCoords": "Bass Lake / Dry Lake Trailhead (Echo Trail): 47.94902, -91.87513",
+        "warning": "Slick mossy boulders in the gorge; black bears work Echo Trail and east loop stays wet.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.95221,
+          46.49163
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-19-croft-mine-portsmouth-pit",
+        "order": 19,
+        "title": "Croft Mine & Portsmouth Pit Lake",
+        "region": "Boundary Waters & Iron Range",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Iron Mine & Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "450-foot-deep flooded manganese-iron mine pit lake with sunken haul roads • Exterior view of the closed 1916 Croft Mine brick shaft buildings • Red iron-ore cliffs ringed by Cuyuna singletrack",
+        "directions": "From MN-210 in Crosby, drive north on MN-6 for 0.8 mi and turn right (east) onto 8th Ave NE / Croft Mine Rd to reach the Cuyuna Lakes State Trail lot overlooking the fenced Croft Mine Historical Park grounds. For the open Portsmouth Mine Pit Lake overlook and campground inside Cuyuna Country State Recreation Area, take MN-6 north 1.2 mi from Crosby and turn left (west) onto Cuyuna Ave / Portsmouth Campground Rd.",
+        "notes": "After Cuyuna iron mining ended in the 1960s, groundwater flooded the open pits into clear 450-foot lakes hiding sunken pilings and haul roads. View the fenced 1916 brick dry house from the trail, then head right to Portsmouth Pit.",
+        "gearTips": "MN State Park vehicle permit for SRA parking, kayak/paddleboard or dive gear for Portsmouth Pit, and dark clothes you don't mind staining red with iron dust.",
+        "secondaryCoords": "Portsmouth Mine Pit Lake overlook: 46.48944, -93.96486",
+        "warning": "Croft buildings are closed/fenced; 450-ft mine pits drop cold fast with sunken iron.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.08452,
+          47.76641
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-20-lost-40-old-growth-sna",
+        "order": 20,
+        "title": "The Lost 40 Old-Growth Sanctuary",
+        "region": "Boundary Waters & Iron Range",
+        "category": "SCENIC",
+        "categoryLabel": "Virgin Pine Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "350-year-old unlogged red and white pines spared by an 1882 survey mistake • Four-foot-diameter trunks up to 120 feet tall • Flat 1-mile loop deep in Chippewa National Forest",
+        "directions": "From Blackduck, head east on Beltrami County Rd 30/13 to Alvwood, turn north on MN-46 for 0.5 mi, then turn right (east) onto Itasca County Rd 29 toward Dora Lake for 11.0 mi. Turn left (north) onto County Rd 26 for 2.0 mi, then turn left (west) onto Forest Rd 2240 (Lost 40 Rd) and drive 1.5 mi on gravel to the signed trailhead parking lot on the right.",
+        "notes": "An 1882 survey crew misplotted Coddington Lake by nearly a mile, marking 144 acres of dry pine upland as underwater so loggers never bid on it. Stroll the easy 1-mile mossy loop under 350-year-old red pines—stay on trail (day-use SNA).",
+        "gearTips": "Bug spray or headnet (deep shade holds heavy mosquitoes all summer), wide-angle lens for tall trunks, and offline maps for the CR 29/26 gravel forest roads.",
+        "secondaryCoords": "Coddington Lake (1882 map-error landmark): 47.76069, -94.08213",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.55351,
+          47.46382
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-21-joyce-estate-ruins",
+        "order": 21,
+        "title": "Joyce Estate Backcountry Ruins",
+        "region": "Boundary Waters & Iron Range",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Estate Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1917 lumber-baron resort compound on Trout Lake • Standing Main Lodge, cabins, bathhouse, root cellar, and stone foundations • 6-mile round-trip forest hike or gravel bike ride",
+        "directions": "From Grand Rapids, drive 12.0 mi north on MN-38 (Edge of the Wilderness Scenic Byway), turn right (east) onto Itasca County Rd 60 for 1.0 mi, then turn left (north) onto County Rd 335. Follow CR 335 north and east to the signed Trout Lake Tract / Joyce Estate South Trailhead parking area. Hike or bike 3.0 mi one-way down the gated non-motorized forest road into the lakeside grounds.",
+        "notes": "Lumber heir David Joyce built a 40-building compound with a golf course and seaplane hangar on Trout Lake in 1917 before the USFS took over in 1973. Hike or bike the peaceful 6-mile round trip past the Main Lodge and cabins (stay outside).",
+        "gearTips": "Gravel or mountain bike to cut the 6-mile round-trip road walk in half, tick repellent, plenty of water, and a flashlight for peering through exterior windows.",
+        "secondaryCoords": "Trout Lake South Trailhead: 47.43485, -93.56214",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.66161,
+          47.07517
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-22-sax-zim-bog-warren-nelson",
+        "order": 22,
+        "title": "Sax-Zim Bog & Warren Nelson Boardwalk",
+        "region": "Boundary Waters & Iron Range",
+        "category": "SCENIC",
+        "categoryLabel": "Boreal Peatland Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "900-foot cedar boardwalk into black spruce peatland • Sub-zero winter hunting grounds for Great Gray and Northern Hawk Owls • Pitcher plants and bog orchids in mid-June",
+        "directions": "From US-53 south of Cotton, turn west onto St. Louis County Rd 133 and drive 9.2 mi past County Rd 7 (into Meadowlands). Turn right (north) onto Blue Spruce Rd (quiet gravel) and go 0.25 mi to the Warren Nelson Memorial Bog pullout and kiosk on the west side near 7750 Blue Spruce Rd. Pair it with a slow cruise north along Admiral Rd.",
+        "notes": "300 square miles of old Glacial Lake Upham peatland draw wintering Great Gray and Northern Hawk Owls on frigid Jan–Feb dawns (never bait or flush), while mid-June fills the 900-foot boardwalk with pitcher plants—keep off soft peat shoulders.",
+        "gearTips": "Binoculars or spotting scope, insulated Pac boots in winter, and heavy DEET/permethrin during late-spring mosquito season.",
+        "secondaryCoords": "Admiral Rd northern owl corridor: 47.19482, -92.71845",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.01112,
+          44.08861
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-23-elba-ccc-fire-tower",
+        "order": 23,
+        "title": "Elba 1934 CCC Fire Tower",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 110-foot 1934 CCC steel lookout atop a limestone bluff • 600+ wooden hillside stairs before you even reach the tower base • 360-degree views down the Whitewater River Valley",
+        "directions": "From I-90 near St. Charles, drive north on MN-74 through Whitewater State Park for 12.5 mi into the village of Elba. Watch on the right (east) edge of town for the brown DNR Elba Fire Tower sign and turn onto the short dead-end spur 0.2 mi to the small gravel trailhead lot at the base of the bluff (no state park sticker required).",
+        "notes": "Built by the CCC in 1934 over Driftless coulees, Elba is one of the few Minnesota fire towers still open to climb right up to the locked steel cab floor. Just reaching the bottom steel rung takes a calf-burning 600+ wooden hillside stairs.",
+        "gearTips": "Closed-toe shoes with solid grip for steep steel treads, water bottle, and a wind layer for the top landing.",
+        "secondaryCoords": "Base bluff staircase parking: 44.08795, -92.01564",
+        "warning": "Open April–Oct only (closed Nov–Mar for stair ice/wind); watch rattlers on warm rock.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.82222,
+          44.16194
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-24-mount-charity-john-latsch",
+        "order": 24,
+        "title": "Mount Charity (John A. Latsch Bluffs)",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Blufftop Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "592-step climb gaining over 500 vertical feet up a dolomite river bluff • Small, uncrowded state park with zero campground traffic • High views over Lock and Dam No. 5 and Mississippi backwaters",
+        "directions": "From Winona, drive ~11.5 mi northwest on US-61 past Minnesota City and Minneiska to the small John A. Latsch State Park entrance sign on the inland (west) side of the highway (4 mi south of Weaver). Pull into the compact roadside lot directly under the limestone cliffs and start straight up the signed Riverview Trail.",
+        "notes": "Named Faith, Hope, and Charity by 19th-century steamboat pilots, this tiny campground-free park skips crowds altogether. Climb 592 steep Riverview steps straight to Mount Charity's goat-prairie crest where eagles cruise at eye level.",
+        "gearTips": "MN State Park vehicle permit (self-pay box or app), trekking poles to save your knees coming back down 592 steps, and binoculars for river waterfowl.",
+        "secondaryCoords": "US-61 trailhead lot: 44.16285, -91.81912",
+        "warning": "Timber rattlesnakes bask on warm limestone May–Sept—watch hands/feet and stay on trail.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.58082,
+          43.64441
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-25-beaver-creek-big-spring",
+        "order": 25,
+        "title": "Big Spring Karst Gorge (Beaver Creek Valley)",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Spring & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "48-degree artesian karst spring bubbling straight from limestone bedrock • Shaded unglaciated Driftless ravine lined with ferns and basswood • Clear spring-fed brown and native brook trout stream",
+        "directions": "From Caledonia in far southeastern Minnesota, take MN-76 north 0.5 mi, turn left (west) onto Houston County Rd 1 for 3.6 mi, then follow the winding park road down 200 feet into Beaver Creek Valley State Park (15954 County Rd 1). Park at the picnic shelter lot past the campground and walk 0.25 mi upstream on the Big Spring Trail along East Beaver Creek.",
+        "notes": "Tucked inside a fern-lined Driftless ravine, this artesian limestone spring bubbles out at 48°F year-round—1800s farmers chilled milk cans here, and it still cools 95°F July days for spooky brook trout. Skip storms (narrow bottom floods fast).",
+        "gearTips": "MN State Park vehicle permit, fly rod (with MN trout stamp) for clear-water spring creek trout, and water shoes for creek crossings.",
+        "secondaryCoords": "Park picnic trailhead parking: 43.64012, -91.57554",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.41382,
+          43.96331
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-26-kings-bluff-goat-prairie",
+        "order": 26,
+        "title": "King's Bluff Goat Prairie SNA",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Goat Prairie Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow unglaciated dolomite ridge 500 feet above the Mississippi • Hanging bluff goat prairies with blazing star and prickly pear • Direct view across the river to Trempealeau Mountain",
+        "directions": "From I-90 Exit 266 south of Winona (just north of Dakota, MN), head east 0.5 mi on Winona County Rd 12 to the entrance of Great River Bluffs State Park. Drive 1.2 mi to the King's Bluff Trailhead lot and hike 2.5 mi round-trip (1.25 mi one-way) through oak woods out onto the narrow rock spine of King's Bluff.",
+        "notes": "This narrow unglaciated dolomite ridge 500 feet above the Mississippi kept pre-settlement goat prairies with blazing star and prickly pear. October dawns often drape thick valley fog straight below the rim while barges slip beneath.",
+        "gearTips": "MN State Park vehicle permit, wind shell, binoculars or telephoto lens for river barges and eagles, and long pants against ticks along prairie edges.",
+        "secondaryCoords": "King's Bluff trailhead parking: 43.94642, -91.39941",
+        "warning": "Adjacent Queen's Bluff SNA is strictly closed—stay solely on the King's Bluff trail.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.26418,
+          43.58191
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-27-cherry-grove-blind-valley",
+        "order": 27,
+        "title": "Cherry Grove Blind Valley SNA",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Sinkhole Valley",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Driftless blind valley where surface creeks vanish underground • Collapsed limestone sinkholes feeding the Goliath's Cave system • Unimproved DNR SNA with mowed paths and zero crowds",
+        "directions": "From Spring Valley, drive 6.5 mi south on MN-63 to Fillmore County Rd 14, turn left (east) for 4.8 mi through Cherry Grove, then turn north onto 193rd St (193rd Ave) and follow the gravel road 1.2 mi to the small DNR Scientific and Natural Area roadside pullout directly across from the private Minnesota Karst Preserve.",
+        "notes": "This quiet, unimproved Driftless valley dead-ends against a wooded limestone wall where the creek plunges straight underground toward Goliath's Cave. After heavy rain you can hear water roaring into bedrock cracks under mossy boulders.",
+        "gearTips": "Waterproof mud boots (valley floor stays damp and loamy), tick repellent, and dry clothes—there are no groomed trails or facilities here.",
+        "secondaryCoords": "",
+        "warning": "Never climb sinkhole throats or gated private caves across the road; floods fast wet.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.00705,
+          43.76322
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-28-brightsdale-dam-bluff-tunnel",
+        "order": 28,
+        "title": "Brightsdale Dam & 1913 Bluff Tunnel Ruins",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Hydro Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Ruins of a 1913–1915 limestone-canyon hydropower project • 1,750-foot water-diversion tunnel blasted through a solid bluff • State forest trout water on the North Branch Root River",
+        "directions": "From Lanesboro, drive 2.5 mi west on MN-16, turn north onto Fillmore County Rd 8 for 2.2 mi, then turn west onto Goodview Dr toward Eagle Bluff Environmental Learning Center and the Brightsdale Management Unit of Richard J. Dorer State Forest. Park at the State Forest pullout near the North Branch Root River access and hike the wooded river trails to the old hydro site.",
+        "notes": "1913 power crews dammed a Root River horseshoe bend and blasted a 1,750-foot diversion tunnel straight through solid bluff limestone. The dam came out in 2003, leaving stone abutments, sealed portals, and active DNR channel-restoration work.",
+        "gearTips": "Sturdy boots for muddy riverbanks, headlamp for inspecting outer masonry walls, and waders if fishing for Driftless trout or smallmouth bass.",
+        "secondaryCoords": "Brightsdale Forest Unit river access: 43.76115, -92.00942",
+        "warning": "Tunnel is sealed for bats—never enter; check DNR 2024–26 work closures and lines.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.11902,
+          44.30418
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-29-zumbro-bottoms-backcountry",
+        "order": 29,
+        "title": "Zumbro Bottoms Dispersed Backcountry",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Forest Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Free dispersed state forest camping inside deep Driftless coulees • Sandy riverbars along a 10-mile Zumbro River bend corridor • 50+ miles of bluff trails shared with horseback riders",
+        "directions": "From US-61 in Kellogg, drive west on Wabasha County Rd 81 for 4.8 mi into Theilman, continue south/west on County Rd 4 for 2.1 mi, and turn north onto gravel minimum-maintenance roads into the Zumbro Bottoms Management Unit of Richard J. Dorer State Forest (follow signs for North/West Assembly Areas). High-clearance rigs can follow open forest tracks to legal dispersed clearings near the river.",
+        "notes": "Southeast Minnesota's largest contiguous hardwood forest hides sandy floodplain tracks and 50+ miles of horse/foot bluff trails beneath big silver maples. Free dispersed camping is allowed under state-forest rules 1+ mile off horse camps.",
+        "gearTips": "High-clearance 4WD/AWD for rutted wet gravel tracks, water filter, tick and chigger spray, and a canoe or kayak for floating the Zumbro River.",
+        "secondaryCoords": "Zumbro Bottoms North Assembly Area: 44.32222, -92.12987",
+        "warning": "Patchwork public/private woods—check Outland parcel lines and skip river flats in rain.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.94085,
+          44.27778
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-30-kellogg-weaver-dunes-sna",
+        "order": 30,
+        "title": "Kellogg-Weaver Dunes SNA",
+        "region": "Driftless Area & Southeast Bluffs",
+        "category": "SCENIC",
+        "categoryLabel": "Inland Sand Prairie",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Wind-blown glacial sand dunes along the Mississippi river terrace • Wild prickly pear cactus, hognose snakes, and Blanding's turtles • Open off-trail foot exploration across sand blowouts",
+        "directions": "From US-61 in Kellogg, turn east onto Wabasha County Rd 84 (signed toward Weaver) and drive 2.8 mi south across the sandy river terrace. Park at the gravel McCarthy Lake Wildlife Management Area lot on the west side of CR 84; Kellogg-Weaver Dunes SNA starts directly across the road on the east side.",
+        "notes": "Giant glacial sandbars left 10,000 years ago hold open sand blowouts, hognose snakes, and prickly pear blooming yellow in June. Foot-only day use with open off-trail wandering—brake for nesting Blanding's turtles crossing CR 84 in June.",
+        "gearTips": "Tall boots or gaiters to keep loose sand and prickly pear spines out of socks, binoculars for grassland birds, sun hat, and plenty of water.",
+        "secondaryCoords": "TNC Weaver Dunes South access: 44.25811, -91.93272",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.56762,
+          48.28706
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-31-big-bog-boardwalk",
+        "order": 31,
+        "title": "Big Bog Boardwalk (Red Lake Peatland)",
+        "region": "Northwest & Bog Country",
+        "category": "SCENIC",
+        "categoryLabel": "Sub-Arctic Peatland",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "1-mile elevated boardwalk over the largest peat bog in the lower 48 • 200-year-old black spruce stunted to 10 feet tall • Carnivorous pitcher plants, bog orchids, and dark northern skies",
+        "directions": "From Waskish on the east shore of Upper Red Lake, drive 8.5 mi north on MN-72 straight across the flat Red Lake Peatland to the signed Big Bog State Recreation Area Northern Unit boardwalk entrance on the west (left) side of the highway. Pull into the gravel lot and walk the 1-mile elevated boardwalk out onto the open sphagnum mat.",
+        "notes": "Covering 500 square miles of old Lake Agassiz floor, this floating sphagnum mat stunts 200-year-old black spruce to 10 feet tall beside pitcher plants and bog orchids. Stay on the 1-mile boardwalk off boot-eating peat, and watch winter auroras.",
+        "gearTips": "MN State Park vehicle permit, bug headnet and permethrin clothing May through August, tripod for Northern Lights, and binoculars.",
+        "secondaryCoords": "Waskish Southern Unit visitor center: 48.19278, -94.51194",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.18222,
+          48.61021
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-32-norris-camp-ccc-district",
+        "order": 32,
+        "title": "Norris Camp CCC Historic District",
+        "region": "Northwest & Bog Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "CCC Wilderness Outpost",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "1936 Civilian Conservation Corps log camp deep in peat bog country • Surrounded by 670,000-acre Beltrami Island State Forest • Active timber wolf, elk, and sharp-tailed grouse range",
+        "directions": "From MN-11 in Roosevelt (west of Baudette), turn south onto Lake of the Woods County Rd 17 (Roosevelt Forest Rd) and drive roughly 14–16 mi south into Beltrami Island State Forest, then turn right (west) onto Faunce-Butterfield Forest Rd and continue ~4 mi (about 18–20 mi total from Roosevelt) to the log buildings of Norris Camp (11536 Faunce Butterfield Forest Rd), now the Red Lake WMA headquarters.",
+        "notes": "Built in 1936 on a Lake Agassiz sand ridge deep in 670,000-acre Beltrami Island State Forest, these peeled Norway-pine barracks remain active DNR quarters (respect work areas, zero cell). Grab free paper maps out front and spot dawn wolf tracks.",
+        "gearTips": "Full fuel tank (no gas for 25+ miles in any direction), paper Beltrami Island forest map, full-size spare tire, and binoculars for wildlife along sand-ridge ditches.",
+        "secondaryCoords": "Roosevelt MN-11 turnoff south: 48.80342, -95.10215",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.95431,
+          48.59412
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-33-faunce-fire-lookout-tower",
+        "order": 33,
+        "title": "Faunce 1935 Fire Lookout Tower",
+        "region": "Northwest & Bog Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "100-foot 1935 CCC steel fire tower rising above jack-pine bog ridges • Site of the vanished homestead settlement of Faunce • Primitive Faunce State Forest campground beside the clearing",
+        "directions": "From MN-11 in Williams (16 mi west of Baudette), drive south on Lake of the Woods County Rd 2 (Pitt Grade / Faunce Rd) for ~12–13.5 mi into Beltrami Island State Forest to the Faunce-Butterfield Forest Rd junction. Follow local forest signs 0.5 mi to the primitive Faunce Campground and the 100-foot steel tower clearing.",
+        "notes": "Put up by the CCC in 1935 on a jack-pine sand ridge beside the vanished settlement of Faunce, this 100-foot steel tower anchors some of Minnesota's emptiest bog country. Pair the quiet backcountry waypoint with primitive Faunce camping.",
+        "gearTips": "High-clearance vehicle for rutted forest grades, offline Beltrami Island trail maps, extra fuel, and heavy bug repellent.",
+        "secondaryCoords": "Faunce Campground entrance: 48.59348, -94.95621",
+        "warning": "Decommissioned unmaintained tower (cab locked)—obey DNR signs, skip wind/ice/mud.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.85861,
+          49.17778
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-34-garden-island-outpost",
+        "order": 34,
+        "title": "Garden Island Remote Outpost",
+        "region": "Northwest & Bog Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Boat-only wild island 20+ nautical miles out in Lake of the Woods • Primitive driftwood beaches, stone jetty, and backcountry campsites • North of the 49th parallel on big open water",
+        "directions": "Reachable only by seaworthy boat, charter launch, or winter ice-track across Lake of the Woods. Launch from the Warroad Public Marina (off MN-11 in Warroad) or Wheelers Point / Rainy River landing (north of Baudette on MN-172) and run 20 to 25 nautical miles north across Big Traverse Bay to the sheltered harbor cove on Garden Island's south shore.",
+        "notes": "Twenty nautical miles out past the 49th parallel in Lake of the Woods, this boat-only state recreation area is raw driftwood beaches, a small stone jetty, pit toilet, and windswept shores surrounded by prime walleye reefs and pelicans.",
+        "gearTips": "Seaworthy 18+ ft boat with marine VHF radio and GPS chartplotter, NOAA weather radio, reserve fuel, and fully self-contained camping/water gear.",
+        "secondaryCoords": "Wheelers Point MN-172 boat access: 48.83642, -94.68524",
+        "warning": "Big Traverse Bay builds 6-ft swells fast—check marine weather and carry border ID.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.61639,
+          48.72222
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-35-lake-bronson-wpa-tower",
+        "order": 35,
+        "title": "Lake Bronson 1938 WPA Stone Water Tower",
+        "region": "Northwest & Bog Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Stone Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "48-foot 1938 WPA split-fieldstone observation and water tower • Internal spiral stairs overlooking tallgrass prairie and aspen parkland • Remote Kittson County park 25 miles south of Manitoba",
+        "directions": "From US-59 in the town of Lake Bronson (far northwestern Kittson County), turn east onto Kittson County Rd 28 (230th St) and drive 2.0 mi directly into Lake Bronson State Park (3793 230th St). Follow the park drive toward the South Branch Two Rivers overlook and trailhead leading to the fieldstone tower.",
+        "notes": "WPA masons stacked local glacial boulders in 1938 to build this 48-foot dual water-and-lookout tower 25 miles south of Manitoba. While dam work closes the lakebed, land trails and the spiral stairs stay open where prairie meets aspen parkland.",
+        "gearTips": "MN State Park vehicle permit, windbreaker for the open stone parapet, and binoculars for moose and sandhill cranes in the marshes east of the park.",
+        "secondaryCoords": "Park entrance & dam bridge: 48.72395, -96.62512",
+        "warning": "2024–27 dam work closes lakebed/launches (check DNR); tower stairs close in winter ice.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.18868,
+          47.18589
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-36-aiton-heights-fire-tower",
+        "order": 36,
+        "title": "Aiton Heights Fire Tower & Wilderness Drive",
+        "region": "Northwest & Bog Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Old-Growth Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 100-foot 1938 steel fire tower rising above old-growth red pines • Quiet stop on Itasca's one-way Wilderness Drive away from the headwaters crowd • Canopy views over Bohall Wilderness Sanctuary and kettle lakes",
+        "directions": "Skip the busy Mississippi Headwaters lot and enter Itasca State Park off US-71 (20 mi north of Park Rapids). Turn onto the 10-mile one-way Wilderness Drive (open May–October) and drive 3.4 mi through old-growth pine to the signed Aiton Heights Fire Tower parking pullout. Hike 0.5 mi uphill through red-pine duff to the tower base.",
+        "notes": "Skip the crowded Mississippi headwaters rock-hop for this 1938 climbable 100-foot tower deep on Itasca's Wilderness Drive (ski-only in winter; stay off steel in storms). Top out above 300-year-old red pines as ospreys cruise below.",
+        "gearTips": "MN State Park vehicle permit, closed-toe gripping shoes for metal stairs, and binoculars to scan surrounding kettle lakes for loons.",
+        "secondaryCoords": "Wilderness Drive pullout: 47.18945, -95.19218",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.83659,
+          47.16037
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-37-gulch-lakes-backcountry",
+        "order": 37,
+        "title": "Gulch Lakes Non-Motorized Backcountry",
+        "region": "Northwest & Bog Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Primitive Kettle Lakes",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Chain of non-motorized kettle lakes in Paul Bunyan State Forest • Rustic walk-in and primitive campsites under steep moraine ridges • Quiet designated brook-and-rainbow trout waters",
+        "directions": "From Laporte on MN-200, drive 2.0 mi west on MN-200, turn left (south) onto MN-64 for 4.5 mi, then turn right (west) onto East Gulch Forest Rd. Follow the winding gravel forest road 2.0 mi straight into the Gulch Lake Campground and non-motorized landing.",
+        "notes": "Tucked inside steep glacial moraines of Paul Bunyan State Forest, this motor-free kettle-lake chain stays whisper-quiet. Carry a solo canoe down steep portages for clear brook and rainbow trout—roads go unplowed in winter; check trout rules.",
+        "gearTips": "Lightweight solo canoe, inflatable kayak, or float tube for steep portages, water filter, bear-proof food storage, and offline maps for Steamboat Loop gravel tracks.",
+        "secondaryCoords": "MN-64 / East Gulch Rd turnoff: 47.15782, -94.79845",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.85444,
+          46.16472
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-38-banning-sandstone-quarry-ruins",
+        "order": 38,
+        "title": "Banning Sandstone Quarry Ruins & Hell's Gate",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Quarry & Rapids",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s stone powerhouse, rock crusher, and cut sandstone quarry pits • Class IV Hell's Gate rapids funneling through the Kettle River gorge • 1.5-mile side trail to Wolf Creek Falls",
+        "directions": "From I-35 Exit 195 (Finlayson / Askov), head east on MN-23 for 1.8 mi and turn left (north) into Banning State Park (61101 Salo Rd, Sandstone). Park at the Quarry Loop Trailhead lot past the park office and hike the 1.8-mi Quarry Loop along the Kettle River gorge through the old quarry ruins.",
+        "notes": "Company town Banning cut pink Kettle River sandstone for Minnesota courthouses from 1892 to 1912 before folding. Mossy stone arches and giant sawed blocks line the gorge straight above Class IV rapids—tack on 1.5-mile Wolf Creek Falls.",
+        "gearTips": "MN State Park vehicle permit, lugged boots for slick sandstone slabs, and bug spray during early summer.",
+        "secondaryCoords": "Wolf Creek Falls side trail: 46.14662, -92.85281",
+        "warning": "Unfenced sandstone drops and fragile ruins—never climb walls or wade Hell's Gate.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.71112,
+          45.41192
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-39-uncas-dunes-sand-dunes-forest",
+        "order": 39,
+        "title": "Uncas Dunes SNA & Sand Dunes State Forest",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Blowout Dunes & Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Wind-carved Anoka Sandplain blowout dunes and dry oak barrens 50 miles NW of Minneapolis • Free dispersed camping in surrounding 11,000-acre Sand Dunes State Forest • Prairie skinks and rare Uncas skippers in open sand bowls",
+        "directions": "From Zimmerman on US-169, drive 4.0 mi west on Sherburne County Rd 4, then turn south onto County Rd 15 / 245th Ave NW toward Ann Lake Campground (45.42332, -93.69321) inside Sand Dunes State Forest. From the northwest unit trailhead or forest road pullouts south of Ann Lake, walk southwest into the wind-carved sand blowouts and bur-oak savanna of Uncas Dunes SNA (45.41192, -93.71112).",
+        "notes": "Wind-piled 9,000 years ago, raw sand blowouts harbor prairie skinks and rare Uncas skippers amid central Minnesota pines just 50 miles off Minneapolis. Explore the SNA on foot by day, then pitch a free dispersed tent out in the state forest.",
+        "gearTips": "Gaiters or tall boots for dry sand, sandburs, and heavy poison ivy, permethrin/tick spray (dense oak-barrens tick zone), water jugs, and Outland Maps parcel layers to separate SNA bounds from open State Forest tracts.",
+        "secondaryCoords": "Ann Lake Campground & NW Unit Parking: 45.42332, -93.69321",
+        "warning": "No camping/fires/vehicles in the SNA; State Forest camps must be 1+ mi from Ann Lake.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.77935,
+          45.85698
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-40-chengwatana-river-camps",
+        "order": 40,
+        "title": "Chengwatana State Forest River Camps",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed River Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Free dispersed state forest camping along the Snake and St. Croix Rivers • Sandy pine-barren two-tracks 75 minutes north of the Twin Cities • Canoe-in sandbars and shared forest trail corridors",
+        "directions": "From I-35 Exit 169 at Pine City, drive east on Pine County Rd 8 / County Rd 118 for 9.0 mi into Chengwatana State Forest, then turn north ~0.5 mi onto the signed gravel forest road to Snake River Campground (or enter from the south off County Rd 10 / Chengwatana Forest Rd). Past the rustic campground, high-clearance vehicles can follow legal forest roads to remote dispersed clearings.",
+        "notes": "Where the Snake and Kettle Rivers meet the St. Croix along Wisconsin, sandy jack-pine ridges and beaver meadows bring northwoods dispersed camping 75 minutes north of the Cities—camp free 1+ mile off Snake River Campground.",
+        "gearTips": "High-clearance 4WD for deep sand and mud ruts on minimum-maintenance roads, traction boards, heavy bug spray, and a canoe or kayak for floating the Snake River.",
+        "secondaryCoords": "Snake River Campground (verified): 45.82278, -92.78056",
+        "warning": "Shared ATV/OHM tracks (yield to riders); check parcel lines and spring-thaw closures.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.40242,
+          46.34855
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-41-nemadji-backcountry-tracks",
+        "order": 41,
+        "title": "Nemadji State Forest 4x4 Backcountry",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD & Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "90,000+ acres of bog, clay moraine, and remote timber roads • Classic Minnesota overland forest loops and primitive Gafvert Campground • Crossed by the gravel Gandy Dancer railroad grade",
+        "directions": "From I-35 Exit 195 (Finlayson), follow MN-23 northeast 24.5 mi through Kerrick and Duquette to Nickerson. Turn right (east/southeast) off MN-23 onto Mud Lake Rd or follow Pine County Rd 173 / Gafvert Rd into Nemadji State Forest toward Gafvert Campground and the interior minimum-maintenance forest road network.",
+        "notes": "Rough working timber country southeast of Duluth—steep red-clay moraines, glacial boulders, and tamarack bogs where you rarely spot another rig outside hunting season. Pair free pine-ridge camps with the gravel Gandy Dancer grade.",
+        "gearTips": "4WD with solid A/T tires and recovery strap (red clay turns greasy fast after rain), full-size spare tire, offline topo maps, and water filter.",
+        "secondaryCoords": "Nickerson MN-23 staging area: 46.39112, -92.46785",
+        "warning": "Spring-thaw road closures run ~April–mid-May; stick strictly to open forest roads.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.49967,
+          44.77713
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-42-gneiss-outcrops-sna",
+        "order": 42,
+        "title": "Gneiss Outcrops SNA (3.6-Billion-Year Bedrock)",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Bedrock Outcrop",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "3.6-billion-year-old banded Morton Gneiss—among Earth's oldest exposed bedrock • Rainwater rock potholes holding fairy shrimp beside prickly pear cactus • Off-trail foot scrambling over pink-and-black granite domes",
+        "directions": "From Granite Falls, drive ~1.5 mi east on US-212, turn right (south) onto Chippewa County Rd 40 for ~2.5 mi, and watch for the DNR SNA wood-routed sign on a tight curve along the west shoulder. For safer parking off the narrow curve, continue 0.37 mi west on 170th St to the secondary pullout (44.77435, -95.50595) and walk straight onto the banded bedrock domes.",
+        "notes": "Swirled pink-and-black bedrock crystallized 3.6 billion years ago holds rainwater rock potholes full of fairy shrimp right next to spiny prickly pear. Foot-only protected SNA (no hammers or camping)—watch the tight CR 40 parking curve.",
+        "gearTips": "Grippy waterproof boots (sloped smooth rock plus wet low ground), hand loupe for examining gneiss bands, sun protection, and water.",
+        "secondaryCoords": "170th St west pullout: 44.77435, -95.50595",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.32278,
+          44.69639
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-43-joseph-r-brown-ruins",
+        "order": 43,
+        "title": "Joseph R. Brown Stone Mansion Ruins",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1862 Frontier Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "1861 hand-cut granite mansion shell above the Minnesota River Valley • Burned in August 1862 during the U.S.-Dakota War and never rebuilt • Quiet prairie bluff wayside far off main highways",
+        "directions": "From US-212 in Sacred Heart, turn south onto Renville County Rd 15 (145th St) and drive 7.5 mi south as flat farmland drops abruptly into the glacial trench of the Minnesota River Valley. The small roadside parking lot and stone ruins of Joseph R. Brown State Wayside sit right on the rim overlooking the floodplain.",
+        "notes": "Trader Joseph R. Brown's three-story 1861 hand-cut granite mansion stood barely a year before burning in the 1862 U.S.-Dakota War. Empty window frames still rise out of tall grass above the Minnesota River—skip climbing the walls and check for ticks.",
+        "gearTips": "Camera for low-angle afternoon light across the stone walls, wind jacket, and pair the drive with Gneiss Outcrops SNA 10 miles northwest near Granite Falls.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.05361,
+          44.09194
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-44-jeffers-petroglyphs",
+        "order": 44,
+        "title": "Jeffers Petroglyphs Quartzite Ridge",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 44",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Nearly 5,000 rock carvings up to 7,000 years old • Pecked across exposed purple-red Sioux quartzite in unplowed tallgrass prairie • Bison, thunderbirds, turtles, and atlatls visible best in low sun",
+        "directions": "From US-71 (between Sanborn and Windom, ~7 mi south of US-14), turn east onto Cottonwood County Rd 10 for 3.0 mi, then turn south onto Cottonwood County Rd 2 for 1.0 mi to 27160 County Rd 2 (from Comfrey, drive 8.0 mi west on Brown CR 17 / Cottonwood CR 10, then south 1.0 mi on CR 2). Park at the Minnesota Historical Society lot and walk 0.3 mi through native prairie to the quartzite ridge.",
+        "notes": "Nearly 5,000 carvings up to 7,000 years old—bison, thunderbirds, turtles, and atlatls—score this red Sioux quartzite ridge in unplowed tallgrass. Go early morning or late afternoon when low raking sun makes the shallow grooves pop.",
+        "gearTips": "Polarized sunglasses, hat and sunscreen (no shade on the open prairie), and binoculars for prairie birds; check MNHS seasonal May–September hours and admission before driving out.",
+        "secondaryCoords": "Visitor center trailhead: 44.09428, -95.05582",
+        "warning": "Sacred MNHS site with seasonal hours—stay on walkways and never touch rock art.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.18694,
+          43.70667
+        ]
+      },
+      "properties": {
+        "id": "mn-ag-45-blue-mounds-quartzite-cliff",
+        "order": 45,
+        "title": "Blue Mounds Sioux Quartzite Cliff Wall",
+        "region": "St. Croix & Minnesota River Valley",
+        "category": "OVERLOOK",
+        "categoryLabel": "Prairie Cliff & Crag",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "1.5-mile sheer 100-foot Sioux quartzite cliff rising off the prairie • 1,250-foot prehistoric east-west equinox stone alignment on the ridge • Purebred plains bison herd grazing below the rim",
+        "directions": "From I-90 Exit 12 at Luverne in far southwestern Minnesota, drive 4.5 mi north on US-75 and turn right (east) onto Rock County Rd 20 (1410 161st St) directly into Blue Mounds State Park. Follow the park road past the quarry pond to the Eagle Rock / Cliffline Trailhead lot and hike the 2.8-mi Mound Trail along the quartzite rim.",
+        "notes": "A 1.5-mile pink Sioux quartzite wall rises straight out of Rock County farmland with trad/top-rope climbing routes and grazing purebred plains bison below. Follow the high ridge to see a 1,250-foot prehistoric equinox stone alignment.",
+        "gearTips": "MN State Park vehicle permit, climbing rack or pads if climbing legal quartzite routes (register at the park office), wind layer, and binoculars for scanning the bison pasture.",
+        "secondaryCoords": "Eagle Rock rim trailhead: 43.71142, -96.18815",
+        "warning": "Sheer 100-ft unguarded cliffs with prickly pear; stay strictly behind bison fences.",
+        "sourceCredit": "Outland Adventure Guide (Minnesota)",
+        "stateCode": "mn"
+      }
+    }
+  ]
+}

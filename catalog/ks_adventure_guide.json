@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "ks_adventure_guide",
+  "metadata": {
+    "title": "Outland Kansas Adventure Guide",
+    "stateCode": "ks",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Kansas",
+    "regions": [
+      "Flint Hills & Tallgrass Prairie",
+      "Smoky Hills & Chalk Badlands",
+      "Red Hills & Gyp Hills",
+      "Southeast Ozarks & Mine Creek",
+      "Western High Plains & Arikaree Breaks"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.5818,
+          38.3698
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-01-chase-lake-prather-creek-falls",
+        "order": 1,
+        "title": "Chase State Fishing Lake — Prather Creek Falls",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "WATERFALL",
+        "categoryLabel": "Terraced Limestone Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Stepped Permian limestone falls below the east spillway • Short scramble off K-177 near Cottonwood Falls • Free primitive shoreline camping",
+        "directions": "From Cottonwood Falls on K-177, drive 1.8 mi west on West Pearl St / Lake Rd following Chase State Fishing Lake signs, then turn south into the wildlife area for ~0.4 mi to the dam roadside pullouts. Walk past the gate across the grassy top of the earthen dam to its east end, then follow the worn dirt path down to the left along the spillway ledges.",
+        "notes": "Tucked in hackberries and sycamores right below the dam, these stepped Permian limestone shelves run best April–June or after heavy Flint Hills rain (watch slick wet rock). Dry late summers shrink it to a trickle and expose the lower pool.",
+        "gearTips": "Grippy boots or water shoes for mossy limestone ledges, and bug spray for the shaded creek bottom.",
+        "secondaryCoords": "Dam Trailhead Parking: 38.37041, -96.58453 | Western Wildlife Area TH: 38.36682, -96.58903",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.4406,
+          39.1297
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-02-pillsbury-crossing-deep-creek-falls",
+        "order": 2,
+        "title": "Pillsbury Crossing — Deep Creek Limestone Falls",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Shelf Falls & Ford",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft-wide, 5-ft limestone ledge waterfall and swimming hole • Shallow bedrock low-water creek ford right above the brink • Free KDWP wildlife area with upland oak draws",
+        "directions": "From Manhattan, drive 2.0 mi south on K-177 across the Kansas River, turn left (east) on Deep Creek Rd for 3.0 mi, then right on unpaved Pillsbury Crossing Rd for 2.0 mi to Pillsbury Crossing Ln and the wildlife area lot. From I-70, take Exit 316 north on Deep Creek Rd for 5.0 mi, then right on Pillsbury Crossing Rd.",
+        "notes": "Deep Creek drops 5 feet off a single 40-foot slab of Flint Hills limestone into a cottonwood-shaded swimming hole. Beat K-State crowds on weekday mornings, hunt crinoid stems in the gravel, and wander the upland draws south of the ford.",
+        "gearTips": "Strapped water sandals (chert creek gravel is sharp), towel, and decent clearance if crossing the shallow bedrock ford.",
+        "secondaryCoords": "Parking & facilities lot: 39.12880, -96.44050",
+        "warning": "Never drive the low-water bedrock ford in or after heavy rain—flash floods sweep cars over the lip.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.67583,
+          39.74917
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-03-alcove-spring-oregon-trail-falls",
+        "order": 3,
+        "title": "Alcove Spring & Donner Party Oregon Trail Falls",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "WATERFALL",
+        "categoryLabel": "Historic Spring & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold limestone grotto spring and 15-ft seasonal waterfall (Naomi Pike Falls) • 1846 Oregon Trail carvings including 'ALCOVE SPRING' and James Reed's initials • Intact wagon swales along Marshall County gravel roads",
+        "directions": "From Blue Rapids, head north on US-77 about 1.5 mi and turn west/north onto gravel Schroyer Rd just before the gypsum mine. Follow Schroyer Rd and East River Rd roughly 5 mi north along the Big Blue River bluffs (following brown Alcove Spring signs) to the park lot, then walk 0.25 mi down into the rock hollow.",
+        "notes": "High Big Blue water stalled the Donner-Reed party here in May 1846, leaving 'ALCOVE SPRING' and 'JFR 26 May 1846' carved into the cold limestone grotto (look without touching). Cross the road for Sarah Keyes's monument and wagon swales.",
+        "gearTips": "Sturdy walking shoes for damp limestone steps and tick spray for the wooded bluff loop.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.86307,
+          38.90582
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-04-geary-state-lake-spillway-falls",
+        "order": 4,
+        "title": "Geary State Fishing Lake — Stone Spillway Cascade",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Spillway Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "35-ft stepped limestone spillway drop into a rocky wooded gorge • 10 minutes south of I-70 off US-77 • Free primitive lakeside camping",
+        "directions": "From I-70 at Junction City, take Exit 295 south on US-77 for 6.8 mi into the northern Flint Hills. Watch the west (right) side for the small State Lake Rd sign, turn right, and follow gravel State Lake Rd to the north dam lot; from there take the worn path downhill along the north bank of the rock-cut spillway.",
+        "notes": "Cut straight through flint-bearing limestone for the lake overflow, Geary Falls roars March–June and after big fall rains. Dry late summer shuts the spillway off, uncovering stepped fossil-rich rock benches to explore from the bottom.",
+        "gearTips": "Lug-soled boots for the steep dirt-and-rock bank below the spillway, and check recent rainfall before driving out in late summer.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 35-ft gorge rim and loose wet shale on the scramble down—watch footing when water runs.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.80561,
+          37.09952
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-05-cowley-state-lake-southern-falls",
+        "order": 5,
+        "title": "Cowley State Fishing Lake — Southern Flint Hills Falls",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "WATERFALL",
+        "categoryLabel": "Limestone Shelf Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft-wide layered limestone spillway waterfall in the southern Flint Hills • Steep rocky scramble into a shaded canyon bowl • Free primitive camping off US-166",
+        "directions": "From Arkansas City, drive 13.0 mi east on US-166 (or 6.0 mi west from Dexter) to the signed Cowley State Fishing Lake entrance (20467 US-166) on the north side. Follow the north shoreline gravel road west to the far northwest dam lot, then pick up the steep unimproved path down the canyon rim to the base of the falls.",
+        "notes": "Where the Flint Hills taper toward Oklahoma, this 25-foot-wide spillway spreads over layered limestone into a mossy bowl with an undercut alcove. Wear real shoes for the loose path down—most folks stay on the rim, leaving the base quiet.",
+        "gearTips": "Ankle-supporting boots for the steep root-and-rock descent, and bug spray for the shaded creek brush.",
+        "secondaryCoords": "Cowley SFL main lake basin: 37.09859, -96.80075",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.42331,
+          38.02969
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-06-teter-rock-teterville-ridge",
+        "order": 6,
+        "title": "Teter Rock & Teterville Ghost Town Ridge",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "OVERLOOK",
+        "categoryLabel": "360° Prairie Monolith",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "16-ft stacked limestone pillar on an open Flint Hills ridgetop • Near the vanished 1920s oil-boom townsite of Teterville • Unobstructed 360-degree tallgrass horizon and dark night skies",
+        "directions": "From Cassoday (off I-35 Kansas Turnpike Exit 92), drive east on 1st St / Teter Hill Rd (NE 150th St) for 11.0 mi as pavement switches to sharp flint gravel. Look right for the small brown Teterville / Teter Rock marker and turn south onto a rough open-range ranch track for 0.9 mi uphill to the stone pillar.",
+        "notes": "Homesteader James Teter first piled rocks on this open ridgetop in the 1870s; locals rebuilt the 16-foot limestone monument in 1954. Go at sunset in late April right after ranch burns, when distant fire lines glow across the hills.",
+        "gearTips": "High-clearance vehicle with sturdy tires (sharp chert gravel cuts thin sidewalls), windbreaker, and a red headlamp for stargazing.",
+        "secondaryCoords": "",
+        "warning": "Final 0.9-mi clay track crosses active cattle pasture—never drive wet, stay on track, yield to cows.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.60898,
+          39.10673
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-07-konza-prairie-godwin-hill-trail",
+        "order": 7,
+        "title": "Konza Prairie — Godwin Hill & Kings Creek Trail",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Tallgrass Ridge Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "6.2-mi Godwin Hill Loop across Permian limestone terraces • Spring-fed Kings Creek crossing under mature bur oaks • 8,600-acre ecological research preserve with bison herd",
+        "directions": "From Manhattan, drive south on K-177 across the Kansas River bridge, immediately turn right (west) on McDowell Creek Rd, and follow it 6.0 mi to the signed Konza Prairie Nature Trail lot on the left (or 4.5 mi north from I-70 Exit 307). Skip the short 2.6-mi valley loop and take the full 6.2-mi Godwin Hill outer spur.",
+        "notes": "Climb to windswept limestone benches overlooking experimental 1-, 4-, and 20-year burn watersheds on this 6.2-mile loop. October turns tallgrass deep rust-red while Kings Creek holds orange-throated darters—foot-only dawn to dusk, no dogs.",
+        "gearTips": "2+ liters of water (no water taps past the trailhead), sturdy shoes for rocky flint ledges, binoculars for distant bison, and a tick check afterward.",
+        "secondaryCoords": "Godwin Hill Upper Overlook Bench: 39.10772, -96.57631",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.5671,
+          38.4402
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-08-tallgrass-prairie-windmill-overlook",
+        "order": 8,
+        "title": "Tallgrass Prairie Preserve — Windmill Pasture Overlook",
+        "region": "Flint Hills & Tallgrass Prairie",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bison Prairie Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "6.4-mi round-trip hike straight through an active bison pasture • 1,495-ft Scenic Overlook ridge above 11,000 acres of tallgrass • Historic limestone fences and hand-dug spring windmills",
+        "directions": "From Emporia, drive 16.0 mi west on US-50 to Strong City, then turn north on K-177 for 2.0 mi to the Tallgrass Prairie National Preserve lot on the west side. Walk past the 1881 limestone ranch barn and hike 3.2 mi west up the wide flint-gravel Scenic Overlook Trail into the Windmill Pasture.",
+        "notes": "Skip the bus tour and walk through the steel double-gate straight into Windmill Pasture, where zero fences separate hikers from the Wind Cave bison herd. The 1,495-foot ridge overlooks unbroken big bluestem with not a building in sight.",
+        "gearTips": "Sturdy shoes for sharp flint gravel, 2 liters of water, wind shell, and binoculars to watch bison from 100+ yards.",
+        "secondaryCoords": "",
+        "warning": "Free-roaming bison inside the pasture—stay 100+ yards back and check trailhead burn/calving notices.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.7625,
+          38.7905
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-09-monument-rocks-chalk-pyramids",
+        "order": 9,
+        "title": "Monument Rocks (Niobrara Chalk Pyramids)",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "SCENIC",
+        "categoryLabel": "Cretaceous Chalk Spires",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Verify Land Access",
+        "highlights": "70-ft white Niobrara Chalk spires and keyhole arches • 80-million-year-old Western Interior Seaway seafloor deposits • Remote dirt-grid approach miles off US-83",
+        "directions": "From Oakley on US-40/I-70, drive 20.0 mi south on US-83, turn east on gravel Jayhawk Rd (CR 18) for 4.0 mi, south on CR 16 for 3.0 mi, then east on the signed dirt farm track straight to the formations. From Scott City, head north on US-83, east on Dakota Rd, and follow brown county signs north.",
+        "notes": "Compressed from Cretaceous seafloor shells 80 million years ago, these 70-foot white chalk spires rise abruptly from flat shortgrass. Low sunrise or late sun cuts sharp keyhole shadows—look (never take) for giant clam fossils in the talus.",
+        "gearTips": "Offline Gove County road map (cell service drops out), sun hat, and wide-angle lens if shooting photos.",
+        "secondaryCoords": "",
+        "warning": "Private land open daylight only—no camping, climbing brittle chalk, or fossils; skip wet clay roads.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.9425,
+          38.8025
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-10-little-jerusalem-badlands",
+        "order": 10,
+        "title": "Little Jerusalem Badlands State Park",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Chalk Badlands Canyon",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "220 acres of exposed 100-ft Niobrara Chalk badlands cliffs • Rim overlooks looking straight into white spire canyons • TNC-owned cliff habitat for ferruginous hawks and rock wrens",
+        "directions": "From Oakley, drive 22.0 mi south on US-83 (or 21.0 mi north from Scott City), turn west on unpaved Gold Rd for 3.5 mi, then north on County Rd 400 for 1.0 mi to the Little Jerusalem Badlands State Park gate and parking lot. Walk both the 0.25-mi Overlook Trail and the 1.5-mi Life on the Rocks rim trail.",
+        "notes": "Closed as a private ranch until 2019, this mile-long basin of 100-foot white chalk fins stays hidden until you hit the rim. Book a limited spring or fall ranger tour if you want to drop straight down onto the canyon floor.",
+        "gearTips": "Kansas State Park vehicle permit ($5 self-pay kiosk), sunglasses/sunscreen (white chalk glare is intense), binoculars for cliff hawks, and extra water.",
+        "secondaryCoords": "",
+        "warning": "Day-use only—stepping off rim trails into the canyon without a ranger brings fines; skip wet dirt.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.1698,
+          38.8611
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-11-castle-rock-quinter-badlands",
+        "order": 11,
+        "title": "Castle Rock & Quinter Chalk Badlands",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Badlands Spire",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "70-ft crumbling chalk spire backed by a half-mile badlands wall • 1865 Butterfield Overland Despatch stagecoach landmark • Raw dirt ranch track with no guardrails or facilities",
+        "directions": "From I-70 Exit 107 at Quinter, head south on gravel Castle Rock Rd for 15.0 mi across wheat and pasture tableland to County Rd K. Turn east on CR K for 4.0 mi to CR 80, then turn north across the cattle guard following small wooden signs along the rough dirt ranch track into the chalk basin below the spire.",
+        "notes": "Rougher and quieter than Monument Rocks, Castle Rock lost its tallest spire in a 2001 storm yet guards a crescent of 100-foot fluted chalk bluffs. Push half a mile east past the first tower—almost everyone misses the biggest wall.",
+        "gearTips": "High-clearance SUV or 4WD (deep storm washouts), offline Gove County maps, hiking boots for crumbly talus, and a dry-weather check.",
+        "secondaryCoords": "",
+        "warning": "Dry weather only—chalk clay packs wheel wells solid wet; private daytime access, no climbing/fossils.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.10304,
+          38.69555
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-12-faris-caves-kanopolis-sandstone",
+        "order": 12,
+        "title": "Faris Caves — Hand-Carved 1880s Sandstone Chambers",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Hand-Excavated Caves",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Three interconnected rooms hand-chiseled into Dakota sandstone around 1884 • Used as pioneer living quarters, springhouse, and brief schoolhouse • Tucked along Smoky Hill River bluffs in NW Smoky Hill Wildlife Area",
+        "directions": "From Ellsworth, drive east on K-140 past Kanopolis toward Brookville, then head south on Ellsworth County gravel grid roads (such as CR 22 ~4.5 mi south from K-140, then west ~1.5 mi on Ave N) into the federal USACE/KDWP Smoky Hill Wildlife Area near 38.69555, -98.10304. Park at the public wildlife-area pullout and follow the short river-bluff footpath to the sandstone cliff openings.",
+        "notes": "Miner Charles Griffee hand-chiseled three square rooms straight into soft Dakota sandstone around 1884 for living quarters and a springhouse. Step inside to inspect original pick marks, window cutouts, vents, and carved rear shelving.",
+        "gearTips": "Headlamp or bright flashlight for the dark rear chamber, offline parcel map (public/private borders wind along the river), DEET for river-bottom mosquitoes May-September, and sturdy shoes.",
+        "secondaryCoords": "",
+        "warning": "Clay roads turn impassable wet, caves hold spring mud/snakes/ticks, and never carve the soft stone.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.99839,
+          38.66813
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-13-horsethief-canyon-kanopolis",
+        "order": 13,
+        "title": "Kanopolis State Park — Horsethief Canyon Trail",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Red-Rock Canyon Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "25+ miles of red Dakota sandstone canyons and prairie rim trails • Undercut cliff alcoves and seasonal canyon pools • Side trip 5 mi north to Mushroom Rock's sandstone concretions",
+        "directions": "From Ellsworth, head east on K-140 for 10.0 mi, then south on K-141 for 6.5 mi to the Horsethief Canyon / Trails entrance on the east side of Kanopolis State Park. Park at the Horsethief Canyon Trailhead (38.66813, -97.99839) and link the Prairie, Buffalo Track, and Red Rock Canyon trails into a 6-to-8-mi loop.",
+        "notes": "Red Rock and Horsethief canyons cut through rust-orange sandstone with shaded alcoves tied to 1870s cattle-rustler lore. Before leaving Ellsworth County, swing 5 miles north to see the balanced rock concretions at Mushroom Rock State Park.",
+        "gearTips": "Kansas State Park vehicle permit, trail map (intertwined equestrian/MTB loops have unmarked junctions), 2 liters of water, and grippy shoes for sandy washes.",
+        "secondaryCoords": "Mushroom Rock State Park side-stop: 38.72580, -98.03060",
+        "warning": "Shared horse and bike trails—yield on blind bends; sandstone draws bake in summer (best Oct–May).",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.53373,
+          38.9497
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-14-wilson-lake-rock-town-natural-area",
+        "order": 14,
+        "title": "Wilson Lake — Rock Town Natural Area",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Sandstone Hoodoo Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 14",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "15-to-30-ft wind-sculpted Dakota sandstone hoodoos on a reservoir peninsula • ~2.5-to-3-mi shoreline loop across red-rock bluffs above clear water • Near the 25-mi Switchgrass backcountry MTB loop",
+        "directions": "From I-70 Exit 206 at Wilson, drive 7.0 mi north on K-232 across the Wilson Lake dam, then follow signs west into USACE Lucas Park. Pass the day-use pay booth and stay on main park roads to the western Rocktown Trailhead lot (ignore GPS apps that route down a gated maintenance road) to hike the ~2.5-to-3-mi trail out to the sandstone pillars.",
+        "notes": "Clearer than most Kansas lakes, Wilson clusters 15-to-30-foot balanced Dakota sandstone hoodoos right on this 305-acre peninsula. Hike the bluff loop at sunset or launch a kayak from Lucas Park to glide straight below the pillars.",
+        "gearTips": "USACE Lucas Park day-use fee ($5), trail boots for uneven bluff rock, swimsuit for clear cove dips, and a windbreaker.",
+        "secondaryCoords": "",
+        "warning": "Unfenced shoreline cliffs and slick mossy sandstone; prairie winds kick up steep whitecaps fast.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.73251,
+          38.81139
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-15-threshing-machine-canyon-butterfield",
+        "order": 15,
+        "title": "Threshing Machine Canyon — Butterfield Trail Carvings",
+        "region": "Smoky Hills & Chalk Badlands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1860s Pioneer Inscriptions",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Chalk and limestone canyon walls covered in 1860s stagecoach traveler carvings • Site of an 1867 Cheyenne ambush on an overland wagon train • North Shore trailhead inside Cedar Bluff State Park",
+        "directions": "From I-70 Exit 128 at WaKeeney, head south on US-283 for 13.0 mi, then turn west on K-147 into Cedar Bluff State Park's North Shore / Bluffton Area (38.81139, -99.73251). Pick up the 2-mi natural-surface Threshing Machine Canyon Trail west from the Bluffton / Prairie Nature Trailhead into the historic canyon and cliff carvings.",
+        "notes": "Travelers on the 1865 Butterfield stage line watered up here and chiseled names and dates into soft chalk—still sharp 150+ years later. An 1867 raid left a burned horse-powered threshing machine rusting in the creek, giving it its name.",
+        "gearTips": "Kansas State Park vehicle permit ($5 self-pay kiosk at Bluffton), oblique morning or late-afternoon light to read faint 1860s carvings, trail shoes, and water.",
+        "secondaryCoords": "Cedar Bluff 100-ft South Shore Cliff (USGS GNIS): 38.77668, -99.80734",
+        "warning": "Never touch or scratch the 1860s carvings; stay inside park fences off private ranches and wet dirt.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.98186,
+          37.24037
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-17-big-basin-st-jacobs-well",
+        "order": 17,
+        "title": "Big Basin Prairie Preserve & St. Jacob's Well",
+        "region": "Red Hills & Gyp Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Giant Sinkhole & Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Mile-wide, 100-ft-deep collapsed karst sinkhole grazed by bison • 58-ft-deep spring-fed pool (St. Jacob's Well) inside Little Basin • Free Clark County shortgrass preserve off US-283",
+        "directions": "From Minneola, drive 15.0 mi south on US-283 (or 15.0 mi northwest from Ashland on US-160/US-283) right across the rim of Big Basin. Pull into the signed KDWP Big Basin Prairie Preserve lot on the east side, cross the walk-through fence stile, and hike 0.6 mi east across shortgrass into Little Basin to St. Jacob's Well.",
+        "notes": "Dissolved Permian salt collapsed the prairie into twin mile-wide craters here. St. Jacob's Well at Little Basin's floor never dried even during the 1930s Dust Bowl, keeping Comanche hunters and Santa Fe Trail caravans alive.",
+        "gearTips": "Sturdy hiking shoes (prickly pear and red-rock scree along the rim), binoculars to locate the bison herd before crossing the stile, and water.",
+        "secondaryCoords": "Big Basin main crater rim (US-283): 37.24028, -99.99750",
+        "warning": "Free-roaming bison inside the preserve—keep 100+ yards back; no swimming or wading in St. Jacob's Well.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.7851,
+          37.3916
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-18-clark-state-lake-bluff-creek-canyon",
+        "order": 18,
+        "title": "Clark State Fishing Lake — Bluff Creek Red-Rock Canyon",
+        "region": "Red Hills & Gyp Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Red Canyon Camp & Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep rust-red Bluff Creek canyon hiding a 300-acre fishing lake • Free primitive campsites along sheltered red-shale coves • Jay R. Wood Memorial Nature Trail along wooded creek draws",
+        "directions": "From Kingsdown on US-54 in Ford County, turn south on K-94 and drive 8.5 mi across flat wheat ground until the highway drops abruptly into Bluff Creek Canyon, then follow Clark State Fishing Lake signs 1.0 mi west down to the canyon campsites.",
+        "notes": "Flat wheat plains give zero hint of this brick-red canyon until K-94 dives straight off the rim to a 1930s CCC lake with free cove camping. Top off gas and water in Ashland or Minneola, skip red-clay spurs wet, and walk Jay R. Wood Trail.",
+        "gearTips": "Leveling blocks for uneven bluff pads, wind-rated tent stakes, fishing gear, and boots for the canyon trail.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.74897,
+          37.28171
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-19-gypsum-hills-scenic-byway-overlook",
+        "order": 19,
+        "title": "Gypsum Hills Scenic Byway — Red-Bed Mesa Overlook",
+        "region": "Red Hills & Gyp Hills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Red-Rock Mesa Vista",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Red Permian shale mesas capped with white selenite gypsum seams • High-rim turnout along US-160 west of Medicine Lodge • Unpaved dry-weather Barber County ranch roads south toward Aetna",
+        "directions": "From Medicine Lodge at the US-160 / US-281 junction, drive 9.2 mi west on US-160 (Gypsum Hills Scenic Byway) climbing out of the Medicine Lodge River valley onto the mesa rim. Pull into the signed scenic overlook turnout on the south side at 37.28171, -98.74897.",
+        "notes": "West of Medicine Lodge, flat-topped Permian red-bed mesas capped in white selenite drop toward Oklahoma. For a dustier backroad loop beyond the highway pullout, run dry-weather Barber County red-dirt roads south toward Sun City and Aetna.",
+        "gearTips": "Binoculars for roadrunners and painted buntings, polarizing lens filter if shooting red rock in bright sun, and plenty of water.",
+        "secondaryCoords": "Eastern byway mesa viewpoint: 37.27521, -98.69534",
+        "warning": "Mesas off US-160 are private cattle ranches—stick to public turnouts/roads; red dirt greases up wet.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.84442,
+          38.11671
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-20-sand-hills-inland-blowout-dunes",
+        "order": 20,
+        "title": "Sand Hills State Park — Inland Blowout Dunes",
+        "region": "Red Hills & Gyp Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Inland Sand Dunes & Trails",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1,123 acres of wind-blown 40-ft inland sand dunes and marsh pockets • 14+ miles of sandy loops (Sandhill, Cottonwood, and Prairie Trails) • Wild sandhill plums and ornate box turtles northeast of Hutchinson",
+        "directions": "From Hutchinson in Reno County, drive ~3.0 mi northeast on K-61 past town to East 56th Ave, then turn east on E 56th Ave for ~1.2 mi to the Sand Hills State Park entrance (4207 E 56th Ave; 38.11330, -97.85680). Skip the campground loop and head northeast onto the 14-mi soft-sand trail network winding through open dune blowouts.",
+        "notes": "Blown from the ancient Arkansas River floodplain, 40-foot yucca sand dunes tuck hidden wetlands between their ridges. Skip scorching July–August sand for May wild sandhill plums and box turtles—yield calmly to horses on blind crests.",
+        "gearTips": "Kansas State Park vehicle permit ($5 self-pay box), gaiters or high socks (sandburs and prickly pear line the blowouts), 2+ liters of water, and bug spray near marsh pockets.",
+        "secondaryCoords": "Park Entrance & Trailhead Lot (E 56th Ave): 38.11330, -97.85680",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.9772,
+          37.76198
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-21-pratt-sandhills-wildlife-area",
+        "order": 21,
+        "title": "Pratt Sandhills Wildlife Area — Foot-Only Sand Dunes",
+        "region": "Red Hills & Gyp Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Inland Sand Dunes",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "5,700+ acres of unplowed inland sandhills closed to interior motor vehicles • Foot-only choppy dunes, yucca ridges, and lesser prairie-chicken habitat • Quiet public wildlife area west of Pratt with almost zero foot traffic",
+        "directions": "From Pratt, drive 13.0 mi west on US-54/US-400 past Cullison, then turn north onto Pratt County gravel and sand township roads for 6.0 mi following KDWP signs to the Pratt Sandhills Wildlife Area kiosk and perimeter parking lot (37.76198, -98.97720). Continue south and west on foot into the sandhills interior.",
+        "notes": "Five times larger than Sand Hills State Park with zero pavement or campgrounds, Pratt Sandhills is pure walk-in dune country. Follow sandy two-tracks past choppy wind blowouts where lesser prairie-chickens and mule deer outnumber hikers.",
+        "gearTips": "Tall boots or gaiters for heavy sandburs and prickly pear, offline GPS/compass (choppy dunes hide landmarks fast), and 2+ liters of water.",
+        "secondaryCoords": "Interior dune field center: 37.69446, -98.97537",
+        "warning": "Foot-only past lots (perimeter sand traps 2WD); active bird/deer hunts—wear blaze orange fall/winter.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.48889,
+          38.16194
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-22-quivira-nwr-big-salt-marsh",
+        "order": 22,
+        "title": "Quivira NWR — Big Salt Marsh & Sand Flats",
+        "region": "Red Hills & Gyp Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Inland Salt Flats & Marsh",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "22,135-acre inland saltwater marsh with white salt flats and sand dunes • Major Central Flyway stopover for endangered whooping cranes and 300,000+ shorebirds • Free 4-mi Wildlife Drive and marsh boardwalk trails",
+        "directions": "From US-50 near Stafford, drive 12.0 mi north on NE 100th Ave / K-19 following brown National Wildlife Refuge signs onto NE 80th St (1434 NE 80th St, Stafford). Continue north past refuge headquarters across the sandy auto-tour dikes to the Big Salt Marsh overlook and walking loops.",
+        "notes": "Underground Permian salt beds turn Rattlesnake Creek briny before it spreads into white salt flats right in central Kansas. Show up at dawn in April or October when thousands of sandhill cranes and shorebirds pack the marshes.",
+        "gearTips": "Spotting scope or binoculars, bug spray for marsh dusk, and rinse your undercarriage if driving dusty salt-crusted dikes after rain.",
+        "secondaryCoords": "Refuge Headquarters & Visitor Center: 38.16250, -98.50500",
+        "warning": "No camping or off-road driving; sections close seasonally for whooping cranes or hunts—obey all signs.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.6558,
+          38.4694
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-23-cheyenne-bottoms-marsh-dikes",
+        "order": 23,
+        "title": "Cheyenne Bottoms Wildlife Area — Marsh Dikes",
+        "region": "Red Hills & Gyp Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Vast Interior Wetland",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "19,857-acre natural sink basin — largest interior freshwater marsh in the US • Narrow gravel levee roads cutting straight through cattail pools • Free primitive camping on designated shoreline lots",
+        "directions": "From Great Bend, drive 5.0 mi north on US-281, then turn east for 2.0 mi onto county gravel roads entering the KDWP Cheyenne Bottoms Wildlife Area dike network (or enter from the southeast corner off K-156 past the Kansas Wetlands Education Center at 38.44076, -98.62969).",
+        "notes": "Nearly half of North America's migrating shorebirds east of the Rockies funnel through this 19,857-acre marsh sink. Cruise the dikes slowly at sunrise with windows down to hear bitterns and rails—free camping sits at signed shoreline lots.",
+        "gearTips": "Binoculars, vehicle window mount for spotting scopes, bug headnet for summer evenings, and kayak/canoe for open non-refuge pools.",
+        "secondaryCoords": "Kansas Wetlands Education Center (K-156): 38.44076, -98.62969",
+        "warning": "Narrow gravel dikes drop straight into mud/water (watch soft edges wet); stay out of Pool 1 sanctuary.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.45056,
+          37.17222
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-24-meade-state-park-artesian-well",
+        "order": 24,
+        "title": "Meade State Park — Flowing Artesian Well & Marsh",
+        "region": "Red Hills & Gyp Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Artesian Spring & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Surviving flowing artesian well (~5 gpm) in arid southwest Kansas • Shaded spring-fed cottonwood marsh, boardwalks, and 1930s CCC stonework • Quiet Artesian Well primitive campground minutes from the Oklahoma line",
+        "directions": "From Meade on US-54/US-160, drive 8.0 mi south and 5.0 mi west on K-23 (12165 South V Rd) into Meade State Park. Follow the park road past headquarters toward the western lake arm and turn into the shaded Artesian Well Campground and spring basin.",
+        "notes": "Even after decades of irrigation lowered regional water tables, this artesian well still trickles cool water year-round into a shaded cottonwood marsh. Grab gas and groceries in Meade first, then stroll the CCC boardwalk at dusk for beaver.",
+        "gearTips": "Kansas State Park vehicle permit, binoculars, fishing tackle, and extra water (check posted potability notices before drinking spring water).",
+        "secondaryCoords": "Park Office & Dam entrance: 37.16400, -100.45310",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.64101,
+          37.04374
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-25-schermerhorn-park-ozark-cave",
+        "order": 25,
+        "title": "Schermerhorn Park & Cave — Kansas Ozark Plateau",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "SCENIC",
+        "categoryLabel": "Ozark Cave & Spring Creek",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Kansas's 50-sq-mi corner of the Ozark Plateau with Mississippian limestone bluffs • Cold karst spring stream pouring out of Schermerhorn Cave's arched mouth • Clear gravel-bottom Shoal Creek wading and rare cave-salamander habitat",
+        "directions": "From downtown Galena in extreme southeast Cherokee County (off Route 66 / US-400), drive 1.5 mi south on K-26 (South Main St). Right before the Shoal Creek bridge, turn left (east) into signed Schermerhorn Park (3501 S. Main St) and walk the short shaded path behind the limestone nature center to the cave mouth.",
+        "notes": "Kansas's sole 50-square-mile slice of true Ozark karst pours a cold underground stream straight out of Schermerhorn Cave's limestone arch over mossy chert into clear Shoal Creek—home to the state's only endangered cave salamanders.",
+        "gearTips": "Water shoes for wading clear Shoal Creek gravel bars below the park, and a flashlight to peer into the gated cave portal.",
+        "secondaryCoords": "Southeast Kansas Nature Center Lot (3501 S Main): 37.04317, -94.64223",
+        "warning": "Cave interior is gated past the boardwalk mouth to protect endangered gray bats and cave salamanders.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.02306,
+          37.22167
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-26-mined-land-west-mineral-strip-pits",
+        "order": 26,
+        "title": "Mined Land Wildlife Area — Unit 30 Strip Pits",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Coal Strip-Mine Pits",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "14,500+ acres of reclaimed coal strip-mine canyons and 1,000+ deep pit lakes • Wooded spoil ridges hiding rusted mining iron and 40-ft-deep trout pits • Free backcountry kayak paddling and primitive unit camping",
+        "directions": "From US-400 between Cherokee and Columbus in Cherokee County, turn south on NW 100th St / NW Lawton Rd (near 10366 NW Lawton Rd) into Unit 30 of Mined Land Wildlife Area (37.22167, -95.02306). Follow the narrow gravel tracks winding between steep wooded coal-spoil ridges to the Unit 30 Trout Pit ramp (37.21110, -95.02130) and neighboring strip-pit trenches.",
+        "notes": "Century-old electric steam shovels tore parallel coal trenches across southeast Kansas, leaving wooded spoil ridges and 1,000+ clear pit lakes. Cold, deep Unit 30 holds winter-stocked rainbow trout and makes a wild backcountry kayak maze.",
+        "gearTips": "Kayak or canoe (paddles or electric trolling motors only on most pits), offline KDWP Mined Land Unit map (47 disconnected public tracts), and sturdy boots for steep shale banks.",
+        "secondaryCoords": "Unit 30 Trout Pit Boat Ramp: 37.21110, -95.02130",
+        "warning": "Pit banks plunge 30–50 ft immediately with sunken trees/iron—no casual swimming; watch private borders.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.06921,
+          37.79291
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-28-bourbon-state-lake-elm-creek-falls",
+        "order": 28,
+        "title": "Bourbon State Fishing Lake — Elm Creek Falls",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "30-Foot Woodland Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft stepped limestone spillway waterfall in a shaded oak-hickory ravine • Quiet gravel-road stop near Elsmore in Bourbon County • Free primitive shoreline camping at Bourbon State Fishing Lake",
+        "directions": "From US-59 south of Moran (just past Elsmore), turn east on K-203 / Delaware Rd (becomes Indian Rd) for ~5.0 mi toward Bourbon State Fishing Lake. Turn north on 20th St to its end, turn right (east) on gravel Ivory Rd, park roadside right past the small outlet bridge, and walk ~0.1 mi upstream along the creek to the 30-ft falls.",
+        "notes": "Tucked miles off the highway at the north spillway of Bourbon State Fishing Lake, Elm Creek steps 30 feet down mossy limestone into an oak-hickory hollow. Hit it April–mid-June after spring rain—dry late summers turn off the tap.",
+        "gearTips": "Waterproof boots or strapped sandals for slick creek rock, bug spray in spring, and check recent Bourbon County rain before making the drive.",
+        "secondaryCoords": "Bourbon SFL Main Lake & North Access: 37.78950, -95.07160",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.61893,
+          38.28063
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-29-marais-des-cygnes-massacre-ravine",
+        "order": 29,
+        "title": "Marais des Cygnes Massacre Ravine & Bottomlands",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Bleeding Kansas Ravine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Wooded limestone ravine of the May 1858 Bleeding Kansas massacre • Original 1858 stone fort house on the bluff above the hollow • Borders 7,500 acres of bottomland hardwood sloughs in Marais des Cygnes NWR",
+        "directions": "From Trading Post on US-69 in Linn County, drive 4.0 mi northeast on K-52 and county gravel roads following brown State Historic Site signs up the wooded ridge near the Missouri line (38.28063, -94.61893). Walk the foot trail down from the 1858 Hadsall stone house into the narrow limestone ravine.",
+        "notes": "In May 1858, border ruffians marched eleven Free-State settlers into this quiet ravine and opened fire, drawing John Brown to fortify the ridge above. Walk the grounds respectfully (check for ticks) and add the wildlife refuge oxbows next door.",
+        "gearTips": "Sturdy walking shoes for the steep ravine trail, heavy tick and chigger spray, and binoculars for warblers in the adjacent river bottoms.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.84241,
+          37.79195
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-30-woodson-chautauqua-sandstone-bluffs",
+        "order": 30,
+        "title": "Woodson State Fishing Lake & Sandstone Bluffs",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sandstone Bluffs & Free Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Mossy Chautauqua Hills sandstone bluffs circling a 180-acre spring-fed lake • Free primitive shoreline and bluff-rim camping with no park fee • 2,885-acre post-oak and blackjack-oak wildlife area",
+        "directions": "From Yates Center on US-54/US-75, drive ~8.0 mi west on US-54, then turn south following Woodson State Fishing Lake / Fegan Rd signs for ~3-4 mi into the wooded sandstone basin (738 Fegan Rd; 37.79195, -95.84241 — or ~5.5 mi northeast from Toronto). Follow the gravel perimeter tracks around the south and east shores for sandstone overhangs and primitive camps.",
+        "notes": "Six miles east of Cross Timbers with no fee kiosks, Lake Fegan wraps a clear spring-fed lake in weathered Chautauqua sandstone bluffs and gnarled post oaks. Slip a kayak out at dawn into rocky coves or wander 2,885 free wildlife acres.",
+        "gearTips": "Kayak or canoe for cliff-lined coves, grippy boots for mossy sandstone, permethrin/DEET for Chautauqua Hills ticks, and drinking water (primitive camp).",
+        "secondaryCoords": "Woodson Lake central shoreline access: 37.79880, -95.84510",
+        "warning": "No water or hookups; watch copperheads on warm sandstone April–Oct and wear orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.9007,
+          37.26796
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-31-elk-river-hiking-trail-boulders",
+        "order": 31,
+        "title": "Elk River Hiking Trail & Boulder Overhangs",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Boulder Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "15-mi National Recreation Trail through house-sized sandstone boulders and rock corridors • Toughest rocky backcountry backpacking trail in Kansas • Free USACE trailhead parking and primitive lakeside campsites",
+        "directions": "From Independence, drive 5.0 mi west on US-160, then follow signs north to Elk City Lake and the USACE Dam / KDWP office below the west end of the dam to reach the East Trailhead (37.26796, -95.90070). For a 15-mi point-to-point shuttle, the West Trailhead sits off US-160 one mile west of Elk City.",
+        "notes": "Kansas's toughest rocky trail packs its best terrain into the eastern 4 miles: tight sandstone corridors like 'The Crack,' stone stairs under mossy overhangs, and clear creeks. Even a 6-mile out-and-back hits the whole boulder maze.",
+        "gearTips": "High-traction boots for wet moss and sandstone ledges, 2+ liters of water (or filter for overnighters), trekking poles, and permethrin-treated pants for ticks.",
+        "secondaryCoords": "",
+        "warning": "Foot-only trail; copperheads sun on warm ledges spring/fall—check handholds inside tight rock tunnels.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.9359,
+          37.7816
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-32-cross-timbers-ancient-trees-trail",
+        "order": 32,
+        "title": "Cross Timbers State Park — Ancient Trees Trail",
+        "region": "Southeast Ozarks & Mine Creek",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Savanna Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Unlogged old-growth post oaks and blackjack oaks dating to the 1720s • Stunted 25-ft prairie-edge trees clinging to sandstone bluffs • Foot-only hiking loop on the Toronto Point peninsula",
+        "directions": "From US-54 roughly 12.0 mi west of Yates Center, turn south on K-105 toward Toronto and follow signs north of town into Cross Timbers State Park's Toronto Point Area. Park at the marked hiking-only trailhead near the point overlook (37.7816, -95.9359) for the Ancient Trees and Chautauqua Hills ridge loops.",
+        "notes": "Too crooked and slow-growing in thin sandstone soil for 1800s sawmills to bother with, these stunted 25-foot post oaks date back to the 1720s. Stick strictly to the foot-only trail to spare shallow roots and spot spiral-furrowed old bark.",
+        "gearTips": "Kansas State Park vehicle permit, sturdy boots for rocky sandstone shelves, binoculars for bald eagles along Toronto Lake, and tick spray.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.0372,
+          39.0219
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-33-mount-sunflower-kansas-highpoint",
+        "order": 33,
+        "title": "Mount Sunflower — Kansas State Highpoint",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint (4,039 ft)",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Highest natural point in Kansas (4,039 ft), half a mile from Colorado • Welded railroad-spike sunflower sculpture, stone marker, and guestbook mailbox • Open shortgrass horizon miles down Wallace County gravel",
+        "directions": "From I-70 Exit 17 at Goodland, drive 17.0 mi south on K-27, turn west at the brown-and-yellow Mount Sunflower sign onto gravel CR 12 / ranch grid for 15.0 mi, then follow the '1 mile to Mt. Sunflower' sign south to the pullout. Alternatively, from I-70 Exit 1 at Kanorado, drive ~22.0 mi south on gravel CR 3 following signs to the ranch lane.",
+        "notes": "No peak at all—just a breezy 4,039-foot shortgrass rise half a mile from Colorado where the Harold family keeps a picnic shelter, railroad-spike sunflower sculpture, and mailbox guestbook open year-round. Watch for pronghorn on the gravel.",
+        "gearTips": "Offline GPS maps (minimal cell reception near the state line), full fuel tank from Goodland or Sharon Springs, and a solid spare tire for sharp county gravel.",
+        "secondaryCoords": "",
+        "warning": "Working private cattle ranch (daytime welcomed)—stay on the signed lane, shut gates, no camping/mud.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.79139,
+          39.98667
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-34-arikaree-breaks-devils-gap",
+        "order": 34,
+        "title": "Arikaree Breaks & Devil's Gap Loess Badlands",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Loess Badlands",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "36-mi band of deeply eroded windblown loess badlands in northwest Kansas • Red-disk gravel driving loop north of St. Francis across steep gullies • Connects west to Devil's Gap and the KS-CO-NE Three Corners monument",
+        "directions": "From St. Francis in Cheyenne County, head north across the South Fork Republican River on K-27 / Rd 15 and follow the red-disk/white-arrow Self-Guided Driving Tour markers roughly 15 mi north into the Arikaree Breaks overlooking the river gorge (39.98667, -101.79139). Continue west on Rd DD / CR 3 toward Devil's Gap and Three Corners.",
+        "notes": "North of St. Francis, flat wheat country suddenly fractures into 36 miles of jagged windblown loess ravines dropping toward the Arikaree River. Late afternoon sun lights up the vertical silt walls along the red-disk loop as mule deer stir.",
+        "gearTips": "High-clearance SUV or 4WD, offline topo maps or the St. Francis Breaks tour map, full gas tank (zero services north of St. Francis), and binoculars.",
+        "secondaryCoords": "Three Corners (KS-CO-NE) tri-point marker: 40.00320, -102.05170",
+        "warning": "Dry weather only—loess clay roads turn to grease after light rain; stay off private pasture fences.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.93833,
+          37.10361
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-35-point-of-rocks-cimarron-grassland",
+        "order": 35,
+        "title": "Point of Rocks — Cimarron National Grassland",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "OVERLOOK",
+        "categoryLabel": "Santa Fe Trail Escarpment",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Ogallala mortar-bed caprock bluff above the Cimarron River valley • Third-highest point on Kansas's 108,000-acre Cimarron National Grassland • Overlooks 1820s Santa Fe Trail Cimarron Cutoff wagon swales",
+        "directions": "From Elkhart in extreme southwest Morton County (right on the Oklahoma Panhandle line), drive 7.0 mi north on K-27 across the sandy Cimarron River bridge. Immediately north of the bridge, turn west on gravel Forest Service Rd 600.3 and drive ~1.0 mi to the Point of Rocks parking lot and rimrock trail.",
+        "notes": "After pushing oxen across 60 dry miles of the Santa Fe Trail, teamsters cheered this jutting caprock bluff signaling Middle Spring lay ahead. Walk the rim at sunset overlooking 108,000 acres of public sand-sagebrush toward Colorado.",
+        "gearTips": "Binoculars, windproof jacket (steady High Plains wind), sun hat, and pick up a free Cimarron National Grassland MVUM road map at the Elkhart USFS office.",
+        "secondaryCoords": "Middle Spring historic Santa Fe Trail oasis: 37.11290, -101.92720",
+        "warning": "Unfenced mortar-bed cliff drops and prairie rattlers on warm rock; high clearance for sandy side tracks.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.82389,
+          37.13583
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-36-cimarron-rec-area-turkey-trail",
+        "order": 36,
+        "title": "Cimarron Recreation Area — Turkey Trail & Sandhills",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "National Grassland Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Cottonwood-shaded USFS campground inside 108,000 acres of public grassland • Direct access to the 10.5-mi Turkey Trail and 19-mi Santa Fe Trail Companion Trail • Spring-fed Cimarron fishing ponds and legal dispersed USFS camping",
+        "directions": "From Elkhart, drive 7.0 mi north on K-27 across the Cimarron River, then turn right (east) on gravel Forest System Rd 700 (FSR 700.2). Continue 4.0 mi east across rolling sand-sagebrush hills to the signed Cimarron Recreation Area campground, cottonwood grove, and fishing ponds on the north side.",
+        "notes": "Kansas's biggest public-land block stays mostly empty outside hunting weekends. Basecamp under cottonwoods here to hike Santa Fe Trail wagon ruts toward Middle Spring for elk and pronghorn—follow dry-grass fire bans and skip soft sand in 2WD.",
+        "gearTips": "Extra drinking water (campground pumps can be seasonal), gaiters for sandburs and cholla cactus, air compressor if airing down on sandy roads, and USFS MVUM map.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.91515,
+          38.67724
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-37-el-cuartelejo-lake-scott-pueblo",
+        "order": 37,
+        "title": "Lake Scott State Park — El Cuartelejo Pueblo Ruins",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1660s Pueblo Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Northernmost known Native American pueblo ruin in North America (circa 1664) • Built by Taos and Picuris Pueblo refugees joining Plains Apache allies • Set inside spring-fed Ladder Creek Canyon at Lake Scott State Park",
+        "directions": "From Scott City, drive 12.0 mi north on US-83, then turn west on K-95 dropping off the High Plains rim into Ladder Creek Canyon and Lake Scott State Park (101 W Scott Lake Dr). Follow the park loop around the north end of the lake to the signed El Cuartelejo National Historic Landmark pullout and stone foundation.",
+        "notes": "Around 1664, Taos and Picuris Pueblo families fled Spanish rule across 350 miles of plains to build North America's northernmost pueblo beside Plains Apache allies. Admire the stabilized walls off the stone, then hike up to Big Springs.",
+        "gearTips": "Kansas State Park vehicle permit, hiking shoes for Ladder Creek rimrock trails, and binoculars for cliff-nesting swallows.",
+        "secondaryCoords": "Lake Scott Canyon & Big Springs hub: 38.67396, -100.92170",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.92431,
+          38.63973
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-38-battle-canyon-punished-womans-fork",
+        "order": 38,
+        "title": "Battle Canyon — 1878 Cheyenne Rifle Pits",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1878 Battlefield & Cliffs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Rimrock canyon of the September 1878 Battle of Punished Woman's Fork • Intact stacked-limestone Cheyenne rifle pits along the cliff ledges • Site of the last battle between U.S. troops and Native warriors in Kansas",
+        "directions": "From Scott City, drive 11.0 mi north on US-83 and turn west on K-95 toward Lake Scott State Park. About 1.0 mi south of the main park entrance, follow brown Scott County Historical Society signs west along the gravel ranch track to the hilltop granite monument overlooking Battle Canyon (38.63973, -100.92431).",
+        "notes": "During the 1878 Northern Cheyenne Exodus north from Oklahoma, Chiefs Dull Knife and Little Wolf built stacked-stone breastworks along these ledges and ambushed pursuing cavalry before slipping north at dark. The rifle pits still sit on the rim.",
+        "gearTips": "Sturdy boots for uneven limestone rim ledges and binoculars to trace the ambush terrain across the canyon.",
+        "secondaryCoords": "",
+        "warning": "Surrounded by private working ranchland—stay strictly on the marked path, shut gates, watch rattlers.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.01818,
+          38.88755
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-39-smoky-valley-ranch-chalk-bluffs",
+        "order": 39,
+        "title": "Smoky Valley Ranch (TNC) — Shortgrass Chalk Bluffs",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Shortgrass Prairie Preserve",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "18,500-acre Nature Conservancy shortgrass preserve on the Smoky Hill River • Public hiking loop through eroded Niobrara chalk bluffs and prairie-dog towns • Reintroduction stronghold for endangered black-footed ferrets",
+        "directions": "From Oakley on I-70/US-40, head west on US-40 to Monument and turn south on gravel County Rd 350 (Monument Rd) for 15.0 mi straight to the signed Smoky Valley Ranch public trailhead kiosk on the east side. From US-83, go west on Seneca Rd 7 mi, south on CR 370 5 mi, west on Plains Rd 2 mi, then south on CR 350.",
+        "notes": "Fifteen miles of gravel keeps crowds off this 18,500-acre Nature Conservancy shortgrass preserve. Walk the 2.5-mile public loop at dawn to watch burrowing owls on prairie-dog mounds and golden eagles patrolling fluted chalk draws.",
+        "gearTips": "High-clearance vehicle for long Logan County gravel stretches, 2+ liters of water (zero shade or water on trails), binoculars, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "Foot/horse access on marked western trails only—no camping, dogs, fossils, or closed ferret zones.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.37083,
+          37.39833
+        ]
+      },
+      "properties": {
+        "id": "ks-ag-40-wagon-bed-spring-cimarron-cutoff",
+        "order": 40,
+        "title": "Wagon Bed Spring — Cimarron Cutoff Historic Site",
+        "region": "Western High Plains & Arikaree Breaks",
+        "category": "SCENIC",
+        "categoryLabel": "Santa Fe Trail Spring Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Historic Lower Cimarron Spring — first water after 60 dry miles on the Santa Fe Trail • Near where mountain man Jedediah Smith was killed searching for water in 1831 • Quiet Grant County stone monument on the dry Cimarron River bank",
+        "directions": "From Ulysses in Grant County, drive ~12.0 mi south on K-25 across irrigated High Plains to the north bank of the dry Cimarron River bed. Immediately north of the bridge, turn west onto the signed gravel/dirt access spur following DAR and Santa Fe Trail markers ~0.5 mi through the cattle guard to the stone monument enclosure.",
+        "notes": "Teamsters sank a wooden wagon box into sandy Lower Cimarron Spring to trap precious groundwater after 60 dry Santa Fe Trail miles—and near where explorer Jedediah Smith died in 1831. Irrigation dropped the water table, leaving a quiet monument.",
+        "gearTips": "Binoculars for Swainson's hawks along the Cimarron corridor, sturdy shoes for loose sand, and Santa Fe Trail map/notes.",
+        "secondaryCoords": "",
+        "warning": "Private ranch pasture surrounds the fenced monument—stay strictly inside the public site and lane.",
+        "sourceCredit": "Outland Adventure Guide (Kansas)",
+        "stateCode": "ks"
+      }
+    }
+  ]
+}

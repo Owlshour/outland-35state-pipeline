@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "md_adventure_guide",
+  "metadata": {
+    "title": "Outland Maryland Adventure Guide",
+    "stateCode": "md",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Maryland",
+    "regions": [
+      "Garrett County — Savage River & Swallow Falls",
+      "Green Ridge SF & C&O Canal Tunnels",
+      "Central MD — Patapsco & Gunpowder Ruins",
+      "Southern MD — Calvert Cliffs & Zekiah Swamp",
+      "Eastern Shore — Pocomoke & Assateague Backcountry"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48531,
+          39.23732
+        ]
+      },
+      "properties": {
+        "id": "md-ag-01-hoye-crest-backbone-mountain",
+        "order": 1,
+        "title": "Hoye-Crest (Maryland State Highpoint)",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "3,360-ft Maryland highpoint on Backbone Mtn • Wooden summit mailbox & state-line markers • Trailhead starts across the WV border",
+        "directions": "From Oakland, MD, take US-219 south 12.6 mi past Red House and across the West Virginia state line near Silver Lake; park at the small gravel pullout on US-219 right by the WV/MD boundary sign (39.24532, -79.49171). Follow the steep orange-and-blue-blazed Backbone Mountain Trail 1.0 mi (800 ft climb) up rocky logging grades and fern glades across the ridge crest to the Hoye-Crest cairn and register box.",
+        "notes": "To reach Maryland's 3,360-ft highpoint, you park in WV and hike back across the border (stay on trail by private timber; orange in fall). Go leaf-off for highland views and read the wooden mailbox summit register.",
+        "gearTips": "Sturdy boots for loose rock on the lower grade, blaze orange in fall hunting season, and a pen for the summit register.",
+        "secondaryCoords": "US-219 Trailhead Pullout (WV side): 39.24532, -79.49171",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42528,
+          39.49667
+        ]
+      },
+      "properties": {
+        "id": "md-ag-02-muddy-creek-swallow-falls-gorge",
+        "order": 2,
+        "title": "Swallow Falls Canyon & Old-Growth Hemlock Gorge",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "WATERFALL",
+        "categoryLabel": "Old-Growth Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "53-ft Muddy Creek Falls (MD's tallest free drop) • 37-acre uncut 300-yr-old hemlock grove • Youghiogheny ledges & winter ice",
+        "directions": "From Oakland, drive north on US-219 for 0.8 mi, turn left on Herrington Manor Rd (CR 20) for 5.2 mi, then left on Swallow Falls Rd for 3.8 mi to the canyon trailhead lot. Don't stop at the Muddy Creek viewing platform—walk the full 1.25-mi Canyon Trail loop down to the river boulders at Upper Swallow Falls, then head north on the rooty Youghiogheny River and Tolliver Run paths.",
+        "notes": "This 37-acre grove holds Maryland's last uncut 300-year-old hemlocks—where Ford, Edison, and Firestone camped in 1918. Skip summer weekend crowds for a freezing January morning of thick ice pillars or an April downpour when 53-ft Muddy Creek roars.",
+        "gearTips": "Microspikes in winter (the canyon path turns to glare ice Jan–Mar), waterproof boots, and a polarizing filter for tannin-stained water.",
+        "secondaryCoords": "Youghiogheny River / Swallow Falls Confluence: 39.49914, -79.42282",
+        "warning": "Youghiogheny rapids and slick ledges cause serious injuries—never wade above Lower Swallow Falls.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.09621,
+          39.54422
+        ]
+      },
+      "properties": {
+        "id": "md-ag-03-high-rock-big-savage-mountain",
+        "order": 3,
+        "title": "High Rock Quartzite Crest (Big Savage Mountain)",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "3,000-ft exposed quartzite outcrop on the spine of Big Savage Mountain • 1,200-ft drop into the Savage River Reservoir gorge • Anchors the rugged 17-mi Big Savage Mountain Trail",
+        "directions": "From I-68 Exit 24 (Lower New Germany Rd), drive south on New Germany Rd 4.2 mi, turn left on Westernport Rd (MD-495) south for 4.8 mi, then turn left on Big Savage / High Rock Fire Tower Rd (gravel forest track) climbing ~2.1 mi to the ridge clearing (or hike south 4.5 mi along the blue-blazed Big Savage Mountain Trail from Pine Swamp Rd). Walk 200 yards past the old fire-tower footings out to the bare quartzite rim.",
+        "notes": "Hanging 1,200 ft above Savage River Reservoir with zero railings, High Rock catches cold October mornings when valley fog blankets the gorge while the 1989 World Championship whitewater course cuts through the trees below.",
+        "gearTips": "High-clearance helps on rocky ridge spurs; bring binoculars, trekking poles if hiking the rocky Big Savage Trail, and a wind shell.",
+        "secondaryCoords": "Savage River Reservoir Overlook (Big Run Rd): 39.51082, -79.13141",
+        "warning": "Unguarded sheer quartzite drops and denning timber rattlesnakes May–Sep—watch every handhold.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.96541,
+          39.66722
+        ]
+      },
+      "properties": {
+        "id": "md-ag-04-st-johns-rock-orv-overlook",
+        "order": 4,
+        "title": "St. John's Rock Overlook & Backcountry Ridge",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook & ORV Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,930-ft cantilevered ledge on Big Savage Mtn • Views over Frostburg & PA coal ridges • Savage River SF gravel/ORV approach or hike",
+        "directions": "From I-68 Exit 29 (Finzel / MD-546), head south on Beall School Rd for 0.8 mi, turn left on Old Frostburg Rd for 1.2 mi, then turn right on St. John's Rock Rd (Savage River State Forest). Follow the rough, rock-strewn forest road ~1.6 mi up to the small clearing near the backcountry shelter and walk 0.2 mi through blueberry scrub out to the flat sandstone ledge (also reachable via the St. John's Rock ORV trail with an MD DNR ORV permit).",
+        "notes": "This wide 2,930-ft sandstone shelf is made for sunset and stargazing, with a quiet three-sided shelter tucked nearby on Big Savage Mountain Trail. Just south along the ridge, old coal benches have grown back into wild blueberry meadows.",
+        "gearTips": "High-clearance 4WD for the upper forest track (sedans should park lower and hike in 1.2 mi), headlamp for sunset returns, and a valid MD ORV sticker if running the ORV route.",
+        "secondaryCoords": "I-68 Exit 29 / Finzel Access: 39.69614, -78.96142",
+        "warning": "Sharp ORV rock ledges slice street tires; unguarded cliff edges and deep snow much of winter.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.48192,
+          39.53141
+        ]
+      },
+      "properties": {
+        "id": "md-ag-05-cranesville-swamp-boreal-bog",
+        "order": 5,
+        "title": "Cranesville Swamp Frost-Pocket Boreal Bog",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "SCENIC",
+        "categoryLabel": "Ice-Age Peat Bog",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Subarctic frost-pocket bog on MD/WV line • MD's only native tamaracks, sundews & owls • 1,500-ft floating boardwalk over sphagnum",
+        "directions": "From Oakland, MD, take US-219 north 0.8 mi, turn left on Herrington Manor Rd (CR 20) for 5.2 mi, continue straight past Herrington Manor onto Cranesville Rd (CR 20) west for 4.8 mi into the high mountain bowl. Just before the West Virginia line, turn right on gravel Lake Ford Rd (small brown Nature Conservancy signs) and follow rough dirt 0.9 mi to the preserve lot and boardwalk.",
+        "notes": "Cold air pools here so deeply that June frosts sustain a 15,000-year-old Ice Age bog with sundews and MD's only native tamaracks. Walk the 1,500-ft floating boardwalk in late Oct when larches turn gold (stay on planks).",
+        "gearTips": "Waterproof boots (trails off the boardwalk stay soggy), binoculars for northern goshawks and waterthrushes, and a macro lens for sundews.",
+        "secondaryCoords": "TNC Preserve Trailhead Parking: 39.53181, -79.48552",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.14521,
+          39.54905
+        ]
+      },
+      "properties": {
+        "id": "md-ag-06-monroe-run-savage-river-gorge",
+        "order": 6,
+        "title": "Monroe Run Backcountry Gorge & Primitive Camps",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Stream & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "5.7-mi hemlock-lined creek hollow linking Big Run to Meadow Mountain • Numbered primitive streamside campsites in Savage River State Forest • Native brook trout pools and mossy sandstone ledges",
+        "directions": "From I-68 Exit 22 (Chestnut Ridge Rd) or Exit 24 (New Germany Rd), head south on New Germany Rd 6.5 mi past New Germany State Park to Big Run Rd, turn left and wind down the steep hollow 4.5 mi to the lower Monroe Run Trailhead along Big Run / Savage River Reservoir (or park at the upper trailhead off New Germany Rd at 39.57078, -79.20172). Hike the 5.7-mi trail following Monroe Run through boulders and dense rhododendron.",
+        "notes": "While Deep Creek Lake packs up 15 miles west, 55,000-acre Savage River State Forest keeps numbered primitive creek camps quiet along Big Run and Poplar Lick. Bring a 3-weight fly rod to cast dry flies under Monroe Run's rhododendrons for wild brook trout.",
+        "gearTips": "Waterproof boots for multiple rock-hop crossings of Monroe Run, ultralight fly rod + MD trout stamp, bear-safe food hang, and offline maps.",
+        "secondaryCoords": "Upper Monroe Run Trailhead (New Germany Rd): 39.57078, -79.20172",
+        "warning": "Free MD DNR permit/registration required for primitive camps; wear blaze orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.27257,
+          39.37827
+        ]
+      },
+      "properties": {
+        "id": "md-ag-07-lostland-run-potomac-forest",
+        "order": 7,
+        "title": "Lostland Run Old-Growth Hollow (Potomac SF)",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Forest Camp & Gorge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Maryland's least-visited state forest dropping to the North Branch Potomac River • 150-year-old hemlocks and stepped cascades along Lostland Run • Quiet dirt-road primitive campsites",
+        "directions": "From Oakland, drive east on MD-135 for 7.2 mi to Deer Park/Altamont, turn right on Bethlehem Rd (CR 10) south for 2.1 mi, then turn left on gravel Potomac State Forest / Lostland Run Rd. Follow the winding dirt road 3.8 mi past primitive campsites to the signed Lostland Run Natural Area pullout; hike the steep 2.5-mi loop down to the gorge and North Branch Potomac confluence.",
+        "notes": "Maryland's state forest system began here in 1906, yet Potomac-Garrett sees a fraction of neighboring park traffic. Lostland Run drops 1,000+ ft under 150-year-old hemlocks straight into the cold North Branch Potomac—prime Mid-Atlantic trout water.",
+        "gearTips": "High-clearance vehicle for steep gravel tracks toward Wallman/Potomac River, wading boots, trekking poles, and offline maps (zero cell service).",
+        "secondaryCoords": "Lostland Run / North Branch Potomac Confluence: 39.36667, -79.24494",
+        "warning": "Steep washed-out roads turn to mud or winter ice; watch bears/rattlers and MD/WV fishing lines.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.42699,
+          39.59036
+        ]
+      },
+      "properties": {
+        "id": "md-ag-08-gap-falls-youghiogheny-wild-river",
+        "order": 8,
+        "title": "Gap Falls (Youghiogheny Wild River Corridor)",
+        "region": "Garrett County — Savage River & Swallow Falls",
+        "category": "WATERFALL",
+        "categoryLabel": "Wild River Cascade",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 8",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Class IV–V ledge drop kicking off the steep Upper Youghiogheny gorge • 21 miles of protected Wild & Scenic river canyon • Public approaches via Sang Run SP or the Friendsville Kendall Trail",
+        "directions": "From Oakland, head north on US-219 for 11.2 mi to McHenry, turn left on Sang Run Rd (CR 15) west 4.5 mi to the Youghiogheny River crossing at Sang Run State Park (public river/trailhead access) — OR from Friendsville, hike south on the public Kendall Trail (old 1890s lumber rail grade hugging the east bank of the Youghiogheny Wild River Natural Environment Area). Check MD DNR public corridor boundaries carefully before approaching the Gap Falls ledge.",
+        "notes": "Gap Falls marks where the Upper Yough flips from gentle trout water into a steep Class IV–V gorge dropping 100+ ft per mile. Time a scheduled Deep Creek Hydro release to watch expert kayakers punch straight through the sandstone chute.",
+        "gearTips": "Lugged boots for rough gorge paths, dry bag, binoculars, and the Deep Creek Hydro dam release schedule before going near the water.",
+        "secondaryCoords": "Sang Run Public River Access: 39.56412, -79.41842",
+        "warning": "Most riverbanks are private—use only signed MD DNR access points; Deep Creek dam releases surge in 15 min.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.46278,
+          39.55556
+        ]
+      },
+      "properties": {
+        "id": "md-ag-09-paw-paw-canal-tunnel",
+        "order": 9,
+        "title": "Paw Paw Tunnel (3,118-ft Brick Canal Bore)",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Canal Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "3,118-ft hand-blasted 1850 canal tunnel lined with 6 million bricks • Pitch-black boardwalk beside canal water with towrope-scarred wooden rub rails • Deep hand-cut shale gorge at the north portal",
+        "directions": "From Cumberland, take I-68 east to Exit 62 (Oldtown/MD-51) and follow winding MD-51 south 22.8 mi along the Potomac River to the Paw Paw Tunnel lot (just north of the bridge to Paw Paw, WV). Walk 0.6 mi north on the C&O Canal towpath (Mile 155.2) through the hand-cut shale canyon straight into the dripping, pitch-black brick bore, or loop back over the ridge on the steep Tunnel Hill Trail.",
+        "notes": "Blasting this 3,118-ft brick bore took 14 years (1836–50) of black powder and crew brawls to bypass six miles of river bends. Bring a backup light (winter south doors use a walk door) and kill it halfway in for eerie echoes.",
+        "gearTips": "Bright headlamp or flashlight with fresh batteries (zero interior lighting), waterproof shoes for overhead drips, and a light layer (55°F inside year-round).",
+        "secondaryCoords": "Paw Paw Tunnel Parking Lot (MD-51): 39.54158, -78.45969",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.43346,
+          39.62486
+        ]
+      },
+      "properties": {
+        "id": "md-ag-10-point-lookout-green-ridge",
+        "order": 10,
+        "title": "Point Lookout Overlook (Green Ridge SF)",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Forest Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "180-degree cliff overlook above Horseshoe Bend on the Potomac River • Gravel-and-shale overland loop inside 49,000-acre Green Ridge State Forest • Open fall foliage and hawk-migration vantage",
+        "directions": "From I-68 Exit 64 (Flintstone / Fifteen Mile Creek Rd), head south on Fifteen Mile Creek Rd and stop at Green Ridge State Forest HQ (on right) for a free forest road map. Follow Oldtown Orleans Rd south 6.4 mi, turn right on gravel Mertens Ave for 2.1 mi, then turn left on narrow gravel Carroll Rd ~3.4 mi along the ridge to the signed Point Lookout Overlook clearing on the left.",
+        "notes": "Green Ridge packs 100+ miles of rough shale tracks and 100 widely spaced primitive drive-in camps across 49,000 acres. Point Lookout hangs high above Horseshoe Bend on the Potomac, gazing across into West Virginia's Cacapon Mountains with zero sprawl.",
+        "gearTips": "High-clearance AWD/4WD recommended for rough shale ledges on Carroll Rd and side spurs, offline maps (zero cell service), and a camp chair for morning valley fog.",
+        "secondaryCoords": "Green Ridge SF Headquarters (I-68 Exit 64): 39.69142, -78.42681",
+        "warning": "Narrow shale roads get slick in rain or ice; zero cell service—wear blaze orange in hunt seasons.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.22721,
+          39.67736
+        ]
+      },
+      "properties": {
+        "id": "md-ag-12-roundtop-cement-mill-kilns",
+        "order": 12,
+        "title": "Round Top Cement Mill Stone Kilns (C&O Mile 127.4)",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Industrial Kiln Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "1837 stone cement kilns on C&O Mile 127.4 • Supplied cement for Washington Monument & Capitol • Sealed quarry adits on cliff behind",
+        "directions": "From Hancock, MD (I-70 Exit 1B / I-68), park at the C&O Canal / Western Maryland Rail Trail lot in Hancock (off Main St / Mill St, Milepost 124.1). Bike or hike 3.3 mi west (upriver) on the C&O towpath or parallel paved Western Maryland Rail Trail to Milepost 127.4, where the tall stone walls and arched vertical kilns of Round Top Cement Mill stand immediately on the right.",
+        "notes": "Canal crews struck natural hydraulic limestone here in 1837, firing cement for the Washington Monument and Capitol until a 1903 fire closed it. Stay outside NPS kiln barriers and look up the cliff for sealed quarry adits.",
+        "gearTips": "Bicycle for the flat 6.6-mi round-trip from Hancock, sturdy shoes, and a headlamp to inspect masonry arches from outside the safety fence.",
+        "secondaryCoords": "Hancock C&O Canal / WMRT Parking: 39.69742, -78.18014",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.89725,
+          39.58176
+        ]
+      },
+      "properties": {
+        "id": "md-ag-13-dans-rock-sandstone-crest",
+        "order": 13,
+        "title": "Dan's Rock 2,895-ft Sandstone Promontory",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sandstone Crest Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "2,895-ft sandstone slab 2,000 ft above Potomac • Three-state views (MD, WV, PA) • Borders 9,500-acre Dan's Mountain WMA",
+        "directions": "From I-68 Exit 34 (Frostburg / MD-36), drive south on MD-36 (Georges Creek Rd) for 3.6 mi to Midland, then turn left on steep, winding Dan's Rock Rd climbing 3.1 mi up the west flank of Dan's Mountain to the paved overlook loop. Walk 100 yards up stone steps onto the tilted Pottsville sandstone slab on the rim.",
+        "notes": "Named for trapper Daniel Cresap, this 2,895-ft sandstone slab is Allegany County's perch for fall hawk flights, fog inversions, and sunrise coffee (watch slick edges & icy winter road), linking into 9,500 quiet WMA acres.",
+        "gearTips": "Warm windbreaker (gusts rip over the crest), binoculars for autumn hawk-watching, and a headlamp for sunrise or sunset.",
+        "secondaryCoords": "Midland MD-36 / Dan's Rock Rd Turnoff: 39.59142, -78.95018",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.44271,
+          39.66512
+        ]
+      },
+      "properties": {
+        "id": "md-ag-14-log-roll-overlook-fifteen-mile-camp",
+        "order": 14,
+        "title": "Log Roll Overlook & Green Ridge Primitive Forest Sites",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Dispersed Camp & Overlook",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "100 spaced-out primitive forest campsites • Historic Log Roll logging chute overlook • Mid-Atlantic gravel-bike & overland hub",
+        "directions": "From I-68 Exit 64 (Flintstone / Fifteen Mile Creek Rd), drive south 0.2 mi to Green Ridge State Forest Headquarters to self-register and pick an open numbered primitive site (sites 1–100; envelope or online check-in). Continue south on Fifteen Mile Creek Rd 1.8 mi, turn right on Oldtown Orleans Rd for 0.8 mi, then turn left on steep gravel Stafford Rd / Log Roll spur (~1.9 mi) to the Log Roll Overlook pullout.",
+        "notes": "In the 1800s loggers skidded white oak logs straight off this ridge down a chute to splash dams on Fifteen Mile Creek. Today Green Ridge offers Maryland's roughest car-accessible primitive camps—spaced up to a mile apart with fire rings and zero RV hookups.",
+        "gearTips": "High-clearance AWD/4WD for rutted shale camp spurs, pack ALL drinking water (none at sites), bow saw for dead-and-down firewood, and offline GPS.",
+        "secondaryCoords": "Fifteen Mile Creek C&O Campground: 39.62473, -78.38484",
+        "warning": "Mandatory self-registration at Green Ridge HQ before camping; zero cell and active fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.79609,
+          39.45879
+        ]
+      },
+      "properties": {
+        "id": "md-ag-15-killiansburg-cave-co-canal",
+        "order": 15,
+        "title": "Killiansburg Cave (C&O Canal Mile 75.7)",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Limestone Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "20-ft-high natural limestone cavern directly off the C&O Canal towpath • Sheltered Sharpsburg civilians during the 1862 Battle of Antietam • Framed by Potomac limestone bluffs and old lime kilns",
+        "directions": "From Sharpsburg, MD, take MD-34 west 0.6 mi, turn right on Snyder's Landing Rd (CR 56) and drive 2.6 mi to the Snyder's Landing C&O Canal lot (Milepost 76.7). Walk or bike 1.0 mi south (downriver) along the flat gravel towpath beneath overhanging limestone cliffs to Milepost 75.7, where the wide cave arch opens just off the left side of the path.",
+        "notes": "While cannon fire shook Antietam three miles east in September 1862, dozens of Sharpsburg families waited out the battle inside this 20-ft-high limestone cavern. Pair it with Dam 4 Cave and the three-arch stone Antietam Aqueduct at Milepost 69.4.",
+        "gearTips": "Headlamp for peering into the dark rear limestone shelves (stay clear of bats), walking shoes, and a bike if linking to Antietam Aqueduct.",
+        "secondaryCoords": "Snyder's Landing Parking (Mile 76.7): 39.47041, -77.79862",
+        "warning": "NPS/DNR enforce seasonal bat closures on C&O caves—view from outside gates and never disturb bats.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.71641,
+          39.34121
+        ]
+      },
+      "properties": {
+        "id": "md-ag-16-maryland-heights-stone-fort",
+        "order": 16,
+        "title": "Maryland Heights Civil War Stone Fort & Cliffs",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Civil War Mountain Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "1863 Union dry-stone fort & artillery trenches • Sheer quartzite cliff above Potomac–Shenandoah • Quiet upper Stone Fort loop",
+        "directions": "From US-340 east of Harpers Ferry, turn onto Sandy Hook Rd (MD-180) and follow Harpers Ferry Rd / Canal Rd west 1.2 mi along the Potomac to limited NPS/street parking near the Harpers Ferry footbridge (or ride the NPS shuttle from Harpers Ferry Visitor Center and cross the footbridge to the C&O towpath). Climb the steep red-and-blue-blazed Maryland Heights Trail 1.6 mi to the Overlook junction, then push another 1.4 mi up the green-blazed Stone Fort Loop into the 1863 fortress walls and gun pits.",
+        "notes": "About 80% of hikers turn around at the Harpers Ferry overlook and miss the best part 500 vertical feet higher—where Union engineers hauled 100-lb Parrott guns in 1862–63 and built dry-stone breastworks, magazines, and a blockhouse ringing the crest.",
+        "gearTips": "Sturdy boots for rocky quartzite climbs, 2 liters of water, trekking poles, and arrive before 8:00 AM on weekends for Harpers Ferry parking.",
+        "secondaryCoords": "Maryland Heights Cliff Overlook Spur: 39.32921, -77.72184",
+        "warning": "Unguarded sheer cliffs on the Overlook spur; copperheads and rattlesnakes sun on warm fort walls.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.81639,
+          39.31667
+        ]
+      },
+      "properties": {
+        "id": "md-ag-17-daniels-ghost-town-st-stanislaus",
+        "order": 17,
+        "title": "Daniels Ghost Town & St. Stanislaus Church Ruins",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Roofless stone shell of St. Stanislaus Kostka Church and crumbling mill foundations • Rusted 1950s sedans half-buried in uphill gullies • 1840s textile mill town wiped out by Hurricane Agnes in 1972",
+        "directions": "From I-70 Exit 87A (US-29 north), take US-40 west 1.8 mi to Old Frederick Rd (MD-99), turn right on Daniels Rd (west of Ellicott City) and follow it 1.4 mi to the dead-end Patapsco Valley State Park Daniels Area lot by the river. Cross near the concrete dam spillway or hike east on the gravel Alberton Rd track on the Baltimore County bank to reach the stone church shell, Pentecostal church ruins, and hillside mill-house cellars.",
+        "notes": "Hurricane Agnes dumped 40 ft of Patapsco floodwater through this 1840s textile town in 1972 and wiped it out. Trees now grow through roofless St. Stanislaus Church while 1950s sedans rust uphill (stay off walls and private lots).",
+        "gearTips": "Sturdy boots for stone rubble and muddy bank trails, camera, and a mountain bike if linking into Patapsco's singletrack.",
+        "secondaryCoords": "St. Stanislaus Church Stone Shell: 39.31752, -76.81054",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.83444,
+          39.41251
+        ]
+      },
+      "properties": {
+        "id": "md-ag-18-choate-chrome-mine-soldiers-delight",
+        "order": 18,
+        "title": "Choate Chrome Mine & Serpentine Barrens",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Chrome Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Gated 1830s chrome mine adit in serpentine rock • 1,900-acre barrens with 39 rare species • Historic slag piles & stunted pine savannas",
+        "directions": "From I-795 Exit 4 (Owings Mills Blvd), drive west on Painters Mill Rd / Lyons Mill Rd to Deer Park Rd, then continue west on Deer Park Rd 2.8 mi to the Soldiers Delight Natural Environment Area Visitor Center lot (5100 Deer Park Rd, Owings Mills). Hike the 2.0-mi red-blazed Choate Mine Trail across open serpentine grassland and rocky ridges down to the timbered stone portal and old ore trench of the Choate Chrome Mine.",
+        "notes": "Isaac Tyson spotted stunted pine barrens here in the 1800s, launching Maryland's near-global chromite monopoly. Nickel-rich soil keeps 1,900 acres open with cactus and 39 rare plants—stay on trail, out of the gated shaft, no collecting.",
+        "gearTips": "Sturdy hiking shoes, heavy tick repellent (grassy serpentine barrens hold heavy tick loads in spring/summer), and binoculars.",
+        "secondaryCoords": "Soldiers Delight Trailhead Parking: 39.41482, -76.83891",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.42303,
+          39.68996
+        ]
+      },
+      "properties": {
+        "id": "md-ag-19-kilgore-falls-falling-branch",
+        "order": 19,
+        "title": "Kilgore Falls (Falling Branch Gorge)",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "WATERFALL",
+        "categoryLabel": "Swimming-Hole Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "17-ft free-falling waterfall dropping into a clear boulder plunge pool • Maryland's second-tallest free-falling falls in northern Harford County • Shaded gneiss hollow with mountain laurel and ferns",
+        "directions": "From Bel Air, take MD-24 north 11.8 mi past Rocks State Park Main Area to Pylesville, turn right on St. Mary's Rd (MD-165/St. Mary's) and follow Falling Branch Rd east ~1.2 mi to the Rocks State Park Falling Branch lot (1026 Falling Branch Rd, Pylesville). Hike 0.5 mi down the creekside trail straight to the rock amphitheater and sandy plunge pool.",
+        "notes": "Just below the PA line, Falling Branch pitches 17 ft off a jutting gneiss shelf into a cold boulder wading pool. Skip the summer weekend reservation hassle by hitting a weekday morning or an October post-rain run.",
+        "gearTips": "Water sandals for slick creek rocks, waterproof phone pouch, and printed/saved MD DNR parking permit on summer weekends.",
+        "secondaryCoords": "Falling Branch Lot Entrance: 39.69042, -76.42814",
+        "warning": "Online parking reservation required weekends/holidays May–Sep; never jump off the slick upper lip.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.41083,
+          39.63778
+        ]
+      },
+      "properties": {
+        "id": "md-ag-20-king-and-queen-seat-crag",
+        "order": 20,
+        "title": "King and Queen Seat 190-ft Schist Crag",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Exposed Cliff Outcrop",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer 190-ft metamorphic schist crag rising above Deer Creek Valley • Historic Susquehannock tribal council lookout • Rugged White Trail boulder scramble past rock overhangs and small caves",
+        "directions": "From Bel Air, drive north on MD-24 for 8.2 mi into Rocks State Park and turn left into the Rapids Area / Rock Ridge lot (3318 Rocks Chrome Hill Rd, Jarrettsville). Skip the short paved walk and take the rugged 1.8-mi red-and-white-blazed ridge loop climbing past house-sized schist boulders and rock squeezes onto the 190-ft cliff edge.",
+        "notes": "Rising nearly 200 ft above Deer Creek, this 500-million-year-old metamorphic crag served as a Susquehannock tribal gathering point. Climbers top-rope the face below (register at HQ)—hit the ridge at sunrise before Harford County crowds arrive.",
+        "gearTips": "Grippy approach shoes or hiking boots for slick quartz-studded ledges, harness/gear if climbing permitted routes, and a headlamp for sunrise.",
+        "secondaryCoords": "Rocks State Park Rapids Lot: 39.63314, -76.41482",
+        "warning": "Unguarded 190-ft vertical schist drop with zero railings—keep kids and dogs well back from the edge.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.44393,
+          39.42753
+        ]
+      },
+      "properties": {
+        "id": "md-ag-21-gunpowder-falls-pot-rocks",
+        "order": 21,
+        "title": "Pot Rocks Boulder Gorge (Big Gunpowder Falls)",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "River Gorge & Bouldering",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Water-sculpted gneiss potholes & boulder gorge • River rapids, swim eddies & dry bouldering • Quiet Gunpowder South trail off Harford Rd",
+        "directions": "From I-695 Exit 31C (MD-147 Harford Rd), drive northeast on Harford Rd 6.4 mi past Carney and Glen Arm to the Big Gunpowder Falls bridge; turn left on Bottom Rd just before the bridge (or park at the Gunpowder Falls State Park Harford Rd / Sweathouse Branch lot just north of the crossing). Hike 1.2 mi upstream on the white-blazed Gunpowder South / Big Gunpowder Trail until big rounded boulders and potholes pinch the river into whitewater.",
+        "notes": "Most Baltimore locals know Gunpowder only for flat Monkton tubing, missing this downstream granite gorge entirely. Swirling river cobbles ground cylindrical potholes straight into the gneiss—creating natural rock seats, swimming eddies, and dry bouldering.",
+        "gearTips": "Sticky water shoes for boulder hopping, crash pad if bouldering dry blocks, dry bag, and tick spray.",
+        "secondaryCoords": "Harford Rd Gunpowder Trailhead Parking: 39.42318, -76.45342",
+        "warning": "Undercut river currents and hydraulics turn dangerous after heavy rain; stay off slick wet rock.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.24285,
+          38.98261
+        ]
+      },
+      "properties": {
+        "id": "md-ag-22-billy-goat-trail-mather-gorge",
+        "order": 22,
+        "title": "Billy Goat Trail Section A (Mather Gorge Traverse)",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Technical Cliff Scramble",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "1.7-mi boulder scramble over Class V Mather Gorge • 50-ft angled gneiss traverse on Bear Island • Gnarliest day trail 20 min from D.C.",
+        "directions": "From I-495 Exit 41 (Clara Barton Pkwy west), drive 2.8 mi to Carderock or continue on MacArthur Blvd 4.2 mi northwest to the C&O Canal Great Falls Tavern lot (or park FREE at the Angler's Inn lot off MacArthur Blvd 1.5 mi south of Great Falls). Walk the C&O towpath to the wooden bridge at Stop Gate / Mile 13.8 and enter blue-blazed Billy Goat Trail Section A (ONE-WAY north-to-south on weekends and peak days).",
+        "notes": "Between the calm C&O Canal and Class V Mather Gorge, Section A swaps dirt for a 1.7-mi obstacle course of schist ledges and a 50-ft angled rock traverse. Start at 7 AM weekdays to watch kayakers surf Purple Horse rapid without waiting in line.",
+        "gearTips": "Grippy trail runners or approach shoes (no flip-flops or sandals), 2 liters of water, and a compact daypack so both hands stay free.",
+        "secondaryCoords": "Angler's Inn Free Lot (MacArthur Blvd): 38.97682, -77.22481",
+        "warning": "Frequent summer helicopter rescues; no dogs on Section A; closes in Potomac floods—swimming is deadly.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.75041,
+          39.24392
+        ]
+      },
+      "properties": {
+        "id": "md-ag-23-cascade-falls-ilchester-tunnel",
+        "order": 23,
+        "title": "Cascade Falls & 1903 Ilchester Rail Tunnel",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Falls & Rail Tunnel",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Stepped gneiss falls off Patapsco Gorge • Adjacent 1903 B&O rail tunnel & footbridge • Restored river at former Bloede Dam site",
+        "directions": "From I-695 Exit 12C (Wilkens Ave) or US-1 near Elkridge, enter Patapsco Valley State Park Avalon/Glen Artney Area via South St / River Rd and drive 2.1 mi upriver to the Orange Grove suspension footbridge lot (39.26121, -76.77252). Cross the cable swinging bridge over the Patapsco River and follow the signed Cascade Falls Trail 0.7 mi up the rocky shaded ravine; on the way back along River Rd, view the granite portals of the 1903 Ilchester Tunnel (39.25000, -76.76222) strictly from legal park trails.",
+        "notes": "Two Patapsco miles pack in the 1903 stone-cut B&O tunnel, the restored free-flowing river where 1907 Bloede Dam came out in 2018, and stepped Cascade Falls tucked across a bouncing suspension footbridge.",
+        "gearTips": "Waterproof boots for slick creek crossings below Cascade Falls, camera, and cash/card for the Patapsco Valley State Park entry fee.",
+        "secondaryCoords": "1903 Ilchester B&O Tunnel Portal: 39.25001, -76.76222",
+        "warning": "Active CSX freight rail—never walk tracks or enter Ilchester Tunnel (zero clearance); view from overlooks.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.26542,
+          38.47485
+        ]
+      },
+      "properties": {
+        "id": "md-ag-25-mallows-bay-ghost-fleet",
+        "order": 25,
+        "title": "Mallows Bay — WWI Ghost Fleet Shipwreck Graveyard",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Shipwreck Sanctuary",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "100+ sunken WWI wooden steamships (NOAA Sanctuary) • Tree-covered hull islands, ospreys & beavers • Free kayak launch into wreck basin",
+        "directions": "From US-301 south of La Plata, take MD-225 west 11.2 mi to MD-224 (Riverside Rd), turn left (south) on MD-224 for 9.8 mi through Nanjemoy pine woods, then turn right on Wilson Landing Rd for 0.8 mi to Mallows Bay Park (1440 Wilson Landing Rd, Nanjemoy). Launch a kayak or canoe from the free county ramp directly into the sheltered bay, or walk the bluff trail overlooking the closest hulls.",
+        "notes": "Over 100 hastily built WWI wooden steamships were burned to the waterline here in 1925 and left to sprout full-grown trees and beaver lodges. Launch free at LOW TIDE when oak ribs and the steel hull of 1919 ferry SS Accomac stand clear of the water.",
+        "gearTips": "Kayak or canoe (rentable nearby in season), tide chart (low tide exposes the most ribs), PFD, dry bag, and polarized glasses to spot submerged timbers.",
+        "secondaryCoords": "WWI Ghost Fleet Shipwreck Basin: 38.47261, -77.26858",
+        "warning": "Jagged iron bolts and oak timbers lurk inches underwater—paddle slow, stay off hulls, watch wind.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.25278,
+          38.43028
+        ]
+      },
+      "properties": {
+        "id": "md-ag-26-purse-area-douglas-point-fossils",
+        "order": 26,
+        "title": "Purse Area & Douglas Point Paleocene Fossil Beach",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Hunting Shoreline",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Uncrowded Potomac beach with 55M-yr-old shark teeth • Sand tiger, Otodus & crocodile fossils • Short ravine trail off BLM Douglas Point",
+        "directions": "From US-301 south of La Plata, take MD-225 west 11.2 mi to MD-224 (Riverside Rd), turn left (south) on MD-224 for 12.6 mi (2.8 mi south of Mallows Bay). Look for the small unmarked gravel roadside pullout on the right along MD-224 across from Purse State Park / Nanjemoy WMA (or park 1.6 mi north at the BLM Douglas Point North Trailhead at 38.45656, -77.25054). Walk 0.3 mi down the wooded ravine path to the narrow gravel shoreline.",
+        "notes": "Far quieter than Calvert Cliffs across the peninsula, Purse Area pours out jet-black 55-million-year-old shark teeth—on a good outgoing tide you can spot 30+ tiny teeth an hour right in the swash beside boulders packed with spiral Turritella snail shells.",
+        "gearTips": "Mesh sifter/colander, water shoes or rubber wading boots (sharp shells and summer nettles), tide chart (go near low tide—high tide floods the beach), and a small pill bottle for teeth.",
+        "secondaryCoords": "BLM Douglas Point North Trailhead: 38.45656, -77.25054",
+        "warning": "High tide submerges narrow beach against steep clay cliffs—check tides and never dig into bluffs.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.46639,
+          39.64778
+        ]
+      },
+      "properties": {
+        "id": "md-ag-27-wolf-rock-chimney-rock-catoctin",
+        "order": 27,
+        "title": "Wolf Rock & Chimney Rock Quartzite Labyrinths (Catoctin)",
+        "region": "Green Ridge SF & C&O Canal Tunnels",
+        "category": "OVERLOOK",
+        "categoryLabel": "Quartzite Crags & Crevices",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "1,420-ft frost-split Weverton quartzite spires • Cliff views over Thurmont & Monocacy Valley • Rugged 3.8-mi ridge loop & trad crags",
+        "directions": "From Thurmont on US-15, take MD-77 West (Foxville Rd) 2.9 mi uphill into Catoctin Mountain Park and park at the Park HQ / Visitor Center lot on the right (39.63416, -77.44996). Cross MD-77 carefully onto the steep blue-blazed Chimney Rock Trail climbing 1.8 mi (800 ft gain) to the quartzite fin of Chimney Rock (39.64778, -77.46639), then hike 0.5 mi north along the ridge to scramble the fractured block alleys of Wolf Rock and loop back via Thurmont Vista.",
+        "notes": "Skip Cunningham Falls' paved crowd across the road for Catoctin's northern crest. Wolf Rock splits frost-heaved quartzite into dark passageways while Chimney Rock juts clean above the canopy—hit before 8 AM in October for valley fog and crisp rock.",
+        "gearTips": "Sticky approach shoes or lugged boots, 2L water, headlamp for early starts, and climbing rack/helmet if climbing permitted Wolf Rock routes.",
+        "secondaryCoords": "Catoctin Visitor Center Trailhead (MD-77): 39.63416, -77.44996",
+        "warning": "Unguarded sheer quartzite edges and deep crevices; timber rattlesnakes den in fissures May–Sep.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.45833,
+          38.44689
+        ]
+      },
+      "properties": {
+        "id": "md-ag-28-flag-ponds-fossil-spit",
+        "order": 28,
+        "title": "Flag Ponds Sandy Fossil Spit & Swamp Boardwalk",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "SCENIC",
+        "categoryLabel": "Barrier Spit & Fossils",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Mile-long Chesapeake fossil spit & lagoons • 1900s fishery shanty & shark-tooth bars • Calmer alternative to Calvert Cliffs SP",
+        "directions": "From Prince Frederick, drive south on MD-2/MD-4 for 9.5 mi to Flag Ponds Pkwy (1525 Flag Ponds Pkwy, Lusby) and turn left into the Calvert County Nature Park (small admission fee; verify weekday hours Nov–March). Hike 0.6 mi down the shaded beech trail and boardwalk past Todd Pond and Duncan Pond out onto the wide sandy Chesapeake spit.",
+        "notes": "Calmer than Calvert Cliffs SP, this sandy spit wraps otter-and-terrapin lagoons beside a 1900s fishery shanty. Walk south at low tide for Miocene shark teeth (respect roped nesting zones and check winter gate hours).",
+        "gearTips": "Fossil sifter, binoculars for bay birds, water shoes, and check Calvert County seasonal gate hours (closed select winter weekdays).",
+        "secondaryCoords": "Flag Ponds Nature Park Entrance: 38.44721, -76.47342",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.82194,
+          38.65694
+        ]
+      },
+      "properties": {
+        "id": "md-ag-29-zekiah-swamp-cedarville-headwaters",
+        "order": 29,
+        "title": "Zekiah Swamp & Cedarville Backcountry Pines",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Hardwood Swamp & Forest",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Maryland's largest hardwood swamp (20 mi long) • Sandy Cedarville SF singletrack & wooded camps • Historic 1680s Piscataway homeland",
+        "directions": "From US-301 south of Brandywine, turn east on Cedarville Rd for 3.8 mi into Cedarville State Forest (10201 Bee Oak Rd, Brandywine; 38.65694, -76.82194). Park at the forest lot and hike the 5.2-mi orange/white Swamp Trail looping through the braided tannin-dark headwaters of Zekiah Swamp, or drive 13 mi south along MD-5/MD-6 east of La Plata to see the lower Zekiah Swamp Run bridges (38.52457, -76.95331).",
+        "notes": "Just 25 miles south of D.C., Maryland's largest natural hardwood swamp stays wild with braided tea-dark channels, sweetbay magnolias, and spring pink lady's slippers. Cedarville State Forest's 19 miles of fast sandy singletrack and wooded camp make an easy base.",
+        "gearTips": "Waterproof boots (swamp loops hold standing water after rain), mountain bike for Cedarville's sandy singletrack, and serious tick/mosquito repellent.",
+        "secondaryCoords": "Lower Zekiah Swamp Public Corridor (MD-6 Vicinity): 38.52457, -76.95331",
+        "warning": "Lower Zekiah mixes with private hunting parcels—stick to Cedarville SF trails or verify Outland lines.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.59194,
+          38.50262
+        ]
+      },
+      "properties": {
+        "id": "md-ag-30-battle-creek-cypress-swamp",
+        "order": 30,
+        "title": "Battle Creek Northern Bald Cypress Sanctuary",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "SCENIC",
+        "categoryLabel": "Bald Cypress Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "One of North America's northernmost cypress stands • 100-ft fluted trunks & gnarled wooden knees • Quarter-mile raised swamp boardwalk",
+        "directions": "From Prince Frederick, drive south on MD-2/MD-4 for 2.1 mi, turn right on Sixes Rd (MD-506) west for 2.2 mi, then turn left on Grays Rd for 1.6 mi to the Battle Creek Cypress Swamp Sanctuary lot (2880 Grays Rd, Prince Frederick). Walk down from the nature center onto the 0.25-mi raised boardwalk winding through the cypress bottomland.",
+        "notes": "Maryland's first Nature Conservancy preserve (1957) hides century-old bald cypress knee-deep in dark water—Deep South bayou in Calvert County. Visit November for rust-orange needles or spring dawn (stay on boardwalk; no dogs).",
+        "gearTips": "Binoculars for prothonotary warblers and barred owls, macro lens, and bug spray May–September.",
+        "secondaryCoords": "MD-506 / Grays Rd Turnoff: 38.51842, -76.58412",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.52838,
+          38.53946
+        ]
+      },
+      "properties": {
+        "id": "md-ag-31-parkers-creek-aclt-ravines",
+        "order": 31,
+        "title": "Parkers Creek Wild Ravines & Marsh Launch (ACLT)",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ravine & Paddle",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "22 mi of untouched beech ravines (ACLT) • Free reservable canoes to a wild bay sandbar • Entire 3,300-acre bulkhead-free watershed",
+        "directions": "From Prince Frederick, take MD-2/MD-4 south 3.2 mi, turn left on Scientist Cliffs Rd (east) for 1.8 mi to the American Chestnut Land Trust North Side Trailhead lot (676 Double Oak Rd, Port Republic). Hike the 3.5-mi Prince Frederick to Bay Loop down steep fern ravines, or reserve ACLT's free community canoes online to paddle 2.5 mi through wild rice marsh straight to the open Chesapeake Bay sandbar.",
+        "notes": "One of the last western-shore watersheds spared from houses and bulkheads end to end. Hike beech ravines or book a free ACLT wooden canoe past beaver lodges to a wild bay sandbar (check fall hunt boards & mouth wind).",
+        "gearTips": "Lugged shoes (steep clay ravines get slick when damp), dry bag and binoculars for paddling, and an advance free ACLT canoe reservation.",
+        "secondaryCoords": "Parkers Creek Canoe Launch Landing: 38.53412, -76.52148",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.32211,
+          38.03972
+        ]
+      },
+      "properties": {
+        "id": "md-ag-32-point-lookout-hammond-civil-war",
+        "order": 32,
+        "title": "Point Lookout Submerged Civil War Prison & Marsh",
+        "region": "Southern MD — Calvert Cliffs & Zekiah Swamp",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Submerged Civil War Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Windswept Potomac–Chesapeake tip • Submerged 1863–65 Civil War POW camp & earthworks • Sheltered Lake Conoy kayak marshes",
+        "directions": "From Leonardtown, drive south on MD-5 all the way to the tip of Southern Maryland (26.5 mi south through Ridge and Scotland) into Point Lookout State Park (11175 Point Lookout Rd). Walk the restored earthen bastions of Fort Lincoln, wander the eroded shoreline by the 1830 lighthouse and submerged hospital footprint, or launch a kayak into Lake Conoy and Cornfield Harbor.",
+        "notes": "From 1863 to 1865 this wind-scoured spit held 52,000+ Confederate POWs alongside wheel-shaped Hammond Hospital. Steady erosion has pushed much of the prison pen under Chesapeake waves, leaving stark tip views, dark skies, and calm Lake Conoy marshes.",
+        "gearTips": "Windproof shell (constant bay gusts), kayak for sheltered Lake Conoy marshes, and binoculars for winter sea ducks and eagles.",
+        "secondaryCoords": "Point Lookout 1830 Lighthouse Tip: 38.03841, -76.32192",
+        "warning": "Colliding Potomac and Bay rip currents off the point—never swim the tip; fierce summer marsh flies.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.23416,
+          38.04778
+        ]
+      },
+      "properties": {
+        "id": "md-ag-33-assateague-pope-bay-backcountry",
+        "order": 33,
+        "title": "Assateague Island — Pope Bay Hike-In / Paddle Camp",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Barrier Island Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Remote campsite 12+ mi down roadless Assateague • Hike-in, kayak-in, or permitted 4x4 OSV only • Dark skies, wild horses & empty surf",
+        "directions": "From Berlin, MD, drive east on MD-611 for 8.5 mi over the Verrazzano Bridge onto Assateague Island National Seashore and pick up your advance NPS Backcountry Camping Permit at the North Beach Ranger Station. Launch a sea kayak from Old Ferry Landing or Bayside Ramp and paddle ~11.5 mi south down shallow Chincoteague Bay to the marked Pope Bay bayside clearing—or hike ~12 mi south on the Atlantic beach from South Ocean Beach and cut west across the dunes at the Pope Bay post.",
+        "notes": "While crowds jam the bridge loops, Maryland's southern 15 miles stay wild. Pitch under wind-bent loblollies on Chincoteague Bay, stroll 10 minutes over the dunes to empty Atlantic surf, and listen to wild ponies graze past camp—Oct–Apr is prime.",
+        "gearTips": "NPS Backcountry Permit (Recreation.gov), sand stakes (standard pegs pull straight out), 1 gallon of water per person per day (zero potable water), bug headnet/DEET, and dry bags.",
+        "secondaryCoords": "Assateague Bayside Kayak Launch (Old Ferry): 38.23412, -75.15642",
+        "warning": "Backcountry permit required; haul all water, lock food from wild horses; brutal bugs late May–Sep.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.4433,
+          39.19621
+        ]
+      },
+      "properties": {
+        "id": "md-ag-34-fort-howard-endicott-bunkers",
+        "order": 34,
+        "title": "Fort Howard 1898 Endicott Concrete Bunkers & Mortar Pits",
+        "region": "Central MD — Patapsco & Gunpowder Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1898 Coastal Artillery Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Ivy-draped 1898–WWII concrete coastal batteries • Open disappearing-gun pits & mortar ramparts • Quiet bay views at the Patapsco mouth",
+        "directions": "From I-695 Exit 42 (MD-151 North Point Blvd), drive south on MD-151 / North Point Rd for 6.8 mi down the peninsula, turning left on Fort Howard Rd into Fort Howard Park (8900 Fort Howard Rd; entrance near 39.19780, -76.43940). Walk past the waterfront lawns straight into the vine-covered concrete emplacements of Battery Stricker, Battery Key, and the overgrown mortar pits along the bay (39.19621, -76.44330).",
+        "notes": "Built in 1898 as 'The Bulldog at Baltimore's Gate' to crossfire with Fort Carroll across the ship channel, Fort Howard leaves its 12-inch disappearing-gun pits, rusted blast hinges, and mossy stairwells pleasantly unmanicured amid pines and osprey nests.",
+        "gearTips": "Bright headlamp for inspecting open exterior passageways and gun wells, sturdy boots for broken concrete and roots, and bug spray near the marsh.",
+        "secondaryCoords": "Fort Howard Park Entrance Lot: 39.19780, -76.43940",
+        "warning": "Unfenced concrete gun-well walls and barred underground rooms—stay off parapets and mossy steps.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.46889,
+          38.20417
+        ]
+      },
+      "properties": {
+        "id": "md-ag-35-nassawango-iron-furnace-cypress",
+        "order": 35,
+        "title": "Nassawango 1830s Bog-Iron Furnace & Cypress Swamp",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Bog-Iron Furnace & Swamp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "1832 bog-iron blast furnace in Delmarva swamp • Adjacent 10,000-acre old-growth cypress forest • Swamp boardwalk & blackwater launch",
+        "directions": "From Snow Hill, MD, take MD-12 northwest 4.2 mi, turn left on Old Furnace Rd (CR 12) and drive 1.2 mi to Furnace Town / Nassawango Iron Furnace (3816 Old Furnace Rd). Walk behind the 1832 pyramidal blast furnace onto the Paul Leifer Trail boardwalk winding into The Nature Conservancy's Nassawango Creek cypress swamp, or launch a kayak 1.5 mi west at the Red House Rd / MD-12 bridge.",
+        "notes": "In the 1830s, 400 workers dug bog iron from swamp mud and charred cypress to feed this 35-ft stack before folding by 1850. Behind it waits Delmarva's longest old-growth cypress boardwalk and creek launch (heavy summer bugs).",
+        "gearTips": "Kayak or canoe for Nassawango Creek's cypress tunnels, polarized glasses, binoculars for prothonotary warblers and pileated woodpeckers, and permethrin-treated pants.",
+        "secondaryCoords": "Nassawango Creek Red House Rd Kayak Launch: 38.22142, -75.48318",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.49067,
+          38.12684
+        ]
+      },
+      "properties": {
+        "id": "md-ag-36-pocomoke-milburn-landing-blackwater",
+        "order": 36,
+        "title": "Pocomoke River Blackwater Cypress Corridor (Milburn Landing)",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Blackwater River & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Dark tannin river lined with moss-draped bald cypress trunks and knees • Quieter wooded campsites on the north bank at Milburn Landing • Backwater paddling into Corkers Creek and flooded cypress guts",
+        "directions": "From Pocomoke City, head northeast on MD-364 (Dividing Creek Rd) for 5.2 mi, turn right on Nassawango Rd for 2.1 mi into Pocomoke River State Park — Milburn Landing Area (30361 Nassawango Rd). Launch a kayak or canoe from the wooded landing into the Pocomoke River and slip upstream into narrow cypress side creeks like Corkers Creek and Nassawango Creek.",
+        "notes": "At sunrise, fluted bald cypress trunks around Milburn Landing look straight out of Louisiana, with far less boat traffic than Shad Landing across the river. Ride incoming tides into Corkers Creek, then hike 18,000-acre Pocomoke SF.",
+        "gearTips": "Kayak or canoe, bug headnet and strong repellent in warm months, headlamp for dusk owling (barred owls call constantly here), and waterproof map for unmarked side creeks.",
+        "secondaryCoords": "Corkers Creek Backwater Entry: 38.13892, -75.47914",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.06744,
+          38.38159
+        ]
+      },
+      "properties": {
+        "id": "md-ag-37-blackwater-nwr-shorters-wharf",
+        "order": 37,
+        "title": "Blackwater NWR — Shorter's Wharf Ghost-Forest Paddle",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "SCENIC",
+        "categoryLabel": "Tidal Marsh & Ghost Forest",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Bleached loblolly ghost forests in saltmarsh • Highest East Coast eagle density north of FL • Quiet 7-mi Shorter's Wharf kayak loop",
+        "directions": "From Cambridge, MD, drive south on MD-16 for 4.5 mi to Church Creek, turn left on MD-335 (Golden Hill / Hooper Island Rd) south for 10.8 mi past the Key Wallace Dr refuge junction, then turn left (east) on marsh-flanked Shorter's Wharf Rd for 4.6 mi to the public wooden boat ramp on the Blackwater River (38.38159, -76.06744). Launch a kayak or canoe onto the refuge's Green or Purple Water Trails winding past dead-pine ghost forests and eagle nests.",
+        "notes": "Skip bumper-to-bumper Wildlife Drive and launch a kayak at quiet Shorter's Wharf onto the 7-mi Green Water Trail. Rising bay water has left silver loblolly pine skeletons standing in amber marsh alive with bald eagles, otters, and Delmarva fox squirrels.",
+        "gearTips": "Kayak or canoe (watch open-marsh winds), binoculars, offline GPS track (intersecting marsh channels look identical), sunscreen, and heavy biting-fly spray in summer.",
+        "secondaryCoords": "Blackwater NWR Wildlife Drive HQ: 38.44486, -76.11943",
+        "warning": "Open marsh lacks wind shelter with maze guts—pack offline GPS, check winds and waterfowl closures.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.87077,
+          38.03512
+        ]
+      },
+      "properties": {
+        "id": "md-ag-38-janes-island-flatcap-point",
+        "order": 38,
+        "title": "Janes Island — Flatcap Point Kayak-Only Barrier Beach",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Kayak-Only Island Beach",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "7 mi of roadless kayak-only Chesapeake beach • 30 mi of marked saltmarsh water trails • Driftwood shores facing Smith Island",
+        "directions": "From Princess Anne, drive south on US-13 for 4.5 mi, turn right on MD-413 southwest 14.2 mi toward Crisfield, then turn right on MD-358 (Alfred Lawson Dr) for 1.6 mi into Janes Island State Park (26280 Alfred J. Lawson Dr; Marina Launch at 38.01482, -75.84712). Paddle across Daugherty Creek Canal and follow the signed Blue/Yellow water trails ~2.8 mi through quiet saltmarsh guts out to the driftwood beach at Flatcap Point (38.03512, -75.87077).",
+        "notes": "Leave the busy mainland campground behind to paddle 2,900 roadless barrier-island acres with seven miles of empty whelk-shell beach facing Smith Island. Time your run for mid-to-high tide so narrow marsh shortcuts stay floatable.",
+        "gearTips": "Kayak or canoe (rentable at park marina in season), waterproof water-trail map, compass/GPS, dry bag, water shoes for oyster bars, and biting-fly repellent.",
+        "secondaryCoords": "Janes Island Park Marina Launch: 38.01482, -75.84712",
+        "warning": "Tangier Sound kicks up 3-ft chop fast in W/NW winds; watch razor-sharp oyster beds at low tide.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86528,
+          38.18639
+        ]
+      },
+      "properties": {
+        "id": "md-ag-39-deal-island-wma-impoundment-dikes",
+        "order": 39,
+        "title": "Deal Island WMA — Lonely Tidal Marsh & Dikes",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Marsh Impoundment",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "13,000 acres of saltmarsh & gravel dikes • Harriers, stilts, ibis & wintering waterfowl • Dark Bortle-3 skies over Tangier Sound",
+        "directions": "From Princess Anne on US-13, head west on MD-363 (Deal Island Rd) for 11.2 mi through Manokin and Oriole to Dames Quarter. Turn left on gravel Riley Roberts Rd (signed Deal Island WMA) and drive 2.1 mi straight out the narrow elevated gravel dike bisecting the 2,800-acre wildlife impoundment to the boat-ramp turnaround surrounded by open marsh.",
+        "notes": "Driving Riley Roberts Rd feels like floating across open cordgrass marsh past weathered crab shanties, ibis, and tundra swans under Bortle-3 skies. Continue 4 miles west on MD-363 to Wenona at the island's end to see working Chesapeake skipjacks.",
+        "gearTips": "Spotting scope or binoculars, gravel bike for riding miles of grassy dikes, heavy tick/mosquito spray in summer, and tripod for dark-sky viewing.",
+        "secondaryCoords": "MD-363 / Riley Roberts Rd Turnoff (Dames Quarter): 38.17389, -75.90639",
+        "warning": "Active Oct–Jan waterfowl hunts (wear orange or go Sunday); Riley Roberts Rd floods on king tides.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.00842,
+          39.44988
+        ]
+      },
+      "properties": {
+        "id": "md-ag-40-turkey-point-elk-neck-bluffs",
+        "order": 40,
+        "title": "Turkey Point 100-ft Head-of-Bay Bluffs (Elk Neck)",
+        "region": "Eastern Shore — Pocomoke & Assateague Backcountry",
+        "category": "OVERLOOK",
+        "categoryLabel": "Coastal Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft clay bluffs at the head of Chesapeake Bay • 1833 whitewashed stone lighthouse on point • Prime October hawk-migration funnel",
+        "directions": "From I-95 Exit 100 (MD-272 North East), drive south on MD-272 (Turkey Point Rd) for 13.5 mi to the dead-end tip of the Elk Neck peninsula inside Elk Neck State Park. Park at the Turkey Point Lighthouse lot and hike the 0.8-mi ridge trail out to the 100-ft cliff edge; detour west onto the steep, quieter dirt White Banks / Western Shore trails to drop down to driftwood-lined cove beaches below.",
+        "notes": "Nothing else on the upper Eastern Shore matches this 100-ft clay headland wedged between the Elk River and Chesapeake Bay. Tended for decades by female lighthouse keepers, the windswept 1833 point funnels thousands of hawks and eagles every October.",
+        "gearTips": "Binoculars for fall hawk flights, windbreaker, and lugged boots if taking the steep eroded clay paths down to the water.",
+        "secondaryCoords": "Turkey Point Trailhead Parking Lot: 39.46082, -76.00541",
+        "warning": "Severely eroding 100-ft clay cliffs—stay strictly behind fences and never climb crumbling walls.",
+        "sourceCredit": "Outland Adventure Guide (Maryland)",
+        "stateCode": "md"
+      }
+    }
+  ]
+}

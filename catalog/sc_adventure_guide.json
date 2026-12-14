@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "sc_adventure_guide",
+  "metadata": {
+    "title": "Outland South Carolina Adventure Guide",
+    "stateCode": "sc",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — South Carolina",
+    "regions": [
+      "Upstate & Jocassee Gorges",
+      "Sumter NF, Chattooga & Foothills",
+      "Midlands, Forty Acre Rock & Mill Ruins",
+      "Congaree, ACE Basin & Blackwater Swamps",
+      "Lowcountry, Sea Islands & Boneyard Beaches"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.90414,
+          35.00469
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-01-jumping-off-rock-overlook",
+        "order": 1,
+        "title": "Jumping Off Rock Overlook",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Bare rock ledge about 1,200 ft above Lake Jocassee • Roughly 10 mi of rutted gravel on Horsepasture Rd • No development in view, NC Blue Ridge on the horizon",
+        "directions": "From SC-11 (Cherokee Foothills Scenic Hwy), turn north onto US-178 and climb 8.1 mi past Rocky Bottom to the SCDNR Laurel Valley entrance on the left. Turn onto unpaved Horsepasture Rd (Foothills Trail lot sits at the gate) and drive 9.6 mi along the steep, rutted gravel ridge road, keeping left at signed spurs to the small dirt turnout for Jumping Off Rock Overlook.",
+        "notes": "This bare rock shelf hovers 1,200 ft above Lake Jocassee with unbroken views into North Carolina's Blue Ridge. Horsepasture Rd runs ~10 mi of rough gravel with zero cell service, open mid-March through mid-January.",
+        "gearTips": "High-clearance 4WD/AWD with sturdy tires, full-size spare, offline maps (zero cell service in the gorges), and windbreaker for the exposed rock shelf.",
+        "secondaryCoords": "Horsepasture Rd Gate / Laurel Valley: 35.04900, -82.81370",
+        "warning": "Horsepasture Rd closes Jan 16–Mar 14 and after storms—check SCDNR alerts; unfenced 1,200-ft rim.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.89459,
+          35.03191
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-02-laurel-fork-falls-lake-jocassee",
+        "order": 2,
+        "title": "Laurel Fork Falls (Lake Jocassee)",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "80-ft tiered falls dropping straight into a Lake Jocassee cove • ~4.8-mi paddle or 8.4-mi Foothills Trail hike, each way • Lakeside tent sites along the trail",
+        "directions": "Paddle option: Launch from Devils Fork State Park boat ramp (off SC-11 via Jocassee Lake Rd) and kayak ~4.8 mi north up the Laurel Fork arm directly into the waterfall cove. Hike option: From US-178 north of Rocky Bottom, park at the Laurel Valley / Horsepasture Rd Foothills Trailhead (35.0490, -82.8137) and hike the rugged white-blazed Foothills Trail 8.4 mi west to the Laurel Fork Falls spur.",
+        "notes": "Laurel Fork tumbles 80 ft down stepped gray gneiss straight into Lake Jocassee. Paddlers can nose right up to the boulder shelf (9.6 mi RT), while hikers on the 16.8-mi Foothills route get quiet lakeside camps.",
+        "gearTips": "Touring kayak with PFD and marine drybag (if paddling Lake Jocassee's breezy open basin) or full backpacking kit with water filter (if hiking the 16.8-mi round-trip Foothills Trail).",
+        "secondaryCoords": "Laurel Valley Foothills Trailhead: 35.04900, -82.81370",
+        "warning": "Deep cold reservoir with sudden wind gusts and boat wakes; Devils Fork lot fills early weekends.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99368,
+          35.01641
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-03-lower-whitewater-falls-overlook",
+        "order": 3,
+        "title": "Lower Whitewater Falls Overlook",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Overlook & 200-ft Waterfall",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft free fall viewed across the Whitewater River gorge • Trailhead off Duke Energy's Bad Creek Hydro access road • On the 77-mi Foothills Trail",
+        "directions": "From Salem, drive north on SC-130 (Whitewater Falls Rd) 8.4 mi toward the North Carolina border and turn right onto Bad Creek Hydro Access Rd (just south of the state line). Follow the paved access road 1.9 mi to the signed Foothills Trail / Bad Creek parking lot on the left, cross the gated road, and hike 1.8 mi down-and-up the white-blazed Foothills Trail to the wooden Lower Whitewater Overlook.",
+        "notes": "Upper Whitewater over the NC line takes the crowds, leaving SC's 200-ft lower drop quiet. The 1.8-mi Foothills walk ends at a wooden gorge deck (stay off the steep off-trail cliffs)—peak color hits late October, and pack a telephoto lens.",
+        "gearTips": "Sturdy hiking boots, telephoto camera lens (the overlook sits across the gorge from the cascade), trekking poles, and 2L water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.80891,
+          34.90503
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-04-nine-times-preserve-big-rock-mountain",
+        "order": 4,
+        "title": "Nine Times Preserve & Big Rock Mountain Granite Balds",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Bald & Wildflower Preserve",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "560-acre preserve with three granite bald domes • 130+ spring wildflowers in Eastatoee coves • Short steep climbs to open slab views",
+        "directions": "From Pickens, drive north on US-178 to SC-11 (Cherokee Foothills Scenic Hwy), then turn onto E. Preston McDaniel Rd to the small gravel Nine Times Preserve / Rocky Bald lot near 1750 E. Preston McDaniel Rd (34.90503, -82.80891). Climb the Rocky Bald Loop (1.6 mi) or Cedar Rock Trail (1.1 mi), or cross E. Preston McDaniel Rd for the 0.9-mi Big Rock Mountain Summit Trail onto open granite slabs overlooking the Jocassee foothills.",
+        "notes": "Three short, steep foot-only trails climb granite balds above Eastatoee Creek (keep off wet moss mats and check adjacent WMA hunt kiosks). Hit the Eastatoee Creek Trillium Trail in April for trillium, bloodroot, and wild orchids.",
+        "gearTips": "High-traction trail shoes for steep slick granite slabs, wildflower guide in April, 2L water, and blaze orange during fall SCDNR WMA hunting dates.",
+        "secondaryCoords": "Eastatoee Creek Gorge Lower Access (4 mi N): 34.95859, -82.85291",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.81626,
+          35.04911
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-05-eastatoe-creek-gorge-the-narrows",
+        "order": 5,
+        "title": "Eastatoe Creek Gorge & The Narrows",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Temperate Rainforest Gorge Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Granite slot where the whole creek squeezes into chutes • Rare filmy ferns in an 80-inch-a-year rain pocket • Wild rainbow & brown trout water inside Jocassee Gorges",
+        "directions": "From SC-11, take US-178 north 8.1 mi past Rocky Bottom to the Laurel Valley / Horsepasture Rd SCDNR entrance on the left. Park at the trailhead pullout just inside Horsepasture Rd (or enter from the south at Dug Mountain Fishing Access off Cleo Chapman Hwy / Eastatoe Community Rd) and hike the 2.4-mile Eastatoe Creek Heritage Preserve trail down steep hemlock switchbacks to the rock-walled Narrows observation deck.",
+        "notes": "Over 80 inches of annual rain keep tropical-lineage filmy ferns thriving in this hemlock gorge. The 2.4-mi trail drops to a viewing deck where the creek pinches between vertical walls into wild rainbow and brown trout pools.",
+        "gearTips": "Grippy trail boots (roots and granite boulders stay perpetually damp), lightweight fly rod with SC trout stamp if fishing, and rain shell.",
+        "secondaryCoords": "Dug Mountain Lower Gorge Access: 34.95859, -82.85291",
+        "warning": "Stay off wet algae-coated boulders above the Narrows—swift slot hydraulics are lethal at high flow.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.66132,
+          35.10487
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-06-raven-cliff-falls-suspension-bridge-dismal-trail",
+        "order": 6,
+        "title": "Raven Cliff Falls Suspension Bridge & Dismal Trail",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "420-ft Waterfall & Cable-Assist Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "420-ft falls with a suspension bridge across the top • Dismal Trail descent on steel cables over wet rock • 6.6-mi loop with 1,000+ ft of descent and climb",
+        "directions": "From Travelers Rest, drive northwest on US-276 for 18.8 mi to the Raven Cliff Falls Trailhead parking lot on the right (35.11599, -82.63872; 1.0 mi past Caesars Head Visitor Center). Hike the red-blazed Raven Cliff Trail 1.5 mi to the Dismal Trail junction (35.10971, -82.65641), bear left descending steeply via steel cables through Matthews Creek Gorge, then climb straight onto the suspension bridge perched over the 420-foot waterfall lip (35.10487, -82.66132).",
+        "notes": "Skip the easy 2-mi overlook for the 6.6-mi Dismal Trail loop: 1,000 ft down into The Dismal, steel cables past Cathedral Falls, then across a suspension bridge right at the 420-ft lip of Raven Cliff. Expect sore legs.",
+        "gearTips": "High-traction boots, leather or synthetic gloves for gripping wet steel cables on Dismal Trail, trekking poles, 3L water, and trail map from Caesars Head Visitor Center.",
+        "secondaryCoords": "US-276 Raven Cliff Trailhead Lot: 35.11599, -82.63872; Dismal Trail Junction: 35.10971, -82.65641",
+        "warning": "Exposed cable scrambles and unbridged crossings turn dangerous in rain or ice; check SC Park Helene alerts.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5881,
+          35.1333
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-07-rainbow-falls-mountain-bridge-wilderness",
+        "order": 7,
+        "title": "Rainbow Falls (Mountain Bridge Wilderness)",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "100-ft Blue Ridge Wilderness Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "100-ft free-falling sheet over dark gneiss • 1.0-mi climb, 900+ ft of gain up Cox Camp Creek • Hike-in campsites in Jones Gap and along the Middle Saluda",
+        "directions": "From US-276 in Cleveland, turn east onto River Falls Rd and drive 4.5 mi to the dead-end entrance of Jones Gap State Park (weekend/holiday parking pass MUST be reserved online in advance). Hike 1.2 mi north up the Jones Gap Trail along the Middle Saluda River, then turn right across the footbridge onto the steep, rocky Rainbow Falls Trail climbing 1.0 mi (over 900 ft elevation gain) directly to the mist-filled base.",
+        "notes": "Unlike overlook-only falls nearby, Rainbow lets you stand in the boulder bowl below a 100-ft free-falling sheet—mid-morning sun throws rainbows across the spray. Beyond the park lie primitive Middle Saluda hike-in camps.",
+        "gearTips": "Book Jones Gap weekend parking reservation days ahead via SC State Parks, wear ankle-supporting boots for steep rocky stair-steps, and bring a dry cloth for camera lenses.",
+        "secondaryCoords": "Jones Gap State Park Entrance & Lot: 35.12541, -82.56539",
+        "warning": "Reserve Fri–Sun/holiday parking online via SC State Parks; check post-Helene side-trail closures.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.38417,
+          35.12944
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-08-poinsett-bridge-1820-gothic-arch",
+        "order": 8,
+        "title": "Poinsett Bridge (1820 Gothic Stone Arch)",
+        "region": "Upstate & Jocassee Gorges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1820 Gothic Stone Arch Bridge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Oldest surviving stone bridge in SC, built 1820 • 14-ft pointed Gothic arch of dry-laid granite over Little Gap Creek • Piece of the old State Road in a quiet hollow",
+        "directions": "From Travelers Rest, drive north on US-25 for 11.8 mi, turn right (east) onto SC-11 for 2.7 mi, then turn left (north) onto Callahan Mountain Rd. Follow Callahan Mountain Rd 2.3 mi into the wooded foothills (keep right where it meets Old Hwy 25 / Callahan) to the Greenville County Poinsett Bridge Heritage Preserve gravel lot beside the arch.",
+        "notes": "Built in 1820 for the Charleston–Asheville State Road (likely designed by Robert Mills), South Carolina's oldest stone bridge spans Little Gap Creek with a 14-ft dry-laid Gothic arch. Drop under the vault, stay off the parapets, and explore the Palmetto Trail spur.",
+        "gearTips": "Sturdy walking shoes for the short steep scramble down to creek level for photos, plus wide-angle lens for capturing the vaulted underside.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.10189,
+          34.99944
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-09-ellicott-rock-tri-state-survey-stones",
+        "order": 9,
+        "title": "Ellicott Rock Tri-State Survey Stones",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Tri-State Survey Relic",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "1811 & 1813 boundary inscriptions chiseled into river rock • SC/NC/GA tri-point on the Chattooga • 6.8-mi round-trip hike with dispersed river camps",
+        "directions": "From Walhalla, take SC-28 northwest 11.4 mi to SC-107 north, drive 9.6 mi north on SC-107, and turn left onto unpaved Burrells Ford Rd (FS 708). Follow FS 708 2.4 mi down to the Chattooga River bridge and park at the Burrells Ford lot; hike north 3.4 mi on the Chattooga River Trail into the Ellicott Rock Wilderness until a short unsigned spur drops left to the marked boulder slabs along the east bank.",
+        "notes": "Surveyors chiseled 'Lat 35 AD 1811 NC' and nearby Commissioner's Rock (1813) into mossy east-bank slabs marking the SC/NC/GA tri-point—scan slowly to spot the faint lines. Zero cell service; camp 50+ ft back from the Chattooga.",
+        "gearTips": "Detailed topo map (the actual rock inscriptions require careful bank scanning near the sign), water filter, wading sandals for cool river pools, and bear hang line if camping overnight.",
+        "secondaryCoords": "Burrells Ford Trailhead: 34.96900, -83.11813",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.11874,
+          34.95321
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-10-big-bend-falls-chattooga-river",
+        "order": 10,
+        "title": "Big Bend Falls (Chattooga River)",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Whitewater Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Biggest vertical drop on the Chattooga itself, about 30 ft • 5.8-mi round trip on rough Sumter NF singletrack • Deep pool below a granite shelf",
+        "directions": "From Walhalla, drive northwest on SC-28 for 11.4 mi, turn right (north) onto SC-107 for 8.6 mi, and turn left onto Fish Hatchery Rd (just before Burrells Ford Rd). Follow Fish Hatchery Rd 1.8 mi past Walhalla State Fish Hatchery to the Big Bend / Foothills Trail parking pullout (34.97128, -83.11465), then hike 2.9 mi southwest down the rocky Big Bend Trail to the Chattooga River gorge.",
+        "notes": "Most people only glimpse the Chattooga from a highway bridge, yet here the whole river drops 30 ft over a granite shelf into a boulder-ringed pool. Rooty, steep singletrack (5.8 mi RT) keeps midweek traffic light.",
+        "gearTips": "Grippy boots for steep rooty switchbacks, 2L water, trekking poles, and extra care around wet riverbank granite.",
+        "secondaryCoords": "Big Bend Trailhead Parking: 34.97128, -83.11465",
+        "warning": "Powerful hydraulics churn below the 30-ft drop—never swim under the falls or wade at high water.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.10972,
+          34.97472
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-11-spoonauger-falls-chattooga-corridor",
+        "order": 11,
+        "title": "Spoonauger Falls (Chattooga Corridor)",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "WATERFALL",
+        "categoryLabel": "Moss-Draped Cove Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft fan cascade down mossy stepped rock • Short spur up Black Rock Branch off the Chattooga River Trail • Pairs with Burrells Ford walk-in camping",
+        "directions": "From Walhalla, take SC-28 northwest 11.4 mi to SC-107 north, drive 9.6 mi north on SC-107, and turn left onto unpaved Burrells Ford Rd (FS 708) for 2.4 mi to the Chattooga River parking area. Walk 0.25 mi south through the primitive Burrells Ford walk-in campground onto the Chattooga River Trail, cross the footbridge, and follow the marked right-hand spur 0.3 mi up Black Rock Branch directly to the falls.",
+        "notes": "Most Ellicott Rock hikers blow right past this turnoff just 0.5 mi from Burrells Ford Campground. Water fans 50 ft down mossy steps into a rhododendron cove—camp at the walk-in sites and roll out early while mist hangs over the pool.",
+        "gearTips": "Waterproof boots for muddy cove trail segments, tripod for misty fan-cascade photography, and primitive tent kit if camping at Burrells Ford.",
+        "secondaryCoords": "Burrells Ford Campground Parking: 34.96900, -83.11813",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.13058,
+          34.92934
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-12-licklog-and-pigpen-falls-chattooga",
+        "order": 12,
+        "title": "Licklog & Pigpen Falls (Chattooga Trail)",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "WATERFALL",
+        "categoryLabel": "Twin Backcountry Gorge Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Two falls within 0.3 mi on Licklog Creek • Lower Licklog drops 80 ft in two tiers into the Chattooga • Rough Forest Service road access, or 3.7 mi in from SC-28",
+        "directions": "From Walhalla, take SC-28 northwest 11.4 mi to SC-107 north, drive 2.9 mi north on SC-107, and turn left onto paved/gravel Nicholson Ford Rd (FS 775), bearing right onto Thrift Lake Rd and left onto rough gravel FS 709 / Chattooga Trail access toward Licklog Creek (or hike 3.7 mi north along the Chattooga River Trail from Highway 28 bridge). Follow the side trail 0.2 mi up Pigpen Branch to Pigpen Falls, then descend to the multi-tier Licklog Falls.",
+        "notes": "Pigpen slides 30 ft down a shaded mossy face, and just 0.3 mi downstream Licklog Creek plunges 80 ft in two tiers straight into the Chattooga. Hit them in spring or after rain—a huge waterfall payoff for short miles.",
+        "gearTips": "High-clearance vehicle for rough Forest Service access spurs off Nicholson Ford Rd, hiking boots with strong grip, and offline Sumter NF topo map.",
+        "secondaryCoords": "Pigpen Falls Upper Tier: 34.93150, -83.13100",
+        "warning": "Steep muddy scramble paths down to Lower Licklog turn slick after rain—watch the gorge wall.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.09079,
+          34.8797
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-13-hidden-falls-foothills-trail",
+        "order": 13,
+        "title": "Hidden Falls (Foothills Trail)",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "WATERFALL",
+        "categoryLabel": "Secluded Foothills Trail Cascade",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft cascade over broken granite on Possum Creek • Wading pool at the base • 1.1-mi approach from the Tower Rd / FS 710 gate",
+        "directions": "From Walhalla, drive 11.4 mi northwest on SC-28, turn right (north) onto SC-107 for 2.1 mi past Oconee State Park, and turn right onto Tower Rd (FS 710) just before Cherry Hill Campground. Follow Tower Rd 0.6 mi to the gated forest service road pullout (34.87568, -83.09963) — or start from Oconee State Park's Foothills Trailhead — and hike 1.1 mi along the forest road and signed spur trail down to Possum Creek.",
+        "notes": "Possum Creek drops 50 ft over fractured granite into a clear hemlock-cove wading pool. Starting at the Tower Rd / FS 710 gate (park neatly without blocking it) trims the 7-mi Oconee State Park hike down to a lightly signed 1.1 mi each way.",
+        "gearTips": "Trail shoes, water sandals for wading the cool granite pool in summer, and offline map (trail forks off the gated logging road are lightly signed).",
+        "secondaryCoords": "Tower Rd / FS 710 Gate Parking: 34.87568, -83.09963",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.08556,
+          34.84944
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-14-station-cove-falls-oconee-station-blockhouse",
+        "order": 14,
+        "title": "Station Cove Falls & 1792 Oconee Station Blockhouse",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1792 Frontier Stone Fort & Waterfall",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Circa-1792 fieldstone blockhouse with musket ports • 60-ft stepped falls 0.8 mi up a wildflower cove • 1805 brick trading house next door",
+        "directions": "From Walhalla, drive northwest on SC-28 for 7.4 mi, turn right (north) onto SC-11 for 3.6 mi, then turn left onto paved Oconee Station Rd. Follow Oconee Station Rd 2.3 mi to the Oconee Station State Historic Site parking lot on the left (right beside the stone fort and pond), then hike 0.8 mi up the shaded, creek-crossing Station Cove Falls trail to the stepped cascade.",
+        "notes": "This circa-1792 frontier militia stone blockhouse still wears its musket ports and iron shutters right next to an 1805 brick trading house. Follow the 1.6-mi cove path to 60-ft Station Cove Falls in April for trillium, bloodroot, and yellow lady's slippers.",
+        "gearTips": "Sturdy walking shoes for wet creek stones, camera for spring wildflowers, and check seasonal weekend hours if you want a ranger to unlock the blockhouse interior.",
+        "secondaryCoords": "1792 Oconee Station Blockhouse: 34.84610, -83.07060",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.1237,
+          34.81066
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-15-stumphouse-tunnel-middle-tunnel",
+        "order": 15,
+        "title": "Stumphouse Tunnel & Middle Tunnel",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1856 Hand-Blasted Railroad Tunnels",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Unfinished 1,617-ft railroad tunnel blasted through granite in the 1850s • Middle Tunnel, 0.5 mi down the old rail grade • 100-ft Issaqueena Falls steps from the portal",
+        "directions": "From downtown Walhalla, drive 5.5 mi northwest on SC-28 (Highlands Hwy) and turn right onto Stumphouse Tunnel Rd. Follow it 0.3 mi into Stumphouse Park ($5 cash/card entry) to walk straight into the granite tunnel bore; then hike 0.5 mi down the Blue Ridge Railroad Historical Trail from the lower lot and take the short left spur to the Middle Tunnel portal.",
+        "notes": "Irish crews hand-drilled 1,617 ft into Stumphouse Mountain before the Civil War stopped work in 1859; Clemson later aged blue cheese inside in the 1950s. Walk 0.5 mi down the old rail bed to find raw, crowd-free Middle Tunnel.",
+        "gearTips": "Powerful headlamp or flashlight (pitch black past 200 feet inside the tunnel), waterproof shoes (constant cold mountain seepage puddles on the tunnel floor), and light jacket (50°F year-round inside).",
+        "secondaryCoords": "Stumphouse Park Lot: 34.80949, -83.12296",
+        "warning": "Never climb past Stumphouse's brick wall or enter flooded Middle Tunnel—bats roost and ceiling rock spalls.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.17941,
+          34.74134
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-16-riley-moore-falls-old-grist-mill",
+        "order": 16,
+        "title": "Riley Moore Falls & Old Grist Mill Site",
+        "region": "Sumter NF, Chattooga & Foothills",
+        "category": "WATERFALL",
+        "categoryLabel": "100-ft-Wide River Cascade & Mill Site",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "12-ft drop stretching 100 ft across the Chauga River • Sandy-bottom swimming basin & old grist-mill foundations • Rutted Spy Rock Rd (FS 748) approach",
+        "directions": "From Westminster, drive north on US-76 for 9.5 mi toward Long Creek, turn right onto Cobb Bridge Rd for 1.8 mi, then turn right onto unpaved Spy Rock Rd (FS 748). Navigate 1.4 mi down the heavily rutted, high-clearance gravel road to the small trailhead pullout (34.74106, -83.18535) and hike 0.75 mi downhill through pine and hardwood forest directly to the sandy river cove.",
+        "notes": "The Chauga spills 12 ft across its entire 100-ft bedrock width into a clear sandy swimming basin prized by Oconee County locals. Scan the left-bank boulders for stone footings and iron scraps from the old Riley Moore Grist Mill.",
+        "gearTips": "High-clearance vehicle strongly recommended for deep washouts on Spy Rock Rd (FS 748), water shoes, hammock, and drybag.",
+        "secondaryCoords": "Spy Rock Rd (FS 748) Trailhead: 34.74106, -83.18535",
+        "warning": "Spy Rock Rd washes into deep clay ruts impassable to sedans; skip wading the lip or post-storm surges.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5236,
+          34.6752
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-17-forty-acre-rock-and-water-cave",
+        "order": 17,
+        "title": "Forty Acre Rock & Water Cave",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Flatrock Pluton & Boulder Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "14-acre exposed granite flatrock with spring vernal pools • Water Cave under house-sized boulders, plus a small waterfall • Elf orpine & endangered pool sprite bloom March–April",
+        "directions": "From Kershaw, drive north on US-601 for 2.3 mi, turn right (east) onto Conservancy Rd (look for the brown Heritage Preserve sign), and follow it 1.9 mi to the upper or lower Forty Acre Rock Heritage Preserve parking lots (start at the Lower Lot on Conservancy Rd to hit the waterfall, beaver pond, and Water Cave before climbing onto the open granite dome).",
+        "notes": "One of the Southeast's largest Piedmont granite flatrocks, where rainwater pools bloom bright red with elf orpine and endangered pool sprite every March–April. Below the dome, Flat Creek threads under jumbled boulders to form damp Water Cave.",
+        "gearTips": "Grippy trail shoes (granite turns skate-rink slick when damp), headlamp for peeking inside Water Cave, and plenty of water on hot exposed summer days.",
+        "secondaryCoords": "",
+        "warning": "Never walk through vernal pools atop the dome (endangered plants); watch for copperheads on warm rock.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.87861,
+          34.78861
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-18-landsford-canal-stone-locks-spider-lilies",
+        "order": 18,
+        "title": "Landsford Canal Stone Locks & Spider Lilies",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1820s Granite Canal Ruins & Rapids",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "1820s granite lift locks, arched culvert & towpath walls • World's largest known stand of Rocky Shoals spider lilies • 1.5-mi Canal Trail along the Catawba shoals",
+        "directions": "From I-77 Exit 65 (SC-9 near Richburg), take SC-9 east 8.2 mi, turn left (north) onto US-21 for 4.8 mi, then turn right (east) onto paved Landsford Rd (SC-327) for 1.6 mi straight to the Landsford Canal State Park entrance. Follow the 1.5-mile Canal Trail south along the overgrown towpath past the stone guard lock, granite spillway culvert, and Lockkeeper's House to the Catawba River spider-lily overlook.",
+        "notes": "Robert Mills built these dry-cut granite lift locks in 1820–23 for cotton barges before railroads killed the canal 15 years later. Mid-May to early June, tens of thousands of white Rocky Shoals spider lilies bloom straight out of the rapids.",
+        "gearTips": "Binoculars or telephoto lens for spider lilies and nesting bald eagles, kayak if paddling the Class I–II Catawba shoals from the canoe launch, and $6 SC State Park admission.",
+        "secondaryCoords": "",
+        "warning": "Lake Wylie hydro dam releases raise the Catawba fast—check Duke Energy schedules before paddling.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.78102,
+          34.92691
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-19-pacolet-river-soapstone-quarries",
+        "order": 19,
+        "title": "Pacolet River Pre-Contact Soapstone Quarries",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Archaic Soapstone Quarries",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Soapstone bowl quarries worked 3,000–5,000 years ago • Half-carved bowl blanks still attached to the bedrock • 1.3-mi wooded loop above the Pacolet River",
+        "directions": "From Spartanburg, drive east on SC-9 toward Pacolet, turn onto Bethesda Rd and follow local signs onto unpaved Lucky Lane / Nature View Lane to the small gravel Pacolet River Heritage Preserve trailhead lot (34.92691, -81.78102). Hike the 1.3-mile marked woodland loop climbing the bluffs above the Pacolet River to inspect dozens of half-carved 3,000-to-5,000-year-old Archaic Native American soapstone bowl preforms protruding straight from the bedrock.",
+        "notes": "Between 3000 and 1000 BC—before pottery reached the Piedmont—Late Archaic people carved cooking bowls straight out of these gray steatite outcrops. Dozens of half-finished bowl blanks still sit beside the quiet 1.3-mi loop (look only—protected site).",
+        "gearTips": "Trail shoes, magnifying eye for spotting chisel marks on the mossy soapstone outcrops, and tick repellent in spring/summer.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.83683,
+          34.94194
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-20-glendale-shoals-textile-mill-ruins",
+        "order": 20,
+        "title": "Glendale Shoals Textile Mill Ruins",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1830s Mill Ruins & Iron Truss Bridge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Brick arches & stone millrace from an 1830s textile mill • 1928 Pratt steel-truss bridge over the Lawson's Fork shoals • Boulder beach & short preserve trails",
+        "directions": "From Spartanburg, take US-176 / SC-9 east 5.4 mi to Glendale, turn left onto Country Club Rd / Emma Cudd Rd for 0.6 mi, and park at the Glendale Shoals Preserve gravel pull-off beside the old iron truss bridge at Glendale Ave and Emma Cudd Rd. Walk across the closed pedestrian truss bridge to explore the terraced brick mill ruins, stone dam spillway, and wooded shoals trail.",
+        "notes": "Started in the 1830s as one of the South's earliest water-powered cotton mills before a 2004 fire gutted it, Glendale leaves arched brick shells, granite wheelhouse walls, a curved stone dam, and a foot-only 1928 Pratt truss bridge.",
+        "gearTips": "Sturdy boots for exploring riverside granite boulders, camera for golden-hour reflections off the brick arches, and pair with Pacolet Soapstone Quarries 4 miles east.",
+        "secondaryCoords": "Emma Cudd Rd Preserve Parking: 34.94181, -81.83982",
+        "warning": "Stay outside fenced brick ruins (loose masonry) and never wade in the strong undertow below the curved dam.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.57376,
+          34.27026
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-21-diamond-hill-mine-amethyst-quarry",
+        "order": 21,
+        "title": "Diamond Hill Mine — Open-Dig Amethyst & Quartz Quarry",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Fee-Dig Crystal Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Year-round Abbeville County fee dig for amethyst, smoky & skeletal quartz • Red-clay trenches, exposed quartz seams & one porta-john • Keep up to two 5-gal buckets for the day fee",
+        "directions": "From Abbeville, drive northwest on SC-28 toward Antreville roughly 12 miles, following Diamond Hill Mine signs onto rural county lanes to 100 Diamond Mine Rd (34.27026, -82.57376; rural GPS routing can drift—verify turnoffs near Antreville off SC-28). Check in at the rustic pay shed (~$20 adult day-dig fee, open daily ~9 AM–5 PM weather permitting) and head straight into the open quartz-vein pits and red-clay tailings.",
+        "notes": "No salted flumes here—hand-dig real quartz veins in red clay for clear points, smoky clusters, amethyst, and skeletal quartz. Probe clay pockets gently with a long screwdriver so crystal tips don't snap, or hunt washed dumps after rain.",
+        "gearTips": "Long flathead screwdriver (essential pocket probe), 3-lb crack hammer, small shovel, garden rake, heavy leather gloves, safety glasses, two 5-gallon buckets, newspaper for wrapping points, and plenty of water.",
+        "secondaryCoords": "Parsons Mountain Fire Tower (17 mi SE): 34.08306, -82.36278",
+        "warning": "Active dig quarry—wear closed boots and eye protection, never undercut clay walls, check mud online.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.20239,
+          33.82814
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-22-peachtree-rock-sandstone-waterfall",
+        "order": 22,
+        "title": "Peachtree Rock Sandstone Waterfall & Fossils",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "WATERFALL",
+        "categoryLabel": "Midlands Sandstone Waterfall & Fossils",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "The only natural waterfall in the SC Midlands, about 20 ft • Eocene sandstone ledges with marine fossils & Little Peachtree Rock • 1.4-mi loop through longleaf sandhills",
+        "directions": "From Columbia, drive south on SC-302 (Edmund Hwy) 12.2 mi past I-26 to the town of Edmund, turn left (south) onto SC-6 for 1.8 mi, then turn right onto paved Peachtree Rock Rd. Follow Peachtree Rock Rd 0.7 mi to The Nature Conservancy's Peachtree Rock Heritage Preserve parking lot on the left, and hike the 1.4-mile loop trail down through longleaf sandhills past the eroded rock monoliths to the 20-foot sandstone waterfall.",
+        "notes": "Fifty million years ago an Atlantic beach hardened into cross-bedded sandstone with shell fossils in these sandhills. Peachtree Rock toppled in 2013, but Little Peachtree Rock and the Midlands' only natural waterfall (20 ft) run nicely after winter/spring rain (no pets or bikes).",
+        "gearTips": "Trail shoes for deep white sandhills, 1.5L water, and visit after winter/spring rainstorms when the sandstone waterfall runs strongest.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.36278,
+          34.08306
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-23-parsons-mountain-fire-lookout-tower",
+        "order": 23,
+        "title": "Parsons Mountain Fire Lookout Tower",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Tower & Piedmont Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "73-ft steel USFS lookout from 1935, oldest left on Sumter NF • Isolated quartz monadnock with 1800s gold-pit history • 1.1-mi climb; Parsons Mountain Lake camping nearby",
+        "directions": "From Abbeville, take SC-28 south 4.2 mi, turn right onto paved/gravel Parsons Mountain Rd (S-1-251 / FS 514), and follow it 2.4 mi past Parsons Mountain Lake Recreation Area into the Long Cane Ranger District of Sumter National Forest. Park at the signed Parsons Mountain Fire Tower Trailhead pullout and hike the steady 1.1-mile gravel/dirt climb up the wooded monadnock ridge to the summit clearing and steel tower.",
+        "notes": "This lone quartz ridge rises over Abbeville pinewoods, crowned by a 1935 galvanized steel fire tower staffed until 1989. Prospectors dug shallow gold pits on its flanks in the 1800s; primitive camps wait down at Parsons Mountain Lake.",
+        "gearTips": "Hiking boots, 1.5L water, tick spray during warm months, and offline Sumter NF map for connecting backroad loops.",
+        "secondaryCoords": "",
+        "warning": "Tower is fenced and closed to climbing; check Sumter NF trail alerts and wear orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39635,
+          33.14785
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-24-santee-coastal-washo-cypress-dikes",
+        "order": 24,
+        "title": "Santee Coastal Reserve & Washo Cypress Reserve Dikes",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Coastal Cypress Dikes & Free Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "24,000-acre WMA around a 200-yr-old rookery lake • Dirt rice dikes for biking & gator spotting • Free first-come primitive camping",
+        "directions": "From US-17 ~15 miles south of Georgetown (just south of the South Santee River bridge), turn east onto Santee Rd (Charleston County S-10-857) for 1.4 miles, then turn left at Lillypond Mission Baptist Church onto dirt Santee Gun Club Rd. Follow the dirt pinewoods road 3.0 miles to the Santee Coastal Reserve kiosk and parking area (220 Santee Gun Club Rd; 33.14785, -79.39635) and explore miles of earthen dikes bordering Washo Reserve (33.15408, -79.36703).",
+        "notes": "This former coastal gun club shelters Washo Reserve—North America's oldest active wading-bird rookery, packed with wood storks, eagles, and big gators. Bring a gravel bike to cruise the grassy rice dikes, with free first-come primitive camping.",
+        "gearTips": "Gravel bike or sturdy trail shoes, binoculars/spotting scope, serious mosquito/no-see-um headnet & permethrin, and self-contained primitive camp gear (carry all fresh water).",
+        "secondaryCoords": "Washo Reserve / Primitive Camp Interior: 33.15408, -79.36703",
+        "warning": "Washo boardwalk is permanently closed (use open dikes); major zones close Nov 1–Feb 8 for hunts.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.7487,
+          33.8102
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-25-congaree-cedar-creek-canoe-weston-lake",
+        "order": 25,
+        "title": "Congaree NP — Cedar Creek Canoe Trail & Weston Lake",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Floodplain Canoe Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest old-growth bottomland forest in the Southeast • Champion cypress & tupelo on Cedar Creek • May fireflies & free backcountry camps",
+        "directions": "From Columbia, drive southeast on SC-48 (Bluff Rd) for 13.5 mi, turn right onto Old Bluff Rd for 0.8 mi, then right onto South Cedar Creek Rd following park signs 1.8 mi to the South Cedar Creek Canoe Landing (33.8200, -80.7880). Launch east down marked Cedar Creek (or hike the 4.5-mile Weston Lake Loop from Harry Hampton Visitor Center) into the cypress-tupelo floodplain.",
+        "notes": "Leave the 2.4-mi boardwalk crowds behind to paddle flat blackwater between national-champion bald cypress, tupelo, and 150-ft sweetgums. Expect a few log pull-overs, barred owls, and free backcountry camping with a visitor-center permit.",
+        "gearTips": "Maneuverable canoe/kayak (expect occasional log pull-overs), offline GPS track, heavy picaridin/DEET bug spray (mosquitoes earn their local 'Meter' rating), and check USGS Congaree River gauge at Gadsden.",
+        "secondaryCoords": "South Cedar Creek Canoe Landing: 33.82000, -80.78800",
+        "warning": "Skip paddling when the Congaree floods over 15 ft at Gadsden—channels vanish into flooded timber.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.6446,
+          33.7795
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-26-bates-ferry-trail-colonial-causeway",
+        "order": 26,
+        "title": "Bates Ferry Trail & Colonial Causeway",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Swamp Ferry & Backcountry Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet east-side entrance to Congaree National Park • Raised 1700s ferry causeway across cypress sloughs • Sandbar landing on the Congaree River",
+        "directions": "From I-26 Exit 145A (US-601), drive north on US-601 across the Congaree River bridge into Richland County; immediately 0.2 mi north of the bridge, turn left (west) into the small gravel Bates Ferry Trailhead lot (33.77400, -80.65350—easy to blow right past at highway speed). Hike 1.1 mi one-way down the elevated 1700s colonial ferry roadbed across cypress sloughs straight to the wide sandy riverbank landing on the Congaree River (33.77950, -80.64460).",
+        "notes": "Twelve miles east of Congaree's busy visitor center, this quiet trail rides a raised 1700s ferry causeway past flooded cypress sloughs and big sycamores to wide low-water river sandbars (check park flood status and watch US-601 traffic).",
+        "gearTips": "Waterproof boots (low trail dips stay muddy long after rain), heavy bug spray, binoculars for prothonotary warblers, and caution pulling back onto fast US-601.",
+        "secondaryCoords": "US-601 Bates Ferry Trailhead Parking: 33.77400, -80.65350",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.53685,
+          33.70138
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-27-sparkleberry-swamp-cypress-labyrinth",
+        "order": 27,
+        "title": "Sparkleberry Swamp Flooded Cypress Labyrinth",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "Flooded Backcountry Cypress Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Old-growth cypress & tupelo standing in the flooded upper end of Lake Marion • Unmarked boat trails through duck-blind sloughs • Blackwater paddling from a primitive ramp",
+        "directions": "From Sumter, take US-15 south 10.5 mi to Paxville, turn right (west) onto SC-261 for 11.2 mi to Pinewood, then turn left (south) onto S-43-51 / Sparkleberry Landing Rd (signed toward Rimini / Sparkleberry Landing). Follow the rural paved-to-gravel lane 5.8 mi to the dead-end primitive concrete ramp at Sparkleberry Landing and launch straight into the maze of flooded cypress channels.",
+        "notes": "When Santee Cooper flooded Lake Marion in 1941, water backed into an old-growth cypress-tupelo floodplain. Work south through shaded duck-run alleys with zero trail markers, scanning still black water for ospreys, big gar, and 10-ft gators.",
+        "gearTips": "Kayak or jon boat with a GPS breadcrumb tracker (mandatory; every slough looks the same), drybag, sun hat, spare paddle, and a bright hat during duck season.",
+        "secondaryCoords": "",
+        "warning": "Unmarked cypress maze—drop an offline GPS breadcrumb at the ramp and skip winter duck-hunt mornings.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.99111,
+          33.94389
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-28-woods-bay-elliptical-carolina-bay",
+        "order": 28,
+        "title": "Woods Bay Elliptical Carolina Bay",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "Carolina Bay Wetland",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "1,590-acre intact Carolina Bay • 1-mi canoe trail through gator-lined cypress channels • Sandy rim & boardwalk into pocosin swamp",
+        "directions": "From I-95 Exit 146 (SC-341 near Turbeville), drive northeast on SC-341 for 6.5 mi into Olanta, turn left (north) onto US-301 for 3.6 mi, then turn left onto paved Woods Bay Rd (SC-341 / Park entrance signs). Follow Woods Bay Rd 2.3 mi directly into Woods Bay State Park and park beside the millpond canoe launch and swamp boardwalk.",
+        "notes": "Nearly all elliptical Carolina Bays were drained for farmland, leaving Woods Bay as one of SC's last intact examples. Paddle the 1-mi cypress-knee loop or stroll the boardwalk among sweetbay magnolias and basking alligators.",
+        "gearTips": "Bring your own kayak or rent a canoe at the park office (call ahead to check water levels), binoculars, and mosquito spray.",
+        "secondaryCoords": "",
+        "warning": "Canoe trail goes too shallow in late-summer droughts (call first); keep arms and pets inside near gators.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4451,
+          32.61185
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-29-bear-island-wma-bennetts-point-dikes",
+        "order": 29,
+        "title": "Bear Island WMA & Bennett's Point Marsh Dikes",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "ACE Basin Marsh Impoundment Dikes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "12,000-acre ACE Basin WMA between the Ashepoo & Edisto rivers • Miles of earthen rice-impoundment dikes for biking & hiking • Bald eagles, wood storks, spoonbills & big alligators",
+        "directions": "From US-17 south of Jacksonboro (between Charleston and Beaufort), turn southeast onto SC-26 (Bennett's Point Rd) and drive 13.0 mi through live-oak tunnels to the Bear Island WMA dirt entrance road (Ti-Ti Rd) on the left (1 mi past the Ashepoo River bridge) heading directly into the Bear Island WMA Check Station & rice-dike grid (32.61185, -80.44510)—or continue 3.6 mi farther south on SC-26 to the quiet Bennett's Point public landing (32.55938, -80.44853).",
+        "notes": "Former antebellum rice plantations in the 350,000-acre ACE Basin now form grassy dikes separating freshwater impoundments from salt marsh. Bike Ti-Ti Rd or walk Mary's Island dike at sunrise for spoonbills, painted buntings, and 12-ft gators.",
+        "gearTips": "Gravel bike or mountain bike (ideal for covering miles of flat grassy dikes), binoculars/spotting scope, heavy DEET/permethrin, and offline SCDNR WMA map.",
+        "secondaryCoords": "Bennett's Point Public Marsh Landing: 32.55938, -80.44853",
+        "warning": "Closed Nov 1–Feb 8 for waterfowl/deer hunts plus select spring dates—verify SCDNR open calendar first.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.59671,
+          32.68792
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-30-donnelley-wma-rice-trunk-dikes",
+        "order": 30,
+        "title": "Donnelley WMA Rice-Trunk Dikes",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "ACE Basin Backcountry Dike Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "8,048 acres of managed tidal rice fields, cypress domes & longleaf savanna • 2-mi Boynton Nature Trail plus a gravel-road grid • Red-cockaded woodpeckers & old wooden rice trunks",
+        "directions": "From I-95 Exit 53 (Walterboro), take SC-64 / US-17A south to US-17, then drive south on US-17 toward Green Pond (about 16 mi south of Jacksonboro). Exactly 1.2 mi south of the SC-303 junction in Green Pond, turn left (east) onto paved/gravel Donnelley Rd (signed Donnelley Wildlife Management Area) and follow it 1.5 mi past the Boynton house gate to the public parking pullout and kiosk.",
+        "notes": "US-17 drivers fly right past 8,048 acres of longleaf savanna and tidal rice fields. Gravel tracks pass red-cockaded woodpecker cavity pines to wooden rice-trunk floodgates alive with wood storks, swallow-tailed kites, and serious ticks.",
+        "gearTips": "Gravel bike or sturdy walking shoes, binoculars, permethrin-treated pants (heavy Lowcountry ticks and chiggers), and full water bottles.",
+        "secondaryCoords": "",
+        "warning": "Active SCDNR WMA—verify scheduled deer/turkey hunt closures and wear blaze orange in hunt windows.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.70333,
+          33.22778
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-31-hellhole-bay-wilderness-swamp",
+        "order": 31,
+        "title": "Hellhole Bay Wilderness Swamp",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Roadless Pocosin & Moonshiner Swamp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "2,125-acre roadless pocosin & cypress-gum wilderness • Old hideout for Marion's guerrillas and 1920s moonshiners • No trails; winter canoe route & compass work only",
+        "directions": "From Moncks Corner, drive east on SC-402 for 9.5 mi to Huger, turn left (north) onto SC-41 for 10.4 mi into Francis Marion National Forest, then turn right (east) onto unpaved FS 158 (Hellhole Bay Rd) or approach from Jamestown via SC-45 west and south on unpaved FS 161. Park along the open forest road boundary pullouts; there are NO maintained foot trails inside the wilderness interior—only a narrow seasonal canoe route.",
+        "notes": "Francis Marion's guerrillas and 1920s moonshiners hid in this 2,125-acre tangle of fetterbush and blackwater gum. Winter rains let skilled paddlers slip short kayaks along the unmarked tupelo corridor; the rest of the year it's a pure bushwhack.",
+        "gearTips": "High-clearance vehicle for sandy/muddy Francis Marion forest roads, short rugged kayak (10 ft max) for winter high-water paddles, compass/GPS tracker, and heavy snake boots if exploring upland rims.",
+        "secondaryCoords": "",
+        "warning": "Trailless bog with cottonmouths, rattlers on dry rims, muck holes, and zero cell—seasoned navigators only.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4971,
+          33.1777
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-32-wambaw-creek-wilderness-paddle",
+        "order": 32,
+        "title": "Wambaw Creek Wilderness Paddle",
+        "region": "Congaree, ACE Basin & Blackwater Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Tidal Blackwater Wilderness Canoe Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "4,815-acre roadless cypress wilderness in Francis Marion NF • Hand-dug 1700s rice canal cuts branching off the creek • Tidal blackwater canoe trail with prothonotary warblers & ospreys",
+        "directions": "From Mount Pleasant, drive northeast on US-17 for 33.5 mi toward McClellanville, turn left (north) onto paved SC-45 for 2.1 mi, then turn left onto unpaved FS 211 (Wambaw Creek Rd) and follow it 2.9 mi to the quiet Still Landing primitive boat ramp (33.1777, -79.4971). Launch upstream (west/northwest) paddling 3 to 6 miles into the designated Wambaw Creek Wilderness corridor.",
+        "notes": "Surprisingly open for a coastal swamp creek, Wambaw glides beneath cypress and tupelo past straight-walled colonial rice ditches hand-dug 250+ years ago. Ride the incoming flood tide upstream past Still Landing and drift back on the ebb.",
+        "gearTips": "Kayak or canoe, Charleston/South Santee tide chart (critical for easy out-and-back paddling), drybag, bug spray, and headlamp if lingering near sunset.",
+        "secondaryCoords": "Wambaw Wilderness Interior Center: 33.29380, -79.57460",
+        "warning": "High tide floods nearly all banks (no dry camp platforms); watch for hanging deadfalls and basking gators.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.23361,
+          32.5525
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-33-botany-bay-plantation-boneyard-beach",
+        "order": 33,
+        "title": "Botany Bay Plantation Boneyard Beach",
+        "region": "Lowcountry, Sea Islands & Boneyard Beaches",
+        "category": "SCENIC",
+        "categoryLabel": "Eroding Sea Island Boneyard Beach",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Beach littered with dead, salt-bleached live oaks & palmettos • 1840s tabby icehouse & Sea Cloud plantation ruins on the dirt loop • Eroding, fossil-rich Edisto Island shore",
+        "directions": "From US-17 south of Charleston, take SC-174 south 21.8 mi onto Edisto Island, turn left onto Botany Bay Rd (1.5 mi before Edisto Beach), and follow the live-oak avenue 2.3 mi to the Botany Bay Plantation Heritage Preserve entrance kiosk. Fill out the free self-issue day-use pass, drive the one-way unpaved loop past the tabby icehouse ruins to the beach lot, and walk the 0.6-mile marsh causeway out to Boneyard Beach.",
+        "notes": "Atlantic surf is swallowing Botany Bay's maritime forest, leaving salt-bleached live oaks and palmetto roots standing in the waves. Go on a falling or dead-low tide—high water pins against crumbling mud banks and cuts off the beach.",
+        "gearTips": "Check Edisto Island low-tide chart before driving out, bring water shoes for sharp oyster shells, binoculars, and wide-angle camera lens.",
+        "secondaryCoords": "Boneyard Beach Shoreline: 32.54444, -80.23000",
+        "warning": "Closed every Tuesday and during SCDNR deer hunts; taking even one shell or tooth here is strictly fined.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.62583,
+          32.92861
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-34-bulls-island-boneyard-beach-cape-romain",
+        "order": 34,
+        "title": "Bulls Island Boneyard Beach (Cape Romain NWR)",
+        "region": "Lowcountry, Sea Islands & Boneyard Beaches",
+        "category": "SCENIC",
+        "categoryLabel": "Boat-In Wild Barrier Island Boneyard",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "3-mi boneyard beach on a car-free island in the 66,000-acre Cape Romain NWR • 16 mi of sandy dikes past gator-heavy ponds • Boat access only; former red-wolf breeding island",
+        "directions": "From Mount Pleasant, drive northeast on US-17 for 17.5 mi to Awendaw, turn right (east) onto Seewee Rd for 1.8 mi, then turn right onto Bulls Island Rd (Garris Landing Rd) 1.5 mi to the Cape Romain NWR Garris Landing dock (32.94032, -79.65759). Board the scheduled Coastal Expeditions ferry (30-minute marsh crossing) or cross by private shallow-draft powerboat, then hike 2.8 mi east across the island along Beach Rd to Boneyard Beach.",
+        "notes": "Five thousand car-free acres with zero pavement, buildings, or drinking water. The 6-mi walk to three miles of bleached-oak Boneyard Beach passes Jack's Creek and Upper Summerhouse Pond, where 10-ft alligators line the sandy dike banks.",
+        "gearTips": "Book Bulls Island ferry tickets in advance, pack at least 2L water and lunch (zero potable water on island), strong bug spray/headnet for interior dikes, and binoculars.",
+        "secondaryCoords": "Garris Landing Ferry Dock: 32.94032, -79.65759",
+        "warning": "Day-use only (no camping); keep clear of basking dike gators and watch tides near the north tip.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.67939,
+          32.8674
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-35-capers-island-primitive-beach-camp",
+        "order": 35,
+        "title": "Capers Island Heritage Preserve Primitive Beach Camp",
+        "region": "Lowcountry, Sea Islands & Boneyard Beaches",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Kayak-In Barrier Island Beach Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Uninhabited barrier island north of Charleston, boat or kayak only • Free SCDNR primitive beach camping (permit) next to a boneyard shore • Sheltered salt marsh along Capers Inlet",
+        "directions": "Obtain a free online SCDNR overnight camping permit before departing. Launch a sea kayak from Isle of Palms Marina or Breach Inlet (5–6 mi tidal paddle via the Intracoastal Waterway and Capers Creek), or motor 15 minutes from Garris Landing / Isle of Palms by shallow-draft boat directly onto the sheltered sandy northern tip or front beach of Capers Island Heritage Preserve.",
+        "notes": "Just past Isle of Palms resorts sit 2,000 undeveloped barrier-island acres. Pitch camp above the wrack line on the south boneyard beach or north inlet spit, shell low-tide shoals, and watch dolphins strand-feed on mudbanks at dusk.",
+        "gearTips": "Sea kayak with tidal navigation chart, carry 100% of fresh drinking water, sturdy sand stakes, fine no-see-um tent mesh, and heavy raccoon-proof dry boxes (island raccoons unzip tents effortlessly).",
+        "secondaryCoords": "",
+        "warning": "Strong tidal rips in Capers and Price inlets (<12 kt winds only); free SCDNR permit required, zero water.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.61028,
+          32.99667
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-36-sewee-shell-ring-francis-marion",
+        "order": 36,
+        "title": "Sewee 4,000-Year-Old Shell Ring",
+        "region": "Lowcountry, Sea Islands & Boneyard Beaches",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4,000-Year-Old Shell Ring",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Oyster-shell ring about 250 ft across, built ~4,000 years ago • Short trail through maritime hammock to the Bulls Bay marsh • Well-preserved Late Archaic shell ring",
+        "directions": "From Mount Pleasant, drive northeast on US-17 for 21.8 mi past Awendaw into Francis Marion National Forest, turn right (east) onto unpaved Doar Rd (FS 243) for 0.8 mi, then turn right onto Salt Pond Rd (FS 243B) for 0.6 mi to the small Sewee Shell Ring Trailhead parking area (33.00113, -79.60968). Hike 0.5 mi south along the shaded boardwalk and pine-needle footpath to the marsh edge and earthen shell ring.",
+        "notes": "Coastal people piled this 250-ft-wide, 6-to-10-ft-high ring of oyster shells around 2000 BC—roughly when Stonehenge went up. Live oaks now shade the rim above Bulls Bay salt marsh; stay on the footpath (ARPA protected) and pack bug spray Apr–Oct.",
+        "gearTips": "Walking shoes, heavy bug repellent (salt-marsh mosquitoes swarm aggressively April–October), and binoculars for painted buntings and marsh eagles.",
+        "secondaryCoords": "Salt Pond Rd Trailhead: 33.00113, -79.60968",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.78028,
+          32.61833
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-37-old-sheldon-church-1753-ruins",
+        "order": 37,
+        "title": "Old Sheldon Church 1753 Brick Ruins",
+        "region": "Lowcountry, Sea Islands & Boneyard Beaches",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1753 Burned Colonial Church Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Roofless Georgian brick columns under moss-hung live oaks • Burned by British troops in 1779 and Sherman's army in 1865 • 1700s ledger tombs at a quiet country crossroads",
+        "directions": "From I-95 Exit 33 (US-17 north toward Charleston), drive northeast on US-17 for 7.2 mi to Gardens Corner, turn left (west) onto US-21 north for 0.4 mi, then turn left onto Old Sheldon Church Rd (SC-21-1). Follow the canopy road 1.5 mi to the shaded gravel pullout beside the ruins.",
+        "notes": "Built in 1745–53, burned by British troops in 1779, rebuilt in 1826, and gutted again in 1865, Old Sheldon's fluted brick Tuscan columns stand roofless beneath live oaks and colonial tombs. Visit on a foggy morning and stay outside the low fence.",
+        "gearTips": "Camera with wide-angle lens for sunrise light filtering through the moss-draped brick arches, and pair with nearby ACE Basin dikes.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.64333,
+          32.30556
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-38-fort-fremont-1898-battery-ruins",
+        "order": 38,
+        "title": "Fort Fremont 1898 Coastal Battery Ruins",
+        "region": "Lowcountry, Sea Islands & Boneyard Beaches",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1898 Coastal Artillery Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1898 Spanish-American War concrete gun batteries in maritime woods • Ammo magazines & shell-hoist rooms facing Port Royal Sound • Quiet sound-side beach at Lands End",
+        "directions": "From Beaufort, cross Woods Memorial Bridge onto Lady's Island and drive 10.2 mi east on US-21 onto St. Helena Island. Turn right (south) onto Martin Luther King Jr. Dr (Lands End Rd / SC-7-45) and follow it 6.4 mi down past the historic Lands End live-oak canopy to the Fort Fremont Historical Preserve parking lot on the right.",
+        "notes": "Army engineers poured Batteries Jesup and Fornance in 1898 to mount 10-inch disappearing guns guarding Port Royal Sound—one of just two intact Spanish-American War forts in the Southeast. Walk the cool concrete casemates (mind uneven steps), then hit the sound beach.",
+        "gearTips": "Flashlight for inspecting recessed concrete magazine rooms and shell alcoves, walking shoes, and bug spray for the shaded forest loop.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.04469,
+          33.94235
+        ]
+      },
+      "properties": {
+        "id": "sc-ag-39-congaree-creek-clay-pits-earthworks",
+        "order": 39,
+        "title": "Congaree Creek — Flooded 1800s Clay Pits & Civil War Earthworks",
+        "region": "Midlands, Forty Acre Rock & Mill Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Clay Quarries & Earthworks",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "627-acre swamp preserve along the Cherokee Path • Flooded 1800s clay pits & narrow cypress dikes • 1865 Civil War breastworks",
+        "directions": "From I-26 / I-77 south of Columbia in Cayce, turn off New State Rd onto Old State Rd and drive 1.4 miles to the small gravel Congaree Creek Heritage Preserve trailhead lot (33.94235, -81.04469). Hike the muddy, root-tangled 2.5-to-3.0-mile Guignard Brickworks / Clay Quarry Loop out along narrow earthen dikes separating alligator-lined flooded clay pits; pair it 3 miles north with the 19th-century domed Guignard beehive brick kilns (33.98830, -81.05023).",
+        "notes": "This 627-acre swamp stacks Paleo-Indian camps, the colonial Cherokee Path, 1865 Confederate breastworks, and flooded Guignard Brick Works clay pits along narrow cypress dikes. Expect barred owls, wood ducks, and mud after any rain.",
+        "gearTips": "Waterproof boots (clay dikes stay slick and flood ankle-deep after heavy Congaree rains), strong DEET/picaridin repellent, binoculars, and camera for the nearby domed beehive brick kilns.",
+        "secondaryCoords": "Guignard 1800s Beehive Brick Kilns (3 mi N): 33.98830, -81.05023",
+        "warning": "Protected archaeological preserve (no digging/detecting); dikes flood after storms with cottonmouths on banks.",
+        "sourceCredit": "Outland Adventure Guide (South Carolina)",
+        "stateCode": "sc"
+      }
+    }
+  ]
+}

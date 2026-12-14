@@ -4,7 +4,7 @@
   "metadata": {
     "title": "Adam's U.P. Adventure Guide",
     "stateCode": "mi",
-    "pinCount": 64,
+    "pinCount": 63,
     "source": "Adam's Adventure Guide — Michigan Upper Peninsula (Adam DiPietro)",
     "regions": [
       "Keweenaw Peninsula",
@@ -783,7 +783,7 @@
         "region": "Keweenaw Peninsula",
         "category": "WATERFALL",
         "categoryLabel": "Off-Road & Waterfall",
-        "guideSection": "Waterfalls & General Cool Places",
+        "guideSection": "Waterfalls",
         "guidePage": "p. 30",
         "accessLevel": "4WD / High-Clearance",
         "highlights": "Off-road sand flats & backwoods camping • Dark-sky stargazing • Nearby waterfall spot",
@@ -1062,35 +1062,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -88.634,
-          47.062933
-        ]
-      },
-      "properties": {
-        "id": "mi-up-40-baltic-mine-stella-cheese",
-        "order": 43,
-        "title": "Baltic Mine & Stella Cheese Factory",
-        "region": "South of Houghton",
-        "category": "RUINS_MINE",
-        "categoryLabel": "Historic Ruins & Mine",
-        "guideSection": "Abandoned Junk",
-        "guidePage": "p. 45",
-        "accessLevel": "Verify Land Access",
-        "highlights": "Poor-rock piles for copper collecting • Historic abandoned Stella Cheese Factory buildings • Atmospheric ruins near South Range",
-        "directions": "From Houghton, take M-26 west 5.2 mi to downtown South Range; turn left on Trimountain Ave for 0.1 mi to road end. Turn right on Atlantic Ave (curves sharply left into Stanton Ave after 0.1 mi), go 0.2 mi, turn right on 12th St for 0.4 mi, then turn right on Cheese Factory Rd (across from an abandoned building with a large lot). The road is gated — walk 0.2 mi to the rock piles on the right and 0.3 mi to the old factory buildings.",
-        "notes": "Combines Copper Country mining history (Baltic Mine poor-rock piles) with the ruins of the historic Stella Cheese Company plant. Adam notes rumors of a capped shaft west of the buildings (do not disturb mine caps).",
-        "gearTips": "Sturdy boots and flashlight; respect gated property lines.",
-        "secondaryCoords": "",
-        "warning": "Gated property with decaying buildings and capped mine shafts — verify landowner permission and stay clear of shaft caps.",
-        "sourceCredit": "Adam's Adventure Guide by Adam DiPietro (Michigan Upper Peninsula)",
-        "stateCode": "mi"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -88.63555,
           47.229617
         ]
@@ -1218,14 +1189,14 @@
         "region": "South of Houghton",
         "category": "SCENIC",
         "categoryLabel": "Natural Spring",
-        "guideSection": "Extreme / Restricted",
+        "guideSection": "General Cool Places",
         "guidePage": "p. 51–52",
         "accessLevel": "Open / Public",
         "highlights": "Cold, continuously flowing artesian spring • Handy backcountry water fill off M-38",
-        "directions": "From Houghton, take M-26 west 37.0 mi, turn left on M-38 for 0.3 mi, then turn LEFT onto the Bill Nicholls Trail (opposite direction of North Lake Mine). Go ~0.1 mi down the trail; look for a PVC pipe with a garden hose next to a concrete block on the right.",
+        "directions": "From Houghton, take M-26 west 37.0 mi, turn left on M-38 for 0.3 mi, then turn LEFT onto the Bill Nicholls Trail. Go ~0.1 mi down the trail; look for a PVC pipe with a garden hose next to a concrete block on the right.",
         "notes": "Reliable cold flowing spring right off the Bill Nicholls Trail near Mass City / Greenland.",
         "gearTips": "Bring water bottles/jugs; filter untreated natural water as desired.",
-        "secondaryCoords": "North Lake Mine: 46.777167, -89.045600 | South Lake Mine: 46.774150, -89.053417",
+        "secondaryCoords": "",
         "warning": "",
         "sourceCredit": "Adam's Adventure Guide by Adam DiPietro (Michigan Upper Peninsula)",
         "stateCode": "mi"
@@ -1507,8 +1478,8 @@
         "title": "Redridge Mill Ruins & Cliff Shoreline Hike",
         "region": "South of Houghton",
         "category": "RUINS_MINE",
-        "categoryLabel": "Ruins & Extreme Hike",
-        "guideSection": "Abandoned Junk & Extreme",
+        "categoryLabel": "Ruins & Shoreline Hike",
+        "guideSection": "Abandoned Junk",
         "guidePage": "p. 65–66",
         "accessLevel": "Open / Public",
         "highlights": "Historic Redridge stamp-mill ruins & hidden tunnels • Exhilarating Lake Superior cliff-wading shoreline hike • Dramatic sandstone ledges",

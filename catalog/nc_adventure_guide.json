@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "nc_adventure_guide",
+  "metadata": {
+    "title": "Outland North Carolina Adventure Guide",
+    "stateCode": "nc",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — North Carolina",
+    "regions": [
+      "Pisgah, Nantahala, Panthertown & Gorges",
+      "Linville Gorge, Wilson Creek & High Country",
+      "Uwharrie, Hanging Rock & Piedmont Mines",
+      "Croatan, Green Swamp & Roanoke River",
+      "Outer Banks, Cape Lookout & Shipwrecks"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99832,
+          35.15104
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-01-greenland-creek-falls",
+        "order": 1,
+        "title": "Greenland Creek Falls (Panthertown Valley)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft drop off a granite ledge into a deep swimming pool • Panthertown's braided, under-blazed trail network • Rhododendron thickets right down to the water",
+        "directions": "From Cashiers, drive east on US-64 for 5.2 mi to NC-281 North. Follow NC-281 N for 1.3 mi, then turn left onto Cold Mountain Rd and continue 4.7 mi to the signed Cold Mountain Gap East Trailhead parking lot on the left (35.15777, -82.99888). Hike past the gate on Mac's Gap Trail (#482) for 0.6 mi, then turn right onto Greenland Creek Trail (#488) and drop roughly 0.4 mi down a rooted spur to the base of the falls.",
+        "notes": "Panthertown packs 6,300 Nantahala acres of granite domes, bogs, and a dozen-plus cascades. Greenland Creek runs pushy in spring snowmelt, settling by late summer into a clear 30-ft drop and cold swimming hole ringed by rhododendron.",
+        "gearTips": "Download offline topo maps (Burt Kornegay's Panthertown map or Outland offline layers), grippy water shoes for slick granite, and a headlamp if exploring nearby Halfway and Carlton Falls.",
+        "secondaryCoords": "Cold Mountain Gap East Trailhead: 35.15777, -82.99888",
+        "warning": "Zero cell service on Panthertown's under-blazed trails—bring offline GPS.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.96623,
+          35.09233
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-02-turtleback-falls",
+        "order": 2,
+        "title": "Turtleback Falls Natural Waterslide",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Rock Waterslide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "20-ft rounded granite ledge you can slide • Clear Horsepasture River plunge pool • 0.25 mi upstream of 150-ft Rainbow Falls",
+        "directions": "From Brevard, follow US-64 West for 23.8 mi to Sapphire, then turn left onto NC-281 South for 1.0 mi and enter Gorges State Park on Grassy Ridge Rd. Drive 2.6 mi to the Grassy Ridge Trailhead lot (35.08880, -82.95190). Hike the orange-blazed Rainbow Falls Trail 1.5 mi past Rainbow Falls, then climb another 0.25 mi upstream on Pisgah National Forest land to the curved rock ledge of Turtleback Falls.",
+        "notes": "Shaped like a snapping turtle's shell just outside Gorges State Park, this 20-ft granite chute is a classic hot July weekday slide—only after several dry days when the Horsepasture is low enough to climb out safely.",
+        "gearTips": "Neoprene shorts or tough swim trunks, secure river sandals, dry bag, and first-aid kit; leave glass containers at the trailhead.",
+        "secondaryCoords": "Grassy Ridge Trailhead: 35.08880, -82.95190",
+        "warning": "Deadly swift water—high flows sweep sliders straight over 150-ft Rainbow Falls.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.89431,
+          35.27157
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-03-courthouse-falls",
+        "order": 3,
+        "title": "Courthouse Falls (Pisgah Backcountry)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "45-ft horsetail into a mossy boulder bowl • Rough gravel Forest Service road approach • Cold plunge pool, short walk from the car",
+        "directions": "From the intersection of US-64 and NC-215 near Rosman, drive north on NC-215 for 9.5 mi and turn right onto gravel Courthouse Creek Rd (FS 140). Follow rough, rutted FS 140 for 2.9 mi, crossing a concrete bridge, and turn right onto unsigned FS 140B for 0.3 mi to a narrow gravel pullout on the left (35.26940, -82.88910). Hike Summey Cove Trail 0.35 mi downhill to the falls.",
+        "notes": "Sitting at 3,600 ft under hemlock and rhododendron, Courthouse Falls stays chilly even in August. Watch for wild brook trout holding in shaded creek pools below the 45-ft horsetail—January cold snaps turn it into solid ice curtains.",
+        "gearTips": "AWD or high-clearance SUV recommended for FS 140 washouts, trekking poles for steep wooden stairs, and traction spikes in winter.",
+        "secondaryCoords": "FS 140B Trailhead Pullout: 35.26940, -82.88910",
+        "warning": "Narrow FS 140 washes out after heavy rain; check winter Pisgah road gates.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.7777,
+          35.3118
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-04-moore-cove-walk-behind-falls",
+        "order": 4,
+        "title": "Moore Cove Falls Walk-Behind Grotto (Pisgah NF)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft free-falling ribbon you can walk behind • Stayed open while Big Ivy trails closed after Hurricane Helene • Ice curtain in January cold snaps",
+        "directions": "From the US-64 / US-276 intersection near Pisgah Forest (Brevard), drive north on US-276 into Pisgah National Forest for 6.7 mi (0.9 mi past Looking Glass Falls). Pull into the small gravel Moore Cove Falls Trailhead lot on the right just past the concrete bridge (35.30492, -82.77438). Hike 0.7 mi gently uphill on the rooty, bridged creek trail to the wooden platform and the rock undercut behind the 50-foot drop (35.31180, -82.77770).",
+        "notes": "While Big Ivy trails closed after Hurricane Helene, Moore Cove stayed wide open. Walk behind the 50-ft overhanging ribbon within 24 hours of rain (watch slick wet rock, and skip standing under the ceiling during winter icicle thaws).",
+        "gearTips": "Grippy waterproof boots (wet leaves and mist-slick rock behind the falls), rain shell, and microspikes in winter. The lot jams midday on weekends; arrive before 8:30 AM.",
+        "secondaryCoords": "US-276 Moore Cove Trailhead: 35.30492, -82.77438",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02656,
+          35.72337
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-05-hurricane-creek-4x4",
+        "order": 5,
+        "title": "Hurricane Creek 4x4 Overland Trail",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Overland Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Abrupt I-40 WB exit straight onto rocky Pisgah 4x4 track • Creek fords, mud holes & ledges toward Max Patch • Dispersed creekside camps",
+        "directions": "From Waynesville, check Pisgah NF Appalachian Ranger District gate alerts first. The entrance is an abrupt right drop off I-40 Westbound (~1.3 mi past Exit 7 Harmon Den at 35.72337, -83.02656) and closes intermittently for post-Hurricane Helene washouts and I-40 rockslide repair. When the I-40 gate is locked, take I-40 Exit 7 (Cold Springs Creek Rd / Harmon Den, 35.73560, -82.99980) and climb north on Cold Springs Rd / FS 148 to reach the upper Max Patch / Hurricane Creek ridge network.",
+        "notes": "Step right off I-40 onto a 5-mi rocky Pisgah track climbing toward Max Patch through mud holes, boulder ledges, rhododendron tunnels, and creekside dispersed camps. Helene reshaped lower washouts—confirm passability before rolling in.",
+        "gearTips": "4WD with low range, minimum 31-inch A/T or M/T tires, tire deflator/compressor, tow strap, traction boards, and a chainsaw for blowdowns.",
+        "secondaryCoords": "I-40 Exit 7 Harmon Den Bypass Access: 35.73560, -82.99980",
+        "warning": "I-40 WB gate (FS 233) locks intermittently for Helene repairs—check USFS alerts.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.86235,
+          35.36816
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-06-shining-rock-quartz",
+        "order": 6,
+        "title": "Shining Rock (Pure White Quartz Peak)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wilderness Quartz Summit",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "6,040-ft crest topped with white quartz boulders • 360-degree views over the Shining Rock Wilderness • Unblazed trails on spruce-fir ridges, dark skies at night",
+        "directions": "From the Blue Ridge Parkway at Milepost 420.2 (between Asheville and Waynesville), turn north onto Black Balsam Knob Rd (FS 816) and drive 1.3 mi to the Art Loeb Trailhead gravel roadside pullouts (35.32061, -82.87624). Follow the Art Loeb Trail north across Black Balsam Knob, Tennent Mountain, and Ivestor Gap for 4.8 mi to Shining Rock Gap, then take the unmarked, steep social scramble 0.4 mi up to the white quartz cliffs.",
+        "notes": "Pure white quartz boulders shine for miles against dark spruce atop this 6,040-ft wilderness crest. No trail blazes, cairns, or campfires are allowed here—and black bears around Shining Rock Gap are bold.",
+        "gearTips": "Hard-sided bear canister (mandatory in Shining Rock Wilderness), compass and topo map for unblazed junctions, windproof layer, and 3L water.",
+        "secondaryCoords": "Black Balsam Rd Trailhead: 35.32061, -82.87624",
+        "warning": "Unblazed trails and whiteout fog above 5,800 ft; bear canisters required overnight.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.47761,
+          35.05223
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-07-albert-mountain-fire-tower",
+        "order": 7,
+        "title": "Albert Mountain Fire Tower",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1951 steel fire lookout on a 5,250-ft Appalachian Trail peak • 360-degree view into Georgia, North Carolina, and Tennessee • AT 100-mile mark",
+        "directions": "From Franklin, drive west on US-64 for 11.7 mi, turn left onto Old US-64 (SR 1448), and go 2.2 mi to Standing Indian Campground Rd (FS 67). Turn left on FS 67, drive 1.5 mi past the campground entrance, then bear right up rough, steep gravel FS 67 (Big Butt Rd) for 5.2 mi to the upper gap pullout (35.05256, -83.48022). Hike steeply up the white-blazed Appalachian Trail 0.4 mi directly to the summit tower.",
+        "notes": "Built in 1951 at the Appalachian Trail's 100-mile mark, this 5,250-ft lookout locks its cab but leaves the lower catwalk open for three-state views. If FS 67 is rutted out, hike from Mooney Gap (FS 83) and camp at the gap below.",
+        "gearTips": "High-clearance vehicle for FS 67 waterbars, headlamp for sunrise/sunset climbs, and a windbreaker; gusts come hard up the steel stairs.",
+        "secondaryCoords": "FR 67 Upper Parking: 35.05256, -83.48022 | Mooney Gap: 35.03545, -83.46993",
+        "warning": "Exposed steel tower draws lightning; upper FS 67 is rough and gated in winter.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.53803,
+          35.45906
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-08-road-to-nowhere-tunnel",
+        "order": 8,
+        "title": "Road to Nowhere (Lakeview Drive Tunnel)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Highway Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1,200-ft unlit concrete tunnel at the dead end of Lakeview Drive • Trailhead for North Shore homesites and the Goldmine Loop • Leftover of a broken 1943 federal road promise",
+        "directions": "From downtown Bryson City, head north on Everett St across the Tuckasegee River, turn left onto Fontana Rd, and follow signs onto Lakeview Drive East. Cross into Great Smoky Mountains National Park (35.44871, -83.47716) and drive 6.5 mi past Fontana Lake overlooks until the paved two-lane road dead-ends at a stone-walled turnaround in front of the tunnel mouth.",
+        "notes": "After Fontana Dam flooded Highway 288 in 1944, roadwork on the promised replacement halted in 1972 when acid rock killed trout streams. Pack a light (plus a GSMNP parking tag for 15+ min stops) to walk the 1,200-ft tunnel onto the Lakeshore Trail.",
+        "gearTips": "Strong headlamp or flashlight (tunnel center is pitch black), waterproof boots for ceiling drips, and Great Smoky Mountains parking tag.",
+        "secondaryCoords": "NPS Park Entrance on Lakeview Dr: 35.44871, -83.47716",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.72161,
+          35.47382
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-09-proctor-hazel-creek-ghost-town",
+        "order": 9,
+        "title": "Proctor Ghost Town (Hazel Creek)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1900s Ritter Lumber town reached only by boat across Fontana Lake or a multi-day hike • 1928 Calhoun House, dry-kiln ruins, and cemeteries • Wild trout on Hazel Creek",
+        "directions": "From Fontana Dam off NC-28, drive 1.5 mi to Fontana Village Marina on Fontana Lake to arrange a shuttle boat across the reservoir to the Hazel Creek boat landing (or paddle 5.5 mi across open water from Cable Cove Ramp). From the Hazel Creek landing, hike 0.6 mi up the wide gravel Hazel Creek Trail past the backcountry camp to the Calhoun House and the brick-and-concrete mill foundations of Proctor.",
+        "notes": "Once a booming 1,000-person Ritter Lumber town with a theater and band mill until Fontana Reservoir flooded its road in 1944. Walk 0.3 mi past the 1928 Calhoun House for concrete kiln walls, rusty steam pipes, and hilltop Proctor Cemetery.",
+        "gearTips": "GSMNP backcountry permit for camping at Site #86 (Proctor), dry bags if kayaking Fontana Lake, wading boots for trout streams, and bear-hang cordage.",
+        "secondaryCoords": "Fontana Village Marina Shuttle Launch: 35.43720, -83.79980",
+        "warning": "Remote boat-access wilderness with zero cell; afternoon winds whip Fontana swells.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.10986,
+          35.30093
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-10-judaculla-rock-petroglyphs",
+        "order": 10,
+        "title": "Judaculla Rock Ancient Petroglyphs",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "SCENIC",
+        "categoryLabel": "Petroglyph Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Soapstone boulder with over 1,500 prehistoric carvings • Cherokee site tied to the giant Tsul'kalu • Quiet Caney Fork valley backroad",
+        "directions": "From Sylva, take NC-107 South for 6.5 mi past Cullowhee to East LaPorte, then turn left onto Caney Fork Rd (SR 1737). Follow Caney Fork Rd for 4.5 mi through valley farmland and turn right onto Judaculla Rock Rd (SR 1740). Drive 0.6 mi to the small gravel county preserve pullout on the right at 552 Judaculla Rock Rd.",
+        "notes": "Dated 2,000–3,000 years old and linked to Cherokee lore of the giant Tsul'kalu, this 22-ft soapstone boulder carries 1,500+ carvings and bowl-quarry scars. Hit morning or late-afternoon raking light from the boardwalk without touching the stone.",
+        "gearTips": "Polarized sunglasses and telephoto lens for photographing faint engravings from the wooden viewing deck; pack a picnic for Caney Fork valley.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.92004,
+          35.84752
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-11-old-nc-105-rim-camps",
+        "order": 11,
+        "title": "Old NC-105 (Kistler Memorial Hwy) Rim Camps",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Dispersed Rim Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "13-mile washboard gravel road on the west rim of Linville Gorge • Dispersed truck camps with sunrise views of Table Rock and Hawksbill • Direct access to west-rim gorge trails",
+        "directions": "From Marion, take US-70 East to NC-126 East along Lake James for 12.4 mi, then turn left onto Fish Hatchery Rd (SR 1238 / Old NC-105) at 35.74800, -81.91600. Climb north up the rough, heavily rutted gravel shelf road for 6.9 mi to the mid-rim dispersed campsites near Wiseman's View spur (or enter from the north off NC-183 near Linville Falls at 35.93250, -81.92800).",
+        "notes": "Carved along Linville Gorge's west rim, this 13-mi gravel track offers permit-free roadside truck camps outside the wilderness line (inside the gorge needs May–Oct weekend permits) with mist rising 1,400 ft off the river at dawn.",
+        "gearTips": "High-clearance AWD/4WD with durable tires, leveling blocks for sloped pullouts, full water supply (no water on rim), and offline Linville Gorge maps.",
+        "secondaryCoords": "South Entrance (NC-126): 35.74800, -81.91600 | North Entrance (NC-183): 35.93250, -81.92800",
+        "warning": "Rough washboards and post-Helene slope work—check Grandfather District alerts first.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.9052,
+          35.9248
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-12-babel-tower-linville-gorge",
+        "order": 12,
+        "title": "Babel Tower Spire & Trail (Linville Gorge)",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Spire & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Quartzite rock nose jutting into a horseshoe bend of the Linville River • 900-ft descent into the gorge • Rapids directly below",
+        "directions": "From the Linville Falls area, take NC-183 South for 1.8 mi and turn left onto unpaved Old NC-105 (Kistler Memorial Hwy) at 35.93250, -81.92800. Drive south on rough gravel Old NC-105 for 1.6 mi to the small, easily missed Babel Tower Trailhead pullout on the left (35.93045, -81.91054). Hike steeply southeast 1.2 mi down the unblazed, eroded wilderness spur onto the narrow rock nose of Babel Tower (35.92480, -81.90520) above the Linville River horseshoe.",
+        "notes": "Rim overlooks gaze down into Linville Gorge; Babel Tower puts you right inside a horseshoe bend framed by cliff walls on three sides. The walk down feels easy—the 900-ft haul back to Old NC-105 punishes anyone light on water.",
+        "gearTips": "Offline Avenza/LGMaps Linville Gorge topo (trails are unblazed in wilderness), grippy approach shoes, trekking poles, and 3L water.",
+        "secondaryCoords": "Babel Tower Trailhead (Old NC-105): 35.93045, -81.91054",
+        "warning": "Unmaintained trail with sheer unprotected drops, blowdowns, and warm-ledge rattlers.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.90257,
+          35.83139
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-13-shortoff-mountain-rim",
+        "order": 13,
+        "title": "Shortoff Mountain Rim & Primitive Camps",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Cliff-Rim Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Cliff-edge campsites 1,600 ft above Lake James and the Linville River mouth • Pitch-pine ridge scarred by wildfire • Open sunset and night-sky views along the rim",
+        "directions": "From Morganton, follow NC-126 West for 10.7 mi to Wolf Pit Rd (SR 1244) and turn right. Drive 1.2 mi up narrow gravel Wolf Pit Rd past private cabins to the tiny dead-end parking area at 35.82413, -81.88941 (strictly obey no-parking signs on private shoulder). Climb steeply 1.7 mi northwest up the Mountains-to-Sea / Shortoff Trail onto the open cliff ledges and push north along the rim to the Shortoff Mountain summit clearing (35.83139, -81.90257).",
+        "notes": "Shortoff caps Linville Gorge's south end with a mile of sheer cliff and sandy tent pads tucked behind wind-bent Table Mountain pines. The seasonal pond often goes murky by August, so haul your own water up from Wolf Pit.",
+        "gearTips": "USFS Linville Gorge Wilderness camping permit (required Fri–Sun nights May–Oct), 4L water capacity, wind-rated tent stakes, and bear-hang kit.",
+        "secondaryCoords": "Wolf Pit Trailhead Parking: 35.82413, -81.88941",
+        "warning": "Tiny Wolf Pit lot fills before 8 AM (strict towing); bare rock rim draws lightning.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.80431,
+          36.01394
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-14-hunt-fish-falls",
+        "order": 14,
+        "title": "Hunt-Fish Falls (Lost Cove Creek)",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Falls & Swim Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Boulder-ringed swimming hole under a split 15-ft granite chute • Lost Cove Creek in the Wilson Creek drainage • Hunt-Fish Sidekick Falls a few steps away",
+        "directions": "From Linville, take NC-181 South for 1.8 mi, turn left onto Pineola Rd (SR 1511) for 2.2 mi, then go right onto Edgemont Rd / FR 464 (narrow rough gravel). Wind down FR 464 for 6.5 mi past Gragg Prong to the small roadside pullout at the signed Hunt-Fish Falls trailhead (36.00755, -81.80102). Hike 0.6 mi steeply down the rocky forest path to Lost Cove Creek.",
+        "notes": "Tucked miles from pavement on Lost Cove Creek above Gragg Prong, this split 15-ft granite chute feeds a cold, boulder-ringed swimming hole. Keep pushing upstream on the Lost Cove Loop for wild trout and quiet creekside tent spots.",
+        "gearTips": "AWD/high-clearance vehicle for rocky FR 464, sticky rubber water shoes, towel, and offline map (zero cell coverage in Wilson Creek gorge).",
+        "secondaryCoords": "FR 464 Trailhead Pullout: 36.00755, -81.80102",
+        "warning": "Check post-Helene FR 464 road alerts first; boulders get slick and creek flashes.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.86366,
+          35.96022
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-15-upper-creek-falls-slide",
+        "order": 15,
+        "title": "Upper Creek Falls & Natural Rock Slide (Pisgah NF)",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Multi-Tier Falls & Slide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "80 ft of stacked cascades & deep plunge pool • Natural lower rock slide (open post-Helene) • Compact 1.5-mi Pisgah loop",
+        "directions": "From Morganton, drive north on NC-181 for 21.5 mi toward Jonas Ridge (about 6.4 mi north of Brown Mountain Overlook and 4.3 mi south of Pineola). Pull into the signed Upper Creek Falls gravel lot on the left (west) side of NC-181 (35.95994, -81.86103). Take the loop counterclockwise: bear right at the fork to reach the upper cascades first, then descend steeply to the main 40-foot falls and swimming pool (35.96022, -81.86366).",
+        "notes": "Reopened cleanly after Helene while nearby Harper Creek stayed shut, this compact 1.5-mi loop delivers 80 ft of stacked cascades and a smooth lower granite chute into a deep plunge pool. Hit a sunny weekday morning to beat swimmers.",
+        "gearTips": "Sticky-rubber water shoes for algae-slick granite banks, tough swim shorts, dry bag, and trekking poles for the steep, eroded climb back out from the lower pool.",
+        "secondaryCoords": "NC-181 Upper Creek Falls Trailhead: 35.95994, -81.86103",
+        "warning": "Never climb or jump off wet upper granite lips; stay out in muddy storm runoff.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.76139,
+          35.98528
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-16-mortimer-ghost-town-ruins",
+        "order": 16,
+        "title": "Mortimer Flood-Wiped Ghost Town Ruins",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete foundations, stone steps, and rusted mill gears from a 1900s lumber town • Wrecked by floods in 1916 and 1940 • 1930s CCC stonework along Wilson Creek",
+        "directions": "From Lenoir, take NC-90 West for 14.8 mi into Collettsville, turn right onto Adako Rd for 2.8 mi, then continue onto Brown Mountain Beach Rd / FR 464 following Wilson Creek upstream for 8.6 mi to Old Mortimer near Mortimer Campground (35.98528, -81.76139). Park in the public Pisgah National Forest pullouts near the old CCC work center and explore the streamside woods on foot.",
+        "notes": "Mortimer once held 800 residents, a band sawmill, bank, and rail line before the 1916 and 1940 floods wiped it clean. Peer into rhododendron along Thorps and Wilson creeks for concrete turbine blocks, abutments, and 1930s CCC stonework.",
+        "gearTips": "Sturdy boots for wading through brush and tangled briars, camera, and offline map to verify USFS vs. scattered private residential lots nearby.",
+        "secondaryCoords": "Wilson Creek Visitor Center (Brown Mtn Beach Rd): 35.91540, -81.74950",
+        "warning": "Check Grandfather District alerts for Helene repairs; stay off private cabins nearby.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.40222,
+          36.07083
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-17-lost-cove-ghost-town",
+        "order": 17,
+        "title": "Lost Cove Settlement (Nolichucky Ghost Town)",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Isolated Mountain Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Roadless 1860s–1957 Nolichucky ghost settlement • Collapsing cabins, iron stoves & hilltop cemetery • Steep foot-only forest approach",
+        "directions": "From Burnsville, take US-19W North for 14.2 mi toward the Tennessee line, turn right onto NFSR 278 (Flattop Mountain Rd) near Spivey Gap, and follow forest road signage toward the Bearwallow gate / Lost Cove Trail #196 trailhead (verify seasonal gate status with Appalachian Ranger District at 828-689-9694). Descend the yellow-blazed Lost Cove Trail #196 steeply 2.5 mi (940 ft drop) directly into the hollow ruins.",
+        "notes": "Founded during the Civil War and abandoned in 1957, Lost Cove never saw a paved road or power line—supplies came up a mule path from the gorge below. Winter leaf-off reveals stone chimneys, Model-A frames, and hand-carved graves on Pisgah NF.",
+        "gearTips": "Trekking poles for the steep 940-foot climb back out, offline USGS topo map, gaiters in snake season, and 3L water.",
+        "secondaryCoords": "Poplar Boat Launch (Reopened Nolichucky Access): 36.07720, -82.34890",
+        "warning": "Never cross active CSX tracks; call Appalachian District (828-689-9694) for Helene status.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.0804,
+          36.09984
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-18-grassy-ridge-bald",
+        "order": 18,
+        "title": "Grassy Ridge Bald (Roan Highlands)",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "High-Elevation Appalachian Bald",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "6,184-ft grassy bald with 360-degree views • Catawba rhododendron blooming mid-June • Longest run of grassy balds in the Appalachians, good for backpacking",
+        "directions": "From Bakersville, drive north on NC-261 for 12.6 mi all the way up to Carvers Gap (elevation 5,512 ft) on the NC/TN state line and park in the Pisgah/Cherokee National Forest lot. Hike northbound on the white-blazed Appalachian Trail across Round Bald and Jane Bald for 2.1 mi, then take the right-hand spur trail 0.5 mi south to the rock-cairn summit of Grassy Ridge Bald.",
+        "notes": "Leave Round Bald's day-hike crowd behind and push onto this wind-swept 6,184-ft NC meadow looking out to Grandfather Mountain and the Blacks. Purple rhododendron and flame azalea peak mid-June; October nights run cold and razor-clear.",
+        "gearTips": "Windproof shell and warm hat even in July (temps run 20°F cooler than valleys), headlamp, and freestanding tent if camping below the bald crest.",
+        "secondaryCoords": "Carvers Gap Parking (NC-261 State Line): 36.10620, -82.11040",
+        "warning": "Zero shelter from lightning or 50-mph storms; Carvers Gap fills before dawn in June.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.57862,
+          36.42581
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-19-three-top-mountain",
+        "order": 19,
+        "title": "Three Top Mountain Knife-Edge Ridge",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Amphibolite Crag",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "5,020-ft amphibolite ridge on Ashe County state game land • Unmarked scramble along cliff ledges, few people • Rare high-elevation plants and views over the New River valley",
+        "directions": "From West Jefferson, take NC-88 West for 9.5 mi to Creston, turn right onto Three Top Rd (SR 1100), and drive 2.7 mi to the signed NC Wildlife Resources Commission Game Land gravel pullout near the old logging road turnoff (36.42040, -81.60120). Follow the rough unsigned logging track uphill 1.6 mi to the main ridge, then bear east on the rough social path up the rocky crest to Big Rock summit.",
+        "notes": "Unblazed public game land protecting rare calcium-rich amphibolite outcrops in Ashe County. The final push to 5,020-ft Big Rock is a hands-on scramble along narrow exposed cliffs opening views all the way to Mount Rogers and Elk Knob.",
+        "gearTips": "Offline GPS track, blaze-orange vest/hat during NC deer and turkey hunting seasons, grippy trail shoes, and gardening gloves for rhododendron scrambles.",
+        "secondaryCoords": "Game Land Logging Road Access: 36.42040, -81.60120",
+        "warning": "Active Game Land—wear blaze orange in hunt seasons; unmarked trails and sheer cliffs.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.05773,
+          35.39581
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-21-dickey-bell-4x4-trail",
+        "order": 21,
+        "title": "Dickey Bell 4x4 Trail (Uwharrie OHV #91)",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Technical 4x4 Overland Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Rocky boulder-garden hill climb on 500-million-year-old Uwharrie ridges • Legal USFS OHV trail with dispersed camps nearby • Piedmont forest views near the summit shelf",
+        "directions": "From Troy, take NC-109 North for 10.6 mi to Eldorado Outpost (stop here for your required $5/day USFS OHV pass). Continue 0.4 mi north on NC-109, turn left onto Mullinix Rd (FR 576) for 2.1 mi, then turn left on gravel Reservation Rd (FR 553) to the signed southern trailhead of OHV Trail #91 (Dickey Bell) at 35.39581, -80.05773 (north terminus at 35.41794, -80.04925).",
+        "notes": "Steep off-camber rhyolite ledges and greasy Piedmont clay make Dickey Bell the main test piece of Uwharrie's OHV network. Run it midweek Apr–Dec to dodge weekend Jeep convoys, and grab free dispersed pullouts off FR 553.",
+        "gearTips": "USFS OHV day pass, low-range 4WD with rock sliders and skid plates, recovery strap, air compressor, and a spotter for the main rock ledge climb.",
+        "secondaryCoords": "Dickey Bell North Terminus: 35.41794, -80.04925",
+        "warning": "Uwharrie OHV closes Dec 16–Mar 31 annually; wet red clay turns slick in rain.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.94499,
+          35.61997
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-22-birkhead-mountains-wilderness",
+        "order": 22,
+        "title": "Birkhead Mountains Wilderness (Robbins Branch)",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Primitive Wilderness Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "5,160-acre wilderness on ancient volcanic hills • Free creekside tent pads with stone rings • Prehistoric rhyolite tool flakes on ridges",
+        "directions": "From Asheboro, drive west on US-64 for 6.2 mi, turn left onto NC-49 South for 2.8 mi, then turn right onto Lassiter Mill Rd (SR 1107). Follow Lassiter Mill Rd 2.3 mi, turn right onto gravel Thornburg Rd (SR 1138), and continue 1.1 mi to the signed Robbins Branch Trailhead lot on the left (35.61997, -79.94499). Hike south 2.4 mi on Robbins Branch Trail to the Camp 3 creek bottom.",
+        "notes": "An hour from the Triad, these eroded ancient volcanic hills shelter quiet boulder hollows, barred owls, and prehistoric rhyolite flakes (look, never take). Hike the 8-mi loop in November—and pack blaze orange during autumn Uwharrie hunts.",
+        "gearTips": "Water filter (creeks drop low in late summer), permethrin-treated pants for Piedmont ticks, blaze orange during hunting season, and topo map.",
+        "secondaryCoords": "Wilderness Core / Camp Junction: 35.60278, -79.92167",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.02442,
+          35.50114
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-23-russell-gold-mine-ruins",
+        "order": 23,
+        "title": "Russell Gold Mine Glory Holes & Ruins",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1800s Gold Mine Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1880s open-pit 'glory holes' cut into the Carolina Slate Belt • Stamp-mill foundations, ore dumps, and trenches under Piedmont forest • Inside the country's first gold-rush district",
+        "directions": "From Troy, drive north on NC-109 for 14.5 mi through Eldorado to Ophir Rd (SR 1303) and turn right. Follow Ophir Rd 1.8 mi, then turn left onto Coggins Mine Rd (SR 1301) and proceed roughly 2.0 mi north along the Uwharrie National Forest corridor toward Big Creek. Park strictly on verified public USFS pullouts and verify parcel boundaries on Outland Maps before walking the wooded ridges around 35.50114, -80.02442.",
+        "notes": "Before California's 1849 rush, NC led the country in gold—Russell ran a 40-stamp mill here in the 1880s and carved huge open glory holes. Hobbyists still hand-pan nearby Big Creek with USFS permission (no dredging or bank digging).",
+        "gearTips": "Outland offline parcel boundary overlay (critical!), sturdy boots, gold pan if checking public USFS gravel bars on Big Creek, and high-lumen flashlight.",
+        "secondaryCoords": "Nearby Coggins Mine Historic Shafts: 35.48680, -80.02030",
+        "warning": "Unfenced vertical shafts hide under pine straw; check Outland lines for private lots.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.2829,
+          36.39821
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-24-moores-wall-fire-tower",
+        "order": 24,
+        "title": "Moore's Wall Fire Tower & Quartzite Cliffs",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Tower & Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest point in the Sauratown Mountains (2,579 ft) • 1930s CCC stone-base lookout above 380-ft quartzite cliffs • 360-degree view from Pilot Mountain to the Blue Ridge",
+        "directions": "From Danbury, take NC-89 West for 1.8 mi, turn left onto Hanging Rock Park Rd, and drive 2.1 mi past the Visitor Center to the Lake Bathhouse parking lot. Take the blue-blazed Moore's Wall Loop Trail counter-clockwise for a steep 2.2-mi climb up hundreds of hand-laid stone steps to the lookout tower on Moore's Knob (36.39821, -80.28290).",
+        "notes": "While Hanging Rock's main cliff takes the crowds, this 800-ft climb to a 1930s CCC stone-base lookout stays far quieter, gazing from Pilot Mountain to the Blue Ridge. Loop down the north side past rock overhangs and laurel creeks.",
+        "gearTips": "Sturdy boots for steep rocky stone steps, 2L water, headlamp for sunrise starts, and binoculars for spotting peregrine falcons riding cliff thermals.",
+        "secondaryCoords": "Hanging Rock Lake Bathhouse Trailhead: 36.39410, -80.26830",
+        "warning": "Unfenced 380-ft sheer drops along Moore's Wall; leash dogs and avoid loose rim rock.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.29812,
+          36.40154
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-25-torys-den-cave-falls",
+        "order": 25,
+        "title": "Tory's Den Cave & Hidden Falls",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "WATERFALL",
+        "categoryLabel": "Historic Cave & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Rock-shelter cave said to have hidden Revolutionary War Loyalists • 100-ft Tory's Falls down mossy quartzite steps • Separate backroad trailhead on Hanging Rock's quiet north side",
+        "directions": "From Danbury, drive west on NC-89 for 5.0 mi, then turn left onto Charlie Young Rd (SR 2019). Follow winding Charlie Young Rd for 2.1 mi to the small gravel Tory's Den Trailhead lot on the left (36.40168, -80.29987). Hike 0.2 mi down the wooded spur: bear right for Tory's Falls, or scramble left down stone steps into the overhang of Tory's Den Cave.",
+        "notes": "Lore says Revolutionary War Tories hid stolen livestock in this boulder shelter before Patriot militia ambushed them. Tory's Falls runs thin most of the year—hit it right after winter or spring rain (watch slick steps and warm-weather copperheads).",
+        "gearTips": "Headlamp for peering into the deep rock crevices of Tory's Den, waterproof boots for wet mossy ledges, and wide-angle camera lens.",
+        "secondaryCoords": "Tory's Den Trailhead Lot: 36.40168, -80.29987",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06829,
+          36.3975
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-26-widow-creek-falls",
+        "order": 26,
+        "title": "Widow Creek Falls Natural Slide",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Rock Waterslide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft smooth granite slide into a clear swimming pool • Off the main Stone Mountain dome loop, a short walk from the road • Warm granite slabs for drying off",
+        "directions": "From Elkin, drive north on US-21 for 10.6 mi, turn left onto Traphill Rd (SR 1002) for 3.6 mi, then turn right onto John P. Frank Pkwy into Stone Mountain State Park. Continue 4.8 mi past the Visitor Center to the small pullout by the bridge over Widow Creek near the campground road (36.39656, -81.06705). Follow the 0.15-mi rocky path upstream to the slide.",
+        "notes": "Foothills locals skip the Stone Mountain dome climb to cool off here. The creek polished a gentle 25-ft granite slide into a waist-to-chest-deep laurel pool—stick to the main chute, skip flood runoff, and dry off on warm slabs.",
+        "gearTips": "Secure water sandals, durable swim shorts for sliding smooth granite, dry bag, and fly rod if fishing the nearby delayed-harvest trout waters on East Prong Roaring River.",
+        "secondaryCoords": "Widow Creek Bridge Pullout: 36.39656, -81.06705",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.27474,
+          35.88832
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-27-ray-mica-mine-rockhounding",
+        "order": 27,
+        "title": "Ray Mica Mine Pegmatite Rockhounding Dumps (Pisgah NF)",
+        "region": "Linville Gorge, Wilson Creek & High Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Public Mine Dumps & Rockhounding",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Free Pisgah NF pegmatite rockhounding dumps • Aquamarine, garnet, tourmaline & 'rum' mica • Black Mountains hollow south of Burnsville",
+        "directions": "From downtown Burnsville (US-19E), drive south on NC-197 (Pensacola Rd) for 0.7 mi, turn left onto Bolens Creek Rd for 1.4 mi, then turn left onto narrow uphill gravel Ray Mine Rd (35.88855, -82.28018). Climb ~0.5 mi to the small Pisgah National Forest pullout by the USFS boundary sign and hike the short mine trace up onto the quartz-and-feldspar tailings dumps (35.88832, -82.27474).",
+        "notes": "Worked from the 1880s through WWII, these public Pisgah pegmatite dumps still turn up free aquamarine, smoky quartz, almandine garnet, black tourmaline, and big 'rum' mica books. Hit the dumps right after a hard rain washes crystal faces clean.",
+        "gearTips": "Rock hammer, safety glasses (quartz shatters sharp!), leather gloves, small garden cultivator/screen, bucket, and check Appalachian Ranger District alerts for post-Helene road blowdowns.",
+        "secondaryCoords": "Ray Mine Rd Gravel Turnoff: 35.88855, -82.28018",
+        "warning": "Stay clear of vertical shafts and bat adits; surface hand tools only, no digging banks.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.09583,
+          35.61944
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-28-lockville-canal-ruins",
+        "order": 28,
+        "title": "Lockville Canal Locks & Powerhouse Ruins",
+        "region": "Uwharrie, Hanging Rock & Piedmont Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1850s Canal & Dam Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "1850s cut-stone navigation locks built to move Deep River coal toward Wilmington • Overgrown 1920s powerhouse ruins and spillway dam • Short foot trail and paddle on the Deep River",
+        "directions": "From Pittsboro, take US-15/501 South for 8.5 mi, turn left onto Old US-1 South toward Moncure for 2.8 mi, then turn right onto Lockville Rd (SR 1972) just north of the Deep River bridge. Follow Lockville Rd 0.4 mi to the Triangle Land Conservancy / White Pines & Lockville Park public river access lot. Walk upstream on the old canal towpath 0.3 mi to the granite lock chambers and powerhouse ruins.",
+        "notes": "Built of cut stone in 1852 to float coal barges past Deep River rapids, these locks later ran a gristmill and hydro plant before floods emptied town. Spring floods roar over the breached dam; late fall is best for tracing mossy millraces.",
+        "gearTips": "Grippy river boots, camera with polarizer for water reflections, and kayak if launching below the dam to paddle toward the Haw/Deep confluence.",
+        "secondaryCoords": "",
+        "warning": "Deadly hydraulic boil below Lockville Dam—stay clear of spillway and flooded locks.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.81507,
+          35.48546
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-29-shuckstack-fire-tower-smokies",
+        "order": 29,
+        "title": "Shuckstack 1934 Fire Tower (Fontana Dam Backcountry)",
+        "region": "Pisgah, Nantahala, Panthertown & Gorges",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Backcountry Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft 1934 steel lookout at 4,020 ft on the Appalachian Trail • 360-degree view over Fontana Lake and the roadless North Shore • 2,200-ft climb starting from the top of Fontana Dam",
+        "directions": "From Bryson City, take US-74 West 10.5 mi to NC-28 North and follow winding NC-28 for 24.5 mi to Fontana Dam Rd; turn right and drive 1.8 mi to the Fontana Dam Visitor Center / Appalachian Trail lot (35.45170, -83.80510; GSMNP parking tag required). Walk across the top of the 480-foot concrete dam on the white-blazed Appalachian Trail and climb 3.3 mi (2,100+ ft elevation gain) to the signed 0.1-mi spur to the Shuckstack summit (35.48546, -83.81507).",
+        "notes": "One of just three fire towers left in the Smokies, built by the CCC in 1934 above Fontana Dam. The 2,200-ft AT climb pays off with creaking stairs and sweeping views over Fontana Lake, Kuwohi, and empty Hazel Creek hollows.",
+        "gearTips": "GSMNP parking tag, 3L water (no reliable springs above Fontana Dam), trekking poles for the steep descent, windbreaker, and headlamp for sunrise or sunset climbs.",
+        "secondaryCoords": "Fontana Dam AT Trailhead Lot: 35.45170, -83.80510",
+        "warning": "Aged 1934 stairs shake with weathered cab planks—climb at own risk, never in storms.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.76132,
+          34.75991
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-30-neusiok-trail-oyster-point",
+        "order": 30,
+        "title": "Neusiok Trail — Oyster Point Swamp Shelter",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Coastal Swamp Backcountry Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "21-mi Croatan trail through swamp & salt marsh • Primitive wooden backpacker shelters • Coastal-plain pines & Neuse beaches",
+        "directions": "From Morehead City, drive west on US-70 for 5.2 mi to Newport, turn right onto NC-101 East for 3.8 mi, then turn left onto Mill Creek Rd (SR 1154) and continue 3.1 mi to the signed gravel Oyster Point Campground & Neusiok Trail southern terminus off FR 181 (34.75991, -76.76132). Hike north on the aluminum-blazed trail across boardwalks into cypress swamp toward the Copperhead Landing shelter (5.5 mi).",
+        "notes": "This 21-mi Croatan stretch of the Mountains-to-Sea Trail strings sandy Neuse beaches, cypress sloughs, and pocosin to wooden backpacker shelters. Hike late November through March—summer brings knee-deep mud, ticks, and fierce yellow flies.",
+        "gearTips": "Waterproof gaiters or quick-dry trail runners, heavy-duty DEET/permethrin, water filter (tannin water clogs filters quickly—carry a pre-filter), and hammock or freestanding tent.",
+        "secondaryCoords": "North Terminus (Pine Cliff Beach): 34.91290, -76.84030",
+        "warning": "Heavy cottonmouth/copperhead swamp habitat; check USFS blowdowns near Pine Cliff.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.14752,
+          34.92281
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-31-catfish-lake-fs126-pocosin",
+        "order": 31,
+        "title": "Catfish Lake Road (FS 126) Pocosin Wilderness",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Swamp Overland Track",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Miles of sand-and-mud Forest Service road past Carolina Bay lakes • Black bear, red-cockaded woodpecker, and alligator habitat • Empty roads well off the beach highways",
+        "directions": "From Maysville on US-17, drive northeast on US-17 for 3.6 mi, turn right onto NC-58 South for 2.1 mi, then turn left onto gravel Catfish Lake Rd (FS 126) into Croatan National Forest. Continue east-northeast on FS 126 past the Catfish Lake South Wilderness boundary toward the Catfish Lake shoreline access and Great Lake connector roads (34.92281, -77.14752).",
+        "notes": "Catfish Lake and Great Lake are Carolina Bays ringed by evergreen pocosin bog. Roll down the raised sand-and-limestone bed of FS 126 at dawn to spot 400-lb black bears crossing the road, osprey nests, and roadside ditch pitcher plants.",
+        "gearTips": "High-clearance 4WD, full-size spare tire (sharp limestone road rock punctures street tires), tow strap, binoculars, and plenty of fuel before leaving US-17.",
+        "secondaryCoords": "FS 126 Mid-Corridor Waypoint: 34.92000, -77.11000",
+        "warning": "Zero cell and flooded ruts trap 2WD cars after rain; active fall bear/deer dog hunts.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.96102,
+          34.72601
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-32-patsy-pond-carnivorous-flatwoods",
+        "order": 32,
+        "title": "Patsy Pond Carnivorous Plant Flatwoods",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "SCENIC",
+        "categoryLabel": "Carnivorous Plant Bog",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Limestone sinkhole ponds edged with pitcher plants and sundews • Fire-maintained longleaf pine savanna in Croatan National Forest • Quiet sandy loops just off NC-24",
+        "directions": "From Cape Carteret, drive east on NC-24 for 6.5 mi toward Morehead City (about 1.2 mi west of Croatan High School, directly across from the NC Coastal Federation headquarters). Turn left (north) into the signed sandy Patsy Pond Nature Trail gravel parking pullout at 34.72601, -76.96102 and hike the 1.9-mi outer savanna loop around the ephemeral sinkhole ponds.",
+        "notes": "Frequent USFS prescribed burns keep brush low around these Croatan sinkhole ponds, letting yellow and purple pitcher plants, sundews, and orchids thrive (stay on sandy footpaths—taking plants is illegal). Spring evenings roar with tree frogs.",
+        "gearTips": "Macro camera lens, waterproof trail shoes for damp savanna margins, bug spray, and binoculars for canopy birding.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.2995,
+          34.09303
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-33-green-swamp-venus-flytraps",
+        "order": 33,
+        "title": "Green Swamp Preserve (Wild Venus Flytrap Savanna)",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Venus Flytrap Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Wild Venus flytraps in their native range • 14+ carnivorous species incl. pitcher plants • 17,000-acre Nature Conservancy savanna",
+        "directions": "From Supply on US-17, turn north onto NC-211 and drive 5.6 mi through flat pinewoods to the small gravel Nature Conservancy trailhead pullout on the left (west) side of NC-211 (34.09303, -78.29950). Follow the narrow 1.3-mi out-and-back dirt and boardwalk path through the pocosin edge into the open, fire-blackened longleaf savanna.",
+        "notes": "Wild Venus flytraps grow only within ~75 mi of Wilmington, and Green Swamp holds some of the densest colonies left. Look for tiny red traps in wiregrass beside the boardwalk—white blooms peak late May–early June (poaching is a Class H felony).",
+        "gearTips": "Kneepads or macro lens to shoot tiny 2-inch flytraps from the trail edge, waterproof boots, tick repellent, and sun hat.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.91364,
+          35.84588
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-34-roanoke-barred-owl-roost",
+        "order": 34,
+        "title": "Roanoke River — Barred Owl Roost Swamp Platform",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Paddle-In Swamp Platform",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Raised wooden camping platform over flooded cypress-tupelo swamp • Canoe or kayak access only, up Lower Deadwater Creek • Barred owls, beavers, and tree frogs after dark",
+        "directions": "From Jamesville off US-64, drive north 0.3 mi on Astoria St to the NCWRC Jamesville Boat Ramp on the Roanoke River. Paddle downstream 1.4 mi, turn right into Devil's Gut, and continue about 1.6 mi into Lower Deadwater Creek (small white reflective diamonds are nailed to cypress trunks) to the Barred Owl Roost platform at 35.84588, -76.91364.",
+        "notes": "Roanoke River Partners maintains this paddle-in 16x16 deck with boat slip and privy amid towering buttressed bald cypress. Book online to claim the entire swamp platform for the night—barred owls call till dawn mist rolls in.",
+        "gearTips": "Advance Roanoke River Partners platform reservation, freestanding tent (cannot stake into deck planks—bring paracord to tie off to eyebolts), dry bags, and all drinking water.",
+        "secondaryCoords": "Nearby Cypress Cathedral Platform: 35.85770, -76.88353",
+        "warning": "Check USGS Jamesville gauge—upstream dam releases flood creeks and speed current.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.24054,
+          34.60312
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-35-three-sisters-ancient-cypress",
+        "order": 35,
+        "title": "Three Sisters Swamp (2,600-Year-Old Cypresses)",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Cypress Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "2,600+ yr-old bald cypresses (oldest in the East) • Tea-colored braided blackwater channels • Boat-only unlogged swamp sloughs",
+        "directions": "From Burgaw, drive west on NC-53 for 15.8 mi, turn right onto NC-210 West for 5.2 mi, then follow Ivanhoe Rd south into the crossroads of Ivanhoe to the public Black River Boat Ramp (34.60312, -78.24054). Launch a kayak or canoe downstream into the braided channels of the Black River floodplain toward Three Sisters Swamp (roughly 3–5 mi downriver depending on water level, taking out at Beatty's Bridge).",
+        "notes": "Tree-ring coring dated living bald cypresses here back to around 605 BCE—Eastern North America's oldest trees, skipped by loggers for twisted hollow heartwood. Individual locations stay quiet; paddle the tea-dark sloughs slowly at 4–7 ft.",
+        "gearTips": "Kayak or tandem canoe, offline GPS breadcrumb tracker (braided swamp sloughs are easy to get lost in), polarized sunglasses, and dry bags.",
+        "secondaryCoords": "",
+        "warning": "Braided maze channels with zero cell; check Tomahawk gauge (4–7 ft) and skip floods.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.70405,
+          36.44182
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-36-merchants-millpond-lassiter-swamp",
+        "order": 36,
+        "title": "Merchants Millpond — Lassiter Swamp Paddle Camps",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Paddle-In Cypress Swamp Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "200-yr-old cypress & tupelo gum millpond • Paddle-in Lassiter Swamp primitive camps • Rust-orange fall cypress & barred owls",
+        "directions": "From Gatesville, take NC-37 South for 2.1 mi, turn left onto US-158 East for 2.8 mi, then turn left onto Millpond Rd (SR 1403) and drive 1.4 mi to the Merchants Millpond State Park Visitor Center & Canoe Launch (36.43710, -76.70160). Paddle north across the open millpond and follow the numbered orange-and-white tree markers 1.5–2.5 mi deep into the flooded cypress maze of Lassiter Swamp (36.44182, -76.70405).",
+        "notes": "Dammed in 1811 to power a gristmill, this 760-acre millpond glows bright green with duckweed in summer. Book a paddle-in Lassiter Swamp camp in late October or November when cypress needles turn rust-orange and mosquitoes vanish.",
+        "gearTips": "NC State Parks backcountry canoe-camp reservation, headlamp with green/red filter, waterproof dry bags, bug net in warm months, and canoe rental or personal kayak.",
+        "secondaryCoords": "Millpond Canoe Launch & Visitor Center: 36.43710, -76.70160",
+        "warning": "Identical cypress channels—follow numbered markers and watch cottonmouths on knees.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.91713,
+          35.84239
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-37-buffalo-city-ghost-town",
+        "order": 37,
+        "title": "Buffalo City Ghost Town & Milltail Creek",
+        "region": "Croatan, Green Swamp & Roanoke River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Swamp Ghost Town & Wildlife Drive",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s logging & Prohibition moonshine ghost town • Now inside wild Alligator River NWR • Black bears, red wolves & gators on Milltail Creek",
+        "directions": "From Manns Harbor (just west of Roanoke Island), drive west on US-64 for 11.4 mi across the Dare County mainland peatlands, then turn left (south) onto gravel Buffalo City Rd at the signed Alligator River National Wildlife Refuge entrance (35.86758, -75.91892). Follow the raised canal-side dirt road 2.5 mi south past pocosin to the ghost-town site and Milltail Creek canoe launch (35.84239, -75.91713).",
+        "notes": "Once a 3,000-person logging hub and Prohibition's rye-whiskey moonshine capital before federal raids and the Depression emptied it, Buffalo City now hides canal pilings, rusted iron, black bears, and gators inside Alligator River NWR (no cell; fierce Apr–Oct bugs).",
+        "gearTips": "Binoculars and telephoto lens for bears and critically endangered red wolves at dusk, kayak for paddling Milltail Creek, and strong DEET insect repellent.",
+        "secondaryCoords": "US-64 Buffalo City Rd Entrance: 35.86758, -75.91892",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.06194,
+          35.06778
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-38-portsmouth-village-ghost-town",
+        "order": 38,
+        "title": "Portsmouth Village Ghost Town (North Core Banks)",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Barrier Island Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1753 Outer Banks ghost port in Cape Lookout NS • 1894 Life-Saving Station, church & store • Boat from Ocracoke or 18-mi 4x4 beach run",
+        "directions": "From Ocracoke Village on Ocracoke Island, book the seasonal passenger boat shuttle across Ocracoke Inlet (roughly 20 min crossing to Doctor's Creek dock on Portsmouth Island) OR take the Morris Marina vehicle ferry from Atlantic, NC to Long Point and drive a true 4WD rig 18 miles north along the roadless North Core Banks sand beach directly to Portsmouth Village (35.06778, -76.06194).",
+        "notes": "Founded in 1753 as a busy lightering port until an 1846 hurricane opened Hatteras Inlet, Portsmouth lost its last year-round residents in 1971. Walk sandy live-oak lanes, climb the 1894 Life-Saving Station cupola, and haul all your own water and food.",
+        "gearTips": "Bug head-net and DEET (mosquitoes and greenhead flies can be severe April–October), all your drinking water, and recovery gear if driving North Core Banks.",
+        "secondaryCoords": "Portsmouth Methodist Church: 35.06972, -76.06361",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.25639,
+          34.89833
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-39-long-point-north-core-banks-4x4",
+        "order": 39,
+        "title": "Long Point 4x4 Primitive Surf Camp (North Core Banks)",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Barrier Island Beach Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "22 miles of undeveloped, ferry-in, 4WD-only barrier island • Legal tent and truck camping behind the dunes • Certified International Dark Sky Park; the Milky Way shows over the surf",
+        "directions": "From Beaufort, drive east on US-70 for 30.8 mi to Atlantic, NC and board the reserved Morris Marina / Kabin Kamps vehicle ferry (34.89720, -76.32410) across Core Sound to the Long Point landing on North Core Banks (34.89833, -76.25639), north of New Drum Inlet. Air down to 15–18 PSI at the ferry dock, follow the sand back road past the old cabin site to Ramp 20, and drive the beach (up to 22 miles) to pick a primitive dune camp.",
+        "notes": "With no pavement, power, or remaining cabins, North Core Banks is pure self-supported Dark Sky surf camping. Hit October–November for the fall red drum run, zero biting flies, cool nights, and wide shelling stretches up toward Portsmouth.",
+        "gearTips": "True 4WD with aired-down tires (15 PSI), shovel, traction boards, tow strap, sand-anchor tent stakes, extra 5-gallon fuel jerrycan, and complete self-sufficient water/food.",
+        "secondaryCoords": "Morris Marina Vehicle Ferry Dock (Atlantic, NC): 34.89720, -76.32410",
+        "warning": "Pricey island recovery only; obey bird/turtle closures and camp above high-tide wrack.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.59082,
+          34.65991
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-40-shackleford-banks-wild-horses",
+        "order": 40,
+        "title": "Shackleford Banks Wild Mustang Backcountry Camp",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Wild Barrier Island",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "9-mile roadless barrier island with over 100 feral Spanish Banker horses • Free boat-in primitive camping on the beach and in maritime forest • Good shelling on the shoals near Beaufort Inlet",
+        "directions": "From Beaufort or Harkers Island (End of Harkers Island Rd / SR 1335), launch a private boat or sea kayak across Back Sound or take an NPS-authorized passenger ferry to the western or eastern soundside landings on Shackleford Banks (island center 34.65991, -76.59082). Hike 0.5–1.5 mi across the maritime live-oak forest and dunes to pitch camp (no facilities or vehicles).",
+        "notes": "Over 100 Banker horses descended from 400-year-old Spanish shipwrecks roam nine roadless miles of marsh and dunes. Camp near the east end by Barden Inlet for sunrise behind Cape Lookout Lighthouse—haul every drop of water.",
+        "gearTips": "Minimum 1 gallon water per person per day, long sand tent stakes, windproof tent, dry bags, and bug spray for soundside marsh crossings.",
+        "secondaryCoords": "Eastern Island / Barden Inlet Vicinity: 34.62430, -76.51690",
+        "warning": "Stay 50 ft from wild horses (federal law); check strong Back Sound and Barden tides.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.49232,
+          35.71753
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-41-ss-oriental-shipwreck-boiler",
+        "order": 41,
+        "title": "SS Oriental Civil War Shipwreck Boiler",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Civil War Beach Shipwreck",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Rusted iron boiler of an 1862 Union transport sticking out of the surf • Graveyard of the Atlantic wreck visible from the Pea Island beach • Undeveloped National Wildlife Refuge shoreline",
+        "directions": "From Nags Head, drive south on NC-12 across the Marc Basnight Bridge over Oregon Inlet onto Hatteras Island and continue 7.2 mi through Pea Island National Wildlife Refuge to the Visitor Center / North Pond parking area (35.71753, -75.49232). Cross NC-12 carefully, take the sandy beach access walkover south of the lot over the dune line, and scan 120 yards offshore at low tide for the dark iron cylinder breaking the surf.",
+        "notes": "Chartered by the Union Army, the 200-ft iron steamer SS Oriental grounded in fog off Pea Island on May 16, 1862; all aboard survived. Over 160 years later her rusted boiler still clears low-tide swells and holds sea bass and sheepshead.",
+        "gearTips": "Binoculars or telephoto lens for spotting the boiler from the dunes, tide chart (best visibility at spring low tide), and windbreaker.",
+        "secondaryCoords": "Pea Island NWR Visitor Center Lot (NC-12): 35.71666, -75.49378",
+        "warning": "Deadly Pea Island rip currents and sharp submerged iron—never swim to the wreck.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55751,
+          35.83226
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-42-laura-a-barnes-shipwreck",
+        "order": 42,
+        "title": "Laura A. Barnes Schooner Wreck (Coquina Beach)",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Beached Schooner Shipwreck",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Oak hull ribs of 1921 four-masted schooner • Exposed in dunes behind Coquina Beach • Shifting sand reveals timbers after nor'easters",
+        "directions": "From Nags Head (Whalebone Junction), drive south on NC-12 for 6.4 mi past Bodie Island Lighthouse Road and turn left into the signed Coquina Beach public parking area (35.83226, -75.55751). Walk past the bathhouse toward the southern dune line on the sand footpath to see the weathered wooden framing and iron drift pins sticking out of the sand.",
+        "notes": "This 181-ft four-masted Maine schooner drove ashore in thick fog on June 1, 1921 (crew rescued safely). Shifting Coquina Beach sand buries and exposes the oak hull ribs month to month—check winter post-nor'easter reports and look without climbing the timbers.",
+        "gearTips": "Camera (low sun brings out the ribs in the sand), sandals for soft sand, and binoculars for winter humpback whales offshore.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.49154,
+          35.40656
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-43-little-kinnakeet-lifesaving-station",
+        "order": 43,
+        "title": "Little Kinnakeet 1874 Life-Saving Station",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Coastal Station",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "One of North Carolina's original seven 1874 U.S. Life-Saving Service stations • Shingled boathouse, 1904 main station, and cistern on open flats • Soundside stop most NC-12 drivers pass by",
+        "directions": "From Rodanthe on Hatteras Island, drive south on NC-12 for 12.8 mi through Salvo and past open marsh flats (about 2.1 mi north of Avon). Watch the right (sound/west) side of NC-12 for weathered silver-shingled buildings standing alone in the dunes and pull into the small gravel Cape Hatteras National Seashore pullout at 35.40656, -75.49154.",
+        "notes": "From 1874 to 1954, Surfmen launched heavy oar-powered surfboats from here into storm surf to pull crews off Diamond Shoals wrecks. Interiors stay closed during preservation work (respect barriers), but the quiet soundside flats glow at sunset.",
+        "gearTips": "Camera, windproof jacket, and bug spray if you stop near the Pamlico Sound marsh edge.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.82954,
+          36.39574
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-44-carova-4x4-sand-highway",
+        "order": 44,
+        "title": "Carova 4x4 Sand Highway & Wild Mustang Beach",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Beach & Wild Horses",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "11-mile 4WD-only Atlantic beach route north of NC-12's dead end • Colonial Spanish Mustangs grazing the dunes and back roads • Ends at the wooden horse fence on the Virginia line",
+        "directions": "From Kitty Hawk, drive north on NC-12 for 28.5 mi through Duck and Corolla until the paved road completely ends at the Corolla Beach Access Ramp (36.39574, -75.82954). Pull into the air-down lanes, drop tire pressures to 15–18 PSI, engage 4WD High, and drive 10.5 mi north along the open Atlantic sand highway all the way to the Virginia state-line fence at Carova (36.55430, -75.88560).",
+        "notes": "North of NC-12's dead end, 11 unpaved miles run straight to the Virginia horse fence. Drive low tide Oct–Apr for hard-packed sand, no seasonal parking permit, and Colonial Spanish Mustangs browsing between back-dune live oaks.",
+        "gearTips": "True 4WD (not low-slung AWD crossovers), tire pressure gauge/deflator, shovel, recovery strap, and Currituck County beach parking permit if stopping May–September.",
+        "secondaryCoords": "Carova / Virginia Border Horse Fence: 36.55430, -75.88560",
+        "warning": "Stay 50 ft from mustangs (heavy fines), obey beach speeds, and air down for soft sand.",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.92269,
+          33.96497
+        ]
+      },
+      "properties": {
+        "id": "nc-ag-45-fort-fisher-hermit-bunker-rocks",
+        "order": 45,
+        "title": "Fort Fisher Hermit's WWII Bunker & The Rocks",
+        "region": "Outer Banks, Cape Lookout & Shipwrecks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Bunker & 1880s Stone Jetty",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "WWII marsh bunker of the 'Fort Fisher Hermit' • 3-mi 1881 granite dam ('The Rocks') • Salt-marsh trail & Zeke's Island kayak views",
+        "directions": "From Carolina Beach, drive south on US-421 (Fort Fisher Blvd) for 5.8 mi past the NC Aquarium to the Fort Fisher State Recreation Area entrance and park at the Basin Trailhead lot off Loggerhead Rd (near 33.95340, -77.92900). Hike the sandy 1.1-mi Basin Trail north through maritime scrub to the concrete WWII bunker on the right (33.96497, -77.92269), or drive south to the end of US-421 at Battery Buchanan (33.95400, -77.92500) to walk out onto the historic stone jetty of 'The Rocks'.",
+        "notes": "Robert Harrill—the 'Fort Fisher Hermit'—lived off-grid in this WWII bunker from 1955 until 1972 (stay outside the crumbling interior). Pair the marsh trail with a kayak along the 1881 granite New Inlet Dam ('The Rocks'; watch slick barnacled gaps) toward Zeke's Island.",
+        "gearTips": "Bug spray for maritime marsh biting flies, sturdy shoes for climbing rough granite blocks on The Rocks, and kayak if exploring Zeke's Island tidal flats.",
+        "secondaryCoords": "Battery Buchanan / The Rocks Jetty: 33.95400, -77.92500",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Carolina)",
+        "stateCode": "nc"
+      }
+    }
+  ]
+}

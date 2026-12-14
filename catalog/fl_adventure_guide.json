@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "fl_adventure_guide",
+  "metadata": {
+    "title": "Outland Florida Adventure Guide",
+    "stateCode": "fl",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Florida",
+    "regions": [
+      "Ocala NF & North-Central Springs",
+      "Apalachicola & Panhandle Steeps",
+      "Withlacoochee, Caves & Ghost Towns",
+      "Everglades & Big Cypress Backcountry",
+      "Space Coast, Keys & Coastal Forts"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.6733,
+          29.2625
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-01-pats-island-ghost-town-long-cemetery",
+        "order": 1,
+        "title": "Pat's Island Ghost Town & Long Cemetery",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Pioneer Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "19th-century Big Scrub ghost settlement • Long Family Cemetery and pioneer water sinkhole • Real-world setting of Marjorie Kinnan Rawlings' The Yearling",
+        "directions": "From the SR 40 and SR 19 junction in Ocala National Forest, drive 5.9 mi north on SR 19 and turn left onto unpaved FR 10 (also signed FR 46 / Pat's Island Rd). Follow the sandy forest road 2.2 mi west to the Pat's Island Trailhead on your right, then hike the 4.5-mile Yearling Trail loop north into the oak hammock to the cemetery and old clearings.",
+        "notes": "Rising above Ocala sand-pine scrub, this hardwood hammock held pioneer cattle families from the 1850s to 1930s. Spot foundation pits, feral citrus, the old limestone drinking-well sink, and wrought-iron Long Cemetery graves—best Nov–Mar.",
+        "gearTips": "High-clearance vehicle helpful for loose sugar sand on FR 10; bring 2 L water, tick repellent, and offline topo maps.",
+        "secondaryCoords": "Pat's Island Trailhead: 29.24300, -81.65790",
+        "warning": "Active Ocala hunt zones border the trail fall–winter; wear orange and check burn alerts.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.69378,
+          29.22294
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-02-hidden-pond-juniper-prairie-wilderness",
+        "order": 2,
+        "title": "Hidden Pond (Juniper Prairie Wilderness)",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Wilderness Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Hike-in clear spring-fed sinkhole swimming pond • Free dispersed tent pads deep in sand-pine scrub • Remote overnight stop on the Florida National Scenic Trail",
+        "directions": "From Ocala, take SR 40 east 26.5 mi to the Juniper Springs Recreation Area entrance, or come from the north via SR 19 north 5.9 mi from SR 40 and left on FR 10 for 2.2 mi to Pat's Island Trailhead. Hike the orange-blazed Florida National Scenic Trail 4.6 mi north from SR 40 (or ~3.5 mi south from Pat's Island) across open rolling scrub to the signed blue-blazed spur down to the pond.",
+        "notes": "This clear sandy sinkhole sits deep in 14,277-acre roadless Juniper Prairie Wilderness with free slash-pine tent pads just off the water. Expect zero cell service and no piped water—filter and treat anything you pull from the pond.",
+        "gearTips": "Water filter (filter and treat pond water), bear canister or hang line, sand stakes, and sun protection for open scrub stretches.",
+        "secondaryCoords": "Pat's Island North Trailhead: 29.24300, -81.65790",
+        "warning": "Active black bear habitat—secure food; gators occasionally visit ponds (swim at own risk).",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.7075,
+          29.18361
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-03-fern-hammock-springs",
+        "order": 3,
+        "title": "Fern Hammock Springs",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Sand-Boil Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "20+ active white-sand boils in a clear 72°F spring basin • Shaded cabbage-palm hammock walk away from the main pool • Footbridge right over the undisturbed spring run",
+        "directions": "From Silver Springs, drive east on SR 40 for 22.8 mi into Ocala National Forest and turn left into Juniper Springs Recreation Area. Park at the back loop near the nature trailhead instead of the main swimming basin, then follow the shaded 0.5-mile hard-packed footpath west through cabbage-palm hammock to the wooden bridge over Fern Hammock Springs.",
+        "notes": "Skip the crowded stone pool at Juniper Springs for a flat half-mile palm hammock walk to 20+ white-sand vents churning under clear blue-green water. Swimming is off-limits to protect the fragile boils, keeping the water glass-clear for photos.",
+        "gearTips": "Polarized sunglasses or circular polarizing camera filter to cut surface glare over the sand boils, plus bug spray in warm months.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.90028,
+          29.37667
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-04-eureka-lock-unfinished-barge-canal-dam",
+        "order": 4,
+        "title": "Eureka Lock & Unfinished Barge Canal Dam",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Canal Infrastructure",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Completed 1960s concrete ship lock stranded in the woods • Abandoned Cross Florida Barge Canal relic • Ocklawaha River blackwater kayak launch right next door",
+        "directions": "From Ocala, take SR 40 east 11.2 mi to CR 315, turn left (north) on CR 315 for 10.6 mi to CR 316, then turn right (east) onto CR 316 toward Eureka. Cross the abnormally high concrete bridge over the Ocklawaha River and turn immediately north onto the Eureka East / Lock public access road, continuing 0.4 mi to the perimeter parking area.",
+        "notes": "Crews finished this concrete ship lock for the Cross Florida Barge Canal right before Nixon killed the project in 1971 to spare the Ocklawaha. Stay outside the locked chamber fences, marvel at the oversized bridge to nowhere, and paddle from Eureka East ramp.",
+        "gearTips": "Binoculars or telephoto lens for viewing the lock chamber from public perimeter paths, plus kayak gear if paddling the Ocklawaha.",
+        "secondaryCoords": "Rodman / Kirkpatrick Dam (10 mi north): 29.50417, -81.90972",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.99694,
+          30.00583
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-05-troy-spring-steamship-madison-wreck",
+        "order": 5,
+        "title": "Troy Spring & Steamship Madison Wreck",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Spring & Submerged Wreck",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Scuttled 1863 Confederate sidewheel steamship in 4–8 feet of clear water • 70-foot-deep first-magnitude karst spring boil • Quiet Suwannee River spring run at low river stages",
+        "directions": "From Branford, drive northwest on US-27 for 6.2 mi into Lafayette County and turn right (north) onto CR 425 (Troy Spring Rd). Follow CR 425 for 1.2 mi to the park gate on the left, continue 0.3 mi down the shaded lime-rock lane to the small lot, and walk 250 yards down the boardwalk stairs to the spring boil and run.",
+        "notes": "In 1863 Confederate Capt. James Tucker scuttled the 125-ft steamboat Madison up this spring run; her oak ribs still rest plainly visible in 4–8 ft of 72°F water (look, never touch or salvage). Check the Branford gauge—high Suwannee water floods it dark.",
+        "gearTips": "Mask, snorkel, fins, and waterproof dive light; check USGS Suwannee River gauge levels at Branford before driving out.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.68306,
+          30.33917
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-06-big-shoals-class-iii-rapids-bluff-overlook",
+        "order": 6,
+        "title": "Big Shoals Class III Rapids & Bluff Overlook",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Gorge & Rapids Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Florida's only Class III whitewater rapids • 80-foot limestone bluffs overlooking the Suwannee River • Quiet pine-needle singletrack along the gorge rim",
+        "directions": "From I-75 Exit 439 near White Springs, take SR 136 east 2.5 mi into White Springs, turn left onto US-41 north for 0.8 mi, then right onto CR 135 north for 1.8 mi. Turn right onto SE 94th Blvd (Big Shoals State Park Big Shoals entrance) and follow the park road 1.4 mi to the trailhead lot; hike 1.0 mi along the Woodpecker and Big Shoals trails to the rocky overlook.",
+        "notes": "Below 80-ft mossy bluffs, the dark Suwannee churns over jagged karst ledges into Florida's only Class III rapids when the White Springs gauge reads 59–61 ft. Dry low-water spells let you walk right out on fossil-pocked rock shelves.",
+        "gearTips": "Grippy trail shoes for slick wet limestone; check the USGS Suwannee River at White Springs gauge before putting a kayak in.",
+        "secondaryCoords": "",
+        "warning": "Class III undercut hydraulics—experienced paddlers only; stay back from crumbling bluffs.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.66694,
+          30.25472
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-07-falling-creek-falls",
+        "order": 7,
+        "title": "Falling Creek Falls",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Limestone Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare 10-foot true Florida waterfall over Suwannee limestone ledges • 1800s water-powered grist mill karst gorge • Quiet 0.5-mile cypress boardwalk off CR 131",
+        "directions": "From I-10 Exit 303 north of Lake City, head north on US-441 for 1.8 mi, then turn right (east) onto NW Falling Creek Rd (CR 131). Drive 1.9 mi to the small Columbia County park entrance on the right just before the creek bridge. Follow the 0.5-mile elevated cypress boardwalk through flatwoods and bayhead swamp to the viewing deck above the falls.",
+        "notes": "True stepped waterfalls are unicorns in peninsular Florida, making this 10-ft Suwannee limestone ledge—once an 1800s grist-mill site—a fun local oddity. Stay on the 0.5-mi boardwalk and visit 24–72 hours after heavy rain when it runs tea-white.",
+        "gearTips": "Sturdy shoes, tripod for long exposures after rain, and mosquito spray in warm months.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.16583,
+          30.37889
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-08-columbus-ghost-town-confederate-earthworks",
+        "order": 8,
+        "title": "Columbus Ghost Town & Confederate Earthworks",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Civil War Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1840s Suwannee River steamboat port now covered in forest • Intact 1864 Confederate earthen trenches guarding the rail crossing • Sunken 1891 steamboat boiler shaft and Lime Sink Run trail",
+        "directions": "From Live Oak, drive west on US-90 for 13.0 mi toward Ellaville and turn right (north) onto 201st Path into Suwannee River State Park. Pay the iron-ranger fee, drive 0.6 mi to the river overlook and boat ramp lot, then hike the 0.7-mile Earthworks Trail and 1.2-mile Suwannee River Trail past the old ferry cut, Confederate trenches, and Columbus Cemetery.",
+        "notes": "Woods swallowed this 1840s Suwannee cotton port after railroads bypassed it, leaving 1864 earthen trenches (stay off the walls), a mossy pioneer cemetery, and at low water the iron boiler shaft of the 1891 steamboat City of Hawkinsville offshore.",
+        "gearTips": "Hiking boots, flashlight for inspecting karst sinks along Lime Sink Run, and bug spray near the river bottom.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.34639,
+          30.30931
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-09-leon-sinks-geological-area",
+        "order": 9,
+        "title": "Leon Sinks Geological Area",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Sinkholes & Natural Bridge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep wet and dry karst collapse sinkholes • Disappearing Fisher Creek and limestone Natural Bridge • Surface windows into a 30+ mile underwater cave system",
+        "directions": "From Tallahassee, drive south on US-319 (Crawfordville Hwy) for 5.5 mi past Capital Circle SW into Apalachicola National Forest. Turn right into the signed Leon Sinks Geological Area parking lot at 6605 Crawfordville Rd. Hike the 3.1-mile Sinkhole Trail and Crossover Loop past Big Dismal Sink, Hammock Sink, and the Natural Bridge.",
+        "notes": "Walk right above a 30+ mile underwater cave network where Big Dismal Sink drops nearly 80 ft to a still green pool and Fisher Creek vanishes under a limestone arch before resurfacing at Hammock Sink. Bring exact cash or digital pass for the USFS box.",
+        "gearTips": "Trail runners, 2 L water, bug spray, and $5 exact cash or digital pass for the USFS fee station.",
+        "secondaryCoords": "",
+        "warning": "No swimming, wading, or unpermitted diving—karst cave hydrology carries entrapment risk.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.98611,
+          30.46917
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-10-alum-bluff-garden-of-eden-steephead-ravines",
+        "order": 10,
+        "title": "Alum Bluff & Garden of Eden Steephead Ravines",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Bluff & Steephead Gorge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "135-foot vertical geological bluff above the Apalachicola River • Spring-eroded steephead ravines with mountain laurel • Ice Age refuge sheltering rare endemic Florida Torreya trees",
+        "directions": "From Bristol in Liberty County, drive north on SR 12 for 3.6 mi, turn left onto CR 270A (NW Garden of Eden Rd), and follow it 1.0 mi to The Nature Conservancy's Apalachicola Bluffs and Ravines Preserve trailhead lot on the left. Hike the demanding 3.75-mile round-trip Garden of Eden Trail across dry sandhills and steephead ravines to the Alum Bluff overlook.",
+        "notes": "Alum Bluff exposes a 135-ft sheer fossil-sand wall above the Apalachicola River—Florida's biggest geological cut. The trail drops into cool seepage steepheads harboring mountain laurel and endangered Florida Torreya trees; bring poles for sandy climbs.",
+        "gearTips": "Sturdy boots with ankle traction for steep sandy slopes, trekking poles, 2 L water, and binoculars for swallow-tailed kites.",
+        "secondaryCoords": "Garden of Eden Trailhead: 30.46790, -84.94220",
+        "warning": "Soft sand cliffs slump actively—stay behind the overlook fence and off the bluff face.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.52861,
+          30.72806
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-11-falling-waters-sinkhole-waterfall",
+        "order": 11,
+        "title": "Falling Waters Sinkhole Waterfall",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "WATERFALL",
+        "categoryLabel": "Karst Sinkhole Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Florida's tallest waterfall (73-foot vertical drop) • Plunges into a 100-foot-deep cylindrical limestone sink • Surrounding wooded karst chimneys and 1919 oil-well site",
+        "directions": "From I-10 Exit 120 at Chipley, take SR 77 south 1.8 mi, turn left (east) onto State Park Rd (CR 77A), and drive 1.3 mi to the Falling Waters State Park entrance. Park at the Sinkhole Trail lot and walk the 0.4-mile boardwalk loop past deep wooded karst chimneys to the multi-level overlook peering down into the waterfall cylinder.",
+        "notes": "Florida's tallest waterfall plunges 73 straight feet into a 100-ft cylindrical limestone chimney and disappears underground (stay inside boardwalk railings). Best winter through spring after Panhandle storms; check the 1919 oil-well site on Wiregrass Trail.",
+        "gearTips": "Wide-angle lens for shooting down the deep chimney, rain jacket after storms, and $5 park honor-box fee.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.34228,
+          29.74626
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-12-steinhatchee-falls",
+        "order": 12,
+        "title": "Steinhatchee Falls",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "WATERFALL",
+        "categoryLabel": "Limestone Cascade & Historic Ford",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Widest limestone shelf waterfall in Florida (3-to-5-foot drop) • Historic Native American and 1800s pioneer wagon ford • Quiet Big Bend blackwater paddle launch",
+        "directions": "From Cross City, take US-19/98 northwest for 14.5 mi into Taylor County, turn left (west) onto CR 358 toward Steinhatchee for 4.2 mi, then turn right onto SR 51 north for 0.9 mi. Turn right onto signed paved/gravel Steinhatchee Falls Rd and follow it 0.8 mi east to the Suwannee River Water Management District parking area beside the shoals.",
+        "notes": "This broad Suwannee limestone shelf drops 3–5 ft into dark tannin water under live oaks—once the main wagon ford for Native travelers, Jackson's troops, and pioneers. Go at low-to-moderate river levels (floods drown the ledge, and wet algae gets slick).",
+        "gearTips": "High-grip water shoes for slick wet limestone, kayak or canoe for the 3-mile float downstream toward Steinhatchee, and bug spray.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.68444,
+          30.65861
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-13-cypress-spring-holmes-creek-paddle-in",
+        "order": 13,
+        "title": "Cypress Spring (Holmes Creek Paddle-In)",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "SCENIC",
+        "categoryLabel": "Paddle-In Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Roadless bright-blue karst spring off Holmes Creek • 30-foot-deep limestone cave vent pumping ~60 million gal/day • Strictly paddle-only water access",
+        "directions": "From Vernon in Washington County, drive south on SR 79 for 1.6 mi and turn left (east) onto paved Culpepper Landing Rd (1.5 mi paddle downstream)—or launch at Cotton Landing off SR 79 (2.1 mi south of Vernon, left on Cotton Landing Rd 0.4 mi) and paddle 0.8 mi upstream on tannic Holmes Creek, then turn north up the clear 150-yard spring run.",
+        "notes": "Surrounded by private timberlands, this roadless 68°F spring pumps 60 million gallons a day out of a 30-ft cave mouth under cypress roots, drawing a sharp blue line against tea-brown Holmes Creek. Launch before 9 AM weekdays to beat rental crowds.",
+        "gearTips": "Kayak or canoe, mask and snorkel, drybag, water shoes, and a tow line if working upstream against Holmes Creek current.",
+        "secondaryCoords": "Cotton Landing Launch: 30.65028, -85.69139",
+        "warning": "Private posted banks—water-only access; stay in your boat or floating, never step ashore.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.5465,
+          30.4327
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-14-pitt-and-sylvan-springs-econfina-creek-gorge",
+        "order": 14,
+        "title": "Pitt & Sylvan Springs (Econfina Creek Gorge)",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "SCENIC",
+        "categoryLabel": "Gorge Springs & Paddle",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Pair of cold clear springs along a narrow limestone canoe gorge • Mossy Panhandle bluffs and submerged karst caves • Gateway to the upper Econfina spring-hopping run",
+        "directions": "From Panama City, head northeast on US-231 for 19.5 mi to Youngstown, turn left (west) onto SR 20 for 5.2 mi, then turn right (north) onto paved Econfina Rd (CR 388 / Strickland Rd connector). Drive 3.1 mi to the signed Pitt Spring Recreation Area parking lot on the left; Sylvan Spring sits a 300-yard walk or paddle across the bridge on the opposite bank.",
+        "notes": "Econfina Creek cuts a mossy limestone canyon fed by a dozen-plus cold Panhandle springs. Pitt and Sylvan make an easy roadside dip, or use Pitt as the takeout for the twisty cypress run from Walsingham Bridge (swift downed-log turns—seasoned paddlers only).",
+        "gearTips": "Short maneuverable kayak (10–12 ft) for tight Econfina strainer bends, snorkel mask, drybag, and river shoes.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.00963,
+          29.93814
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-15-fort-gadsden-prospect-bluff-earthworks",
+        "order": 15,
+        "title": "Fort Gadsden (Prospect Bluff) Historic Earthworks",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Remote 1814 Fort Earthworks",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Deep-woods 1814 British and Maroon fort earthworks • 1816 powder-magazine explosion crater and sunken moats • Quiet bluff clearing high above the Apalachicola River",
+        "directions": "From Sumatra on SR 65 in Apalachicola National Forest, drive south on SR 65 for 4.0 mi past Wright Lake and turn right (west) onto unpaved FR 129 (Brickyard Landing Rd). Follow FR 129 for 2.0 mi through wet pine flatwoods, then turn left at the brown Fort Gadsden sign onto FR 129-B for 0.8 mi to the gated trailhead and riverside clearing.",
+        "notes": "Built by the British in 1814 and defended by 300+ Maroons and Indigenous allies until an 1816 gunboat shot blew the magazine, then rebuilt by Jackson. Miles down sandy roads, octagonal ramparts, moats, and the crater sit under live oaks.",
+        "gearTips": "High-clearance vehicle recommended after rains (FR 129 ruts and puddles deeply), bug spray, and offline maps.",
+        "secondaryCoords": "Fort Gadsden Trailhead Gate: 29.94038, -85.01123",
+        "warning": "Zero cell service; FR 129 floods at Apalachicola high water—check USFS road alerts.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.79324,
+          29.83488
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-16-tates-hell-dwarf-cypress-swamp",
+        "order": 16,
+        "title": "Tate's Hell Dwarf Cypress Swamp",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Swamp & Bonsai Cypress",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "150-year-old stunted pond cypress trees under 15 feet tall • 202,000-acre Panhandle 4WD state forest road grid • Primitive camps at High Bluff and Cash Creek",
+        "directions": "From Carrabelle on US-98, cross the Carrabelle River bridge west 1.6 mi, turn right (north) onto CR 67 for 1.8 mi, then turn left (west) onto unpaved Whiskey George Rd into Tate's Hell State Forest. Follow Whiskey George Rd 2.3 mi, turn right onto Dwarf Cypress Rd following forest markers, and continue 1.9 mi to the Ralph G. Kendrick Boardwalk.",
+        "notes": "Named for 1875 farmer Cebe Tate, who got lost seven days hunting a panther, this 202,000-acre swamp's hardpan stunts 150-year-old cypress under 15 ft tall. Walk Kendrick Boardwalk, then drive dirt grades to High Bluff or Cash Creek camps.",
+        "gearTips": "4WD or high-clearance rig with full-size spare, recovery strap, offline map (hundreds of unmarked logging roads), and heavy DEET.",
+        "secondaryCoords": "",
+        "warning": "Zero cell signal; roads turn to deep sugar sand, mud, or floods—check FFS road and hunt alerts.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.55778,
+          30.17889
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-17-bradwell-bay-wilderness-swamp-crossing",
+        "order": 17,
+        "title": "Bradwell Bay Wilderness Swamp Crossing",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Extreme Swamp Bushwhack Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Florida Trail's wettest swamp slog • Never-logged 100-acre virgin slash pine island • 24,600 roadless backcountry acres",
+        "directions": "From Sopchoppy on US-319, drive north on CR 375 for 5.4 mi into Apalachicola National Forest, turn right (east) onto unpaved FR 348 for 2.1 mi, then turn left onto FR 329 to the Bradwell Bay West or Monkey Creek South Spur trailheads. Follow the orange Florida Trail blazes straight into the flooded cypress-gum interior.",
+        "notes": "This 24,600-acre roadless titi swamp cradles a 100-acre island of never-logged virgin slash pines. Even dry winters mean shin-deep dark wading over cypress knees, while wet springs push waist-deep—ditch waterproof boots, which just turn into buckets.",
+        "gearTips": "Quick-drain trail runners (never waterproof boots), trekking poles to probe submerged roots, drybags for electronics, and offline GPS track.",
+        "secondaryCoords": "Monkey Creek South Spur Trailhead: 30.14880, -84.54420",
+        "warning": "Skip solo in high water or without GPS—cottonmouths and hidden muck holes disorient fast.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.41821,
+          30.29901
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-18-fort-mcree-battery-233-perdido-spit",
+        "order": 18,
+        "title": "Fort McRee & Battery 233 — Wild Perdido Key Spit Ruins",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Hike/Kayak-Only Coastal Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "1898 Endicott and WWII concrete bunkers on roadless Perdido Key spit • 11-mile round-trip beach hike or 7-mile Big Lagoon kayak • Original 1834 brick Fort McRee washed offshore into the Gulf",
+        "directions": "From Pensacola, drive southwest on SR 292 onto Perdido Key and enter the Johnson Beach Unit of Gulf Islands National Seashore ($25 NPS fee / Interagency Pass). Drive to the eastern pavement turnaround (30.30150, -87.47700), then hike 5.5 mi east on Gulf sand (11 mi round-trip)—or launch a touring kayak at the Johnson Beach ramp on Big Lagoon and paddle ~7 mi east along the sheltered north shore to McRee Cove and Battery 233 (30.29901, -87.41821).",
+        "notes": "Skip Fort Pickens' paved lots for Perdido Key's wild tip—11 miles of unshaded beach or a solid Big Lagoon paddle. Hurricanes claimed the 1834 brick fort long ago, leaving WWII Battery 233 and 1898 concrete bunkers half-buried in dunes.",
+        "gearTips": "3+ liters of water (zero shade or fresh water on the 11-mile beach slog), sun hoody/hat, sturdy beach sandals or firm wet-tide stride, headlamp for concrete galleries, and marine VHF if kayaking.",
+        "secondaryCoords": "Johnson Beach Pavement Turnaround Trailhead: 30.30150, -87.47700",
+        "warning": "Exposed 11-mi sand heat; Pensacola Pass has violent currents and boat traffic—never swim it.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44303,
+          28.70911
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-19-dames-cave-and-peace-cave-citrus-tract",
+        "order": 19,
+        "title": "Dames Cave & Peace Cave (Withlacoochee)",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "SCENIC",
+        "categoryLabel": "Dry Karst Limestone Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare dry walk-in limestone caves on the Brooksville Ridge • Fern-draped karst collapse sinkhole with skylight rooms • Neighboring Peace Cave and Danger Cave along Trail 22",
+        "directions": "From Brooksville, drive north on US-98 for 11.2 mi, turn right onto SR 491 (S Lecanto Hwy) north for 3.6 mi, and watch closely on the east (right) side across from West Lone Court for the yellow forest gate and sandy shoulder pullout (28.70938, -82.45133). Step around the gate onto sandy Trail 22 heading east 0.45 mi to Dames Cave (28.70911, -82.44303), then trace the faint spur 0.25 mi north to Peace Cave.",
+        "notes": "Almost all Florida caves sit underwater, making these dry Brooksville Ridge limestone rooms a rare find. Dames opens inside a shaded sinkhole with natural skylights, while nearby Peace Cave needs a tighter crawl—hit weekday mornings to skip crowds.",
+        "gearTips": "Two independent headlamps per person, helmet, rugged gloves, knee pads, and grippy boots for damp sandy limestone.",
+        "secondaryCoords": "SR 491 Trailhead Pullout: 28.70938, -82.45133",
+        "warning": "Wild caves with loose rock, drops, and bats—never crawl solo; check Citrus hunt/burn closures.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.21333,
+          28.57472
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-20-silver-lake-croom-hard-rock-phosphate-pits",
+        "order": 20,
+        "title": "Silver Lake & Croom Hard-Rock Phosphate Pits",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Phosphate Mines",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s hard-rock phosphate mine craters and spoil ridges • Flooded blue-green limestone quarry pits under oak hammocks • Rolling Florida Trail loop along the Withlacoochee River",
+        "directions": "From I-75 Exit 301 (US-98/SR 50 east of Brooksville), take SR 50 east 1.4 mi to Croom-Rital Rd, turn left (north) for 3.9 mi, and turn right into Silver Lake Recreation Area in Withlacoochee State Forest. Park near the Cypress Glen or Silver Lake boat ramp and hike the yellow-and-orange Croom Hiking Trail loops north and west through the pitted mine ground.",
+        "notes": "During the 1890s–1918 phosphate boom, steam shovels blasted 40-ft craters across Croom and hauled ore out on rails that now form the Withlacoochee State Trail. A century of oak hammock now drapes jagged limestone pinnacles and turquoise quarry ponds.",
+        "gearTips": "Trail shoes with aggressive tread, mountain bike or daypack, 2 L water, and bug spray for river-bottom flats.",
+        "secondaryCoords": "Silver Lake Ramp & Trailhead: 28.57500, -82.21840",
+        "warning": "Brush hides steep 40-ft flooded quarry drops—stay on trails, skip pit swimming, check hunts.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.11334,
+          28.50145
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-21-richloam-general-store-cypress-tramways",
+        "order": 21,
+        "title": "Richloam General Store & Cypress Tramways",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Timber Town & 4WD Swamp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Preserved 1922 backcountry general store and post office • Miles of 4WD sandy swamp grades built on old cypress tramways • Gateway to 58,000-acre Richloam Tract and Green Swamp",
+        "directions": "From I-75 Exit 301, drive east on SR 50 for 8.6 mi to Tarrytown, turn south onto CR 471 for 3.2 mi, then turn right (west) onto Richloam-Clay Sink Rd. Follow the rural lane 2.7 mi to the weathered wood Richloam General Store (38219 Richloam-Clay Sink Rd), then continue west onto unpaved Richloam Tract grades (River Rd / Center Grade).",
+        "notes": "Once a 1920s cypress-logging hub, the 1922 general store still stands at the forest edge (select weekends), while 58,000-acre Richloam preserves raised narrow-gauge rail grades for high-clearance 4WD loops and hikes. Top off fuel off SR 50.",
+        "gearTips": "High-clearance 4WD for Richloam Tract dirt grades, recovery strap and boards, offline forest map, and a full tank of gas.",
+        "secondaryCoords": "",
+        "warning": "Interior grades flood deeply in summer with hub-deep sand or mud; check seasonal hunt dates.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.57713,
+          28.71271
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-22-the-crack-baird-creek-chassahowitzka",
+        "order": 22,
+        "title": "The Crack & Baird Creek Spring (Chassahowitzka)",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "SCENIC",
+        "categoryLabel": "Spring & Swimming Hole",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow limestone fissure spring at the dead-end of mangrove-lined Baird Creek • Clear 72°F paddle-only swimming hole • Nearby underwater cave arches at Seven Sisters Springs",
+        "directions": "From Homosassa Springs on US-19, drive south 5.5 mi to CR 480 (W Miss Maggie Dr), turn right (west) 1.8 mi to the Chassahowitzka River Campground public launch. Paddle 0.25 mi downriver past Seven Sisters Springs, turn sharply left (south) into narrow Baird Creek, and wind 0.7 mi upstream through mangroves and shallow sandbars until the creek dead-ends at The Crack.",
+        "notes": "Cold 72°F aquifer water pushes straight through a narrow limestone crack at the dead-end of mangrove-lined Baird Creek. Check tides first—dead low forces a wet boat drag, while rising mid-to-high tide floats you right in; launch at sunrise.",
+        "gearTips": "Kayak or SUP, snorkel mask, water shoes for wading shallow bars, drybag, and Chassahowitzka River tide chart.",
+        "secondaryCoords": "",
+        "warning": "Never free-dive into the fissure or Seven Sisters underwater caves without full cave cert.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.02667,
+          29.12361
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-23-atsena-otie-key-ghost-town-cedar-key",
+        "order": 23,
+        "title": "Atsena Otie Key Ghost Town (Cedar Key)",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Paddle-In Island Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1800s Faber Pencil Mill island town wiped out by the 1896 hurricane • Brick cistern walls, mill foundations, and shaded 1850s–1890s cemetery • 0.6-mile kayak crossing into Cedar Keys NWR",
+        "directions": "Take SR 24 west 22.5 mi from Otter Creek to the end of the road in Cedar Key, and launch from the public beach at City Park on 1st Street / G Street. Paddle 0.6 mi southwest across the boat channel to the sandy north beach landing on Atsena Otie Key (Cedar Keys NWR), then walk the 0.8-mile interior loop through cedar hammock to the ruins and graveyard.",
+        "notes": "Before an 1896 hurricane and 10-ft surge wiped it out, Atsena Otie was the original Cedar Key, anchored by the Faber Pencil Mill. Walk past weathered brick cisterns, mill foundations, and an 1850s–90s marble graveyard—pack strong bug spray.",
+        "gearTips": "Sea kayak or stable touring kayak, PFD and whistle (active boat channel crossing), strong mosquito and no-see-um spray, and tide/wind check.",
+        "secondaryCoords": "",
+        "warning": "Open Gulf crossing with swift tides and powerboats—skip winds over 12 kt; avoid rookery buoys.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.03919,
+          30.56717
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-24-alapaha-dead-river-sink-jennings-bluff",
+        "order": 24,
+        "title": "Alapaha Dead River Sink & Jennings Bluff Disappearing River",
+        "region": "Ocala NF & North-Central Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Disappearing Karst River Sink",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Entire Alapaha River reverses into a limestone cavern • Leaves 25 mi of riverbed bone-dry • Resurfaces miles south at Alapaha Rise",
+        "directions": "From Jasper in Hamilton County, drive north on US-41 roughly 8.5 mi toward Jennings, turn right (east) onto NW 25th Lane, and drive 2.0 mi to the SRWMD Jennings Bluff Tract gate on the left (30.56717, -83.03919). Hike or gravel-bike the quiet sand administrative roads down to the Dead River blind-valley swallet—or launch from the SRWMD Suwannee ramp off CR 751 and paddle 0.3 mi upriver to the mouth of Alapaha River Rise (30.43937, -83.08924; water access only, banks private).",
+        "notes": "At low-to-moderate flow, the entire Alapaha River reverses up a side channel and drops straight into a limestone cavern, leaving 25 miles downstream bone-dry until it resurfaces miles south on the Suwannee. Slick clay around the sink demands muck boots.",
+        "gearTips": "Waterproof muck boots (greasy limestone and clay slopes around Dead River Sink), offline map for SRWMD sand roads, bug spray, and kayak if checking Alapaha Rise off the Suwannee.",
+        "secondaryCoords": "Alapaha River Rise Mouth (Water Access Only): 30.43937, -83.08924",
+        "warning": "Lethal karst suction and slumping clay—never wade near the swallet; Alapaha Rise is private.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.12981,
+          29.64435
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-25-st-vincent-nwr-wild-barrier-island",
+        "order": 25,
+        "title": "St. Vincent NWR — Boat-Only Sambar Deer & Red Wolf Island",
+        "region": "Apalachicola & Panhandle Steeps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-Only Wild Barrier Island",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Roadless 12,490-acre barrier island refuge • Red wolf recovery island & 600-lb sambar deer • 9 mi of shell beach & 80+ mi of sand tracks",
+        "directions": "No bridges or public ferries serve St. Vincent Island—access is strictly by private boat, chartered shuttle, or experienced sea kayak across Indian Pass. From Port St. Joe, take US-98 east and CR 30A / CR 30-B to the public Indian Pass Boat Ramp (29.68323, -85.22223), cross ~0.4 mi east over swift Indian Pass to the refuge's west-end landing, and walk or bike miles of sandy interior roads toward the Gulf shore (29.64435, -85.12981).",
+        "notes": "No bridges, ferries, or buildings touch these 12,490 acres of dune forest, gator lakes, and nine miles of empty shell beach. Descendants of 600-lb Asian sambar deer released in 1908 roam alongside endangered red wolves—bring a fat-tire bike on your boat.",
+        "gearTips": "Shallow-draft boat or sea kayak (watch Indian Pass tidal rips), fat-tire bike if boating over, 3 L drinking water (zero facilities on island), heavy DEET/permethrin, and binoculars.",
+        "secondaryCoords": "Indian Pass Public Boat Ramp (CR 30-B): 29.68323, -85.22223",
+        "warning": "Closes completely for fall quota hunts (check USFWS dates); cross Indian Pass at slack tide.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.82611,
+          27.34639
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-26-peace-river-megalodon-fossil-bars",
+        "order": 26,
+        "title": "Peace River Megalodon Fossil Bars",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Hunting & Backcountry Paddle",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Miocene–Pleistocene gravel-bar fossil sifting along blackwater bends • Legal collecting for Megalodon shark teeth and dugong ribs • Quiet cypress-lined canoe run between Gardner and Brownville",
+        "directions": "From Zolfo Springs in Hardee County, drive south on US-17 for 6.5 mi to Gardner, turn left (east) onto paved CR 663 / Gardner Boat Ramp Rd, and go 0.8 mi to the public Peace River ramp. Launch a kayak or canoe and paddle 1 to 5 mi downstream toward Brownville Park (27.29770, -81.84620), probing exposed gravel bars whenever the USGS Arcadia gauge sits below 4.0 feet.",
+        "notes": "The Peace slices straight through ancient bone beds, washing Megalodon teeth, dugong ribs, and mammoth enamel onto gravel bars. Go winter–May when the Arcadia gauge drops below 4 ft, and sift dark pebble pockets just downstream of submerged logs.",
+        "gearTips": "Floating 1/4-inch mesh wooden/PVC sifter, short metal shovel, dive booties (broken glass and sharp shells), kayak, and $5 annual Florida Vertebrate Fossil Permit if keeping non-shark mammal fossils.",
+        "secondaryCoords": "Brownville Takeout Ramp: 27.29770, -81.84620",
+        "warning": "Active gator river—never dig into banks; non-shark vertebrate fossils need a state permit.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.06944,
+          27.59306
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-27-kissimmee-prairie-dark-sky-park",
+        "order": 27,
+        "title": "Kissimmee Prairie International Dark Sky Park",
+        "region": "Withlacoochee, Caves & Ghost Towns",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dark Sky Backcountry & Prairie",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Florida's first certified International Dark Sky Park (Bortle 2–3) • 54,000 acres of treeless dry prairie with dark horizons • 100+ miles of remote sandy hiking and gravel-bike trails",
+        "directions": "From Okeechobee, drive north on US-441 for 14.5 mi to CR 724 (NW 240th St), turn left (west) on CR 724 for 9.5 mi to NW 192nd Ave, then turn right (north) onto the 5-mile unpaved lime-rock entrance road (NW 192nd Ave / Prairie Park Rd) into Kissimmee Prairie Preserve State Park and the Astronomy Pad loop.",
+        "notes": "Five miles down a crushed-shell road lies Florida's largest surviving dry prairie—flat saw-palmetto horizons with a razor-sharp Milky Way on moonless winter nights. By day, bike or hike Military Trail for crested caracaras and grasshopper sparrows.",
+        "gearTips": "Red-light-only headlamps (strict white-light blackout on astronomy pads), star gear/binoculars, gravel bike or sturdy shoes, and advance ReserveAmerica bookings.",
+        "secondaryCoords": "",
+        "warning": "Strict red-light dark-sky etiquette; book pads months ahead for winter; summer trails flood.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.68444,
+          25.37361
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-28-nike-missile-site-hm-69",
+        "order": 28,
+        "title": "Nike Missile Site HM-69",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Nuclear Missile Base",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Most intact Cold War Nike-Hercules base in the U.S. • Blast berms, missile barns & dog kennels • Winter NPS ranger tours in Everglades",
+        "directions": "From Homestead, drive southwest on SR 9336 (Main Park Rd) 11.2 mi past the Ernest F. Coe Visitor Center into Everglades National Park. Turn right (north) onto paved Research Road (Nike Missile Site turnoff, 1.5 mi past Long Pine Key) and follow it 2.3 mi to the gated launch complex; check Ernest Coe Visitor Center for winter ranger-led interior access, or bike to the outer fence year-round.",
+        "notes": "Built after the 1962 Cuban Missile Crisis and kept on 15-minute nuclear alert until 1979, HM-69 preserves blast berms, barns, kennels, and a deactivated missile inside Barn A on Dec–Mar tours (bike to the fence year-round).",
+        "gearTips": "Check NPS winter ranger tour dates before driving out; bring sun hat, water, and telephoto lens if viewing off-season from the open road perimeter.",
+        "secondaryCoords": "",
+        "warning": "Gates stay locked outside Dec–Mar NPS tours—never climb fences; Everglades pass required.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.94774,
+          25.74647
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-30-pinecrest-ghost-town-loop-road",
+        "order": 30,
+        "title": "Pinecrest Ghost Town & Loop Road (CR 94)",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Swamp Ghost Town & Scenic Dirt Grade",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "24-mile rough unpaved swamp road lined with basking alligators • 1920s logging and Prohibition-era ghost town of Pinecrest • Tree Snail Hammock pullout tucked off the crushed-limerock grade",
+        "directions": "From Miami, drive west on US-41 (Tamiami Trail) 39 mi past Krome Ave to 40-Mile Bend (just past Shark Valley), and turn left (south) onto CR 94 (Loop Road)—or enter from the west at Monroe Station (milepost 51 on US-41). Follow the potholed unpaved limerock grade 11.5 mi to the Pinecrest clearing and Tree Snail Hammock pullout, continuing west back to US-41.",
+        "notes": "The original 1920s Tamiami Trail stranded Prohibition-era Pinecrest (rumored to hold an Al Capone lodge) inside Big Cypress when US-41 bypassed it. Twenty-four slow limerock miles wind past basking gators, barred owls, spoonbills, and Tree Snail Hammock.",
+        "gearTips": "High-clearance vehicle recommended for washboards and deep rainwater potholes, full-size spare tire, binoculars, and mosquito net.",
+        "secondaryCoords": "West Loop Road Entrance (Monroe Station): 25.86222, -81.09778",
+        "warning": "Respect private homestead drives along Pinecrest; watch for gators sunning on road shoulders.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.10053,
+          25.83156
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-31-gator-hook-trail-cypress-slog",
+        "order": 31,
+        "title": "Gator Hook Trail Cypress Slog",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Swamp Wading Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Shin-to-thigh-deep Big Cypress swamp wading route • Follows an abandoned 1940s cypress logging tramway • Bromeliad-packed cypress domes and Florida panther country",
+        "directions": "From Everglades City, drive east on US-41 (Tamiami Trail) 17.8 mi to Monroe Station, turn right (south) onto unpaved CR 94 (Loop Road), and drive 2.3 mi south to the small gravel Gator Hook Trailhead pullout on the east side. Sign the free self-issue permit at the kiosk and follow white/orange blazes east along the flooded tram grade up to 2.5 mi out and back.",
+        "notes": "Step off dry limerock straight into clear water tracing a 1940s logging tram through bromeliad-packed cypress domes and panther country. Dry season (Jan–Apr) keeps wading shin-deep with fewer bugs—wear lace-up sneakers since marl mud steals flip-flops.",
+        "gearTips": "Old lace-up sneakers and wool socks (flip-flops suck off in marl mud), sturdy wooden wading stick to probe limestone solution holes, drybag, and a full dry change of clothes in the vehicle.",
+        "secondaryCoords": "",
+        "warning": "Hidden solution holes drop waist-deep; give gators space and sign the free trailhead permit.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.24748,
+          26.18324
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-32-bear-island-backcountry-camp-4wd-grade",
+        "order": 32,
+        "title": "Bear Island Backcountry Camp & 4WD Grade",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote 4WD Pine-Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Primitive camp 17–19 miles down a dirt oil grade in Florida panther country • Access to the 20-mile Bear Island ORV and hiking loop • Dark Everglades night skies far off US-41",
+        "directions": "From I-75 Exit 80 (SR 29), drive south on SR 29 for 1.8 mi, turn left (east) onto unpaved Turner River Rd (CR 839), and follow it 1.5 mi to the Bear Island Grade turnoff on the left. Continue roughly 17 to 19 mi east along the rough crushed-limerock and sandy oil-access grade through pine islands and cypress sloughs to primitive Bear Island Campground.",
+        "notes": "Set on a dry slash-pine upland ringed by wet prairies in northern Big Cypress, Bear Island anchors a 20-mi ORV/hiking loop in prime Florida panther and black bear country. Zero hookups, zero traffic—just owl calls, dirt grades, and dark skies.",
+        "gearTips": "High-clearance AWD/4WD, full tank of fuel (no services for 25+ mi), all drinking water, bear-proof food storage, and Recreation.gov/NPS reservation in winter.",
+        "secondaryCoords": "",
+        "warning": "No water or cell service; stay on open public grades unless you hold an NPS ORV permit.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.42278,
+          26.01111
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-33-fakahatchee-strand-janes-memorial-drive",
+        "order": 33,
+        "title": "Fakahatchee Strand & Janes Memorial Scenic Drive",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "SCENIC",
+        "categoryLabel": "Orchid Swamp & Logging Trams",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "North America's richest native orchid and bromeliad swamp • 11-mile narrow unpaved limerock drive through wild royal palms • Elevated 1940s Lee Tidewater Cypress logging trams to hike",
+        "directions": "From I-75 Exit 80, take SR 29 south ~14 mi to Copeland and turn right (west) onto Coastline Dr / Janes Memorial Scenic Dr at the Fakahatchee Strand Preserve State Park ranger station (137 Coastline Dr; 25.95145, -81.36039). Pay the $3 honor-box fee and drive up to 11 mi northwest down the narrow unpaved road into the strand (26.01111, -81.42278), stopping at East Main Tram or West Main Tram to hike old logging berms.",
+        "notes": "Fakahatchee holds North America's richest diversity of wild orchids—including the leafless Ghost Orchid—and native royal palms. Raised 1940s cypress rail trams every quarter-mile double as dry-season walks where panthers and bears leave morning tracks.",
+        "gearTips": "High-clearance vehicle for deep washboards and wet-season potholes along Janes Drive, binoculars, long pants, trekking pole, and $3 exact cash.",
+        "secondaryCoords": "Copeland Ranger Station & Janes Drive Gate: 25.95145, -81.36039",
+        "warning": "Zero cell signal and narrow single-lane grade; poaching orchids or bromeliads is a felony.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3425,
+          26.05056
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-34-deep-lake-ghost-town-95-foot-sinkhole",
+        "order": 34,
+        "title": "Deep Lake Ghost Town & 95-Foot Sinkhole",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Swamp Ghost Town & Karst Sinkhole",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "95-foot-deep limestone sinkhole in a 2-foot-deep flat swamp • Remnants of Barron Collier's 1900s grapefruit plantation and rail town • Overgrown rail berms and feral citrus trees",
+        "directions": "From I-75 Exit 80, drive south on SR 29 for 9.5 mi (0.7 mi north of Copeland) and pull into the unsigned gravel parking area on the east (left) side right across from the Deep Lake preserve marker. Walk the 0.3-mile grass-and-sand track east past old rail embankments to the dark circular sinkhole rim.",
+        "notes": "In a 2-ft-deep swamp, Deep Lake plunges 95 ft straight through limestone—once anchoring Barron Collier's 1900s grapefruit plantation and rail town. Strangler figs left faint berms, feral citrus, and big gators (skip swimming; watch SR 29 traffic pulling out).",
+        "gearTips": "Binoculars for spotting large resident alligators and wading birds, bug spray, and sturdy shoes for rough brush.",
+        "secondaryCoords": "Deep Lake SR 29 Fire Station Trailhead: 26.04250, -81.34389",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.24944,
+          25.70944
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-35-watson-place-chatham-river-homestead",
+        "order": 35,
+        "title": "Watson Place Shell Mound Homestead (Chatham River)",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Outlaw Homestead Paddle Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Paddle-in camp on a 40-acre Calusa shell mound • 1890s cane farm of outlaw 'Bloody Ed' Watson • Cast-iron cane kettle & boiler ruins",
+        "directions": "Book a backcountry camping permit via Recreation.gov and check in at the Gulf Coast Visitor Center in Everglades City. Launch a sea kayak or shallow skiff from Chokoloskee Island (3.5 mi south of Everglades City on SR 29) and navigate 13.5 mi southeast on the marked Wilderness Waterway through Lopez River, Sunday Bay, and up the mangrove-lined Chatham River to the signed Watson Place landing.",
+        "notes": "High on a 40-acre Calusa shell mound in the Ten Thousand Islands, this grassy camp was outlaw 'Bloody Ed' Watson's 1890s cane farm before locals shot him in 1910. His cast-iron syrup kettle and boiler still sit right by camp.",
+        "gearTips": "Sea kayak with marine GPS/chartplotter, tide tables, fine no-see-um tent mesh, 100% of your fresh water (1 gal/person/day), and raccoon-proof dry boxes.",
+        "secondaryCoords": "",
+        "warning": "Remote tidal paddle requiring Recreation.gov permit; lock food from bold raccoons.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.1702,
+          25.2248
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-36-northwest-cape-sable-backcountry-beach-camp",
+        "order": 36,
+        "title": "Northwest Cape Sable Backcountry Beach Camp",
+        "region": "Everglades & Big Cypress Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Cape Beach Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Roadless 5-mile crushed-shell beach at Florida's southwest tip • Zero lights, zero roads, and open Gulf horizon • Multi-day sea-kayak camp on the Everglades Wilderness Waterway",
+        "directions": "Book a Recreation.gov Everglades backcountry beach permit and launch from the Flamingo Marina ramp at the south end of SR 9336 inside Everglades National Park. Paddle 16 to 19 mi northwest along Florida Bay past East Cape and Middle Cape (or finish the 99-mile Wilderness Waterway south from Everglades City) to camp along the shell dunes of Northwest Cape.",
+        "notes": "Five roadless miles of crushed-shell beach at Florida's southwest tip back onto salt flats patrolled by American crocodiles, sea turtles, and spoonbills. Target Dec–Mar cold fronts for cool nights and fewer bugs, and haul every drop of water in your hatches.",
+        "gearTips": "Touring sea kayak with rudder/skeg, marine VHF radio, 100% drinking water supply (zero fresh water on the cape), sand anchors, and fine no-see-um tent mesh.",
+        "secondaryCoords": "",
+        "warning": "Exposed bay crossing builds fast chop; camp above high wrack lines and watch for crocs.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.87333,
+          24.62861
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-37-fort-jefferson-dry-tortugas",
+        "order": 37,
+        "title": "Fort Jefferson (Dry Tortugas National Park)",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Remote Offshore Brick Fortress",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "16-million-brick 1846 fortress 70 miles west of Key West • Coral reef and moat-wall snorkeling right off the beach • Primitive overnight beach camping under pitch-black oceanic skies",
+        "directions": "From Key West Harbor (100 Grinnell St), board the Yankee Freedom high-speed ferry (2.25-hour run across 70 miles of open Straits of Florida) or charter a seaplane or private boat to Garden Key. Campers must book ferry camping slots 6 to 12 months ahead and carry all gear, drinking water, and trash 150 yards from the dock to 8 primitive sand sites under sea grapes.",
+        "notes": "Seventy miles off Key West, this 16-million-brick 1846 fortress once held Civil War prisoner Dr. Samuel Mudd. Day-trippers leave at 3 PM, handing the 8 beach campsites the entire fort, moat-wall coral snorkeling, frigatebirds, and pitch-black skies.",
+        "gearTips": "Mask, snorkel, fins, freestanding tent with sand stakes, ALL drinking water (none on island), red-mode headlamp for sea-turtle season, and seasickness meds for the ferry.",
+        "secondaryCoords": "",
+        "warning": "Self-sufficient marine park with zero water, food, or cell signal; stay off eroding parapets.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.67694,
+          24.87806
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-38-indian-key-ghost-town-island",
+        "order": 38,
+        "title": "Indian Key Ghost Town Island",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Paddle-In Keys Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1830s shipwreck-salvage town burned in the 1840 Seminole raid • Coral-rock cisterns, numbered street grid, and reef-view tower • Short 0.75-mile kayak paddle off the Overseas Highway",
+        "directions": "Drive US-1 (Overseas Highway) south to Islamorada (Mile Marker 78.5) and pull off at the public Indian Key Fill kayak launch strip on the ocean (east) side right next to Channel 5 Bridge. Launch and paddle 0.75 mi southeast across clear seagrass flats to the small wooden boat dock on the northwest shore of Indian Key.",
+        "notes": "This 11-acre coral key was the wealthy Dade County seat until the 1840 Seminole raid burned it down. Paddle straight from Indian Key Fill in calm winds (<12 kt, clear of Channel 5 Bridge) to walk old streets and climb the reef tower.",
+        "gearTips": "Kayak or paddleboard, drybag, water shoes for jagged coral-rock shore, reef-safe sunscreen, and $2.50 exact cash for the honor-box state park fee.",
+        "secondaryCoords": "Indian Key Fill Launch (MM 78.5): 24.88556, -80.68444",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.16332,
+          26.9764
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-39-trapper-nelsons-loxahatchee-homestead",
+        "order": 39,
+        "title": "Trapper Nelson's 1930s Wildman Homestead (Loxahatchee River)",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Paddle-Only Swamp Pioneer Compound",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Paddle-only 1930s swamp compound on Loxahatchee • Hand-sawn pine cabins, stone chimneys & old zoo • Personal kayak/canoe access only",
+        "directions": "Launch your own canoe or kayak at Jonathan Dickinson State Park's Loxahatchee River ramp (16450 SE Federal Hwy, Hobe Sound; 26.98807, -80.14275) and paddle ~1.8 mi upstream against gentle dark current—or run the 8.5-mile one-way downstream Wild & Scenic float from Riverbend Park (9060 W Indiantown Rd, Jupiter; 26.92920, -80.17450) through tight cypress bends and shallow log-dam pullovers to Trapper Nelson's landing (26.97640, -80.16332).",
+        "notes": "Recluse Vince 'Trapper' Nelson built pine cabins and a rustic cypress zoo here in the 1930s before dying in 1968. With no tour boat running, paddling under cypress to his tin dock feels wild—open Wed–Mon 9:30–4:30 (skip swimming; gators).",
+        "gearTips": "Personal kayak or canoe (short 10–12 ft boats handle tight upstream cypress turns best), drybag, water shoes for Riverbend log-dam pullovers, and check Jonathan Dickinson ramp hours.",
+        "secondaryCoords": "Jonathan Dickinson River Launch: 26.98807, -80.14275; Riverbend Park Upstream Put-In (8.5-mi float): 26.92920, -80.17450",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.17472,
+          25.52306
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-40-boca-chita-key-lighthouse-island-camp",
+        "order": 40,
+        "title": "Boca Chita Key Lighthouse & Island Camp",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Lighthouse & Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1930s 65-foot coral-rock ornamental lighthouse on an uninhabited key • Boat-in primitive bayfront camping in Biscayne National Park • Miami skyline and reef views from the upper gallery",
+        "directions": "Access is strictly by private boat, charter, or guided Biscayne National Park Institute boat/paddle trip out of Convoy Point (9700 SW 328th St, Homestead) or Black Point Marina. Cross 8.5 mi east across Biscayne Bay to the rock-walled Boca Chita Key harbor; pay the NPS overnight docking/camping fee at the harbor kiosk and pitch camp on the grassy palm point.",
+        "notes": "Mark Honeywell built this 65-ft coral-rock lighthouse and cannon-lined harbor in the late 1930s, though the Coast Guard barred lighting the beacon. Boat-in campers get quiet bayfront sites, Miami skyline views on weekend climbs, and fierce dusk mosquitoes.",
+        "gearTips": "Carry all drinking water (no fresh water on the key), strong dusk mosquito repellent or Thermacell, snorkel gear, and VHF marine radio.",
+        "secondaryCoords": "",
+        "warning": "Open Biscayne Bay builds steep chop in 15+ kt east winds—novices should book the boat transfer.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.82694,
+          28.93083
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-41-turtle-mound-ancient-shell-overlook",
+        "order": 41,
+        "title": "Turtle Mound Ancient Shell Overlook",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "OVERLOOK",
+        "categoryLabel": "Ancient Shell Mound Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "50-foot-tall prehistoric Timucuan oyster-shell midden • 360-degree view across Mosquito Lagoon and Atlantic surf • Trailhead gateway to 2.5-mile roadless Klondike Beach",
+        "directions": "From New Smyrna Beach, take SR A1A south 9.0 mi into the Apollo District of Canaveral National Seashore (Apollo Beach entrance). Drive 2.5 mi south past the entrance station to the signed Turtle Mound lot on the lagoon (west) side, then climb the steep boardwalk switchbacks to the twin summit overlooks.",
+        "notes": "Timucuan people piled 35,000+ cubic yards of oyster shells nearly 50 ft high between 800 and 1400 AD—tall enough for 1564 Spanish charts. Stay strictly on the boardwalk for 360-degree lagoon and surf views, or hike south from Lot 5 to roadless Klondike Beach.",
+        "gearTips": "Binoculars for spotting manatees in Mosquito Lagoon and Space Coast rocket launches to the south, plus backcountry permit if camping Klondike Beach.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.72096,
+          28.70653
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-42-bio-lab-road-mosquito-lagoon-dike",
+        "order": 42,
+        "title": "Bio Lab Road & Mosquito Lagoon Bioluminescence Dike",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "SCENIC",
+        "categoryLabel": "Dirt Dike Road & Bioluminescence",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "7-mile unpaved crushed-shell dike road behind Kennedy Space Center • Bright blue summer dinoflagellate bioluminescence paddles • Derelict NASA/USFWS biology lab foundations and gator impoundments",
+        "directions": "From Titusville, drive east across the Max Brewer Bridge on SR 406/402 for 7.2 mi into Merritt Island NWR, continue 3.1 mi past the Visitor Center to the Playalinda Beach / SR 402 turnoff, and turn left (north) onto unpaved Bio Lab Rd just before the Canaveral Seashore gate. Follow the narrow 7-mile crushed-shell dike north along Mosquito Lagoon to the primitive boat ramp and north exit near Shiloh.",
+        "notes": "Running right behind Kennedy Space Center's launch pads, this 7-mi crushed-shell dike turns up spoonbills, bobcats, and gators by day. On moonless Jun–Sep nights, launch from Bio Lab Ramp straight into glowing blue bioluminescent water.",
+        "gearTips": "Kayak with mandatory USCG white night light for bioluminescent paddles, high-clearance helpful after rain, binoculars, and heavy DEET.",
+        "secondaryCoords": "",
+        "warning": "$10 refuge pass required; closes abruptly for KSC rocket launches—watch gators on the dike.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.08111,
+          26.97444
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-43-blowing-rocks-preserve-limestone-sea-caves",
+        "order": 43,
+        "title": "Blowing Rocks Preserve Limestone Sea Caves",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Limestone Sea Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest coquina sea-cliff on FL's Atlantic coast • 30–50-ft saltwater blowhole plumes at high tide • Walk-in arches & sea caves at low tide",
+        "directions": "From Jupiter on US-1, head north 2.1 mi into Tequesta, turn right (east) onto CR 707 (Beach Rd) across the Intracoastal Waterway bridge onto Jupiter Island, and follow CR 707 north 1.8 mi to The Nature Conservancy's Blowing Rocks Preserve at 574 S Beach Rd (26.97850, -80.08450). Walk 200 yards east down the sandy dune crossover to the rocky beach.",
+        "notes": "Nearly a mile of jagged Anastasia coquina limestone breaks up Jupiter Island's sand beach. Time winter king high tides with east swells for 30–50-ft saltwater blowhole plumes, or dead low tides to walk wet sand under wave-carved arches and shallow caves.",
+        "gearTips": "Check Jupiter Inlet tide tables first; bring grippy water shoes, waterproof camera housing for salt spray, and $2 donation.",
+        "secondaryCoords": "Preserve Entrance Lot: 26.97850, -80.08450",
+        "warning": "Razor-sharp coquina and heavy shorebreak—stay off blowholes in surf; strict 9–4:30 hours.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.76139,
+          27.58639
+        ]
+      },
+      "properties": {
+        "id": "fl-ag-45-egmont-key-fort-dade-artillery-ruins",
+        "order": 45,
+        "title": "Egmont Key & Fort Dade Artillery Ruins",
+        "region": "Space Coast, Keys & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Boat-In Island Fort & Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "1898 coastal artillery ruins & 1858 lighthouse • Brick ghost-town streets in cactus scrub • Snorkel submerged concrete fort slabs",
+        "directions": "No bridges reach Egmont Key at the mouth of Tampa Bay—board the passenger ferry departing from Fort De Soto Park's Boat Ramp / Bay Pier area (3500 Pinellas Bayway S, Tierra Verde) or cross 1.5 mi by private powerboat over Southwest Channel. Walk south from the 1858 brick lighthouse along overgrown red-brick military roads to Battery Burchsted, Battery McIntosh, and the collapsing Gulf-side gun emplacements.",
+        "notes": "Fort Dade ran as a 300-person military island town around 1900 until 1923. Brick avenues now dead-end in cactus and tortoise scrub, while tumbled coastal concrete slabs form a wild west-shore snorkel reef (wear closed shoes for sandspurs).",
+        "gearTips": "Snorkel mask and fins for submerged battery walls on the west beach, plenty of drinking water (zero concessions on island), closed-toe shoes for sandspurs, and sun protection.",
+        "secondaryCoords": "",
+        "warning": "Strong rip currents off south tip, jagged rebar in ruins, and closed south bird-sanctuary fences.",
+        "sourceCredit": "Outland Adventure Guide (Florida)",
+        "stateCode": "fl"
+      }
+    }
+  ]
+}

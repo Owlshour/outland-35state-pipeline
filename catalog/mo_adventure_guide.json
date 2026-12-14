@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "mo_adventure_guide",
+  "metadata": {
+    "title": "Outland Missouri Adventure Guide",
+    "stateCode": "mo",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Missouri",
+    "regions": [
+      "Ozark National Scenic Riverways / Current & Jacks Fork",
+      "St. Francois Mountains / Shut-Ins",
+      "Mark Twain NF / Eleven Point & Ozark Glades",
+      "Lake / Truman / Osage & Ha Ha Tonka",
+      "Northern / Missouri River Bluffs"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.16222,
+          37.16611
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-01-blue-spring-current-river",
+        "order": 1,
+        "title": "Blue Spring (Current River)",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "SCENIC",
+        "categoryLabel": "Deep Blue Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Deepest known spring in Missouri, 310 ft down into dolomite • About 90 million gallons a day • Osage name: 'Spring of the Summer Sky' • At the bottom of a steep gravel spur",
+        "directions": "From Eminence, drive east on MO-106 for 14.5 mi past Powder Mill. Turn south (right) onto gravel Shannon County Rd 535 and follow the steep, rocky ridge road 3.0 mi (keep right at the Y) down to the NPS gravel lot. A 0.25-mi boardwalk and dirt path take you to the spring basin and the Current River bluff.",
+        "notes": "Midday sun lights up this 310-ft dolomite shaft in unreal cobalt blue (steady 58°F, 90M gal/day). Swimming is off-limits in the spring basin, so wade where the cold branch meets the Current River gravel bar.",
+        "gearTips": "Truck or high-clearance SUV for washboarded CR 535. Polarized sunglasses help you see down into the pool. Wading shoes for the river bar.",
+        "secondaryCoords": "",
+        "warning": "No swimming in the protected spring pool; steep CR 535 ruts badly after rain—skip trailers.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.57431,
+          37.39393
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-02-welch-spring-hospital-ruins",
+        "order": 2,
+        "title": "Welch Spring & 1913 Asthma Hospital Ruins",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Spring & Hospital Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Stone ruins of a 1913 'hospital' built across a spring cave mouth • Dr. C.H. Diehl's asthma-cure idea using 58°F cave air • Clear spring flowing straight into the upper Current River",
+        "directions": "From Eminence, take MO-19 north 27 mi to Route KK, turn east (right) 6.0 mi to Akers Ferry on the Current River, then turn south (right) onto Route K for 1.8 mi over the ridge. Watch on the left for the rough, unmarked gravel spur that drops steeply to the river lot, then walk the 0.5-mi floodplain trail to the ruins.",
+        "notes": "In 1913 Dr. C.H. Diehl dammed Welch Cave to pipe pollen-free 58°F cave air through stone wards for asthma patients. It folded within a decade, leaving roofless walls perched above a 75M-gallon-a-day spring.",
+        "gearTips": "High-clearance vehicle for the rutted spur. Flashlight to look through the gated arches. Easy add-on if you're floating Cedar Grove to Akers.",
+        "secondaryCoords": "Akers Ferry Current River crossing (1.7 mi SE): 37.37616, -91.55375",
+        "warning": "Stay off loose ruins and outside the bat-gated cave; the 4WD spur floods when the Current rises.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.19851,
+          37.12651
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-03-klepzig-mill-rocky-creek-shut-ins",
+        "order": 3,
+        "title": "Klepzig Mill & Rocky Creek Shut-Ins",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1928 Mill & Shut-Ins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Weathered 1928 wooden mill sitting on pink rhyolite shut-ins • Fewer people than Rocky Falls just up the road • Direct access to the Ozark Trail Between-the-Rivers section",
+        "directions": "From Winona, drive north on MO-19 for 1.0 mi, turn east (right) onto MO-H for 6.2 mi, then south (right) onto MO-NN and follow it until the pavement ends past Rocky Falls. Turn left onto narrow, rocky County Rd 522 and go slow for about 0.8 mi to a small creekside clearing. The gray wooden mill is half hidden in the trees on the right.",
+        "notes": "Walter Klepzig built this wooden mill in 1928, spinning an underwater turbine in Rocky Creek's 1.5-billion-year-old pink rhyolite chutes. Far quieter than nearby Rocky Falls, with the Ozark Trail passing right by.",
+        "gearTips": "High-clearance 4WD/AWD for CR 522. No trailers or low cars. Water shoes with sticky soles for the wet rhyolite.",
+        "secondaryCoords": "",
+        "warning": "CR 522's rock ledges and washouts demand high clearance; stay out of the rotting timber mill.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.20961,
+          37.09341
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-04-rocky-falls-shut-in",
+        "order": 4,
+        "title": "Rocky Falls Shut-In",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "WATERFALL",
+        "categoryLabel": "Rhyolite Cascade & Pool",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft stepped falls down 1.5-billion-year-old rhyolite • Deep swimming hole at the base • Ozark Trail runs north to Klepzig Mill and Stegall Mountain",
+        "directions": "From Winona on US-60, head north on MO-19 for 1.0 mi, turn east (right) onto MO-H for 6.2 mi, then south (right) onto MO-NN. Follow MO-NN 2.4 mi to the signed NPS turnoff on County Rd NN-526 into the Rocky Falls lot. The falls are about 150 yards down a short dirt path.",
+        "notes": "Rocky Creek slides 40 ft down stepped volcanic porphyry into a deep swimming pool. Go early to dodge summer afternoon crowds, or hike the Ozark Trail 2.5 mi north through pine-oak glades toward Klepzig Mill.",
+        "gearTips": "Grippy river sandals for the mossy rock. Dry bag for phones. Headlamp if you stay for stars.",
+        "secondaryCoords": "",
+        "warning": "Wet rhyolite is slick and upper pockets are shallow—no cliff jumping; creek floods fast in storms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.48736,
+          37.37227
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-05-devils-well-cave-spring",
+        "order": 5,
+        "title": "Devil's Well Underground Lake & Cave Spring",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "SCENIC",
+        "categoryLabel": "Underground Lake & Cave Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Stairway 100 ft down into a sinkhole over Missouri's largest known underground lake (400+ ft long) • Lighted viewing platform • 4.6-mi loop down to Cave Spring on the Current River",
+        "directions": "From MO-19 north of Eminence, turn east onto Route KK toward Akers Ferry and drive 5.2 mi, then follow the signed NPS gravel spur north 0.6 mi to the Devil's Well lot. Take the metal stairs down to the lighted platform 100 ft above the lake. The 4.6-mi Cave Spring loop starts here and drops to the river.",
+        "notes": "Cavers first winched down this sinkhole in 1954; today a lighted stairway drops 100 ft to view an 80-ft-deep underground lake draining to Cave Spring on the Current River (paddlers can slip inside only at low water).",
+        "gearTips": "Light jacket for the damp, cool stairwell. Boots for the steep, rocky 4.6-mi trail. Waterproof headlamp if paddling into Cave Spring.",
+        "secondaryCoords": "Cave Spring Current River cavern (USGS): 37.36366, -91.49598",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.60583,
+          37.03858
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-06-jam-up-cave-jacks-fork",
+        "order": 6,
+        "title": "Jam Up Cave (Upper Jacks Fork River)",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "SCENIC",
+        "categoryLabel": "River Cave & Waterfall",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 6",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Huge river cave mouth, about 80 ft high and 100 ft wide, on the upper Jacks Fork • Waterfall pours in from a collapsed sinkhole at the back • Realistically a boat-in spot",
+        "directions": "Reach it by paddling the upper Jacks Fork when there's enough water (spring to early summer); the overland route is an unmarked bushwhack. Put in at Buck Hollow Access off MO-17 north of Mountain View (approx. 37.0585, -91.6625) and float about 6.5 miles of fast, twisty water past dolomite bluffs. The cave opens up on river left.",
+        "notes": "Named for spring tie drives that jammed logs into its 80-by-100-ft river mouth. Pull onto the gravel bar and scramble over breakdown boulders into the twilight room where a waterfall pours through a rear skylight.",
+        "gearTips": "Canoe or kayak you can handle in Class I–II rocky chutes above Rymer. Helmet and waterproof headlamp for the boulders inside. Throw rope.",
+        "secondaryCoords": "Buck Hollow MO-17 river launch: 37.05850, -91.66250",
+        "warning": "Upper Jacks Fork is floatable mainly after spring rain; watch for log strainers and sudden rises.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.26946,
+          37.18255
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-07-prairie-hollow-gorge",
+        "order": 7,
+        "title": "Prairie Hollow Gorge",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "WATERFALL",
+        "categoryLabel": "Rhyolite Gorge & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow gorge cut through 1.5-billion-year-old rhyolite • Stepped cascades and potholes after spring rain • Unmarked creek-bed scramble, few visitors",
+        "directions": "From Eminence, drive 5.5 mi east on MO-106, turn left (north) onto paved Route V and go 2.1 mi, past the Ozark National Scenic Riverways boundary sign. Turn right onto the unmarked dirt spur (37.18255, -91.26946) for the upper bluff view, or ease down the track to the lower creek crossing (37.18253, -91.27006) and scramble upstream along the gorge floor.",
+        "notes": "A tight gorge in dark Precambrian rhyolite instead of typical Ozark limestone. After March–May rains, water tumbles past shortleaf pines and wild azaleas into clear potholes; most Alley Spring traffic drives right past.",
+        "gearTips": "Sticky-soled shoes or water sandals; wet rhyolite is like glass. Offline topo map. High clearance if you drive down to the lower crossing.",
+        "secondaryCoords": "Lower Gorge stream crossing & parking: 37.18253, -91.27006",
+        "warning": "Unfenced 80-ft rims, algae-slick rock chutes, and fast flash floods during heavy storms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.48306,
+          37.33444
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-08-pulltite-spring-pioneer-cabin",
+        "order": 8,
+        "title": "Pulltite Spring & Historic 1913 Log Cabin",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Spring & 1913 Cabin",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1913 log cabin beside Pulltite Spring • Free gravel-bar camping along the Current River • River bluffs, elk and river otter country",
+        "directions": "From Salem, drive south on MO-19 for 32 mi (or 20 mi north from Eminence) and turn west (right) onto paved Route EE for 4.5 mi down to Pulltite on the Current River. The cabin and spring are across the river: put in at Pulltite Access and paddle 1.0 mi downstream to river right.",
+        "notes": "Named for the steep hill where teamsters had to 'pull tight' on the reins. The 1913 cabin by the spring served as a St. Louis fishing lodge before roads arrived; gravel bars down to Round Spring offer great camping (skip low bars before big rain).",
+        "gearTips": "Canoe or kayak and dry bags to get across to the spring. Tent for gravel-bar camping (free, below the high-water line). Bug spray.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.99306,
+          36.94861
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-09-big-spring-chubb-hollow",
+        "order": 9,
+        "title": "Big Spring & Chubb Hollow Backcountry Trail",
+        "region": "Ozark National Scenic Riverways / Current & Jacks Fork",
+        "category": "SCENIC",
+        "categoryLabel": "Giant Spring & CCC Trail",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "One of the largest single-outlet springs in North America (about 286 million gallons a day) • Spring boils out at the base of a 200-ft bluff • 3.6-mi Chubb Hollow trail through CCC-era country",
+        "directions": "From US-60 in Van Buren, drive south on MO-103 for 4.0 mi into the Big Spring area of Ozark National Scenic Riverways. Park near the 1930s CCC stone dining lodge and walk 0.2 mi to the spring under the bluff. For fewer people, take the 3.6-mi Chubb Hollow trail up into the pine-oak ridges.",
+        "notes": "Boils out at 286 million gallons a day beneath a 200-ft bluff, dissolving ~175 tons of limestone daily. Skip the busy spring crowd and wander the 3.6-mi Chubb Hollow trail past quiet upland glades and CCC stone culverts.",
+        "gearTips": "Light layer for the cold mist on humid mornings. Boots for rocky Chubb Hollow. Binoculars; the reintroduced elk range isn't far.",
+        "secondaryCoords": "",
+        "warning": "Deadly current at the spring outlet—stay behind stone barriers, and watch warm rocks for copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.7412,
+          37.5625
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-10-taum-sauk-mina-sauk-falls",
+        "order": 10,
+        "title": "Taum Sauk Mountain & Mina Sauk Falls",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "WATERFALL",
+        "categoryLabel": "State Highpoint & 132-Ft Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Missouri highpoint (1,772 ft) • Wet-weather 132-ft Mina Sauk Falls • Devil's Tollgate rhyolite slot on the Ozark Trail",
+        "directions": "From Ironton on MO-21, drive south 7.5 mi, turn west (right) onto MO-CC and climb 3.8 mi to the Taum Sauk Mountain summit lot (37.56883, -90.72333). The highpoint marker is 0.2 mi in. The rocky 3.0-mi Mina Sauk Falls loop crosses open glades down to the falls; or keep south on the Ozark Trail to Devil's Tollgate.",
+        "notes": "Catch Missouri's tallest waterfall within 48 hours of a good winter or spring rain—by late July it's a trickle. Continue 1.5 mi down the Ozark Trail to squeeze through Devil's Tollgate, a dramatic 30-ft volcanic cleft.",
+        "gearTips": "Stiff boots; loose, sharp rhyolite chews up thin trail runners. Trekking poles for the steep glade descent. Rain shell in waterfall season.",
+        "secondaryCoords": "Taum Sauk summit & trailhead: 37.56883, -90.72333",
+        "warning": "Unfenced slick ledges beside Mina Sauk Falls; timber rattlers and copperheads bask on glades Apr–Oct.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.83472,
+          37.54972
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-11-johnsons-shut-ins-2005-scour",
+        "order": 11,
+        "title": "Johnson's Shut-Ins & 2005 Scour Channel",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "SCENIC",
+        "categoryLabel": "Shut-Ins & Dam-Break Scour",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Scour channel from the 2005 Taum Sauk reservoir breach, stripped to bare Precambrian rock • Rhyolite chutes and potholes on the East Fork Black River • Goggins Mountain backpack/equestrian loop",
+        "directions": "From Ironton/Arcadia on MO-21, drive south 11 mi and turn west (right) onto MO-N for 4.2 mi into Johnson's Shut-Ins State Park. Past the main shut-ins boardwalk (37.53727, -90.85040), drive north to the Scour Trailhead on the upper park road and walk the 2.5-mi Scour Trail up the boulder-filled channel.",
+        "notes": "In Dec 2005, the upper Taum Sauk reservoir burst and dumped 1.3 billion gallons down Proffit Mountain in 12 minutes, stripping the forest down to 1.4-billion-year-old volcanic rock. Walk the stark scour channel right beside the famous swimming chutes.",
+        "gearTips": "Sticky water shoes for the shut-ins. Sun hat and at least 2 liters of water for the Scour Trail; there's no shade.",
+        "secondaryCoords": "East Fork Black River Shut-Ins gorge: 37.53727, -90.85040",
+        "warning": "Don't dive into chutes and obey river-level flags—slips and drownings happen every summer.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.86623,
+          37.62615
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-12-bell-mountain-wilderness-summit",
+        "order": 12,
+        "title": "Bell Mountain Wilderness Summit",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wilderness Bald & Camps",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "1,702-ft rhyolite bald with a 270-degree view • Dispersed camping allowed near the summit • 11.6-mi wilderness loop via Shut-In Creek",
+        "directions": "From Caledonia on MO-21, take MO-32 west 7.0 mi to Highway A, then south (left) 1.5 mi to the north Bell Mountain Trailhead off Iron County Rd 61 (37.66618, -90.85177). It's 3.8 hard miles south on the Ozark Trail over Lindsey Mountain and across Shut-In Creek to the open summit.",
+        "notes": "Crown of a 9,183-acre federal wilderness: an open pink-porphyry bald at 1,702 ft with sweeping 270-degree St. Francois sunset views. Carry water up from Shut-In Creek and pitch camp on flat spots just below the crest (200 ft off trail).",
+        "gearTips": "Carry all your water from the trailhead or filter at Shut-In Creek. Lugged boots for the loose rock. Trekking poles help.",
+        "secondaryCoords": "Highway A / North Bell Mountain trailhead: 37.66618, -90.85177",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.70988,
+          37.80187
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-13-hughes-mountain-devils-honeycomb",
+        "order": 13,
+        "title": "Hughes Mountain (Devil's Honeycomb)",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rhyolite Rock Columns",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "1.4-billion-year-old rhyolite cracked into 5- and 6-sided columns ('Devil's Honeycomb') • 360-degree view over the St. Francois knobs • Steep 1.6-mi round-trip glade climb",
+        "directions": "From Potosi, drive south on MO-21 for 11.0 mi, turn east (left) onto Highway M and go 5.0 mi. The signed MDC gravel lot is on the south side of Highway M about 200 yards east of Cedar Creek Rd (County Rd 541). The rocky trail climbs 0.8 mi to the glades.",
+        "notes": "Slow-cooling rhyolite lava fractured here into tight five- and six-sided columns poking through the lichen-crusted summit glade like ancient floor tiles. Short steep climb; tread gently off fragile lichens and catch it in late-day light.",
+        "gearTips": "Trail shoes with good grip for the loose, steep tread. Windbreaker for the open top.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1551,
+          37.5688
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-14-castor-river-shut-ins-amidon",
+        "order": 14,
+        "title": "Castor River Shut-Ins (Amidon Conservation Area)",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "SCENIC",
+        "categoryLabel": "Pink Granite Shut-Ins",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Pink granite shut-ins with chutes, potholes and natural slides • Much quieter than Johnson's Shut-Ins • 1,600-acre MDC area of pine-oak ridges",
+        "directions": "From Fredericktown, drive east on MO-72 for 3.0 mi to Highway J, turn east (left) 4.6 mi to Highway W, then south (right) 2.4 mi as it turns to gravel County Rd 208. Follow brown MDC signs left onto County Rd 253 to the gravel lot and walk 0.3 mi down the path to the river.",
+        "notes": "While neighboring shut-ins cut dark rhyolite, the Castor River carves salmon-pink granite into smooth rock slides, potholes, and deep clear pools. Visit on a May or September weekday and you may have the quarter-mile stretch to yourself.",
+        "gearTips": "Sticky water shoes; wet granite is very slick. Dry bag. Pack lunch, there's nothing out on County Rd 253.",
+        "secondaryCoords": "",
+        "warning": "Strong underwater currents in high spring water—stay off slick edges above the deep granite chutes.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.4662,
+          37.5721
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-15-millstream-gardens-tiemann-shut-ins",
+        "order": 15,
+        "title": "Millstream Gardens (Tiemann Shut-Ins)",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Whitewater Granite Gorge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Class III–IV granite boulder whitewater on the St. Francis River • Bluff overlooks along the trail • Long-time site of the Missouri Whitewater Championships",
+        "directions": "From Fredericktown, drive west on MO-72 for 8.0 mi (or 11 mi east from Ironton) and turn south (left) into the signed Millstream Gardens Conservation Area. Follow the narrow paved loop to the lower river lot and walk the 0.8-mi trail (paved, then rocky) downstream to the boulders and overlooks at Tiemann Shut-Ins.",
+        "notes": "Spring rains turn Tiemann Shut-Ins into Class III–IV whitewater (Cat's Paw, Double Drop), drawing March championship paddlers. In dry late summer, the house-sized pink granite boulders become an easy, scenic rock-hop.",
+        "gearTips": "Shoes with sticky rubber for the granite. Binoculars to watch spring paddlers from the overlook.",
+        "secondaryCoords": "",
+        "warning": "Serious drowning risk at high water from undercut boulder hydraulics; watch spring flows from dry rock.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.4379,
+          37.5606
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-16-silver-mines-einstein-dam-ruins",
+        "order": 16,
+        "title": "Silver Mines (1870s Mine & Dam Ruins)",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1870s Silver Mine & Dam",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "1879 cut-granite dam across the St. Francis River • Smelter foundations, mill piers and barred 1877 mine adits • Mark Twain NF campground and swimming ledges",
+        "directions": "From the US-67/MO-72 junction at Fredericktown, drive west on MO-72 for 4.3 mi to Highway D near Oak Grove, then south (left) 2.9 mi to Mark Twain National Forest's Silver Mines Recreation Area on the right. Park near the river bridge and walk 0.7 mi upstream on the south-bank trail to the dam and mine openings.",
+        "notes": "Prospectors worked silver veins here starting in 1877, building a stamp mill and cut-granite dam before a brief WWI tungsten revival. Today mossy foundations, the breached dam, and dark barred adits dot the pines beside a Mark Twain NF camp.",
+        "gearTips": "Boots with grip for the granite banks. Headlamp to look through the bat gates (don't go in). Swimsuit for the calm pools below the dam in summer.",
+        "secondaryCoords": "",
+        "warning": "Stay out of barred mine adits and off the dam spillway—collapse, bad air, and strong dam currents.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.29778,
+          37.80333
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-17-pickle-springs-double-arch-hoodoos",
+        "order": 17,
+        "title": "Pickle Springs (Double Arch & Hoodoos)",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Arches & Hoodoos",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Double Arch, Cauliflower Rock and sandstone hoodoos • Cool box canyon holding Ice Age relict plants • 2-mi loop packed with features",
+        "directions": "From Farmington, drive east on MO-32 for 6.5 mi, turn east onto Route AA for 1.8 mi, then north onto gravel Dorlac Rd for 0.6 mi to the signed MDC Pickle Springs Natural Area lot (37.80115, -90.30121). Walk the 2.0-mi Trail Through Time counterclockwise past Owl's Den Bluff, Double Arch, the Keyhole and the mossy headwaters canyon.",
+        "notes": "Two miles packed with 500-million-year-old Lamotte Sandstone wonders: Double Arch, Cauliflower Rock, mushroom hoodoos, and wet-weather slot falls. Stick to the Trail Through Time to protect cool canyon ferns lingering since the Ice Age.",
+        "gearTips": "Trail boots for sandstone steps and sandy washes. Wide-angle lens for Double Arch. Bring water; only a privy at the lot.",
+        "secondaryCoords": "Dorlac Rd gravel trailhead lot: 37.80115, -90.30121",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.3025,
+          37.872
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-18-hickory-canyons-box-waterfall",
+        "order": 18,
+        "title": "Hickory Canyons Box Canyon Falls",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "WATERFALL",
+        "categoryLabel": "Wet-Weather Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft Lamotte sandstone box canyon with a wet-weather waterfall • Mossy rock shelters and ice columns in hard winters • Small, little-known MDC Natural Area",
+        "directions": "From Farmington, drive east on MO-32 for 11 mi to Route C, turn north (left) 3.0 mi, then west (left) onto narrow gravel Sprott Rd for 1.4 mi to the small MDC pullout. A 0.5-mi trail goes west into the box canyon; a 1.0-mi loop runs along the east ridge.",
+        "notes": "Near busy Hawn State Park yet almost empty. After heavy spring rain, a 50-ft waterfall spills off the curved sandstone box-canyon lip; in a hard January freeze it builds glowing blue ice columns inside the mossy overhang.",
+        "gearTips": "Microspikes in January–February for the icy canyon floor. Waterproof boots after rain. Tripod for the dim canyon.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 60-ft canyon rim drops and slick mud or winter ice below; Sprott Rd turns muddy after storms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2302,
+          37.8293
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-19-hawn-whispering-pines-backcountry",
+        "order": 19,
+        "title": "Hawn State Park (Whispering Pines Trail)",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backpacking Loop & Shut-Ins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "9.8-mi loop often named the best backpacking trip in Missouri • Pickle Creek shut-ins under shortleaf pines • Numbered hike-in backcountry sites along River Aux Vases",
+        "directions": "From Ste. Genevieve or Farmington, take MO-32 to MO-144 (12 mi east of Farmington) and drive south 3.5 mi into Hawn State Park. Self-register for a free backcountry permit at the park office/trailhead kiosk (37.83710, -90.23390) and start on the North and South loops of the Whispering Pines Trail along Pickle Creek.",
+        "notes": "Widely called Missouri's finest 9.8-mi backpacking loop, mixing sandy Pickle Creek shut-ins, shortleaf pine ridges, and late-April wild azaleas. Grab numbered Backcountry Sites 4 or 6 perched right above the sandstone bluffs.",
+        "gearTips": "Water filter (check creek flow in dry months). Tick protection. Keep your permit tag visible on your pack.",
+        "secondaryCoords": "Park office & Whispering Pines permit kiosk: 37.83710, -90.23390",
+        "warning": "Free self-registration permit required for overnight camping at numbered sites; creeks rise fast in storms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.34986,
+          36.78589
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-21-greer-spring-gorge-mill",
+        "order": 21,
+        "title": "Greer Spring & Historic Mill Gorge",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Spring Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Missouri's second-largest spring (about 220 million gallons a day) in an undeveloped canyon • Two outlets: a cave mouth and a boil in the spring branch • No buildings or pavement in the 1-mi ravine",
+        "directions": "From Winona on US-60, drive south on MO-19 for 18.1 mi (or 7.8 mi north from Alton), cross the Eleven Point River bridge and turn right about 1 mile later into the signed Mark Twain National Forest Greer Spring trailhead. Hike 0.9 mi downhill on switchbacks into the gorge; take both the left spur (cave mouth) and right spur (boil).",
+        "notes": "Missouri's second-largest spring (220M gal/day) surges undeveloped down a shady oak ravine—you'll hear it roaring before you see it. View the private 1899 Greer Mill from the MO-19 highway pullout just uphill.",
+        "gearTips": "Hiking shoes for the steep 200-ft climb back out. Light layer; the gorge stays around 56°F.",
+        "secondaryCoords": "",
+        "warning": "Slick misted stairs and deadly outflow entrapment—never enter the cave mouth; Greer Mill is private.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.29444,
+          36.86766
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-22-falling-spring-mill-cliff-falls",
+        "order": 22,
+        "title": "Falling Spring Mill & Cliffside Waterfall",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cliffside Spring Mill",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1920s wooden mill fed by a spring coming out of a cliff face • Off the pavement in Mark Twain NF • Spring pond and old pioneer cemetery nearby",
+        "directions": "From Winona, drive south on MO-19 for 9.6 mi (or 16.3 mi north from Alton) and turn east onto gravel Forest Rd 3170. Bear left right away onto Forest Rd 3164 and wind down 2.3 mi (stay right at the 2-mile fork) to the Falling Spring hollow and small USFS picnic lot.",
+        "notes": "A spring bursts straight from the cliff 25 ft above the hollow floor; in the 1920s Walter Brown channeled it through a wooden flume to spin his handmade grist and sawmill. It still pours even in drought—a classic backroad photo stop.",
+        "gearTips": "High clearance helps on FR 3164 after rain. Tripod. Bug spray in the damp hollow.",
+        "secondaryCoords": "",
+        "warning": "Steep washboarded FR 3164 ruts badly after storms; stay off the weathered wooden mill and flume.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.26652,
+          36.76645
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-23-turner-mill-eleven-point-ruins",
+        "order": 23,
+        "title": "Turner Mill Spring & Wheel Ruins",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Riverbank Mill Wheel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "25-ft steel overshot waterwheel still standing in the woods • Cold spring branch running into the Eleven Point National Scenic River • USFS river access and gravel bars",
+        "directions": "From Winona, drive south on MO-19 for 15.0 mi (or 11.0 mi north from Alton) and turn east onto Forest Rd 3152 for 6.0 mi. Turn right onto rough gravel Forest Rd 3190 and drop 2.6 mi to Turner Mill North Access on the Eleven Point (36.76456, -91.26653). The wheel is on the south bank; you need a boat to get across.",
+        "notes": "Built in 1898 and burned in the 1920s, leaving a giant 25-ft Fitz steel overshot waterwheel standing beside the cold spring race on the south bank. The 5.5-mi trout float down from Greer Crossing makes an unbeatable half-day paddle.",
+        "gearTips": "High-clearance 4WD for washed-out stretches of FR 3190. Canoe or kayak. Fly rod.",
+        "secondaryCoords": "Turner Mill North USFS access: 36.76456, -91.26653",
+        "warning": "Rough 4WD forest roads; the Eleven Point is 58°F and swift—don't swim across from the North access.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.175,
+          36.73083
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-24-irish-wilderness-whites-creek",
+        "order": 24,
+        "title": "Irish Wilderness (Whites Creek Trail)",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Loop & Ghost Settlement",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "16,353-acre roadless wilderness on the site of an 1858 Irish settlement • 18.6-mi Whites Creek loop past Fiddle Spring and limestone bluffs • Dark skies and dispersed camping near the Eleven Point",
+        "directions": "From US-60 at Fremont, drive south on Route J for 16 mi (or north on Route J from US-160 near Doniphan) to the signed Camp Five Pond Trailhead spur on the west side. Take the 0.25-mi gravel road to the Camp Five Pond lot (36.76591, -91.13517) and head west on the 18.6-mi Whites Creek loop.",
+        "notes": "Father John Hogan settled ~40 Irish families here in 1858 before Civil War raiders erased the village by 1863—look for stacked stone walls and Fiddle Spring on the 18.6-mi Whites Creek loop (Whites Creek Cave stays bat-gated; look from outside).",
+        "gearTips": "Full backpacking kit with a filter (dry ridges between Camp Five Pond and Whites Creek). Map and compass; blazes are sparse. Permethrin for ticks.",
+        "secondaryCoords": "Camp Five Pond USFS trailhead lot: 36.76637, -91.13635",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.64504,
+          36.54421
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-25-grand-gulf-collapsed-canyon",
+        "order": 25,
+        "title": "Grand Gulf (Collapsed Cave Canyon)",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "OVERLOOK",
+        "categoryLabel": "Karst Canyon & Natural Bridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "'Little Grand Canyon': a collapsed cave system about a mile long and 130 ft deep • 200-ft-long natural bridge over the canyon floor • Water here resurfaces at Mammoth Spring, 9 mi away in Arkansas",
+        "directions": "From Thayer on US-63 just north of the Arkansas line, take MO-19 southwest 1.0 mi and turn west onto paved Route W. Follow it 5.8 mi to the dead-end lot at Grand Gulf State Park. Walk the rim overlooks, then take the steep, rocky trail to the canyon floor under the Natural Bridge.",
+        "notes": "Missouri's 'Little Grand Canyon' formed when a mile-long cave roof collapsed, leaving sheer dolomite walls and a 75-ft-high natural bridge. Dye traces proved water vanishing under the bridge resurfaces 9 miles south at Arkansas's Mammoth Spring.",
+        "gearTips": "Lugged boots for the steep climb down. Headlamp for the shaded tunnel under the bridge. Water.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 130-ft rim drops; stay out of the bridge sump, which floods rapidly during thunderstorms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9362,
+          36.6862
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-26-hercules-glades-long-creek-falls",
+        "order": 26,
+        "title": "Hercules-Glades Wilderness (Long Creek Falls)",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "WATERFALL",
+        "categoryLabel": "Glade Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "12,315-acre wilderness of open limestone glades • Long Creek Falls, about 15 ft, with a swimming hole • Views from Coy Bald and the old Hercules fire tower site",
+        "directions": "From Forsyth, drive east on US-160 for 8.5 mi past the MO-76 junction and turn north onto gravel Cross Timbers Rd (Forest Rd 566) for 3.5 mi to the Coy Bald Trailhead (36.68510, -92.95970). Hike 2.2 mi east down through open glades past Coy Bald into the Long Creek valley to the falls (or come in from the east off MO-125 at the Hercules Tower Trailhead).",
+        "notes": "Feels unlike anywhere else in Missouri: hot open dolomite glades with prickly pear, tarantulas, and roadrunners dropping into shady Long Creek and a 15-ft waterfall swimming hole. Free wilderness camping and wide-open stargazing knobs.",
+        "gearTips": "Water filter for Long Creek. Sun protection on the open glades. Tick repellent. Boots for rocky creek crossings.",
+        "secondaryCoords": "Coy Bald USFS Trailhead: 36.68510, -92.95970",
+        "warning": "Copperheads and timber rattlers bask on warm glades; Long Creek runs uncrossable after spring storms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.0774,
+          37.5355
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-27-paddy-creek-wilderness-hollow",
+        "order": 27,
+        "title": "Paddy Creek Wilderness",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Hollow & Bluffs",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "7,019-acre pine-and-bluff wilderness on the 17-mi Big Piney Trail • Sandstone and dolomite rock shelters along Big Paddy Creek • Primitive USFS campground and quiet backcountry camps",
+        "directions": "From Licking (US-63/MO-32 junction), drive west on MO-32 for 12.9 mi, turn north (right) onto gravel Paddy Creek Rd and follow it 6.6 mi to the Paddy Creek Recreation Area trailhead and campground (37.55830, -92.04720). The west side (Roby Lake) is reached off MO-17 via Slabtown Rd or Forest Trail 274A.",
+        "notes": "Big and Little Paddy Creeks carve deep shortleaf-pine hollows lined with overhanging rock shelters. The 17-mi Big Piney loop makes a quiet two-day backpack far from St. Francois crowds—just check creek levels after big rains.",
+        "gearTips": "Water shoes for several wet fords of Big Paddy Creek. Filter. Offline GPS; horse/foot junctions disappear under fall leaves. Blaze orange in deer season.",
+        "secondaryCoords": "Paddy Creek Recreation Area TH: 37.55830, -92.04720",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.14352,
+          36.74031
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-28-devils-backbone-north-fork",
+        "order": 28,
+        "title": "Devil's Backbone Wilderness (North Fork)",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ridge & Springs",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow cherty ridge (the Backbone) between deep hollows • Blue Spring and Amber Spring flow into the North Fork River • 13 mi of trail, well away from pavement",
+        "directions": "From West Plains, take US-63 northwest to Route CC, then head west about 17 mi past Pottersville to a point 4 mi east of Dora. The signed McGarr Ridge Trailhead is on the south side of Route CC (36.74031, -92.14352). Hike south along the Backbone down to Blue Spring and the North Fork of the White River.",
+        "notes": "One of Missouri's quietest wildernesses: 6,595 acres of pine hogbacks dropping to cold North Fork gravel bars where Blue Spring wells up bright cobalt at river's edge. Plenty of flat riverside terraces for a peaceful camp.",
+        "gearTips": "Extra water for the dry McGarr and Backbone ridges. Filter for the river. Fly rod for rainbow trout. Tick spray.",
+        "secondaryCoords": "Devil's Backbone interior ridge: 36.73420, -92.14500",
+        "warning": "No water on the upper Backbone ridge; heavy public hunting in spring turkey and fall deer seasons.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.2664,
+          36.7078
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-29-hodgson-water-mill-bryant-creek",
+        "order": 29,
+        "title": "Hodgson Water Mill & Bryant Creek Spring",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1897 Grist Mill & Spring",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Red 1897 wooden grist mill built over a cave spring • About 24 million gallons a day spilling over ledges into Bryant Creek • Easy roadside stop on a back road",
+        "directions": "From West Plains, drive north on US-63, turn west onto Route CC for 21 mi past Dora, then south (left) onto MO-181 for 4.5 mi (stay right at the Route H junction). The red mill above the spring is on the west side of MO-181, with a small public pullout.",
+        "notes": "Alva Hodgson built this red wooden mill in 1897 over a cave spring pouring 24 million gallons a day, grinding cornmeal on buhr stones until 1976. The building is closed, but seeing the blue spring rush out beneath the red timber is worth the detour.",
+        "gearTips": "Camera for reflection shots from the MO-181 bridge. Canoe or kayak if running Bryant Creek down toward Tecumseh.",
+        "secondaryCoords": "",
+        "warning": "Mill and grounds are private—photograph only from the MO-181 pullout and bridge right-of-way.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.6127,
+          36.6791
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-30-piney-creek-wilderness-hollows",
+        "order": 30,
+        "title": "Piney Creek Wilderness",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Ozark Creek Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "8,178-acre roadless basin off the west arm of Table Rock Lake • Pine View Tower ridge trail drops into Piney Creek • Backpacking, creek wading and bluffs",
+        "directions": "From Springfield, take US-60 and MO-39 south to MO-76 near Shell Knob. Go east on MO-76 for 4.7 mi and turn south onto gravel Forest Rd 2150 to the Pine View Tower Trailhead (36.70280, -93.61050) on the north rim. Or use the South Piney Trailhead off MO-39 at Hill City via Lake Rd 39-1 (36.66490, -93.60610).",
+        "notes": "Just miles from Table Rock Lake boat wakes, this 8,178-acre roadless basin drops 500 ft off dry cherty ridges (pack water up top) to clear spring-fed pools, limestone bluffs, and wild lilacs marking forgotten Ozark homesteads.",
+        "gearTips": "Boots and offline GPS (junction signs are sparse). Filter for Piney Creek. Light camp kit for the creek terraces.",
+        "secondaryCoords": "Pine View Tower Trailhead: 36.70280, -93.61050",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.77019,
+          37.97587
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-31-ha-ha-tonka-castle-karst",
+        "order": 31,
+        "title": "Ha Ha Tonka (Castle Ruins, Natural Bridge & Spring)",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Bluff Castle Ruins & Karst",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Burned-out stone castle (started 1905) on a 250-ft bluff • 60-ft Natural Bridge, the Colosseum sinkhole and a 48-million-gallon spring • Turkey Pen Hollow trail for fewer people",
+        "directions": "From US-54 about 2 mi southwest of Camdenton, turn south onto State Rd D and go 2.5 mi into Ha Ha Tonka State Park (1491 State Rd D). Park at the upper Castle lot for the ruins and water tower, then take the 316 steps down to Ha Ha Tonka Spring and walk out to the Natural Bridge or the 6.5-mi Turkey Pen Hollow loop.",
+        "notes": "Businessman Robert Snyder began quarrying stone for his hilltop castle in 1905 before a fatal early car wreck; a 1942 fire left bare walls (stay behind castle fences). Beyond the busy overlooks, Turkey Pen Hollow offers quiet karst trails.",
+        "gearTips": "Good shoes for the 316 steps and the rocky Turkey Pen Hollow loop. You can paddle into the spring cove from Lake of the Ozarks.",
+        "secondaryCoords": "Ha Ha Tonka Natural Bridge (USGS): 37.97417, -92.76333 | Karst Natural Area: 37.98303, -92.76842",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.85136,
+          37.93694
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-32-tunnel-dam-niangua-cutoff",
+        "order": 32,
+        "title": "Tunnel Dam (Niangua River Hydro Tunnel)",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1930 Rock-Cut Hydro Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1930 hydro tunnel blasted 100 yards through a dolomite ridge • Shortcuts a 7-mile bend of the Niangua; old concrete powerhouse • Odd engineering relic on a paddling river",
+        "directions": "From US-54 near Macks Creek/Camdenton, take Camden County back roads toward Whitworth Bend and Tunnel Dam Rd along Lake Niangua. The dam, powerhouse and adjacent shoreline are private utility property; use the public MDC Niangua River accesses up- or downstream or public road crossings, and check parcel lines.",
+        "notes": "In 1930 engineers blasted a 100-yard tunnel straight through a dolomite neck to shortcut a 7-mile Niangua River loop, gaining a 40-ft drop for hydro turbines. Generation has ended, but the rock-cut bypass and concrete powerhouse still stand.",
+        "gearTips": "Canoe or kayak and a dry bag for the Niangua. A parcel map to stay on public river and road corridors.",
+        "secondaryCoords": "",
+        "warning": "Private utility shoreline and dangerous spillway currents—never enter the tunnel or swim near the dam.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.97583,
+          38.03667
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-33-clifty-creek-natural-bridge",
+        "order": 33,
+        "title": "Clifty Creek Natural Bridge",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Bridge & Hollow",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Dolomite natural bridge about 40 ft long and 15 ft high • Clifty Creek hollow with sandstone outcrops and mossy overhangs • Quiet MDC area in rural Maries County",
+        "directions": "From MO-28 in Dixon, drive northeast on Highway W for 6.0 mi into Maries County, then turn south/east onto gravel Maries County Rd 511 (near 31825 Maries Rd 511) to the signed MDC Clifty Creek Conservation Area lot. The 2.5-mi loop goes north and down into the hollow, right under the Natural Bridge.",
+        "notes": "Most I-44 drivers twenty miles south never know this 40-ft dolomite bridge exists. After rain Clifty Creek flows right beneath the span; in crisp fall weather you can wander the mossy overhangs and oak ridges in near silence.",
+        "gearTips": "Waterproof boots for slick creek rock. Offline map (the loop splits near the bottom). Blaze orange in firearms season.",
+        "secondaryCoords": "",
+        "warning": "Public hunting area (wear orange in season); don't climb onto the narrow, slick top of the arch.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.0958,
+          38.3151
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-34-big-buffalo-creek-shut-ins",
+        "order": 34,
+        "title": "Big Buffalo Creek (Fen & Shut-Ins)",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Spring Creek & Primitive Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "3,700-acre conservation area between Lake of the Ozarks and Truman Lake • Cold spring-fed gravel creek, small bedrock chutes and rare spring fens • Free primitive camping",
+        "directions": "From Versailles or Stover on MO-52, head west of Stover on MO-52 and turn south onto Route FF for 8.0 mi to the end of the blacktop. Continue west on gravel Big Buffalo Rd following brown MDC signs to the parking lots, trailheads and walk-in camps.",
+        "notes": "Worlds away from Lake of the Ozarks strip malls: cold spring fens holding rare northern marsh plants, clear chert-gravel creeks, and small bedrock chutes. Hike the 2.5-mi fen loop or pitch camp at a free MDC primitive site.",
+        "gearTips": "Water shoes for the creek. Filter for camp. Blaze orange in deer and turkey seasons.",
+        "secondaryCoords": "Big Buffalo Creek Fen Natural Area: 38.34017, -93.08096",
+        "warning": "Big Buffalo Rd and low-water crossings flood quickly in storms; active public hunting area in season.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.5063,
+          37.8075
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-35-st-joe-lead-belt-chat-dunes",
+        "order": 35,
+        "title": "St. Joe Chat Dunes & Federal Mill No. 3",
+        "region": "St. Francois Mountains / Shut-Ins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Tailings Dunes & Mine Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "About 2,000 acres of pale lead-mine 'chat' tailings open to ORVs • Legal 4x4/OHV sand riding in the Old Lead Belt • 1929 Federal Mill No. 3 complex 2 mi north",
+        "directions": "From I-55 south of St. Louis, take US-67 south ~30 mi to Park Hills, turn right (west) onto MO-32 for 3.5 mi, then left (south) onto Pimville Rd just before the railroad tracks and go 2.3 mi to the St. Joe State Park ORV staging entrance (2800 Pimville Rd; 37.80750, -90.50630). For the 1929 Federal Mill No. 3 buildings and old mining machinery, drive 2.2 mi north to Missouri Mines State Historic Site (37.83833, -90.50917).",
+        "notes": "A century of lead milling left 2,000 acres of pale gray dolomite tailings ('chat'), now Missouri's largest legal ORV sand-riding park ringed by flooded mine lakes. Check out the towering 1929 corrugated-steel Federal Mill No. 3 just uphill.",
+        "gearTips": "4WD/AWD or OHV. Missouri State Parks ORV permit and whip flag required. Dust goggles. Tire deflator and compressor.",
+        "secondaryCoords": "1929 Federal Mill #3 / Missouri Mines SHS: 37.83833, -90.50917",
+        "warning": "Soft chat traps 2WD cars and holds lead dust—use dust gear, wash hands, and follow ORV permit/flag rules.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.85571,
+          37.71572
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-36-bennett-spring-natural-tunnel",
+        "order": 36,
+        "title": "Bennett Spring Natural Tunnel",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Tunnel & Trail",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "296-ft natural limestone tunnel through a ridge • 7.5-mi loop away from the trout-stream crowd • 100-million-gallon Bennett Spring about 1 mi north",
+        "directions": "From I-44 at Lebanon, drive west on MO-64 for 12.0 mi and turn south onto MO-64A into Bennett Spring State Park. Skip the hatchery area and drive to the Natural Tunnel Trailhead lot (37.71572, -92.85571) on the south park road. The rocky 7.5-mi Natural Tunnel Loop reaches the tunnel in about 2.5 mi by the shortest leg.",
+        "notes": "While trout anglers pack the spring branch shoulder to shoulder, few hike this 7.5-mi woods loop. Deep in a shady hollow, an ancient stream carved a 296-ft limestone tunnel straight through the ridge, complete with small stalactites.",
+        "gearTips": "Bright headlamp for the tunnel (check bat closure signs first). Boots for the cherty slopes. Two liters of water.",
+        "secondaryCoords": "Bennett Spring boil basin: 37.72556, -92.86222",
+        "warning": "Tunnel may close seasonally or permanently for endangered bats—always obey posted gate signs.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.54272,
+          37.03006
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-37-grand-falls-shoal-creek",
+        "order": 37,
+        "title": "Grand Falls (Shoal Creek Chert Ledge Waterfall)",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "WATERFALL",
+        "categoryLabel": "Chert Ledge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Missouri's largest continuously flowing natural waterfall, 163 ft wide across chert bedrock • About a 12-ft drop with pools below • Wildcat Glades chert-glade trails nearby",
+        "directions": "From I-44 south of Joplin, take Exit 6 (MO-86/Glendale Blvd) south to the Glendale Blvd roundabout, take the first right (west) onto Glendale Blvd, turn south (left) across Jackson Bridge over Shoal Creek, then immediately west (right) onto Riverside Dr (5685 Riverside Dr). Park at the overlooks beside the falls.",
+        "notes": "Missouri's largest continuously flowing natural waterfall spills 163 ft wide across hard Mississippian chert ledges—the same rock beneath Joplin's old lead-zinc mines. Stroll downstream along Shoal Creek or pair it with nearby Wildcat Glades.",
+        "gearTips": "Water shoes for wading the shallow pools well downstream. Go at sunrise before the locals show up. Polarized sunglasses.",
+        "secondaryCoords": "",
+        "warning": "Algae-slick chert crest and strong base undertow—never walk out on the wet lip or jump off.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5325,
+          37.95556
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-38-maramec-spring-1826-iron-works",
+        "order": 38,
+        "title": "Maramec Spring & 1826 Iron Works",
+        "region": "Lake / Truman / Osage & Ha Ha Tonka",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1826 Stone Blast Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1826 cut-stone iron blast furnace (first successful west of the Mississippi) • 100M-gal/day bluff spring • Creekside slag & forge ruins",
+        "directions": "From I-44 Exit 195 at St. James, drive southeast on MO-8 for 6.0 mi to the Maramec Spring Park entrance on the south side of the highway (small per-vehicle fee, privately run). Drive past the trout spring branch to the furnace, forge foundations and spring pool.",
+        "notes": "Thomas James and Samuel Massey harnessed this 100M-gallon spring in 1826 to run blast bellows and trip-hammers, smelting hematite iron until 1876. A peaceful privately run public park (small day fee)—spot glassy blue-green slag along the trails.",
+        "gearTips": "Cash or card for the James Foundation gate. Hiking shoes for the bluff trails above the spring.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.3258,
+          38.8725
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-39-rock-bridge-devils-icebox-connors-cave",
+        "order": 39,
+        "title": "Rock Bridge (Devil's Icebox & Connor's Cave)",
+        "region": "Northern / Missouri River Bluffs",
+        "category": "SCENIC",
+        "categoryLabel": "Rock Bridge & Wild Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "63-ft-high limestone rock bridge over a cave stream • Connor's Cave, open for self-guided exploring (about 140 ft of passage) • Devil's Icebox cold-air sinkhole and the Gans Creek Wild Area",
+        "directions": "From I-70 in Columbia, take MO-163 (Providence Rd) south 5.0 mi into Rock Bridge Memorial State Park. Park at the Devil's Icebox lot (38.87300, -92.32590) and walk the 0.5-mi boardwalk through the Rock Bridge, past Connor's Cave and Plank Sinkhole. For quieter ridges, cross south into the 1,000-acre Gans Creek Wild Area.",
+        "notes": "A 7-mile cave system winds beneath this prairie edge. Devil's Icebox breathes 56°F air from a double sinkhole (bat-closed), while Connor's Cave welcomes self-guided headlamp walks; skip boardwalk crowds on the quiet 8-mi Gans Creek trails.",
+        "gearTips": "Helmet, bright headlamp plus a backup, and waterproof shoes for Connor's Cave. Boots for Gans Creek.",
+        "secondaryCoords": "Devil's Icebox trailhead lot: 38.87300, -92.32590",
+        "warning": "Devil's Icebox is closed to unguided entry for bats; Connor's Cave and Rock Bridge flood fast in storms.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.3235,
+          39.1348
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-40-pinnacles-youth-park-hogback",
+        "order": 40,
+        "title": "Pinnacles Youth Park (Limestone Spine)",
+        "region": "Northern / Missouri River Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Limestone Hogback Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "75-ft-high limestone spine between two parallel creeks • About 1,000 ft long, packed with crinoid fossils, and you can walk along the top • Odd little Boone County park",
+        "directions": "From I-70 in Columbia, drive north on US-63 for 13.0 mi toward Sturgeon and turn east (right) onto Pinnacles Rd for 0.6 mi into Pinnacles Youth Park. Park in the creekside clearing, walk down to Silver Fork Creek, and climb the steep west nose onto the ridge.",
+        "notes": "Two parallel creeks eroded everything between them except a 75-ft-tall, 10-ft-wide spine of fossil-packed Burlington limestone you can walk along. Open daily 8 AM to sunset (camping is youth groups only); check base ledges for crinoid stems.",
+        "gearTips": "Hiking boots with good grip; no railings anywhere on the spine. Water shoes for Silver Fork Creek. Sun hat.",
+        "secondaryCoords": "",
+        "warning": "Sheer 75-ft drops flank both sides of the narrow limestone blade—skip when wet or icy and keep kids close.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.6136,
+          38.7097
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-41-grand-bluffs-missouri-palisades",
+        "order": 41,
+        "title": "Grand Bluffs Conservation Area",
+        "region": "Northern / Missouri River Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "300-Ft River Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft dolomite bluffs over the Missouri River floodplain • Hilltop glades right above the Katy Trail • Quiet sunset spot in Montgomery County",
+        "directions": "From Hermann, cross the Missouri River north on MO-19, turn west onto MO-94 for 12.5 mi through Rhineland to Bluffton, then turn north (right) onto gravel Bluffton Rd (County Rd 291) for 0.3 mi to the signed MDC Grand Bluffs lot. A steady 1.0-mi climb on a dirt trail leads to the wooden deck and the glade along the rim.",
+        "notes": "Two miles of 300-ft dolomite cliffs—among the tallest along the Missouri River—hovering straight over the Katy Trail cottonwoods. Come for sunset as bald eagles ride eye-level updrafts past ancient stunted red cedars.",
+        "gearTips": "Binoculars for eagles. Hiking boots for the uphill dirt tread. Windbreaker for the rim.",
+        "secondaryCoords": "Bluffton Rd (CR 291) trailhead lot: 38.71133, -91.62131",
+        "warning": "Unprotected 300-ft cliff drops just off the rim trail; active public hunting in spring and fall.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.57711,
+          38.90667
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-42-graham-cave-archaic-shelter",
+        "order": 42,
+        "title": "Graham Cave (Archaic Rock Shelter)",
+        "region": "Northern / Missouri River Bluffs",
+        "category": "SCENIC",
+        "categoryLabel": "Archaic Sandstone Rock Shelter",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "National Historic Landmark sandstone shelter used ~10,000 years ago • 120-ft arched cave mouth • Bluff and glade trails",
+        "directions": "From I-70 Exit 170 at Danville (about 65 mi west of St. Louis), take Highway TT 2.0 mi into Graham Cave State Park. Park at the lower cave lot (38.90660, -91.57900), take the short steep path to the fenced shelter, then walk the 2.2 mi of Fern Ridge and Indian Glade trails above the bluffs.",
+        "notes": "Digs starting in 1949 uncovered Dalton spearpoints, hearths, and woven-fiber impressions spanning 10,000 years where prairie met Ozark forest. Easy state-park stroll to the fenced cave mouth (stay behind the barrier) plus quiet glade loops.",
+        "gearTips": "Binoculars to see the excavation layers behind the fence. Sturdy shoes for the sandy glade trails.",
+        "secondaryCoords": "Cave trailhead lot: 38.90660, -91.57900",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.19975,
+          37.07849
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-43-stegall-mountain-peck-ranch-elk",
+        "order": 43,
+        "title": "Stegall Mountain & Peck Ranch Elk",
+        "region": "Mark Twain NF / Eleven Point & Ozark Glades",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rhyolite Bald & Elk",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 43",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,348-ft rhyolite bald above 23,000-acre Peck Ranch • Heart of Missouri's reintroduced elk herd (bugling Sept–Oct) • Rough gravel CR 159 climb; Ozark Trail runs north to Rocky Falls",
+        "directions": "From Winona on US-60, drive east on State Route H for 5.0 mi, then continue about 7.0 mi east on rough gravel county roads into Peck Ranch Conservation Area (or from Van Buren, take US-60 west 13.0 mi to Route P, then north 3.0 mi onto gravel). Take Carter County Rd 159 (CR P-159) up to the Stegall Mountain tower gate (37.05329, -91.18423), park outside the gate without blocking it, and walk the last steep grade to the bald and tower. Or backpack 3.5 mi south from Rocky Falls on the Ozark Trail.",
+        "notes": "Peck Ranch's 1,348-ft rhyolite bald overlooks unbroken Current River pine hills where Missouri reintroduced elk in 2011. Sit quietly outside the upper gate at dusk in late September to hear bull elk bugling across the hollows.",
+        "gearTips": "High-clearance truck or SUV for the rocky roads and low-water slabs. Binoculars for elk in the savanna openings. Offline MDC map; no cell signal.",
+        "secondaryCoords": "Stegall Mountain CR 159 gate & approach: 37.05329, -91.18423",
+        "warning": "Rough gravel climb; check mdc.mo.gov for hunt or wet closures, stay 100+ yds from elk, and watch for copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.57576,
+          40.475
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-44-brickyard-hill-loess-bluffs",
+        "order": 44,
+        "title": "Brickyard Hill Loess Ridges",
+        "region": "Northern / Missouri River Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Loess Hills Bluffs",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 200-ft windblown-silt Loess Hills ridges in the far NW corner of the state • Yucca, western meadowlarks and long views over the Missouri River valley • 2,262-acre MDC area with primitive camping",
+        "directions": "From I-29 Exit 116 near Watson/Rock Port (near US-275), head east on Route B for 0.15 mi, then southeast onto Route RA for 0.15 mi into Brickyard Hill Conservation Area. Drive the gravel lanes up toward the Loess Mound Natural Area trailhead and walk the open prairie ridges above the river bottoms.",
+        "notes": "Eight miles south of Iowa, these steep 200-ft windblown-silt ridges shelter soapweed yucca, Great Plains skinks, and huge skies over Nebraska's Nemaha plains. Free MDC primitive camping and genuinely dark northwest Missouri nights.",
+        "gearTips": "Windproof jacket for the open ridges. Trekking poles for steep, dusty loess. Binoculars for snow geese over nearby Loess Bluffs NWR. Tick spray.",
+        "secondaryCoords": "Loess Mound south ridge overlook: 40.46570, -95.57990",
+        "warning": "Loess roads turn to axle-deep clay muck after rain; active hunting area—wear blaze orange in fall/winter.",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.7283,
+          38.6981
+        ]
+      },
+      "properties": {
+        "id": "mo-ag-45-weldon-spring-cold-war-disposal-cell",
+        "order": 45,
+        "title": "Weldon Spring Cold War Disposal Cell",
+        "region": "Northern / Missouri River Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cold War Waste Mound",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 75-ft rock-covered Cold War disposal cell • Former WWII TNT & AEC uranium site • 360-degree views near Lewis & Clark bluffs",
+        "directions": "From I-64 (US-40/61) west of St. Charles, take MO-94 south 2.0 mi to the U.S. Department of Energy Weldon Spring Site Interpretive Center (7295 MO-94). Park in the public lot, walk the gravel path around the mound and take the stairs up to the 75-ft viewing platform on top. The 8-mi Lewis & Clark Trail bluffs are 1.5 mi farther south on MO-94.",
+        "notes": "Sealed beneath 41 acres of white limestone sit 1.48 million cubic yards of uranium-plant and TNT soil built to last 1,000 years. Climb the stairs (stick to paved paths, no shade up top) for an unforgettable sunset and hit the sharp interpretive center.",
+        "gearTips": "Sunglasses; the white rock throws a lot of glare. Water. Hiking boots if you continue to the 250-ft limestone bluffs on the Lewis & Clark Trail.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Missouri)",
+        "stateCode": "mo"
+      }
+    }
+  ]
+}

@@ -207,7 +207,132 @@ CATEGORY_TO_SEARCH_KIND: dict[str, str] = {
     "trailhead": "TRAILHEAD",
 }
 
-MIN_SAFE_FREE_GB: float = 20.0
+MIN_SAFE_FREE_GB: float = 12.0
+
+HI_MAIN_ISLANDS_BBOX: tuple[float, float, float, float] = (-160.3, 18.0, -154.0, 22.3)
+
+
+def is_in_hi_closed_nw_islands(lat: float, lon: float) -> bool:
+    """Return True if `(lat, lon)` falls in the strictly closed NW Hawaiian Islands / Nihoa NWR."""
+    return float(lat) > 22.3 or float(lon) < -160.3
+
+
+def manifest_r2_target_for_state(state_code: str) -> tuple[str, str]:
+    """Return `(bucket, manifest_key)` matching Cloudflare Worker 50-state routing.
+
+    - 15 live production states: `(outland-{st}-packs, "manifest.json")`
+    - 35 expansion states: `("outland-35state-staging", "states/{st}/manifest.dropin.json")`
+    """
+    st = state_code.strip().lower()
+    if st not in STATE_NAMES:
+        raise ValueError(f"Unknown US state code: {state_code!r}")
+    if st in PROD_15_STATES:
+        return f"outland-{st}-packs", "manifest.json"
+    return "outland-35state-staging", f"states/{st}/manifest.dropin.json"
+
+
+def publish_trails_manifest_for_state(
+    state_code: str,
+    gov_stats: dict[str, Any],
+    osm_stats: dict[str, Any],
+    *,
+    verify_cdn: bool = True,
+    client=None,
+) -> dict[str, Any]:
+    """Atomically update ONLY the `trailsRec` section of a state's live R2 manifest and verify CDN."""
+    import datetime
+    import urllib.request
+
+    st = state_code.strip().lower()
+    s3 = client or r2_sync.create_r2_client()
+    bucket, manifest_key = manifest_r2_target_for_state(st)
+
+    raw_manifest = s3.get_object(Bucket=bucket, Key=manifest_key)["Body"].read().decode("utf-8")
+    orig_manifest = json.loads(raw_manifest)
+    new_manifest = json.loads(raw_manifest)
+
+    tiers = STATE_COVERAGE_TIERS.get(st, {"mtbTier": "C", "ohvTier": "D"})
+    new_files = [
+        {
+            "name": gov_stats["pmtiles"]["name"],
+            "sizeBytes": int(gov_stats["pmtiles"]["sizeBytes"]),
+            "sha256": str(gov_stats["pmtiles"]["sha256"]),
+        },
+        {
+            "name": gov_stats["searchDb"]["name"],
+            "sizeBytes": int(gov_stats["searchDb"]["sizeBytes"]),
+            "sha256": str(gov_stats["searchDb"]["sha256"]),
+        },
+        {
+            "name": osm_stats["pmtiles"]["name"],
+            "sizeBytes": int(osm_stats["pmtiles"]["sizeBytes"]),
+            "sha256": str(osm_stats["pmtiles"]["sha256"]),
+        },
+        {
+            "name": osm_stats["searchDb"]["name"],
+            "sizeBytes": int(osm_stats["searchDb"]["sizeBytes"]),
+            "sha256": str(osm_stats["searchDb"]["sha256"]),
+        },
+    ]
+    new_manifest["trailsRec"] = {
+        "version": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+        "coverage": {
+            "mtbTier": str(osm_stats.get("mtbTier") or tiers["mtbTier"]),
+            "ohvTier": str(gov_stats.get("ohvTier") or tiers["ohvTier"]),
+            "mtbSegments": int(gov_stats.get("mtbSegments", 0)) + int(osm_stats.get("mtbSegments", 0)),
+            "ohvSegments": int(gov_stats.get("ohvSegments", 0)) + int(osm_stats.get("ohvSegments", 0)),
+            "openAreaCount": int(gov_stats.get("openAreaCount", 0)),
+            "destinationCount": int(gov_stats.get("destinationCount", 0)) + int(osm_stats.get("destinationCount", 0)),
+        },
+        "files": new_files,
+    }
+
+    # Strict preservation invariant: ZERO mutation to any non-trailsRec section!
+    for k, v in orig_manifest.items():
+        if k != "trailsRec" and new_manifest.get(k) != v:
+            raise RuntimeError(f"Manifest preservation failure on {st}: key {k!r} mutated!")
+
+    manifest_bytes = (json.dumps(new_manifest, indent=2) + "\n").encode("utf-8")
+    m_sha = hashlib.sha256(manifest_bytes).hexdigest()
+    s3.put_object(
+        Bucket=bucket,
+        Key=manifest_key,
+        Body=manifest_bytes,
+        ContentType="application/json; charset=utf-8",
+        Metadata={"sha256": m_sha},
+    )
+
+    cdn_checks: dict[str, Any] = {}
+    if verify_cdn:
+        ua = {"User-Agent": "OutlandMaps-TrailsPublisher/1.0"}
+        for fname in (gov_stats["pmtiles"]["name"], osm_stats["pmtiles"]["name"]):
+            pm_url = f"https://packs.outlandmaps.com/{st}/{fname}"
+            req = urllib.request.Request(pm_url, headers={**ua, "Range": "bytes=0-15"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                magic = r.read()[:7]
+                if r.status not in (200, 206) or magic != b"PMTiles":
+                    raise RuntimeError(f"Live CDN verify failed for {pm_url}: status={r.status} magic={magic!r}")
+                cdn_checks[fname] = {"status": r.status, "magic": magic.decode("ascii")}
+        m_url = f"https://packs.outlandmaps.com/{st}/manifest.json"
+        with urllib.request.urlopen(urllib.request.Request(m_url, headers=ua), timeout=25) as r:
+            live_m = json.loads(r.read().decode("utf-8"))
+        live_files = {f["name"]: f["sha256"] for f in (live_m.get("trailsRec") or {}).get("files", [])}
+        for nf in new_files:
+            if live_files.get(nf["name"]) != nf["sha256"]:
+                raise RuntimeError(
+                    f"Live CDN manifest sha256 mismatch for {st}/{nf['name']}: "
+                    f"live={live_files.get(nf['name'])} != expected={nf['sha256']}"
+                )
+        cdn_checks["manifest"] = {"status": 200, "sha256": m_sha, "filesVerified": len(new_files)}
+
+    return {
+        "state": st,
+        "bucket": bucket,
+        "manifestKey": manifest_key,
+        "manifestSha256": m_sha,
+        "trailsRec": new_manifest["trailsRec"],
+        "cdnChecks": cdn_checks,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -354,6 +479,11 @@ def load_state_polygons_50(
         shp = shape(f["geometry"])
         if not shp.is_valid:
             shp = shp.buffer(0)
+        if st == "hi":
+            # Exclude uninhabited, strictly closed NW Hawaiian Islands / Nihoa Island NWR (lat > 22.3 or lon < -160.3)
+            hi_main = shp.intersection(box(*HI_MAIN_ISLANDS_BBOX))
+            if not hi_main.is_empty:
+                shp = hi_main
         buf = shp.buffer(buffer_deg).simplify(0.002, preserve_topology=True)
         if st == "ak":
             buf = shape(_split_ak_antimeridian_polygon(buf))
@@ -683,6 +813,12 @@ def compile_trails_pmtiles(
             minx, miny, maxx, maxy = fallback_bbox
         else:
             minx, miny, maxx, maxy = -100.0, 38.0, -99.9, 38.1
+    if maxx <= minx:
+        minx -= 0.01
+        maxx += 0.01
+    if maxy <= miny:
+        miny -= 0.01
+        maxy += 0.01
 
     minx = max(-179.999, min(179.999, minx))
     maxx = max(-179.999, min(179.999, maxx))
@@ -962,6 +1098,39 @@ _EXCLUDED_OHV_TRAIL_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Non-recreation administrative offices, city halls, visitor centers, headquarters & ranger stations
+# that MUST NEVER appear as recreation POIs (Gov or OSM).
+_ADMIN_OFFICE_POI_RE = re.compile(
+    r"(?:"
+    r"\bcity\s+hall\b|\btown\s+hall\b|\bmunicipal\s+building\b|\bcourthouse\b"
+    r"|\bvisitor\s+(?:center|centre|information|contact)\b"
+    r"|\b(?:park|forest|district|regional|agency)\s+headquarters\b|\bheadquarters\b"
+    r"|\branger\s+district(?:\s+office)?\b"
+    r"|\branger\s+station\b"
+    r"|\bguard\s+station\b"
+    r"|\bdistrict\s+(?:office|ranger)\b"
+    r"|\bsupervisor'?s?\s+office\b"
+    r"|\bfield\s+office\b"
+    r"|\badministrative\s+site\b"
+    r"|\bwork\s+center\b"
+    r"|\binformation\s+center\b"
+    r")",
+    re.IGNORECASE,
+)
+
+# Foot-only nature sanctuaries, preserves, arboretums & conservation trusts that MUST NEVER be OHV_STAGING.
+_NATURE_SANCTUARY_RE = re.compile(
+    r"(?:"
+    r"\bnature\s+(?:sanctuary|preserve|reserve|center|association|conservancy)\b"
+    r"|\b(?:wildlife|bird|pine|forest)\s+sanctuary\b|\bsanctuary\b"
+    r"|\bestivant\s+pines\b"
+    r"|\bnatural\s+area\b"
+    r"|\b(?:botanical\s+garden|arboretum|audubon|land\s+trust|conservancy)\b"
+    r"|\b(?:hiking|foot)\s+trailhead\b"
+    r")",
+    re.IGNORECASE,
+)
+
 # Administrative offices, visitor centers, wilderness canoe entry points, equestrian/boat ramps,
 # family campgrounds & generic area hubs that MUST NEVER be classified as OHV_STAGING.
 _EXCLUDED_OHV_STAGING_RE = re.compile(
@@ -970,7 +1139,7 @@ _EXCLUDED_OHV_STAGING_RE = re.compile(
     r"|\bdistrict\s+(?:office|ranger|headquarters)\b"
     r"|\bsupervisor'?s?\s+office\b"
     r"|\bforest\s+headquarters\b|\bheadquarters\b"
-    r"|\bvisitor\s+(?:center|information|contact)\b"
+    r"|\bvisitor\s+(?:center|centre|information|contact)\b"
     r"|\binformation\s+center\b|\bfield\s+office\b|\badministrative\s+site\b|\bwork\s+center\b"
     r"|\bbwca\b|\bbwca[w]?\b|\bboundary\s+waters\b"
     r"|\bentry\s+point\b|\bcanoe\s+(?:entry|landing|launch|portage)\b"
@@ -981,7 +1150,7 @@ _EXCLUDED_OHV_STAGING_RE = re.compile(
     r"|\bnational\s+forest\s*$"
     r"|\bnational\s+conservation\s+area\s*$"
     r"|\bdistrict\s*$"
-    r"|\branger\s+station\s*$"
+    r"|\branger\s+station\b"
     r")",
     re.IGNORECASE,
 )
@@ -1003,22 +1172,29 @@ _HORSE_GEO_FALSE_POS_RE = re.compile(
 _JUNK_TRAIL_NAMES: frozenset[str] = frozenset({
     "xxx", "xyz", "test", "asdf", "tbd", "todo", "fixme", "temp", "dummy", "aaa", "zzz",
 })
+_JUNK_TBD_RE = re.compile(r"^(?:tbd|to\s+be\s+determined)(?:\b|$)", re.IGNORECASE)
 _GENERIC_POI_NAMES: frozenset[str] = frozenset({
-    "trailhead", "trail head", "mtb trailhead", "ohv staging", "ohv staging area",
-    "staging area", "overlook", "scenic overlook", "viewpoint", "scenic view", "vista",
-    "campground", "campsite", "camp", "waterfall", "falls", "hot spring", "hot springs",
-    "parking", "parking area", "parking lot", "picnic area", "day use area",
+    "trailhead", "trail head", "trailhead parking", "public trailhead", "mtb trailhead",
+    "ohv staging", "ohv staging area", "staging area", "overlook", "scenic overlook",
+    "viewpoint", "scenic view", "vista", "campground", "campsite", "camp site", "camp",
+    "rv park", "rv resort", "waterfall", "falls", "hot spring", "hot springs",
+    "natural hot spring", "natural hot springs", "parking", "parking area", "parking lot",
+    "picnic area", "day use area",
 })
+_GENERIC_TRAILHEAD_RE = re.compile(
+    r"^(?:public\s+)?trail\s*head(?:\s*(?:parking|lot|area|#?\d+|[a-z]))?$",
+    re.IGNORECASE,
+)
 _REPEATED_CHAR_RE = re.compile(r"^(.)\1{2,}$")
 
 
 def is_junk_trail_name(name: str) -> bool:
-    """Return True if a trail title is obvious mapper junk (e.g., `xxx`, `XYZ`, `test`, `aaa`)."""
+    """Return True if a trail title is obvious mapper junk (e.g., `xxx`, `XYZ`, `TBD`, `test`, `aaa`)."""
     s = sanitize_trail_text(name, max_len=0)
     if not s or len(s) < 2:
         return True
     low = s.lower()
-    if low in _JUNK_TRAIL_NAMES:
+    if low in _JUNK_TRAIL_NAMES or _JUNK_TBD_RE.match(low):
         return True
     if _REPEATED_CHAR_RE.match(low):
         return True
@@ -1031,11 +1207,38 @@ def is_generic_unnamed_poi(name: str) -> bool:
     if not s or len(s) < 2:
         return True
     low = s.lower()
-    if low in _GENERIC_POI_NAMES or low in _JUNK_TRAIL_NAMES:
+    if low in _GENERIC_POI_NAMES or low in _JUNK_TRAIL_NAMES or _JUNK_TBD_RE.match(low):
+        return True
+    if _GENERIC_TRAILHEAD_RE.match(low):
         return True
     if _REPEATED_CHAR_RE.match(low):
         return True
     return False
+
+
+def is_excluded_admin_office_poi(name: str, facility_type: str = "") -> bool:
+    """Return True if a POI is a non-recreation office, city hall, visitor center, ranger district/station, or HQ."""
+    nm = (name or "").strip()
+    ft = (facility_type or "").strip()
+    if nm and _ADMIN_OFFICE_POI_RE.search(nm):
+        # Allow explicitly designated OHV staging areas named after a district (e.g., "Bessey Ranger District OHV Staging")
+        if not re.search(r"\b(?:ohv|orv|atv)\s+(?:staging|area|park|trailhead)\b", nm, re.IGNORECASE):
+            return True
+    if ft and re.search(
+        r"\b(?:administrative|office|visitor\s+(?:center|centre)|interpretive|headquarters|ranger\s+(?:district|station)|town\s*hall|city\s*hall)\b",
+        ft,
+        re.IGNORECASE,
+    ):
+        return True
+    return False
+
+
+def is_nature_sanctuary_poi(name: str, operator: str = "") -> bool:
+    """Return True if a POI name or operator identifies a foot-only nature sanctuary / preserve / land trust."""
+    blob = f"{name or ''} {operator or ''}".strip()
+    if not blob:
+        return False
+    return bool(_NATURE_SANCTUARY_RE.search(blob))
 
 
 def is_excluded_mtb_trail(
@@ -1093,11 +1296,16 @@ def is_excluded_ohv_trail(
     return False
 
 
-def is_excluded_ohv_staging_poi(name: str, facility_type: str = "") -> bool:
-    """Return True if a POI is an office, visitor center, wilderness/BWCA canoe entry, or generic area hub."""
+def is_excluded_ohv_staging_poi(name: str, facility_type: str = "", operator: str = "") -> bool:
+    """Return True if a POI is an office, visitor center, nature sanctuary, wilderness/BWCA canoe entry, or generic hub."""
     nm = (name or "").strip()
     ft = (facility_type or "").strip()
+    op = (operator or "").strip()
     if not nm:
+        return True
+    if is_excluded_admin_office_poi(nm, ft):
+        return True
+    if is_nature_sanctuary_poi(nm, op):
         return True
     if _EXCLUDED_OHV_STAGING_RE.search(nm):
         # Allow explicit named OHV staging areas (e.g., "Boulders OHV Staging Area")

@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "ga_adventure_guide",
+  "metadata": {
+    "title": "Outland Georgia Adventure Guide",
+    "stateCode": "ga",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Georgia",
+    "regions": [
+      "Chattahoochee NF & Cohutta Wilderness",
+      "Northeast Rabun & Tallulah Waterfalls",
+      "Northwest GA, Cloudland & Pigeon Mountain",
+      "Piedmont, Providence Canyon & Pine Mountain",
+      "Okefenokee, Golden Isles & Coastal Ruins"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.66042,
+          34.97091
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-01-jacks-river-falls-cohutta",
+        "order": 1,
+        "title": "Jacks River Falls (Cohutta Wilderness)",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "80-ft stepped waterfall in Cohutta Wilderness • Wide sun-warmed swimming pool • Dry Beech Bottom trail or 40-ford river route",
+        "directions": "From Chatsworth in Murray County, drive north on US-411 for 11.5 mi to Cisco and turn right onto Old Highway 2 East. Continue 13.0 mi across the Conasauga River as pavement turns to rough gravel FS-62, then follow FS-62 north to the Beech Bottom Trailhead pullout (34.99055, -84.58755). Hike 4.5 mi (9.0 mi round-trip) down Beech Bottom Trail to the Jacks River junction and falls (34.97091, -84.66042)—or start at Jacks River Trailhead on FR 16 (34.94006, -84.57591) for the 16-mile creek-crossing route.",
+        "notes": "Deep in Georgia's largest wilderness, Jacks River drops 80 ft in two foaming tiers into a sun-warmed swim pool. Take Beech Bottom Trail to keep boots dry (the river trail has 40+ fords), with free riverbank tent sites below.",
+        "gearTips": "Trail boots, trekking poles, water filter, bear-hang bag (heavy black bear activity in Cohutta), and high-clearance vehicle for rocky FS-62.",
+        "secondaryCoords": "Beech Bottom Trailhead (FS-62): 34.99055, -84.58755; Jacks River Trailhead (FR 16): 34.94006, -84.57591",
+        "warning": "No cell service; skip the river-ford route after heavy rain and hang camp food from bears.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.63241,
+          34.83132
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-02-emery-creek-falls-holly",
+        "order": 2,
+        "title": "Emery Creek Falls (Twin Wilderness Cascades)",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Creek-Ford Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin 40-to-45-foot upper and lower falls off Holly Creek • 15+ unbridged cobble stream crossings • Quiet western Cohutta trail with primitive forest camps nearby",
+        "directions": "From US-411 in Eton (Murray County), turn east onto Old CCC Camp Rd (FS-18) and drive 7.0 mi up the winding gravel road past Holly Creek Picnic Area to the signed Emery Creek Trailhead pullout on the left (34.81117, -84.65315). Hike 3.1 mi (6.2 mi round-trip) upstream across 15+ unbridged creek crossings to Lower Emery Creek Falls (34.83132, -84.63241), then climb 0.2 mi steeper upstream to Upper Emery Creek Falls (34.83384, -84.63016).",
+        "notes": "Plan on wet feet: this shaded hemlock trail crosses clear trout water over mossy cobbles 15+ times before reaching a 40-ft lower drop. Don't stop there—scramble right above it to the steeper upper cascade in a cool rock bowl.",
+        "gearTips": "Quick-dry trail runners or strapped water shoes (constant wading), trekking poles for slick creek stones, dry socks in the vehicle, and water filter.",
+        "secondaryCoords": "Emery Creek Trailhead (FS-18): 34.81117, -84.65315; Upper Emery Creek Falls: 34.83384, -84.63016",
+        "warning": "Heavy rain pushes 15+ unbridged crossings fast and deep; FS-18 ruts in storms.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.62161,
+          34.89802
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-03-conasauga-river-bray-field",
+        "order": 3,
+        "title": "Conasauga River & Bray Field Snorkeling Flats",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Camp & Snorkel",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear cold-water snorkeling over 75+ native fish species • Open free riverside tent flats at Bray Field • Steep Cohutta drop via Tearbritches or Hickory Creek trails",
+        "directions": "From Eton on US-411, follow Old CCC Camp Rd (FS-18) east into Chattahoochee National Forest, turn onto FS-68 (Potato Patch / Milma Creek corridor), and drive unpaved forest roads to Betty Gap Trailhead (34.85417, -84.57972) or Hickory Creek Trailhead on FS-630. Drop 3.5+ mi steeply downhill on Tearbritches or Hickory Creek Trail into the Conasauga River gorge to the open camping meadow at Bray Field (34.89802, -84.62161).",
+        "notes": "Bring a mask and snorkel in summer to drift over 75+ native fish species—blue shiners, darters, and hellbenders—without stacking streambed cobbles. Camp free under tall pines at Bray Field, and save legs for the 1,500-ft climb out.",
+        "gearTips": "Mask and snorkel, quick-dry river shoes, bear canister or hang line, water filter, and enough fuel/water for the 1,500-foot climb back out.",
+        "secondaryCoords": "Betty Gap Trailhead (FS-68): 34.85417, -84.57972",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.70716,
+          34.76092
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-04-fort-mountain-stone-wall",
+        "order": 4,
+        "title": "Fort Mountain Ancient Serpent Stone Wall & CCC Tower",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prehistoric Wall & Tower",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "855-foot dry-stacked zigzag rock wall on a 2,850-foot ridge • 1936 native sandstone CCC fire lookout tower • West Overlook views across the Ridge-and-Valley floor",
+        "directions": "From Chatsworth in Murray County, drive east on GA-52 for 8.0 mi up steep mountain switchbacks to Fort Mountain State Park (34.76092, -84.70716). Follow the park road to the upper Stone Tower parking lot and hike the 1.5-mile loop hitting the CCC Stone Tower Trail, Stone Wall overlook, and West Overlook deck.",
+        "notes": "Indigenous builders stacked this 855-ft zigzag rock wall up to 7 ft high along the ridge around 500–1500 AD (keep off the ancient masonry). Pair it with the 1936 CCC stone fire tower next door and West Overlook at golden hour.",
+        "gearTips": "Sturdy shoes for rocky summit trails, $5 Georgia State Parks parking pass, windbreaker, and headlamp if staying for dusk at West Overlook.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.17022,
+          34.73917
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-05-toccoa-river-swinging-bridge",
+        "order": 5,
+        "title": "Toccoa River Swinging Bridge & Dispersed Camps (FS 816)",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Bridge & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "270-foot cable suspension bridge across the Toccoa River • Free primitive riverside tent pads on the far bank • Rough 3-mile dirt road approach on FS-816",
+        "directions": "From the GA-515 and GA-60 junction in Morganton (Fannin County), drive south on GA-60 toward Suches for 11.3 mi past Skeenah Mill. Turn right onto unpaved FS-816 and follow the narrow, rutted gravel track 3.0 mi to its dead-end parking area (34.73917, -84.17022). Walk 0.2 mi down the Benton MacKaye Trail to the 270-foot footbridge.",
+        "notes": "Built in 1977 where the Benton MacKaye and Duncan Ridge trails meet, this 270-ft span is the longest swinging bridge east of the Mississippi. Cross to free hemlock tent pads along wild trout shoals, or float right under it from Deep Hole.",
+        "gearTips": "High-clearance SUV or truck (deep mud ruts and exposed rock ledges on FS-816), fly rod for wild trout, and bear-safe food storage.",
+        "secondaryCoords": "",
+        "warning": "Rough FS-816 scrapes low sedans; cross the bridge slowly and check flow before wading.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.1708,
+          34.6678
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-06-three-forks-long-creek-falls",
+        "order": 6,
+        "title": "Three Forks Valley & Long Creek Falls (FS 58)",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Valley & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Three-stream trout confluence where the AT and Benton MacKaye trails meet • 50-foot twin-tiered Long Creek Falls 1.0 mile north • Free dispersed gravel-road camps along FS-58",
+        "directions": "From Blue Ridge in Fannin County, take Aska Rd south 13.5 mi, turn left onto Stanley Creek Rd, and continue onto unpaved FS-58 (Noontootla Creek Rd). Follow gravel FS-58 about 7.0 mi into the valley to the Three Forks bridge lot (34.66358, -84.18425). Hike 1.0 mi north on the white-blazed AT/BMT and take the 0.1-mile spur to twin-tiered 50-foot Long Creek Falls (34.66780, -84.17080).",
+        "notes": "Long, Chester, and Stover creeks meet 4.3 mi north of Springer Mountain to form Noontootla Creek. Hike 1 mi to twin-tiered 50-ft Long Creek Falls, fish strict catch-and-release wild trout, and grab a free roadside camp along washboard FS-58.",
+        "gearTips": "AWD or cautious 2WD for washboarded FS-58, fly rod (artificial single-hook lures only on Noontootla Creek), trail boots, and offline maps.",
+        "secondaryCoords": "Three Forks Bridge Parking (FS-58): 34.66358, -84.18425",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8777,
+          34.8825
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-07-track-rock-gap-petroglyphs",
+        "order": 7,
+        "title": "Track Rock Gap Ancient Soapstone Petroglyphs",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyphs & Trail",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "100+ prehistoric carvings in six soapstone boulders • Best viewed in raking dawn/dusk light • Trailhead for Arkaquah climb to Brasstown Bald",
+        "directions": "From Blairsville in Union County, drive east on US-76 (Young Harris Hwy) for 4.8 mi, then turn right (south) onto Track Rock Gap Rd. Follow Track Rock Gap Rd 2.2 mi up into the gap to the Georgia Historical Marker and small gravel lot on the right (34.88250, -83.87770). Walk 50 yards up the path to the fenced soapstone outcrops.",
+        "notes": "Six soft soapstone boulders here hold Georgia's largest cluster of prehistoric carvings—hit early morning or late afternoon when low light casts crisp shadows in the grooves (stay behind the fence). Across the road, Arkaquah Trail climbs 5.5 mi to Brasstown Bald.",
+        "gearTips": "Low-angle dawn or late-afternoon timing (or polarized glasses) to read faint carvings, binoculars, and sturdy boots if hiking the Arkaquah Trail.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6838,
+          34.8012
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-08-tray-mountain-4wd-ridge",
+        "order": 8,
+        "title": "Tray Mountain 4WD Summit & Appalachian Trail Crest",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD High-Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,430-foot Blue Ridge crest with GA/NC/SC views • Rough rocky high-clearance climb up Tray Mountain Rd (FS-79) • Exposed summit ledges right off the Appalachian Trail",
+        "directions": "From Helen, head north on GA-75 for 8.5 mi over Unicoi Gap, turn right onto rocky unpaved FS-79 (Tray Mountain Rd / Indian Grave Gap Rd) near 34.77321, -83.72492, and drive up rough gravel to Indian Grave Gap (34.79310, -83.71440) or Tray Gap. From Tray Gap, hike 1.1 mi north on the white-blazed Appalachian Trail to the 4,430-foot summit ledges of Tray Mountain (34.80120, -83.68380).",
+        "notes": "Bounce a high-clearance rig up battered FS-79 for a short walk onto Georgia's seventh-highest peak. Crisp winter mornings open views from Lake Burton north to Clingmans Dome without Brasstown Bald crowds, with an AT shelter and cold spring nearby.",
+        "gearTips": "High-clearance 4WD/AWD with solid A/T tires (protruding bedrock ledges slice street sidewalls on FS-79), windbreaker, and headlamp for sunrise or sunset hikes.",
+        "secondaryCoords": "Indian Grave Gap parking: 34.79310, -83.71440",
+        "warning": "Rocky FS-79 strands low 2WD cars and closes seasonally for winter ice and snow.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.71361,
+          34.6375
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-09-yonah-mountain-cliff-crag",
+        "order": 9,
+        "title": "Yonah Mountain Exposed Cliff Crag & Summit Camps",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff Crag & Summit Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer 800-foot gneiss cliff overlooking Nacoochee Valley • Active US Army Ranger rappelling training wall • Free primitive tent clearings in the upper summit meadow",
+        "directions": "From Cleveland in White County, drive north on GA-75 toward Helen for 4.2 mi and turn left (west) onto Chambers Rd (Yonah Mountain Rd). Follow Chambers Rd 0.7 mi to the gravel Chattahoochee NF trailhead lot on the right (34.63737, -83.72507). Climb 2.2 steep rocky miles (1,500 ft elevation gain) past the lower boulder fields to the 800-foot cliff prow and summit meadow (34.63750, -83.71361).",
+        "notes": "Yonah rises 800 ft straight out of Nacoochee Valley with wide Blue Ridge and Piedmont views. Weekdays often bring US Army Ranger rappelling drills on the main face; haul your own water if camping in the grassy upper saddle.",
+        "gearTips": "Grippy trail shoes, 2+ liters of water (no reliable summit water), wind shell, and lightweight tent if camping in the upper meadow.",
+        "secondaryCoords": "Chambers Rd Trailhead Parking: 34.63737, -83.72507",
+        "warning": "Unfenced 800-ft sheer cliffs—stay back from wet edges and clear of Ranger ropes.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.39523,
+          34.73975
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-10-tallulah-gorge-sliding-rock",
+        "order": 10,
+        "title": "Tallulah Gorge Floor — Hurricane Falls & Bridal Veil Sliding Rock",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Permit Gorge & Rock Slide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Permit-only 1,000-ft gorge floor (100/day cap) • 17-ft Bridal Veil natural granite waterslide • 1,099 stairs & 96-ft Hurricane Falls",
+        "directions": "From Clayton in Rabun County, drive south on US-441 for 11.5 mi into Tallulah Falls and turn east into Tallulah Gorge State Park at the Jane Hurt Yarn Interpretive Center (34.73975, -83.39523). Arrive at 8:00 AM opening to claim one of 100 free daily Gorge Floor permits, then drop down the North Rim stairs across the suspension bridge and scramble to the boulder-choked canyon floor.",
+        "notes": "Snag an 8 AM Gorge Floor permit to leave rim crowds behind for a boulder scramble past 96-ft Hurricane Falls to Bridal Veil—a smooth 17-ft natural granite waterslide. Skip release weekends (Apr/Nov) and save legs for 550 stairs back up.",
+        "gearTips": "Sticky-sole water shoes or wet-rock trail runners, quick-dry shorts for Sliding Rock, drybag, and 2 liters of water for the 550-stair climb out.",
+        "secondaryCoords": "Suspension Bridge / Gorge Drop: 34.74026, -83.39039",
+        "warning": "100/day floor permits sell out early and cancel in rain or dam releases; rock is slick.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.39872,
+          34.67806
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-11-panther-creek-falls-gorge",
+        "order": 11,
+        "title": "Panther Creek Falls & Creekside Beach Camps",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall & Beach",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "100-foot stair-stepping curtain falls dropping into a sandy pool • Creekside white-sand beach with free primitive tent sites • Rugged storm-scarred 7-mile out-and-back canyon trail",
+        "directions": "From Tallulah Falls on US-441, drive south roughly 2.5 mi and turn right onto Old Historic US-441 South for 1.8 mi toward the Panther Creek trailhead corridor (34.69927, -83.42013—the main Recreation Area lot and restrooms remain closed from storm washouts; confirm current USFS roadside/alternate parking before driving). Hike 3.5 mi downstream along the damaged Panther Creek Trail across unbridged crossings to the falls (34.67806, -83.39872).",
+        "notes": "Panther Creek drops 100 ft over mossy steps onto a sandy crescent tucked in a shaded hemlock gorge. Weekday mornings earn first pick of free creekside tent sites, though expect rough tread and wet crossings while storm repairs continue.",
+        "gearTips": "Sturdy hiking shoes for narrow cliffside sections and creek fords, swimsuit, bear-hang line for overnighters, and $5 USFS day-use fee where applicable.",
+        "secondaryCoords": "Old US-441 Trailhead Corridor (Rec Area Closed): 34.69927, -83.42013",
+        "warning": "Main lot and restrooms remain flood-closed with missing bridges; check USFS alerts first.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.4795,
+          34.74958
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-12-minnehaha-falls-bear-gap",
+        "order": 12,
+        "title": "Minnehaha Falls Staircase Cascade (Lake Rabun Backroads)",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Backroad Cascade Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "100-foot staircase cascade over mossy slate ledges • Narrow unpaved Bear Gap Rd above Lake Rabun • Easy pairing with nearby Angel Falls and Panther Falls",
+        "directions": "From Tallulah Falls, head north on US-23/441 for 3.0 mi, turn left onto Old US-441 for 2.5 mi, then turn left onto Lake Rabun Rd for 6.6 mi past Lake Rabun Recreation Area. Turn left onto Low Gap Rd, bear immediately left onto gravel Bear Gap Rd, and drive 1.5 mi to the small roadside pullout on the left (34.74958, -83.47950). Cross the road and climb 0.2 mi up timber stairs to the falls.",
+        "notes": "Hidden off Lake Rabun's back coves, Minnehaha steps 100 ft down fern-lined slate shelves. Roll in right after sunrise—roadside space on narrow Bear Gap Rd holds just a handful of cars (don't block drives)—then pair it with nearby Angel and Panther falls.",
+        "gearTips": "Tripod for slow-shutter exposures, grippy trail shoes for wet timber stairs, and patience on the narrow one-lane curves of Bear Gap Rd.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.26535,
+          34.98174
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-13-holcomb-creek-ammons-falls",
+        "order": 13,
+        "title": "Holcomb Creek Falls & Ammons Creek Loop (FS 7)",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Backcountry Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "120-foot angled granite-slab falls in far NE Rabun County • Paired with Ammons Creek Falls on one 1.3-mile loop • Miles of washboarded USFS gravel near the NC line",
+        "directions": "From Clayton, drive east on Warwoman Rd for 10.0 mi, then turn left onto gravel Hale Ridge Rd (FS-7). Drive about 7.0 mi north on washboarded FS-7 to Overflow Rd (FS-86) and park cleanly at the small Holcomb Creek Trailhead turnout (34.98340, -83.26680; overflow parking sits slightly east off FS-696 near the bridge). Hike the 1.3-mile loop dropping steeply to decks at 120-foot Holcomb Creek Falls (34.98174, -83.26535) and Ammons Creek Falls.",
+        "notes": "Seven miles of washboard Hale Ridge gravel keep casual traffic off this 1.3-mi loop in northeast Rabun County. It pairs 120-ft Holcomb Creek spilling down angled granite with shaded Ammons Creek half a mile away—short but steep climb back out.",
+        "gearTips": "High-clearance vehicle for rutted FS-7 and FS-86, sturdy trail boots, offline topo maps (zero cell service), and trekking poles for the return climb.",
+        "secondaryCoords": "Hale Ridge / Overflow Trailhead (FS-7/86): 34.98340, -83.26680",
+        "warning": "FS-7 and FS-86 turn muddy in winter freeze-thaw; stay on wooden decks above slick cliffs.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.2997,
+          34.9654
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-14-rabun-bald-fire-tower",
+        "order": 14,
+        "title": "Rabun Bald 1942 Stone Fire Lookout",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Stone Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Georgia's second-highest peak (4,696 ft) • 1942 CCC stone lookout with 4-state views • 3-mi Bartram Trail climb from Beegum Gap",
+        "directions": "From Clayton, take Warwoman Rd east 10.0 mi, turn left onto Hale Ridge Rd (FS-7) toward Sky Valley/Scaly Mountain, and follow local gravel connectors to Beegum Gap Trailhead (34.97600, -83.30000) off Bald Mountain Rd near Sky Valley. Hike 1.5 mi (3.0 mi round-trip) steadily uphill on the yellow-blazed Bartram Trail through gnarled dwarf oaks to the stone tower base (34.96540, -83.29970).",
+        "notes": "Skip Brasstown Bald's shuttle buses for boots-on-dirt views across four states from an open deck bolted atop a 1942 CCC stone lookout base. Pack a wind layer even in summer, and drop off the 4,696-ft tower fast if thunder builds.",
+        "gearTips": "Windproof jacket, hiking boots, headlamp for sunrise or sunset hikes, and offline maps for Rabun County gravel connectors.",
+        "secondaryCoords": "Beegum Gap Trailhead: 34.97600, -83.30000",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.21368,
+          34.96825
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-15-three-forks-overflow-creek",
+        "order": 15,
+        "title": "Three Forks & Overflow Creek Blue Hole (Bartram Trail)",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Confluence & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Confluence of Overflow, Holcomb, and Big creeks forming the West Fork Chattooga • Cold clear swimming basins and free riverside tent pads • Steep Bartram Trail access off rough FS-86",
+        "directions": "From Clayton, drive east on Warwoman Rd 10.0 mi, turn left onto Hale Ridge Rd (FS-7), and branch right onto rough gravel Overflow Creek Rd (FS-86) to the Three Forks / John Teague Gap pullout (34.98453, -83.21126). Hike about 1.2 mi steeply downhill on the Bartram Trail into the junction of Overflow, Holcomb, and Big creeks forming the West Fork Chattooga River (34.96825, -83.21368).",
+        "notes": "Rabun County's Three Forks sits in a deep gorge where steep Overflow Creek dumps into Holcomb and Big creeks. Few highway travelers bounce this far down FS-86, leaving free hemlock tent pads beside icy swimming basins.",
+        "gearTips": "High-clearance vehicle for FS-86, backpacking kit with bear-hang bag, quick-dry wading shoes, and water filter.",
+        "secondaryCoords": "Three Forks Trailhead (Overflow Rd / FS-86): 34.98453, -83.21126",
+        "warning": "Rough FS-86 with zero cell service; Overflow Creek flashes—camp above the boulder line.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.2453,
+          34.8673
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-16-dicks-creek-falls-chattooga",
+        "order": 16,
+        "title": "Dick's Creek Falls & Chattooga Wild River (Sandy Ford)",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "4WD River Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "60-foot waterfall dropping straight into the Wild & Scenic Chattooga River • Shallow rocky vehicle creek ford on Sandy Ford Rd • Warm riverside granite slabs and free USFS dispersed camps",
+        "directions": "From Clayton, drive east on Warwoman Rd 9.5 mi and turn right onto unpaved Sandy Ford Rd. Cross the Warwoman Creek bridge and continue roughly 2.2 mi down rough dirt to the rocky Dick's Creek vehicle ford; cross and park just past the creek near the Bartram Trail lot (34.86710, -83.25230). Hike 0.5 mi downstream to where Dick's Creek plunges 60 feet straight into the Chattooga River (34.86730, -83.24530).",
+        "notes": "Dick's Creek drops 60 ft straight into the Wild & Scenic Chattooga beside warm sunning slabs. Splashing across the rocky Sandy Ford Rd vehicle crossing unlocks quiet free USFS dispersed campsites tucked under hemlocks and laurel.",
+        "gearTips": "High-clearance 4WD/AWD for the Dick's Creek water crossing and rocky Sandy Ford Rd, water shoes, swimsuit, and offline maps.",
+        "secondaryCoords": "Sandy Ford Trailhead: 34.86710, -83.25230",
+        "warning": "Walk Dick's Creek ford after rain before driving; Chattooga undercut rocks are hazardous.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.3529,
+          34.8813
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-17-warwoman-dell-becky-branch",
+        "order": 17,
+        "title": "Warwoman Dell CCC Springhouse & Becky Branch Falls",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Cove & Falls",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "1930s stone CCC springhouse, picnic shelters, and old fish-rearing ponds • Bartram Trail hike to 20-foot Becky Branch Falls and 50-foot Martin Creek Falls • Gateway to remote Warwoman WMA",
+        "directions": "From downtown Clayton on US-441, turn east onto Warwoman Rd and drive 3.2 mi to the signed Warwoman Dell Recreation Area parking lot on the right (34.88130, -83.35290). Walk the stone springhouse and sunken 1930s fish pools, then cross Warwoman Rd to hike the yellow-blazed Bartram Trail 0.2 mi to Becky Branch Falls and 1.6 mi farther to Martin Creek Falls.",
+        "notes": "Named for Cherokee Beloved Woman Nancy Ward, this cool hollow preserves 1930s CCC stonework, umbrella magnolias, and April–May wildflowers. Most folks stop at 20-ft Becky Branch across the road, leaving the 1.6-mi Bartram climb to 50-ft Martin Creek Falls quiet.",
+        "gearTips": "Trail shoes, wildflower guide in April–May, $3 USFS day-use parking fee (exact cash at iron ranger), and camera.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.3758,
+          34.5292
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-18-currahee-mountain-paratrooper-ridge",
+        "order": 18,
+        "title": "Currahee Mountain WWII Paratrooper Ridge & Crags",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Peak & Crag",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "WWII Camp Toccoa paratrooper ridge (1,735 ft) • Exposed southern granite climbing crags • Rough gravel drive or 6-mi hike",
+        "directions": "From Toccoa in Stephens County, head west on GA-184 / Ayersville Rd toward historic Camp Toccoa, then turn left onto unpaved Currahee Mountain Rd near the base parking area (34.55150, -83.39530). Run or hike the 3.0-mile uphill training route, or drive carefully 3.0 mi up the steep washboarded gravel road to the summit rock overlooks and radio towers (34.52920, -83.37580).",
+        "notes": "Easy Company of 'Band of Brothers' ran 'three miles up, three miles down' this 1,735-ft granite peak from WWII Camp Toccoa. Just below the radio towers, short paths step onto southern climbing cliffs with wide views across Lake Hartwell.",
+        "gearTips": "Sturdy hiking or trail-running shoes, high-clearance vehicle helpful for rutted sections of Currahee Mountain Rd, and binoculars.",
+        "secondaryCoords": "Camp Toccoa / Base Trailhead: 34.55150, -83.39530",
+        "warning": "Unfenced sheer cliff drops below the summit; watch loose gravel on narrow road bends.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.48228,
+          34.83549
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-19-cloudland-canyon-sittons-gulch",
+        "order": 19,
+        "title": "Cloudland Canyon — Sitton's Gulch, Cherokee & Hemlock Falls",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Gorge Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-ft sandstone gorge with 60-ft & 90-ft falls • 5-mi Sitton's Gulch boulder-pool trail • Walk-in West Rim cliff campsites",
+        "directions": "From I-59 Exit 11 at Trenton (Dade County), drive east up Lookout Mountain on GA-136 for 8.0 mi into Cloudland Canyon State Park and park at the Main Overlook Trailhead (34.84026, -85.48288). Descend 600 steel-and-stone stairs on the Waterfalls Trail to Cherokee Falls and 90-foot Hemlock Falls (34.83549, -85.48228), then continue down into Sitton's Gulch.",
+        "notes": "Cut deep into Lookout Mountain, Cloudland packs 60-ft Cherokee and 90-ft Hemlock falls down 600 stairs. Leave rim picnickers behind by walking 5-mi Sitton's Gulch past boulder pools, or grab a walk-in camp along the 4.8-mi West Rim Loop.",
+        "gearTips": "Sturdy boots, 2+ liters of water for the 600-stair haul back to the rim, $5 Georgia State Parks pass, and headlamp for sunrise rim walks.",
+        "secondaryCoords": "Main Overlook Trailhead: 34.84026, -85.48288",
+        "warning": "No swimming in waterfall plunge pools; stay back from unfenced West Rim overhangs.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.3893,
+          34.6586
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-20-rocktown-bouldering-labyrinth",
+        "order": 20,
+        "title": "Rocktown Sandstone Bouldering Labyrinth (Pigeon Mountain)",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Maze & Crag",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "30-to-50-foot house-sized sandstone boulders atop Pigeon Mountain • Eroded corridors, natural arches, and roof climbs • Set inside Crockford-Pigeon Mountain WMA",
+        "directions": "From LaFayette in Walker County, drive west on GA-136 for 5.0 mi, turn south onto unpaved Rocky Lane climbing Pigeon Mountain, and follow WMA signs to the Rocktown Trailhead lot (34.65860, -85.38930). Hike 0.8 mi through upland oak woods straight into the sandstone boulder maze.",
+        "notes": "Atop Pigeon Mountain, hundreds of 40-to-50-ft weathered sandstone blocks form cool alleys, natural arches, and stone rooms. Even without a crash pad, winding through the shaded boulder maze makes a great half-day scramble.",
+        "gearTips": "Sticky-sole approach shoes, headlamp for peering into dark rock clefts, crash pad/chalk if bouldering, and mandatory Georgia WMA Lands Pass (or GA hunting/fishing license).",
+        "secondaryCoords": "",
+        "warning": "GA Lands Pass or license required to park; closed completely during WMA firearm hunts.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.36389,
+          34.66417
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-21-pettyjohns-wild-karst-cave",
+        "order": 21,
+        "title": "Pettyjohn's Cave — 6-Mile Wild Karst System",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Karst Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "6+ miles of uncommercialized, self-guided wild limestone cave • Large breakdown rooms, underground streams, and flowstone • Direct access off Pigeon Mountain WMA gravel roads",
+        "directions": "From LaFayette, head west on GA-136 and turn south onto Chamberlain Rd / Rocky Lane climbing the east flank of Crockford-Pigeon Mountain WMA. Watch for the signed Pettyjohn's Cave parking pullout off Rocky Lane (34.66417, -85.36389), sign in at the mandatory WMA cave kiosk, and hike about 0.4 mi up the rocky wooded ravine to the limestone portal.",
+        "notes": "Zero lights, zero walkways, and 6+ miles of wild limestone passages ranging from walking canyons to muddy crawls and stream drops. Stick to the well-worn main trunk unless you're with seasoned NSS cavers carrying a survey map.",
+        "gearTips": "Helmet with chinstrap, three independent light sources per person with spare batteries, knee pads, boots you can cake in red clay, spare dry clothes in the vehicle, and required GA WMA Lands Pass.",
+        "secondaryCoords": "",
+        "warning": "Wild cave—never go solo or on phone light (drops & hypothermia); kiosk sign-in mandatory.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.08834,
+          34.61353
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-23-keown-falls-johns-mountain",
+        "order": 23,
+        "title": "Keown Falls Walk-Behind Rockhouse & Johns Mountain Rim",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Falls & Overlook",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin seasonal bluff waterfalls dropping over walk-behind sandstone rockhouses • Cliffside overlook on Johns Mountain rim • Quiet 1.8-mile Chattahoochee NF loop",
+        "directions": "From I-75 Exit 320 at Resaca, drive west on GA-136 for 13.0 mi toward LaFayette, turn left onto Pocket Rd, and follow signs onto FS-702 for 0.6 mi to the Keown Falls Picnic Area and Trailhead lot (34.61353, -85.08834). Hike the 1.8-mile Keown Falls Loop beneath the undercut sandstone cliffs and up to the Johns Mountain rim overlook.",
+        "notes": "After winter or spring storms, this quiet 1.8-mi Chattahoochee NF loop threads straight behind water curtains inside two deep Johns Mountain sandstone rockhouses. Hit Dec–May for flow, though the striated overhangs and rim view shine year-round.",
+        "gearTips": "Trail boots for steep rock steps, rain shell when walking behind high spring runoff, and camera.",
+        "secondaryCoords": "",
+        "warning": "Unfenced vertical cliff drop at upper overlook; falls shrink to a drip in dry summers.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.0816,
+          34.5856
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-24-pocket-recreation-pinhoti-ridge",
+        "order": 24,
+        "title": "The Pocket & Pinhoti Ridge Backcountry (Armuchee)",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ridge & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Spring-fed Armuchee hollow with 1930s stone CCC picnic shelters • Direct link to the 335-mile blue-blazed Pinhoti Trail • Rustic campground plus ridge backpacking over Horn and Johns mountains",
+        "directions": "From I-75 Exit 320 at Resaca, drive west on GA-136 for 14.0 mi, then turn left (south) onto Pocket Rd (Everett Springs Rd) and follow it 7.0 mi deep into the hollow to The Pocket Recreation Area on the left (34.58560, -85.08160). Park near the 1930s stone CCC picnic shelter to join the blue-blazed Pinhoti Trail climbing Horn Mountain ridge.",
+        "notes": "Armuchee's cool hollow pairs 1930s CCC stonework and clear springs with direct access onto the 335-mi Pinhoti Trail. Backpack north over Johns Mountain for winter views—top off water before climbing and pack blaze orange during fall deer hunts.",
+        "gearTips": "Backpacking pack, water filter (carry extra water for dry fall ridges), hiking boots, and offline topo maps.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.37371,
+          34.93121
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-25-lula-lake-falls-lookout-mtn",
+        "order": 25,
+        "title": "Lula Lake & 120-Foot Lula Falls Gorge",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "Permit-Only Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 25",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "120-foot waterfall plunging into Rock Creek sandstone gorge • Spring-fed Lula Lake carved into solid mountain bedrock • Gated land trust open only on scheduled Open Gate weekends",
+        "directions": "From Chattanooga or Trenton, climb Lookout Mountain on GA-157 to Lula Lake Rd in Walker County and drive to the gated check-in kiosk at 5000 Lula Lake Rd (34.92190, -85.38060). Advance online reservation via Lula Lake Land Trust (~$16 conservation fee per vehicle) is mandatory for Open Gate Days (typically first and last weekends monthly, 9 AM–5 PM); hike 1.5 mi past Lula Lake to 120-foot Lula Falls (34.93121, -85.37371).",
+        "notes": "Capped reservations keep the 1.5-mi hike past bedrock-rimmed Lula Lake to 120-ft Lula Falls refreshingly quiet. Add the Bluff Trail loop for open Lookout Mountain views over Chattanooga Valley, and download your QR pass before losing signal.",
+        "gearTips": "Grippy hiking shoes for the steep rocky descent to the lower falls pool, camera, and printed or downloaded Open Gate QR code (spotty signal).",
+        "secondaryCoords": "Lula Lake Land Trust Gate (5000 Lula Lake Rd): 34.92190, -85.38060",
+        "warning": "Gated land trust—closed outside scheduled Open Gate Days; no swimming in lake or pool.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.3329,
+          34.4289
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-26-sloppy-floyd-marble-mine",
+        "order": 26,
+        "title": "Sloppy Floyd Abandoned White Marble Mine Quarry",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Quarry & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Flooded 1920s white-and-black marble quarry cut into Taylor Ridge • Cold underground spring pouring straight out of the mine mouth • Connects uphill to the Pinhoti Trail along ridge switchbacks",
+        "directions": "From Summerville in Chattooga County, drive south on US-27 for 3.0 mi and turn left (east) onto Sloppy Floyd Lake Rd into James H. 'Sloppy' Floyd State Park (2800 Sloppy Floyd Lake Rd; lower lake trailhead 34.43990, -85.33720). Follow the signed Marble Mine Trail 1.4 mi (2.8 mi round-trip) steadily uphill beside the spring creek to the flooded 1920s quarry portal (34.42890, -85.33290).",
+        "notes": "Worked briefly in the 1920s until haul costs ended operations, this Taylor Ridge marble quarry filled with freezing groundwater that now pours out as a clear cold spring. Spot chiseled blocks and drill cores in the mossy rubble along the trail.",
+        "gearTips": "Sturdy boots for wet mossy marble rubble, headlamp for peering into the dark portal from outside the fence, and $5 state park pass.",
+        "secondaryCoords": "Lower Lake Marble Mine Trailhead: 34.43990, -85.33720",
+        "warning": "Stay behind fencing—loose rockfall and freezing deep water fill the abandoned mine shaft.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7356,
+          34.1612
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-27-coopers-furnace-etowah-ruins",
+        "order": 27,
+        "title": "Cooper's Furnace 1840s Limestone Iron Stack",
+        "region": "Northwest GA, Cloudland & Pigeon Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Iron Furnace Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft 1840s limestone blast furnace on Etowah River • Lone survivor of 1864 burned ironworks • Bluff trails below Allatoona Dam",
+        "directions": "From I-75 Exit 285 near Cartersville, take Red Top Mountain Rd west to US-41, drive roughly 2.0 mi across the Etowah River bridge, and turn right immediately past the bridge. Curve right to the stop sign and turn left onto Old River Rd SE into Cooper's Furnace Day Use Area (1052 Old River Rd SE; 34.16120, -84.73560). Walk 150 yards to the stone stack and loop up the hillside trails.",
+        "notes": "Mark Cooper's 40-ft limestone blast furnace is the lone survivor from a 4,000-person ironworks burned in May 1864. Take the short slope behind the stack to the charging ledge where ore carts dumped straight down the flue, then pair with Allatoona Pass.",
+        "gearTips": "Walking shoes, $5 US Army Corps of Engineers day-use fee, camera, and extra time for nearby Allatoona Pass.",
+        "secondaryCoords": "",
+        "warning": "Stay off crumbling 1840s masonry; listen for the Allatoona Dam horn if wading below.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.92191,
+          32.06445
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-28-providence-canyon-backcountry",
+        "order": 28,
+        "title": "Providence Canyon Floor & 7-Mile Backcountry Loop",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Painted Canyon & Backcountry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "150-ft red, ochre & purple kaolin clay gullies • Rusted 1950s cars off the pine rim • Quiet 7-mi Backcountry Loop & camps",
+        "directions": "From Lumpkin in Stewart County, drive west on GA-39C for 7.0 mi directly into Providence Canyon State Park (8930 Canyon Rd; 32.06445, -84.92191). Drop down the steep sandy trail into Canyons 1 through 5 (shallow ankle-deep floor stream), then branch onto the 7.0-mile Backcountry Trail past the rusted 1950s cars and homestead cemetery.",
+        "notes": "1800s cotton plowing let rainwater carve 150-ft multicolored clay gullies here in under two centuries. Skip stopping at the sandy floor and walk the empty 7-mi Backcountry Loop past rusted 1950s sedans; rare orange plumleaf azaleas bloom Jul–Aug.",
+        "gearTips": "Shoes you do not mind staining permanently with red clay and wet sand, 3 liters of water (zero shade on reflective canyon floors), $5 state park pass, and advance backcountry site reservations.",
+        "secondaryCoords": "",
+        "warning": "Never climb soft clay walls—they shear off fast; deep gullies trap intense summer heat.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.71846,
+          32.86355
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-29-pine-mountain-wolfden-loop",
+        "order": 29,
+        "title": "Pine Mountain Trail — Wolfden Loop & Cascade Falls",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ridge Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Georgia's southernmost quartzite ridge (23-mi trail) • 6.7-mi Wolfden Loop & Cascade Falls • 15+ primitive ridge tent pads",
+        "directions": "From Pine Mountain in Harris County, drive east on GA-190 through F.D. Roosevelt State Park to the Rocky Point pullout, or continue to GA-85W and park at the WJSP-TV Tower Trailhead (609 White House Pkwy, Warm Springs; 32.87120, -84.70830). Follow white blazes on the Beaver Pond connector onto the blue-blazed Pine Mountain Trail for the 6.7-mile Wolfden Loop (32.86355, -84.71846).",
+        "notes": "Just 80 mi south of Atlanta, Pine Mountain packs quartz boulder fields, Cascade Falls, and mature longleaf pines into one 500-ft ridge. The 6.7-mi Wolfden Loop hits the best rock overhangs without a shuttle—carry extra water in dry fall months.",
+        "gearTips": "Hiking boots, water filter, backcountry reservation from F.D. Roosevelt State Park office if camping, and tick spray in warm weather.",
+        "secondaryCoords": "WJSP-TV Tower Trailhead: 32.87120, -84.70830",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.4765,
+          32.8512
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-30-sprewell-bluff-flint-gorge",
+        "order": 30,
+        "title": "Sprewell Bluff — Flint River Gorge Overlook & Shoals",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Gorge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "200-foot quartzite bluff above an unimpounded bend of the Flint River • Class II–III granite whitewater shoals and May Cahaba shoal lilies • Canoe put-in and primitive riverside camp corridor",
+        "directions": "From Thomaston in Upson County, drive west on GA-74 for 6.5 mi, turn left onto Old Alabama Rd, then follow county signs onto Sprewell Bluff Rd to the Sprewell Bluff Park entrance and lot (32.85430, -84.48050). Hike the 1.5-mile Bluff Trail up rocky switchbacks to the river overlook, then scramble down to the boulder shoals.",
+        "notes": "Locals and Governor Jimmy Carter stopped a 1970s dam to keep this 200-ft Flint River gorge free-flowing. Hit mid-May for the brief three-week bloom of white Cahaba shoal lilies sprouting straight out of mid-river granite ledges.",
+        "gearTips": "Trail shoes for steep rocky bluff switchbacks, whitewater canoe or kayak (Class II–III ledges downstream), polarized glasses, and $5 Upson County parking fee.",
+        "secondaryCoords": "Sprewell Bluff Park Entrance Gate: 32.87470, -84.47250",
+        "warning": "Unfenced sheer granite rim drops; downstream Class II–III rapids swamp novice paddlers.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.63611,
+          33.75833
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-31-sweetwater-new-manchester-mill",
+        "order": 31,
+        "title": "Sweetwater Creek — 1849 New Manchester Mill Ruins",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Civil War Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Five-story 1849 brick mill beside Class IV rapids • Burned in July 1864 Civil War raid • 5-mi White Trail past millraces & bluffs",
+        "directions": "From I-20 Exit 44 (Thornton Rd) west of Atlanta in Douglas County, drive south on Thornton Rd 0.3 mi, turn right onto Blairs Bridge Rd, then left onto Mount Vernon Rd into Sweetwater Creek State Park (1750 Mount Vernon Rd; 33.77120, -84.61870; trailhead 33.75380, -84.62950). Hike 1.0 mi down the Red Trail beside the granite rapids to the brick mill ruins.",
+        "notes": "Union cavalry burned this five-story 1849 brick textile mill in July 1864 and deported its ~400 workers north. Skip lingering at the busy overlook and hike the 5-mi White Trail past stone millrace canals, quarry cuts, and quiet gorge bluffs.",
+        "gearTips": "Sturdy hiking shoes for riverside boulder scrambles, camera, and $5 Georgia State Parks parking pass.",
+        "secondaryCoords": "Mount Vernon Rd Trailhead (1750 Mount Vernon Rd): 33.75380, -84.62950",
+        "warning": "Stay outside fenced brick ruins (guided tours only); swift Class IV rapids below.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.144,
+          34.35114
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-32-dawson-forest-nuclear-aircraft-lab",
+        "order": 32,
+        "title": "Dawson Forest — 1958 Nuclear Aircraft Lab (GNAL) Ruins",
+        "region": "Chattahoochee NF & Cohutta Wilderness",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Nuclear Test Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1958 Lockheed / USAF nuclear-powered bomber reactor test site in pinewoods • Concrete hot-cell pads and fenced Radiation Effects Lab clearings • 10,000-acre WMA gravel-bike, hiking, and river corridor",
+        "directions": "From Dawsonville, drive south on GA-9 and west on GA-53 to the Dawson Forest WMA (City of Atlanta Tract) entrance off Steve Tate Hwy / Shoal Creek Rd near the Amicalola River (34.36520, -84.15480; valid GA DNR Lands Pass or hunting license required age 16+). Hike or gravel-bike roughly 2.5 mi along open public WMA roads and trails to the fenced perimeter of the former Radiation Effects Lab and Hot Cell foundations (34.35114, -84.14400)—stay strictly outside all chain-link fences.",
+        "notes": "From 1958 to 1961, Lockheed and the Air Force ran an unshielded 10-MW nuclear reactor here testing atomic-bomber parts before JFK canceled it. Fenced concrete reactor pads and monitoring wells sit off miles of legal red-clay WMA trails and river shoals.",
+        "gearTips": "Gravel bike or sturdy boots for red-clay WMA roads, mandatory GA DNR Lands Pass (age 16+), offline GPS map, and blaze orange during fall/spring WMA firearm hunts.",
+        "secondaryCoords": "Dawson Forest City of Atlanta Tract Access: 34.36520, -84.15480",
+        "warning": "Do not cross security fences or enter sealed GNAL tunnels—patrolled; gates close 10 PM–6 AM.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.60595,
+          34.95863
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-33-charlies-creek-4wd-tallulah-fords",
+        "order": 33,
+        "title": "Charlie's Creek 4WD River-Ford Track (Tallulah River)",
+        "region": "Northeast Rabun & Tallulah Waterfalls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Overland & River Fords",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4.5-mi rugged 4WD track in Chattahoochee NF • Three live water crossings incl. Tallulah River • Clay ruts, gneiss ledges & river camps",
+        "directions": "From Hiawassee in Towns County, drive east on US-76 for 4.5 mi, turn left onto Upper Hightower Rd, and continue onto unpaved Charlie's Creek Rd at the western entrance (34.95863, -83.60595)—or enter from the east off US-76 via Persimmon Rd and Tallulah River Rd near Tate Branch Campground (34.94820, -83.55380). Drive roughly 4.5 mi point-to-point across three rocky river fords, tight laurel brush, and rutted mudholes.",
+        "notes": "Much rougher than a graded forest road, this 4.5-mi track dishes out cobble fords, slick gneiss ledges, hub-deep clay ruts, and tight rhododendron pinstriping with zero cell signal. Run with a buddy rig and camp free along the upper Tallulah.",
+        "gearTips": "Highway-legal high-clearance 4WD with A/T or M/T tires (no AWD crossovers or low cars), kinetic recovery strap and shackles, full-size spare, offline Chattahoochee NF MVUM, and wading boots to walk-check crossings.",
+        "secondaryCoords": "Tallulah River / Eastern Ford Connector: 34.94820, -83.55380",
+        "warning": "Walk live fords after rain—flash surges sweep trucks; highway-legal 4x4s only, check MVUM.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.2892,
+          33.7339
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-34-scull-shoals-ghost-town",
+        "order": 34,
+        "title": "Scull Shoals Ghost Town & Oconee Mill Ruins (FS 1234)",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Forest Ghost Town Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "1780s–1920s Georgia mill ghost town inside Oconee National Forest • Brick cotton warehouse arches, stone bridge abutments, and old store vaults • Gravel FS-1234 access along the Oconee River bottomlands",
+        "directions": "From Greensboro in Greene County, drive north on GA-15 for 11.0 mi, turn right onto Macedonia Church Rd for 2.2 mi, then turn left onto unpaved FS-1234. Follow gravel FS-1234 (bearing left at forks following historic site signs) 3.1 mi down to the Oconee River bottomlands and Scull Shoals parking lot (33.73390, -83.28920). Walk the 0.8-mile interpretive loop through the brick ruins.",
+        "notes": "Home to Georgia's first paper mill (1810) and 500+ residents until river floods and boll weevils emptied it in the 1920s, Scull Shoals leaves mossy brick warehouse arches and store vaults in Oconee NF bottomlands (skip in river floods; no digging).",
+        "gearTips": "Waterproof boots (bottomland swamp paths stay muddy after rain), strong mosquito and tick spray, camera, and offline map for Oconee NF gravel roads.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.17503,
+          33.34488
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-35-rock-hawk-effigy-mound",
+        "order": 35,
+        "title": "Rock Hawk 2,000-Year-Old Quartz Effigy & Trails",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Stone Effigy",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-to-3,000-year-old milky-quartz boulder effigy shaped like a 132-foot bird • Far quieter counterpart to Rock Eagle across Putnam County • 25 miles of Piedmont hiking and mountain-bike singletrack",
+        "directions": "From Eatonton in Putnam County, drive east on GA-16 (Historic Piedmont Scenic Byway) for 12.0 mi toward Sparta. Between mile markers 22 and 23, turn north onto Wallace Dam Rd and follow signs to the Rock Hawk Effigy & Trails lot at 125 Wallace Dam Rd (33.34488, -83.17503). Walk to the timber observation tower overlooking the 132-foot quartz bird mound and 25 miles of trails above Lake Oconee.",
+        "notes": "Woodland builders hauled thousands of white quartz cobbles here 1,000–3,000 years ago to shape a 132-ft bird facing east. Far quieter than Rock Eagle across the county, it offers an overhead timber viewing deck (stay outside the fence) and 25 mi of singletrack.",
+        "gearTips": "Trail shoes or mountain bike for the 25-mile trail system, binoculars, and tick spray in warm months.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.5243,
+          33.7415
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-36-graves-mountain-mineral-quarry",
+        "order": 36,
+        "title": "Graves Mountain Kyanite & Rutile Rockhounding Quarry",
+        "region": "Piedmont, Providence Canyon & Pine Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Rockhounding Mine Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Abandoned kyanite pit with rutile, lazulite & pyrite • Spring & fall public open-dig weekends • Terraced red-and-purple quarry benches",
+        "directions": "From Washington in Wilkes County, drive east on US-378 for 11.0 mi into western Lincoln County (about 6.0 mi west of Lincolnton) and watch on the right (south) side for the gated gravel quarry entrance to Graves Mountain (33.74150, -82.52430). Access is strictly limited to semi-annual public dig weekends or advance appointment with the site caretaker (liability waiver and check-in required).",
+        "notes": "Mined for kyanite until 1986, these terraced pits still yield glossy rutile twins, blue lazulite, pyrite, and rainbow hematite. Caretaker Junior Norman opens gates for 3-day Apr and Oct Dig & Rock Swap weekends (cash donation); off-weekends require calling ahead with 2+ diggers.",
+        "gearTips": "Safety goggles (mandatory when hammering quartz), 3-lb crack hammer, cold chisels, heavy leather gloves, closed-toe or steel-toe boots, knee pads, 5-gallon bucket, newspaper for wrapping specimens, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "Private quarry—do not trespass outside open digs or caretaker booking; boots, glasses & buddy required.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3372,
+          30.8056
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-37-okefenokee-billys-island-ghost",
+        "order": 37,
+        "title": "Okefenokee — Billy's Island Logging Ghost Town & Dark-Sky Swamp",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Swamp Ghost Town & Dark Sky",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Paddle-in 1920s logging ghost town inside Okefenokee cypress swamp • Rusted locomotive wheels, steam boilers, and pioneer Lee cemetery • Certified International Dark Sky Park stargazing",
+        "directions": "From Fargo in Clinch County on US-441, turn east onto GA-177 and drive 18.0 mi down the pinewoods road to Stephen C. Foster State Park (30.82695, -82.36210) on the west side of Okefenokee Swamp. Launch or rent a canoe or kayak at the basin and paddle 2.5 mi down dark Billy's Lake channel to the wooden dock on Billy's Island (30.80560, -82.33720).",
+        "notes": "Over 600 loggers, a school, and a movie theater ran on this sandy swamp island until Hebard Cypress pulled out in 1927. Walk past rusted steam skidders and the pioneer Lee cemetery, then camp at Stephen C. Foster for pitch-black skies.",
+        "gearTips": "Canoe or sit-inside kayak, drybags, binoculars, red-beam headlamp for dark-sky viewing, and strong DEET plus yellow-fly repellent in late spring.",
+        "secondaryCoords": "Stephen C. Foster boat launch: 30.82695, -82.36210",
+        "warning": "Dense alligator habitat—keep hands inside boats and stick to marked water trails.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2669,
+          30.8569
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-38-okefenokee-floyds-island-chickee",
+        "order": 38,
+        "title": "Okefenokee NWR — Suwannee Canal & Floyd's Island Chickees",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Swamp Chickee Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Elevated wooden chickee decks over blackwater • Remote 1925 cypress hunting cabin on Floyd's Island • Bellowing gators & sandhill cranes",
+        "directions": "From Folkston in Charlton County, drive south on GA-121 / GA-23 for 8.0 mi, turn right onto Suwannee Canal Rd, and continue 3.5 mi to the Okefenokee NWR East Entrance and boat basin (30.73830, -82.14120). Reserve an overnight USFWS canoe permit via Recreation.gov and paddle 10+ mi up the Green or Brown water trails across Chase Prairie to Floyd's Island (30.85690, -82.26690).",
+        "notes": "Pitch a freestanding tent on a wooden chickee straight over black peat water while bull gators rumble at dawn. Paddle to dry white-sand Floyd's Island to see its weathered 1925 cypress cabin under slash pines—Oct–Apr is the prime window.",
+        "gearTips": "Freestanding dome tent (cannot drive stakes into wooden chickee decks), 1 gallon of drinking water per person per day (peat water clogs filters fast), drybags, GPS/compass, and heavy bug netting.",
+        "secondaryCoords": "Suwannee Canal Boat Launch: 30.73830, -82.14120",
+        "warning": "Overnight permits book months ahead for Oct–Apr; summer brings intense heat and lightning.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4709,
+          30.7484
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-39-cumberland-island-dungeness-ruins",
+        "order": 39,
+        "title": "Cumberland Island — Dungeness Mansion Ruins & Wilderness",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Island Ruins & Wilderness",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1884 Carnegie Dungeness mansion stone ruins • Feral horses & 17 mi of wild Atlantic beach • Primitive north-end backpacking camps",
+        "directions": "From I-95 Exit 3, head east on GA-40 (Osborne St) 9.0 mi into downtown St. Marys and turn right onto St. Marys St to the Cumberland Island National Seashore Visitor Center and ferry dock (30.72030, -81.54980). Take the reserved 45-minute NPS passenger ferry to Dungeness Dock and walk 0.5 mi past live oaks to the mansion ruins (30.74840, -81.47090).",
+        "notes": "Fire gutted the 59-room 1884 Carnegie mansion in 1959, leaving mossy stone chimneys patrolled by feral horses. Skip stopping at Sea Camp—pack north to Hickory Hill or Brickhill Bluff for miles of empty Atlantic beach (filter all well water).",
+        "gearTips": "Advance ferry and backcountry camp reservations (Recreation.gov), heavy tick and chigger spray, collapsible water bladders (filter untreated north-end well water), and sturdy sandals for long beach miles.",
+        "secondaryCoords": "St. Marys Ferry Dock: 30.72030, -81.54980",
+        "warning": "Ferry books weeks ahead; never pet or feed feral horses (they bite/kick) and watch for rattlers.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.46077,
+          32.65175
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-40-ohoopee-dunes-ice-age-sandhills",
+        "order": 40,
+        "title": "Ohoopee Dunes Natural Area — Ice Age Inland Sandhills",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Inland Desert Dunes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "30-foot Ice Age wind-blown quartz sand dunes 80 miles inland • Gopher tortoises, eastern indigo snakes, and dwarf oak-lichen flora • Quiet WMA sandhills beside the blackwater Little Ohoopee River",
+        "directions": "From I-16 Exit 90 (US-1 near Swainsboro in Emanuel County), drive north on US-1 to Swainsboro, then head west on GA-57 about 10 mi toward Kite / Covena to the Ohoopee Dunes WMA Check Station (1899 West St; 32.65175, -82.46077), or follow signs north onto unpaved Old McLeod's Bridge Rd to the North Tract dune trailhead. Valid GA DNR Lands Pass or hunting/fishing license required (age 16+).",
+        "notes": "Ice Age winds piled white quartz river sand into 30-ft inland dunes dotted with dwarf live oaks, reindeer moss, prickly pear, and gopher tortoise burrows sheltering rare indigo snakes. White sand glares hard—pack extra water.",
+        "gearTips": "Gaiters or breathable trail shoes for deep loose sand, 2+ liters of water (strong reflected heat off white dunes), GA DNR Lands Pass, and blaze orange during fall firearm hunting seasons.",
+        "secondaryCoords": "",
+        "warning": "Dogs restricted Mar–Nov for wildlife; check WMA hunt closures and leave tortoise burrows alone.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.3415,
+          31.2602
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-41-cannons-point-shell-middens",
+        "order": 41,
+        "title": "Cannon's Point Preserve — Ancient Shell Middens & Tabby Ruins",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Wilderness & Ruins",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "608-acre intact maritime forest on St. Simons • 4,000-yr-old shell middens & 1804 tabby ruins • Saltmarsh kayak launch (Sat–Mon only)",
+        "directions": "From Brunswick, cross the F.J. Torras Causeway onto St. Simons Island and follow Frederica Rd north 7.5 mi to the northern roundabout. Continue straight north on Lawrence Rd for 3.0 mi to the gated entrance of Cannon's Point Preserve on the right (31.26020, -81.34150). Check open days (typically Sat–Mon 9 AM–3 PM); hike or bike 6.0 miles of sandy trails out to the saltmarsh point.",
+        "notes": "Saved from condos by St. Simons Land Trust, these 608 maritime-forest acres link 1804 tabby ruins and 4,000-year-old oyster middens to dolphin-rich saltmarsh creeks. Open Sat–Mon only (no dogs)—bring a bike to cover all 6 miles before the 3 PM gate.",
+        "gearTips": "Binoculars, bicycle or walking shoes for the 6-mile sandy loop, kayak for the public Hampton River saltmarsh launch, and strong no-see-um repellent.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5209,
+          31.3852
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-42-lewis-island-old-growth-cypress",
+        "order": 42,
+        "title": "Lewis Island Old-Growth Cypress Sanctuary (Altamaha River)",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-Only Virgin Cypress Swamp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Boat-only 6,000-acre virgin cypress island • 1,300-yr-old bald cypress & tupelo (10+ ft wide) • Primitive Altamaha delta sandbar camps",
+        "directions": "From I-95 Exit 49 at Darien in McIntosh County, head south on GA-251 / US-17 to launch a canoe, kayak, or skiff at Darien River Landing (31.36800, -81.43700) or Champney River Landing (31.33700, -81.44800), or drop down from Altamaha Regional Park. Paddle or motor 5–6 mi northwest up tidal delta channels into Lewis Island (31.38520, -81.52090).",
+        "notes": "Loggers skipped this 6,000-acre Altamaha swamp island, sparing 1,300-year-old bald cypress and tupelo over 10 ft thick. Ride the incoming flood tide up Studhorse Creek and drift back on the ebb—braided channels look identical from water level.",
+        "gearTips": "GPS with offline satellite imagery (braided delta maze), Darien tide chart, drybags, snake boots if stepping onto dry hammocks, and GA WMA Lands Pass.",
+        "secondaryCoords": "Darien River Boat Launch: 31.36800, -81.43700",
+        "warning": "Strong 4–6 ft tides and maze sloughs—carry a Darien tide chart and offline GPS.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2529,
+          31.4996
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-43-sapelo-chocolate-tabby-ruins",
+        "order": 43,
+        "title": "Sapelo Island — Chocolate Plantation Tabby Ruins",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Barrier Island Tabby Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 43",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Nine 1819 oyster-shell tabby ruins overlooking Mud River marsh • Ferry-only barrier island home to historic Gullah-Geechee Hog Hammock • Empty shell beaches at Nanny Goat and Cabretta",
+        "directions": "From I-95 Exit 49 at Darien, drive east on GA-99 for 8.0 mi to Meridian Dock and the Sapelo Island Visitors Center (1766 Landing Rd SE). Mainland visitors must book a GA DNR guided tour, Cabretta campground permit, or local Hog Hammock resident host/guide to board the 20-minute ferry across Doboy Sound; travel north up sandy West Perimeter Rd to Chocolate Plantation (31.49960, -81.25290).",
+        "notes": "Nine standing 1819 oyster-shell tabby buildings—main house, cotton barn, and enslaved quarters—line Mud River marsh under live oaks. Pair with the 1820 brick lighthouse and empty Cabretta Beach; book access weeks ahead since you can't walk onto the ferry.",
+        "gearTips": "Advance ferry reservation via Sapelo Island Visitors Center or Hog Hammock hosts, binoculars, reef-safe sunscreen, and strong bug spray for coastal sand flies.",
+        "secondaryCoords": "",
+        "warning": "No independent roaming without a GA DNR ticket, camp permit, or host; verify ferry status.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2122,
+          31.491
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-44-blackbeard-island-wilderness",
+        "order": 44,
+        "title": "Blackbeard Island Boat-Only Wilderness NWR",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-Only Barrier Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Roadless, bridge-free 5,600-acre federal wilderness barrier island • Seven miles of empty Atlantic driftwood and whelk-shell beach • Boat-only access across Sapelo Sound",
+        "directions": "Water access only—launch a seaworthy motorboat or arrange a local charter from Shellman Bluff, Barbour River Landing, or Darien in McIntosh County, running 8–10 mi across Sapelo Sound to the public USFWS dock on Blackbeard Creek (31.49100, -81.21220). From the dock, walk or pedal quiet sandy wilderness roads 1.5 mi east through live-oak forest to the Atlantic beach.",
+        "notes": "No bridges, no ferries, and no paved roads touch this 5,600-acre former 1800s quarantine island linked to pirate lore. Toss a beach cruiser bike on your boat to ride sandy trails past gator ponds out to seven miles of empty driftwood beach.",
+        "gearTips": "Seaworthy boat with marine VHF radio and NOAA charts (Sapelo Sound turns choppy fast), beach cruiser bike if boating, beach shoes, plenty of water, binoculars, and strong bug spray.",
+        "secondaryCoords": "",
+        "warning": "Daylight use only; respect bird/turtle closures and check Sapelo Sound wind chop.",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.2812,
+          31.7679
+        ]
+      },
+      "properties": {
+        "id": "ga-ag-45-fort-morris-sunbury-ghost-port",
+        "order": 45,
+        "title": "Fort Morris & Sunbury Colonial Ghost Seaport",
+        "region": "Okefenokee, Golden Isles & Coastal Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Seaport & Earthworks",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "1758 colonial seaport ghost town • Revolutionary War & 1812 earthen star fort • Live-oak bluff views toward St. Catherines Island",
+        "directions": "From I-95 Exit 76 at Midway in Liberty County, head east on Islands Hwy (GA-38 / Sunbury Rd) for 7.0 mi, then turn right onto Fort Morris Rd for 3.5 mi to blufftop Fort Morris State Historic Site (2559 Fort Morris Rd; 31.76790, -81.28120). Walk the grassy earthwork ramparts and stop at the nearby colonial Sunbury Cemetery.",
+        "notes": "Colonial Sunbury rivaled Savannah until British troops burned it—after Col. John McIntosh answered a surrender demand here with 'Come and take it!' Grassy star-fort walls overlook Medway River marsh; check hours (usually closed Mon–Wed) and keep off slopes.",
+        "gearTips": "Binoculars for St. Catherines Sound and ospreys, walking shoes, camera, and no-see-um repellent along the marsh bluff.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Georgia)",
+        "stateCode": "ga"
+      }
+    }
+  ]
+}

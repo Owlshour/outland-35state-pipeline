@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "al_adventure_guide",
+  "metadata": {
+    "title": "Outland Alabama Adventure Guide",
+    "stateCode": "al",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — Alabama",
+    "regions": [
+      "Bankhead NF & Sipsey Wilderness",
+      "Little River Canyon & Lookout Mountain",
+      "Talladega NF, Cheaha & Pinhoti",
+      "Walls of Jericho & North Alabama Caves",
+      "Mobile-Tensaw Delta & Gulf Ruins"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.26447,
+          34.25397
+        ]
+      },
+      "properties": {
+        "id": "al-ag-01-sougahoagdee-falls",
+        "order": 1,
+        "title": "Sougahoagdee Falls",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Recessed walk-behind sandstone cavern waterfall • Unmaintained 4-mile round-trip creek social trail • Hemlock-and-fern gorge in eastern Bankhead NF",
+        "directions": "From Moulton, drive south on AL-33 into Bankhead National Forest toward Brushy Lake Recreation Area, then follow signed Forest Service gravel roads east toward the Brushy Creek / Sougahoagdee drainage bridge (trailhead parking pullout at 34.25142, -87.24620 — room for only 2–3 vehicles). Follow the unmarked, rough social trail roughly 2.0 miles upstream along the sandstone bluffs and rocky creek shelf to the overhanging waterfall amphitheater.",
+        "notes": "This unsigned Bankhead creek bushwhack keeps casual traffic out. After winter or spring rains, water clears a curved sandstone ceiling so you can walk right behind the curtain—late summer drops to a trickle.",
+        "gearTips": "Offline GPX track (zero cell service and no official blazes), grippy waterproof boots for slick sandstone ledges, trekking poles, and extra headlamp.",
+        "secondaryCoords": "Bridge trailhead pullout: 34.25142, -87.24620",
+        "warning": "Unmaintained bushwhack with downed hemlocks and slick rock; skip when the creek flashes.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.4456,
+          34.3264
+        ]
+      },
+      "properties": {
+        "id": "al-ag-02-sipsey-big-tree-bee-branch",
+        "order": 2,
+        "title": "Sipsey Wilderness — The Big Tree & Bee Branch Canyon",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Canyon Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Alabama's largest tree (~150-ft virgin yellow poplar) • Sheer sandstone box canyon & East Bee Branch Falls • Deep Sipsey Wilderness backpack",
+        "directions": "From Double Springs, drive north on AL-33 for 9.5 miles, turn left onto Cranal Road (County Road 60 / CR 6), and park at the Sipsey River Picnic Area (34.28540, -87.39860) to hike ~4.5 miles north on Trails 209 & 204 into Bee Branch Canyon — or drive Forest Road 208/224 to the northern Thompson Creek Trailhead (34.34080, -87.47000) and hike roughly 3.0 miles southeast via Trail 206 and the rough ridge shortcut straight down into East Bee Branch box canyon.",
+        "notes": "Loggers couldn't haul mules out of this box canyon, sparing a ~500-year-old tulip poplar rising 150 ft beside East Bee Branch Falls. Stay right at the fork for the tree, and camp along nearby Trail 209.",
+        "gearTips": "Compass and printed USFS Sipsey topo map (wilderness trails have minimal signage and heavy blowdowns), water filter, wading sandals for Sipsey River crossings, and hammock or compact tent.",
+        "secondaryCoords": "Sipsey River Picnic Area Trailhead (CR 60): 34.28540, -87.39860; Thompson Creek Trailhead (Trail 206): 34.34080, -87.47000; East Bee Branch Falls: 34.32860, -87.44500",
+        "warning": "Heavy hemlock blowdowns, waist-deep crossings after rain, and zero cell service.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.50863,
+          34.31318
+        ]
+      },
+      "properties": {
+        "id": "al-ag-03-kinlock-rock-shelter",
+        "order": 3,
+        "title": "Kinlock Rock Shelter (Ancient Petroglyphs)",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyph Shelter",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Red-ochre sandstone cliff overhang in western Bankhead NF • Prehistoric Woodland & Mississippian carved petroglyphs • Short 1-mile round-trip woodland hike near Hubbard Creek",
+        "directions": "From Double Springs, take US-278 West to AL-195 North, then turn east onto Kinlock Road (County Road 2 / Forest Road 208) heading into the northwest corner of Bankhead National Forest. Watch for the historic Kinlock / Hubbard Plantation roadside marker along Kinlock Road near Hubbard Creek, park cleanly off the gravel shoulder, and hike roughly 0.5 miles along the wooded spur trail to the overhanging bluff shelter.",
+        "notes": "Woodland and Mississippian peoples carved subtle geometric and animal petroglyphs into this red sandstone overhang. Visit in raking mid-afternoon light, and keep hands, chalk, and campfires off the protected stone.",
+        "gearTips": "Trail shoes, angled flashlight or polarized sunglasses for inspecting weathered carvings without touching, offline GPS maps, and insect repellent.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.50262,
+          34.30857
+        ]
+      },
+      "properties": {
+        "id": "al-ag-04-kinlock-falls",
+        "order": 4,
+        "title": "Kinlock Falls (Hubbard Creek Cascades)",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Swimming Hole Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Tiered sandstone cascades into a clear swimming basin • Cold spring-fed Hubbard Creek in western Bankhead NF • Easy roadside stop paired with Kinlock Rock Shelter",
+        "directions": "From AL-195 north of Double Springs, turn east onto Kinlock Road (County Road 2 / Forest Service Road 208) and follow the winding gravel-and-paved forest route roughly 6.0 miles to the Hubbard Creek bridge crossing. Pull off into the unpaved roadside pullouts immediately near the bridge and scramble down the short steep root path directly to the sandstone ledges of Kinlock Falls.",
+        "notes": "Summer weekends fill this Winston County pool fast, so hit it on a weekday morning or after winter rain when Hubbard Creek runs strong. Walk 100 yards upstream for carved potholes and quieter mossy drops.",
+        "gearTips": "Grippy river sandals or water shoes (algae-coated sandstone ledges are slick), dry bag for cameras, and towel.",
+        "secondaryCoords": "Kinlock Rock Shelter trailhead 0.5 mi NW: 34.31318, -87.50863",
+        "warning": "Slick sloped sandstone slabs—skip jumping into murky post-storm water.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.43298,
+          34.2458
+        ]
+      },
+      "properties": {
+        "id": "al-ag-05-caney-creek-falls",
+        "order": 5,
+        "title": "Caney Creek Falls",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Double-Tier Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Verify Land Access",
+        "highlights": "20-ft main falls plus 10-ft upper cascade and sandy swimming hole • 1.6-mile round-trip hike down steep sandstone stairsteps • Southwestern Bankhead NF canyon near Double Springs",
+        "directions": "From Double Springs, drive north on AL-195 for 5.8 miles, turn right (east) onto County Road 2 (Kinlock / Caney Creek Rd), and go roughly 2.2 miles to the small roadside pullout near 34.23518, -87.43400. Check current local signage carefully: while the waterfall sits on Bankhead National Forest land, parking pullouts and the first stretch of social path border private lots where landowners periodically allow access (sometimes via a small upkeep donation box) or tow vehicles blocking lanes. Hike 0.8 miles down steep eroded sandstone steps to the lower 20-foot falls and sandy pool.",
+        "notes": "Caney Creek spills over a 10-ft upper shelf before dropping 20 ft into a sandy Bankhead swimming basin. Take the side path carefully up to the broad mossy upper ledges when spring flows run full.",
+        "gearTips": "Sturdy hiking shoes for steep eroded dirt descent, swim gear in warm months, and offline maps.",
+        "secondaryCoords": "Roadside trailhead pullout: 34.23518, -87.43400",
+        "warning": "Trailhead parking borders private land—check Outland parcel lines and never block drives.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.40672,
+          34.2833
+        ]
+      },
+      "properties": {
+        "id": "al-ag-06-mize-mill-turkeyfoot-falls",
+        "order": 6,
+        "title": "Mize Mill & Turkeyfoot Falls Gorge",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Rope-Descent Twin Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin canyon waterfalls 60 feet below Cranal Road • Steep fixed-rope scramble down a mossy sandstone slot • Short 0.15-mile upstream creek hop from Mize Mill to Turkeyfoot",
+        "directions": "From Double Springs, head north on AL-33 for 9.5 miles and turn left (west) onto Cranal Road (County Road 6). Drive 2.8 miles past the Sipsey River bridge and watch closely on the north shoulder for the small unmarked dirt pullout at 34.28232, -87.40680 (less than 0.4 miles east of the Sipsey River picnic lot). Follow the short muddy path right off the road edge to the steep fixed-rope scramble down into Mize Mill gorge, then trace the rock shelf 0.15 miles upstream to Turkeyfoot Falls.",
+        "notes": "Most drivers roll past this Cranal Rd bend without guessing a 60-ft sandstone slot hides right below. Scramble into the hemlock bowl at Mize Mill, then boulder-hop 0.15 mi upstream to twin-stream Turkeyfoot Falls.",
+        "gearTips": "Gloves for gripping wet helper ropes (never trust fixed ropes with full body weight), lugged waterproof boots, and tripod for dark-gorge long exposures.",
+        "secondaryCoords": "Cranal Rd pullout: 34.28232, -87.40680; Turkeyfoot Falls: 34.28488, -87.40563",
+        "warning": "Steep muddy 40-ft scramble with old ropes; test anchors and skip icy mornings.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.48423,
+          34.30385
+        ]
+      },
+      "properties": {
+        "id": "al-ag-07-parker-falls-bankhead",
+        "order": 7,
+        "title": "Parker Falls (Unmarked Canyon Cascade)",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Bushwhack Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Secluded 15-ft waterfall in a mossy sandstone bowl • Unsigned Bankhead social trail off Kinlock Rd (FS 208) • Clear plunge pool ringed by mountain laurel and rhododendron",
+        "directions": "From AL-195 north of Double Springs, turn east onto Kinlock Road (County Road 2 / FS 208) and drive roughly 7.2 miles into western Bankhead National Forest to the small unmarked dirt roadside pullout at 34.30290, -87.49543. Follow the faint pine-ridge social track east roughly 0.6 miles down into the feeder hollow, then follow Parker Branch upstream over sandstone boulders straight into the waterfall cove.",
+        "notes": "Even when nearby Kinlock Falls is packed, Parker stays quiet because no USFS sign marks the turnoff. After winter rains, Parker Branch fans over dark sandstone framed by rhododendrons and dry overhang shelters.",
+        "gearTips": "Offline GPS waypoint navigation, high-clearance vehicle for rutted FS road shoulders, grippy water shoes, and extra dry socks.",
+        "secondaryCoords": "Unsigned dirt pullout: 34.30290, -87.49543",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.3064,
+          34.27937
+        ]
+      },
+      "properties": {
+        "id": "al-ag-08-shangri-la-falls",
+        "order": 8,
+        "title": "Shangri-La Falls",
+        "region": "Bankhead NF & Sipsey Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Secluded cascading veil in eastern Bankhead NF • Unmarked 0.8-mile bushwhack below Walston Ridge Road • Boulder-choked canyon floor rarely visited by casual hikers",
+        "directions": "From Moulton, take AL-33 South into eastern Bankhead National Forest and turn east onto Forest Service gravel roads toward Walston Ridge Road (check Bankhead MVUM for active connectors) to the small unmarked trailhead start at 34.29020, -87.30820. Follow the faint, unsigned social track roughly 0.8 miles south down off the pine ridge into the boulder-choked hollow—expect steep leaf-slick dirt and a final sandstone scramble to Shangri-La Falls (34.27937, -87.30640).",
+        "notes": "Shangri-La drops down a curved sandstone wall into a fern-choked canyon strewn with house-sized boulders. Pair it on a wet Jan–Apr morning with Sougahoagdee—both creeks nearly dry up by late summer.",
+        "gearTips": "High-clearance vehicle for gravel FS roads, offline GPS track, lugged hiking boots, and trekking poles for the steep leaf-slick ridge climb back out.",
+        "secondaryCoords": "Walston Ridge Trailhead Start: 34.29020, -87.30820",
+        "warning": "Unmaintained bushwhack with loose bluffs; wear blaze orange in Bankhead WMA hunts.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6173,
+          34.4146
+        ]
+      },
+      "properties": {
+        "id": "al-ag-09-little-river-falls",
+        "order": 9,
+        "title": "Little River Falls & Martha's Falls (Hippie Hole)",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Head Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "45-ft sandstone falls at Little River Canyon head • Downstream Martha's Falls (Hippie Hole) swim slabs • Winter Class V 'Suicides' put-in",
+        "directions": "From Fort Payne, take AL-35 East up Lookout Mountain for 9.5 miles; pull into the signed Little River Falls parking area immediately west of the AL-35 river bridge. Walk the short boardwalk to the 45-foot crest, or hike 0.75 miles downstream along the Canyon Rim / Martha's Falls trail and rock-cut stairs down into the boulder gorge.",
+        "notes": "Skip lingering on the AL-35 boardwalk and hike 0.75 mi downstream to sun-warmed sandstone slabs above Hippie Hole. Best off-season show is 24 hours after heavy winter rain when kayakers launch the Class V Suicides.",
+        "gearTips": "Sturdy trail shoes for sandstone ledges, dry bag if swimming downstream at Martha's Falls, and rain shell for heavy winter mist.",
+        "secondaryCoords": "Martha's Falls (Hippie Hole) downstream pool: 34.40950, -85.62300",
+        "warning": "Deadly hydraulics—never swim at the falls base or wade above the wet brink.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6791,
+          34.3561
+        ]
+      },
+      "properties": {
+        "id": "al-ag-10-graces-high-falls",
+        "order": 10,
+        "title": "Grace's High Falls (Alabama's Tallest Waterfall)",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "133-Foot Canyon Plunge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "133-ft vertical drop — Alabama's tallest single-drop waterfall • Cliff-edge cascade off the Little River Canyon west rim • Seasonal flow — runs full right after winter and spring rainstorms",
+        "directions": "From the Little River Falls bridge on AL-35, turn south onto Little River Canyon Rim Parkway (AL-176 West) and drive 5.6 miles along the winding western canyon bluff. Pull into the signed Grace's High Falls Overlook turnout on the left and step onto the stone parapet looking directly across the steep ravine at the sheer 133-foot drop.",
+        "notes": "Bear Creek drains a small plateau basin, so Alabama's tallest single drop shrinks to a streak by August. Locals drive AL-176 within 24–48 hours of a winter downpour when the column roars into the 600-ft gorge.",
+        "gearTips": "Telephoto lens (70–200mm) for crisp shots across the chasm, windbreaker for exposed rim gusts, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "Stay behind overlook rock walls; wet mossy ledges along the 133-ft drop are fatal.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.6762,
+          34.3526
+        ]
+      },
+      "properties": {
+        "id": "al-ag-11-eberhart-point-canyon-descent",
+        "order": 11,
+        "title": "Eberhart Point & Little River Canyon Floor Descent",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Steep Canyon Floor Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 600-ft descent from Lookout Mountain rim to canyon floor • House-sized sandstone boulders and clear canyon swimming pools • 1950s chairlift concrete tower footings along the slope",
+        "directions": "Continue south on Little River Canyon Rim Parkway (AL-176) roughly 0.4 miles past Grace's High Falls Overlook (6.0 miles south of AL-35) and turn left into the Eberhart Point parking lot. Look past the scenic rim picnic bluff for the signed Eberhart Trail descending steeply down an old gravel service road and rocky switchbacks 0.75 miles straight to the river boulders below.",
+        "notes": "Weathered concrete footings in the laurel still mark a 1950s chairlift that once hauled folks down this wall. It's 25 minutes down and a quad-burning climb back, with clear boulder pools along the canyon floor.",
+        "gearTips": "Trekking poles (essential for knees on the steep 600-ft return climb), 2+ liters of water, sticky-soled trail shoes for river boulders, and swimsuit in summer.",
+        "secondaryCoords": "",
+        "warning": "Steep 600-ft climb back out in summer heat; never ford Little River when high.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.5955,
+          34.4405
+        ]
+      },
+      "properties": {
+        "id": "al-ag-12-little-river-wma-4wd",
+        "order": 12,
+        "title": "Little River WMA 4WD Backcountry Tracks",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Backcountry Roads",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "23 miles of unpaved 4WD dirt and sandstone tracks on Lookout Mountain • Primitive dispersed camping and quiet east-rim canyon overlooks • Pine-oak plateau backcountry north of AL-35",
+        "directions": "From the Little River Falls bridge on AL-35, drive 1.8 miles east to Cherokee County Road 103 (or approach via DeKalb County Road 295 / Dunn Rd / Oakhill Rd north of AL-35). Follow CR 103 north roughly 2.0 miles to the Little River Wildlife Management Area boundary and check-station access for numbered backcountry dirt roads (Trails 2, 3, 5, and 7).",
+        "notes": "While crowds stick to the paved west rim, 23 miles of red-clay and sandstone WMA tracks north of AL-35 stay wide open. Grab a free map at Little River Canyon Center to link rocky spurs to empty east-rim camps.",
+        "gearTips": "Street-legal high-clearance 4WD with all-terrain tires, recovery strap, full-size spare, offline topo/NPS backcountry road map, and blaze orange during fall hunting seasons.",
+        "secondaryCoords": "Little River Canyon Center (maps): 34.41520, -85.62090",
+        "warning": "Street-legal 4x4s only (no ATVs/UTVs); check seasonal gates and WMA hunt dates.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.8129,
+          34.1821
+        ]
+      },
+      "properties": {
+        "id": "al-ag-13-cherokee-rock-village",
+        "order": 13,
+        "title": "Cherokee Rock Village (Sand Rock Crags)",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "OVERLOOK",
+        "categoryLabel": "Megaboulder Crag & Vista",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Up to 200-ft Pottsville sandstone megaboulders on Lookout Mountain rim • Major Southeastern sport/trad climbing and bouldering labyrinth • Sunrise views over Weiss Lake 1,000 feet below",
+        "directions": "From Leesburg in Cherokee County, climb northwest up Lookout Mountain on AL-68 West for 3.6 miles to Sand Rock. Turn left (south) following signs onto County Road 70 (2000 County Rd 70) and follow the narrow paved-to-gravel ridge road 2.1 miles straight to the Cherokee Rock Village gatehouse and cliffside boulder-city parking lot.",
+        "notes": "Climbers call this 200-acre Lookout Mountain labyrinth 'Sand Rock.' Even without a rack, you can scramble slot passages and stone tunnels 1,000 ft above Weiss Lake, or pitch a tent right under overhanging boulders.",
+        "gearTips": "Sticky approach shoes, crash pad or 60m rope/quickdraws if climbing, headlamp for slot tunnels, and cash for the modest Cherokee County day-use/camp gate fee.",
+        "secondaryCoords": "CR 70 Gatehouse & Entrance: 34.18620, -85.80540",
+        "warning": "Unfenced 100-ft sandstone drops throughout the boulders; watch for copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.5905,
+          34.5489
+        ]
+      },
+      "properties": {
+        "id": "al-ag-14-desoto-falls-hydro-dam",
+        "order": 14,
+        "title": "DeSoto Falls & A.A. Miller Hydro Dam",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "Dam & Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "104-ft waterfall over historic 1925 stone hydroelectric dam • West Fork Little River sandstone chasm near Mentone • Riverside scramble and powerhouse ruins downstream",
+        "directions": "From Fort Payne, take AL-35 East up Lookout Mountain, turn left onto DeKalb County Road 89 (Scenic Hwy) north past DeSoto State Park for 7.2 miles toward Mentone, then turn right onto County Road 613 (DeSoto Falls Rd). Follow CR 613 for 1.0 mile directly to the DeSoto Falls Picnic Area parking lot above the historic dam crest.",
+        "notes": "Built in 1925 as an early private hydro project, A.A. Miller's stone dam funnels West Fork Little River into a 104-ft horseshoe gorge. Pair the rim overlooks with DeSoto State Park's Azalea Cascade trails upstream.",
+        "gearTips": "Waterproof shell during high spring flow, kayak for the calm flatwater reservoir above the dam (stay well back from the spillway!), and small day-use parking fee.",
+        "secondaryCoords": "DeSoto State Park backcountry Azalea/Lost Falls trailhead: 34.49620, -85.61640",
+        "warning": "Never wade near the slick dam crest; parts of the sandstone gorge rim are unfenced.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.58861,
+          34.24694
+        ]
+      },
+      "properties": {
+        "id": "al-ag-15-cornwall-furnace-ruins",
+        "order": 15,
+        "title": "Cornwall Furnace Civil War Ironworks",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1862 Iron Blast Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact 40-ft 1862 sandstone blast furnace • Quiet Chattooga bottomlands woods • Survived Sherman's 1864 raid",
+        "directions": "From the junction of AL-68 and AL-9 in Cedar Bluff (Cherokee County), drive northeast on AL-9 for 2.0 miles, turn left onto County Road 92 for 1.5 miles to the T-intersection, then turn right and follow County Road 251 (1200 Co Rd 251) down to the wooded memorial clearing and stone furnace stack.",
+        "notes": "Quarried from Lookout Mountain sandstone in 1862 to smelt Confederate iron, Cornwall somehow escaped Sherman's 1864 raid intact. Walk up to the arched tuyere chambers (stay off the old masonry) and spot blue-green slag by the creek.",
+        "gearTips": "Flashlight to inspect the vaulted interior stone hearth arches, camera for moody overcast light, and check nearby creek banks for historic glassy slag chunks (leave artifacts in place).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.0881,
+          34.4811
+        ]
+      },
+      "properties": {
+        "id": "al-ag-16-bucks-pocket-point-rock",
+        "order": 16,
+        "title": "Buck's Pocket Canyon & Point Rock Overlook",
+        "region": "Little River Canyon & Lookout Mountain",
+        "category": "OVERLOOK",
+        "categoryLabel": "Pocket Canyon & Rim Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Secluded Sand Mountain pocket gorge carved by South Sauty Creek • Point Rock cliffside views over 800-ft wooded chasms • Steep 3.0-mile Point Rock Trail and primitive canyon-floor camping",
+        "directions": "From Grove Oak on AL-227 (between Guntersville and Geraldine), head north roughly 2.0 miles following Buck's Pocket signs onto County Road 174 (393 County Rd 174) winding steeply down into the gorge floor campground. Alternatively, approach from Section off AL-71 via CR 43 and CR 152 to drive straight to the Point Rock Overlook rim parking, or link both via the strenuous 3.0-mile Point Rock Trail.",
+        "notes": "Lore says defeated politicians came out here to 'buck their pockets,' and the isolation fits. Stand on Point Rock ledges at dawn as fog lifts 800 ft off South Sauty Creek, or hike into the boulder floor after winter rains.",
+        "gearTips": "Sturdy hiking boots for steep rocky canyon switchbacks, trekking poles, binoculars, and primitive camping gear for the quiet creekside canyon floor.",
+        "secondaryCoords": "Point Rock Overlook Rim Access (CR 152): 34.47780, -86.09120",
+        "warning": "Unfenced sheer drops at Point Rock; stay on foot trails away from the park ORV zone.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.82163,
+          33.45372
+        ]
+      },
+      "properties": {
+        "id": "al-ag-17-mcdill-point-plane-wreck",
+        "order": 17,
+        "title": "McDill Point & 1972 Plane Crash Wreckage",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Mountain Wreck & Overlook",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "2,000-ft cantilevered quartzite cliff over Cheaha Wilderness • 1972 private plane wreckage in the ravine below the lip • 6-mile round-trip hike via Pinhoti & Cave Creek trails",
+        "directions": "From Cheaha State Park on AL-281 (Talladega Scenic Drive), drive south 1.8 miles to the Turnipseed Camp / Cheaha Wilderness Trailhead (or start from Cheaha Trailhead inside the park). Hike south roughly 3.0 miles along the blue-blazed Pinhoti Trail / Cave Creek Trail to the signed spur for McDill Point; scramble carefully 0.2 miles down the steep boulder-choked side path just below the cliff lip to find the scattered aircraft wreckage.",
+        "notes": "This cantilevered quartzite slab hangs over unbroken Cheaha Wilderness ridges. A couple hundred yards down the ravine sits the moss-covered fuselage and tail of a 1972 private plane crash; ridge tent pads back off the lip make a great dark-sky camp.",
+        "gearTips": "Sturdy ankle-supporting boots for jagged Cheaha quartzite talus, 2+ liters of water (ridge stays dry), headlamp for sunset return, and offline GPX tracks.",
+        "secondaryCoords": "Hernandez Peak nearby ridge summit: 33.45844, -85.81330",
+        "warning": "Sheer cliff at McDill Point and sharp wreckage below—photograph only, don't disturb.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.3548,
+          32.97812
+        ]
+      },
+      "properties": {
+        "id": "al-ag-18-flagg-mountain-ccc-fire-tower",
+        "order": 18,
+        "title": "Flagg Mountain 1935 CCC Stone Fire Tower & Pinhoti Terminus",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "OVERLOOK",
+        "categoryLabel": "Climbable CCC Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Restored 1935 hand-cut stone CCC fire tower open to climb • Southernmost 1,000-ft Appalachian peak (1,152 ft) • Official southern terminus of the 171-mile Alabama Pinhoti Trail",
+        "directions": "From Sylacauga on US-280, drive south on US-231 for 10.5 miles, turn right (west) onto Coosa County Road 56 toward Weogufka, then follow County Road 29 and signed Weogufka State Forest gravel access roads roughly 3.5 miles up the winding pine ridge straight to the Flagg Mountain summit clearing (32.97812, -86.35480). Walk directly to the 50-foot native stone fire lookout, historic CCC log cabins, and southern Pinhoti Trail terminus marker.",
+        "notes": "Skip the Mount Cheaha gift-shop crowd for Alabama's grittiest lookout. Built by the CCC in 1935 and reopened after a volunteer restoration in late 2025, the 50-ft stone cab offers 360-degree views (cabins/camping typically run Thu–Sun via Alabama Trails Foundation).",
+        "gearTips": "Windbreaker for the open cab catwalk, headlamp for sunset/sunrise climbs, offline maps for Weogufka gravel roads, and backpacking kit if launching northbound on the Pinhoti Trail.",
+        "secondaryCoords": "Weogufka State Forest CR 29 Entrance: 32.97180, -86.34120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.8415,
+          33.4442
+        ]
+      },
+      "properties": {
+        "id": "al-ag-19-cheaha-falls-chinnabee",
+        "order": 19,
+        "title": "Cheaha Falls & Chinnabee Silent Trail",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft tiered quartzite falls on Cheaha Creek • Historic 6-mi Chinnabee Silent Trail • Cold mountain swim holes & backcountry camps",
+        "directions": "Two prime approaches along the blue-blazed Chinnabee Silent Trail: from AL-281 south of Cheaha State Park, turn west onto Clay County Road 42 for 4.5 miles and left onto FS 646 into Lake Chinnabee Recreation Area (33.45955, -85.87370; $3 self-pay), then hike 2.8 miles upstream past Devil's Den and Cheaha Falls Shelter (33.45254, -85.85213) — or start from the eastern Turnipseed Camp trailhead off AL-281 (33.43680, -85.80240) and hike ~2.5 miles west downhill into Cheaha Wilderness to the quartzite ledges of Cheaha Falls (33.44420, -85.84150).",
+        "notes": "Hand-built in the 1970s by Troop 29 of the Alabama School for the Deaf, the Chinnabee Silent Trail winds through laurel tunnels from Turnipseed Camp straight to 25-ft quartzite steps and quiet wilderness campsites.",
+        "gearTips": "Water filter, grippy waterproof boots for Cheaha Creek rock-hops, $3 USFS parking envelope fee at Turnipseed or Lake Chinnabee, and lightweight backpacking kit.",
+        "secondaryCoords": "Cheaha Falls Trail Shelter: 33.45254, -85.85213; Turnipseed Trailhead (AL-281): 33.43680, -85.80240",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.8702,
+          33.4568
+        ]
+      },
+      "properties": {
+        "id": "al-ag-20-devils-den-falls-gorge",
+        "order": 20,
+        "title": "Devil's Den Falls & Swimming Gorge",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "WATERFALL",
+        "categoryLabel": "Quartzite Chute & Pool",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "15-ft quartzite rock flume into a deep cold canyon pool • 0.5-mile western approach on the Chinnabee Silent Trail • Folded Appalachian boulder ledges on Cheaha Creek",
+        "directions": "From AL-281 south of Cheaha State Park, turn west onto Clay County Road 42 (Cheaha Rd) and descend roughly 4.5 miles down the mountain flank, then turn left onto Forest Service Road 646 into Lake Chinnabee Recreation Area ($3 self-pay fee). Cross the footbridge near the picnic area and follow the blue-blazed Chinnabee Silent Trail 0.5 miles upstream along boulders to Devil's Den Falls.",
+        "notes": "Cheaha Creek squeezes through dark Talladega slate and shoots down a 15-ft rock flume into a cold basin ringed by flat sunning slabs. Hit it on a weekday morning or hike 5.5 mi round-trip upstream to Cheaha Falls.",
+        "gearTips": "River shoes with solid tread, dry bag, cash ($3 USFS day-use iron ranger), and water bottle.",
+        "secondaryCoords": "Lake Chinnabee Trailhead (FS 646): 33.45955, -85.87370",
+        "warning": "Strong currents swirl in the stone flume at high water; skip blind ledge dives.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.07444,
+          33.29778
+        ]
+      },
+      "properties": {
+        "id": "al-ag-21-skyway-motorway-horn-mountain",
+        "order": 21,
+        "title": "Skyway Motorway (FS 600-1) & Horn Mountain Tower",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Overland & Fire Tower",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "20+ mile Appalachian ridgeline 4x4 track (FS 600-1 / 600-2) • 1,918-ft Horn Mountain steel fire lookout tower (ground view only) • Free dispersed ridgetop camping along quartzite spines",
+        "directions": "From Talladega, drive south on AL-77 roughly 12 miles toward Waldo/White Gap, then turn east onto Forest Service Road 600-1 (Lower Skyway Motorway) near White Gap Valley (33.26690, -86.06460). Climb roughly 4.0 miles north along the rugged, washboarded, rock-shelf ridgeline track straight to the Horn Mountain summit clearing and historic fire tower, continuing northeast toward AL-281 and Adams Gap.",
+        "notes": "Carved by the CCC in the 1930s, FR 600-1 and 600-2 form Alabama's best legal 4x4 ridge traverse. High-clearance rigs roll over quartzite ledges and clay mud holes to dispersed camps beneath Horn Mountain's steel tower.",
+        "gearTips": "High-clearance 4WD/AWD with all-terrain tires, tire plug kit, recovery strap, downloaded USFS Talladega MVUM, and self-contained camp setup.",
+        "secondaryCoords": "FS 600-1 southern White Gap entry: 33.26690, -86.06460",
+        "warning": "Horn Mountain Tower is closed to climbing; winter rain carves deep ruts on FS 600-1.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.60111,
+          33.86722
+        ]
+      },
+      "properties": {
+        "id": "al-ag-22-dugger-mountain-wilderness",
+        "order": 22,
+        "title": "Dugger Mountain Wilderness & Pinhoti Ridge",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Roadless Summit Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Alabama's second-highest peak (2,140 ft) • 9,200-acre roadless wilderness • Quietest stretch of the Pinhoti Trail",
+        "directions": "From Piedmont in Calhoun County, take US-278 East for 2.2 miles, turn south onto County Road 70 / Rabbittown Road toward the Shoal Creek District of Talladega National Forest, and follow gravel Forest Service Road 500 to the Burns Trailhead on the northern boundary of Dugger Mountain Wilderness. Hike south roughly 4.5 miles along the white-blazed Pinhoti Trail up steep oak-pine switchbacks to the 2,140-foot summit.",
+        "notes": "Unlike paved Cheaha, Alabama's second-highest peak takes real foot miles through 9,200 roadless acres of chestnut-oak coves and headwater springs. Old fire-tower footings open winter views into Georgia—pack blaze orange in hunting season.",
+        "gearTips": "Full backpacking kit, water filter (carry 2+ liters up the dry upper spine), trekking poles, and offline USFS Shoal Creek topo map.",
+        "secondaryCoords": "Burns Trailhead northern Pinhoti access: 33.90350, -85.59520",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.05657,
+          33.09446
+        ]
+      },
+      "properties": {
+        "id": "al-ag-23-cahaba-river-nwr-hargrove-shoals",
+        "order": 23,
+        "title": "Cahaba River NWR — Hargrove Shoals & Cahaba Lilies",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "SCENIC",
+        "categoryLabel": "River Shoals & Wildflower Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest stand of rare Cahaba shoal lilies (May–June) • Unimpounded bedrock river shoals • Free gravel River Trace Rd corridor",
+        "directions": "From West Blocton in Bibb County, drive east on County Road 24 for roughly 6.0 miles to the signed Cahaba River National Wildlife Refuge entrance. Continue 250 yards past the main refuge sign and turn right (south) onto unpaved gravel River Trace Road; follow the wooded riverbank track ~1.2 miles past the Caffee Creek access point (33.09797, -87.06081) to the Hargrove Shoals overlook and river-wading access (33.09446, -87.05657).",
+        "notes": "Mid-May to mid-June, thousands of white Cahaba lilies bloom straight out of fast bedrock shoals. Shoot for 600–900 CFS on the USGS Centreville gauge to wade or paddle, and arrive early before afternoon heat wilts fresh blooms.",
+        "gearTips": "Strapped high-grip river shoes (algae-coated shale ledges are like greased ice), wading staff or trekking pole for balance in current, kayak/canoe for the 0.7-mi Caffee Creek float, and drybag for cameras.",
+        "secondaryCoords": "Caffee Creek Refuge Kayak Launch: 33.09797, -87.06081",
+        "warning": "Never pick or trample Cahaba lilies; flows over 1,000 CFS make bedrock ledges hazardous.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.75194,
+          33.69694
+        ]
+      },
+      "properties": {
+        "id": "al-ag-24-mountain-longleaf-nwr",
+        "order": 24,
+        "title": "Mountain Longleaf NWR (Choccolocco Ridge)",
+        "region": "Talladega NF, Cheaha & Pinhoti",
+        "category": "SCENIC",
+        "categoryLabel": "Rare Montane Longleaf Forest",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare intact old-growth mountain longleaf pine savanna • Former Fort McClellan artillery ridges preserved by live-fire history • Quiet Choccolocco Ridge overlooks and spring-fed hollows",
+        "directions": "From I-20 Exit 185 (Oxford/Anniston), drive north on AL-21 for 12.0 miles past historic Fort McClellan, then follow Bain's Gap Road east toward the signed Mountain Longleaf National Wildlife Refuge entrance and public trails (or from I-20 Exit 199 Heflin, take US-78/AL-9 north via Choccolocco Rd to Bain's Gap Rd). Check kiosk maps for currently open public trails.",
+        "notes": "Eighty years of Fort McClellan artillery fires accidentally saved what loggers cut elsewhere: fire-fed old-growth mountain longleaf pines on 1,800-ft ridges. Hike northern Choccolocco Ridge in April for wild azaleas and lilies.",
+        "gearTips": "Binoculars for Bachman's sparrows and red-cockaded woodpeckers, trail shoes, water, and strictly follow official USFWS open-zone trail maps.",
+        "secondaryCoords": "",
+        "warning": "UXO zone—stay strictly on open public roads and trails and never touch rusted metal.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.10332,
+          34.98869
+        ]
+      },
+      "properties": {
+        "id": "al-ag-25-walls-of-jericho",
+        "order": 25,
+        "title": "Walls of Jericho Karst Amphitheater & Waterfall",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Karst Canyon & Subterranean Falls",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft limestone karst bowl where Turkey Creek drops underground • Cave-mouth waterfall pouring into a mossy canyon slot • Strenuous 7–8 mile round-trip hike with 1,100+ ft elevation loss",
+        "directions": "From Scottsboro, take US-72 West to AL-79 North and climb roughly 26 miles north through Skyline and Hytop nearly to the Tennessee state line. Watch on the right (east) just 0.2 miles south of the state line for the signed Forever Wild Walls of Jericho Alabama Trailhead lot (34.97662, -86.08037). Hike 3.5 miles steeply downhill (1,100+ ft elevation loss) past historic Clark Cemetery and the primitive creekside camp straight into the 200-foot limestone bowl (34.98869, -86.10332).",
+        "notes": "Root-laced switchbacks drop 1,100 ft into a limestone bowl where Turkey Creek dives underground and bursts from a cave-mouth waterfall. Grab a primitive creekside camp 0.5 mi shy of the bowl to have the amphitheater to yourself at sunrise.",
+        "gearTips": "Trekking poles (essential for knees on the 1,100-ft climb back out), 3 liters of water + filter, waterproof boots for slick karst crossings, and headlamp.",
+        "secondaryCoords": "Alabama Trailhead Parking (AL-79): 34.97662, -86.08037",
+        "warning": "Tough 1,100-ft return climb brings summer heat exhaustion; avoid flooded karst crevices.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.21776,
+          34.67064
+        ]
+      },
+      "properties": {
+        "id": "al-ag-26-stephens-gap-callahan-cave",
+        "order": 26,
+        "title": "Stephens Gap Callahan Cave Preserve",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Skylight Cave Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 26",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "143-ft sunlit vertical limestone pit with twin subterranean waterfalls • Walk-in stone pedestal chamber via rocky 0.9-mile uphill hike • SCCi karst preserve — free advance online permit mandatory",
+        "directions": "Obtain a mandatory free advance day-use permit online from the Southeastern Cave Conservancy (SCCi, saveyourcaves.org) BEFORE driving—exact access rules arrive with your permit. From US-72 near Woodville in Jackson County, turn north onto County Road 30 (8408 CR 30) to the signed SCCi gravel trailhead pullout (34.66840, -86.22273), then hike 0.9 miles uphill along the rocky woodland track straight to the walk-in cave mouth (34.67064, -86.21776).",
+        "notes": "Around midday, twin ribbons of water drop 143 ft past a mossy stone pedestal lit by direct skylight beams. You can walk in without ropes, but slick breakdown boulders demand real caving lights and steady boots.",
+        "gearTips": "Printed/downloaded SCCi permit, 2+ bright headlamps with spare batteries, helmet recommended inside breakdown zone, lugged mud-gripping boots, and tripod.",
+        "secondaryCoords": "SCCi Trailhead Parking (CR 30): 34.66840, -86.22273",
+        "warning": "Free SCCi permit mandatory (saveyourcaves.org); slick mud boulders beside a 143-ft pit.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.13192,
+          34.61314
+        ]
+      },
+      "properties": {
+        "id": "al-ag-28-sauta-cave-bat-emergence",
+        "order": 28,
+        "title": "Sauta Cave NWR — Gray Bat Emergence",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Bat Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "400,000+ endangered gray bats emerging in a tight stream at dusk • Civil War saltpeter mine and 1962 Cold War fallout-shelter cavern • Flat 200-yard public gravel path to the hillside viewing deck",
+        "directions": "From Scottsboro, drive 7.0 miles west on US-72 West; watch closely on the south side of the highway between Mile Markers 130 and 131 for the modest locked metal USFWS service gate and small gravel pullout (no visitor center). Park cleanly without blocking the gate and walk 200 yards along the flat gravel path to the wooden bat-viewing deck below the gated cavern mouth.",
+        "notes": "Once a Civil War saltpeter mine and 1962 fallout shelter, Sauta Cave now shelters 400,000 endangered gray bats. Reach the viewing deck outside the gated sanctuary 30 minutes before sunset (Jun–Aug) and leave white flashlights off.",
+        "gearTips": "Bug spray (dusk mosquitoes are intense), red-light flashlight ONLY (white lights disturb bats), folding stool, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.895,
+          34.2868
+        ]
+      },
+      "properties": {
+        "id": "al-ag-29-hurricane-creek-twilight-gorge",
+        "order": 29,
+        "title": "Hurricane Creek Gorge — Twilight Tunnel & Dead Man's Squeeze",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Slot Crevice & Boulder Canyon",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Free 500-ft sandstone canyon off US-31 • Twilight Tunnel & Dead Man's Squeeze scrambles • Boulder-choked creek & climbing crags",
+        "directions": "From I-65 Exit 318 (Lacon) south of Decatur, take US-31 South for 6.5 miles toward Vinemont/Cullman (or head north on US-31 4.5 miles from Cullman) to the Hurricane Creek Park gravel parking lot right off the highway at 22550 US-31 N (34.28680, -86.89500). Drop immediately off the canyon lip down rugged rocky switchbacks into the 500-foot gorge and follow the creekside loop through Twilight Tunnel and Dead Man's Squeeze.",
+        "notes": "Most I-65 drivers fly past Cullman missing this free 500-ft sandstone chasm right off US-31. Squeeze sideways through Dead Man's Squeeze, duck under Twilight Tunnel, and scramble mossy creek boulders beneath local climbing crags.",
+        "gearTips": "Sticky-sole approach shoes or trail boots, small headlamp for Twilight Tunnel and overhanging boulder caves, daypack you can take off inside tight rock squeezes, and water.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 100-ft cliffs and slick rock squeezes; skip in wet, icy, or high-water weather.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.36414,
+          34.61438
+        ]
+      },
+      "properties": {
+        "id": "al-ag-30-bethel-spring-falls",
+        "order": 30,
+        "title": "Bethel Spring Falls (Keel Mountain Preserve)",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Karst Mountain Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Tallest waterfall in Madison County on Keel Mountain shelves • 1.2-mile rocky limestone hollow hike on Land Trust preserve • Historic quarry stones and boulder gardens along Carpenter Trail loop",
+        "directions": "From Huntsville, drive east on US-431 South toward New Hope/Gurley, turn east onto Cherry Tree Road (near the Gurley/New Hope foothills), and follow it roughly 2.5 miles to the signed Land Trust of North Alabama trailhead lot (2641 Cherry Tree Rd, Gurley). Hike the 1.2-mile Bethel Spring Trail uphill through rocky limestone coves directly to the tiered mossy cascades.",
+        "notes": "Saved from mountaintop development by the Land Trust of North Alabama, Keel Mountain's shaded hollow steps down mossy limestone draped in maidenhair ferns. Hit it right after winter or spring rain, then loop past the Carpenter Trail boulders.",
+        "gearTips": "Sturdy hiking boots for rocky limestone scree, trekking poles for wet clay descents, and camera tripod.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7954,
+          34.62314
+        ]
+      },
+      "properties": {
+        "id": "al-ag-31-cane-creek-canyon-preserve",
+        "order": 31,
+        "title": "Cane Creek Canyon Nature Preserve",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Sandstone Gorge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "700-acre sandstone canyon preserve • 15+ mi of trails to falls & rock shelters • Open Fri–Sun daylight only",
+        "directions": "From US-72 in Tuscumbia, head south roughly 8.5 miles into the Little Mountain foothills toward Frankfort/Hawk Pride Mountain Road (verify current detour notices since Frankfort Rd periodically closes from landslides), turning onto Loop Road (251 Loop Rd, Tuscumbia) to the Land Trust trailhead kiosk. Sign in at the free registration box and grab a waterproof canyon trail map.",
+        "notes": "Hand-built over decades by Jim and Faye Lacefield and now a Land Trust preserve, Cane Creek is northwest Alabama's best day-hike canyon. Drop off the rim past big sandstone rockhouses, seasonal waterfalls, and natural stone bridges.",
+        "gearTips": "Waterproof boots (multiple shallow rock-hop creek crossings), plenty of water, trekking poles, and grab the free paper map at the kiosk (zero cell service in the gorge).",
+        "secondaryCoords": "",
+        "warning": "Open Fri–Sun daylight only; check Land Trust alerts for Frankfort Rd slide detours.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.06629,
+          34.401
+        ]
+      },
+      "properties": {
+        "id": "al-ag-32-high-falls-gorge-natural-bridge",
+        "order": 32,
+        "title": "High Falls Gorge & Natural Sandstone Bridge (Town Creek)",
+        "region": "Walls of Jericho & North Alabama Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "300-ft Wide Gorge Falls & Arch",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft-wide horseshoe falls on Town Creek • 25-ft natural stone arch along north wall • Summer wade pools & winter flow",
+        "directions": "From Geraldine on AL-227 on Sand Mountain, drive north on AL-227 for 4.0 miles toward Grove Oak, turn left (west) onto DeKalb County Road 144 (High Falls Rd), and follow it 2.4 miles directly to the free High Falls Park parking lot (969 Co Rd 144; 34.40100, -86.06629). Cross the pedestrian suspension bridge for sweeping canyon views, then scramble down the rocky north-bank footpath beneath the natural sandstone arch and onto the gorge boulders.",
+        "notes": "Town Creek fans 300 ft wide across sandstone before roaring into a canyon cauldron after winter rains. In warm low-water months, wade upstream potholes and take the north cliff path right under a 25-ft natural stone bridge.",
+        "gearTips": "Grippy river shoes for algae-slick sandstone shelves, drybag, and wide-angle lens (pair easily on the same loop with Buck's Pocket Canyon just 6 miles north).",
+        "secondaryCoords": "Buck's Pocket Canyon Rim 6 mi N: 34.48110, -86.08810",
+        "warning": "Deadly boils below the 35-ft drop in high water; stay back from the slick mossy lip.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.90806,
+          31.01167
+        ]
+      },
+      "properties": {
+        "id": "al-ag-33-bartram-canoe-trail-jug-lake",
+        "order": 33,
+        "title": "Bartram Canoe Trail — Jug Lake Floating Platform",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Floating Swamp Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "16x16-ft wooden camping platform floating over cypress bayous • Heart of the 250,000-acre Mobile-Tensaw Delta • Non-motorized backcountry canoe/kayak overnight (reservation required)",
+        "directions": "Reserve a floating camp platform in advance via Alabama State Lands (alabamacanoetrails.com). Drive north from Mobile via I-65 or AL-225 to Stockton in Baldwin County; head north 2.9 miles from the AL-225/AL-59 split on Baldwin County Road 21 to Rice Creek Landing (31.03250, -87.86361). Paddle west out of Rice Creek, around the south end of Richardson Island, and across Tensaw Lake roughly 4.5 miles to the anchored Jug Lake platform.",
+        "notes": "Camping on a 16x16-ft wooden deck floating over Mobile-Tensaw cypress water is unmatched on the Gulf Coast. After dark, bull gators bellow and barred owls call across the mist—link Jug Lake, Dead Lake, and Canal Island for a multi-night float.",
+        "gearTips": "Freestanding tent (cannot pound stakes into wood decking — bring paracord to tie corners to cleats!), ALL fresh water, marine dry bags, headlamp, GPS with Bartram trail waypoints, and serious bug protection.",
+        "secondaryCoords": "Rice Creek Landing launch: 31.03250, -87.86361; Dead Lake platform: 31.04389, -87.91556",
+        "warning": "Advance State Lands reservation required (non-motorized only); pack offline delta GPS.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.94056,
+          31.00889
+        ]
+      },
+      "properties": {
+        "id": "al-ag-34-bottle-creek-mound-island",
+        "order": 34,
+        "title": "Bottle Creek Indian Mounds (Mound Island)",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Boat-Only Swamp Mounds",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "18 Mississippian earthen temple mounds on a remote swamp island • Boat-only access — 11.5-mile round-trip kayak paddle from Rice Creek • 45-ft primary earthen pyramid deep in the Mobile-Tensaw Delta",
+        "directions": "Launch by canoe, kayak, or shallow boat from Rice Creek Landing on Baldwin County Road 21 (2.9 miles north of the AL-225/AL-59 split in Stockton; 31.03250, -87.86361). Paddle 5.75 miles one-way out of Rice Creek, around the southern tip of Richardson Island, across Tensaw Lake, and through winding Bayou Jessamine into Bottle Creek to the subtle wooden landing steps on Mound Island.",
+        "notes": "From 1250 to 1550 CE, this flooded Mobile-Tensaw island served as a major Indigenous chiefdom capital walled off by alligator bayous. Beach your kayak on the muddy bank and walk right into 18 forest-covered mounds up to 45 ft tall.",
+        "gearTips": "Touring kayak/canoe (11.5-mi round-trip!), offline GPS track for Bayou Jessamine twists, high rubber boots for muddy banks, plenty of water, and insect repellent.",
+        "secondaryCoords": "Rice Creek Landing put-in: 31.03250, -87.86361",
+        "warning": "Protected mounds (no digging or climbing); skip the 11.5-mi paddle in floods or storms.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.1046,
+          32.3196
+        ]
+      },
+      "properties": {
+        "id": "al-ag-35-old-cahawba-ghost-town",
+        "order": 35,
+        "title": "Old Cahawba (Abandoned First State Capital)",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Capital Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1820–1826 first Alabama state capital • Crocheron brick columns & artesian well • Quiet river confluence & gravel-bike lanes",
+        "directions": "From downtown Selma in Dallas County, head west on AL-22 for 8.6 miles, cross the Cahaba River bridge, and turn left (south) onto County Road 9. Follow CR 9 for 3.3 miles to the stop sign, turn left onto County Road 2, and drive 1.4 miles to the Old Cahawba Archaeological Park trailhead and quiet grid of mossy ghost streets (9518 Cahaba Rd, Orrville).",
+        "notes": "Floods, yellow fever, and a lost rail line emptied Alabama's 1820–1826 first capital until live oaks took back the grid. Walk or gravel-bike past the Crocheron brick columns, a 170-year-old sulfur artesian well, and the Old Cemetery (strictly no relic hunting).",
+        "gearTips": "Gravel bike or walking shoes for exploring miles of quiet abandoned town lanes, mosquito spray, camera for Spanish-moss brick ruins, and check nearby Cahaba River boat ramp.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.01225,
+          30.22973
+        ]
+      },
+      "properties": {
+        "id": "al-ag-36-fort-morgan-wwii-batteries",
+        "order": 36,
+        "title": "Fort Morgan & Battery Dearborn Coastal Ruins",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Brick Fort & WWII Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "1834 star-shaped Civil War brick fort on Mobile Point peninsula • Overgrown 1898 Endicott & 1942 WWII concrete gun batteries in the dunes • Deep-water Mobile Bay ship channel and wild Gulf beach",
+        "directions": "From Gulf Shores at AL-59, turn west onto AL-180 West (Fort Morgan Road) and drive 22.0 miles to the dead-end western tip of Mobile Point peninsula (110 Hwy 180 W). Enter the historic grounds and wander beyond the main 1834 brick citadel along the sand dunes east and south to the weathered concrete casemates of Battery Dearborn, Battery Bowyer, Battery Thomas, and 1942 WWII Panama gun mounts.",
+        "notes": "Most folks stay inside the 1834 brick fort where Farragut ran Mobile Bay, leaving the outer dunes quiet. Walk past the moat to find concrete Endicott and WWII 155mm gun batteries half-buried in sea oats yards from Gulf surf.",
+        "gearTips": "Headlamp for dimly lit brick casemates and open concrete galleries, sturdy shoes for oyster shell and sand, binoculars for passing freighters and peregrine falcons, and modest state historic site entry fee.",
+        "secondaryCoords": "Main 1834 brick fort citadel: 30.22800, -88.02300",
+        "warning": "Strong rip currents swirl off Mobile Point; stay off unguarded concrete bunker roofs.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.4754,
+          30.70876
+        ]
+      },
+      "properties": {
+        "id": "al-ag-37-perdido-river-canoe-trail-shelters",
+        "order": 37,
+        "title": "Perdido River Canoe Trail — Loggerhead Creek & White Sandbars",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Canoe Shelters & Sandbars",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 37",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "20-mi blackwater river with white quartz sandbars • Six reservable timber camping shelters • Undeveloped AL–FL border corridor",
+        "directions": "Reserve an elevated shelter in advance via Alabama State Lands (alabamacanoetrails.com). From I-10 Exit 53 (Wilcox Rd) or Exit 44 (Loxley) in Baldwin County, route east via County Road 112 and Perdido River WMA dirt roads to Gravel Landing (30.78529, -87.55225) or mid-route Staple Fork Landing (30.72583, -87.50558). Paddle 12.5 miles downstream from Gravel Landing (or 5.6 miles from Staple Fork) around tight white-sand bends to the twin Loggerhead Creek shelters (30.70876, -87.47540), continuing 8 miles to Blue Lake Landing takeout (30.65782, -87.40365).",
+        "notes": "Protected by Forever Wild, the upper Perdido trades condos for tea-colored water, white quartz sandbars, and Atlantic white cedars. Aim for 2–6 ft on the Barrineau Park gauge for prime paddling; tent camping is legal only on shelter sandbars.",
+        "gearTips": "Maneuverable canoe or touring kayak (tight fallen-timber bends), mandatory portable camp toilet with WAG bags (required by State Lands rules), freestanding tent for timber shelter decks, drybags, and offline GPS.",
+        "secondaryCoords": "Gravel Landing North Put-In: 30.78529, -87.55225; Staple Fork Mid Launch: 30.72583, -87.50558; Blue Lake South Takeout: 30.65782, -87.40365",
+        "warning": "Advance shelter reservation required (pack portable toilet); check gauge for flood strainers.",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.9239,
+          30.7478
+        ]
+      },
+      "properties": {
+        "id": "al-ag-38-historic-blakeley-ghost-town",
+        "order": 38,
+        "title": "Historic Blakeley Ghost Town & 1865 Earthworks",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Port & Civil War Redoubts",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "2,100-acre Tensaw River bluff preserve with intact 1865 earthworks • Vanished 1814 port town streets under live oaks • Site of the last major Civil War battle (April 9, 1865)",
+        "directions": "From I-10 Exit 30 east of Mobile, take US-31 North (Battleship Parkway) briefly, then turn left onto AL-225 North and drive 4.5 miles to the signed Historic Blakeley State Park entrance on the left (34745 State Hwy 225, Spanish Fort). Drive past the gatehouse down into the sprawling 2,100-acre network of unpaved redoubt roads and river-bluff hiking trails.",
+        "notes": "Hours after Appomattox on April 9, 1865, 16,000 Union troops—including 5,000 U.S. Colored Troops—stormed these earthen redoubts. Over 20 miles of wooded bluff trails link sharp earthworks, shell middens, Old Blakeley ruins, and primitive Delta camps.",
+        "gearTips": "Gravel bike or trail shoes for 20+ miles of earthen battlefield loops, mosquito spray, binoculars for ospreys on the Tensaw River, and $5 gate fee.",
+        "secondaryCoords": "Old Blakeley ghost townsite bluff: 30.73230, -87.90010",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.8289,
+          30.2469
+        ]
+      },
+      "properties": {
+        "id": "al-ag-39-bon-secour-pine-beach",
+        "order": 39,
+        "title": "Bon Secour NWR — Pine Beach & Wild Barrier Dunes",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild Barrier Dunes Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Last intact coastal barrier dune and maritime scrub in Alabama • 4-mile round-trip Pine Beach Trail past live oaks and Gator Lake • Empty undeveloped Gulf beach miles west of Gulf Shores condos",
+        "directions": "From Gulf Shores at AL-59, drive west on AL-180 (Fort Morgan Road) for 9.0 miles until high-rise condos vanish into wild coastal pine scrub. Pull into the signed Bon Secour National Wildlife Refuge Pine Beach Trail parking lot on the south side of AL-180 (just past the refuge headquarters on the right) and hike 2.0 miles south across boardwalks and rolling dunes to the undeveloped Gulf beach.",
+        "notes": "Bon Secour preserves the Alabama coast before condos arrived. Hike 2 miles through wind-bent live oaks and across Gator Lake (watch below for gators and ospreys) to an empty white beach—day-use only, and keep off vegetated beach-mouse dunes.",
+        "gearTips": "Sun hat and 2 liters of water (deep dry sand on the final half-mile burns energy fast), binoculars, telephoto lens, and mosquito spray for shaded maritime hammock.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.6787,
+          31.0235
+        ]
+      },
+      "properties": {
+        "id": "al-ag-40-splinter-hill-bog-pitcher-plants",
+        "order": 40,
+        "title": "Splinter Hill Bog Carnivorous Pitcher-Plant Preserve",
+        "region": "Mobile-Tensaw Delta & Gulf Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Carnivorous Pitcher-Plant Bog",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "2,000+ acres of carnivorous seepage bogs off I-65 • White-topped & parrot pitcher plants + sundews • Coastal longleaf pine savanna",
+        "directions": "From I-65 Exit 45 (Perdido / Rabun, roughly 35 miles northeast of Mobile), turn west onto Baldwin County Road 47 and drive 1.3 miles to the signed Forever Wild Splinter Hill Bog Preserve boardwalk parking area (31.02350, -87.67870) and adjacent Nature Conservancy lot (31.02530, -87.68500). Walk the elevated boardwalk and grassy firebreak trails out into the open hillside seepage bogs.",
+        "notes": "Two miles off I-65 Exit 45, acidic seeps feed huge stands of white-topped and parrot pitcher plants, sundews, and bog orchids. Go Apr–May for blooms or Sep–Oct for tall autumn trumpets (TNC tract open Mar–mid-Oct; Forever Wild open year-round).",
+        "gearTips": "Waterproof rubber boots if exploring damp firebreak loops off the boardwalk, macro camera lens, sun protection, and tick spray.",
+        "secondaryCoords": "The Nature Conservancy Boardwalk Lot: 31.02530, -87.68500",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alabama)",
+        "stateCode": "al"
+      }
+    }
+  ]
+}

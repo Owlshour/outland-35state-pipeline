@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "ne_adventure_guide",
+  "metadata": {
+    "title": "Outland Nebraska Adventure Guide",
+    "stateCode": "ne",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Nebraska",
+    "regions": [
+      "Pine Ridge & Oglala Badlands",
+      "Sandhills & Niobrara River",
+      "Panhandle & Wildcat Hills",
+      "Loess Hills & Missouri Bluffs",
+      "Republican Valley & Prairie Ruins"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.58394,
+          42.85778
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-01-toadstool-bison-bonebed-trail",
+        "order": 1,
+        "title": "Toadstool Badlands & Bison Bonebed Trail",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Badlands Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "3-mile ridge-to-badlands traverse linking Oligocene hoodoos and 10,000-year-old bison bonebed • Exposed oreodont and tortoise trackways in siltstone slabs • Primitive USFS campground under bentonite cliffs",
+        "directions": "From Crawford, head north on NE-2/NE-71 for 4.9 miles, then turn left (west) onto Toadstool Road (County Road 10 / FSR 904). Follow washboard gravel northwest for 11.7 miles—watching for cattle guards and open-range livestock—into Toadstool Geologic Park. Park in the day-use lot or grab one of the six primitive USFS sites; the 3-mile Bison Trail breaks southwest out of the main hoodoo loop toward the Hudson-Meng bonebed.",
+        "notes": "Skip stopping at the short hoodoo loop and push the 3-mile Bison Trail across gumbo ridges to Hudson-Meng. Late sun lights up volcanic ash bands, and spring thaw reveals fossil mammal tracks right in the main drainage.",
+        "gearTips": "Carry at least 2 liters of water (zero shade on the badlands floor), lug-soled hiking boots that shed clay, sun hat, and offline USFS maps.",
+        "secondaryCoords": "Hudson-Meng Bonebed south trailhead: 42.82861, -103.60056",
+        "warning": "Bentonite clay locks tires solid in rain—skip Toadstool Rd wet; zero rock or fossil collecting.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4635,
+          42.92171
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-02-oglala-sugarloaf-agate-beds",
+        "order": 2,
+        "title": "Oglala Grasslands Sugarloaf & Agate Beds",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Badlands",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Legal USFS surface collecting for banded prairie agates and blue chalcedony • Wind-scoured gravel deflation benches and chalky seam ledges • Zero crowds across remote Oglala badlands",
+        "directions": "From Crawford, drive north on NE-2/NE-71 for 10.4 miles past the Toadstool junction and turn west onto Sugarloaf Road (FSR 909) at 42.92171, -103.46351. Follow the graded clay-and-gravel road west across open Oglala National Grassland benches, checking checkerboard USFS boundary signs carefully. An alternate high-yield gravel bed access turns west off NE-71 near Agate Reservoir 3.5 miles farther north.",
+        "notes": "While Toadstool bans collecting, general Oglala National Grassland parcels allow legal surface hunting for banded prairie agates and blue seam chalcedony. Work upper slopes along Sugarloaf Rd, then comb lower washes after rain.",
+        "gearTips": "High-clearance 4WD/AWD for dry two-tracks, spray bottle of water to spot wet agate banding, canvas rock pouch, and offline Outland parcel boundaries.",
+        "secondaryCoords": "Agate Reservoir gravel turnoff: 42.96718, -103.52988",
+        "warning": "Checkerboard private ranches cut through USFS grass—verify public lines offline; never take fossils.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5764,
+          42.6989
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-03-soldier-creek-wilderness",
+        "order": 3,
+        "title": "Soldier Creek Wilderness & Boots & Saddle Trail",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Nebraska's only designated National Forest Wilderness area (7,794 acres) • Towering sandstone hoodoos and spring-fed Soldier Creek forks • Free backcountry dispersed camping and zero motorized noise",
+        "directions": "From Crawford, head west on US-20 for 2.5 miles to the Fort Robinson State Park main entrance. Drive straight through the park—no state park pass is required if you do not stop inside—and turn north onto Soldier Creek Road, continuing 6.0 miles up the wooded valley to the Soldier Creek Campground and wilderness trailhead parking area with stock corrals.",
+        "notes": "Fort Robinson's old cavalry wood reserve packs 16+ miles of rough singletrack through regenerating ponderosa canyons and sandstone buttes. Past wildfires opened wide Pine Ridge views—camp on the Middle Fork bench for silent dark skies.",
+        "gearTips": "Water filter (creek flows can dwindle in late summer), tick repellent in May–June, offline topo map (junction cairns can weather down), and sturdy boots.",
+        "secondaryCoords": "Boots & Saddle Trail north ridge: 42.71747, -103.57826",
+        "warning": "No vehicles or bikes inside Wilderness; watch fire-killed snags in high wind and rattlers on warm rock.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.15111,
+          42.67861
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-04-roberts-trailhead-pine-ridge-nra",
+        "order": 4,
+        "title": "Roberts Trailhead & Pine Ridge Escarpment",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Escarpment Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Pine-studded sandstone cliffs dropping 600 feet to the White River plains • Access to the 6,600-acre Pine Ridge National Recreation Area • Free dispersed trailhead camping with hitching rails",
+        "directions": "From Chadron, drive south on US-385 for 9.5 miles to Chadron State Park, then turn west onto Kings Canyon Road (County Road 708 / FSR 708). Follow gravel south and west for 7.2 miles through winding canyon switchbacks to the signed Roberts Tract Campground and Trailhead on the south side of the road.",
+        "notes": "Drop straight onto the Pine Ridge Trail and East Ash Creek drainage inside the 6,600-acre Pine Ridge NRA. Hike 1.8 miles west along the sandstone rimrock on crisp autumn mornings for clear sightlines all the way to the Black Hills.",
+        "gearTips": "Hiking poles for steep shale descents, windbreaker for exposed rimrock gusts, binoculars for bighorn sheep and golden eagles, and full tank from Chadron.",
+        "secondaryCoords": "",
+        "warning": "Kings Canyon gravel turns slick wet and drifts shut in snow; wear blaze orange in Nov deer season.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.82333,
+          42.75806
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-05-sowbelly-canyon-coffee-park",
+        "order": 5,
+        "title": "Sowbelly Canyon & Coffee Park Trout Creek",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon Drive & Creek",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Verify Land Access",
+        "highlights": "11-mile steep-walled pine canyon road winding past Pants Butte and Castle Rock • Cold spring-fed brown and brook trout stream in Coffee Park • Secluded Sioux County backroad below sandstone spires",
+        "directions": "From Harrison (Nebraska's highest incorporated village at 4,865 ft), head northeast on paved/gravel Sowbelly Canyon Road starting at the east end of town off US-20. Drop 2.7 miles into the twisting canyon narrows past towering ponderosa walls and Pants Butte; continue roughly 2.5 miles farther down-canyon to the signed 160-acre Village of Harrison Coffee Park pullout along Sowbelly Creek.",
+        "notes": "Named for cavalrymen trapped here on salt pork, Sowbelly looks more like western Montana than Nebraska. Halfway down, 160-acre public Coffee Park lets you wade and fly-fish tight cottonwood pools for wild brook and brown trout.",
+        "gearTips": "Short 6-to-7-foot 3-weight fly rod for tight brushy creek casts, wading sandals, Nebraska fishing permit, and camera for morning fog beneath Pants Butte.",
+        "secondaryCoords": "",
+        "warning": "Private ranchland borders almost the whole road—stay strictly on the road and inside Coffee Park.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.92601,
+          42.76638
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-06-gilbert-baker-monroe-canyon",
+        "order": 6,
+        "title": "Gilbert-Baker WMA & Monroe Canyon Camp",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon Camp & Trout",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "2,537-acre public canyon wildlife area deep in Monroe Canyon • Primitive tent campground beneath ponderosa cliffs • Spring-fed trout pond and bushwhack ridge overlooks",
+        "directions": "From Harrison, drive 1.5 miles west on US-20, then turn north onto Monroe Canyon Road (gravel). Follow the winding road north for 3.2 miles as it plunges steeply off the high tableland into timbered Monroe Canyon; turn left at the Gilbert-Baker Wildlife Management Area sign to reach the shaded primitive campground and small trout pond.",
+        "notes": "Tucked right against Wyoming, Monroe Canyon is one of Nebraska's quietest public hideouts. Zero-hookup tent pads with vault toilets sit right below ponderosa cliffs—climb eastern ridges at sunrise while turkeys, elk, and deer work the draws.",
+        "gearTips": "Bring drinking water outside summer months when the hand pump is winterized, warm sleeping bag (canyon air drops 25°F at night), and light tackle for the canyon pond.",
+        "secondaryCoords": "WMA canyon interior center: 42.76191, -103.93188",
+        "warning": "Steep winding Monroe Canyon dirt turns slick in rain/snow (skip 20+ ft trailers); active spring/fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.72882,
+          42.92237
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-07-montrose-ghost-town-warbonnet",
+        "order": 7,
+        "title": "Montrose Ghost Town & Warbonnet Creek",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Battlefield",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1887 Immaculate Conception wooden church and prairie cemetery • 1876 Warbonnet Creek battlefield monuments on surrounding badlands hills • Ultra-remote Oglala Grassland gravel corridor",
+        "directions": "From Harrison, head north on Monroe Canyon Road / Hat Creek Road for 14.5 miles across open grassland and badlands drainages, then turn east onto Montrose Road (FSR 958) for 4.8 miles to the junction at Warbonnet Creek. Alternatively, come northwest from Toadstool Geologic Park via rugged FSR 904 and Hat Creek Road (approx. 14 miles, dry weather only).",
+        "notes": "Only the white 1887 wooden church and fenced pioneer graves remain in this silent Oglala sage bowl. Walk 0.35 mile north up the hill to the 5th Cavalry monument above Warbonnet Creek, where Buffalo Bill clashed with Yellow Hair in 1876.",
+        "gearTips": "High-clearance vehicle, full-size spare tire, offline USFS Oglala Grassland map, and binoculars for scanning badlands ridges for pronghorn and ferruginous hawks.",
+        "secondaryCoords": "Warbonnet Battlefield Monument hill: 42.92736, -103.72896",
+        "warning": "No cell or services for 20+ miles; Hat Creek clay roads turn impassable gumbo after light rain.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3064,
+          42.6431
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-08-ponderosa-wma-west-ash-overlook",
+        "order": 8,
+        "title": "Ponderosa WMA & West Ash Creek Overlook",
+        "region": "Pine Ridge & Oglala Badlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Butte View",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "4,000+ acres of wild, trail-less Pine Ridge canyons and chalky sandstone escarpments • Legal public-land vantage facing Crow Butte • Prime elk bugling and bighorn sheep ridge habitat",
+        "directions": "From Crawford, head south on NE-2/NE-71 for 2.5 miles, then turn east onto West Ash Creek Road (gravel). Follow West Ash Creek Road east and southeast for 2.5 miles to the signed Nebraska Game & Parks parking lots for Ponderosa Wildlife Management Area; park and hike south or northwest along the open pine ridges.",
+        "notes": "Since Crow Butte is private, locals hike Ponderosa WMA's 4,000+ public acres instead. Follow old firebreaks south off West Ash Creek onto sandstone caprock for open views of Crow Butte and canyons ringing with September elk bugles.",
+        "gearTips": "GPS/offline topo map (few marked trails inside the WMA), sturdy ankle-supporting boots for loose siltstone slopes, and blaze orange during fall hunting seasons.",
+        "secondaryCoords": "",
+        "warning": "Crow Butte itself is private with crumbling cliffs—never cross fences; foot travel only past WMA lots.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.46582,
+          42.90064
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-09-fort-falls-niobrara-glen",
+        "order": 9,
+        "title": "Fort Falls & Niobrara Spring Glen",
+        "region": "Sandhills & Niobrara River",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "45-foot spring-fed cascade plunging through a shaded Niobrara canyon hollow • 0.75-mile steep stair-and-canyon loop down to the wild river bank • Free access inside Fort Niobrara National Wildlife Refuge",
+        "directions": "From Valentine, drive east on NE-12 (Outlaw Trail Scenic Byway) for 4.5 miles and turn right (south) into Fort Niobrara National Wildlife Refuge on Refuge Road (Spur 16D). Pass the visitor center after 0.8 miles and follow signs left down the gravel spur to the Fort Falls Upper Trailhead parking loop.",
+        "notes": "Way quieter than Smith Falls downriver, this 45-foot spring spills into a cool fern canyon right before meeting the Niobrara. Pair the 0.75-mile stair loop with 1915 concrete Cornell Dam ruins 0.7 mile northwest where paddlers launch.",
+        "gearTips": "Grippy trail shoes (metal stairs and canyon clay get slick with mist), binoculars for bison and prairie dogs on the refuge auto loop, and bug spray in June.",
+        "secondaryCoords": "Cornell Dam historic ruins & launch: 42.89688, -100.48488",
+        "warning": "Refuge closes at dusk; skip climbing fragile moss ledges and keep 100+ yards from refuge bison.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.3156,
+          42.8878
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-10-smith-falls-niobrara-canyon",
+        "order": 10,
+        "title": "Smith Falls & 1912 Pratt Truss Footbridge",
+        "region": "Sandhills & Niobrara River",
+        "category": "WATERFALL",
+        "categoryLabel": "Tallest State Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Nebraska's tallest waterfall (63-foot sheer spring drop) in a cool Ice Age gorge • Restored 1912 steel Pratt truss footbridge over the Niobrara • Relict paper birch and aspen canyon ecosystem",
+        "directions": "From Valentine, drive ~15.0 mi east on NE-12 (Outlaw Trail Scenic Byway) past Fort Niobrara NWR, then turn right (south) onto signed gravel Smith Falls Road. Drop 3.5 mi off the plateau to the north-bank parking lot and cross the 1912 Pratt truss footbridge over the Niobrara River to the falls.",
+        "notes": "Dodge July Saturday tubing crowds by arriving at weekday dawn or late October when Ice Age paper birches turn yellow around Nebraska's tallest 63-foot cascade. Stay on the cool boardwalk to spare fragile moss (NE park sticker, no glass).",
+        "gearTips": "Nebraska State Park vehicle permit, rain shell or quick-dry shirt if standing in the spray zone, and polarized sunglasses for spotting fish from the truss bridge.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.8552,
+          42.6753
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-11-snake-river-falls",
+        "order": 11,
+        "title": "Snake River Falls Canyon Ledge",
+        "region": "Sandhills & Niobrara River",
+        "category": "WATERFALL",
+        "categoryLabel": "Volume Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Nebraska's largest waterfall by volume thundering over a 54-foot-wide sandstone ledge • 24-foot boiling drop into a rugged Sandhills trout canyon • Honor-system access through a tiny ranchland gate",
+        "directions": "From Valentine, drive southwest on NE-97 for 22.8 miles across rolling Sandhills dunes. Exactly 0.25 miles past the irrigation canal crossing, look west (right) for a landmark windmill, large water tank, and grove of trees marking the gravel turnoff to Snake River Falls; park at the honor-box lot and follow the short trail down to the canyon rim.",
+        "notes": "Powered entirely by Ogallala Aquifer groundwater, the Snake River roars 24 feet over a 54-foot-wide sandstone shelf even in deep Plains droughts. Morning mist rising from the narrow pine gorge makes this a standout honor-gate stop.",
+        "gearTips": "Bring $1–$2 cash per person in small bills for the honor drop box, tripod for water shots, and sturdy shoes for sandy rim paths; large RVs/trailers should skip the tight lot.",
+        "secondaryCoords": "",
+        "warning": "Private club access 9 AM–5 PM from roped rim paths only—no canyon descent, swimming, dogs off-leash, or drones.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.0362,
+          42.7866
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-12-norden-chute-niobrara-rapids",
+        "order": 12,
+        "title": "Norden Chute & Niobrara Whitewater Portage",
+        "region": "Sandhills & Niobrara River",
+        "category": "SCENIC",
+        "categoryLabel": "River Chute & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Violent Class III–IV sandstone-ledge hydraulic chute on the wild lower Niobrara • Remote Keya Paha / Brown county river gorge far past the tubing crowds • Mandatory paddler portage overlooking swirling whirlpools",
+        "directions": "From Ainsworth, head north on NE-7 for 17.5 miles through Springview, then turn west onto Norden Road (gravel) for 8.5 miles to the ghost hamlet of Norden. Turn south on Norden Bridge Road for 4.8 miles down into the Niobrara canyon to the bridge access; Norden Chute roars just upstream of the bridge along the rocky gorge bend.",
+        "notes": "Past Rocky Ford the tubing crowds vanish and the Niobrara cuts deep through oak and ponderosa cliffs. Here the whole river squeezes over a bedrock lip into thrashing Norden Chute—a real paddling portage and raw bluff photo stop.",
+        "gearTips": "If paddling from Rocky Ford, bring throw bags, PFD, dry bags, and portage straps; for overland visitors, carry binoculars and high-clearance tires for gravel grades.",
+        "secondaryCoords": "Rocky Ford upstream Class III launch: 42.84210, -100.19160",
+        "warning": "Unforgiving Class III–IV hydraulic—mandatory portage for all boats/tubes; stay off private banks.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.15472,
+          42.68944
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-13-mckelvie-steer-creek-camp",
+        "order": 13,
+        "title": "Samuel R. McKelvie NF — Steer Creek Camp",
+        "region": "Sandhills & Niobrara River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Sandhills Forest Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "116,000-acre remote Sandhills National Forest with hand-planted pine islands • Quiet 23-site Steer Creek Campground sheltered in open dunes • Miles of unmarked sandy 4x4 tracks and sharp-tailed grouse country",
+        "directions": "From Nenzel on US-20, turn south onto State Spur 16F (narrow paved road) and drive 18.0 miles deep into the open Sandhills dunes; Steer Creek Campground sits on the west side of Spur 16F. Alternatively, from Valentine take NE-97 south 26 miles, turn right onto Merritt Dam Road (CR 5) for 15 miles to the T-junction, then left on Spur 16F for 2.0 miles.",
+        "notes": "One of the quietest National Forests in the Lower 48 mixes stabilized Sandhills grass dunes with geometric blocks of early-1900s planted pine. Air down along sandy FR 601/604 to spot dancing spring sharp-tailed grouse in dead quiet.",
+        "gearTips": "4WD with tire deflator and recovery boards if venturing off Spur 16F onto deep sugar-sand tracks, extra fuel (closest gas is Valentine or Cody), and tick spray.",
+        "secondaryCoords": "",
+        "warning": "Sugar-sand tracks swallow 2WD cars—true 4WD only past Spur 16F; obey strict dry-grass fire bans.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.87778,
+          42.60833
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-14-merritt-reservoir-dark-sky",
+        "order": 14,
+        "title": "Merritt Reservoir Dark Sky Observing Fields",
+        "region": "Sandhills & Niobrara River",
+        "category": "SCENIC",
+        "categoryLabel": "Bortle-1 Dark Sky",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Certified International Dark Sky Park with true Bortle Class 1–2 horizons • Home of the annual Nebraska Star Party along the quiet Snake Campground arm • Milky Way bright enough to cast faint ground shadows on moonless nights",
+        "directions": "From Valentine, drive southwest on NE-97 for 26.0 miles to Merritt Reservoir State Recreation Area. Bypass the busier dam ramps and continue south along the east shore on NE-97, turning west onto the access road for Snake Campground and the open southern observing fields perched on grass bluffs above the Snake River inlet.",
+        "notes": "Dead center in the darkest void between the Rockies and the Mississippi, Merritt hosts the Nebraska Star Party under Bortle 1–2 skies where the Milky Way casts shadows. Camp streetlight-free Snake arm, shield lights, and stake tents hard.",
+        "gearTips": "Nebraska State Park vehicle permit, red-beam headlamp only (protect night vision), wide-angle fast lens (f/1.4–f/2.8) and sturdy tripod, plus windproof layers.",
+        "secondaryCoords": "Main Area Campground near dam: 42.63195, -100.86709",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.70209,
+          42.56089
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-15-hackberry-lake-ccc-fire-tower",
+        "order": 15,
+        "title": "Hackberry Lake 1930s CCC Fire Lookout",
+        "region": "Sandhills & Niobrara River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Restored 1935 Civilian Conservation Corps steel fire lookout atop a Sandhills dune • Open 360-degree views across 71,500 acres of spring-fed Sandhills lakes and marshes • Prime spring waterfowl and prairie-chicken wildlife refuge",
+        "directions": "From Valentine, drive ~17.0 mi south on US-83 to State Spur 16B (signed for Valentine National Wildlife Refuge), then turn west onto Spur 16B / gravel Pony Lake Road and continue ~3.2 mi west past marshy meadows to refuge headquarters on Hackberry Lake. Walk the short signed sandy trail up the dune ridge to the historic CCC fire tower.",
+        "notes": "Built by 1935 CCC crews to spot Sandhills fires, this steel lookout shows how the Ogallala Aquifer literally surfaces between grass dunes as dozens of lakes. Stick to gravel refuge roads, skip high wind on the stairs, and hit April grouse dawn.",
+        "gearTips": "Spotting scope or 10x42 binoculars, windbreaker for the open dune crest, and mud-tolerant tires if exploring secondary refuge gravel loops after spring showers.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.33995,
+          41.88718
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-16-scott-lookout-tower-bessey",
+        "order": 16,
+        "title": "Scott Lookout Ridge & Bovee Burn Trail (Bessey NF)",
+        "region": "Sandhills & Niobrara River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Tower & Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "6-mile National Recreation Trail climbing over the largest hand-planted forest in the Western Hemisphere • Stark post-2022 Bovee Fire mosaic around the burned 1944 steel lookout frame • Wide Sandhills pine-and-dune ridge views off NE-2",
+        "directions": "From Halsey on NE-2 (Sandhills Journey Scenic Byway), head 1.1 miles west and turn south onto State Spur 86B into the Bessey Ranger District of Nebraska National Forest. Park near the Bessey Recreation Complex picnic shelter to hike the 3.0-mile one-way Scott Lookout National Recreation Trail, or continue south on signed forest roads up to the lookout knoll.",
+        "notes": "Botanist Charles Bessey launched this 90,000-acre hand-planted forest in 1902 right across open Sandhills dunes. The 2022 Bovee Fire charred the lookout's wooden steps while sparing the steel frame—hike the 6-mile trail for stark burn views.",
+        "gearTips": "Hiking boots with gaiters (sandburs and soft sand on trail sections), 2 liters of water, and call Bessey Ranger District (308-533-2257) for current tower-climbing restoration status.",
+        "secondaryCoords": "",
+        "warning": "Tower cab burned in the 2022 Bovee Fire and stays closed—admire from trail and watch wind-blown snags.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.26445,
+          41.79612
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-17-dismal-river-whitetail-camp",
+        "order": 17,
+        "title": "Dismal River — Whitetail Sand-Track Camp",
+        "region": "Sandhills & Niobrara River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD River Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "10-site primitive USFS camp hidden down 11 miles of deep single-lane sand ruts • Crystal-clear, swift-flowing Dismal River fed by Sandhills springs • Launch point for remote multi-day wilderness paddling",
+        "directions": "From Halsey on NE-2, drive 1.1 miles west and turn south onto State Spur 86B for 3.1 miles to Forest Road 203. Turn left (east/south) onto FR 203—a soft single-lane sand track—and drive 7.8 miles to the FR 277 junction; turn left onto FR 277 and push another 3.0 miles through deep sand ruts straight down to Whitetail Campground on the Dismal River.",
+        "notes": "About as rugged as Midwest backcountry gets: a 10-site pine camp beside a swift, crystal-clear spring-fed river choked with barbed wire and cedar deadfalls that filter out casual floaters, leaving seasoned paddlers in total silence.",
+        "gearTips": "True 4WD with high clearance and shovel/traction boards for loose Sandhills blowouts, heavy-duty bug net for summer biting flies, and full fuel tank from Thedford or Dunning.",
+        "secondaryCoords": "",
+        "warning": "11 miles of deep single-lane sand ruts eat 2WD cars (zero cell); Dismal River hides lethal cedar strainers.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.58222,
+          42.06833
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-18-antioch-potash-ghost-town",
+        "order": 18,
+        "title": "Antioch WWI Potash Plant Ghost Town",
+        "region": "Sandhills & Niobrara River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Industrial Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Towering concrete skeletons of massive WWI alkali-lake potash refineries • Boom-and-bust Sandhills ghost town that jumped from 20 to 5,000 residents • Stark desert-like ruins beside alkaline lakes",
+        "directions": "From Alliance, drive east on NE-2 (Sandhills Journey Scenic Byway) for 15.5 miles across the western Sandhills alkali lake district. Watch the north side of the highway just past the BNSF rail tracks for the Nebraska Historical Marker #213 pullout (42.06833, -102.59500) facing the sprawling concrete arches and kiln foundations of the old potash plants, 0.4 miles west of the Antioch townsite.",
+        "notes": "When WWI cut off German potash, alkali Sandhills lakes sparked a wild 5,000-person boom from 1916 to 1921 before collapsing overnight. Late sun lights the towering hollow concrete refinery arches rust-orange beside salty flats.",
+        "gearTips": "Telephoto lens (70–200mm) for crisp architectural shots from the public highway pullout, wind-resistant jacket, and fuel up in Alliance (zero services in Antioch).",
+        "secondaryCoords": "Historical marker & ruins viewing pullout: 42.06833, -102.59500",
+        "warning": "Active BNSF coal tracks and private pasture surround ruins—shoot strictly from Hwy 2 pullout, don't climb.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.43769,
+          41.76137
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-19-crescent-lake-island-dunes",
+        "order": 19,
+        "title": "Crescent Lake NWR — Island Lake Sandhills",
+        "region": "Sandhills & Niobrara River",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Dune Refuge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "46,000 acres of roadless southwestern Sandhills dunes and 21 natural pothole lakes • Hour-long gravel approach keeping 99% of travelers away • Non-motorized Island Lake kayak launch and rare sharp-tailed grouse marshes",
+        "directions": "From Oshkosh on US-26, turn north onto West Second Street and follow brown refuge signs north for 28.0 miles on narrow paved and washboard Sandhills gravel roads (County Road 153) to refuge headquarters at Island Lake. From the north, turn south off NE-2 0.25 miles east of Antioch and follow gravel south for roughly 24 miles (plan 1 hour from either highway).",
+        "notes": "An hour of gravel weeds out 99% of travelers from 46,000 acres of roadless grass dunes and 21 alkaline lakes teeming with avocets and box turtles. Day-use only (stay on gravel off loose sand)—launch a quiet kayak on motor-free Island Lake.",
+        "gearTips": "Carry extra fuel and a full-size spare tire (zero gas or cell reception for 28 miles), kayak or canoe for Island Lake, binoculars, and keep speeds under 35 mph on loose sand.",
+        "secondaryCoords": "Island Lake non-motorized basin: 41.73719, -102.39761",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.02967,
+          41.01054
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-20-panorama-point-nebraska-highpoint",
+        "order": 20,
+        "title": "Panorama Point — Nebraska State Highpoint",
+        "region": "Panhandle & Wildcat Hills",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint (5,429 ft)",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Highest natural elevation in Nebraska (5,429 ft) near the NE-WY-CO tri-point • Distant snowcapped Front Range Rockies visible on crisp mornings • Quirky prairie stone marker and metal guestbook desk surrounded by live bison",
+        "directions": "From I-80 Exit 8 (Bushnell / Pine Bluffs east near the Wyoming line), drive ~11.0 mi south on gravel County Rd 17, turn west on Rd 8 for 4.2 mi, south on Rd 9 for 1.0 mi (old schoolhouse on the west corner), west on Rd 6 for 2.0 mi, and south on Rd 5 for 2.0 mi to the High Point Bison Ranch gate. Drop $3/person in the red honor box and follow the dirt track ~1.0 mi west and 0.4 mi northwest to the stone monument.",
+        "notes": "No jagged summit here—just a breezy 5,429-foot High Plains rise near the NE-WY-CO corner where shortgrass tilts toward the Rockies. Sign the metal desk ledger and scan west on crisp mornings for Longs Peak 90 miles away.",
+        "gearTips": "Bring $3 cash per person for the High Point Bison Ranch honor drop box, offline GPS grid maps (phone routing frequently misfires on Kimball County dirt roads), and binoculars.",
+        "secondaryCoords": "",
+        "warning": "Private bison ranch ($3 honor box)—stay inside vehicle near bison, shut gates, skip wet/snowy dirt.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.58523,
+          41.69551
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-21-buffalo-creek-wma-wildcat-hills",
+        "order": 21,
+        "title": "Buffalo Creek WMA — Wildcat Hills Escarpment",
+        "region": "Panhandle & Wildcat Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Escarpment Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,100+ acres of rugged public Wildcat Hills canyons, pine ridges, and rimrock bluffs • Uncrowded walk-in backcountry with zero paved paths • Home to bighorn sheep, elk, mule deer, and soaring prairie falcons",
+        "directions": "From Gering, drive south on NE-71 for 8.5 miles into the Wildcat Hills, then turn east onto County Road X / CR 26 gravel corridors winding southeast toward Melbeta (approx. 5 miles south and 2.5 miles west of Melbeta). Follow Nebraska Game & Parks signs along rough dirt ranch corridors to the public WMA foot-access parking lots along the escarpment base.",
+        "notes": "Skip the paved Nature Center deck for 4,100 acres of raw, trail-less Wildcat Hills rimrock above the North Platte Valley. Climb north-facing pine draws at dawn to glass bighorn ewes on chalky ledges and eagles riding thermals.",
+        "gearTips": "High-clearance vehicle for rutted county dirt roads, offline Outland parcel map to stay inside WMA bounds (adjacent Murphy Ranch is private), tough boots, and gaiters for yucca spines.",
+        "secondaryCoords": "",
+        "warning": "Foot-only past lots; wet clay turns slick, watch rattlers on warm rock, and wear orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.76417,
+          41.76056
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-22-cedar-canyon-wma-bighorn-bluffs",
+        "order": 22,
+        "title": "Cedar Canyon WMA — Bighorn Sheep Bluffs",
+        "region": "Panhandle & Wildcat Hills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wild Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,200+ acres of jagged Wildcat Hills sandstone cliffs and sheltered cedar ravines • Core release area for Nebraska's Rocky Mountain bighorn sheep herd • Wide views looking north across Scotts Bluff and the Platte River",
+        "directions": "From Gering, head south on NE-71 for 2.0 miles, then turn right (west) onto Carter Canyon Road for roughly 6.0 miles into the western Wildcat Hills foothills. Turn south onto gravel County Road 17, then work west following Nebraska Game & Parks Public Access Atlas signs into the Cedar Canyon WMA trailhead parking areas.",
+        "notes": "On the quieter west wing of the Wildcat Hills, steep clay-and-sandstone box canyons shelter Nebraska's core bighorn release herd. Scramble western ridge benches late fall or early spring when rams drop onto sunny grass slopes.",
+        "gearTips": "High-clearance vehicle for unpaved Carter Canyon/CR 17 stretches, 10x binoculars or spotting scope, leather gloves for scrambling rough rock, and offline parcel maps.",
+        "secondaryCoords": "",
+        "warning": "Unmaintained crumbly cliffs, active seasonal hunting, and private inholding fences near Carter Canyon.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.85402,
+          41.81502
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-23-robidoux-pass-trading-post",
+        "order": 23,
+        "title": "Robidoux Pass & 1848 Trading Post Site",
+        "region": "Panhandle & Wildcat Hills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Trail Pass",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Original 1843–1850 Oregon and California Trail bottleneck through the Wildcat Hills • Hand-hewn log trading post site, pioneer graves, and deep wagon swales • Quiet gravel backroad loop southwest of Scotts Bluff",
+        "directions": "From Gering, drive south on NE-71 for 2.0 mi, turn west onto Carter Canyon Road, then follow county signs onto Robidoux Road winding northwest into the Wildcat Hills bluffs to Robidoux Pass and the 1848 trading post site (41.81502, -103.85402). You can loop north back toward Mitchell on county gravel or drop back southeast via Carter Canyon.",
+        "notes": "Before Mitchell Pass opened in 1851, hundreds of thousands of Oregon Trail wagons squeezed through here, stopping at the 1848 Robidoux blacksmith shop for final repairs. Weathered graves and deep iron-tire ruts sit in wind-swept silence.",
+        "gearTips": "Standard SUV or sedan handles the gravel loop fine in dry weather; bring binoculars to scan the surrounding escarpments and read the interpretive markers on-site.",
+        "secondaryCoords": "Carter Canyon / Robidoux Rd south junction: 41.76595, -103.81042",
+        "warning": "Private ranchland borders the pass—stay strictly inside public gravel roadways and historic pullouts.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.11525,
+          41.26091
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-24-ash-hollow-windlass-hill-cave",
+        "order": 24,
+        "title": "Ash Hollow — Windlass Hill Ruts & Spring Cave",
+        "region": "Panhandle & Wildcat Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Trail Ruts & Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Plunging 25-degree sandstone slope scarred by deep Oregon Trail wagon ruts • Prehistoric Ash Hollow Cave rock shelter inhabited for 1,500+ years • Cold prairie spring draw cutting dry tableland canyons",
+        "directions": "From Lewellen on US-26, drive 3.5 miles southeast along the south rim of the North Platte River valley to the signed Windlass Hill pullout inside Ash Hollow State Historical Park (41.26091, -102.11525). After hiking the steep 0.5-mile paved/dirt loop up the rutted bluff, drive 2.5 miles farther northwest on US-26 into the main canyon to explore Ash Hollow Cave and the spring basin.",
+        "notes": "Emigrants locked wagon wheels with chains and dragged logs behind axles to survive this plunging 300-foot drop into spring-fed Ash Hollow. Waist-deep sod ruts stay sharp today, right above Ash Hollow Cave's prehistoric hearths.",
+        "gearTips": "Nebraska State Park vehicle permit, hiking shoes for the steep Windlass Hill grade, and windbreaker (gusts rip over the rimrock shelf almost daily).",
+        "secondaryCoords": "Ash Hollow Cave & Canyon Spring: 41.29806, -102.12000",
+        "warning": "Walk the parallel path off fragile historic wagon swales; watch for rattlers below Ash Hollow Cave.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.7884,
+          42.4249
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-25-agate-fossil-beds-daemonelix",
+        "order": 25,
+        "title": "Agate Fossil Beds — Daemonelix Spiral Burrows",
+        "region": "Panhandle & Wildcat Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Trail & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "8-foot-tall corkscrew sandstone fossils dug by ancient Miocene land beavers • Remote headwaters of the Niobrara River surrounded by stark grassy hills • Free National Monument trail with zero admission fee",
+        "directions": "From Harrison, drive 22.0 miles south on NE-29 (or 34.0 miles north on NE-29 from Mitchell on US-26), then turn east onto River Road for 3.0 miles into Agate Fossil Beds National Monument. Just inside the west monument boundary on the north (left) side of River Road, turn into the signed Daemonelix Trailhead parking lot.",
+        "notes": "Early cowboys called these 8-foot sandstone spirals 'Devil's Corkscrews' before fossil hunters found ancient Miocene land beavers curled inside, claw marks intact. Walk the free 1-mile ridge loop—never touch fossils and watch sunny edges.",
+        "gearTips": "Sun hat and water (exposed grassland bluff with zero shade), camera with polarizing filter for sandstone textures, and offline maps (zero cell service along NE-29).",
+        "secondaryCoords": "Monument Visitor Center & Fossil Hills Trail: 42.42170, -103.75390",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.51941,
+          40.24677
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-27-indian-cave-petroglyphs-st-deroin",
+        "order": 27,
+        "title": "Indian Cave Petroglyphs & St. Deroin Ghost Town",
+        "region": "Loess Hills & Missouri Bluffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Petroglyphs & Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Prehistoric sandstone overhang carved with ancient bison, turtle, and thunderbird petroglyphs • 1853 Missouri River ghost town of St. Deroin with brick schoolhouse and hilltop cemetery • 22 miles of rugged hardwood bluff trails and backcountry Adirondack shelters",
+        "directions": "From Shubert on NE-67, drive 8.0 miles east on Recreation Road 64E/64F across deeply dissected Missouri River loess bluffs into Indian Cave State Park (65296 720 Rd). Follow the main ridge road southeast past the park office to the dedicated Cave Trailhead lot, then continue down to the river flats for St. Deroin's ruins and old cemetery.",
+        "notes": "Old Missouri river town St. Deroin washed away piece by piece, leaving a brick schoolhouse and hilltop graveyard near bison and thunderbird rock art (admire behind the boardwalk rail). Hike 2+ miles up Hardwood Trail to remote Adirondack shelters.",
+        "gearTips": "Nebraska State Park vehicle permit, sturdy trail boots (loess ravines are surprisingly steep), flashlight for deep overhang carvings, and tick repellent in warm months.",
+        "secondaryCoords": "St. Deroin Ghost Townsite: 40.27222, -95.55998 | Park Office & Trailhead: 40.25270, -95.55440",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.21768,
+          40.99008
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-28-stone-creek-falls-platte-river",
+        "order": 28,
+        "title": "Stone Creek Falls — Platte River Limestone Hollow",
+        "region": "Loess Hills & Missouri Bluffs",
+        "category": "WATERFALL",
+        "categoryLabel": "Woodland Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Semicircular limestone grotto waterfall hidden in a shaded wooded hollow • Short 0.6-mile creek-bottom walk beneath bur oaks and sycamores • Surrounded by miles of quiet Platte River bluff singletrack",
+        "directions": "From I-80 southwest of Omaha, exit onto NE-66 East (East Park Highway) and drive 3.8 mi to 346th Street, then turn left (north) into Platte River State Park. Immediately past the entrance, turn left away from Park Headquarters toward the Stone Creek trailhead parking area and follow the ravine path 0.3 mi upstream into the semicircular limestone grotto.",
+        "notes": "Tucked quietly right below busy I-80, Stone Creek cuts a semicircular limestone grotto shaded by bur oaks and sycamores. Time the 0.6-mile walk after spring snowmelt or May rain (dry summers slow it down) and watch slick algae ledges.",
+        "gearTips": "Nebraska State Park vehicle permit, waterproof sandals or grippy hikers for slick mossy creek rocks, and offline park trail map to avoid straying onto MTB loops.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.57381,
+          40.89322
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-29-wapiti-wma-loess-canyons",
+        "order": 29,
+        "title": "Wapiti WMA — Loess Canyons Steep Gullies",
+        "region": "Loess Hills & Missouri Bluffs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Loess Badlands Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,920 acres of sheer vertical windblown-silt canyons slicing south of the Platte River • Maze of razor-back grassy ridges and deep cedar-choked draws • Zero entrance fee and prime off-trail backcountry exploration",
+        "directions": "From I-80 Exit 190 at Maxwell, head south across the Platte River channels on Maxwell South Road for roughly 6.5 miles into the jagged Loess Canyons escarpment. Follow Lincoln County minimum-maintenance gravel and dirt roads south and west toward Snell Canyon / Box Elder Canyon following Nebraska Game & Parks signs to the Wapiti WMA perimeter parking lots.",
+        "notes": "Cohesive Ice Age windblown silt shears here into bizarre 90-degree vertical canyon walls rather than slopes. Drop off-trail across 1,920 free acres of knife-edge grassy ridges to glass wild elk herds and cedar-clearing prairie burns.",
+        "gearTips": "High-clearance 4WD/AWD for steep unpaved canyon roads, offline topo map and compass (canyon forks look identical from below), stout hiking boots, and snake-aware gaiters.",
+        "secondaryCoords": "",
+        "warning": "Loess roads turn instantly impassable wet—never drive in rain/snow; foot-only inside, active hunts.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.97456,
+          42.76175
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-30-bazile-creek-chalk-bluffs",
+        "order": 30,
+        "title": "Bazile Creek WMA & Missouri Chalk Bluffs",
+        "region": "Loess Hills & Missouri Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Chalk Bluffs & Wild River WMA",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Nearly 4,000 acres of wide-open public Niobrara chalk bluffs and Missouri River backwaters • Zero entrance fee and raw off-trail bluff scrambling above braided sandbars • Quiet kayak launch into wild Bazile Creek and upper Lewis & Clark sloughs",
+        "directions": "From the village of Niobrara on NE-12 (just east of the Niobrara River bridge), drive roughly 3.0–4.0 mi east on NE-12, then turn north onto Knox County gravel access lanes following green Nebraska Game & Parks signs directly into Bazile Creek Wildlife Management Area (42.76175, -97.97456) and the public creek-mouth boat ramp.",
+        "notes": "While resort crowds hit Gavins Point Dam, nearly 4,000 free acres of fractured white Niobrara chalk ledges and oak ravines sit empty. Climb timbered bluffs at sunrise over braided Missouri sandbars or slip a kayak into quiet backwaters.",
+        "gearTips": "Offline NGPC Public Access Atlas / Outland parcel overlay (the WMA borders private river bluffs), lugged boots for loose chalk scree, kayak/PFD, and heavy mosquito spray in June–July.",
+        "secondaryCoords": "East bluff corridor & creek bottom: 42.76312, -97.95314",
+        "warning": "Active public deer/turkey/waterfowl hunting (wear orange); skip wet clay spurs and watch swift channels.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.71111,
+          42.59944
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-31-ponca-tri-state-bluff-overlook",
+        "order": 31,
+        "title": "Ponca Bloodroot Ravines & Tri-State Rim",
+        "region": "Loess Hills & Missouri Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "3-State River Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Wide Missouri River bluff overlook spanning Nebraska, Iowa, and South Dakota • Looks straight onto the last unchannelized, braided sandbar stretch of the Missouri • Rugged backcountry singletrack winding through deep bloodroot ravines",
+        "directions": "From US-20 roughly 14 mi west of Sioux City, turn north on NE-12 into Ponca and continue 2.0 mi north on Spur 26E into Ponca State Park. Skip the busy resource center and cabin loops—drop down to the lower river-flat trailheads and climb the steep 2.5-mi Old Oak / Bloodroot singletrack up onto Lookout Hill's tri-state bluff rim.",
+        "notes": "Look across three states onto the last unchannelized, sandbar-braided stretch of the Missouri River below Gavins Point Dam. Stick to marked trails off steep loess drops, and hike northern ravines in late April when white bloodroot blooms.",
+        "gearTips": "Nebraska State Park vehicle permit, trail runners or hiking boots for steep bluff switchbacks, and binoculars for paddlefish jump zones and nesting least terns on the sandbars.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.04861,
+          42.76667
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-32-niobrara-1929-railroad-bridge-ruins",
+        "order": 32,
+        "title": "Niobrara 1929 Truss Bridge & Flooded Old Townsite",
+        "region": "Loess Hills & Missouri Bluffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Ghost Town & Bridge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1929 Chicago & North Western multi-span steel truss bridge wrecked by the 2019 bomb cyclone flood • Submerged foundations of the original town of Niobrara relocated in the 1970s • High chalk-bluff overlooks above the Missouri-Niobrara confluence",
+        "directions": "From the modern village of Niobrara on NE-12, drive 1.5 miles west across the Niobrara River bridge and turn right (north) into Niobrara State Park. Follow the park road down toward the river flats and trailhead overlooking the battered 1929 Warren through-truss railroad spans, or climb the park's chalk-bluff overlooks above the braided river mouth.",
+        "notes": "Rising Gavins Point groundwater forced the entire town of Niobrara to move uphill in 1977—then the March 2019 Spencer Dam failure sent an ice wall that snapped this 1929 steel railroad bridge into a twisted industrial monument.",
+        "gearTips": "Nebraska State Park vehicle permit, telephoto lens for photographing the flood-twisted steel trusses safely from shore, and bug spray near the marshy old townsite.",
+        "secondaryCoords": "Relocated Niobrara bluff overview: 42.75250, -98.03056",
+        "warning": "2019 flood wrecked the bridge—never climb closed spans or abutments; view from park trails and shore only.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.75051,
+          40.47065
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-34-champion-mill-water-powered-flour-mill",
+        "order": 34,
+        "title": "Champion Mill — Last Water-Powered Flour Mill",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mill & Dam",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Nebraska's last surviving water-powered flour and feed mill (built 1888) • Intact wooden millrace, stone dam, and silent Frenchman Creek millpond • Quiet 19th-century Chase County prairie hamlet miles off the interstate",
+        "directions": "From Imperial on US-6/NE-61 in extreme southwestern Nebraska, drive 6.0 miles southwest on Chase County Spur 15A (Champion Road) to the quiet unincorporated village of Champion. Turn south onto Mill Street to Second Street where the weathered timber mill, dam spillway, and shaded millpond sit along Frenchman Creek.",
+        "notes": "Grinding grain until 1968 on spring-fed Frenchman Creek turbines, Nebraska's last water-powered mill looks lifted straight from rural New England. Park grounds, picnic grove, and millrace stay open year-round (indoor tours summer weekends).",
+        "gearTips": "Nebraska State Park vehicle permit, camera for golden-hour reflections on the millpond, and light fishing rod for bass and bluegill below the dam.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.02306,
+          41.72278
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-35-fort-hartsuff-1874-grout-fort",
+        "order": 35,
+        "title": "Fort Hartsuff — 1874 Concrete-Grout Prairie Fort",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1874 Frontier Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Nine original 1874 frontier cavalry structures cast from poured lime-and-gravel grout • Mix of crumbling roofless walls, restored barracks, and dugout foundations • Secluded North Loup Valley bluff overlooking open prairie",
+        "directions": "From Burwell, drive 10.0 miles southeast on NE-11 to the tiny hamlet of Elyria, then turn left (north) onto Fort Avenue and follow it 3.0 miles up onto the bench overlooking the North Loup River to Fort Hartsuff State Historical Park (82034 Fort Ave).",
+        "notes": "Short on timber in 1874, Army engineers cast nine monolithic buildings from local creek gravel and kiln-burned lime grout around this windy Loup Valley bluff. Grounds stay open year-round (May–Sept interiors; skip climbing old walls).",
+        "gearTips": "Nebraska State Park vehicle permit, wide-angle lens for the stark concrete parade-ground ruins, and bring lunch (nearest full groceries are in Ord or Burwell).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.7081,
+          41.4422
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-36-happy-jack-peak-chalk-mine",
+        "order": 36,
+        "title": "Happy Jack Peak & Room-and-Pillar Chalk Mine",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Underground Chalk Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "North America's only publicly accessible underground room-and-pillar chalk mine • Hand-excavated 1880s diatomaceous earth caverns carved beneath Happy Jack Peak • Wide North Loup Valley views from the hilltop bench above the portals",
+        "directions": "From Scotia in Greeley County, drive 2.0 miles south on NE-11 (80131 Highway 11) and watch the east (left) side of the highway for the gravel turnoff ascending Happy Jack Peak to the historic chalk mine portal and trailhead parking area.",
+        "notes": "1880s miners hand-dug deep room-and-pillar drifts into white diatomaceous earth (fossilized algae sold for scouring powder and dynamite filler). Guided tours drop into cool 55°F galleries still scored with original hand-pick marks.",
+        "gearTips": "Light jacket (underground mine stays 55°F even in 95°F July heat), closed-toe boots, cash/card for seasonal tour fee, and binoculars for the hilltop North Loup overlook.",
+        "secondaryCoords": "",
+        "warning": "Underground galleries open by seasonal guided tour only (verify schedule); never enter gated adits.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.06374,
+          40.11705
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-37-rock-creek-station-trail-ruts",
+        "order": 37,
+        "title": "Rock Creek Station — Oregon Trail Ruts & Ravine",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Pony Express & Ruts",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1,600-foot stretch of waist-deep Oregon Trail wagon ruts carved into sandstone bluffs • Wooded creek ravine where Wild Bill Hickok's infamous 1861 shootout happened • Quiet prairie-and-bur-oak trails far off any interstate",
+        "directions": "From Fairbury, drive 5.5 miles east and south on local Jefferson County paved and gravel corridors following brown state historical signs onto 710th Road (57426 710th Rd, about 3 miles northeast of Endicott). Continue to the Rock Creek Station State Historical Park lot; walk northwest across the creek ravine to the preserved wagon-rut hillside.",
+        "notes": "Look past Wild Bill Hickok's 1861 shootout lore and walk across the creek to the northwest bluff, where iron-rimmed wagons carved 1,600 feet of waist-deep sandstone trenches. Stay on mowed viewing lanes—quiet oak camps sit across the road.",
+        "gearTips": "Nebraska State Park vehicle permit, offline county map (narrow rural gravel approaches confuse GPS units), tick repellent, and comfortable walking boots.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.52316,
+          40.00398
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-38-willa-cather-virgin-prairie",
+        "order": 38,
+        "title": "Willa Cather Memorial Virgin Prairie",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Untouched Virgin Prairie",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "612 acres of never-plowed native mixed-grass prairie overlooking the Republican River hills • Unbroken horizon of big bluestem, leadplant, and wild compass plant • Free foot-only prairie trails right on the Kansas border",
+        "directions": "From Red Cloud in Webster County, drive 5.0 miles south on US-281 toward the Kansas state line. Watch the west (right) side of the highway for the Nebraska State Historical Marker and gravel trailhead pullout just north of the state boundary.",
+        "notes": "Less than 2% of native tallgrass prairie survives unplowed, and this free 612-acre foot-only preserve feels straight out of 1870. Wander mowed paths in late June for purple coneflowers, or October dusk when red bluestem ripples in the wind.",
+        "gearTips": "Tall hiking socks and permethrin/DEET for prairie chiggers and ticks, binoculars for upland sandpipers and dickcissels, and sun hat (zero shade trees on the uplands).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.9643,
+          40.206898
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-39-massacre-canyon-battlefield-bluff",
+        "order": 39,
+        "title": "Massacre Canyon Bluff & Republican Overlook",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Steeply incised canyon rim overlooking the Republican River breaks • Solemn site of the August 1873 Lakota–Pawnee battle, the last major intertribal clash on the Plains • Wide-open sunset views toward Swanson Reservoir's quiet western bluffs",
+        "directions": "From Trenton in Hitchcock County, drive 3.0 miles east on US-34 along the north lip of the Republican River valley. Turn right (south) into the Massacre Canyon Monument pullout and granite obelisk overlook perched directly above the steep canyon draws.",
+        "notes": "In August 1873 a Lakota war party ambushed a Pawnee buffalo-hunting camp inside this blind Republican River draw, hastening Pawnee removal from Nebraska. Pause at sunset on the rim, then camp quietly along Swanson Reservoir's south bluffs.",
+        "gearTips": "Binoculars for scanning the Republican River valley and canyon draws below, windbreaker for exposed highway bluffs, and respect the solemn historic memorial grounds.",
+        "secondaryCoords": "",
+        "warning": "Lower canyon floor south of the highway is private ranchland—observe strictly from the public bluff.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.02306,
+          40.03694
+        ]
+      },
+      "properties": {
+        "id": "ne-ag-40-steele-city-limestone-ghost-town",
+        "order": 40,
+        "title": "Steele City 1870s Limestone Ghost Settlement",
+        "region": "Republican Valley & Prairie Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Prairie Settlement",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Semi-abandoned 1873 railroad town along the Little Blue River • Original hand-quarried native limestone blacksmith shop, 1882 livery barn, and weathered brick storefronts • Quiet dirt-grid backstreets miles from modern traffic",
+        "directions": "From Fairbury, drive 10.5 miles east on NE-8, then turn south onto Jefferson County Spur 48B / county road signs dropping 2.0 miles into the wooded Little Blue River valley to Steele City. Park politely along Washington Street in the quiet historic core to explore the preserved stone district on foot.",
+        "notes": "A bustling 1870s rail division town until shops moved away, Steele City shrank to a few dozen quiet residents along the Little Blue River. Stroll dirt backstreets past the hand-quarried limestone blacksmith shop and silent brick fronts.",
+        "gearTips": "Camera for historic limestone masonry details, cash if the tiny local historical buildings open on summer Sundays, and combine with Rock Creek Station 6 miles northwest.",
+        "secondaryCoords": "",
+        "warning": "Active residents remain—never enter unlocked ruins, yards, or barns; stay strictly on public village streets.",
+        "sourceCredit": "Outland Adventure Guide (Nebraska)",
+        "stateCode": "ne"
+      }
+    }
+  ]
+}

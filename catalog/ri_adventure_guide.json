@@ -1,0 +1,918 @@
+{
+  "type": "FeatureCollection",
+  "name": "ri_adventure_guide",
+  "metadata": {
+    "title": "Outland Rhode Island Adventure Guide",
+    "stateCode": "ri",
+    "pinCount": 31,
+    "source": "Outland Backcountry Research — Rhode Island",
+    "regions": [
+      "Arcadia, Big River & Stepstone Falls",
+      "Northwest, George Washington & Buck Hill",
+      "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+      "South County, Great Swamp & Queen's Fort",
+      "Block Island & Purgatory Chasm"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.76021,
+          41.61219
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-01-stepstone-falls",
+        "order": 1,
+        "title": "Stepstone Falls (Arcadia Management Area)",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "WATERFALL",
+        "categoryLabel": "Cascading Forest Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Wide staircase of glacially carved granite shelves in RI's largest 14,000-acre forest • Deep hemlock-and-laurel gorge along the wild Falls River • Dirt-road approach tying straight into the Ben Utter Trail",
+        "directions": "From I-95 Exit 5A, drive 0.8 mi south on RI-102, turn right onto RI-3 South for 1.3 mi, and turn right onto RI-165 West (Ten Rod Rd) for 5.2 mi. Turn right onto Escoheag Hill Rd for 2.4 mi, then turn right onto unpaved Falls River Rd and drive 0.6 mi to the tiny 3-to-4-car dirt pullout beside the wooden river bridge. Walk 100 yards downstream along the worn footpath straight onto the terraced rock shelves (or hike in 1.6 mi from Plain Rd via the blue-blazed Ben Utter Trail).",
+        "notes": "RI's finest waterfall is a wide 100-ft staircase of Escoheag granite where tea-colored cedar water slides through a dark Arcadia gorge. April melt turns the whole apron white; mid-June lights up the Ben Utter Trail in mountain laurel.",
+        "gearTips": "High-clearance vehicle recommended for bumpy, puddle-rutted Falls River Rd; bring grippy wading shoes for slick granite steps and blaze orange during fall/spring hunting seasons.",
+        "secondaryCoords": "Falls River Rd bridge pullout: 41.61253, -71.76067",
+        "warning": "Rough dirt Falls River Rd floods seasonally; blaze orange required in Arcadia hunting seasons.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.73979,
+          41.58038
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-02-mount-tom-wood-river-ledges",
+        "order": 2,
+        "title": "Mount Tom Trail & Wood River Ledges",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "OVERLOOK",
+        "categoryLabel": "Forest Cliff Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Yellow-blazed granite ridge above the Wild & Scenic Wood River • House-sized split erratics and small climbing outcrops • Pine-needle riverbottom start at the Parris Brook crossing",
+        "directions": "From I-95 Exit 5A, follow RI-102 South 0.8 mi, right on RI-3 South 1.3 mi, and right on RI-165 West (Ten Rod Rd) for 3.6 mi. Turn left (south) onto unpaved Mount Tom Rd across from the Arcadia Hunter's Check Station and follow it 0.8 mi to the Parris Brook bridge parking pullout. Cross the brook on the yellow-blazed Mount Tom Trail and climb 1.4 mi over mossy granite slabs and erratics up to the exposed Mount Tom ledges overlooking the Wood River valley.",
+        "notes": "As rugged as southern RI gets: this 425-ft granite spine crosses cold Wood River brooks under hemlocks before scrambling past house-sized erratics and climbing outcrops. About 4.5 mi out-and-back, tying cleanly into the North-South Trail.",
+        "gearTips": "Lugged trail boots, downloaded offline trail map (numerous unmarked forestry spurs branch off Mount Tom Rd), tick spray, and blaze orange during hunting periods.",
+        "secondaryCoords": "Mt. Tom Rd trailhead parking: 41.56461, -71.72867 | RI-165 Hunter's Check Station: 41.58442, -71.71685",
+        "warning": "Active RIDEM hunting area (blaze orange required seasonally); watch mossy upper cliff lips.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.588,
+          41.6478
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-03-big-river-sand-dunes",
+        "order": 3,
+        "title": "Big River Sand Dunes ('The Rhode Island Desert')",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "SCENIC",
+        "categoryLabel": "Inland Sand Dunes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "~40 acres of open inland sand hills in the middle of pitch-pine woods • Leftover from 8,600 acres the state condemned for a reservoir that was never built • Unmarked maze of fire roads and singletrack",
+        "directions": "From I-95 Exit 6A/7 in West Greenwich, take RI-3 North briefly to Division St (Division Rd) and drive west roughly 1.2 mi to the unpaved RIDEM Big River Division Rd access pullout on the south side of the road. Step past the metal forestry gate and hike 0.7 mi south-southwest down the sandy unmarked fire track—watching GPS closely at forks—until the scrub oak suddenly drops away into rolling pale granite sand dunes.",
+        "notes": "Condemned in the 1960s for a reservoir killed in 1990, an old glacial-outwash pit turned into 40 acres of wind-rippled inland dunes ringed by pitch pines. Come in late afternoon when low light sculpts every sand ripple.",
+        "gearTips": "Offline GPS track (virtually zero trail blazes in Big River), gaiters or snug trail shoes to keep fine sand out, plenty of water in summer heat, and blaze orange during hunting seasons.",
+        "secondaryCoords": "Division Rd northern gate pullout: 41.65624, -71.57380",
+        "warning": "Unblazed sand-road maze disorients fast—bring offline maps; dirt bikes and ATVs are strictly barred.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.60417,
+          41.6425
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-04-burnt-sawmill-capwell-ruins",
+        "order": 4,
+        "title": "Burnt Sawmill Road & Capwell Mill Ruins (Big River)",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Roads & Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Cracked 1960s asphalt roads left to the pines when the Big River Reservoir was cancelled • Stone dam, cellar holes, and millrace at Capwell Mill Pond • Remote farmstead ruins out toward Hell's Half Acre",
+        "directions": "From I-95 Exit 6 in West Greenwich, follow RI-3 South (Nooseneck Hill Rd) ~1.5 mi past Division St and pull into the signed RIDEM gravel parking lot on the west side of RI-3 at the gated mouth of Burnt Sawmill Rd (41.64433, -71.60752). Walk or gravel-bike south past the steel gate 0.4 mi onto broken 1960s pavement straight to Capwell Mill Pond's granite dam and millrace on the left (41.64250, -71.60417), then explore south toward hidden cellar holes.",
+        "notes": "Cleared in the late 1960s for the cancelled Big River Reservoir, these woods hide moss-cracked town asphalt, lilac-ringed cellar holes, stone walls, and Capwell's breached granite sawmill dam. Late fall frost knocks back briars for hunting ruins.",
+        "gearTips": "Gravel/mountain bike or sturdy hiking boots, offline GPS map (intersections are completely unsigned), headlamp for peering into stone culverts, and mandatory blaze orange in hunting seasons.",
+        "secondaryCoords": "RI-3 / Burnt Sawmill Rd northern gate lot: 41.64433, -71.60752",
+        "warning": "Active hunting area with zero cell signal in hollows; watch for hidden well holes near cellars.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.73602,
+          41.63621
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-05-wickaboxet-rattlesnake-ledge",
+        "order": 5,
+        "title": "Wickaboxet Management Area & Rattlesnake Ledge",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Crag & Boulders",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Granite cliff band and erratic boulder fields in remote West Greenwich • Old quarry cuts out toward Welch Hollow • Quiet wooded overlook nobody from the coast knows about",
+        "directions": "From I-95 Exit 5B in West Greenwich, take RI-102 North 1.2 mi and turn left onto Plain Meeting House Rd. Drive 2.8 mi west along the quiet rural lane until you spot the brown wooden RIDEM Wickaboxet Management Area sign and 4-car gravel pullout on the right. Walk straight north down the gated dirt woods track; immediately upon passing graffiti-marked cinder blocks on your left, turn left uphill 0.3 mi onto the wooded ridge directly to Rattlesnake Ledge.",
+        "notes": "Known mostly to local trad climbers and hunters, this 678-acre tract hides south-facing 40-ft granite overhangs great on sunny November days, an old hilltop quarry, and 1700s dry-laid stone sheep pens tucked along eastern cart paths.",
+        "gearTips": "Approach shoes or hiking boots, offline trail map, tick spray (heavy oak-leaf litter), and required blaze orange during hunting seasons.",
+        "secondaryCoords": "Plain Meeting House Rd RIDEM gravel lot: 41.63938, -71.74515",
+        "warning": "Active climbing crag—never drop loose stone from rims; respect residential mailboxes on Welch Hollow Rd.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.70335,
+          41.59568
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-06-breakheart-pond-dam-loop",
+        "order": 6,
+        "title": "Breakheart Pond Dam & White Pine Backcountry",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Pond Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear woodland pond under tall white pines • 1930s CCC earthen dam and log footbridges over Breakheart Brook • Canoe launch plus 6+ mi of quiet Arcadia singletrack",
+        "directions": "From I-95 Exit 5A, drive 0.7 mi south on RI-102, right onto RI-3 South for 1.3 mi, and right onto RI-165 West (Ten Rod Rd) for 2.8 mi. Turn right onto Frosty Hollow Rd, continue onto unpaved Plain Rd, and follow signs 1.1 mi into the gravel Breakheart Pond boat-launch parking lot. Pick up the Breakheart Trail directly from the lot—crossing the historic CCC stone dam spillway to connect with the Shelter, River, and Newman Trail loops.",
+        "notes": "CCC crews built the earthen dam holding back this quiet white-pine pond in the 1930s. Slip a canoe in at dawn for painted turtles and herons, or walk needle-soft singletrack past stone walls and upland cellar holes along Breakheart Brook.",
+        "gearTips": "Car-top canoe/kayak (no gas motors), trail shoes, water filter if running long Arcadia loops, and required fluorescent orange during hunting seasons.",
+        "secondaryCoords": "Frosty Hollow Rd turnoff from RI-165: 41.58025, -71.69412",
+        "warning": "Unpaved Plain Rd washboards after rain; wear mandatory RI orange during fall, winter, and spring hunts.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.78288,
+          41.57542
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-07-beach-pond-hemlock-ledges",
+        "order": 7,
+        "title": "Beach Pond Hemlock Ledges & Tippecansett Trail",
+        "region": "Arcadia, Big River & Stepstone Falls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Ridge & Crag Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep granite cliff band under hemlocks right at the CT/RI line • Rocky, rooty 5-mi yellow-blazed Tippecansett Trail • Overlooks down onto clear 400-acre Beach Pond",
+        "directions": "From I-95 Exit 5A, drive south on RI-102 and RI-3 to RI-165 West (Ten Rod Rd) and head west 7.4 mi almost to the Connecticut border, parking at the dirt hilltop hiker's lot on the north side of RI-165 near 2873 Ten Rod Rd (just east of Beach Pond). Walk 100 ft back east along RI-165, step south onto the marked woods trail, stay left across the small brook, and join the yellow-blazed Tippecansett Trail straight to the towering faces of Hemlock Ledges.",
+        "notes": "Straddling the CT/RI line where Arcadia joins Pachaug State Forest, the rocky 5-mi Tippecansett Trail traces fractured gneiss crags under dark hemlocks before looping over laurel ridges down to sandy coves on spring-fed Beach Pond.",
+        "gearTips": "Sturdy hiking boots for rooted, rock-strewn trail, tick repellent, offline map of both Arcadia and Pachaug borders, and blaze orange during hunting seasons.",
+        "secondaryCoords": "Beach Pond causeway / shoreline access: 41.57618, -71.79245",
+        "warning": "Watch fast cresting traffic crossing RI-165 on foot; wear mandatory orange in Arcadia hunting seasons.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.77868,
+          41.84954
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-08-jerimoth-hill-highpoint",
+        "order": 8,
+        "title": "Jerimoth Hill (Rhode Island State Highpoint)",
+        "region": "Northwest, George Washington & Buck Hill",
+        "category": "SCENIC",
+        "categoryLabel": "State Highpoint",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Rhode Island's 812-ft state highpoint on a milky-quartz outcrop • Long-running private-access fight, now public land open year-round • Survey disk and highpointer register box",
+        "directions": "From I-395 Exit 37 in Connecticut, drive east on US-6/CT-101 onto RI-101 East (Hartford Pike) for 0.8 mi past the state line (or drive 1.0 mi west from RI-94 on RI-101 in Foster). Pull into the small 7-car gravel lot on the south side of RI-101. Carefully cross the highway directly opposite the lot next to Utility Pole #212 at the brown Jerimoth Hill sign and follow the flat 0.15-mi wooded footpath straight to the quartz crest.",
+        "notes": "Long infamous because a neighbor blocked Brown's summit parcel, RI's 812-ft highpoint went fully public in 2014—stay inside the narrow marked corridor and watch 55-mph RI-101 traffic. Sign the register beside the milky-quartz vein.",
+        "gearTips": "Walking shoes, pen for the highpointer trail register, and a headlamp if visiting late (northwest Foster retains some of the darkest night skies in southern New England).",
+        "secondaryCoords": "RI-101 south-side gravel parking lot: 41.84821, -71.77895",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.76121,
+          41.92932
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-09-george-washington-walkabout-trail",
+        "order": 9,
+        "title": "George Washington Management Area & Walkabout Trail",
+        "region": "Northwest, George Washington & Buck Hill",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Rough 8-mi rock-garden loop cut in 1965 by Royal Australian Navy sailors • Log corduroy crossings through Atlantic white cedar swamp • Hike-in campsites and lean-tos near Bowdish Reservoir",
+        "directions": "From I-295 Exit 7B, follow US-44 West (Putnam Pike) 13.5 mi through Chepachet to the signed entrance of George Washington Memorial Camping Area at 2185 Putnam Pike, Glocester. Park near the Bowdish Reservoir beach/restroom trailhead (or off-season gate pullout). Pick up the Blue (1.6 mi), Red (4.8 mi), or full rugged Orange (8.0 mi) Walkabout Trail loop winding north into Burrillville and overlapping the North-South Trail.",
+        "notes": "Cut in 1965 by Royal Australian Navy sailors awaiting their destroyer in Newport, this gritty 8-mi Orange Loop strings glacial cobble gardens, log corduroy through white-cedar bogs, and hike-in sites by Bowdish Reservoir. Expect wet boots.",
+        "gearTips": "Ankle-high waterproof boots (perpetually wet bog edges and sharp glacial cobbles), full-suspension MTB if riding, camping reservation via ReserveAmerica for overnight sites, and orange during hunting season.",
+        "secondaryCoords": "Bowdish Reservoir trailhead parking: 41.92952, -71.75835",
+        "warning": "Campground gates open mid-Apr–Oct (walk-in year-round); hunting allowed across outer management lands.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.79917,
+          42.00803
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-10-buck-hill-tri-state-marker",
+        "order": 10,
+        "title": "Buck Hill Management Area & CT-MA-RI Tri-State Marker",
+        "region": "Northwest, George Washington & Buck Hill",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Tri-State Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "1883 granite tri-state marker where RI, MA, and CT meet • Remote ~2,000-acre Buck Hill woods in Burrillville • Ties into North-South Trail woods roads and Buck Hill Pond",
+        "directions": "From RI-100 in Pascoag (Burrillville), head west on Wallum Lake Rd and turn left onto Buck Hill Rd; drive 2.1 mi to the RIDEM Buck Hill Management Area dirt access track/Benson Mountain Trail gate parking. Follow the rugged North-South Trail and old woods roads 2.8 mi north-northwest across rocky hardwood ridges to the wooded knoll holding the 1883 Tri-State Monument (for a shorter 2-mi round-trip, park on East Thompson Rd in CT and hike the Air Line Trail east 0.6 mi to the blue rocky spur).",
+        "notes": "One boot in RI, one in CT, hand on MA—in a quiet oak clearing half a mile from pavement. Set in 1883 to settle colonial border fights, the granite post still reads 'MASS,' 'CONN,' and 'R.I.' Pair with Buck Hill Pond for a 6-mi loop.",
+        "gearTips": "Sturdy hiking boots for boulder-strewn summit approach, offline GPS map (multiple unmarked forest lanes split off Buck Hill Rd), bug spray, and mandatory blaze orange in hunting season.",
+        "secondaryCoords": "Buck Hill Rd / Benson Mtn Trail RI access: 41.99245, -71.78612",
+        "warning": "Active hunting management area (blaze orange legally required); zero cell signal near the tri-point.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.52951,
+          41.88842
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-11-wolf-hill-mercer-lookout-wwii-crash",
+        "order": 11,
+        "title": "Wolf Hill Mercer Lookout & 1943 WWII Plane Crash Site",
+        "region": "Northwest, George Washington & Buck Hill",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Crash & Lookout",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Crash site and memorial for a 1943 Army Air Forces RB-34 target-tug • Rocky Mercer Lookout with a view to the Providence skyline and the bay • ~300-acre boulder-strewn Smithfield preserve",
+        "directions": "From I-295 Exit 7, take US-44 East briefly toward Greenville/Smithfield, turn north onto Pleasant View Ave (RI-116), and follow local signs east onto Waterview Dr to the Smithfield Conservation Center / Wolf Hill trailhead parking lot. Follow the marked World War II Memorial Trail 0.9 mi south over rolling cart paths to the boulder plaque marking the August 5, 1943 bomber crash, then continue south 0.7 mi along the Mercer Trail to the open cliff lookout.",
+        "notes": "A granite boulder honors three airmen lost when an Army RB-34 target-tug crashed here in August 1943—treat the memorial with respect and mind southern ledge drops. Walk half a mile south to Mercer Lookout for Providence and bay views.",
+        "gearTips": "Trail boots (Mary Mowry and ridge connectors are steep and rooty), binoculars for Mercer Lookout views, and respect the memorial clearing.",
+        "secondaryCoords": "Waterview Dr trailhead parking: 41.89961, -71.54074",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.41352,
+          42.00343
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-12-diamond-hill-quartz-cliff-ski-ruins",
+        "order": 12,
+        "title": "Diamond Hill White Quartz Cliff & Abandoned Ski Slope",
+        "region": "Northwest, George Washington & Buck Hill",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Quartz Cliff & Ski Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Big milky-quartz outcrop rising ~350 ft above Cumberland • Overgrown runs and concrete footings from the old state ski area (closed 1982) • Quartz-and-mica gravel ridge trails with a far-off Boston skyline view",
+        "directions": "From I-295 Exit 11 in Cumberland, drive north on RI-114 (Diamond Hill Rd) for 3.6 mi to the signed Diamond Hill Town Park entrance and paved parking area on the right (4097 Diamond Hill Rd). Walk east past the historic ski-lodge pavilion and climb the steep orange/blue ridge trails straight up the overgrown 350-foot vertical ski chute ('The Big Hill') and along the gleaming white quartz cliff rim.",
+        "notes": "This former state ski area (closed 1982) sits on a giant 350-ft vein of milky quartz, jasper, and mica—no rock climbing or hammering, and mind eastern boundaries. Hike the 3.8-mi slope-and-cliff loop after rain when trail quartz sparkles.",
+        "gearTips": "Lugged boots (steep loose quartz-gravel descents down the old ski chutes are slick), trekking poles, and camera—leave rock hammers at home.",
+        "secondaryCoords": "Diamond Hill Park entrance (4097 Diamond Hill Rd): 42.00258, -71.41739",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.56986,
+          41.87986
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-13-cascade-brook-falls-ken-weber",
+        "order": 13,
+        "title": "Cascade Brook Falls & 4-Sided Stone Chimney (Smithfield)",
+        "region": "Northwest, George Washington & Buck Hill",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Mill Ruin",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "12-ft mossy granite falls in the Ken Weber Conservation Area • Freestanding four-sided stone chimney and old mill walls in the woods • Easy 1.1-mi blue loop at the end of 'Pig Road'",
+        "directions": "From I-295 Exit 7B, drive west on US-44 (Putnam Pike) into the western edge of Greenville (Smithfield) near Waterman Reservoir and turn north onto Mapleville Rd—known by old-timers as 'Pig Road'—directly across from West Greenville Rd. Stay straight (ignore left-veering side forks) all the way to the paved dead-end roadside pullout (41.87920, -71.57060). Step past the kiosk a few yards beyond the pavement onto the 1.1-mi blue-blazed loop leading past the mossy stone mill walls, 4-sided chimney, and Cascade Brook Falls (41.87986, -71.56986).",
+        "notes": "Tucked off dead-end Mapleville Rd (mind driveways and slick mossy rock), Cascade Brook drops 12 ft into a quiet hemlock hollow beside 1800s mill walls and a lone four-sided stone chimney. Best March–May or the morning after heavy rain.",
+        "gearTips": "Waterproof trail boots (brook crossings and roots turn boggy after storms), tick repellent, and tripod for low-light hemlock waterfall shots.",
+        "secondaryCoords": "Mapleville Rd ('Pig Rd') dead-end parking: 41.87920, -71.57060",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.35885,
+          41.47785
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-15-fort-wetherill-wwii-batteries",
+        "order": 15,
+        "title": "Fort Wetherill Cliffside WWII Batteries & Tunnels",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "~100-ft rock bluffs topped with big concrete Endicott/WWII gun batteries • Graffiti-covered magazines and dark corridors to poke around in • Straight-across view of the East Passage to Fort Adams and Newport",
+        "directions": "From RI-138 across the Jamestown-Verrazzano Bridge (or west off the Claiborne Pell Newport Bridge), take Conanicus Ave south along the Jamestown waterfront, bear left onto Walcott Ave, and turn left onto Fort Wetherill Rd (3 Fort Wetherill Rd, Jamestown). Park free at the cliff-top overlooks and walk directly into the sprawling concrete ruins of Battery Dickenson, Battery Walbach, and the lower cliffside fire-control galleries.",
+        "notes": "Rebuilt from Revolutionary Fort Dumpling into huge concrete 12-inch gun batteries, Wetherill became a raw state park in 1972 with wide-open, graffiti-splashed ammo rooms overlooking Fort Adams and Newport while divers work the cove below.",
+        "gearTips": "High-lumen flashlight or headlamp for dark windowless casemates, sturdy closed-toe boots (broken glass and rusted steel bolts litter dark corners), and wind shell for cliff gusts.",
+        "secondaryCoords": "East Cove kayak & scuba launch lot: 41.47912, -71.36025",
+        "warning": "Unfenced 100-ft cliffs, unlit bunkers with rebar, and lower bulkhead fenced closed since 2024 for sinkholes.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.39944,
+          41.44889
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-16-beavertail-fort-burnside-bunkers",
+        "order": 16,
+        "title": "Beavertail Headlands & Fort Burnside Disguised Bunker",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sea Cliffs & WWII Bunker",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Tilted black-slate sea cliffs taking open Atlantic surf • WWII Harbor Entrance Control Post built to look like a seaside cottage from the outside • Dark-sky spot at the south tip of Conanicut Island",
+        "directions": "From RI-138 on Conanicut Island, turn south onto North Rd / Southwest Ave through Jamestown center, cross the narrow Mackerel Cove causeway onto Beavertail Rd, and drive 2.5 mi south all the way to the one-way coastal loop of Beavertail State Park. Pull into Overlooks 2, 3, or 4 along the wild west shore to scramble down the wave-cut slate shelves and inspect the concrete Fort Burnside bunker remnants tucked along the central spine.",
+        "notes": "During WWII, Fort Burnside disguised its concrete Harbor Entrance Control Post with fake clapboards and gables to fool enemy aircraft. The west-shore slate ledges offer RI's richest tidepools, loud storm blowholes, and dark island skies.",
+        "gearTips": "Grippy water-resistant shoes for slick tilted black slate, windbreaker, headlamp for night sky photography, and binoculars for winter seals and gannets.",
+        "secondaryCoords": "West shore cliffside Overlook #3 pullout: 41.45482, -71.40215",
+        "warning": "Rogue storm swells sweep dark slate ledges—never turn your back on surf; bunkers open on tours only.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.24399,
+          41.47965
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-17-sachuest-point-wwii-outpost",
+        "order": 17,
+        "title": "Sachuest Point NWR Sea Cliffs & WWII Naval Station",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Refuge & WWII Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Exposed 242-acre headland between the Sakonnet River and open Atlantic • Concrete pads and foundations from a WWII Navy communications station and rifle range • One of the best winter spots in the Northeast for harlequin ducks and snowy owls",
+        "directions": "From RI-138A (Aquidneck Ave) in Middletown, turn south onto Purgatory Rd past Second Beach, then turn right onto Sachuest Point Rd and follow it 0.8 mi straight to its dead-end parking lot at the USFWS Visitor Center. Hike the 1.5-mi Ocean View Loop along the rugged southern rocky ledges and continue onto the 1.4-mi Flint Point Loop for commanding 270-degree ocean-and-bay views.",
+        "notes": "Before becoming a refuge in 1970, this windy 242-acre point hosted a WWII Navy radio station—spot concrete pads in the bayberry (no dogs/bikes; stay on paths). Dec–March brings huge wintering harlequin duck flocks and snowy owls.",
+        "gearTips": "Binoculars or spotting scope, windproof shell and warm hat (raw salt winds roar unimpeded across the headland), and sturdy walking shoes.",
+        "secondaryCoords": "Flint Point southern headland overlook: 41.47315, -71.24482",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.39889,
+          41.49056
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-18-fort-getty-battery-tousard",
+        "order": 18,
+        "title": "Fort Getty & Battery Tousard Disappearing Gun Bunkers",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Endicott Gun Battery",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1905 concrete Endicott battery that held three 12-inch disappearing guns • Shell magazines, blast doors, and connecting ammo corridors • West Passage sunsets",
+        "directions": "From RI-138 east across the Jamestown-Verrazzano Bridge, take the first exit onto North Main Rd south for 2.0 mi (becomes Southwest Ave), cross the short causeway onto Beavertail Rd, and immediately turn right onto Fort Getty Rd (1040 Fort Getty Rd, Jamestown). Park at the waterfront day-use lot (free off-season; municipal day fee in summer) and walk 0.2 mi west up the grassy knoll straight into the hulking concrete walls of Battery Tousard.",
+        "notes": "Built in 1905 with three 12-inch disappearing guns (and briefly a 1945 German POW camp), Battery Tousard empties right out in fall and winter. From the ramp, paddle a mile to view closed Fort Greble on Dutch Island strictly from water.",
+        "gearTips": "Strong flashlight/headlamp for inspecting shadowy magazine alcoves, sturdy boots, and windbreaker; kayak launch nearby makes a great calm-water paddle around Dutch Island's ruined fort.",
+        "secondaryCoords": "Fort Getty waterfront boat ramp: 41.49245, -71.39480",
+        "warning": "Dark concrete halls hold standing water and drop-offs; ~$20 non-resident summer parking fee applies.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.20753,
+          41.62503
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-19-fort-barton-sin-and-flesh-brook",
+        "order": 19,
+        "title": "Fort Barton Redoubt Tower & Sin and Flesh Brook Gorge",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fort & Gorge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "1777 Revolutionary War earthen redoubt with a wooden observation tower • View across the Sakonnet River to Aquidneck Island • Steep stairs down into the mossy Sin and Flesh Brook ravine",
+        "directions": "From RI-24 South in Tiverton, exit onto RI-77 South (Main Rd) toward Tiverton/Little Compton, turn left up Lawton Ave near the Old Stone Bridge, and climb to the junction with Highland Rd. Park free in the signed Fort Barton lot directly across from Tiverton Town Hall (343 Highland Rd). Walk up to the 1777 earthworks and climb the observation tower, then slip behind the redoubt down the steep wooden stairs onto the 3-mile Red Loop threading Sin and Flesh Brook.",
+        "notes": "Most people climb the tower atop this 1777 Revolutionary redoubt for Sakonnet views and leave—don't miss the steep stairs behind the fort (icy in winter) dropping into an 83-acre hemlock ravine of mossy bridges on Sin and Flesh Brook.",
+        "gearTips": "Grippy trail boots (the steep ravine stairs and creekside boulders stay perpetually slick with moss and wet leaves), binoculars for the observation tower, and tick spray.",
+        "secondaryCoords": "Sin and Flesh Brook gorge footbridge: 41.62140, -71.20415",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.17366,
+          41.56677
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-20-weetamoo-woods-sawmill-ruins",
+        "order": 20,
+        "title": "Weetamoo Woods Colonial Sawmill & Eight Rod Way",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Colonial Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "1830s stone-and-earth sawmill dam, millrace, and big granite slab bridge over Borden Brook • 1694 'Eight Rod Way' colonial road through 650 acres of woods • Cellar holes and hand-dug wells off the Orange Trail",
+        "directions": "From RI-24 South in Tiverton, follow RI-77 South (Main Rd) 5.5 mi to Tiverton Four Corners, turn left onto East Rd (RI-179), and drive 0.25 mi to the signed Weetamoo Woods south parking lot and map kiosk on the left. Walk north up the broad, walled colonial highway of Eight Rod Way 0.5 mi to cross the massive dry-laid stone slab bridge over Borden Brook, then follow the Orange/Yellow loops to the 1830s sawmill dam and old farmstead cellar holes.",
+        "notes": "Named for Wampanoag leader Weetamoo, these 650 wooded acres preserve 1694's wide walled 'Eight Rod Way' under beech and holly (stay on blazes; mind cellar holes). Big granite slabs bridge Borden Brook right below an 1830s stone sawmill.",
+        "gearTips": "Trail boots (stream crossings and swampy lowlands stay soggy after rain), printed map from the East Rd kiosk, and tick repellent.",
+        "secondaryCoords": "East Rd (RI-179) main trailhead lot: 41.57211, -71.17686",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.59556,
+          41.46861
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-21-great-swamp-fight-monument",
+        "order": 21,
+        "title": "Great Swamp Management Area & 1675 Battlefield Island",
+        "region": "South County, Great Swamp & Queen's Fort",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Swamp Island",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "3,000+ acres of red-maple and Atlantic white cedar swamp • 20-ft granite obelisk on the upland island where the December 19, 1675 Great Swamp Fight happened • Gated dirt causeway walk through the wetlands",
+        "directions": "From RI-4 South, take RI-2 South (South County Trail) into South Kingstown and drive 1.4 mi south of the RI-138 junction to the signed dirt turnoff of Great Swamp Monument Rd on the west (right) side. Drive a few hundred feet to the closed steel forestry gate, park cleanly without blocking the lane, and walk 0.75 mi south down the level dirt causeway straight into the heart of the marsh to the granite obelisk and four inscribed colony boulders.",
+        "notes": "On Dec. 19, 1675, colonial militia crossed frozen swamp to attack a Narragansett winter village on this upland island in King Philip's War's bloodiest fight. A rough granite obelisk marks the clearing; dirt dikes run south to Worden Pond.",
+        "gearTips": "Waterproof boots (swamp causeway puddles heavily after wet spells), heavy-duty mosquito repellent in summer, binoculars, and mandatory fluorescent orange during hunting seasons.",
+        "secondaryCoords": "RI-2 Great Swamp Monument Rd gate entrance: 41.47763, -71.59567",
+        "warning": "Sacred battlefield—visit respectfully; active RIDEM hunting area requires blaze orange Sept–Feb & spring.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.52113,
+          41.59269
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-22-queens-fort-boulder-stronghold",
+        "order": 22,
+        "title": "Queen's Fort Narragansett Boulder Stronghold",
+        "region": "South County, Great Swamp & Queen's Fort",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ancient Stone Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "17th-century dry-laid stone walls built in among house-sized glacial boulders • Rock recess known as 'The Queen's Bedroom' • Unmarked wooded hilltop on the Exeter/North Kingstown line",
+        "directions": "From RI-4 South, exit onto RI-2 South (South County Trail) in North Kingstown, drive 2.1 mi south past RI-102, and turn right (west) onto Stony Lane along the Exeter/North Kingstown border. Drive roughly 0.25 mi west and park safely on the grassy shoulder of Stony Lane below the steep wooded boulder ridge (no formal lot). Follow the faint footpath up into the trees, taking the unmarked left-hand uphill spur 0.4 mi directly to the stone walls and massive granite erratics.",
+        "notes": "Tied to Narragansett sachem Quaiapen and mason 'Stonewall John,' this quiet hilltop blends glacial boulders with curved 1600s dry-laid walls around 'The Queen's Bedroom'—never disturb stones, park off Stony Lane, and visit Nov–April.",
+        "gearTips": "Sturdy hiking boots for uneven moss-covered boulders, offline GPS coordinates (trail junctions are minimally marked), and long pants against ticks and briars.",
+        "secondaryCoords": "Stony Lane roadside shoulder parking: 41.59125, -71.51940",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.88472,
+          41.30639
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-23-fort-mansfield-napatree-spit",
+        "order": 23,
+        "title": "Fort Mansfield Sunken Batteries at Napatree Point",
+        "region": "South County, Great Swamp & Queen's Fort",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Sunken Coastal Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1901 concrete Endicott gun emplacements breaking up in the surf • ~1.5-mi sand spit walk with no cars • Views across Fishers Island Sound toward Stonington and Montauk",
+        "directions": "From I-95 Exit 92 (CT) or RI-78 East in Westerly, follow signs south via Airport Rd and Watch Hill Rd all the way into Watch Hill Village (near Bay St & Fort Rd). Park in village lots or legal street spots (strictly enforced in summer; free and wide open off-season), walk through the pedestrian Napatree Point Conservation Area gate behind the carousel/harbor, and trek 1.3 mi west down the narrow barrier beach spit to the weathered concrete battery ruins at the western tip.",
+        "notes": "Abandoned in 1926 and shattered by the 1938 hurricane, this 1901 fort's tilted concrete gun slabs crumble right in the surf along a car-free 1.5-mi sand spit. Walk out at off-season low tide for osprey platforms and harbor seals.",
+        "gearTips": "Shoes you don't mind getting sandy (or go barefoot in summer), windproof jacket (the spit is fully exposed to crosswinds), binoculars, and a surf rod if you want to fish the western rip — it's a well-known striper spot.",
+        "secondaryCoords": "Watch Hill Napatree Point pedestrian entrance: 41.31065, -71.86012",
+        "warning": "Summer parking is scarce; fierce tidal rips off the tip (no swimming near rebar); May–Aug bird fencing.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.78123,
+          41.50881
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-24-ell-pond-long-pond-cliffs",
+        "order": 24,
+        "title": "Ell Pond & Long Pond Granite Cliffs (Narragansett Trail)",
+        "region": "South County, Great Swamp & Queen's Fort",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Granite Gorge & Kettle Bog",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Toughest short hike in Rhode Island — wooden ladders and boulder squeezes • Steep granite ledges right over Long Pond • Quaking sphagnum bog mat around Ell Pond",
+        "directions": "From I-95 Exit 3B in Hopkinton, head west on RI-138 for 0.75 mi, follow RI-3 South 0.9 mi, bear right back onto RI-138 West (Rockville Rd) 2.8 mi, and turn left onto Wincheck Pond Rd. Almost immediately turn left onto Canonchet Rd South for 0.4 mi, then bear right onto narrow North Rd for 1.1 mi to the tiny 4-car gravel Narragansett Trail pullout. Follow the yellow-blazed Narragansett Trail east 2.2 mi through dense rhododendron tunnels, boulder ladders, and sheer cliffs above Long Pond and Ell Pond.",
+        "notes": "Hiking like a pocket slice of Acadia in Hopkinton, this 2-mi yellow-blazed National Natural Landmark packs wooden ladders in cliff cracks, mossy granite scrambles, rhododendron tunnels, and a quaking white-cedar bog mat. Go slow wet.",
+        "gearTips": "High-traction hiking boots (essential for damp boulder scrambles and wooden ladders), plenty of water, camera, and blaze orange during fall hunting seasons on adjacent state land.",
+        "secondaryCoords": "Canonchet Rd eastern trailhead access: 41.50335, -71.76168",
+        "warning": "No dogs allowed in TNC/Audubon sanctuary tracts; sheer unfenced granite drops hang over Long Pond.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.66711,
+          41.36812
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-25-ninigret-wwii-airfield-runways",
+        "order": 25,
+        "title": "Ninigret NWR Abandoned WWII Naval Airfield Runways",
+        "region": "South County, Great Swamp & Queen's Fort",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned WWII Airfield",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Mile-long cracked runways of WWII Naval Auxiliary Air Station Charlestown • Night-fighter training base where a young George H.W. Bush flew • Coastal grassland and Ninigret Pond salt-marsh trails",
+        "directions": "From US-1 in Charlestown, turn south onto Park Lane into Ninigret Park (adjacent to Ninigret National Wildlife Refuge's Salt Pond Unit), or enter the signed Ninigret NWR Salt Pond Unit gate directly off US-1 West. Park near the Charlestown Naval Airfield Memorial and walk south along the crumbling asphalt Charlestown Runway Trail and Refuge Grassland Loop (2.5 mi) out toward the quiet shoreline of Ninigret Pond.",
+        "notes": "Navy night-fighter crews—including 20-year-old George H.W. Bush—flew blacked-out WWII carrier drills off these cracked mile-long runways amid grassland and salt marsh (no dogs/bikes; check ticks). Darkest skies in RI by Frosty Drew.",
+        "gearTips": "Walking shoes or gravel bike (bikes permitted on Ninigret Park perimeter, foot-only inside USFWS refuge trails), binoculars, and red-light headlamp if visiting Frosty Drew night-sky events.",
+        "secondaryCoords": "Kettle Pond Visitor Center (50 Bend Rd): 41.37524, -71.66285",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.46469,
+          41.39983
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-26-black-point-cliffs-windswept-ruins",
+        "order": 26,
+        "title": "Black Point Sea Cliffs & Windswept Estate Ruins",
+        "region": "South County, Great Swamp & Queen's Fort",
+        "category": "SCENIC",
+        "categoryLabel": "Sea Cliffs & Estate Ruins",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Dark granite sea ledges taking Rhode Island Sound surf • Ivy-covered stone arches from the 1880s 'Windswept' estate carriage house • Split boulders, tidepools, and a view south to Point Judith Light",
+        "directions": "From RI-4 South / US-1 South in Narragansett, exit onto RI-138 East, follow signs south toward Narragansett Pier, and drive south down Ocean Rd past Scarborough North State Beach. Look carefully on the east (left) side near 655 Ocean Rd for the small unpaved gravel Black Point Trailhead pullout. Hike 0.5 mi east down the tree-shaded path to emerge onto the exposed coastal granite ledges, then wander south along the cliff rim past the stone ruins.",
+        "notes": "The raw, no-frills cousin to Newport's Cliff Walk: dark granite sea ledges, winter swells, and ivy-draped stone arches of the 1880s 'Windswept' carriage house. Dawn striper anglers cast off split boulders looking out to Block Island.",
+        "gearTips": "Grippy trail shoes for wet salt-crusted rock, windbreaker, camera, and arrive before 9 AM on summer weekends to snag a spot in the tiny gravel lot.",
+        "secondaryCoords": "Ocean Rd gravel trailhead lot (~655 Ocean Rd): 41.40042, -71.46715",
+        "warning": "Tiny lot fills fast in summer (no Ocean Rd parking); dark granite ledges turn glass-slick in ocean spray.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.26941,
+          41.48735
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-27-purgatory-chasm-middletown",
+        "order": 27,
+        "title": "Purgatory Chasm Coastal Conglomerate Fissure",
+        "region": "Block Island & Purgatory Chasm",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Sea Chasm",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "~120-ft-long, ~50-ft-deep sea chasm cut through Purgatory Conglomerate • Surf booming up into the 10-ft-wide slot • Storm-watch spot above Easton's Point",
+        "directions": "From Memorial Blvd / RI-138A in Newport/Middletown, drive east past Easton's (First) Beach, turn right onto Purgatory Rd, and continue 0.7 mi to the junction with Paradise Ave and Tuckerman Ave. Turn right onto Tuckerman Ave and pull into the tiny unmarked gravel turnout half a block down on the left (strictly observe short-term town signs). Walk 100 yards east down the footpath and short wooden footbridge directly onto the cliff rim above the roaring chasm.",
+        "notes": "Unlike MA's inland rift, this 10-ft-wide wave-cut chasm slices stretched-cobble puddingstone right above the Atlantic—go on a rising tide or post-nor'easter to feel surf boom below. Bishop Berkeley Rock sits 0.9 mi northeast.",
+        "gearTips": "Non-slip shoes, wind/rain shell if watching big winter surf, and camera—keep your vehicle stay brief to respect tight Middletown neighborhood turnover limits.",
+        "secondaryCoords": "Tuckerman Ave small parking turnout: 41.48815, -71.27042",
+        "warning": "Unfenced 50-ft sheer drops into boiling surf—stay back; strict 30-min lot limit and no Tuckerman Ave parking.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.3379,
+          41.4786
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-28-fort-adams-underground-listening-tunnels",
+        "order": 28,
+        "title": "Fort Adams Underground Listening Tunnels & Ramparts",
+        "region": "Fort Wetherill, Beavertail & Sachuest WWII Bunkers",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Subterranean Fort Tunnels",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1820s brick countermine 'listening tunnels' built to hear enemy diggers • Underground access on Fort Adams Trust tours • Free outer rampart and dry-moat walk looking across at Fort Wetherill",
+        "directions": "From Newport center, follow Thames St / Wellington Ave south onto Harrison Ave, then turn right onto Fort Adams Dr into Fort Adams State Park (90 Fort Adams Dr, Newport; main lot 41.47700, -71.34100). State park grounds and the scenic 2.2-mile Bay Walk encircling the fortress walls are free year-round; enter the subterranean listening tunnels and inner casemates via seasonal Fort Adams Trust tours (spring through autumn, 41.47860, -71.33790).",
+        "notes": "America's largest Third System fort (1824–1857) hides vaulted brick 'listening galleries' under its glacis where soldiers listened for enemy sappers tunneling in. Book a tour for the tunnels, then walk the free outer ramparts at sunset.",
+        "gearTips": "Light fleece jacket (the underground brick tunnels stay chilly and damp even on 85°F August days), grippy shoes for uneven wet masonry, and binoculars across East Passage toward Jamestown.",
+        "secondaryCoords": "Fort Adams State Park main parking lot: 41.47700, -71.34100",
+        "warning": "Listening tunnels require seasonal paid tours (low brick ceilings, damp stairs); outer rampart walk is free.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.55671,
+          41.15182
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-29-mohegan-bluffs-block-island",
+        "order": 29,
+        "title": "Mohegan Bluffs 200-Foot Clay Cliffs & Cobble Shore",
+        "region": "Block Island & Purgatory Chasm",
+        "category": "OVERLOOK",
+        "categoryLabel": "200-Foot Sea Cliffs",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "~200-ft glacial clay cliffs straight above open Atlantic surf • Named for a 1590 fight in which Manissean islanders drove raiding Mohegans over the edge • Boulder-and-cobble beach below a long wooden stairway (bottom currently closed)",
+        "directions": "Take the Interstate Navigation ferry from Point Judith (Galilee) to Old Harbor on Block Island, then bike or drive 2.5 mi south up Spring St onto Mohegan Trail past Southeast Lighthouse to the free Edward S. Payne Overlook gravel lot (41.15265, -71.55540). Soak up the sweeping 200-ft cliff overlook and upper wooden stairway views—NOTE: RIDEM closed the severely eroded bottom section leading to the cobble beach until further notice.",
+        "notes": "Twelve miles offshore, fluted glacial-moraine clay walls plunge nearly 200 ft to open Atlantic cobbles, with Montauk visible on crisp mornings. Dodge midday ferry crowds and catch dawn or post-5 PM light across the whole cliff face.",
+        "gearTips": "Grippy trail shoes (steep boulder scramble below the wooden stairs), wind layer, water, and bicycle lock if riding out from Old Harbor.",
+        "secondaryCoords": "Edward S. Payne Overlook gravel lot: 41.15265, -71.55540",
+        "warning": "Lower beach stairs closed since 2024 for erosion—never scramble raw 200-ft clay cliffs; upper view open.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.55533,
+          41.21677
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-30-clay-head-trail-the-maze",
+        "order": 30,
+        "title": "Clay Head Trail ('The Maze') & Northeast Bluffs",
+        "region": "Block Island & Purgatory Chasm",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Coastal Bluff Labyrinth",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Unmarked tangle of shadbush, bayberry, and greenbrier tunnels known as 'The Maze' • ~100-ft clay bluffs facing Rhode Island Sound • Quiet cobble beach and a big fall migration funnel for songbirds",
+        "directions": "From the Old Harbor ferry landing on Block Island, head 3.2 mi north up Corn Neck Rd until you spot a small post with vertical red lettering reading 'Clay Head Trail' on the right (east) side roughly opposite the island transfer station. Turn right down the unpaved 0.3-mi dirt driveway to the Nature Conservancy kiosk, bike rack, and small dirt lot. Walk 0.3 mi east to the fork: right drops to a silent sandy shore, while left climbs north onto the cliff rim and winds deep into 'The Maze.'",
+        "notes": "Skip crowded Ballard's for Block Island's wildest walk: unsigned paths tunnel through head-high shadbush and arrowwood before popping onto 100-ft clay bluffs over empty cobble coves. October pours migrating warblers and monarchs south.",
+        "gearTips": "Long pants tucked firmly into socks treated with permethrin (Block Island harbors extreme deer-tick density), trail shoes, offline GPS track for 'The Maze,' and binoculars.",
+        "secondaryCoords": "Corn Neck Rd red-lettered entrance driveway: 41.21218, -71.57245",
+        "warning": "Severe deer-tick/Lyme zone—stay on cleared paths and check closely; no bikes; avoid slumping clay lips.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.58668,
+          41.14873
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-31-rodmans-hollow-black-rock",
+        "order": 31,
+        "title": "Rodman's Hollow Glacial Kettle & Black Rock Bluffs",
+        "region": "Block Island & Purgatory Chasm",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Glacial Basin & Cliffs",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "~230-acre glacial kettle basin at the center of Block Island's Greenway • Treeless maritime heath ridges with open-ocean views • Dirt track down to quiet Black Rock Beach",
+        "directions": "From Old Harbor on Block Island, head southwest out of town via Dodge St onto Cooneymus Rd and travel roughly 3.0 mi to the small dirt parking pull-off on the left (south) side near 1361 Cooneymus Rd at gated Black Rock Rd. Walk south 0.25 mi down unpaved Black Rock Rd to the wooden turnstile on the left: climb right onto the high windswept moraine knolls for ocean panoramas, loop down into the hollow floor, or continue south straight down to the secluded Black Rock bluffs and cobble shore.",
+        "notes": "Saved from a 1970s subdivision, this treeless 230-acre glacial kettle looks straight out of windswept Scotland with harriers cruising goldenrod ridges (check ticks; no bikes). Follow the steep loose bluff track south to empty Black Rock Beach.",
+        "gearTips": "Sun hat and 1.5L water (zero shade anywhere across the open maritime heath), permethrin-treated long pants for ticks, sturdy walking shoes, and binoculars.",
+        "secondaryCoords": "Cooneymus Rd / Black Rock Rd trailhead (1361 Cooneymus Rd): 41.15040, -71.59120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.57611,
+          41.22751
+        ]
+      },
+      "properties": {
+        "id": "ri-ag-32-north-light-sandy-point-spit",
+        "order": 32,
+        "title": "Block Island North Light & Sandy Point Spit",
+        "region": "Block Island & Purgatory Chasm",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Lighthouse Spit",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "1867 granite lighthouse at the end of a shifting half-mile sand spit • Tidal currents slamming together over the Sandy Point shoals • Refuge dunes and wintering seals",
+        "directions": "From Block Island's Old Harbor ferry landing, ride or drive 5.5 mi straight north along Corn Neck Rd all the way to its absolute dead-end gravel parking lot beside inscribed Settlers' Rock (where the 1661 colonists landed). Vehicles stop here: continue 0.5 mi north on foot across soft shifting sand and cobble ridges straight past Sachem Pond to the weathered granite tower of North Light and the wave-lashed northern point.",
+        "notes": "Three earlier lighthouses fell to the sea before this 1867 granite tower anchored the shifting half-mile spit where colliding tides wrecked countless ships. Walk the refuge beach at fall or winter dusk to spot gray and harbor seals.",
+        "gearTips": "Sand-tolerant footwear (soft deep beach slog for 1 mi round-trip), wind shell, binoculars for seals and shorebirds, and water.",
+        "secondaryCoords": "Settlers' Rock gravel lot (end of Corn Neck Rd): 41.22085, -71.57642",
+        "warning": "Lethal colliding rip currents off the tip—no swimming; obey Apr–Aug roped piping-plover dune zones.",
+        "sourceCredit": "Outland Adventure Guide (Rhode Island)",
+        "stateCode": "ri"
+      }
+    }
+  ]
+}

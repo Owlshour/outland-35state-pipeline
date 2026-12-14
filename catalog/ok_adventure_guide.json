@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "ok_adventure_guide",
+  "metadata": {
+    "title": "Outland Oklahoma Adventure Guide",
+    "stateCode": "ok",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Oklahoma",
+    "regions": [
+      "Ouachita & Kiamichi Mountains",
+      "Wichita Mountains & Southwest",
+      "Ozarks & Northeast Oklahoma",
+      "Gloss Mountains, Alabaster & Western Redbeds",
+      "Oklahoma Panhandle & Black Mesa"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.812152,
+          34.626534
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-01-kiamichi-fire-tower",
+        "order": 1,
+        "title": "Kiamichi Fire Tower & K-Trail Overlook",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook & Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1927 Oklahoma Forestry Service steel fire tower on the Kiamichi ridge • Rough rocky 4x4 eastern K-Trail corridor • Open 360-degree views across pine-and-oak ridges",
+        "directions": "Use the legal eastern approach only. From US-259 at Three Sticks Monument (5.2 mi south of Big Cedar), turn west onto the rocky Kiamichi Mountain ridge track—or come from Whitesboro via County Road 254 / Indian Highway and head east on the public ridge corridor—to the 1927 Kiamichi Fire Tower clearing (~14 mi west of US-259). Avoid the western K-Trail stretch from Clayton/9 Pines; it crosses private subdivisions where trespassing is ticketed.",
+        "notes": "Built in 1927, this steel lookout anchors the west end of the legal eastern K-Trail winding through Ouachita NF toward Arkansas. Expect sandstone ledges, tight brush, and wide ridge views—keep parcel maps open near subdivisions.",
+        "gearTips": "High-clearance 4WD with skid plates and AT/MT tires (stock crossovers scrape badly), recovery strap, pruning saw or chainsaw for windfalls, and offline GPS tracks.",
+        "secondaryCoords": "Three Sticks Monument / Legal US-259 Eastern K-Trail Gateway: 34.61272, -94.65782",
+        "warning": "West K-Trail crosses private land—enter via US-259/CR 254 only; don't climb the rusted tower.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.726277,
+          34.736966
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-02-horsethief-springs-ouachita",
+        "order": 2,
+        "title": "Horsethief Springs & Ouachita Trail",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Spring",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold mountain spring with 19th-century outlaw lore • Direct access to the 223-mile Ouachita National Recreation Trail • Free USFS dispersed pine-ridge camping off Talimena Drive",
+        "directions": "From Talihina, drive 7.0 mi east on OK-1 (Talimena National Scenic Byway) up Winding Stair Mountain, then continue 12.6 mi east along the crest to the signed Horsethief Springs turnoff on the north side. Drop 0.3 mi down the narrow gravel forest spur to the stone-ringed spring hollow and trailhead clearing.",
+        "notes": "Outlaw lore says 19th-century horse thieves watered stolen herds at this shaded Winding Stair spring. It's the best water stop on Oklahoma's end of the Ouachita Trail—camp free in the pines or hike 2.4 miles to Pashubbe shelter.",
+        "gearTips": "Water filter (treat raw spring water), hammock or tent, tick repellent (heavy April–October), and a rain shell for fast ridge storms.",
+        "secondaryCoords": "Billy Creek USFS primitive camp (3.5 mi south): 34.68702, -94.73504",
+        "warning": "Black bears and ticks are active—hang food overnight and wear orange in Nov deer season.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.52441,
+          34.56872
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-03-beech-creek-national-scenic-area",
+        "order": 3,
+        "title": "Beech Creek National Scenic Area & Walnut Mtn",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wilderness Ridge & Hollow",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,500-acre roadless Ouachita National Forest tract with old-growth beech and cucumber magnolia • Unmaintained backcountry trails to Turkey Snout and Walnut Mountain • Quiet mountain creeks miles off Talimena Drive",
+        "directions": "From Big Cedar (OK-63 and US-259), drive east on OK-63 about 6.0 mi, then turn south onto unpaved Forest Service Road 6026 and follow gravel ~5.0 mi to the FR 6026 / FR 6025 junction. The final 1.0-mile FR K68A spur to the old trailhead is bermed and eroded—park cleanly near the fork and walk 1.0 mi in to the Beech Creek / Walnut Mountain loop.",
+        "notes": "This 7,500-acre roadless pocket is the wildest hike in Oklahoma's Ouachitas, winding past old-growth beech groves to Turkey Snout overlooks. Go November through April with offline topos to skip summer briars and washed-out bridges.",
+        "gearTips": "High-clearance vehicle for gravel FR 6026, offline GPS topo maps and compass for faint junctions, water filter, and permethrin-treated pants.",
+        "secondaryCoords": "FR 6026 / FR 6025 walk-in junction (old K68A spur): 34.59642, -94.49962",
+        "warning": "K68A spur is blocked (walk from FR 6026); no cell, bears, and Oct–Jan deer hunts.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.657818,
+          34.612721
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-04-three-sticks-monument",
+        "order": 4,
+        "title": "Three Sticks Monument & Big Cedar Pass",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Mountain Pass & Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Three angled native-stone pillars along US-259 atop Kiamichi Mountain • Eastern dirt mouth of the rough 4x4 K-Trail • High timberland overlook above the Big Cedar pass",
+        "directions": "From Big Cedar at OK-63 and US-259, drive 5.2 mi south on US-259 climbing steep mountain switchbacks up Kiamichi Mountain (or 34.5 mi north from Broken Bow on US-259). Pull into the signed hilltop clearing on the west side of US-259 where the three stone pillars stand right beside the dirt entrance to the K-Trail.",
+        "notes": "Three angled stone pillars for land, wood, and water went up after JFK dedicated US-259 in 1961. Skip driving west onto the rocky K-Trail without true 4WD—just stroll a few hundred yards down the track to leave highway noise behind.",
+        "gearTips": "Boots if walking the rocky K-Trail ridge, camera, and a full fuel tank in Talihina or Hochatown (no gas stations along this US-259 stretch).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.679393,
+          35.070931
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-05-cavanal-hill-summit",
+        "order": 5,
+        "title": "Cavanal Hill Summit Overlook",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Locally billed as the 'World's Highest Hill' at 1,999 ft above the Poteau River valley (2,385 ft ASL) • Steep 4.4-mile drive and rocky bluff trails • Wide views across Lake Wister into Arkansas and the Sans Bois Mountains",
+        "directions": "From downtown Poteau in Le Flore County, head west on Dewey Ave (US-271 Business) for 1.2 mi, turn north on Witteville Drive for 1.8 mi, then turn left onto Cavanal Scenic Drive. Climb 4.4 mi up steep switchbacks and sandstone cuts to the summit parking loop near the communications towers and trailheads.",
+        "notes": "Billed locally as the 'World's Highest Hill'—one foot shy of 2,000-foot prominence. Skip the tower parking lot and walk 0.4 mile west along the open sandstone ledge for unobstructed views over Lake Wister and Sugar Loaf Mountain.",
+        "gearTips": "Windbreaker, binoculars, sturdy trail shoes for rocky bluff ledges, and check brakes before descending the 4.4-mile grade.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.341412,
+          35.002815
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-06-robbers-cave-outlaw-hideout",
+        "order": 6,
+        "title": "Robbers Cave Sandstone Hideout",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Tilted sandstone box canyon and high cliff-face cave • 1870s–1880s outlaw lore tied to Civil War deserters, Jesse James, and Belle Starr • Miles of Sans Bois Mountain boulder-scrambling and climbing trails",
+        "directions": "From Wilburton in Latimer County, drive 5.2 mi north on OK-2 into the Sans Bois Mountains to the signed Robbers Cave State Park main cave lot on the west side of the highway. Climb the steep 0.4-mile stone-step path through mossy sandstone boulders to the cliff cave, or continue onto the 4.5-mile Rough Canyon trail.",
+        "notes": "1870s lore links this tilted box canyon to Civil War deserters, Belle Starr, and Jesse James. The main cave packs out on weekends—keep going onto the Cattail Pond and Mountain loops for quiet boulders and trad crags.",
+        "gearTips": "Grippy approach shoes or lugged boots for wet sandstone slabs, headlamp for boulder crevices, and 2 liters of water.",
+        "secondaryCoords": "",
+        "warning": "Slick mossy sandstone, unfenced 30–50 ft drops, and copperheads sunning on warm rocks.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.62851,
+          34.07261
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-07-presbyterian-falls",
+        "order": 7,
+        "title": "Presbyterian Falls (Mountain Fork River)",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "WATERFALL",
+        "categoryLabel": "River Ledge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Wide angled sandstone ledge spanning the Lower Mountain Fork River • Choppy whitewater chute on dam releases and wading pools at low flow • Reachable by kayak from Beavers Bend or via river-corridor access",
+        "directions": "From Broken Bow, drive 7.0 mi east on US-70 to Eagletown and turn north onto County Road N4750 (Old Presbyterian Falls Rd) for 3.2 mi, or paddle 3.5 mi downstream on the Lower Mountain Fork River from the Highway 70 / Reregulation Dam put-in below Beavers Bend State Park. Paddling the navigable river avoids upland private-property issues.",
+        "notes": "A bank-to-bank sandstone ledge spans the cypress-lined Mountain Fork tailwaters. Paddlers run the river-right chute on releases or portage left; low flow uncovers flat rock ledges for wading and casting to rainbow trout.",
+        "gearTips": "Kayak or canoe with PFD and helmet during releases, grippy wading boots for slick ledges, and check the Broken Bow Dam generation schedule before launching.",
+        "secondaryCoords": "Beavers Bend River Bend put-in: 34.12945, -94.68214",
+        "warning": "Broken Bow Dam releases surge cold and fast—check USACE schedules before wading or paddling.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.640814,
+          34.295818
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-08-mccurtain-county-wilderness",
+        "order": 8,
+        "title": "McCurtain County Old-Growth Wilderness",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Sanctuary",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "14,087-acre unlogged shortleaf pine and white-oak tract • Oklahoma's oldest protected wilderness (1918), home to endangered red-cockaded woodpeckers • Foot-only backcountry above upper Broken Bow Lake",
+        "directions": "From Broken Bow, drive 24.5 mi north on US-259 past Hochatown toward the Bethel/Battiest crossroads, then turn east onto signed Wilderness Area access roads toward the ODWC headquarters cabin on the north ridge boundary. Foot hikers need a valid Oklahoma hunting/fishing license or Wildlife Conservation Passport and must sign in; no vehicles or bikes allowed inside.",
+        "notes": "Protected since 1918 before logging hit the Ouachitas, this 14,087-acre tract holds 250-year shortleaf pines and white oaks above upper Broken Bow Lake. Expect faint paths, zero facilities, red-cockaded woodpeckers, and black bears.",
+        "gearTips": "Offline GPS topo map and compass (minimal blazes), valid ODWC Conservation Passport or Oklahoma hunting/fishing license, tick repellent, and 3+ liters of water.",
+        "secondaryCoords": "",
+        "warning": "Foot-only day use (no camping, bikes, or dogs); closes during controlled ODWC deer hunts.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.256412,
+          34.027816
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-09-fort-towson-doaksville-ruins",
+        "order": 9,
+        "title": "Fort Towson & Doaksville Ghost Town Ruins",
+        "region": "Ouachita & Kiamichi Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Limestone ruins of an 1824 U.S. Army frontier post on Gates Creek • Excavated foundations and cemetery of Doaksville ghost town • Site of Confederate Gen. Stand Watie's June 1865 surrender",
+        "directions": "From Hugo in Choctaw County, drive 14.8 mi east on US-70 to Fort Towson, then turn north onto Historic Site Road (N4370 Rd) for 1.1 mi into Fort Towson Historic Site overlooking Gates Creek. Walk the signed 0.7-mile wooded trail west from the fort parade ground across Gates Creek to the Doaksville foundations and cemetery.",
+        "notes": "Built in 1824 along the Red River frontier, Fort Towson sits next to Doaksville, where Confederate Gen. Stand Watie surrendered in June 1865. Wander the lime-kiln chimneys and wooded cellars quietly—leave historic relics untouched.",
+        "gearTips": "Walking boots, tick repellent for the wooded Doaksville path, binoculars for Gates Creek birds, and a camera.",
+        "secondaryCoords": "Doaksville ghost town archaeological site: 34.03492, -95.26994",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.758334,
+          34.730018
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-10-elk-mountain-charons-garden",
+        "order": 10,
+        "title": "Elk Mountain & Charon's Garden Wilderness",
+        "region": "Wichita Mountains & Southwest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Granite Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "5,723-acre granite boulder wilderness rising out of bison prairie • 2,279-foot Elk Mountain plateau, Apple & Pear boulders, and Crab Eyes spire • Permitted primitive backcountry camping inside Wichita Mountains Wildlife Refuge",
+        "directions": "From Medicine Park off I-44 north of Lawton, drive 11.4 mi west on OK-49 through Wichita Mountains Wildlife Refuge past the Visitor Center, then turn south onto Indiahoma Road for 1.5 mi to Sunset Picnic Area / Elk Mountain Trailhead on the right. Climb 1.2 mi up steep red-granite steps to Elk Mountain's flat top, or head west into Charon's Garden Wilderness.",
+        "notes": "Pink Wichita granite piles into crawl-through crevices and spires like Crab Eyes while bison and elk graze below. Climb Elk Mountain over Quanah Parker Lake, or grab a Visitor Center permit to camp right among the boulders.",
+        "gearTips": "Sticky-rubber approach shoes or lugged trail runners for granite slabs, 3 liters of water (no reliable trail water), headlamp for crevices, and a USFWS permit for overnights.",
+        "secondaryCoords": "Charon's Garden Wilderness core: 34.72784, -98.74552",
+        "warning": "Give wild bison and longhorns 50+ yards; watch for rattlers and open granite lightning.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.683056,
+          34.704445
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-11-forty-foot-hole-gorge",
+        "order": 11,
+        "title": "Forty Foot Hole Granite Gorge",
+        "region": "Wichita Mountains & Southwest",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep granite gorge cut by West Cache Creek in Wichita Mountains Wildlife Refuge • Deep rock-bound pool and seasonal boulder cascades after heavy rain • Reached via the rocky 1.2-mile Kite Trail from Boulder Picnic Area",
+        "directions": "Inside Wichita Mountains Wildlife Refuge on OK-49, drive 7.2 mi west of the Medicine Park gate to the Visitor Center junction, turn south onto OK-115 / Quanah Parker Lake Road for 1.8 mi, then turn west to Boulder Picnic Area / Lost Lake parking. Follow the rocky Kite Trail south ~1.2 mi along granite bluffs until the canyon pinches into Forty Foot Hole.",
+        "notes": "West Cache Creek carves a rose-granite canyon around a deep shaded pool once sounded near 40 feet. Spring rain kicks up brisk boulder cascades while dry months leave calm mirrors—pair the rocky rim walk with Lost Lake Dam upstream.",
+        "gearTips": "Grippy trail shoes for sloped granite, 2+ liters of water, offline topo map (Kite Trail cairns can be faint), and a camera.",
+        "secondaryCoords": "Boulder Picnic Area trailhead: 34.71682, -98.68654",
+        "warning": "No swimming or cliff jumping (fatal falls off 40-ft walls); watch rattlers and flash floods.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.73095,
+          34.71432
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-12-post-oak-falls",
+        "order": 12,
+        "title": "Post Oak Falls (Charon's Garden)",
+        "region": "Wichita Mountains & Southwest",
+        "category": "WATERFALL",
+        "categoryLabel": "Seasonal Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Seasonal granite-ledge waterfall in Charon's Garden Wilderness • Shaded rock pools 0.8 miles north of Post Oak Trailhead • Best March–June or right after soaking rains",
+        "directions": "From Medicine Park, drive 11.4 mi west on OK-49 into Wichita Mountains Wildlife Refuge past the Visitor Center, then turn south onto Indiahoma Rd to the signed Post Oak Trailhead near Treasure Lake/Post Oak Lake (34.70662, -98.73320)—or link south from Sunset Picnic Area via Charon's Garden Trail. Hike north/northeast ~0.8 mi up rocky granite draws to the signed spur for Post Oak Falls.",
+        "notes": "Time this short 0.8-mile Charon's Garden walk for March–June or right after a soaking Lawton rain. Post Oak Creek tumbles down mossy red-granite steps into shaded pools—watch slick rock, as summer droughts shrink it to puddles.",
+        "gearTips": "Grippy shoes for slick wet granite, 2+ liters of water, offline GPS track, and bug spray in warm months.",
+        "secondaryCoords": "Post Oak Trailhead parking: 34.70662, -98.73320",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.579312,
+          34.750384
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-13-parallel-forest-grid",
+        "order": 13,
+        "title": "The Parallel Forest (1912 Cedar Grid)",
+        "region": "Wichita Mountains & Southwest",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Roughly 20,000 eastern red cedars planted on a 6-by-6-foot grid across 16 acres • 1912–1913 federal forestry and timber-growth test inside the refuge • Low circular stone ruin sitting near the rear creekbed",
+        "directions": "From Medicine Park, drive 4.5 mi west on OK-49 inside Wichita Mountains Wildlife Refuge, turn north onto OK-115 (Meers Rd) for 1.8 mi, and look on the west side just south of the north boundary cattle guard for the small roadside pullout and wire-gap stile. Step through the stile and walk 0.2 mi west straight into the cedar rows.",
+        "notes": "Superintendent Frank Rush planted 20,000 red cedars on a rigid 6-foot grid around 1912 as a plains windbreak test, creating eerie shadow alleys in every direction. Keep an exit bearing near dusk and hunt the rear creekbed for a stone ruin.",
+        "gearTips": "Wide-angle lens if shooting the tree rows, tick repellent, and closed-toe shoes.",
+        "secondaryCoords": "OK-115 gravel pullout & trail stile: 34.75012, -98.57642",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.532014,
+          34.744512
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-14-mount-scott-summit",
+        "order": 14,
+        "title": "Mount Scott Granite Summit",
+        "region": "Wichita Mountains & Southwest",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "2,464-foot pink-granite peak rising 1,100 feet above Lake Lawtonka • 3.0-mile paved spiral road with morning pedestrian/bike hours and rocky outer ledges • Wide views across Fort Sill, Mount Sheridan, and Elk Mountain",
+        "directions": "From Medicine Park, drive 2.5 mi west on OK-49 into Wichita Mountains Wildlife Refuge and turn north onto the signed Mount Scott Summit Road. USFWS frequently holds the 3.0-mile paved spiral to morning pedestrian/bicycle-only hours before opening to cars—check the gate sign, hike or bike up from the base lot early, or drive to the summit circle during motor hours.",
+        "notes": "Named in 1852 for Gen. Winfield Scott, this 525-million-year-old pink-granite peak overlooks Lake Lawtonka, Fort Sill, and Elk Mountain. Note morning pedestrian-only road hours, then wander out to the quieter western ledges for hawks.",
+        "gearTips": "Windproof jacket for strong summit gusts, binoculars, grippy shoes for outer boulders, and a headlamp for sunrise climbs.",
+        "secondaryCoords": "Mount Scott base gate parking: 34.73784, -98.54582",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.665114,
+          34.695412
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-15-the-narrows-boulder-canyon",
+        "order": 15,
+        "title": "The Narrows Granite Slot & Crag",
+        "region": "Wichita Mountains & Southwest",
+        "category": "SCENIC",
+        "categoryLabel": "Climbing & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "100-foot vertical granite walls pinching West Cache Creek • Established traditional rock-climbing walls including Echo Dome and Zoo Wall • Creek pools and heavy boulder scrambling along the 1.2-mile trail",
+        "directions": "Inside Wichita Mountains Wildlife Refuge, drive west on OK-49 to the Visitor Center junction, turn south onto OK-115 toward Quanah Parker Lake and Boulder Picnic Area, and park at the Boulder Picnic Area / Narrows Trailhead lot. Follow the 1.2-mile Narrows Trail south through oak savanna and granite boulders into the steep creek gorge.",
+        "notes": "Southwest Oklahoma's premier granite trad gorge lines up 90-foot crack walls like Echo Dome and Zoo Wall. Even without ropes, picking through house-sized boulders along the creek in late afternoon sun makes a gritty scramble.",
+        "gearTips": "Sticky approach shoes for granite scrambling, trad climbing rack and helmet if climbing (no power-drilling new bolts in the refuge), and 2+ liters of water.",
+        "secondaryCoords": "Boulder Picnic Area / Narrows Trailhead: 34.71682, -98.68654",
+        "warning": "Watch rockfall below climbing walls and fast flash floods in West Cache Creek during storms.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.641914,
+          34.712218
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-16-quanah-parker-ccc-dam",
+        "order": 16,
+        "title": "Quanah Parker CCC Stone Dam & Little Baldy",
+        "region": "Wichita Mountains & Southwest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Dam",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "1934 Civilian Conservation Corps hand-cut pink-granite dam and spillway • Short 0.3-mile rocky climb across the dam up to Little Baldy • Open views over Quanah Parker Lake and Elk Mountain",
+        "directions": "Inside Wichita Mountains Wildlife Refuge off OK-49, turn south at the Visitor Center onto Quanah Parker Lake Road (OK-115 south) for 0.9 mi, then turn right into the Quanah Parker Dam parking lot on the west edge of the lake. Walk across the 1934 granite masonry crest and follow the rough path 0.3 mi west up Little Baldy.",
+        "notes": "CCC crews hand-cut pink granite in 1934 to dam Quanah Parker Lake near the Comanche leader's Star House home. Walk across the stone crest (skip it when wet) right onto Little Baldy's 0.3-mile scramble for open 360-degree views.",
+        "gearTips": "Grippy trail shoes for granite slabs on Little Baldy, polarized sunglasses, water, and a camera for late-day light on the stone dam.",
+        "secondaryCoords": "Little Baldy granite summit: 34.71202, -98.64704",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.331514,
+          34.901718
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-17-baldy-point-quartz-mountain",
+        "order": 17,
+        "title": "Baldy Point & Quartz Mountain Crags",
+        "region": "Wichita Mountains & Southwest",
+        "category": "OVERLOOK",
+        "categoryLabel": "Climbing & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "600-foot red-granite peaks rising straight out of flat southwest cotton plains • Baldy Point multi-pitch granite climbing cliff and overlook • High views over Lake Altus-Lugert and the North Fork Red River",
+        "directions": "From Altus, drive 18.0 mi north on US-283, turn west onto OK-44 for 2.2 mi, and turn north on OK-44A into Quartz Mountain State Park. Park at the Twin Peaks / Baldy Point trailhead lot along the western cove road, then hike 0.9 mi uphill across pink granite boulders and prickly pear ledges to the Baldy Point cliff overlook.",
+        "notes": "The westernmost granite outlier of the Wichita uplift rises abruptly from flat cotton plains beside Lake Altus-Lugert. Catch sunset and winter bald eagles off Baldy Point, then add the quieter New Horizon and Twin Peaks loops.",
+        "gearTips": "Grippy boots or climbing shoes, 2+ liters of water (hot exposed southwest slope), windbreaker, and climbing rack if tackling Baldy Point.",
+        "secondaryCoords": "Quartz Mountain main summit: 34.90692, -99.32334",
+        "warning": "Unfenced 250-ft sheer granite drops at Baldy Point; watch for rattlers on warm ledges.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.666914,
+          36.173618
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-18-natural-falls-dripping-springs",
+        "order": 18,
+        "title": "Natural Falls (Dripping Springs Hollow)",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "77-foot spring-fed limestone waterfall in a mossy Ozark hollow • 3.5-mile unpaved Ghost Coon upland loop away from the overlook deck • Filming location for the 1974 'Where the Red Fern Grows'",
+        "directions": "From West Siloam Springs on the Arkansas line, drive 4.2 mi west on US-412 Alternate into Delaware County to the signed Natural Falls State Park entrance on the south side (19225 E 578 Rd, Colcord). Park at the Dripping Springs lot and take the 0.3-mile paved path and stairs to the gorge floor, then hike the 3.5-mile unpaved Ghost Coon loop.",
+        "notes": "Long known to locals as Dripping Springs, this 77-foot fern-draped hollow stays noticeably cool in summer and hangs thick blue icicles in January freezes. Skip the overlook crowd via the cherty 3.5-mile Ghost Coon loop (no wading).",
+        "gearTips": "Waterproof grippy boots for misty limestone stairs, tripod for long-exposure shots, tick spray for Ghost Coon Trail, and an Oklahoma State Parks parking pass.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.8981,
+          35.9706
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-19-sparrow-hawk-river-bluffs",
+        "order": 19,
+        "title": "Sparrow Hawk Primitive Area & River Bluffs",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "250-foot cherty limestone bluffs directly above the Illinois River • 560-acre ODWC primitive area with zero commercial development • Strong late-October hardwood color across Sparrowhawk Mountain",
+        "directions": "From Tahlequah in Cherokee County, drive 6.5 mi northeast on Scenic OK-10 along the Illinois River to the signed Sparrow Hawk Camp / Primitive Area gravel access road on the south side just past Echo Valley bend. Drive 0.8 mi up the narrow unpaved track to the trailhead clearing and hike 0.7 mi along rocky flint ridges to the high river bluffs.",
+        "notes": "While floaters pack the OK-10 gravel bars below, this undeveloped 560-acre bluff rises 250 feet straight above the Illinois River bend. Watch eagles and osprey work the current, or hit late October for peak oak and sweetgum color.",
+        "gearTips": "Lugged boots for sharp Ozark chert, binoculars, valid Oklahoma hunting/fishing license or Wildlife Conservation Passport (required on ODWC lands), and water.",
+        "secondaryCoords": "Sparrowhawk Mountain crest: 35.97432, -94.89554",
+        "warning": "Unfenced 250-ft limestone cliffs; active ODWC hunting area—wear blaze orange Oct–Jan.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.80829,
+          36.03432
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-20-jt-nickel-ozark-preserve",
+        "order": 20,
+        "title": "J.T. Nickel Ozark Highland Elk Preserve",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Preserve",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "17,000-acre Nature Conservancy preserve in the Cookson Hills • Reintroduced Rocky Mountain elk herd in fire-restored oak savannas • 7+ miles of free day-use backcountry trails along clear gravel creeks",
+        "directions": "From Tahlequah, drive 7.4 mi northeast on Scenic OK-10 along the Illinois River, then turn east onto County Road E0685 (685 Road) and follow Nature Conservancy signs ~4.2 mi into the Cookson Hills to the J.T. Nickel Preserve headquarters kiosk and trailhead lot.",
+        "notes": "Prescribed burns keep 17,000 acres of Cookson Hills oak savanna open for reintroduced elk, turkeys, and collared lizards. Entry is free foot-only day use (no pets; check spring burn dates)—hike Spring Creek at dawn for elk.",
+        "gearTips": "Binoculars (prime elk viewing at dawn/dusk in September–October), permethrin tick defense, sturdy boots for rocky chert, and 2+ liters of water.",
+        "secondaryCoords": "OK-10 / 685 Road preserve turnoff: 36.01241, -94.87215",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.429614,
+          36.846318
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-21-tallgrass-prairie-bison-loop",
+        "order": 21,
+        "title": "Tallgrass Prairie Preserve Backcountry Loop",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "SCENIC",
+        "categoryLabel": "Prairie & Bison Loop",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "40,000-acre Nature Conservancy remnant of native tallgrass prairie • 2,500+ free-roaming American bison on unfenced gravel roads • 15-mile unpaved Bison Loop past stone ranch ruins and Sand Creek",
+        "directions": "From Pawhuska in Osage County, drive 16.8 mi north on Kihekah Ave (County Road 4201 / Tallgrass Prairie Rd) across rolling limestone hills until pavement turns to gravel at the Joseph H. Williams Tallgrass Prairie Preserve Headquarters (15316 Co Rd 4201). From HQ, drive the 15-mile unpaved Bison Loop north and west, or hike the 2-mile Bottomland Trail.",
+        "notes": "Less than 4% of North America's tallgrass prairie survives, making this 40,000-acre Osage tract special. September brings head-high copper bluestem and rutting bulls; April burns spark emerald grass and dawn prairie chickens.",
+        "gearTips": "Binoculars, zoom lens (photograph bison from inside your vehicle), high clearance helpful on washboard gravel after rain, and extra water.",
+        "secondaryCoords": "Preserve geographic center / Bison Loop: 36.84214, -96.41912",
+        "warning": "Wild bison cross the road—stay inside your car near herds and never honk; spotty cell.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.179714,
+          36.741718
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-22-osage-hills-ccc-lookout",
+        "order": 22,
+        "title": "Osage Hills CCC Lookout Tower & Sand Creek Falls",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "SCENIC",
+        "categoryLabel": "Creek Canyon & Tower",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "1930s CCC native-sandstone cabins and Lookout Tower on a Cross Timbers ridge • Layered sandstone ledges and low creek cascades along Sand Creek • 4 miles of rocky hiking and mountain-bike singletrack",
+        "directions": "From Pawhuska, drive 11.4 mi east on US-60 toward Bartlesville and turn south onto Park Road (OK-35) for 2.1 mi into Osage Hills State Park. Park near the Lake Lookout / Creek Trailhead lot past the CCC stone cabins; hike 0.8 mi north on the rocky Overlook Trail to the lookout tower, then drop 0.6 mi on the Canyon/Falls Trail to Sand Creek.",
+        "notes": "CCC crews quarried Osage sandstone in the late 1930s for this tucked-away Cross Timbers park. Down in the shaded canyon, Sand Creek steps over mossy rock shelves into cool swimming holes after spring rain—pair it with the 4-mile trail.",
+        "gearTips": "Trail boots, water shoes for wading Sand Creek bedrock ledges, tick repellent, and an Oklahoma State Parks parking pass.",
+        "secondaryCoords": "US-60 / OK-35 Park entrance turnoff: 36.75982, -96.16654",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.032514,
+          36.471918
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-23-disney-spillway-rock-crawl",
+        "order": 23,
+        "title": "Disney Spillway 4WD Rock-Crawling Gorge",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Rock Crawling",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Free GRDA bare-bedrock 4x4 rock-crawling floor below 1940 Pensacola Dam • Stepped limestone slabs from mild perimeter tracks to buggy-only climbs • Creekside camping right next door at Little Blue Park",
+        "directions": "From Langley at the south end of Grand Lake o' the Cherokees, drive 1.2 mi east across Pensacola Dam on OK-28 into Disney. Turn south onto Spillway Road / Little Blue access right below the east floodgates and drop 0.5 mi onto the scoured limestone bedrock flats of the Grand River spillway.",
+        "notes": "Below 1940 Pensacola Dam sit hundreds of acres of free flood-scoured limestone slabs ranging from mild perimeter lines to buggy-only climbs like 'Waterfall.' Even on foot, camping next door at Little Blue Park to watch crawlers is fun.",
+        "gearTips": "Built high-clearance 4WD with lockers, rock sliders, winch, and recovery gear for technical shelves (stock rigs keep to flat dry perimeter tracks); spotter and helmet for steep drops.",
+        "secondaryCoords": "Little Blue Park camping & creek: 36.46942, -95.02784",
+        "warning": "Check GRDA floodgate status and clear the floor fast if sirens sound—water rises in minutes.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.179914,
+          35.621818
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-24-greenleaf-eagle-trail-bridge",
+        "order": 24,
+        "title": "Greenleaf Eagle Trail & Swinging Bridge",
+        "region": "Ozarks & Northeast Oklahoma",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Loop & Bridge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Steel-cable swinging footbridge across Greenleaf Creek cove • Rugged 18-mile 'Ankle Express' backpacking loop around 1936 WPA lake • Primitive shoreline peninsula camps opposite bald-eagle roost bluffs",
+        "directions": "From Muskogee, drive 20.5 mi southeast on OK-10 through Braggs into the Cookson Hills to the signed Greenleaf State Park entrance on the east side. Go 1.1 mi past the park office to the Family / Eagle Trailhead lot near the marina and hike 0.8 mi north across the swinging footbridge onto the 18-mile Eagle Trail loop.",
+        "notes": "Backpackers nickname this 18-mile loop around WPA-built Greenleaf Lake the 'Ankle Express' for its rolling Ozark chert (check in at the office for overnights). Even a quick 1.6-mile walk out to the bouncy cable footbridge is worth stopping for.",
+        "gearTips": "Ankle-supporting hiking boots for loose chert tread, water filter for backcountry camps, tick and chigger repellent, and trail registration at the park office.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.579314,
+          36.365418
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-26-gloss-mountain-cathedral-mesa",
+        "order": 26,
+        "title": "Gloss Mountain — Cathedral Mesa Overlook",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "OVERLOOK",
+        "categoryLabel": "Mesa Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Red Permian shale mesas capped with white selenite gypsum slabs • Steep 0.7-mile climb to flat-topped Cathedral Mountain rim • Wide Cimarron Valley overlook west of Fairview",
+        "directions": "From Fairview in Major County, drive 6.8 mi west on US-412 into the red-rock corridor to the signed Gloss Mountain State Park entrance on the north side. Park at the base picnic area and hike 0.7 mi straight up steep stairs and switchbacks onto the flat rim of Cathedral Mountain (1.6 mi round-trip with the perimeter loop).",
+        "notes": "Mapped in 1821 as the 'Glass Mountains' before an 1875 typo stuck them with 'Gloss,' these red mesas wear glittering white selenite caps. Climb Cathedral Mesa late in the day when low light makes the gypsum seams flash over Cimarron Valley.",
+        "gearTips": "Lugged boots for steep loose gypsum-clay steps, windbreaker for mesa gusts, 2 liters of water, and sunglasses for bright glare.",
+        "secondaryCoords": "",
+        "warning": "Unfenced crumbly gypsum rims and slick red clay when wet; no selenite collecting in park.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.271114,
+          36.710218
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-27-salt-plains-selenite-dig",
+        "order": 27,
+        "title": "Great Salt Plains Selenite Crystal Flats",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Flats",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Rare hourglass-included selenite gypsum crystals in red-clay brine • Free public crystal digging on 11,000-acre salt flats (April 1–October 15) • Salt Plains National Wildlife Refuge shoreline",
+        "directions": "From Cherokee in Alfalfa County, drive 6.0 mi east on OK-11, turn south onto OK-38 for 4.0 mi, then turn east onto the signed Selenite Crystal Digging Area gravel road (County Road EW-24) and go 3.0 mi east to the USFWS dig-area parking lot (open April 1 through October 15, sunrise to sunset).",
+        "notes": "Salty groundwater and iron-rich red clay grow rare hourglass-included selenite crystals here. Dig an 18-inch hole until brine pools, then splash water on the walls by hand so fragile crystal stars slide out whole (10-lb daily personal limit).",
+        "gearTips": "Hand trowel or small shovel, 5-gallon bucket, fresh water jugs to rinse salty hands and crystals, polarized sunglasses, heavy sunscreen, and old sneakers (brine ruins leather boots).",
+        "secondaryCoords": "OK-38 / Crystal Digging Rd turnoff: 36.71042, -98.32384",
+        "warning": "Closed Oct 16–Mar 31 for nesting cranes; stay off soft salt crust—vehicles sink fast.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.148914,
+          36.700618
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-28-alabaster-caverns-natural-bridge",
+        "order": 28,
+        "title": "Alabaster Caverns & Gypsum Natural Bridge",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Natural Arch",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Large public gypsum cavern carved in pink, white, and rare black-banded alabaster • 1.2-mile Cedar Canyon trail to the Natural Bridge gypsum arch • Seasonal wild-caving permits for undeveloped crawl-through caves",
+        "directions": "From Freedom in Woods County, drive 6.0 mi south on OK-50 and turn west onto OK-50A for 0.8 mi into Alabaster Caverns State Park. Stop at the visitor center for the 0.75-mile guided show cave or seasonal wild-caving permits, then hike the rocky 1.2-mile Cedar Canyon trail to the Natural Bridge gypsum arch.",
+        "notes": "Cedar Canyon slices through pink and rare black-banded alabaster with way more underground than the lit tour. May–September groups can pull a park-office wild-caving permit to belly-crawl Owl, Upper Room, and Water caves.",
+        "gearTips": "Helmet, three independent light sources, kneepads, gloves, and coveralls you can ruin in red gypsum mud for wild caving; sturdy boots and water for Cedar Canyon.",
+        "secondaryCoords": "Alabaster Caverns Visitor Center: 36.69842, -99.14654",
+        "warning": "Wild caving runs May–Sept only (3+ people, helmets, 3 lights); closed Oct–Apr for bats.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.881914,
+          36.533118
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-29-little-sahara-sand-dunes",
+        "order": 29,
+        "title": "Little Sahara Sand Dunes (Waynoka)",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Dunes & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,600 acres of windblown 25-to-75-foot sand dunes north of the Cimarron River • Open OHV and 4x4 dune riding plus south walk-in viewing dunes • Camping right along the dune edge near Waynoka",
+        "directions": "From Waynoka in Woods County, drive 3.8 mi south on US-281 to the signed Little Sahara State Park entrance on the west side (101 Main St / US-281). Pay the park and dune fee at the gatehouse, then walk the south viewing dunes or air down for 1,600 acres of open OHV dune bowls.",
+        "notes": "Sand blown north off the Cimarron River stacks 25 to 75 feet high across 1,600 acres near Waynoka. Weekends roar with sand rails and bikes, while a midweek sunrise out on the south walk-in viewing dunes stays crisp and silent.",
+        "gearTips": "Mandatory 10-foot orange whip flag and aired-down tires (8–12 PSI) for OHV/4WD rigs; goggles for blowing sand, shade canopy, and high-SPF sunscreen.",
+        "secondaryCoords": "",
+        "warning": "Active OHV dunes—keep hikers out of blind bowls; 10-ft whip flags enforced on dune rigs.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.431114,
+          35.939218
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-30-roman-nose-big-spring",
+        "order": 30,
+        "title": "Roman Nose — Big Spring & Inspiration Point",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "SCENIC",
+        "categoryLabel": "Spring & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Three cold artesian springs pouring from white gypsum canyon walls • 1930s CCC stone bridges and former winter camp of Cheyenne Chief Henry Roman Nose • 2.5-mile Inspiration Point Loop along gypsum caprock rims",
+        "directions": "From Watonga in Blaine County, drive 7.0 mi north on OK-8 and OK-8A into the gypsum canyon of Roman Nose State Park (3236 SH 8A). Park at the Canyon Springs / CCC Bathhouse lot to see Big Spring, Middle Spring, and Little Spring feeding Boecher Lake, then climb the 2.5-mile Inspiration Point Loop onto the mesa rim.",
+        "notes": "Gypsum canyon walls shield three cold artesian springs where Cheyenne Chief Henry Roman Nose wintered before CCC crews added stone bridges. Walk the 2.5-mile Inspiration Point Loop early for white caprock views—stay on marked trails.",
+        "gearTips": "Sturdy hiking shoes for slick gypsum boulders, 2 liters of water, camera, and an Oklahoma State Parks parking pass.",
+        "secondaryCoords": "Roman Nose Park canyon center: 35.93642, -98.42514",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.352014,
+          35.449218
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-31-red-rock-canyon-wagon-ruts",
+        "order": 31,
+        "title": "Red Rock Canyon & California Road Ruts",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon Camp & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "150-foot red Rush Springs sandstone box canyon cut into flat Caddo County prairie • Preserved 1849 California Road wagon ruts on the eastern rim • Isolated stand of Caddo sugar maples and designated cliff rappelling walls",
+        "directions": "From I-40 Exit 101 west of El Reno, drive 4.8 mi north on US-281 into Hinton, then go 1.0 mi south on US-281 / Canyon Park Road (1160 US-281) and drop into Red Rock Canyon Adventure Park. Hike the 1.8-mile Rough Horsetail and California Trail rim loops onto the eastern sandstone bench to see the 1849 wagon ruts.",
+        "notes": "Flat wheat fields hide this 150-foot sandstone canyon until you drop straight down the road. 1849 California Road gold-seekers winched wagons down grooved rim chutes here, and cool walls keep a relict maple stand turning bright orange in November.",
+        "gearTips": "Hiking boots, climbing or rappelling gear if using designated walls (check park office rules), hammock, and a headlamp for rim alcoves.",
+        "secondaryCoords": "Rock Mary 1849 sandstone landmark (4.5 mi west): 35.45972, -98.42564",
+        "warning": "Unfenced 150-ft sandstone rim drops; spring storms flash-flood the narrow creek floor fast.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.718014,
+          35.748018
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-32-dead-indian-lake-black-kettle",
+        "order": 32,
+        "title": "Dead Indian Lake (Black Kettle Grassland)",
+        "region": "Gloss Mountains, Alabaster & Western Redbeds",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "80-acre redbeds lake inside 31,000-acre Black Kettle National Grassland • Free or low-cost USFS primitive shoreline camping in shinnery-oak sandhills • Very dark western skies, Rio Grande wild turkeys, and bass fishing",
+        "directions": "From Cheyenne in Roger Mills County near the Texas line, drive 11.2 mi north on US-283 through red-dirt sandhills, turn east onto County Road E0840 / Dead Indian Lake Road, and follow the graded red-dirt USFS track 2.5 mi east into the cottonwood basin around Dead Indian Lake.",
+        "notes": "Quiet red Permian bluffs ring this 80-acre grassland lake where Rio Grande turkeys roost in cottonwoods under very dark skies. Launch a kayak at dawn for bass, or bounce over to neighboring Skipout and Spring Creek lakes.",
+        "gearTips": "Kayak or float tube, fishing tackle, sturdy tent stakes for plains wind, all drinking water, and an offline parcel map (private ranches weave between USFS units).",
+        "secondaryCoords": "",
+        "warning": "Checkerboard federal/private land—verify USFS lines offline; wear orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.58441,
+          34.33282
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-33-blue-river-granite-falls",
+        "order": 33,
+        "title": "Blue River Granite Rapids & Cheadle Falls (PFHA)",
+        "region": "Wichita Mountains & Southwest",
+        "category": "WATERFALL",
+        "categoryLabel": "Granite Rapids & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Undammed spring-fed river dropping over pink Tishomingo granite ledges and waterfalls • ~10-foot Cheadle Falls drop near the lower boundary plus winter trout pools • Primitive ODWC riverside camping with zero commercial boardwalks",
+        "directions": "From Tishomingo in Johnston County, reach the south Blue River PFHA entrance by driving 4.0 mi east on OK-78, then 6.5 mi north on Bullard Chapel Rd (N3590); or reach the north entrance 9.0 mi north on US-377/OK-99 and 1.0 mi east on OK-7. Gravel timber tracks inside the management area lead to the granite ledges, low-water ford, and riverside camps, with Cheadle Falls ~4 mi south near the lower boundary.",
+        "notes": "This undammed spring-fed river tumbles over pink Tishomingo granite slabs and 10-foot Cheadle Falls with zero boardwalks or resort clutter. Primitive ODWC camps hug the rock shelves—stocked trout Nov–Mar, native smallmouth in summer.",
+        "gearTips": "Valid Oklahoma hunting/fishing license or Wildlife Conservation Passport (required for all adult visitors), strapped water sandals or felt wading boots for slick granite, dry bag, and ultralight rod.",
+        "secondaryCoords": "Cheadle Falls lower granite drop: 34.27561, -96.56912",
+        "warning": "OK fishing/hunting license or Wildlife Passport required for all adults; slick granite drops.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.997852,
+          36.931884
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-34-black-mesa-highpoint",
+        "order": 34,
+        "title": "Black Mesa Summit (Oklahoma Highpoint)",
+        "region": "Oklahoma Panhandle & Black Mesa",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Oklahoma's 4,973-foot highpoint atop a 30-mile volcanic basalt mesa • 8.4-mile round-trip hike through tree cholla and basalt rimrock • 8-foot granite summit obelisk and ammo-can register near the CO/NM corner",
+        "directions": "From Boise City in Cimarron County, drive 29.0 mi west on paved OK-325 to Kenton (tiny store, no gas), then turn north on Black Mesa Road (E0050/N0050) for 4.4 mi to the signed Black Mesa Nature Preserve trailhead lot (36.95811, -102.95639). Hike 4.2 mi southwest across desert flats, up a steep 600-foot rocky rim climb, and 1.2 mi across the flat lava cap to the obelisk.",
+        "notes": "Closer to Denver than Oklahoma City, this 3-million-year-old lava plateau holds bighorn sheep, golden eagles, and tree cholla at 4,973 feet. Start at dawn April–October to beat sun and sign the ammo-can register behind the stone obelisk.",
+        "gearTips": "At least 4 liters of water (no water anywhere on the 8.4-mile trail), lugged boots for jagged basalt, sun hat, wind shell, and a full gas tank from Boise City (Kenton has no fuel).",
+        "secondaryCoords": "Black Mesa Nature Preserve Trailhead: 36.95811, -102.95639",
+        "warning": "No cell or trail water; watch rattlers, open-mesa lightning, and midday summer heat.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.999452,
+          36.999424
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-35-preston-tristate-monument",
+        "order": 35,
+        "title": "Preston Tri-State Monument (OK/CO/NM)",
+        "region": "Oklahoma Panhandle & Black Mesa",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Tri-State Marker",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1900 Levi S. Preston granite survey obelisk at the OK/CO/NM border • Stand in three states simultaneously along the Cimarron canyon rim • Rough 4-mile gravel and ranch two-track detour north of Kenton",
+        "directions": "From the Black Mesa Nature Preserve Trailhead north of Kenton, drive 0.9 mi north on gravel County Road N0050, turn west onto unpaved County Road E0020 (Tri-State Rd) just south of the Colorado line, and continue ~3.8 mi west across rocky ranch tracks and dry creek washes to the fenced clearing around the 1900 Preston Monument obelisk. Leave cattle gates as found and stay strictly on the signed county easement.",
+        "notes": "Surveyor Levi Preston planted this granite obelisk in 1900 to settle 'No Man's Land' border fights. Oklahoma, Colorado, and New Mexico meet inside a tiny fenced corner few Black Mesa hikers ever detour the bumpy 4 miles to see.",
+        "gearTips": "High-clearance AWD/4WD strongly advised (sharp rocks and sandy washes turn slick after rain), full-size spare tire, offline maps, and extra water.",
+        "secondaryCoords": "",
+        "warning": "Zero cell and private ranches surround the track—stick to the signed lane and shut gates.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.875282,
+          36.848334
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-36-lake-carl-etling-dark-sky",
+        "order": 36,
+        "title": "Lake Carl Etling Dark-Sky Camp",
+        "region": "Oklahoma Panhandle & Black Mesa",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dark-Sky Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Annual autumn host of the Okie-Tex Star Party under very dark Panhandle skies • Red-sandstone mesa views across quiet Lake Carl Etling • Basecamp for Black Mesa Highpoint and Cimarron County backroads",
+        "directions": "From Boise City, drive 20.8 mi west on OK-325 across Cimarron County shortgrass prairie, then turn south onto Black Mesa State Park Road (N0100 Rd) for 3.6 mi down into the juniper-and-sandstone valley around Lake Carl Etling. Grab a western shoreline tent pad away from the RV loop for open dark-sky horizons.",
+        "notes": "Over 100 miles from any city, this Panhandle park hosts the annual Okie-Tex Star Party under pitch-black skies. Fill up gas 25 miles out, stake tents hard for plains gusts, and watch South Carrizo Creek at sunrise for pronghorn.",
+        "gearTips": "Red-light headlamp (standard etiquette around stargazers), binoculars or telescope, warm sleeping bag (high-desert nights drop 35°F even in summer), and all groceries and gas from Boise City.",
+        "secondaryCoords": "Old Maid's Profile sandstone spire (along OK-325): 36.90087, -102.84750",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.136672,
+          36.661674
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-37-optima-ghost-dam-ruins",
+        "order": 37,
+        "title": "Optima Dry Dam & Ghost Reservoir Ruins",
+        "region": "Oklahoma Panhandle & Black Mesa",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Infrastructure",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "1978 $46-million federal reservoir dam built over a dry river basin • Cracked boat ramps, picnic shelters, and bathhouses standing in dry brush • Open public wandering across Optima National Wildlife Refuge and WMA",
+        "directions": "From Guymon in Texas County, drive 22.0 mi east on OK-3 past Optima, turn south onto Optima Dam / Hardesty Road (County Road N1050) for 2.6 mi, and follow the cracked paved Corps of Engineers loop roads across the 3-mile earthen dam crest and down to the abandoned concrete boat ramps overlooking the dry Beaver River bed.",
+        "notes": "Completed in 1978 for $46 million, Optima Dam never topped 5% capacity after irrigation drained the Ogallala Aquifer feeding Beaver River. Cracked boat ramps now drop straight into sagebrush beside peeling bathhouses in the wildlife refuge.",
+        "gearTips": "High clearance helpful on broken asphalt and sandy WMA side tracks, binoculars (mule deer, burrowing owls, ferruginous hawks), and a camera.",
+        "secondaryCoords": "",
+        "warning": "Broken glass, crumbling concrete, and rattlers in old foundations; fall/winter WMA hunting.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.926432,
+          36.753954
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-38-camp-nichols-fort-ruins",
+        "order": 38,
+        "title": "Camp Nichols (1865 Kit Carson Fort Ruins)",
+        "region": "Oklahoma Panhandle & Black Mesa",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Low stacked-sandstone fort walls built by Col. Kit Carson in May 1865 • National Historic Landmark on the Santa Fe Trail's Cimarron Cutoff • Preserved covered-wagon ruts across neighboring shortgrass prairie",
+        "directions": "From Boise City, drive 18.0 mi west on US-56/412 to Felt, turn north on County Road N0120 for 13.5 mi toward Wheeless, then go 3.0 mi northwest on county gravel roads toward the signed Camp Nichols corridor. The stone ruins sit on private ranchland—stop at the Cimarron Heritage Center in Boise City first to confirm landowner permission or seasonal guided tour access.",
+        "notes": "Col. Kit Carson and 300 volunteers stacked these sandstone ramparts in two weeks in May 1865 to guard Santa Fe Trail wagons, then abandoned them four months later. Low stone walls, dugout outlines, and covered-wagon ruts remain.",
+        "gearTips": "High-clearance vehicle for remote Cimarron County gravel roads, binoculars, offline maps, and check in with Cimarron Heritage Center in Boise City before heading out.",
+        "secondaryCoords": "Cimarron Heritage Center (Boise City access info): 36.73184, -102.50152",
+        "warning": "Private ranchland—verify access with Cimarron Heritage Center first; never disturb artifacts.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.79333,
+          36.55933
+        ]
+      },
+      "properties": {
+        "id": "ok-ag-39-rita-blanca-felt-grasslands",
+        "order": 39,
+        "title": "Rita Blanca National Grassland & Felt Prairie",
+        "region": "Oklahoma Panhandle & Black Mesa",
+        "category": "SCENIC",
+        "categoryLabel": "Dark-Sky Shortgrass Plains",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "15,500-acre Oklahoma USFS shortgrass prairie and seasonal playa lakes • Free dispersed camping under very dark Panhandle skies • Pronghorn, burrowing owls, swift foxes, and golden eagles along public section roads",
+        "directions": "From Boise City in Cimarron County, drive 18.0 mi southwest on US-56/US-412 to Felt, then head ~1.5 mi south on county section roads to the signed USFS Felt Picnic Area and open Rita Blanca National Grassland tracts running south to the Texas line. Stick to public section-line gravel roads between marked USFS cattle guards.",
+        "notes": "Golden eagles perch on fence posts and pronghorn cross lonely gravel section roads across 15,500 acres of Panhandle shortgrass prairie. Camp free on marked USFS tracts under wide storm horizons and pitch-black night skies.",
+        "gearTips": "Offline USFS parcel map (private ranches checkerboard the grassland), binoculars, heavy-duty tent stakes for 40-mph wind gusts, extra water, and full fuel from Boise City.",
+        "secondaryCoords": "US-56 Felt crossroads & grassland approach: 36.56812, -102.79045",
+        "warning": "Checkerboard ranchland—verify USFS fences offline; zero water/cell and open-plains lightning.",
+        "sourceCredit": "Outland Adventure Guide (Oklahoma)",
+        "stateCode": "ok"
+      }
+    }
+  ]
+}

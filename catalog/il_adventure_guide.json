@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "il_adventure_guide",
+  "metadata": {
+    "title": "Outland Illinois Adventure Guide",
+    "stateCode": "il",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — Illinois",
+    "regions": [
+      "Shawnee National Forest & Ozark Hills",
+      "Southern Illinois Swamp & Cache River",
+      "Illinois River Canyons & Starved Rock Country",
+      "Driftless Area, Jo Daviess & Mississippi Palisades",
+      "Central Prairies, Karst & Industrial Ruins"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.6817,
+          37.5013
+        ]
+      },
+      "properties": {
+        "id": "il-ag-01-jackson-falls",
+        "order": 1,
+        "title": "Jackson Falls Canyon & Crags",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Waterfall & Crag",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Mile-long sandstone box canyon with several wet-weather pour-offs • Well-known sandstone climbing area • Dispersed campsites along the rim road",
+        "directions": "From Vienna, take US-45 north for 12.0 mi to Ozark Rd and turn right (east). Follow Ozark Rd 4.5 mi to Glen Street Falls Rd, turn right (south), and follow the gravel forest road 2.0 mi to the trailhead lot at the canyon rim. From Harrisburg, head south on IL-145 for 11.0 mi, turn right onto Burden Falls Rd for 5.0 mi to the T-intersection, turn right for 3.7 mi, then left on Glen Street Falls Rd for 2.0 mi.",
+        "notes": "A mile-long sandstone box canyon famous among climbers, with seasonal 70-ft pour-offs surging after spring rain or winter thaws. Primitive camps line the oak rim road; the steep climbers' path drops right beside the main pour-off.",
+        "gearTips": "Grippy boots for slick sandstone ledges, rain shell after storms, headlamp for the boulder caves, offline maps (no cell signal in the gorge).",
+        "secondaryCoords": "Glen Street Falls Rd rim trailhead lot: 37.51042, -88.68194",
+        "warning": "Unfenced 60–70 ft cliffs turn slick when wet, and the narrow canyon floor floods fast in heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.6425,
+          37.5605
+        ]
+      },
+      "properties": {
+        "id": "il-ag-02-burden-falls-wilderness",
+        "order": 2,
+        "title": "Burden Falls Wilderness Cascades",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "About 100 ft total: a 20-ft free-fall, then an 80-ft stepped boulder cascade • Edge of the 3,775-acre Burden Falls Wilderness • Steep dirt path down to the base pool",
+        "directions": "From Harrisburg, drive south on IL-145 for 11.0 mi to Burden Falls Rd (Forest Rd 402) and turn right (west). Follow the gravel road roughly 3.8 mi to the Burden Falls Wilderness gravel parking turnout on the left. Alternatively, from US-45 at Ozark, drive east on Ozark Rd where it transitions into Burden Falls Rd. A short steep scramble drops from the upper ledge trail to the canyon floor.",
+        "notes": "Burden Creek plunges 20 ft over a sandstone lip and cascades 80 ft down a boulder chute. Visit within a day of spring rain or February melt; skip the upper crowd and take the steep dirt path west of the crest down to the base pool.",
+        "gearTips": "Lugged waterproof boots, trekking poles for the muddy scramble to the base, offline topo map if you head deeper into the wilderness.",
+        "secondaryCoords": "Burden Falls Rd upper gravel lot: 37.56347, -88.64239",
+        "warning": "No railings above a slick, mossy 100-ft drop—stay well back from the lip during high water.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.02213,
+          37.53794
+        ]
+      },
+      "properties": {
+        "id": "il-ag-03-borks-falls",
+        "order": 3,
+        "title": "Bork's Falls (Drive-Over Creek Ledge)",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "WATERFALL",
+        "categoryLabel": "Drive-Over Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Gravel road crosses the bedrock right at the top of the falls • Short, steep unofficial path down into the Buck Branch hollow • Detached western parcel of Ferne Clyffe with no park signs",
+        "directions": "From I-57 Exit 40 at Goreville, head west on Goreville Rd toward the western annex of Ferne Clyffe State Park. Turn south onto Regent Ln (signed locally as Bork Falls Rd) and follow the rough gravel track roughly 1.0 mi. The road descends across a shallow, rutted slab of bedrock directly above the waterfall lip—park in the small 2–3 car pullout on the left just past the slab and follow the faint footpath down into the creek hollow.",
+        "notes": "Tucked in a sign-free detached parcel west of main Ferne Clyffe, so it stays empty even on busy weekends. In March–April after rain, water sheets across the drive-over stone ford into a ferny sandstone bowl (usually dry by August).",
+        "gearTips": "High-clearance 4WD/AWD for the rutted lane and bedrock ford; lugged boots for the muddy bank down.",
+        "secondaryCoords": "Ferne Clyffe main park access (2.5 mi E): 37.53292, -88.97600",
+        "warning": "Never drive the slick rock ford in high flow inches from the drop; respect bordering private timber.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.45373,
+          37.77519
+        ]
+      },
+      "properties": {
+        "id": "il-ag-04-kinkaid-lake-spillway",
+        "order": 4,
+        "title": "Kinkaid Lake Spillway Cascades",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "WATERFALL",
+        "categoryLabel": "Spillway Cascades & Pool",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Stepped sandstone cascades below the spillway into a deep pool • Bedrock ledges on both sides of the overflow chute • Quietest on weekday mornings in spring",
+        "directions": "From Murphysboro, drive west on IL-149 for 6.0 mi, descending the winding hills toward Kinkaid Creek. Immediately after crossing the bridge near the bottom of the switchback, turn right onto Spillway Rd. Continue 1.4 mi on gravel, then turn right onto N Spillway Rd to reach the rough gravel parking lot below the spillway basin.",
+        "notes": "When Kinkaid Lake tops pool level, overflow stair-steps down natural sandstone terraces into a deep canyon pool. Hit the east-side bedrock benches on a spring weekday morning for clean light before afternoon crowds arrive.",
+        "gearTips": "Sticky water shoes for algae-slick rock, dry bag for electronics, and a vehicle that can handle washed-out ruts on Spillway Rd.",
+        "secondaryCoords": "Kinkaid Lake main basin (2 mi NE): 37.79727, -89.42843",
+        "warning": "Algae-slick ledges and deadly overflow currents—no lifeguards; IDNR actively tickets banned alcohol.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.65611,
+          37.51861
+        ]
+      },
+      "properties": {
+        "id": "il-ag-05-bell-smith-springs-natural-bridge",
+        "order": 5,
+        "title": "Bell Smith Springs & Natural Bridge",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Canyons",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural Bridge: 125-ft sandstone arch standing 30 ft above the trail • Clear swimming holes along Bay Creek • About 8 mi of canyon trails, including Devil's Backbone",
+        "directions": "From Harrisburg, head south on IL-145 for 11.0 mi and turn right (west) onto Burden Falls Rd. Drive 5.0 mi to Ozark Rd, turn left (south) briefly, then bear right (southwest) onto Bell Smith Springs Rd. Follow Bell Smith Springs Rd 2.0 mi to the paved recreation area parking lots and descend the steep stone staircase into Hunting Branch canyon.",
+        "notes": "Where Hunting Branch meets Bay Creek, clear rocky swimming holes wind beneath mossy cliffs and a 125-ft natural sandstone arch standing 30 ft overhead. Link Natural Bridge with Sentry Bluff and Boulder Falls for the full canyon loop.",
+        "gearTips": "Trail shoes you don't mind soaking at creek crossings, a towel in summer, poles for the steep stone steps, tick repellent.",
+        "secondaryCoords": "Main trailhead lot: 37.51930, -88.65760",
+        "warning": "Spring creek crossings can run chest-deep and fast; cliffs on Sentry Bluff and Natural Bridge are unfenced.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.5386,
+          37.5176
+        ]
+      },
+      "properties": {
+        "id": "il-ag-06-indian-kitchen-lusk-creek",
+        "order": 6,
+        "title": "Indian Kitchen & Lusk Creek Canyon",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Canyon & Camping",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft sandstone walls on a horseshoe bend of Lusk Creek • '1,000 Drips' seep wall • Gravel-bottom swimming holes • Dispersed wilderness camping allowed",
+        "directions": "From Eddyville off IL-145, head south on Eddyville Rd to the edge of town, turn left (east) for 0.25 mi, then turn left (northeast) onto County Rd 1225 E / Indian Kitchen Rd. Drive 1.5 mi on rural gravel to the designated Indian Kitchen Trailhead lot on the west side. Hike east 1.25 mi down the rugged rocky trail into the Lusk Creek gorge.",
+        "notes": "One of Illinois's cleanest streams bends beneath 100-ft sandstone walls in Lusk Creek Wilderness, passing prehistoric Indian Kitchen shelters and the year-round '1,000 Drips' seep bluff. Free dispersed camping 100+ ft from trails and water.",
+        "gearTips": "Water filter for overnights, river sandals for the crossings (no bridges), compass or offline GPS since junctions are barely marked, and a hang bag for food.",
+        "secondaryCoords": "Indian Kitchen Trailhead lot (CR 1225 E): 37.50620, -88.56090",
+        "warning": "Unbridged Lusk Creek rises fast in storms—stay off the canyon floor if rain threatens; watch for copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.54929,
+          37.53443
+        ]
+      },
+      "properties": {
+        "id": "il-ag-07-saltpeter-cave",
+        "order": 7,
+        "title": "Saltpeter Cave (Lusk Creek Wilderness)",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Bluff Shelter",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Large sandstone bluff shelter where settlers dug nitrate for gunpowder • Requires wading Lusk Creek at the Natural Bridge ford • Long walk from any paved road",
+        "directions": "From IL-145 north of Eddyville, head east on County Rd 1050 N / Stone Bottoms Rd to the Frank's Tract Trailhead inside the northern edge of Lusk Creek Wilderness. Hike south on Forest Trail #481, wade across Lusk Creek at the Natural Bridge ford, and link onto Trail #486 / River-to-River Trail southwesterly along the bluff line to the overhang of Saltpeter Cave.",
+        "notes": "Less a true cave than a massive stream-cut sandstone overhang where early settlers leached potassium nitrate from dry floor dirt for black powder. The creek ford and horse-churned wilderness trail keep almost everyone else away.",
+        "gearTips": "Wading socks or creek sandals for the ford, poles for slick cobbles, offline topo, spare dry socks.",
+        "secondaryCoords": "Lusk Creek Wilderness core: 37.52861, -88.52833",
+        "warning": "Unbridged Lusk Creek ford runs deep and fast after spring rain—turn back if muddy or above mid-thigh.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.64812,
+          37.50019
+        ]
+      },
+      "properties": {
+        "id": "il-ag-08-sand-cave",
+        "order": 8,
+        "title": "Sand Cave Sandstone Shelter",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Shelter & History",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Sandstone rock shelter, about 100 ft deep and 30 ft high • Linked to the Underground Railroad • Barely marked approach off rural gravel roads",
+        "directions": "From IL-145 south of Harrisburg and Burden Falls Rd, travel south toward Eddyville and turn west toward the Miller Grove / Sand Cave Rd gravel roads south of Bell Smith Springs in Pope County. There is no formal parking lot: park on the gravel shoulder near Sand Cave Rd without blocking gates or private drives and hike 0.5–1.0 mi along the forest path to the shelter.",
+        "notes": "One of North America's largest sandstone rock shelters (100 ft deep, 30 ft high) with a soft sand floor near historic Black pioneer community Miller Grove. Oral history links it to Underground Railroad freedom seekers crossing from the Ohio.",
+        "gearTips": "Offline GPS with USFS/private boundaries turned on, sturdy boots, headlamp for the ceiling recesses, bug spray.",
+        "secondaryCoords": "",
+        "warning": "No parking lot—don't block farm lanes, check USFS vs. private lines, and never build fires against the rock.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.45865,
+          37.51755
+        ]
+      },
+      "properties": {
+        "id": "il-ag-09-one-horse-gap",
+        "order": 9,
+        "title": "One Horse Gap Slot Canyon & Lake",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Slot Passage & Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Gap between 40-ft sandstone bluffs, one horse or hiker wide • Small backcountry lake and ridge-top dispersed camps • On the River-to-River Trail",
+        "directions": "From Vienna, drive east on IL-146 for 30.0 mi past Golconda to Lusk Rd (north of Waltersburg) and turn left (north). Continue north 4.25 mi on rural gravel Forest Service roads to the One Horse Gap Trailhead and One Horse Gap Lake access near the Herod / Karbers Ridge backcountry corridor.",
+        "notes": "Named for a tight sandstone split just wide enough to lead one horse through single file (step downhill to yield to riders). Camp by quiet One Horse Gap Lake or hike north along the River-to-River Trail toward remote War Bluff.",
+        "gearTips": "Water filter, offline Shawnee topo, high clearance on the gravel approach after wet weather, headlamp.",
+        "secondaryCoords": "One Horse Gap Lake (0.65 mi E): 37.51699, -88.44671",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.68743,
+          37.46666
+        ]
+      },
+      "properties": {
+        "id": "il-ag-10-millstone-bluff-stone-fort",
+        "order": 10,
+        "title": "Millstone Bluff Prehistoric Stone Fort",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Mississippian Village & Rock Art",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Unexcavated Mississippian village site on a 320-ft bluff top • Petroglyphs in the rimrock: falcon, cross-in-circle, human figures • Dry-laid stone wall and stone-box cemetery",
+        "directions": "From Vienna, take IL-146 east to IL-147 north through Simpson, then turn north onto IL-145. Just northwest of the IL-145 and IL-147 junction near Glendale, turn west onto the short gravel Forest Service access road signed for Millstone Bluff Archaeological Area and park at the trailhead for the 0.5-mi summit loop.",
+        "notes": "Atop a 320-ft bluff above Bay Creek, AD 1300–1500 Mississippian villagers built a dry-laid sandstone wall, house-pit plaza, and rimrock falcon and human petroglyphs. Easy marked loop—stick to the path and never touch or rub the protected carvings.",
+        "gearTips": "Binoculars for the petroglyphs from behind the viewing fence, low afternoon sun for best contrast, hiking shoes for the steep switchbacks.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.32694,
+          37.49917
+        ]
+      },
+      "properties": {
+        "id": "il-ag-11-illinois-iron-furnace",
+        "order": 11,
+        "title": "Illinois Iron Furnace Blast Stack",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Furnace Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Only surviving 19th-century stone iron blast furnace in Illinois • Built 1837, rebuilt to 32 ft during the Civil War • Next to Big Creek on the River-to-River Trail",
+        "directions": "From Elizabethtown on IL-146, drive north on IL-34 for 2.3 mi, turn left (west) onto Karbers Ridge Rd (County Rd 2) for 2.2 mi, then turn left (south) onto Forest Rd 113 / Iron Furnace Rd. Continue roughly 1.2 mi down the gravel lane to the Big Creek parking area and stone furnace stack.",
+        "notes": "Illinois's only surviving 1800s stone blast furnace (built 1837, enlarged to 32 ft in the Civil War to cast iron for Union ironclads, burning 400 bushels of charcoal daily). Peek along Big Creek gravel bars behind the stack for glassy blue-green slag.",
+        "gearTips": "Shoes you can get wet on the Big Creek gravel bars, camera for morning fog, offline maps.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.73606,
+          37.48775
+        ]
+      },
+      "properties": {
+        "id": "il-ag-12-trigg-fire-lookout-tower",
+        "order": 12,
+        "title": "Trigg CCC Fire Lookout Tower",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Last of the 16 fire lookout towers once on the Shawnee NF • 360-degree view over the Shawnee Hills from the top deck • Quiet gravel road north of Simpson",
+        "directions": "From Vienna, head east on IL-147 for 9.4 mi into Simpson, then turn left (north) onto Trigg Tower Rd and continue 2.0 mi to the small gravel turnout on the right directly beside the tower. Alternatively, from US-45 at Ozark, drive east on Ozark Rd and turn south onto Trigg Tower Rd for 4.5 mi.",
+        "notes": "The last of 16 fire towers once standing on the Shawnee, originally built by CCC crews in 1934 and trimmed to 50 ft in 1973. USFS began a 1-to-3-month stair and deck restoration in May 2026—verify it's reopened before making the gravel drive.",
+        "gearTips": "Wind layer for the exposed deck, binoculars, headlamp if you're there for sunrise or sunset.",
+        "secondaryCoords": "",
+        "warning": "Check Shawnee NF alerts—repair closure started May 11, 2026; obey fencing and skip the deck in wind/storms.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.43962,
+          37.58533
+        ]
+      },
+      "properties": {
+        "id": "il-ag-13-inspiration-point-snake-road",
+        "order": 13,
+        "title": "Inspiration Point & LaRue-Pine Hills Snake Road",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bluff Overlook & Snake Road",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "300-ft limestone bluff above LaRue Swamp and the Mississippi bottoms • Forest Road 345 closes to vehicles twice a year for snake and amphibian migration • 1,200+ plant species recorded",
+        "directions": "From IL-3 just south of Wolf Lake, turn east onto Muddy Levee Rd / State Forest blacktop, then head north onto Pine Hills Rd (Forest Rd 236) climbing the ridge top. Park at the Inspiration Point upper trailhead along the crest and hike the short rocky spur out to the bluff rim; for Snake Road, follow LaRue Rd (Forest Rd 345) along the cliff base.",
+        "notes": "Packing 35% of Illinois's native plant species where limestone bluffs drop into cypress-ringed LaRue Swamp. FR 345 closes to cars Mar 15–May 15 and Sep 1–Oct 30 so snakes and amphibians can migrate safely between bluff dens and swamp.",
+        "gearTips": "Telephoto lens, high-top boots for walking Snake Road, binoculars for eagles over the swamp, water.",
+        "secondaryCoords": "LaRue-Pine Hills core: 37.56250, -89.44340",
+        "warning": "Cottonmouths, copperheads, and rattlers cross Snake Road—don't touch; 300-ft unfenced cliffs.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9215,
+          37.3584
+        ]
+      },
+      "properties": {
+        "id": "il-ag-14-heron-pond-floating-boardwalk",
+        "order": 14,
+        "title": "Heron Pond Floating Boardwalk",
+        "region": "Southern Illinois Swamp & Cache River",
+        "category": "SCENIC",
+        "categoryLabel": "Cypress-Tupelo Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Quarter-mile floating boardwalk over a blackwater cypress-tupelo slough • Buttressed bald cypress, some around 1,000 years old, in duckweed-covered water • Suspension bridge over the Cache River",
+        "directions": "From Vienna, drive south on US-45 for 4.5 mi, turn right (west) onto Belknap Rd toward Belknap, then watch for signs turning right (north) onto Heron Pond Ln. Follow the gravel lane to the Heron Pond Trailhead lot (37.35720, -88.91320) and hike 0.75 mi over the Cache River suspension bridge to the floating swamp boardwalk.",
+        "notes": "A quarter-mile floating walkway glides over duckweed-covered blackwater framed by tupelo and 1,000-year-old bald cypress. Spot prothonotary warblers and beavers, or time it for late-October mornings when cypress needles glow rust-orange.",
+        "gearTips": "Waterproof boots (the approach trail floods in spring), mosquito repellent, binoculars, tripod for morning fog.",
+        "secondaryCoords": "Todd Fink-Heron Pond Trailhead lot: 37.36034, -88.92533",
+        "warning": "Wet boardwalk planks turn slick and can submerge in spring floods; cottonmouths bask on sunny cypress logs.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.05306,
+          37.29732
+        ]
+      },
+      "properties": {
+        "id": "il-ag-15-lower-cache-canoe-trail",
+        "order": 15,
+        "title": "Lower Cache River Canoe Trail & Champion Cypress",
+        "region": "Southern Illinois Swamp & Cache River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Swamp Paddle Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Marked 3-mi paddle route through flooded Buttonland Swamp • Paddle up to the State Champion Bald Cypress (34-ft circumference, about 1,000 years old) • No motorboats",
+        "directions": "From I-57 Exit 18 at Ullin, take Shawnee College Rd east for 3.5 mi to IL-37, turn left (north) for 1.5 mi, then turn right (east) onto Perks Rd. Follow Perks Rd roughly 2.8 mi to the signed Lower Cache River Access gravel lane on the south side, leading directly to the canoe launch ramp and parking lot.",
+        "notes": "Still, tea-colored Buttonland Swamp fills an ancient pre-glacial Ohio River channel. Follow numbered buoys east past wood ducks and barred owls to the 1,000-year-old State Champion Bald Cypress, more than 34 ft around—no motorboats allowed.",
+        "gearTips": "Canoe or kayak (10–14 ft handles the tight cypress knees best), PFD, dry bag, bug spray, headlamp if you're out near dusk.",
+        "secondaryCoords": "",
+        "warning": "Easy to get turned around off the buoyed swamp lane—carry offline GPS and watch overhead limbs for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9287,
+          37.37704
+        ]
+      },
+      "properties": {
+        "id": "il-ag-16-wildcat-bluff-boss-island",
+        "order": 16,
+        "title": "Wildcat Bluff & Boss Island Rock Ford",
+        "region": "Southern Illinois Swamp & Cache River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Bluff & Swamp Island",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "5.5-mi Little Black Slough Trail from limestone bluffs to a swamp island • Unbridged rock ford over the Cache River to Boss Island • Limestone glades above bottomland timber",
+        "directions": "From Vienna, drive west on IL-146 roughly 3.5 mi to West Vienna, turn left (south) onto Hawkins Rd / Wildcat Bluff Rd, and follow signs roughly 2.5 mi south on gravel to the Wildcat Bluff Access parking lot and kiosk. Hike west on the Little Black Slough Trail 1.5 mi to the seasonal rock ford leading onto Boss Island.",
+        "notes": "The wilder interior of Cache River beyond Heron Pond's boardwalk. Hike 5.5 miles from cedar-lined limestone glades down into bottomland woods and across a shallow rock ford onto Boss Island, ringed by silent cypress sloughs.",
+        "gearTips": "Waterproof boots plus sandals for the ford, poles for slick cobbles, 2+ liters of water, tick and chigger spray.",
+        "secondaryCoords": "Boss Island center: 37.37500, -88.93700",
+        "warning": "Boss Island stone ford is low-water only—turn back if water covers the rocks or runs fast and muddy.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.075,
+          37.59278
+        ]
+      },
+      "properties": {
+        "id": "il-ag-17-panther-den-wilderness",
+        "order": 17,
+        "title": "Panther Den Wilderness Split Boulders",
+        "region": "Shawnee National Forest & Ozark Hills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boulder Maze & Wilderness Camping",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "p. 17",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft sandstone blocks split into narrow, dark crevices • Small federal wilderness, about 1,200 acres • Free dispersed tent camping five miles east of Giant City",
+        "directions": "From I-57 Exit 40 (Goreville), head west on Goreville Rd 1.0 mi, turn right onto N Lick Creek Rd for 0.25 mi, left onto Mt. Hebron Rd for 2.0 mi, right onto Robinson Hill Rd, then north onto gravel Panther Den Lane to the dead-end USFS trailhead lot (37.57905, -89.08841). Hike ~1.3 mi northeast along the River-to-River / Panther Den Trail into the split boulders.",
+        "notes": "Massive slumped sandstone blocks create a cool maze of 30-ft mossy crevices and shoulder-wide slots just five miles east of crowded Giant City. Free dispersed wilderness camping anywhere 100+ ft off trails and water.",
+        "gearTips": "Headlamp for the dark crevices, grippy shoes for mossy rock, offline topo (blazes are sparse in the wilderness), tick spray.",
+        "secondaryCoords": "Panther Den Lane USFS trailhead lot: 37.57905, -89.08841",
+        "warning": "Copperheads and rattlers use crevices in warm months; rock gets slick wet; respect private border.",
+        "sourceCredit": "Outland Backcountry Research — Illinois",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.86502,
+          37.50778
+        ]
+      },
+      "properties": {
+        "id": "il-ag-18-breeden-trestle-tunnel-hill",
+        "order": 18,
+        "title": "Breeden Trestle & Tunnel Hill Rail Tunnel",
+        "region": "Southern Illinois Swamp & Cache River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Railroad Tunnel & Trestle",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Breeden Trestle: 90 ft high, 450 ft long over a wooded gorge • 543-ft 1872 Cairo & Vincennes Railroad tunnel • Crushed-limestone bike and hike trail",
+        "directions": "From I-24 Exit 16 (Vienna), drive north on US-45 for 9.5 mi to the village of Tunnel Hill and turn left into the Tunnel Hill State Trail trailhead lot (37.53050, -88.85650). Bike or hike south 0.9 mi through the 543-foot stone-and-timber railroad tunnel, then continue another 1.6 mi south across Breeden Trestle.",
+        "notes": "Built in 1872 for the Cairo & Vincennes Railroad along today's crushed-limestone rail trail. Walk bikes with a light through the dripping 543-ft tunnel (20°F cooler in July, icicles in winter), then cross 90-ft-high Breeden Trestle over a rocky gorge.",
+        "gearTips": "Headlamp or bike light for the dark middle of the tunnel, gravel or hybrid bike (35mm+ tires), water.",
+        "secondaryCoords": "Tunnel Hill trailhead: 37.53050, -88.85650",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3338,
+          37.10854
+        ]
+      },
+      "properties": {
+        "id": "il-ag-19-horseshoe-lake-cypress-islands",
+        "order": 19,
+        "title": "Horseshoe Lake Bald Cypress Islands",
+        "region": "Southern Illinois Swamp & Cache River",
+        "category": "SCENIC",
+        "categoryLabel": "Oxbow Swamp & Wildlife",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Shallow 2,400-acre Mississippi River oxbow full of cypress and tupelo • Old-growth hardwoods on the island nature preserve • Dawn paddling just north of the Ohio-Mississippi confluence",
+        "directions": "From Cairo, head northwest on IL-3 for 12.5 mi through Olive Branch to the signed Horseshoe Lake State Fish & Wildlife Area entrance on the right (east). Follow Promised Land Rd to the boat ramps or cross the causeway onto Horseshoe Lake Island to explore the nature preserve trails.",
+        "notes": "Farther south than Richmond, Virginia: an ancient Mississippi oxbow studded with thousands of bald cypress surrounding an old-growth beech and oak island. Paddle at dawn outside the fall–winter waterfowl closure for glassy reflections.",
+        "gearTips": "Canoe or kayak (outboards capped at 10 HP), binoculars, tick spray, offline map for the cypress coves.",
+        "secondaryCoords": "",
+        "warning": "Island refuge closes mid-Oct through late Feb for wintering geese; watch for cottonmouths and sunken stumps.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.0253,
+          41.2956
+        ]
+      },
+      "properties": {
+        "id": "il-ag-20-matthiessen-dells-cascade-falls",
+        "order": 20,
+        "title": "Matthiessen Dells & Cascade Falls",
+        "region": "Illinois River Canyons & Starved Rock Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Slot Canyon & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "45-ft Cascade Falls in a mineral-stained St. Peter Sandstone bowl • Mossy canyon floor with Giant's Bathtub and Devil's Paint Box • You walk the creek bed, not boardwalks",
+        "directions": "From I-80 Exit 81 (Utica), head south on IL-178 for 5.2 mi past Starved Rock State Park to the Matthiessen State Park Dells Area entrance on the right (west). Park in the Dells lot and descend the stone staircases past Lake Falls into the Upper Dells; hike south along the canyon creek bed to Cascade Falls and the Lower Dells.",
+        "notes": "Glacial meltwater carved this mile-long St. Peter Sandstone canyon streaked orange and green by mineral seeps. Unlike Starved Rock's boardwalks, you splash right down the creek bed—then escape crowds on the south Vermilion River trails.",
+        "gearTips": "Waterproof boots or creek shoes (the canyon floor stays wet all spring), dry socks, microspikes in winter for the icefalls.",
+        "secondaryCoords": "Dells parking entrance: 41.29450, -89.02300",
+        "warning": "Stay off unfenced rims and out of the narrow dells during storms; summer weekend lots fill before 8 AM.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9454,
+          41.3074
+        ]
+      },
+      "properties": {
+        "id": "il-ag-21-ottawa-kaskaskia-canyons",
+        "order": 21,
+        "title": "Ottawa & Kaskaskia Canyons",
+        "region": "Illinois River Canyons & Starved Rock Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Starved Rock's eastern canyons, off an IL-71 lot that misses most lodge traffic • Council Overhang on the way in • Wet-weather falls and winter ice",
+        "directions": "From Ottawa, take IL-71 west for 6.5 mi (or from IL-178 in Utica, head east on IL-71 for 3.6 mi past the main Starved Rock entrance) to the small gravel Ottawa/Kaskaskia/Illinois Canyon trailhead lot on the south side of IL-71. Follow the eastern trail south past Council Overhang and branch left into Kaskaskia and Ottawa canyons.",
+        "notes": "Skip Starved Rock's jammed lodge lot and start from the quieter IL-71 eastern trailhead. Pass beneath 100-ft-wide Council Overhang—long used by Illinois Confederacy tribes—into shaded sandstone bowls pouring with spring falls and winter ice.",
+        "gearTips": "Waterproof boots for muddy creek-bottom trail, microspikes January–March for the icefalls, park trail map.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.0626,
+          41.3296
+        ]
+      },
+      "properties": {
+        "id": "il-ag-22-split-rock-rail-tunnel",
+        "order": 22,
+        "title": "Split Rock 1853 Sandstone Rail Tunnel",
+        "region": "Illinois River Canyons & Starved Rock Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Rail Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1853 Rock Island Railroad tunnel through a St. Peter Sandstone bluff • Generally considered the first railroad tunnel in Illinois • Right off the I&M Canal towpath",
+        "directions": "From I-80 Exit 81, drive south on IL-178 into North Utica and park at the I&M Canal State Trail parking lot just south of town beside the canal towpath. Hike or bike west along the flat crushed-limestone towpath for roughly 3.5 mi toward LaSalle; just east of the Little Vermilion River aqueduct, the bluff cut and tunnel portal are just north of the towpath.",
+        "notes": "I&M Canal crews blasted this sandstone spur in the 1830s–40s before the Rock Island Railroad bored Illinois's first rail tunnel through it in 1853. Long bypassed, the fern-draped portal sits right beside the canal towpath and active tracks.",
+        "gearTips": "A bike makes the 7-mi round trip from Utica easy; flashlight to look into the portal; sturdy boots.",
+        "secondaryCoords": "Utica I&M Canal trailhead: 41.34050, -89.01000",
+        "warning": "View from the public towpath outside the portal—loose rock falls inside, and surrounding bluffs are private.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.91174,
+          41.17837
+        ]
+      },
+      "properties": {
+        "id": "il-ag-24-sandy-ford-vermilion-bluffs",
+        "order": 24,
+        "title": "Sandy Ford Vermilion River Bluffs",
+        "region": "Illinois River Canyons & Starved Rock Country",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "River Bluffs & Hill Prairie",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "200-acre IDNR reserve with sandstone cliffs and glacial hill prairie • Two creeks meet the Vermilion River here • Rough, lightly marked footpaths",
+        "directions": "From Streator, drive northwest on IL-18 / E 16th Rd or take IL-23 north 4.5 mi to County Rd 15 / N 18th Rd west toward Leonore and the Vermilion River valley. Continue west on gravel township roads south of Grand Ridge to the small unmarked IDNR gravel pullout for Sandy Ford Land & Water Reserve overlooking the Vermilion River crossing.",
+        "notes": "Just six miles southeast of Starved Rock, trading traffic jams for rough footpaths along the same St. Peter Sandstone river cliffs and bluff-top hill prairie. Watch Class II Vermilion rapids below or drop down fern ravines to sandy bars.",
+        "gearTips": "Sturdy boots, offline GPS (trails are rough and barely signed), tick repellent, blaze orange in fall.",
+        "secondaryCoords": "",
+        "warning": "Open to archery and firearm hunting (wear blaze orange in fall), with unfenced sandstone bluff drops.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.11843,
+          41.37873
+        ]
+      },
+      "properties": {
+        "id": "il-ag-25-midewin-wwii-bunkers-bison",
+        "order": 25,
+        "title": "Midewin WWII Munitions Bunkers & Bison",
+        "region": "Illinois River Canyons & Starved Rock Country",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Bunkers & Bison",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Rows of earth-covered 1940s concrete ammunition bunkers from the Joliet Army Ammunition Plant • Bunker 63-1 is open to walk through • Bison herd on restored tallgrass prairie",
+        "directions": "From I-55 Exit 241 (Wilmington), drive north on IL-53 for roughly 6.0 mi (2.9 mi north of the Midewin Welcome Center and 2.0 mi south of Hoff Rd) to the brown USFS Iron Bridge Trailhead entrance on the east side of IL-53. Hike or gravel-bike east across Prairie Creek onto the 3.8-mi Group 63 Trail loop.",
+        "notes": "Once the guarded Joliet Arsenal churning out a billion pounds of TNT, now America's first National Tallgrass Prairie. Stick to open trails (away from fenced cleanup zones and electric bison fences) to walk inside Bunker 63-1 and spot the herd.",
+        "gearTips": "Gravel bike or walking shoes, binoculars for the bison (1,200-acre pasture), headlamp for Bunker 63-1, sun and wind protection—the prairie is wide open.",
+        "secondaryCoords": "Iron Bridge Trailhead (IL-53): 41.37886, -88.12306",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.2708,
+          41.1975
+        ]
+      },
+      "properties": {
+        "id": "il-ag-26-mazonia-braidwood-pit-11-fossils",
+        "order": 26,
+        "title": "Mazonia-Braidwood Pit 11 Fossil Beds",
+        "region": "Illinois River Canyons & Starved Rock Country",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Hunting & Spoils",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "309-million-year-old Mazon Creek ironstone fossil concretions • Only known source of the Tully Monster, the Illinois state fossil • Free IDNR permit for surface collecting on old strip-mine spoil",
+        "directions": "From I-55 Exit 236 (Coal City/Braidwood), take IL-113 east 1.2 mi to IL-53 south through Braidwood for 3.2 mi, then turn west onto Huston Rd (County Rd 5000 N) toward the Mazonia-Braidwood SFWA site office (3140 N IL-53) to grab or validate your free Fossil Collecting Day Permit before driving to the designated Pit 11 / Monster Lake spoil-pile parking lots.",
+        "notes": "Old strip-mine spoil exposes 309-million-year-old ironstone nodules hiding ferns, jellyfish, and Illinois's weird Tully Monster. Gather loose concretions after spring rain and freeze-thaw them at home in water buckets to split them cleanly.",
+        "gearTips": "5-gallon bucket, gloves, tall muck boots for the sticky clay, eye protection, printed IDNR permit. Don't hammer nodules—freeze-thaw works better.",
+        "secondaryCoords": "Mazonia SFWA office: 41.21500, -88.27000",
+        "warning": "Open Mar 1–Sep 30 with free daily IDNR permit (surface only); slick clay slopes and heavy ticks.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.23968,
+          42.50413
+        ]
+      },
+      "properties": {
+        "id": "il-ag-27-charles-mound-highpoint",
+        "order": 27,
+        "title": "Charles Mound (Illinois State Highpoint)",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint (1,235 ft)",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 27",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Illinois highpoint, 1,235 ft • Unglaciated Driftless knob less than 0.4 mi from Wisconsin • Private farm, open to visitors only 5 weekends a year",
+        "directions": "From US-20 east of Galena, turn north on Elizabeth-Scales Mound Rd for 8.5 mi into Scales Mound. Continue northeast out of town on Charles Mound Rd for 1.0 mi, making a sharp left and immediate sharp right to reach the gated farm driveway at 688 N Charles Mound Rd. Park along the gravel shoulder without blocking gates and walk 0.7 mi uphill along the farm lane to the wooded summit marker.",
+        "notes": "Tucked in unglaciated Driftless hills less than 0.4 mi from Wisconsin, Illinois's 1,235-ft highpoint sits on a working family farm. Park outside the gate on the five allowed weekends, stroll the farm lane, and sign the USGS register.",
+        "gearTips": "Hiking shoes, binoculars, and a pen for the summit register.",
+        "secondaryCoords": "",
+        "warning": "Private farm open ONLY Presidents' Day & first full weekends Jun–Sep; other visits trespass.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0526,
+          42.4461
+        ]
+      },
+      "properties": {
+        "id": "il-ag-28-apple-river-canyon-millville",
+        "order": 28,
+        "title": "Apple River Canyon & Millville Ghost Town",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Dolomite Gorge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of Millville, an 1830s stagecoach town finished off by an 1892 flood • 100-ft dolomite canyon walls and a spring-fed trout stream • Bird's-eye primrose, an Ice Age relict, on the cliffs",
+        "directions": "From US-20 between Stockton and Woodbine, turn north onto IL-78 for 5.0 mi, then turn left (west) onto E Canyon Rd for 3.2 mi to Apple River Canyon State Park (8763 E Canyon Rd). Park near the lower canyon picnic grounds and hike the River Route and Primrose trails along the canyon rim and former Millville town flat.",
+        "notes": "Stagecoach and lead town Millville thrived here from 1835 until the railroad skipped the gorge and an 1892 flood wiped it out. Stone foundations linger beneath 100-ft dolomite walls holding rare Ice Age relict bird's-eye primrose.",
+        "gearTips": "Wading sandals or boots for slick cobbles, fly rod in trout season, camera for morning fog.",
+        "secondaryCoords": "",
+        "warning": "Unfenced dolomite cliff edges on Tower Rock and Primrose trails; canyon floor floods fast in heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.16694,
+          42.14355
+        ]
+      },
+      "properties": {
+        "id": "il-ag-29-mississippi-palisades-sentinel",
+        "order": 29,
+        "title": "Mississippi Palisades Sentinel & Lookout Bluffs",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "OVERLOOK",
+        "categoryLabel": "Dolomite Bluffs & Overlooks",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft dolomite pillars (The Sentinel, Twin Sisters) above the Mississippi • Steep north-end trails much quieter than the south scenic drive • Bald eagles roost on the bluffs in winter",
+        "directions": "From Savanna, head north on IL-84 for 3.2 mi to the Mississippi Palisades State Park entrance on the right (east). Skip the lower river lots and drive uphill to the Lookout Point and Sentinel Trail parking areas on the southern bluff ridge, or continue north along Park Rd to the rugged northern backcountry trailheads near Ozzie's Point.",
+        "notes": "Dolomite pillars like The Sentinel rise over wooded Mississippi sloughs with Iowa bluffs across the water. Skip the busy Lookout Point lot for 15 miles of steep north trails—especially crisp November days when eagles ride bluff updrafts.",
+        "gearTips": "Trekking poles for steep gullies, binoculars for eagles, sturdy boots for rocky, rooty trail.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 200-ft crumbling dolomite drops; climbing allowed only in designated south areas with registration.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.27985,
+          42.20613
+        ]
+      },
+      "properties": {
+        "id": "il-ag-30-lost-mound-savanna-depot",
+        "order": 30,
+        "title": "Lost Mound & Savanna Army Depot Bunkers",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Military Bunkers & Sand Prairie",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Former Army depot with rows of concrete ammunition igloos on a 12,000-acre sand prairie • Sand dunes, prickly pear cactus, and river backwaters • Public access via Lost Mound NWR roads and Depot Park",
+        "directions": "From Savanna, drive north on IL-84 for 7.0 mi (or 3.0 mi south of Hanover) and turn west onto Army Depot Rd / Jo-Carroll Depot access road toward the Lost Mound Unit of the Upper Mississippi River NWR and Savanna Depot Park. Follow signed public refuge roads to the Mississippi River overlook, Riverview Trail, and public viewing corridors along the former bunker rows.",
+        "notes": "Running 1917–2000 as an artillery proving ground accidentally preserved Illinois's largest intact sand prairie for 83 years. Stick to signed open USFWS roads past river dunes, prickly pear, and rows of domed concrete munitions igloos.",
+        "gearTips": "Binoculars for eagles, ornate box turtles, and sand-prairie birds; a car that handles gravel; grab the refuge map at the entrance kiosk.",
+        "secondaryCoords": "Depot Park entrance corridor: 42.18500, -90.32500",
+        "warning": "Unexploded ordnance outside public Lost Mound NWR and Depot Park roads—never cross fenced remediation zones.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.41936,
+          42.36077
+        ]
+      },
+      "properties": {
+        "id": "il-ag-31-casper-bluff-thunderbird",
+        "order": 31,
+        "title": "Casper Bluff & Thunderbird Effigy Mound",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "OVERLOOK",
+        "categoryLabel": "Effigy Mounds & Bluff",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact Thunderbird effigy mound, about 1,000 years old, on a high bluff • 250-ft views over Harris Slough and the Mississippi • Land-trust preserve 3 mi south of Galena",
+        "directions": "From downtown Galena on US-20, head south across the Galena River on Fourth St / S Blackjack Rd for 1.6 mi, then turn right (west) onto S Pilot Knob Rd. Continue 1.4 mi to the Jo Daviess Conservation Foundation gravel parking lot at 870 S Pilot Knob Rd and hike the 1.5-mi mowed prairie loop out to the river overlook and mound group.",
+        "notes": "Ten minutes south of Galena, this peaceful land-trust bluff preserves 40+ ancient conical, linear, and winged burial mounds—including a 1,000-year-old Thunderbird effigy. Stick to mowed paths off the earthworks and catch sunset over Harris Slough.",
+        "gearTips": "Binoculars, wind layer (the crest is always breezy), low morning or evening light to see the relief of the mounds.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2869,
+          42.2438
+        ]
+      },
+      "properties": {
+        "id": "il-ag-32-hanover-bluff-natural-area",
+        "order": 32,
+        "title": "Hanover Bluff State Natural Area",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Driftless Ravines & Hill Prairie",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "410-acre dolomite bluff natural area with no facilities • Steep wooded ravines up to dry sand hill prairies • Habitat for timber rattlesnakes and flying squirrels",
+        "directions": "From Hanover on IL-84, head southwest roughly 1.5 mi along the rural gravel backroads flanking the lower Apple River valley toward Whitton Rd and Hanover Bluff (just east of the Lost Mound NWR boundary). Look for the small unmarked IDNR gravel pullout along the bluff base; no developed trailhead signage exists—bring offline topo maps.",
+        "notes": "No paved paths, restrooms, or signs—just raw Driftless ridge walking across oak-hickory hollows, dolomite ledges, and dry sand hill prairies overlooking the Mississippi terrace—one of northern Illinois's richest ecological corners.",
+        "gearTips": "High-ankle leather boots (snake country), offline GPS/topo, blaze orange in hunting season, plenty of water.",
+        "secondaryCoords": "",
+        "warning": "Threatened timber rattlers bask on sunny ledges; seasonal hunting—wear blaze orange in fall.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.46872,
+          41.99559
+        ]
+      },
+      "properties": {
+        "id": "il-ag-33-white-pines-concrete-fords",
+        "order": 33,
+        "title": "White Pines Forest Concrete Creek Fords",
+        "region": "Driftless Area, Jo Daviess & Mississippi Palisades",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth & Creek Fords",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Drive through Pine Creek on 1930s CCC low-water concrete fords • Southernmost native stand of old-growth white pine in Illinois • Mossy dolomite bluffs and short foot trails",
+        "directions": "From Oregon, drive west on IL-64 for 6.5 mi, turn left (south) onto S Pines Rd for 2.0 mi, then turn right (west) onto W Pines Rd for 1.5 mi directly into White Pines Forest State Park. Continue down the main park road past the log lodge to drive across the historic low-water concrete fords spanning Pine Creek.",
+        "notes": "CCC crews in the 1930s poured low concrete slabs instead of bridges so you splash right through shallow Pine Creek beneath Illinois's southernmost native old-growth white pines (respect park barricades after heavy rain). Hike Sleepy Hollow past the second ford.",
+        "gearTips": "Waterproof boots for muddy spring trails; check the depth markers before driving the fords after storms.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.13664,
+          38.23633
+        ]
+      },
+      "properties": {
+        "id": "il-ag-34-illinois-caverns-wild-cave",
+        "order": 34,
+        "title": "Illinois Caverns Wild Stream Cave",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Stream Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Illinois's only public wild unlit stream cave (~6 mi mapped) • Wade knee- to waist-deep past rimstone dams • Reopened 2021",
+        "directions": "From Waterloo, drive south on IL-3 for 5.0 mi, turn right (west) onto KK Rd toward Burksville, then turn left (south) onto G Rd to 4369 G Rd, Waterloo. Check in at the IDNR cave office for your required free cave permit and gear inspection before descending the sinkhole stairway into Mammoth Cave of Illinois.",
+        "notes": "Zero lights or walkways: wade knee- to waist-deep in 58°F cave stream water past rimstone dams, stalactites, and blind amphipods. Bring a helmet, treaded boots, and three lights per person for your group of four or more.",
+        "gearTips": "Helmet with chinstrap, 3 lights per person with fresh batteries, lace-up boots (no sandals), synthetic warm layers, dry clothes in the car, waterproof pack.",
+        "secondaryCoords": "",
+        "warning": "Free IDNR permit & gear check (Apr–Oct Thu–Sun, min 4, last entry 3 PM); closed in rain; WNS decon.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.3073,
+          38.30141
+        ]
+      },
+      "properties": {
+        "id": "il-ag-35-salt-lick-point-bluffs",
+        "order": 35,
+        "title": "Salt Lick Point Karst Bluffs",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "OVERLOOK",
+        "categoryLabel": "Limestone Hill Prairie",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep climb up 300-ft limestone bluffs above the Mississippi floodplain • Hill prairie openings with views toward Missouri • Sinkholes and small bluff caves along the ridge",
+        "directions": "From IL-3 in Waterloo, drive west on IL-156 down winding Dennis Hollow into old-town Valmeyer (destroyed in the 1993 flood and relocated uphill). Turn left (south) onto Bluff Rd / Limestone Ln and follow small preserve signs to the Salt Lick Point Land & Water Reserve gravel lot.",
+        "notes": "Limestone cliffs shoot 300 ft straight out of the flat American Bottom above old salt springs that once drew bison. Link the Newman and Johnson trails for a 3.5-mi loop through red fall sumac, hill prairies, and sweeping Mississippi views.",
+        "gearTips": "Boots with good ankle support for loose limestone switchbacks, poles, water, headlamp if you stay for sunset.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 250–300 ft bluff drops along upper ledges; rattlesnakes and copperheads bask on warm talus.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.63722,
+          37.89889
+        ]
+      },
+      "properties": {
+        "id": "il-ag-36-piney-creek-ravine-rock-art",
+        "order": 36,
+        "title": "Piney Creek Ravine Rock Art",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Rock Art Ravine",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "p. 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest collection of prehistoric rock art in Illinois (150+ petroglyphs and pictographs) • 80-ft-deep sandstone ravine with a wet-weather waterfall • Native shortleaf pine stand",
+        "directions": "From Campbell Hill on IL-4, drive southwest on Rock Crusher Rd for 6.3 mi to the Y-intersection with Piney Creek Rd, take a hard left onto Piney Creek Rd, and follow it 1.5 mi (turns to gravel; if you hit Murphysboro Rd you went too far). Turn east into the signed gravel IDNR parking area (2280 Piney Creek Rd; 37.89889, -89.63722), walk past the gate along the farm easement, and hike the 2.0-mi ravine loop down to the Piney Creek South rock-art shelter (37.89639, -89.63583).",
+        "notes": "Illinois's largest rock-art collection—150+ thunderbird, winged-serpent, and canoe petroglyphs carved 1,000+ years ago inside an 80-ft sandstone ravine with rare native shortleaf pines. Stay behind barriers off the art and visit after spring rain for the falls.",
+        "gearTips": "Binoculars for faded upper pictographs from the viewing deck, waterproof boots for slick creek slabs, low afternoon light to bring out faint carvings.",
+        "secondaryCoords": "Piney Creek South Petroglyph Shelter: 37.89639, -89.63583",
+        "warning": "",
+        "sourceCredit": "Outland Backcountry Research — Illinois",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.9236,
+          40.3834
+        ]
+      },
+      "properties": {
+        "id": "il-ag-37-gleason-devils-tower-dune",
+        "order": 37,
+        "title": "Gleason Nature Preserve & Devil's Tower Dune",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Inland Sand Dune & Cactus",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft inland sand dune ('Devil's Tower') in central Illinois • Prickly pear cactus, sand blowouts, Illinois chorus frogs • Inside 7,200-acre Sand Ridge State Forest",
+        "directions": "From Havana, take US-136 east 4.5 mi, turn north on County Rd 1700 E / Manito Rd toward Forest City, then turn west onto County Rd 2300 N / Sand Ridge Rd past the Sand Ridge State Forest headquarters (25799 E CR 2300 N). Continue northwest via Goofy Ridge Blacktop toward CR 2600 N to the small unmarked parking pulloff for the Henry Allan Gleason Nature Preserve ('Lost 80').",
+        "notes": "Glacial outwash dumped 100 ft of sand across Mason County, leaving desert-like dunes inside Sand Ridge State Forest. Stick to existing sand tracks up 60-ft 'Devil's Tower' in early June when native prickly pear cactus bursts into bloom.",
+        "gearTips": "Closed-toe boots (prickly pear spines and sandburs go through sandals), gaiters, sun hat, lots of water—open sand gets very hot in summer.",
+        "secondaryCoords": "Sand Ridge Forest HQ: 40.39060, -89.87080",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.95105,
+          40.38241
+        ]
+      },
+      "properties": {
+        "id": "il-ag-38-middle-fork-dark-sky-park",
+        "order": 38,
+        "title": "Middle Fork River Dark Sky Park",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dark Sky Park & Camping",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Illinois's first International Dark Sky Park (2018) • 24-hour night-sky access at the Dark Sky Trail and North Waterfowl Area • About 1,700 acres of prairie, wetland, and river campsites",
+        "directions": "From I-57 Exit 250 (Rantoul), head east on US-136 for 13.5 mi to IL-49, turn north on IL-49 for 4.5 mi to County Rd 3500 N, then turn east onto CR 3500 N past Penfield. For 24-hour stargazing access, park at the North Waterfowl Management Area (2554 CR 3500 N) or the Dark Sky Trail lot (2665 CR 3500 N, Rankin).",
+        "notes": "Illinois's first International Dark Sky Park (2018), dark enough for the Milky Way on moonless nights. The North Waterfowl lot is open 24 hours—shield headlights and stick to red flashlights—or reserve a lakeside tent site to paddle the Middle Fork.",
+        "gearTips": "Red-light headlamp only, camp chair, warm layers even on summer nights, binoculars, tripod.",
+        "secondaryCoords": "Dark Sky Trail lot: 40.38000, -87.97000",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7459,
+          40.2164
+        ]
+      },
+      "properties": {
+        "id": "il-ag-39-windfall-prairie-travertine",
+        "order": 39,
+        "title": "Windfall Prairie Travertine Springs",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Travertine Seeps & Bluffs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Calcareous seeps leaving travertine (tufa) on steep glacial bluffs • Overlooks the Middle Fork Vermilion, Illinois's only National Scenic River • Grass-of-Parnassus and fringed gentian in fall",
+        "directions": "From I-74 Exit 206 (Oakwood), head north on Oakwood Rd / Henning Rd into Kennekuk County Park (22296-A Henning Rd, Danville). Follow park roads north past Lake Mingo toward the Middle Fork River bluff trailheads; hike west along the Windfall Prairie Trail overlooking the steep calcareous bluff walls above the river.",
+        "notes": "Mineral-rich groundwater seeps out of glacial bluffs above Illinois's only National Scenic River, coating moss in soft cream-colored travertine terraces. Stick to the marked path off delicate tufa and catch fringed gentian blooming in late September.",
+        "gearTips": "Sturdy boots for steep bluff trails, macro lens for the tufa, binoculars for river otters.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.7323,
+          40.13769
+        ]
+      },
+      "properties": {
+        "id": "il-ag-40-kickapoo-strip-mine-ruins",
+        "order": 40,
+        "title": "Kickapoo Strip-Mine Lakes & Coal Ruins",
+        "region": "Central Prairies, Karst & Industrial Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Reclaimed Strip Mines",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "First US state park built on strip-mined land (bought 1939) • 22 deep mine-pit lakes between steep spoil ridges • Hilly singletrack past old slope-mine remains",
+        "directions": "From I-74 Exit 206 (Oakwood), drive north 0.5 mi on Oakwood Rd, turn right (east) onto Glenburn Creek Rd / Kickapoo Park Rd, and follow signs into Kickapoo State Recreation Area (10906 Kickapoo Park Rd, Oakwood). Head north past Clear Pond and High Pond to the Out-and-Back Trail and mountain bike singletrack winding across the steep coal spoil ridges.",
+        "notes": "America's first strip-mine reclamation state park (bought 1939), turning old Danville No. 7 coal pits into 22 clear deep lakes tucked between steep spoil ridges. Hike past concrete Mine #6 ruins or put a canoe on the Middle Fork.",
+        "gearTips": "Mountain bike or trail shoes for short steep climbs, kayak or canoe for the ponds, offline trail map—singletrack junctions add up fast.",
+        "secondaryCoords": "South strip-mine ponds & rail corridor: 40.11670, -87.73580",
+        "warning": "Pit lakes plunge abruptly 40+ ft with cold water and sunken timber—no swimming; watch for bikes on singletrack.",
+        "sourceCredit": "Outland Adventure Guide (Illinois)",
+        "stateCode": "il"
+      }
+    }
+  ]
+}

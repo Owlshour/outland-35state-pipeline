@@ -1,0 +1,1034 @@
+{
+  "type": "FeatureCollection",
+  "name": "hi_adventure_guide",
+  "metadata": {
+    "title": "Outland Hawaii Adventure Guide",
+    "stateCode": "hi",
+    "pinCount": 35,
+    "source": "Outland Backcountry Research — Hawaii",
+    "regions": [
+      "Big Island",
+      "Maui",
+      "Kauai",
+      "Oahu",
+      "Molokai & Lanai"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.13031,
+          19.68642
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-01-kaumana-caves-lava-tube",
+        "order": 1,
+        "title": "Kaumana Caves (1881 Undeveloped Lava Tube)",
+        "region": "Big Island",
+        "category": "SCENIC",
+        "categoryLabel": "Lava Tube & Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Raw unlit 1881 Mauna Loa lava tube • Two-mile jungle tunnel under Hilo • Free non-commercial access",
+        "directions": "From downtown Hilo, drive inland up Waiānuenue Ave and bear left at the split onto Kaumana Dr (HI-200 / Saddle Rd). Continue uphill roughly 4.3 mi to Kaumana Caves County Park between Mile Markers 4 and 5; park in the paved county lot on the mauka (south) side, cross carefully to the north side, and descend the steep metal staircase straight into the fern-draped collapsed skylight.",
+        "notes": "Formed in Mauna Loa's 1881 flow, this twin-branch tube stays wild past the metal stairs. Go right for an easier vaulted tunnel draped in tree roots, or left for tighter boulder climbs—turn back before underground private signs.",
+        "gearTips": "Two independent 500+ lumen headlamps per person, grippy closed-toe hiking boots (sharp wet basalt slices sandals), climbing helmet, and dry bag.",
+        "secondaryCoords": "Kaumana Dr county parking lot: 19.68591, -155.13054",
+        "warning": "Slick mud, low sharp lava ceilings, and downpour floods; respect private underground signs.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.73385,
+          20.20358
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-02-pololu-valley-black-sand-beach",
+        "order": 2,
+        "title": "Pololū Valley Trail & Black Sand Beach",
+        "region": "Big Island",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Coastal Valley Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 400-ft switchback drop to black sand • Ironwood dunes & sea stacks • Stewarded North Kohala trail",
+        "directions": "From Kawaihae on the Kohala Coast, drive north on ʻAkoni Pule Hwy (HI-270) for 28.5 mi through Hāwī and Kapaʻau all the way to the absolute paved dead-end at Pololū Valley Lookout. Park cleanly without blocking residential driveways, check in respectfully with the volunteer cultural stewards at the trailhead, and hike the rocky 0.6-mi switchback Awini Trail down to the valley floor and black sand shore.",
+        "notes": "Pololū is the northernmost of Kohala's seven windward valleys—and unlike closed Waipiʻo, hikers can still walk down. Respect dune burial zones and volunteer stewards; sunrise under the ironwoods is unbeatable.",
+        "gearTips": "Lugged hiking shoes (red clay switchbacks turn to skating-rink mud after rain), trekking poles, reef-safe sun protection, and 1.5L water for the humid climb back out.",
+        "secondaryCoords": "Black sand valley floor: 20.20214, -155.73021",
+        "warning": "Do not swim—no lifeguards and violent rip currents; park legally and honor kapu signs.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.64622,
+          18.93642
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-03-papakolea-green-sand-beach",
+        "order": 3,
+        "title": "Papakōlea (Mahana) Green Sand Beach",
+        "region": "Big Island",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Beach & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "One of four olive-green olivine beaches on Earth • Eroding 49,000-yr cinder cone • Wild 5.5-mi coastal trek",
+        "directions": "From Hawaiʻi Belt Rd (HI-11) between Mile Markers 69 and 70 in Kaʻū, turn makai (south) onto South Point Rd and drive 8.2 mi toward Ka Lae. At the fork near the end of the pavement, bear left (east) 2.5 mi to the official dirt parking area at the end of the paved road, then hike 2.75 mi east along the wind-scoured coastal bluff trails to the rim above Papakōlea cove.",
+        "notes": "Surf erodes olive-green olivine crystals out of Puʻu Mahana's horseshoe crater near America's southernmost point. Walk strictly on foot (skip destructive illegal 4WD shuttles) and leave every grain of green sand on the beach.",
+        "gearTips": "Sturdy trail shoes, 3L water (zero shade or water along the 5.5-mi wind-blasted coastal hike), wide-brim hat with chin strap, and biodegradable pack-out bag.",
+        "secondaryCoords": "End-of-road legal trailhead parking: 18.94651, -155.67902",
+        "warning": "Never hire illegal off-road shuttles across fragile plains; loose cinder drop and undertow.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.02831,
+          19.79153
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-04-makalawena-beach-kekaha-kai",
+        "order": 4,
+        "title": "Makalawena Beach & Anchialine Ponds",
+        "region": "Big Island",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Lava Beach",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "White-sand crescent ringed by black ʻaʻā lava • Anchialine ponds & stilt wetland • Lava foot trail or 4WD",
+        "directions": "From Kona International Airport, drive north on Queen Kaʻahumanu Hwy (HI-19) ~2.5 mi to the Kekaha Kai State Park (Mahaiʻula Section) entrance between Mile Markers 90 and 91 (note gate hours 8:00 AM–7:00 PM). Follow the bumpy 1.5-mi paved-to-rough park road to Mahaiʻula Bay lot, then hike 1.4 mi north across black pāhoehoe lava along the coastal Ala Kahakai Trail to Makalawena (or approach via rough 4WD lava track off HI-19 near MM 88.5).",
+        "notes": "No rental sedan reaches Makalawena, keeping its soft coral sand, naupaka shade, and nesting Hawaiian stilts quiet. Walk 25 minutes over coastal lava from Mahaiʻula to spare your rig from the brutal northern 4WD track.",
+        "gearTips": "Closed-toe hiking shoes for sharp basalt lava, 2L water, mask/snorkel, reef-safe mineral sunscreen, and high-clearance 4WD with tough sidewalls if using the northern lava track.",
+        "secondaryCoords": "Mahaiʻula Bay State Park parking: 19.78124, -156.02985",
+        "warning": "Rough 4WD lava track; park gates lock at dusk (steep fees)—skip fragile ponds/winter surf.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.92981,
+          19.85203
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-05-kiholo-bay-keanalele-waterhole",
+        "order": 5,
+        "title": "Kīholo Bay & Keanalele Lava-Tube Spring",
+        "region": "Big Island",
+        "category": "SCENIC",
+        "categoryLabel": "Lava-Tube Spring & Lagoon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold freshwater spring inside a coastal lava tube • Black-pebble turtle lagoon • Ancient fishpond walls",
+        "directions": "From Kona, drive north on Queen Kaʻahumanu Hwy (HI-19) to Mile Marker 82 just south of the Kīholo Scenic Overlook and turn makai (west) onto the signed Kīholo State Park Reserve unpaved gravel road (open 7:00 AM–7:00 PM). Follow the bumpy 1.0-mi dirt road down to the coastal parking zone, then hike ~800 ft north along the black-pebble shoreline and step inland through kiawe brush to the collapsed Keanalele lava cave.",
+        "notes": "Filtered straight down from Hualālai Volcano, Keanalele pools chilly blue water under a shaded lava overhang steps from warm salt bay. Stroll north along 1859 lava—no soaps/lotions, keep 10+ ft from resting honu, and note 7 PM gate lock.",
+        "gearTips": "Sturdy water shoes for sharp volcanic cobbles, headlamp for peering into the dark rear lava conduit, snorkeling gear for the outer bay, and strictly reef-safe/no-lotion entry.",
+        "secondaryCoords": "HI-19 Mile Marker 82 Kīholo turnoff: 19.84421, -155.91542",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.13389,
+          19.71583
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-06-peepee-falls-boiling-pots",
+        "order": 6,
+        "title": "Peʻepeʻe Falls & Boiling Pots Basalt Gorge",
+        "region": "Big Island",
+        "category": "WATERFALL",
+        "categoryLabel": "Volcanic Waterfall & Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft rainforest falls & basalt-column pools • Churning lava-tube cauldrons • Free Wailuku River overlook",
+        "directions": "From downtown Hilo, head mauka (west) on Waiānuenue Ave for 1.5 mi past Rainbow Falls, keep right at the fork onto Peʻepeʻe Falls Dr, and follow it 1.0 mi straight into the Wailuku River State Park Boiling Pots lot. Walk 200 yards along the paved bluff footpath to the upper gorge viewpoints staring directly across at Peʻepeʻe Falls and the stepped hexagonal basalt pools below.",
+        "notes": "Just 1.5 miles past busy Rainbow Falls, slow-cooled basalt cracked into hexagonal columns around stepped pools linked by underwater tubes. After heavy Mauna Kea rain, the whole gorge churns with wild white foam.",
+        "gearTips": "Rain jacket (Hilo showers hit without warning), telephoto lens for the upper waterfall and columnar basalt walls, and non-slip shoes for wet viewing paths.",
+        "secondaryCoords": "Boiling Pots State Park parking lot: 19.71642, -155.12681",
+        "warning": "Stay behind overlook rails—never climb down or swim; underwater siphons and surges kill.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.12202,
+          19.29271
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-07-puu-loa-petroglyphs-lava-field",
+        "order": 7,
+        "title": "Puʻu Loa Petroglyphs (23,000 Ancient Carvings)",
+        "region": "Big Island",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ancient Petroglyphs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "23,000+ Hawaiian rock carvings on pāhoehoe lava • Piko cupules & canoes • Open unshaded coastal trail",
+        "directions": "Inside Hawaiʻi Volcanoes National Park, turn south off Crater Rim Dr onto Chain of Craters Rd and descend 16.3 mi down the lava pali toward the coast. Just past Mile Marker 16, turn left into the signed Puʻu Loa Petroglyphs gravel lot and hike 0.7 mi east across undulating black pāhoehoe lava marked by rock cairns to the circular boardwalk overlooking the densest carving field.",
+        "notes": "Known as 'Hill of Long Life,' Hawaiʻi's largest petroglyph field holds thousands of piko cupules pecked to bless newborns. Visit around 4:00 PM when low light reveals faint grooves—zero shade, stay strictly on boardwalk and cairns.",
+        "gearTips": "Closed-toe hiking shoes for glassy volcanic crust, 1.5L water, sun hat, and polarizing sunglasses or low-angle late-day camera setup.",
+        "secondaryCoords": "Chain of Craters Rd MM 16 trailhead lot: 19.28897, -155.13002",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.35333,
+          19.34694
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-08-kau-desert-1790-footprints",
+        "order": 8,
+        "title": "Kaʻū Desert 1790 Volcanic Ash Footprints",
+        "region": "Big Island",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Volcanic Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1790 bare footprints cast in Kīlauea ash • Open volcanic dunes off main park road • Chief Keōua's march site",
+        "directions": "Drive southwest on Hawaiʻi Belt Rd (HI-11) ~9.2 mi past the main Hawaiʻi Volcanoes National Park entrance to the marked Kaʻū Desert Trailhead pullout between Mile Markers 38 and 39. Hike 0.85 mi south across crunchy black basalt, yellow-gray ash dunes, and scattered ʻōhiʻa straight to the open-air NPS display shelter protecting the preserved footprints.",
+        "notes": "Kīlauea's deadly November 1790 steam blast swept across warriors marching against Kamehameha, casting hundreds of footsteps into rain-hardened ash. Tour buses skip this quiet outer stretch of wind and open flats.",
+        "gearTips": "Sturdy hiking shoes, windbreaker, 2L water, sun protection, and NPS pass (or backcountry permit if continuing 7+ miles onward to Mauna Iki and Hilina Pali).",
+        "secondaryCoords": "HI-11 Kaʻū Desert Trailhead pullout (MM 38–39): 19.36861, -155.36731",
+        "warning": "Stay on marked trail off fragile ash crust; check NPS air alerts for volcanic SO2 vog.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.90056,
+          20.17167
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-09-lapakahi-ancient-fishing-village",
+        "order": 9,
+        "title": "Lapakahi Ancient Coastal Fishing Village",
+        "region": "Big Island",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "600-year-old coastal stone village & salt pans • Calm coral snorkeling cove • Quiet North Kohala headland",
+        "directions": "From Kawaihae Harbor on the northwestern Big Island, drive 12.2 mi north along scenic ʻAkoni Pule Hwy (HI-270) past Māhukona to the clearly signed Lapakahi State Historical Park entrance on the makai (west) side. Drive down the short paved access road to the shaded parking lot (open daily 8:00 AM–4:00 PM, free admission) and walk the 1.0-mi self-guided coastal loop through dry-stacked basalt walls.",
+        "notes": "Inhabited for six centuries, Lapakahi preserves dry-stacked fishing shrines, basalt salt pans, and stone kōnane boards beside clear coral water. Snorkel the calm morning cove—respect kapu walls, check swell, and note 4 PM gate lock.",
+        "gearTips": "Trail shoes for uneven dry-stone paths, sun hat, snorkel gear for calm mornings in the MLCD cove, and plenty of water.",
+        "secondaryCoords": "HI-270 Lapakahi entrance turnoff: 20.17528, -155.89722",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.47751,
+          19.81139
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-10-lake-waiau-mauna-kea-alpine",
+        "order": 10,
+        "title": "Lake Waiau & Mauna Kea Alpine Trail",
+        "region": "Big Island",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Alpine Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "13,020-ft sacred permafrost alpine lake • One of America's highest lakes • Cinder cone above cloud deck",
+        "directions": "From Daniel K. Inouye Hwy (HI-200 / Saddle Rd) near Mile Marker 28, turn north onto Mauna Kea Access Rd and drive 6.2 mi up to the Onizuka Visitor Information Station (9,200 ft) to acclimatize for 45–60 minutes. Engage 4-Low in a true 4WD vehicle and climb 7.8 mi up the steep unpaved-then-paved summit road to the signed Lake Waiau Trailhead parking area (13,000 ft), then hike 0.7 mi across thin alpine air to the crater rim overlooking the lake.",
+        "notes": "Perched on permafrost inside Puʻu Waiau, Hawaiʻi's lone natural alpine lake is deeply sacred to Native Hawaiians. Walk slowly in 40% thinner oxygen and admire the water respectfully from back off the shoreline—never wade in.",
+        "gearTips": "True 4WD with low-range (checked by rangers at VIS for safe brake-saving descent), down puffer jacket & beanie (freezing even in July), 2L water, and sunblock for intense UV.",
+        "secondaryCoords": "Onizuka Visitor Information Station (9,200 ft): 19.75992, -155.45611",
+        "warning": "4WD only—acclimatize 45 min at 9,200 ft, descend in 4-Low for brakes; stay off sacred shore.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.53177,
+          20.95282
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-11-waihee-ridge-trail-maui",
+        "order": 11,
+        "title": "Waiheʻe Ridge Cloud-Forest Spine",
+        "region": "Maui",
+        "category": "OVERLOOK",
+        "categoryLabel": "Ridge & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 1,560-ft climb into West Maui cloud forest • Makamakaʻole Falls views • Free Nā Ala Hele hogback",
+        "directions": "From Kahului/Wailuku, drive north on Kahekili Hwy (HI-340) past Waiheʻe to Mile Marker 6.9 and turn mauka (left) onto Maluhia Rd directly opposite Mendes Ranch. Follow the narrow paved road 0.9 mi uphill past Camp Maluhia to the upper State Nā Ala Hele parking lot (gate open 7:00 AM–7:00 PM) and hike 2.5 mi one-way (1,560 ft gain) up concrete switchbacks and cloud-draped ridge stairs to Lanilili Peak.",
+        "notes": "Climbing fast out of kukui and guava woods onto a lush hogback dropping 1,000 ft on both sides, Waiheʻe rewards early risers. Hit the 7:00 AM gate before the small lot fills and trade-wind clouds swallow the view (watch slick clay).",
+        "gearTips": "Deep-lugged mud boots (wet red clay gets ridiculously slick), trekking poles, light rain shell, and 2L water.",
+        "secondaryCoords": "Lanilili summit viewing platform: 20.94621, -156.55182",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.25021,
+          20.71452
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-12-sliding-sands-haleakala-crater",
+        "order": 12,
+        "title": "Sliding Sands (Keoneheʻeheʻe) to Haleakalā Crater",
+        "region": "Maui",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Volcanic Crater Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "2,500 ft below Haleakalā's rim in cinder desert • Rare silverswords & nēnē • Reservable NPS crater cabins",
+        "directions": "From Kahului, take HI-37 to HI-377 and wind up Haleakalā Hwy (HI-378) ~37 mi to the Haleakalā Visitor Center lot at 9,740 ft (note: sunrise vehicle entry 3:00–7:00 AM requires advance Recreation.gov reservation; daytime entry needs only park pass). Step straight onto the signed Keoneheʻeheʻe (Sliding Sands) Trail descending 4.0 mi to the crater floor—or hike 11.2 mi through-route out Halemauʻu Switchbacks.",
+        "notes": "The summit lot only hints at Haleakalā—dropping 2,500 ft down red cinder onto the silent caldera floor is pure magic. Book Hōlua, Palikū, or one of three 1937 crater cabins six months out for pitch-dark stargazing.",
+        "gearTips": "Gaiters for loose volcanic cinders, insulated layers for freezing 30°F crater nights, 3L water (zero water until filtered sources at cabins), and sun protection for intense 10,000-ft UV.",
+        "secondaryCoords": "Ka Luʻu o ka ʻŌʻō cinder cone crater floor: 20.71812, -156.21241",
+        "warning": "NPS permit mandatory overnight; steep thin-air climb out over ash, never touch silverswords.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.05671,
+          20.67832
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-13-waimoku-falls-pipiwai-trail",
+        "order": 13,
+        "title": "Waimoku Falls via Pīpīwai Bamboo Gorge",
+        "region": "Maui",
+        "category": "WATERFALL",
+        "categoryLabel": "Rainforest Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "400-ft waterfall down a sheer black lava wall • Clacking elevated bamboo boardwalk • Giant trailside banyan",
+        "directions": "Drive Hāna Hwy (HI-360) 10 mi past Hāna town to Mile Marker 42 and turn into the Kīpahulu District of Haleakalā National Park (national park pass required). Park at the Kīpahulu Visitor Center lot and hike 2.0 mi uphill (650 ft gain) along the well-marked Pīpīwai Trail past Makahiku Falls overlook, the giant banyan tree, and dense bamboo forests straight to the legal viewing barrier below Waimoku Falls.",
+        "notes": "East Maui's tallest legally accessible waterfall drops straight down dark basalt inside Haleakalā NP. Camp at oceanfront Kīpahulu or start early from Hāna to stroll the clacking bamboo boardwalk solo before midday vans arrive.",
+        "gearTips": "Grippy mud-capable hiking shoes, mosquito repellent, light rain shell, 1.5L water, and dry bag for camera gear in waterfall mist.",
+        "secondaryCoords": "Kīpahulu Visitor Center trailhead parking: 20.65802, -156.05941",
+        "warning": "Obey NPS falls barrier—falling 400-ft boulders kill; skip swollen streams in heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.08252,
+          20.65481
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-14-alelele-falls-kipahulu",
+        "order": 14,
+        "title": "Alelele Falls (Piʻilani Backside Gorge)",
+        "region": "Maui",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Jungle Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft falls on Maui's quiet backside coast • Free Haleakalā strip off tour-van route • Short boulder-hop walk",
+        "directions": "Continue southwest past Hāna town and the main Kīpahulu Visitor Center along remote Piʻilani Highway (HI-31) roughly 3.5 mi to the white concrete Alelele Bridge between Mile Markers 38 and 39 near Lelekea Bay. Pull cleanly off the narrow shoulder without blocking the single-lane road, step onto the unmarked mauka (mountain-side) footpath right at the bridge edge, and rock-hop 0.25 mi upstream through mossy boulders and bamboo to the 50-ft falls.",
+        "notes": "While Road-to-Hāna vans pack front-side waysides, Alelele sits free and quiet on East Maui's drier southern strip. Trade-wind showers send it roaring into a cool basalt pool, tapering to a gentle trickle during dry spells.",
+        "gearTips": "Grippy water-capable trail shoes for slick stream cobbles, mosquito repellent, quick-dry towel, and verify vehicle clearance/rental rules before driving Piʻilani Hwy past Kīpahulu.",
+        "secondaryCoords": "Alelele Bridge roadside turnout (HI-31 MM 38–39): 20.65242, -156.08214",
+        "warning": "Check Piʻilani Hwy rockfalls (voids standard rentals); skip gorge in rain, don't drink water.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.41961,
+          20.59901
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-15-hoapili-trail-la-perouse-lava",
+        "order": 15,
+        "title": "Hoapili Trail (King's Highway) & 1790 Lava Coast",
+        "region": "Maui",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Trail & Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "1800s stone 'King's Highway' across 1790 lava • Ancient fishing village walls • La Pérouse spinner dolphins",
+        "directions": "From Kīhei/Wailea, drive south on Mākena Alanui / Mākena Rd past Big Beach into the ʻĀhihi-Kīnaʻu Natural Area Reserve and follow the narrow paved road to its dead-end gravel lot at La Pérouse Bay (free, gates typically close early evening). Step onto the signed Hoapili Trail at the south end of the lot and hike 2.0 mi east across razor-sharp black ʻaʻā lava past ancient stone walls to Hanamanioa Lighthouse Point and Kanaio Beach.",
+        "notes": "Dry-stacked basalt curbstones built under Governor Hoapili still cut cleanly across Haleakalā's youngest 1790 lava flow. Start by 7:00 AM before midday glare bakes the shadeless rock, stay off stone ruins, and skip swimming inside the reserve.",
+        "gearTips": "Stiff-soled hiking boots (never flip-flops—razor ʻaʻā lava shreds soles and skin), 2.5L water, sun hat, and binoculars for offshore dolphins and whales in winter.",
+        "secondaryCoords": "Hanamanioa Point coastal headland: 20.57642, -156.41021",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.00369,
+          20.78862
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-16-waianapanapa-sea-caves-kings-trail",
+        "order": 16,
+        "title": "Waiʻānapanapa Sea Caves & Piʻilani King's Trail",
+        "region": "Maui",
+        "category": "SCENIC",
+        "categoryLabel": "Sea Caves & Lava Coast",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Spring-fed lava-tube caves & ocean blowhole • Coastal Piʻilani King's Trail • Jet-black volcanic beach",
+        "directions": "From Hāna Hwy (HI-360) near Mile Marker 32 just north of Hāna town, turn makai onto Waiʻānapanapa Rd and follow it 0.5 mi to the state park gate (advance online reservation at GoStateParks strictly required for all non-residents). Beyond Pāʻiloa Black Sand Beach, explore the signed freshwater lava-tube cave inland and hike 1.5 mi south along the jagged coastal Ke Ala Loa O Maui (King's Trail) past sea arches and blowholes.",
+        "notes": "Look past the black sand beach to wander the ancient stone coastal trail south past sea arches, blowholes, and heiau stonework. Inland, descend mossy steps into the cool freshwater lava-tube cave of Princess Popoalaea.",
+        "gearTips": "Advance GoStateParks reservation printout/QR (zero cell reception at gate), sturdy hiking shoes for jagged cliff lava, headlamp for sea-cave alcoves, and rain shell.",
+        "secondaryCoords": "Piʻilani King's Trail southern sea arches & blowhole: 20.78242, -155.99851",
+        "warning": "Online reservations mandatory for non-residents; violent surf, slick caves, open blowholes.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.33252,
+          20.68051
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-17-polipoli-spring-redwood-forest",
+        "order": 17,
+        "title": "Polipoli Spring 4WD Redwood Forest & CCC Cabin",
+        "region": "Maui",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Fog Forest",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,200-ft redwood & cedar woods on Haleakalā • 1930s CCC wood-stove cabin • Bi-coastal sunset above clouds",
+        "directions": "From Pukalani/Kula on Haleakalā Hwy (HI-37), turn left onto HI-377 for 0.3 mi, then turn right uphill onto Waipoli Rd and climb 10.0 mi past switchbacks and the Kula Lavender Farm. At the cattle guard, pavement transitions to a steep, deeply rutted 3.5-mi dirt forest road (officially 4WD-only) climbing straight into Polipoli Spring State Recreation Area; hike the 1.7-mi Redwood Trail down through big redwoods.",
+        "notes": "Planted by the CCC in the 1930s, misty Polipoli feels like Northern California until clouds part to reveal Kahoʻolawe and Lānaʻi below. Verify live DLNR status first—storm damage has kept Polipoli closed for long stretches.",
+        "gearTips": "High-clearance 4WD (mandatory past the cattle guard—2WD can park below and hike Boundary Trail), warm fleece & sleeping bag (nights dip to 38°F), and hiking boots for slick pine needles.",
+        "secondaryCoords": "End of pavement / Waipoli cattle guard: 20.69241, -156.34012",
+        "warning": "Verify live DLNR closure status first; upper Waipoli Rd is rutted 4WD clay—treat all water.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.51221,
+          20.80352
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-18-lahaina-pali-historic-trail",
+        "order": 18,
+        "title": "Lāhainā Pali Historic Cobblestone Ridge",
+        "region": "Maui",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Ridge Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "200-year-old stone horse trail over West Maui cliffs • Winter humpback watching from 1,500 ft • Legal traverse",
+        "directions": "From Central Maui near Māʻalaea, follow Honoapiʻilani Hwy (HI-30) just past the Kuihelani Hwy (HI-380) junction to the signed dirt Māʻalaea trailhead spur on the mauka side (2WD parks near highway; 4WD drives 0.5 mi up to the upper trailhead lot). Hike 2.5 mi uphill (1,600 ft gain) along the rocky switchbacks to the wind turbines and wide-open saddle views—or run a shuttle to complete the full 5.0-mi point-to-point down to Ukumehame.",
+        "notes": "Original 1800s basalt curbwork climbs arid red cliffs that once linked Lāhainā and Wailuku. Start at dawn with plenty of water for leeward heat and ridge winds—December–April lets you spot dozens of breaching whales in Māʻalaea Bay.",
+        "gearTips": "Sturdy ankle-supporting boots for loose volcanic scree, 3L water (completely exposed with zero shade or water), wind shell for ridge gusts, and binoculars in whale season.",
+        "secondaryCoords": "Western Ukumehame Trailhead (HI-30 past tunnel): 20.78531, -156.56812",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.59497,
+          22.18561
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-19-hanakapiai-falls-kalalau-trail",
+        "order": 19,
+        "title": "Hanakāpīʻai Falls (Nā Pali Jungle Amphitheater)",
+        "region": "Kauai",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "300-ft falls in a fern-walled Nā Pali valley • First 2 mi of Kalalau plus creek climb • Bamboo & wild ginger",
+        "directions": "Drive north on Kūhiō Hwy (HI-560) past Hanalei to its terminus at Hāʻena State Park / Kēʻē Beach (advance GoHāʻena entry/parking permit or North Shore Shuttle reservation strictly required for non-residents). Hike 2.0 mi along the cliffside Kalalau Trail to Hanakāpīʻai Beach, then turn inland up the rocky, unmarked-in-places 2.0-mi valley trail (8.0 mi round-trip) crossing the stream multiple times straight to the 300-ft falls.",
+        "notes": "Hiking inland to 300-ft Hanakāpīʻai Falls is 100% legal on a Hāʻena State Park day entry reservation. Past the beach, boulder-hop through wild ginger, guava, and dense bamboo tunnels straight into the dripping amphitheater.",
+        "gearTips": "Grippy mud-capable trail runners (expect wet feet on rock-hop crossings), trekking poles, 2.5L water, bug repellent, and GoHāʻena reservation booked 30 days ahead.",
+        "secondaryCoords": "Kēʻē Beach / Kalalau Trailhead: 22.22171, -159.58282",
+        "warning": "Never swim at Hanakāpīʻai Beach (deadly rips); skip rising brown stream and watch rockfall.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.67081,
+          22.15282
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-20-awaawapuhi-trail-napali-overlook",
+        "order": 20,
+        "title": "Awaʻawapuhi Trail Knife-Edge Nā Pali Overlook",
+        "region": "Kauai",
+        "category": "OVERLOOK",
+        "categoryLabel": "Ridge & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Knife-edge ridge 2,500 ft straight over Nā Pali • Fluted twin hanging valleys • Quieter than Kalalau Lookout",
+        "directions": "From Waimea on HI-50, climb Waimea Canyon Dr / Kōkeʻe Rd (HI-550) 17.0 mi past Waimea Canyon lookouts and Kōkeʻe Lodge to the signed Awaʻawapuhi Trailhead gravel lot on the left just past Mile Marker 17 and a yellow gate (State Park parking fee for non-residents). Hike 3.1 mi downhill (1,600 ft descent) through native koa and ʻōhiʻa forest straight to the narrow cliffside ridge terminus.",
+        "notes": "Trade Kalalau Lookout crowds for a narrow spine hanging between two uninhabited valleys plunging 2,500 feet into surf. Save half your water and legs—this upside-down trail ends with a steady 1,600-ft red-clay climb back up.",
+        "gearTips": "Deep-lugged trail shoes (Kauai red dirt turns slick as wet grease after showers), trekking poles, 2.5L water, and light wind layer.",
+        "secondaryCoords": "HI-550 MM 17 Awaʻawapuhi Trailhead lot: 22.14131, -159.64862",
+        "warning": "Sheer unfenced 2,000-ft drops past the wooden rail—never scramble onto the crumbly fin.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.66121,
+          22.10422
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-21-waipoo-falls-canyon-trail",
+        "order": 21,
+        "title": "Waipoʻo Falls Rim & Canyon Trail (Waimea)",
+        "region": "Kauai",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Rim Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Trail ends right atop the 800-ft Waimea drop • Red canyon walls & valley views • Upper wading pool 100 yd back",
+        "directions": "From Waimea, drive ~13.5 mi north up Waimea Canyon Dr (HI-550) to the Puʻu Hinahina Lookout lot (or turn right onto rough dirt Halemanu Rd 0.5 mi past Mile Marker 14 if driving high-clearance). From Puʻu Hinahina, follow the signed Cliff Trail / Canyon Trail connector 1.7 mi across red-dirt pine ridges and steep roots down to the top brink of 800-ft Waipoʻo Falls.",
+        "notes": "Highway pullouts only show Waipoʻo as a white thread across the gorge, while Canyon Trail puts you right on the red-basalt rim. Pause 100 yards before the brink at a sweet rocky wading pool fed by a small 15-ft upper cascade.",
+        "gearTips": "Trail shoes you don't mind staining permanently red with Kauai iron-rich clay, trekking poles, 2L water, and windbreaker.",
+        "secondaryCoords": "Puʻu Hinahina Lookout trailhead lot: 22.09171, -159.66332",
+        "warning": "Unfenced 800-ft drop at the falls lip—stay back from wet mossy rock and avoid heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.59418,
+          22.15635
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-22-alakai-swamp-kilohana-overlook",
+        "order": 22,
+        "title": "Alakaʻi Swamp Boardwalk & Kilohana Overlook",
+        "region": "Kauai",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Montane Bog Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "4,000-ft cloud-forest bog boardwalk • Rare crimson ʻiʻiwi & dwarf ʻōhiʻa • Sudden cliff drop over Hanalei Bay",
+        "directions": "Drive Waimea Canyon Dr / Kōkeʻe Rd (HI-550) all the way to its dead-end past Kalalau Lookout at Puʻu o Kila Lookout (check current road status if last mile is gated—walk the scenic paved mile if closed). Follow the muddy Pihea Trail east 1.8 mi along the Kalalau rim, then turn right onto the Alakaʻi Swamp Trail boardwalk for 1.7 mi (7.0 mi round-trip) across the wet mountain bog to Kilohana Overlook.",
+        "notes": "High inside Kauai's wettest caldera, chicken-wired planks float over rare sundews and stunted moss-wrapped ʻōhiʻa. Hit Kilohana Overlook early before fog drops to 20 ft, and stay strictly on planks off fragile bog plants.",
+        "gearTips": "Waterproof mud boots or trail runners you'll rinse afterward, trekking poles (essential on slick clay stair sections), rain jacket, warm layer, and binoculars for native birds.",
+        "secondaryCoords": "Pihea Trailhead / Puʻu o Kila Lookout: 22.13356, -159.62593",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.76531,
+          22.08332
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-23-polihale-state-park-barking-sands",
+        "order": 23,
+        "title": "Polihale State Park (Barking Sands & Nā Pali End)",
+        "region": "Kauai",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Coastal Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7 mi of wild dunes where Nā Pali hits the sea • Ancient heiau & Queen's Pond • Remote 5-mi 4WD haul road",
+        "directions": "From Waimea on Kauai's west side, drive west on Kaumualiʻi Hwy (HI-50) past Kekaha and the Pacific Missile Range Facility until the pavement ends at the Polihale State Park dirt cane-haul road. Drive slowly 5.0 mi north over deeply potholed dirt, washboards, and soft coastal sand spurs straight to the beach pavilions and dunes beneath the start of the sheer Nā Pali sea cliffs.",
+        "notes": "Hawaiʻi's longest wild beach meets the abrupt end of the Nā Pali cliffs in hot golden dunes and dark starry skies. Camp with a State Parks permit and swim strictly inside reef-sheltered Queen's Pond on calm summer mornings.",
+        "gearTips": "High-clearance 4WD (do NOT drive onto soft beach sand without airing down to 15 psi and carrying shovel/traction boards), sun canopy, 3+ gallons water, and park camping permit if overnighting.",
+        "secondaryCoords": "HI-50 end-of-pavement cane road turnoff: 22.02512, -159.76041",
+        "warning": "Rentals ban this 4WD road ($500+ tows, floods in rain); violent rips outside Queen's Pond.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.41282,
+          21.88941
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-24-mahaulepu-heritage-coastal-trail",
+        "order": 24,
+        "title": "Mahāʻulepū Heritage Trail & Lithified Sea Cliffs",
+        "region": "Kauai",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Coast & Sea Arches",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Kauai's last wild South Shore coast • Fossilized sandstone dunes & sea arches • Gillin's Beach with zero resorts",
+        "directions": "From Poʻipū on Kauai's South Shore, park at the public Shipwreck Beach lot beside the Grand Hyatt, walk east across the sand, and climb the rocky headland path onto the signed Mahāʻulepū Heritage Trail. Hike 2.0 mi east along wind-carved sandstone sea cliffs, blowholes, and quiet coves out to Punahoa Point and Gillin's Beach (note: stay strictly on public coastal trail corridors—Makauwahi Cave Reserve inland closed permanently to the public on Oct 31, 2024).",
+        "notes": "Crossing cemented Pleistocene sand dunes past sea arches, turtle coves, and old heiau walls, this 2-mile cliff trail stays resort-free. Note inland Makauwahi Cave closed permanently in Oct 2024—enjoy the open coast only.",
+        "gearTips": "Sturdy closed-toe shoes for jagged coastal lithified limestone, 2L water (exposed sunny trade-wind cliffs), sun hat, and binoculars for winter humpbacks.",
+        "secondaryCoords": "Shipwreck Beach trailhead start: 21.87821, -159.42942",
+        "warning": "Makauwahi Cave is closed private land—honor gates; watch undercut cliffs and rough surf.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -159.66462,
+          21.95208
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-25-paulaula-russian-fort-elizabeth",
+        "order": 25,
+        "title": "Pāʻulaʻula (1817 Russian Fort Elizabeth Ruins)",
+        "region": "Kauai",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Fortress",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Star-shaped 1817 stacked-lava coastal fort • Built for King Kaumualiʻi & Russia • Waimea mouth & Niʻihau views",
+        "directions": "From Līhuʻe, drive ~23 mi west along Kaumualiʻi Hwy (HI-50) toward Waimea; just before crossing the Waimea River bridge near Mile Marker 22, turn left (makai) directly into the signed Pāʻulaʻula / Russian Fort Elizabeth State Historical Park paved lot. Walk 200 yards past the Visitor Center to explore the entire dry-stacked basalt star-fort perimeter.",
+        "notes": "An 1816 alliance between Kauai's King Kaumualiʻi and a Russian-American agent built this 450-ft star-shaped stone fort near Cook's landing site. Stroll the grassy bastions at dusk for Niʻihau views—don't climb the 200-yr walls.",
+        "gearTips": "Walking shoes for uneven basalt rubble paths, sun hat, water, and camera for sunset silhouettes of Niʻihau across the channel.",
+        "secondaryCoords": "HI-50 Waimea River mouth turnout: 21.95321, -159.66542",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.28251,
+          21.57528
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-26-kaena-point-natural-area-reserve",
+        "order": 26,
+        "title": "Kaʻena Point Natural Area Reserve (Roadless Tip)",
+        "region": "Oahu",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Coast & Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Roadless western Oahu tip on 1898 rail grade • Nesting Laysan albatrosses & monk seals • 40-ft winter spray",
+        "directions": "From Honolulu, drive H-1 West onto Farrington Hwy (HI-93) past Waiʻanae and Mākaha all the way to the paved dead-end parking lot at Keawaʻula Beach (Yokohama Bay). Step past the concrete vehicle barriers onto the flat coastal dirt track following the old railroad bed 2.7 mi northwest around tidepools, sea arches, and wave-carved cliffs straight through the predator-proof fence gate into Kaʻena Point NAR.",
+        "notes": "Even on Oahu, this basalt cape stays completely roadless, sheltering monk seals and nesting albatrosses (Nov–June) behind fenced dunes. Spot old narrow-gauge railway spikes and stone culverts along the 2.5-mile cliff walk.",
+        "gearTips": "Sturdy walking shoes, 2.5L water (completely exposed—zero shade or water along the 5.4-mi round-trip), binoculars for albatross and humpbacks, and pack nothing valuable in parked car.",
+        "secondaryCoords": "Yokohama Bay / West trailhead parking: 21.55631, -158.24852",
+        "warning": "Leave cars empty at Yokohama (break-ins); stay 50+ ft from seals/birds, watch sneaker waves.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.17391,
+          21.41112
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-27-maili-pillbox-puu-o-hulu",
+        "order": 27,
+        "title": "Māʻili Pillbox Ridge (Puʻu O Hulu WWII Bunkers)",
+        "region": "Oahu",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Four WWII concrete bunkers on an 856-ft ridge • Waiʻanae & Mount Kaʻala views • Quieter Leeward Oahu hike",
+        "directions": "From Honolulu, drive H-1 West onto Farrington Hwy (HI-93) through Nānākuli into Māʻili and turn right (mauka) onto Kaukama Rd. Drive ~0.25 mi to near the 9th streetlamp post, park legally along the residential curb without blocking driveways, and follow the well-worn dirt trail climbing 0.9 mi (700 ft gain) up the dry, rocky western spine past all four concrete bunkers.",
+        "notes": "Built in 1941–42 as artillery fire-control posts scanning the western channel, these bunkers sit far quieter than Lanikai Pillbox. Climb at sunrise to dodge leeward heat, watch loose rocky drops, and leave cars empty on Kaukama Rd.",
+        "gearTips": "Grippy trail shoes for loose dry gravel switchbacks, 1.5L water, sun hat, headlamp if hiking for sunrise/sunset, and leave parked car completely empty.",
+        "secondaryCoords": "Kaukama Rd trailhead curb access: 21.40472, -158.17261",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.72321,
+          21.32022
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-28-kuliouou-ridge-summit-trail",
+        "order": 28,
+        "title": "Kuliʻouʻou Ridge Summit Trail (Nā Ala Hele)",
+        "region": "Oahu",
+        "category": "OVERLOOK",
+        "categoryLabel": "Koʻolau Summit Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Legal Nā Ala Hele climb to 2,000-ft Koʻolau crest • Fragrant Cook pines & cloud forest • Waimānalo Bay views",
+        "directions": "From Honolulu, drive east on H-1 / Kalanianaʻole Hwy (HI-72) into East Honolulu / Hawaiʻi Kai and turn left (mauka) onto Kuliʻouʻou Rd. Wind 1.0 mi deep into the residential valley, turn right onto Kālaʻau Pl, park respectfully along legal street curbs without blocking driveways, and step onto the marked State Nā Ala Hele Kuliʻouʻou Ridge Trailhead at the dead-end cul-de-sac (4.7 mi round-trip, 1,750 ft gain).",
+        "notes": "Skip illegal stairs and $1,000 fines—this maintained state trail climbs dry Cook pine switchbacks and logged stairs straight onto the breezy Koʻolau knife-edge gazing down on Waimānalo Bay and Rabbit Island.",
+        "gearTips": "Lugged boots (final 0.5 mi below the summit stays muddy year-round), trekking poles, 2L water, and light wind shell for cool trade winds atop the pali.",
+        "secondaryCoords": "Kālaʻau Pl Nā Ala Hele trailhead: 21.31331, -157.72202",
+        "warning": "Strict Kālaʻau Pl parking rules (arrive pre-7:30 AM); sheer drops off the narrow summit.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.17582,
+          21.55441
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-29-peacock-flats-kealia-trail",
+        "order": 29,
+        "title": "Peacock Flats & Kuaokalā Backcountry Camp",
+        "region": "Oahu",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Permitted 4WD mountain camp in Mokulēʻia • Shaded eucalyptus near Cold War Nike sites • North Shore ridge views",
+        "directions": "Permitted 4WD approach (reopened June 8, 2026): secure a mandatory Hawaii DLNR camping or day-use permit in advance and drive a street-legal 4WD vehicle via Farrington Hwy (HI-93) at Yokohama Bay up the guarded US Space Force Kaʻena Point Satellite Tracking Station road into Mokulēʻia / Kuaokalā Forest Reserve straight to Peacock Flats Campground. Foot hikers checking the steep 19-switchback Keālia Trail from Dillingham Airfield MUST verify live Nā Ala Hele status first, as Keālia Trail has periodically been listed Closed/Inactive.",
+        "notes": "Oahu's roughest legal drive-in mountain camp pairs wild peacocks, cool eucalyptus woods, and Kaʻena ridge views near old Nike sites. Reopened June 2026 after Space Force closures—verify DLNR OuterSpatial before rolling up.",
+        "gearTips": "Sturdy trail boots, 3L water (no potable water at camp), DLNR State Forest camping permit printout if overnighting, headlamp, and warm night layer.",
+        "secondaryCoords": "Keālia Trailhead (west of Dillingham Airfield): 21.57551, -158.19502",
+        "warning": "DLNR permit, 4WD, and Space Force screening required; verify Keālia status, skip radar zones.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.81751,
+          21.34152
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-30-judd-trail-jackass-ginger-pool",
+        "order": 30,
+        "title": "Judd Memorial Trail & Jackass Ginger Pool",
+        "region": "Oahu",
+        "category": "WATERFALL",
+        "categoryLabel": "Bamboo Forest & Pool",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "1.3-mi bamboo, Cook pine & banyan loop • Mossy cascade into Jackass Ginger Pool • 10 min from Honolulu",
+        "directions": "From Honolulu, head windward up Pali Hwy (HI-61), take the Nuʻuanu Pali Dr scenic bypass exit just before the tunnel (near Morgan's Corner), and wind 0.8 mi into the wet rainforest valley until you spot the small wooden Nā Ala Hele Judd Trail sign and parallel shoulder pullouts. Hike clockwise across the shallow Nuʻuanu Stream crossing straight to Jackass Ginger Pool and complete the 1.3-mi loop through eucalyptus and bamboo.",
+        "notes": "Built in the 1950s to honor territorial forester Charles Judd, this lush loop packs giant bamboo, wild ginger, and a mossy rock cascade minutes off Pali Highway. Early morning right after a light shower stays quietest.",
+        "gearTips": "Mud-capable shoes (Nuʻuanu gets daily rain), strong mosquito repellent, and keep parked vehicle completely empty.",
+        "secondaryCoords": "Nuʻuanu Pali Dr Nā Ala Hele trailhead: 21.34352, -157.81751",
+        "warning": "Leptospirosis risk—keep head/cuts out of stream; Wed/Sun hunting nearby, leave cars empty.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -157.00691,
+          21.17502
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-31-kalaupapa-overlook-palaau-molokai",
+        "order": 31,
+        "title": "Kalaupapa Overlook & Kaule o Nānāhoa (Molokai)",
+        "region": "Molokai & Lanai",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sea-Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Peer 1,664 ft down Earth's tallest sea cliffs • Bird's-eye view of Kalaupapa Peninsula • Ancient Phallic Rock trail",
+        "directions": "From Kaunakakai on Molokai, head west on Maunaloa Hwy (HI-460) for 3.8 mi, turn right (north) onto Kalae Hwy (HI-470), and climb 7.2 mi through cool ironwood highlands straight to the dead-end parking lot of Pālāʻau State Park (free admission). Follow the flat 0.15-mi shaded forest path straight to the Kalaupapa cliff lookout, and take the short opposite 0.2-mi trail to the ancient basalt monolith Kaule o Nānāhoa.",
+        "notes": "Walled off by nearly 2,000-ft sea cliffs, Kalaupapa served as a forced Hansen's disease settlement from 1866 and stays restricted below. Pālāʻau State Park delivers a legal rim vista over the lighthouse and crashing north swell.",
+        "gearTips": "Light jacket (1,600 ft elevation stays breezy and cool), binoculars to trace the historic Kalaupapa switchback mule trail down the cliff face, and respectful silence.",
+        "secondaryCoords": "Kaule o Nānāhoa (Phallic Rock) short spur: 21.17212, -157.00481",
+        "warning": "Never descend Kalaupapa Cliff Trail—ground entry is closed without state/NPS permit/sponsor.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.92391,
+          21.15252
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-32-waikolu-valley-overlook-kamakou",
+        "order": 32,
+        "title": "Waikolu Valley Overlook & Kamakou Cloud Forest (Molokai)",
+        "region": "Molokai & Lanai",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Cloud Forest",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "10-mi red-clay 4WD to 3,600-ft Waikolu rim • 1820s Sandalwood Measuring Pit • Gateway to Pēpēʻōpae Bog",
+        "directions": "From Kaunakakai, drive 3.8 mi west on HI-460, turn right (north) onto unpaved Maunahui Rd right near the Homelani Cemetery sign (or connect from HI-470 onto Forest Reserve Rd), and climb 9.5 mi uphill in high-clearance 4WD through red-dirt eucalyptus and native rainforest. Stop at the hand-dug Lua Nā Moku ʻIliahi (Sandalwood Pit) en route before parking at the Waikolu Valley Overlook shelter.",
+        "notes": "East Molokai hides rare native cloud forest where crimson ʻapapane flit over 3,000-ft waterfall canyons dropping to the sea. Beyond the overlook, rutted mud climbs 2.5 miles to Kamakou Preserve's 10,000-year-old bog boardwalk.",
+        "gearTips": "True high-clearance 4WD with mud-capable tires (2WD gets hopelessly mired), rain jacket, mud boots, spare tire, and clean boot soles beforehand to prevent Rapid ʻŌhiʻa Death.",
+        "secondaryCoords": "Pēpēʻōpae Bog boardwalk trailhead (Kamakou): 21.11702, -156.90101",
+        "warning": "4WD red clay turns to mire in rain with no cell or tows; scrub boots clean to protect ʻōhiʻa.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.73202,
+          21.16321
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-33-halawa-beach-park-molokai",
+        "order": 33,
+        "title": "Hālawa Bay & Sacred Valley Mouth (Molokai)",
+        "region": "Molokai & Lanai",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Coastal Valley",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "27-mi coastal drive to Molokai's road-end valley • Twin crescent beaches & old taro loʻi • Settled since ~650 AD",
+        "directions": "From Kaunakakai, drive east along Kamehameha V Hwy (HI-450) for 27.5 mi past old coastal fishponds and high sea-cliff overlooks; the final 10 miles narrow to a twisting, cliff-hugging single-lane ribbon dropping steeply into Hālawa Valley. Park at public Hālawa Beach Park right at the highway dead-end beside the twin bays of Kamaʻalaea and Kawili.",
+        "notes": "Twisting hairpins drop into lush cliffs, waterfalls, and twin bays settled continuously since 650 AD. The beach park and shore are public, while hiking inland to 250-ft Moaʻula Falls crosses private land requiring a local cultural guide.",
+        "gearTips": "Full fuel tank in Kaunakakai (zero gas or stores on the entire East End), picnic food, mosquito repellent, and book a local cultural guide ahead if wanting to hike inland to Moaʻula Falls.",
+        "secondaryCoords": "Hālawa Valley ridge scenic pullout: 21.15842, -156.73121",
+        "warning": "Never hike to Moaʻula Falls without a local guide (private land); blind HI-450 curves/rips.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.91802,
+          20.91501
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-34-shipwreck-beach-yogn42-lanai",
+        "order": 34,
+        "title": "Shipwreck Beach (Kaiolohia) & WWII YOGN-42 Hull (Lanai)",
+        "region": "Molokai & Lanai",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Shipwreck & Petroglyphs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "WWII concrete Navy barge YOGN-42 on the reef • 8-mi windswept driftwood beach • Hidden Kukui Point petroglyphs",
+        "directions": "From Lānaʻi City, drive northeast on Keōmuku Hwy (HI-44) for ~8.0 mi down to the coast until pavement ends near the old Federation Camp. Shift into 4WD and turn left (northwest) along the sandy, rutted 2.0-mi coastal track to the Kaiolohia parking turnaround, then walk 0.5 mi northwest along the windswept beach to look across the shallow reef at the concrete hull of YOGN-42.",
+        "notes": "Deliberately grounded on Kalohi Channel shoals after WWII, ferro-concrete barge YOGN-42 still sits upright facing Molokai's cliffs. Before heading out, hike 200 yards inland up red boulders near Kukui Point for crisp petroglyphs.",
+        "gearTips": "High-clearance 4WD Jeep (standard sedans get trapped in soft coastal sand), sturdy sandals/shoes for coral rubble, windbreaker for howling channel trade winds, and 2L water.",
+        "secondaryCoords": "Kukui Point coastal petroglyphs boulder field: 20.91412, -156.91141",
+        "warning": "4WD access (skip soft sand); never swim to wreck—rusted rebar, coral, and fierce currents.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -156.99611,
+          20.87972
+        ]
+      },
+      "properties": {
+        "id": "hi-ag-35-keahiakawelo-garden-of-the-gods-lanai",
+        "order": 35,
+        "title": "Keahiakawelo (Garden of the Gods) 4WD Badlands (Lanai)",
+        "region": "Molokai & Lanai",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Volcanic Badlands",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Wind-carved red dirt & basalt boulders on Lanai • Rough 7-mi 4WD Polihua Rd • Sunset views to Molokai & Oahu",
+        "directions": "From Lānaʻi City, head northwest past the pineapple-era ironwood belt onto unpaved Polihua Rd (true 4WD strictly required—never take a standard car). Bounce ~7.0 mi (35–45 minutes) across deeply rutted rust-red volcanic clay, exposed tree roots, and dusty canyon switchbacks until the trees cut off abruptly at the bare red boulder field of Keahiakawelo.",
+        "notes": "In Hawaiian legend, priest Kawelo burned the plateau bare keeping his sacred hearth lit in a contest with Molokai. Hit it an hour before sunset when slanting light ignites the red boulders—never stack tourist cairns here.",
+        "gearTips": "High-clearance 4WD with good spare tire (flat tires are common on sharp ironwood roots & rocks), 2L water, windbreaker, and headlamp if lingering for sunset.",
+        "secondaryCoords": "Deserted Polihua Beach terminus (further 4 mi down 4WD track): 20.91682, -157.03941",
+        "warning": "Stacking rocks or cairns is kapu; 4WD Polihua Rd turns impassable in rain with zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Hawaii)",
+        "stateCode": "hi"
+      }
+    }
+  ]
+}

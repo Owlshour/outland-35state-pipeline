@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "la_adventure_guide",
+  "metadata": {
+    "title": "Outland Louisiana Adventure Guide",
+    "stateCode": "la",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Louisiana",
+    "regions": [
+      "Kisatchie National Forest & Longleaf Vista",
+      "Tunica Hills & Florida Parishes",
+      "Atchafalaya Basin & Cypress Swamps",
+      "Barataria, Coastal Barrier & Fort Ruins",
+      "North Louisiana — Driskill & Poverty Point"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9992,
+          31.4756
+        ]
+      },
+      "properties": {
+        "id": "la-ag-01-longleaf-vista-little-grand-canyon",
+        "order": 1,
+        "title": "Longleaf Vista Overlook (Kisatchie Hills)",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sandstone Mesa Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Eroded Catahoula sandstone mesas and pine canyons • High-ridge view over the 8,700-acre Kisatchie Hills Wilderness • 1.5-mi rocky bluff loop along sandstone outcrops",
+        "directions": "From I-49 Exit 119 (Derry/Cloutierville), take LA-119 south through Derry for 4.8 mi to the signed Longleaf Trail Scenic Byway (FR 59) turnoff on the right (west). Follow paved FR 59 across rolling pine ridges for 11.2 mi to the Longleaf Vista Recreation Area parking lot and bluff trailhead.",
+        "notes": "Flat-topped mesas, white Catahoula sandstone outcrops, and longleaf pine canyons drop off the ridge—terrain nobody expects in Louisiana. Late-afternoon sun lights the bluffs along the 1.5-mi loop, where red-cockaded woodpeckers nest.",
+        "gearTips": "Grippy trail shoes for loose sandy rock, plenty of water (no potable tap at the trailhead), and bug spray in warmer months.",
+        "secondaryCoords": "Kisatchie Bayou Sandstone Rapids (6 mi SW): 31.44500, -93.09300",
+        "warning": "Unfenced sandstone bluff drops; timber rattlers and copperheads bask on warm ledges spring and fall.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.093001,
+          31.445001
+        ]
+      },
+      "properties": {
+        "id": "la-ag-02-kisatchie-bayou-sandstone-rapids",
+        "order": 2,
+        "title": "Kisatchie Bayou Sandstone Rapids & Camp",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "WATERFALL",
+        "categoryLabel": "Sandstone Cascades & Camp",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Stepped Catahoula sandstone cascades and creek shoals • Clear sandy swimming holes bordered by white rock ledges and magnolias • Quiet primitive creekside USFS campground off FR 366",
+        "directions": "From Natchitoches, drive south on LA-117 through Kisatchie roughly 24.0 mi to gravel FR 366 (Kisatchie Bayou Rd, ~2.5 mi south of the village of Kisatchie). Turn east onto FR 366 and follow it 3.8 mi (passing FR 321) down to Kisatchie Bayou Recreation Area and the primitive campground above the rock ledges.",
+        "notes": "Kisatchie Bayou tumbles over hard Catahoula sandstone into stepped rock chutes, small rapids, and white swimming sandbars framed by magnolias and beech. The tiny low-fee USFS campground perches right above the shoals.",
+        "gearTips": "Water shoes for slick submerged sandstone, tent or hammock, water filter, and offline maps (no cell signal along FR 366).",
+        "secondaryCoords": "Longleaf Vista Overlook (6 mi NE): 31.47560, -92.99920",
+        "warning": "Kisatchie Bayou flash-floods quickly—skip camping on low sandbars or wading chutes in muddy high flow.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.03395,
+          31.50835
+        ]
+      },
+      "properties": {
+        "id": "la-ag-03-backbone-trail-kisatchie-wilderness",
+        "order": 3,
+        "title": "Backbone Trail & Kisatchie Hills Wilderness",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Ridge Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "7.8-mi ridge traverse through Kisatchie Hills Wilderness • 17-mi overnight loop when linked with the Caroline Dormon Trail • Dispersed ridgetop camping in roadless longleaf pine country",
+        "directions": "From I-49 Exit 119 (Derry), take LA-119 south 4.8 mi to FR 59 (Longleaf Trail Scenic Byway), turn west on FR 59 for 8.5 mi, then turn north onto gravel FR 339 (High Ridge Rd) for 3.2 mi to the unsigned Backbone Trailhead pullout on the left. Follow the white-blazed ridge path south across narrow rocky spines and steep bayou ravines toward the Caroline Dormon junction.",
+        "notes": "Louisiana's toughest backpacking route roller-coasters across roadless longleaf pine sandstone ridges—link with Caroline Dormon Trail for a 17-mi loop. Go Nov–Apr when creeks run and watch sandy washes for wild horse tracks.",
+        "gearTips": "Extra water capacity (upper ridges run dry in summer/fall), water filter, compass or offline GPS, and blaze orange during fall deer gun seasons.",
+        "secondaryCoords": "",
+        "warning": "Dry upper ridges and heavy May–Sep heat; check Kisatchie NF prescribed-burn closures before camping.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.1928,
+          30.9724
+        ]
+      },
+      "properties": {
+        "id": "la-ag-04-wolf-rock-cave-kisatchie",
+        "order": 4,
+        "title": "Wolf Rock Cave (Louisiana's Only Cave)",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Shelter Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Louisiana's only recognized natural cave (30-ft sandstone shelter) • Prehistoric rock shelter • Remote Kisatchie Vernon Unit",
+        "directions": "From Leesville, drive south on US-171 for 8.5 mi to Pickering, turn east onto LA-467 / Johnsonville Rd (Vernon Parish Rd 455) for roughly 6.0 mi, then turn onto sandy forest road FR 403 toward Bundick's Creek. Follow USFS signs and MVUM tracks along FR 403 to the small dirt trailhead clearing, then hike 0.4 mi through longleaf pines down to the sandstone bluff overhang.",
+        "notes": "Erosion carved a 30-ft sandstone shelter beneath iron-cemented caprock—rare rockwork in a river-silt state. Used for millennia by Indigenous hunters and today by boulderers, with distant Fort Polk artillery occasionally rumbling across the pines.",
+        "gearTips": "High-clearance 4WD for deep sugar sand and ruts on FR 403, headlamp for back alcoves, crash pad if bouldering, and tick spray.",
+        "secondaryCoords": "",
+        "warning": "Rutted sandy FR 403 needs high clearance; check Vernon hunt/military closures; disturb no relics.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.9859,
+          31.0131
+        ]
+      },
+      "properties": {
+        "id": "la-ag-05-fullerton-mill-ghost-town-ruins",
+        "order": 5,
+        "title": "Fullerton Mill & Sawmill Ghost Town Ruins",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Sawmill Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete ruins of a 1907–1927 yellow-pine sawmill town • Former company city of 5,000 workers swallowed back by Kisatchie pines • Intact steam boiler pits, dry-kiln rows, and old log-pond dam",
+        "directions": "From Pitkin (LA-10), drive north on LA-399 for 6.0 mi into the Vernon Unit of Kisatchie National Forest to the signed Fullerton Lake Recreation Area entrance (31.01035, -92.98673). Park near the loop trailhead and walk the 1.6-mi Fullerton Mill Loop past the concrete kiln ruins, water-tower footings, and old rail tram grades around the log pond.",
+        "notes": "In 1907 Samuel Fullerton built an electric-lit sawmill city of 5,000 cutting 400,000 board feet a day—until virgin timber ran out in 1927 and it vanished overnight. Mossy dry-kiln rows and turbine pits still line the old pine log pond.",
+        "gearTips": "Sturdy boots for rebar-studded concrete debris, headlamp for shaded boiler pits, and bug spray.",
+        "secondaryCoords": "Fullerton Historic Marker & Entrance: 31.01040, -92.98670",
+        "warning": "Deep open steam-boiler pits, rusted bolts, and crumbling concrete—watch your step and stay off walls.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.52155,
+          31.07306
+        ]
+      },
+      "properties": {
+        "id": "la-ag-06-camp-claiborne-wwii-ghost-base",
+        "order": 6,
+        "title": "Camp Claiborne WWII Ghost Base Ruins",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned WWII Military City",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "WWII base where 500,000 troops trained for D-Day • Crumbling concrete streets, chimneys & bunkers • 65-mi Kisatchie trail system",
+        "directions": "From Alexandria, drive south on US-165 for 17.5 mi to LA-112 just north of Forest Hill. Turn west onto LA-112 and look right away for the Camp Claiborne historic marker and signed Kisatchie National Forest access roads (FR 205 / Claiborne Trailhead) entering the overgrown concrete street grid of the former base.",
+        "notes": "Briefly Louisiana's third-largest city during 1940s Louisiana Maneuvers, training the 82nd and 101st Airborne before returning to forest. Wander the pine-grown tracks past lone brick chimneys, theater pads, bunkers, and curbed tarmac.",
+        "gearTips": "Mountain bike, dual-sport, or hiking boots to cover miles of scattered concrete grids; offline topo map, extra water, and blaze orange during hunting season.",
+        "secondaryCoords": "",
+        "warning": "Shared OHV/dirt-bike trails—watch blind sandy turns; stay out of flooded cisterns and touch no old scrap.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.68924,
+          31.23847
+        ]
+      },
+      "properties": {
+        "id": "la-ag-07-wild-azalea-trail-valentine-lake",
+        "order": 7,
+        "title": "Wild Azalea Trail & Valentine Lake Backcountry",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "National Recreation Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Louisiana's longest continuous footpath (23.8 mi) • Native pink hoary azaleas bloom Mar–Apr • Valentine Lake primitive camps",
+        "directions": "From Alexandria, take US-165 south 8.0 mi to Woodworth, turn west on LA-488 for 11.5 mi, then turn left (south) onto gravel/paved FR 279 (Valentine Lake Rd) for 2.2 mi to Valentine Lake Recreation Area and the northern terminus trailhead of the Wild Azalea National Recreation Trail.",
+        "notes": "Stretching 23.8 miles from Woodworth past Valentine and Kincaid lakes over rolling pine ridges and sandy wooden creek bridges. Aim for late March when native pink hoary azaleas burst into bloom along the mid-trail creek crossings.",
+        "gearTips": "Water filter (creeks flow best winter–spring), trail runners or mountain bike (open to bikes), hammock or tarp setup, and tick repellent.",
+        "secondaryCoords": "Mid-trail creek crossing zone: 31.21324, -92.61570",
+        "warning": "Shared with mountain bikers; check Evangeline Unit deer-hunting dates and wear blaze orange in fall/winter.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.78778,
+          31.8975
+        ]
+      },
+      "properties": {
+        "id": "la-ag-08-gum-springs-ccc-pine-springs",
+        "order": 8,
+        "title": "Gum Springs CCC Stone Springs & Hollow",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "SCENIC",
+        "categoryLabel": "CCC Spring & Pine Hollow",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1930s CCC native-ironstone bathhouse & spring hollow • Natural pine spring seeps in Winn District • Quiet primitive camping",
+        "directions": "From Winnfield, drive west on US-84 for 8.5 mi into the Winn Ranger District of Kisatchie National Forest; the signed entrance road to Gum Springs Recreation Area turns directly off the south side of US-84 into the wooded hollow.",
+        "notes": "Before US-84 was paved, wagons paused here to water horses at sweetgum-shaded seeps; 1930s CCC crews lined the hollow with ironstone shelters. Pack water during winter shutoffs at this peaceful base for Winn District backroads.",
+        "gearTips": "Camp stove, lantern, hammock, and bug spray for humid summer evenings.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.90682,
+          32.08349
+        ]
+      },
+      "properties": {
+        "id": "la-ag-09-saline-bayou-wild-scenic-river",
+        "order": 9,
+        "title": "Saline Bayou Wild & Scenic River (Cloud Crossing)",
+        "region": "Kisatchie National Forest & Longleaf Vista",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild & Scenic Blackwater",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Louisiana's only National Wild & Scenic River • 19-mi blackwater cypress corridor • Cloud Crossing launch & sandbar camps",
+        "directions": "From Goldonna (LA-156/LA-479), drive north on LA-479 for 2.2 mi, turn east onto gravel FR 513 for 2.4 mi to FR 559, and follow USFS signs north roughly 1.0 mi down to Cloud Crossing Campground, the concrete canoe launch, and the Saline Bayou Trailhead.",
+        "notes": "Nineteen houseless miles of tea-colored water winding past bald cypress knees and sandy camp spits. Paddle the 7-mi run below Cloud Crossing in spring when higher water floats smoothly over beaver dams and downed logs (watch submerged stumps).",
+        "gearTips": "Canoe or short, nimble kayak (long touring boats hang up in tight cypress bends), waterproof map, dry bags, spare paddle, and strong mosquito repellent.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5275,
+          30.9765
+        ]
+      },
+      "properties": {
+        "id": "la-ag-10-tunica-hills-north-tract-waterfalls",
+        "order": 10,
+        "title": "Tunica Hills North Tract — Loess Ravine Falls",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "WATERFALL",
+        "categoryLabel": "Loess Bluff Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Steep 200-ft loess-bluff ravines and seasonal waterfalls inside Louisiana • Magnolia, beech, and fern gorges bordering Angola • Remote backcountry creek scrambles off Farrar-Davis Road",
+        "directions": "From St. Francisville, take US-61 north 2.5 mi and turn left (west) onto LA-66 (Tunica Trace) for 14.3 mi toward Angola. Turn right (north) onto gravel Farrar-Davis Rd and follow it roughly 1.5 mi to the LDWF Tunica Hills WMA North Tract check-in station and trailhead. Follow the rough interior ridge-and-ravine loops down into the wooded creek washes (LDWF WMA Access Permit required).",
+        "notes": "Far quieter than Clark Creek across the Mississippi line: 250-ft windblown loess ravines shelter eastern chipmunks, beech-magnolia gorges, and wet-weather waterfalls after winter–spring rain. Sign the LDWF self-clearing kiosk first.",
+        "gearTips": "LDWF WMA Access Permit (or valid LA hunting/fishing license), trekking poles for slick loess-clay climbs, waterproof boots, and offline LDWF topo map.",
+        "secondaryCoords": "",
+        "warning": "Loess walls turn greasy wet; hunting Oct–Feb (wear orange, check LDWF); zero cell signal.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5122,
+          30.9343
+        ]
+      },
+      "properties": {
+        "id": "la-ag-11-tunica-hills-south-tract-camp",
+        "order": 11,
+        "title": "Tunica Hills South Tract — Beech Ravine Camp",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Primitive Loess Bluff Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Primitive tent camping under tall southern magnolias and beech trees • Steep 3.5-mi backcountry ridge loop through loess hollows • Quiet wildlife camp a few miles off the Mississippi River",
+        "directions": "From St. Francisville, take US-61 north 2.5 mi, turn west onto LA-66 for 12.2 mi, then turn left onto Old Tunica Rd / Parker Rd following LDWF signs roughly 1.8 mi to the Tunica Hills WMA South Tract primitive tent-only campground and check-in kiosk.",
+        "notes": "Trade busy St. Francisville RV parks for this cool beech-and-magnolia hollow where owls call off steep silt walls all night. The 3.5-mi interior ridge loop drops into sandy creek beds studded with water-worn agate pebbles.",
+        "gearTips": "LDWF WMA Access Permit, self-contained camp water (no potable spigots), gaiters, and permethrin-treated pants for heavy Tunica ticks.",
+        "secondaryCoords": "",
+        "warning": "Tent-only primitive camping (no RVs/generators); check LDWF hunt closures and wear orange in hunting season.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.47667,
+          30.76111
+        ]
+      },
+      "properties": {
+        "id": "la-ag-12-cat-island-nwr-giant-bald-cypress",
+        "order": 12,
+        "title": "Cat Island NWR — 1,000-Year Champion Cypress",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Champion Tree",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "National Champion Bald Cypress (53-ft girth, largest east of the Sierra) • 1,000+ years old • Low-water refuge drive & 0.6-mi trail",
+        "directions": "From St. Francisville, drive north on US-61 for 2.5 mi, turn west onto LA-66 for 1.8 mi, then turn left (west) onto gravel Cottage Plantation / Cat Island Refuge Rd for 5.0 mi across the low floodplain to the Big Cypress Trail pullout near the low-water bridge. Walk the flat 0.6-mi forest trail to the fluted cypress.",
+        "notes": "Seventeen feet across its hollow buttressed trunk, this 1,000-year-old giant survived 1800s logging only because it was too big and hollow to saw. Plan visits July–December once spring Mississippi River floods recede off the unprotected levee.",
+        "gearTips": "Waterproof boots for muddy river silt, wide-angle lens (a normal lens will not fit the trunk up close), and heavy mosquito repellent.",
+        "secondaryCoords": "Cat Island NWR entrance corridor: 30.75553, -91.52480",
+        "warning": "Refuge roads flood whenever Baton Rouge exceeds ~27 ft (typically Jan–Jun)—check USFWS gate alerts first.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.28483,
+          30.68213
+        ]
+      },
+      "properties": {
+        "id": "la-ag-13-port-hudson-deep-siege-ravines",
+        "order": 13,
+        "title": "Port Hudson Confederate Siege Ravines",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Siege Earthworks",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft wooded loess gorges with intact 1863 siege trenches • Longest siege in US history (48 days) • 6+ mi of ravines & towers",
+        "directions": "From Baton Rouge, drive north on US-61 for 21.0 mi (roughly 14 mi north of Zachary) to the signed entrance of Port Hudson State Historic Site on the west side of US-61. Skip the short roadside pullouts and hike the full 6-mi interior trench loop linking Fort Desperate, Priest Cap, and the steep Commissary Ravine earthworks.",
+        "notes": "Unlike manicured lawn battlefields, Port Hudson reforested over intact 40-ft silt ravines, rifle pits, and artillery parapets from July 1863 (stick to trails; no relic digging). Climb the Fort Desperate tower to see why three assaults stalled.",
+        "gearTips": "Sturdy hiking boots for steep muddy ravine stairs, 2L water, binoculars, and strong bug spray.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1573,
+          30.7675
+        ]
+      },
+      "properties": {
+        "id": "la-ag-14-frickes-cave-sandstone-gorge",
+        "order": 14,
+        "title": "Fricke's Cave Sandstone Hoodoo Gorge",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "SCENIC",
+        "categoryLabel": "Mini-Badlands Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Eroded sandstone spire gorge in Washington Parish pinewoods • White-and-ochre hoodoos carved into fragile Citronelle clay and sandstone • 2.2-mi wooded gorge loop above the Bogue Chitto River",
+        "directions": "From Franklinton, drive south on LA-25 for 6.5 mi to the signed entrance of Bogue Chitto State Park on the west side of the highway (day-use fee applies). Follow the park drive 1.8 mi to the Fricke's Cave Trailhead lot and hike the 2.2-mi Gorge Run / Fricke's Cave loop to the elevated overlook platform above the canyon bowl.",
+        "notes": "Not a true cave, but a 50-ft pine-ringed amphitheater where upland springs carved fragile Citronelle sandstone into white-and-ochre spires (stay strictly on boardwalk/overlooks off crumbly hoodoos). Pair with a Bogue Chitto sandbar paddle.",
+        "gearTips": "Trail shoes, polarized sunglasses, bug spray, and a camera for mid-morning light on the spires.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0227,
+          30.3452
+        ]
+      },
+      "properties": {
+        "id": "la-ag-15-fontainebleau-sugar-mill-ruins",
+        "order": 15,
+        "title": "Fontainebleau 1829 Brick Sugar Mill Ruins",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Antebellum Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Crumbling 1829 brick sugar mill arches & flues • Moss-draped live-oak alley to Lake Pontchartrain • Cane Bayou marsh paddle",
+        "directions": "From Mandeville (US-190 / Causeway approach), drive east on US-190 for 3.2 mi to the Fontainebleau State Park entrance on the south side of the highway. Continue 0.8 mi down the oak-lined park road to the pullout beside the brick ruins, then head south to the Alligator Marsh and Lake Pontchartrain boardwalks.",
+        "notes": "Creole planter Bernard de Marigny built this kiln-fired brick sugar mill in 1829 before debts ended it in 1852 (don't climb the fragile walls). Catch morning lake fog hanging in the oak alley, then kayak nearby Cane Bayou (watch marsh edges for gators).",
+        "gearTips": "Camera for morning fog around the brick arches, kayak if paddling nearby Cane Bayou, and bug spray.",
+        "secondaryCoords": "Cane Bayou kayak launch (1.9 mi E): 30.34350, -89.99120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0376,
+          30.4785
+        ]
+      },
+      "properties": {
+        "id": "la-ag-16-abita-springs-artesian-mineral-well",
+        "order": 16,
+        "title": "Abita Springs Historic Artesian Mineral Well",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "SCENIC",
+        "categoryLabel": "Free Artesian Mineral Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Pressurized artesian mineral well fed by the deep Southern Hills aquifer • 1888 cast-iron spring pavilion where locals still fill water jugs • Direct milepost access to the 31-mi Tammany Trace trail",
+        "directions": "From Covington (I-12 Exit 63B), drive north on US-190 to LA-36, turn east on LA-36 for 3.8 mi into the Abita Springs traffic circle, and park at Abita Springs Trailhead Park on the north side of LA-36. Walk 100 yards past the gazebo to the open-air spring pavilion and flowing artesian spigot.",
+        "notes": "The same deep Southern Hills aquifer that supplies local Abita Beer still pushes alkaline mineral water (faint sulfur hint) up under this 1888 cast-iron pavilion. Fill water jugs free beside the Tammany Trace before heading east.",
+        "gearTips": "Empty glass or BPA-free water jugs, plus a bike if riding the shaded Tammany Trace rail-trail.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.7067,
+          30.3029
+        ]
+      },
+      "properties": {
+        "id": "la-ag-17-pearl-river-wma-honey-island-swamp",
+        "order": 17,
+        "title": "Pearl River WMA — Honey Island & Crawford Landing",
+        "region": "Tunica Hills & Florida Parishes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Swamp & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "35,600 acres of Honey Island cypress swamp and braided river sloughs • Free primitive camping and concrete boat launch at Crawford Landing • Backcountry paddling away from highway airboat tours",
+        "directions": "From Slidell (I-59 Exit 5A / Pearl River), drive east on US-90 roughly 4.5 mi past I-10 toward the West Pearl River, then turn north onto Crawford Landing Rd (follow LDWF Pearl River WMA signs off US-90 / Old Hwy 11). Continue 2.8 mi down the gravel levee road into the bottomlands to Crawford Landing primitive campground and concrete boat ramp (LDWF WMA Access Permit required).",
+        "notes": "Skip loud highway airboat tours and launch from Crawford Landing straight into genuine Honey Island blackwater bayous and cypress brakes. Camp free to barred-owl calls before paddling into Indian Bayou or coastal tidal marshes.",
+        "gearTips": "LDWF WMA Access Permit, canoe or kayak with offline GPS (braided channels all look alike), dry bags, and heavy-duty mosquito net and repellent.",
+        "secondaryCoords": "",
+        "warning": "Braided channels disorient fast—carry GPS, check Pearl gauge (floods 16.5 ft); orange Oct–Feb.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.9002,
+          30.20246
+        ]
+      },
+      "properties": {
+        "id": "la-ag-18-lake-martin-cypress-island-rookery",
+        "order": 18,
+        "title": "Lake Martin & Cypress Island Ancient Rookery",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Cypress Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Flooded bald cypress and water tupelo swamp on the edge of the Atchafalaya • Dense March–June rookery of roseate spoonbills, egrets, and herons • Calm dawn kayak paddling along the north-shore levee",
+        "directions": "From Breaux Bridge (I-10 Exit 109), drive south on LA-328/LA-31 for 2.5 mi, turn right onto LA-353 (Lake Martin Rd) for 3.2 mi, then turn left onto gravel Rookery Rd along the levee perimeter to The Nature Conservancy Cypress Island Preserve trailhead and public west-bank kayak launches.",
+        "notes": "Slide a kayak in 30 minutes before sunrise to beat tour boats: big alligators cruise silently under moss-hung cypress knees while thousands of snowy egrets, herons, and pink roseate spoonbills nest overhead March through June.",
+        "gearTips": "Kayak or canoe, telephoto lens, polarized glasses, dry bag, and mosquito spray.",
+        "secondaryCoords": "",
+        "warning": "Large wild alligators and cottonmouths line every bank; stay outside closed rookery nesting buoys Mar–Jul.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.6096,
+          30.0597
+        ]
+      },
+      "properties": {
+        "id": "la-ag-19-lake-fausse-pointe-cypress-canoe-trail",
+        "order": 19,
+        "title": "Lake Fausse Pointe Backcountry Canoe Trail",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Swamp Kayak & Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "7-mi marked backcountry canoe maze inside the West Atchafalaya Floodway • Boat-in primitive camp pads on remote swamp islands • Black bears, river otters, and flooded cypress sloughs",
+        "directions": "From St. Martinville, take LA-96 east 6.0 mi to Catahoula, turn south onto LA-3083 / West Atchafalaya Basin Protection Levee Rd, and follow signed paved levee roads roughly 12.5 mi southeast to the Lake Fausse Pointe State Park gate. Drive to the boat launch and canoe-trail put-in inside the basin levee.",
+        "notes": "Carved inside the West Atchafalaya Floodway where Chitimacha dugouts once glided, this 7-mi marked PVC canoe loop (mind afternoon open-lake chop and floodway water levels) links remote boat-in swamp island camp pads alive with otters and black bears.",
+        "gearTips": "Kayak or canoe, headlamp for dusk paddling (red gator eyeshine lights up quickly), waterproof map, dry bags, and mosquito headnet.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.67105,
+          30.43266
+        ]
+      },
+      "properties": {
+        "id": "la-ag-20-sherburne-wma-big-alabama-bayou",
+        "order": 20,
+        "title": "Sherburne WMA — Big Alabama Bayou Swamps",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Atchafalaya WMA & Launch",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "44,000-acre Atchafalaya bottomland forest & bayous • Free WMA camping & Big Alabama launch • Muddy timber & levee tracks",
+        "directions": "From Krotz Springs on US-190, drive east 3.5 mi across the Atchafalaya River bridge and turn south onto LA-975 directly into Sherburne WMA. Continue 4.2 mi south on LA-975 past WMA headquarters to the signed Big Alabama Bayou boat launch and primitive camping areas (LDWF WMA Access Permit required).",
+        "notes": "Merging LDWF, USACE, and Atchafalaya NWR into 44,000 acres of palmetto thickets and cypress sloughs. Launch at Big Alabama Bayou for quiet blackwater paddling, or explore South Farm impoundments in winter packed with ducks.",
+        "gearTips": "LDWF WMA Access Permit, high-clearance 4WD for wet clay interior roads, kayak or canoe, offline GPS, and blaze orange during hunting seasons.",
+        "secondaryCoords": "Sherburne WMA interior center: 30.48330, -91.73330",
+        "warning": "Heavy Oct–Feb hunting (check LDWF dates); dirt roads turn to gumbo mud after rain and flood in spring.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.70947,
+          30.40701
+        ]
+      },
+      "properties": {
+        "id": "la-ag-21-indian-bayou-levee-oxbow-camps",
+        "order": 21,
+        "title": "Indian Bayou Levee & Floodway Oxbow Camps",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Free Floodway Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "28,500-acre USACE backcountry tract off I-10/US-190 • Free dispersed levee & oxbow camping • Quiet cypress-flat paddling",
+        "directions": "From I-10 Exit 121 (Butte La Rose) or Exit 115 (Henderson), head north onto the gravel Henderson / West Atchafalaya Protection Levee road or enter via LA-975 / Whiskey Bay toward the signed USACE Indian Bayou Area. Pick up a current map at the USACE kiosk and follow interior gravel roads north to the Oxbow Lake launch.",
+        "notes": "Run by the Army Corps instead of state parks, Indian Bayou trades crowds for 28,500 acres of cypress brakes, oxbows, and free primitive camping. Put in at Oxbow Lake or drive down to Whiskey Bay Landing to paddle Bayou Des Ourses.",
+        "gearTips": "High-clearance 4WD for gravel and muddy floodway roads, kayak, self-contained camp water, offline USACE map, and strong bug repellent.",
+        "secondaryCoords": "Whiskey Bay Basin Launch: 30.36860, -91.62588",
+        "warning": "Active Atchafalaya Floodway—roads submerge in high water (check Butte La Rose gauge); hunting Oct–Feb.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5909,
+          31.06256
+        ]
+      },
+      "properties": {
+        "id": "la-ag-22-old-river-control-structure",
+        "order": 22,
+        "title": "Old River Control Structure & Low Sill Spillway",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Engineering Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "USACE spillway stopping the Mississippi from jumping into the Atchafalaya • Diverts 30% of river flow • Public LA-15 turnouts",
+        "directions": "From Simmesport, take LA-1 north 3.2 mi across the Atchafalaya River to LA-15, turn north on LA-15, and follow the Mississippi River levee highway 16.5 mi past Lettsworth across the Auxiliary Structure, Low Sill Structure, and Sydney A. Murray Hydroelectric Station complex. Use public roadside turnouts along LA-15 only; do not cross security gates.",
+        "notes": "Immortalized in John McPhee's 'The Control of Nature,' these gates keep the Mississippi flowing past Baton Rouge and New Orleans. Pull off LA-15 during spring high water—you can literally feel the levee hum underfoot.",
+        "gearTips": "Binoculars for watching whirlpools and bald eagles feeding on stunned shad below the gates, plus a full gas tank (long, remote levee stretch).",
+        "secondaryCoords": "Old River Auxiliary / River Gauge corridor: 31.07690, -91.59720",
+        "warning": "Critical federal infrastructure—no fence climbing, drones, or trespassing; view from public LA-15 turnouts.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.98183,
+          29.98048
+        ]
+      },
+      "properties": {
+        "id": "la-ag-23-lake-peigneur-1980-salt-mine-sinkhole",
+        "order": 23,
+        "title": "Lake Peigneur 1980 Salt Mine Collapse Sinkhole",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Industrial Disaster Sinkhole",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1980 oil-rig disaster draining a lake into a salt mine • Whirlpool swallowed 11 barges & 65 acres • Now a 200-ft crater lake",
+        "directions": "There is no public launch on the private Jefferson Island / Rip Van Winkle Gardens peninsula. Instead, drive west from New Iberia on LA-14 for 7.5 mi into Delcambre and use the public 4-bay Bayou Carlin Cove Boat Landing (605 S. Railroad St, Delcambre). Launch north up Delcambre Canal (Bayou Carlin) ~3.5 mi into Lake Peigneur and the 1980 collapse basin.",
+        "notes": "In Nov 1980 a Texaco rig punctured the salt mine 1,200 ft below this 10-ft lake, creating a whirlpool that swallowed 11 barges and reversed Delcambre Canal into a 164-ft waterfall—with zero fatalities. Paddle the eerily deep crater lake today.",
+        "gearTips": "Kayak or small boat launched at Bayou Carlin Cove in Delcambre, polarized glasses, and a map of the 1980 collapse rim.",
+        "secondaryCoords": "Bayou Carlin Cove Public Boat Launch (Delcambre): 29.94680, -91.98820",
+        "warning": "Stay on public water/roads off private Jefferson Island dome land; strong Delcambre tides.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.43334,
+          29.90653
+        ]
+      },
+      "properties": {
+        "id": "la-ag-24-attakapas-island-wma-myette-point",
+        "order": 24,
+        "title": "Attakapas Island WMA — Myette Point Wilderness",
+        "region": "Atchafalaya Basin & Cypress Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Swamp Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "28,000-acre boat-only Atchafalaya wilderness island • Zero roads or bridges • Free river sandbar backcountry camping",
+        "directions": "From Franklin (US-90), drive northwest on LA-87 roughly 9.5 mi to the Charenton/Baldwin levee access, turn east onto Martin-Ridge Rd across the West Atchafalaya Protection Levee to the public Myette Point Boat Launch (29.87964, -91.45391). Cross eastward by skiff, canoe, or kayak into the braided Atchafalaya channels to reach Attakapas Island WMA (LDWF WMA Access Permit required).",
+        "notes": "Completely off Louisiana's road grid: cross from Myette Point by skiff or seasoned paddle craft onto shifting river-built sandbars and cypress sloughs holding wild hogs, wide skies, and zero highway noise.",
+        "gearTips": "LDWF WMA Access Permit, motorized skiff or experienced backcountry kayak setup, marine VHF or offline GPS, dry bags, and heavy mosquito protection.",
+        "secondaryCoords": "Myette Point Public Boat Launch (put-in): 29.87964, -91.45391",
+        "warning": "Boat-only access across busy Atchafalaya barge channels and swift flood currents—check Morgan City gauge.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.45556,
+          29.35694
+        ]
+      },
+      "properties": {
+        "id": "la-ag-26-fort-jackson-lower-mississippi-citadel",
+        "order": 26,
+        "title": "Fort Jackson Lower Mississippi Star Citadel",
+        "region": "Barataria, Coastal Barrier & Fort Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Star Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "1822 pentagonal brick fort near the Mississippi mouth • 1862 mortar siege before Farragut ran past • Lone levee drive down LA-23",
+        "directions": "From Belle Chasse (south of New Orleans), drive 49.0 mi south down LA-23 along the Mississippi River levee through Port Sulphur and Buras to Triumph (10 mi north of Venice). Stop at the Fort Jackson Museum & Welcome Center (0.5 mi north of the fort, typically open Mon–Fri) and continue to the exterior fort grounds.",
+        "notes": "Endured ten days of Union 13-inch mortar fire in April 1862 before Admiral Farragut ran past at midnight. Driving skinny LA-23 70 miles below New Orleans feels like the end of the earth, ocean freighters looming right beside mossy brick walls.",
+        "gearTips": "Full fuel tank before leaving Belle Chasse, binoculars for ocean ships passing the levee, sun protection, and strong coastal mosquito spray.",
+        "secondaryCoords": "",
+        "warning": "Check Plaquemines Parish alerts—hurricane repairs cause intermittent interior closures; slick damp masonry.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.94516,
+          29.27304
+        ]
+      },
+      "properties": {
+        "id": "la-ag-28-fort-livingston-grand-terre-island",
+        "order": 28,
+        "title": "Fort Livingston Ruins (Grand Terre Island)",
+        "region": "Barataria, Coastal Barrier & Fort Ruins",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Barrier-Island Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Boat-only 1840s brick fort eroding into the Gulf • Built on Jean Lafitte's Barataria base • Vaulted magazines in the surf",
+        "directions": "From Golden Meadow, follow LA-1 south 29.0 mi across the elevated causeway to Grand Isle. Launch a seaworthy boat or hire a local charter from Bridge Side Marina on the eastern tip of Grand Isle and cross 0.8 mi east across Barataria Pass to the western shore of uninhabited Grand Terre Island, where the brick ruins stand right on the surf line.",
+        "notes": "Built 1841–61 atop pirate Jean Lafitte's former smuggler auction grounds before the 1893 hurricane broke its seawall. Today brown pelicans perch on wave-washed red-brick arches and powder magazines half-buried in Gulf shells.",
+        "gearTips": "Seaworthy boat (do not cross Barataria Pass in a kayak during tidal rips), rugged closed-toe wading shoes for sharp oysters and broken brick, and dry bags.",
+        "secondaryCoords": "Grand Isle east-end boat launch corridor: 29.26150, -89.95600",
+        "warning": "Boat access only across strong Barataria Pass tides; stay off undercut brick arches and check LDWF closures.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0714,
+          29.182
+        ]
+      },
+      "properties": {
+        "id": "la-ag-29-elmers-island-caminada-barrier-spit",
+        "order": 29,
+        "title": "Elmer's Island — Caminada Barrier Spit",
+        "region": "Barataria, Coastal Barrier & Fort Ruins",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild Barrier Island Spit",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1,100+ acres of wild Gulf barrier spit near Grand Isle • Walk-in-only dunes & mangrove backwaters • Surf fishing & shorebirds",
+        "directions": "From Leeville, drive south on LA-1 for 13.5 mi toward Grand Isle; just before the Caminada Pass bridge, turn right (south) onto gravel Elmer's Island Rd (strict 5 mph speed limit) and drive 1.6 mi across salt marsh to the LDWF parking lot at road's end. Park in the designated lot only and walk out to the Gulf beach (LDWF WMA Access Permit required).",
+        "notes": "Across Caminada Pass from Grand Isle's stilt camps, this wild refuge keeps 1,100+ acres of dunes, black mangroves, and lagoons undeveloped. Walk west along shell-strewn surf to wade-fish speckled trout or slip a kayak into backside bayous.",
+        "gearTips": "LDWF WMA Access Permit (or valid LA fishing/hunting license), beach cart for hauling surf rods or kayaks from the lot, sun shade, and non-glass water jugs.",
+        "secondaryCoords": "",
+        "warning": "Walk-in day-use only (no trucks/ATVs on beach, no overnight camping, no glass); storm tides flood the road.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.91091,
+          30.00555
+        ]
+      },
+      "properties": {
+        "id": "la-ag-30-lacassine-nwr-pool-unit-marsh",
+        "order": 30,
+        "title": "Lacassine NWR — 16,000-Acre Freshwater Marsh Pool",
+        "region": "Barataria, Coastal Barrier & Fort Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Freshwater Marsh & Levee Drive",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "16,000-acre diked freshwater marsh loaded with gators • 3-mi gravel Wildlife Drive levee • Spoonbills & waterfowl refuge",
+        "directions": "From Lake Arthur in southwest Louisiana, drive west on LA-14 roughly 11.0 mi into Cameron Parish (or south from I-10 Exit 54 at Welsh via LA-99 and LA-14), then turn south onto Illinois Plant Rd following brown USFWS Lacassine NWR signs to the entrance of the 3-mi Lacassine Pool Wildlife Drive (30.00555, -92.91091).",
+        "notes": "With Barataria boardwalks undergoing multi-year storm rebuilds, this quiet 1940s Cameron Parish impoundment shines. Roll slowly along the 3-mi gravel levee past purple gallinules, pink spoonbills, and big bull alligators—25 miles from Rockefeller.",
+        "gearTips": "Binoculars or spotting scope, full fuel tank before leaving Lake Arthur or Welsh, kayak during open boating months (mid-Mar to mid-Oct), and strong mosquito repellent.",
+        "secondaryCoords": "Lacassine NWR Refuge Headquarters: 29.97187, -92.88898",
+        "warning": "Pool closes to boats mid-Oct–mid-Mar for waterfowl (verify Wildlife Drive); give gators space.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.4831,
+          29.3875
+        ]
+      },
+      "properties": {
+        "id": "la-ag-31-pointe-aux-chenes-island-road-cypress",
+        "order": 31,
+        "title": "Pointe-aux-Chenes & Island Road Ghost Cypress",
+        "region": "Barataria, Coastal Barrier & Fort Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Ghost Forest & Salt Marsh",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Bleached skeletal 'ghost forests' of saltwater-killed bald cypress • Narrow 2.5-mi Island Road causeway barely above open Terrebonne marsh • Redfish kayak maze across 33,480-acre Pointe-aux-Chenes WMA",
+        "directions": "From Houma, drive south on LA-55 for 12.0 mi to Bourg, turn south onto LA-24 and LA-665 (Pointe-aux-Chenes Rd) for 16.5 mi past shrimping marinas into Pointe-aux-Chenes WMA. Turn onto narrow Island Rd (toward Isle de Jean Charles) to the public kayak launch and LDWF self-clearing permit station on the causeway.",
+        "notes": "A narrow 2.5-mi shell causeway threading thousands of bleached saltwater-killed 'ghost cypress' trunks across open Terrebonne marsh. Slide a kayak off the shoulder for tailing redfish and spoonbills while respecting the community at road's end.",
+        "gearTips": "LDWF WMA Access Permit, fishing kayak, tide chart, marine VHF or offline GPS, sun sleeves, and crabbing hand-lines.",
+        "secondaryCoords": "Pointe-aux-Chenes WMA central marsh: 29.41660, -90.45000",
+        "warning": "Island Rd overtops in south winds and high tides—check forecasts; respect private residences.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.8181,
+          29.7286
+        ]
+      },
+      "properties": {
+        "id": "la-ag-32-rockefeller-wildlife-refuge-price-lake",
+        "order": 32,
+        "title": "Rockefeller Refuge — Price Lake Chenier Loop",
+        "region": "Barataria, Coastal Barrier & Fort Ruins",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Chenier Marsh Loop",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "6.5-mi shell levee loop through alligator-packed Chenier marsh • Remote 76,000-acre refuge • Live-oak ridges & crabbing weirs",
+        "directions": "From Creole on LA-82 (Creole Nature Trail), drive east along marsh-lined LA-82 for 22.0 mi through Grand Chenier to Rockefeller Wildlife Refuge Headquarters (29.72950, -92.81790). Continue 0.8 mi west/adjacent on LA-82 to the signed Price Lake Road shell-road entrance and cruise the 3-to-6.5-mi marsh levee loop.",
+        "notes": "Ancient shell beach ridges ('cheniers') barely top open Cameron Parish salt marsh. Cruise Price Lake Road at dusk with windows down as 12-ft bull alligators line the canals, blue crabs crowd wooden weirs, and not another truck passes for hours.",
+        "gearTips": "Full fuel tank (gas stations are 30+ miles apart along LA-82), spare tire for sharp limestone shell, binoculars, crabbing string/net, and heavy mosquito spray.",
+        "secondaryCoords": "Rockefeller Refuge Headquarters: 29.72950, -92.81790",
+        "warning": "Price Lake Rd closes in high tides, storms, and Dec–Feb waterfowl season; give gators space.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.8975,
+          32.42472
+        ]
+      },
+      "properties": {
+        "id": "la-ag-33-driskill-mountain-state-highpoint",
+        "order": 33,
+        "title": "Driskill Mountain — Louisiana Highpoint (535 ft)",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Louisiana's 535-ft highpoint in Bienville pine hills • Ironstone summit clearing & ammo-box register • 1.1-mi timber trail",
+        "directions": "From I-20 Exit 69 (Arcadia), drive south on LA-147 for 5.0 mi, turn right onto LA-507 west for 4.3 mi to Bryceland, then turn left (south) onto narrow paved Mt. Zion Rd for 1.8 mi to Mt. Zion Presbyterian Church on the left. Park neatly in the church lot (do not block services), cross the road to the signed timberland trailhead, and hike 1.1 mi up the sandy pine-and-ironstone trail following orange blazes to the 535-ft summit register.",
+        "notes": "At 535 ft it won't leave you gasping, yet iron-cemented sandstone ridges drop sharply into Bienville Parish hollows. Sign the summit ammo-box logbook and pair the quick walk with the Bonnie & Clyde ambush marker 15 miles north near Gibsland.",
+        "gearTips": "Hiking shoes, tick/chigger spray (heavy in summer pine straw), water, and a pen for the summit register.",
+        "secondaryCoords": "",
+        "warning": "Crosses private timberland open by landowner courtesy—stick strictly to blazes and wear orange Oct–Jan.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.4069,
+          32.6375
+        ]
+      },
+      "properties": {
+        "id": "la-ag-34-poverty-point-world-heritage-earthworks",
+        "order": 34,
+        "title": "Poverty Point — 3,400-Year-Old Mound A",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prehistoric Earthworks",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "UNESCO World Heritage earthworks (~1650 BCE) • 72-ft Mound A & six concentric C-shaped ridges • Ancient continental trade hub",
+        "directions": "From Delhi (I-20 Exit 153), drive north on LA-17 for 11.5 mi to Epps, then turn east onto LA-577 for 4.2 mi to Poverty Point World Heritage Site on the wooded bluff above Bayou Macon. Walk the full 2.6-mi hiking loop across the concentric plaza rings and up the timber stairs onto Mound A.",
+        "notes": "Older than Maya pyramids, hunter-gatherers carried 238,000 cubic meters of earth in baskets to raise 72-ft Mound A in under 90 days (look only—leave artifacts untouched). Walk the 2.6-mi outer ridge trail in low late-afternoon light.",
+        "gearTips": "Walking shoes for the 2.6-mi earthwork loop, sun hat, water, and binoculars on top of Mound A.",
+        "secondaryCoords": "Site Visitor Center & concentric ridges: 32.63570, -91.40670",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2932,
+          31.7075
+        ]
+      },
+      "properties": {
+        "id": "la-ag-35-los-adaes-spanish-presidio-ruins",
+        "order": 35,
+        "title": "Los Adaes — 1721 Spanish Presidio Capital",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1721 Spanish Colonial Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Capital of Spanish Texas for 44 years — located inside Louisiana • Earthwork outline of a 1721 hexagonal timber presidio and Franciscan mission • Quiet 1.5-mi El Camino Real pine-ridge trail",
+        "directions": "From Natchitoches, take LA-6 west for 14.5 mi to Robeline, then turn north onto LA-485 for 1.5 mi to the signed entrance of Los Adaes State Historic Site on the right (6354 LA-485). Walk the 1.5-mi pine-needle footpath tracing the 1721 fort bastions, governor's house site, and mission grounds along El Camino Real.",
+        "notes": "From 1729 to 1773 the capital of Spanish Texas stood right here inside Louisiana, facing French Natchitoches 15 miles east. Stroll the quiet 1.5-mi El Camino Real pine loop past the hexagonal presidio outline (check Mon–Tue hours; no digging).",
+        "gearTips": "Hiking shoes, bug spray for pine-forest ticks, and an offline trail map (verify limited gate hours before driving out).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.9789,
+          32.75853
+        ]
+      },
+      "properties": {
+        "id": "la-ag-36-caddo-lake-oil-city-cypress-derricks",
+        "order": 36,
+        "title": "Caddo Lake — Oil City Cypress & 1911 Oil Boom",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "SCENIC",
+        "categoryLabel": "Drowned Cypress & Oil History",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Louisiana side of the world's largest flooded cypress forest • 1911 Ferry Lake No. 1 (first over-water oil well) • Old piling lanes",
+        "directions": "From Shreveport, drive north on LA-1 for 21.5 mi into Oil City, then turn west at the signed entrance to Earl G. Williamson Park on the north shore of Caddo Lake (on the Louisiana side of the border). Launch a kayak from the public park ramp into the cypress flats of Jeems Bayou and Ferry Lake.",
+        "notes": "Skip Texas state-park crowds on Oil City's historic Louisiana shore, where Gulf Refining drilled the world's first over-water oil well in 1911. Launch at dawn to glide past towering moss-draped cypress and weathered wooden derrick pilings.",
+        "gearTips": "Kayak or canoe, offline GPS (mandatory—Caddo's cypress lanes look identical), dry bag, and polarized sunglasses.",
+        "secondaryCoords": "Oil City historic LA-1 Oil Museum: 32.74639, -93.96722",
+        "warning": "Unmarked cypress lanes disorient fast—mark launch GPS and watch sunken stumps and bass boats.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.3803,
+          32.4443
+        ]
+      },
+      "properties": {
+        "id": "la-ag-37-lake-bistineau-submerged-cypress-maze",
+        "order": 37,
+        "title": "Lake Bistineau Submerged Cypress Maze",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Flooded Cypress Paddle Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "15,500-acre flooded cypress-tupelo forest • 11-mi marked backcountry canoe maze • Pine-bluff camp & 10-mi singletrack",
+        "directions": "From Shreveport/Bossier City (I-20 Exit 33 / Fillmore), drive south on LA-157 for 12.5 mi to Doyline, turn south on LA-163 for 6.5 mi into Lake Bistineau State Park. Put in at the sheltered cove launch to reach the marked cypress slough trails winding through the flooded timber.",
+        "notes": "First backed up in 1800 by the Great Red River Raft logjam before a 1938 dam made it permanent (check periodic winter drawdowns and watch submerged stumps). Hit early November for fiery rust-orange cypress alleys far off motorboat lanes.",
+        "gearTips": "Kayak or canoe, offline GPS track, bug spray, and a camera if paddling November cypress foliage.",
+        "secondaryCoords": "Mid-lake drowned cypress channel: 32.32250, -93.42230",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.3774,
+          32.3176
+        ]
+      },
+      "properties": {
+        "id": "la-ag-38-tensas-river-nwr-hollow-cypress",
+        "order": 38,
+        "title": "Tensas River NWR — Hollow Cypress Bear Woods",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Black Bear Bottomlands",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "80,000-acre Louisiana black bear bottomland stronghold • Former Singer Tract (1938 Ivory-billed site) • Boardwalk & wild roads",
+        "directions": "From Tallulah (I-20 Exit 171), drive west on US-80 for 10.0 mi to Quebec, turn south onto paved/gravel Quebec Rd (Madison Parish Rd) and follow USFWS signs 5.5 mi to the Tensas River NWR Visitor Center (2312 Quebec Rd) and adjacent Hollow Cypress Wildlife Trailhead.",
+        "notes": "Once the Singer Tract where James Tanner snapped the last undisputed 1938 Ivory-billed Woodpecker photos before logging. Walk Hollow Cypress boardwalk at dawn to spot giant sweetgums and black-bear claw marks high up cypress trunks.",
+        "gearTips": "Binoculars, waterproof boots for muddy bottomland spurs, bear-safe food storage if camping, and strong tick/mosquito repellent.",
+        "secondaryCoords": "Refuge southern interior basin: 32.25000, -91.36700",
+        "warning": "Gravel roads turn to gumbo mud and flood seasonally; active fall/winter hunts—wear orange and check USFWS.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.2136,
+          32.6318
+        ]
+      },
+      "properties": {
+        "id": "la-ag-39-darbonne-nwr-hollands-bluff-swamp",
+        "order": 39,
+        "title": "D'Arbonne NWR — Holland's Bluff & Bayou Swamp",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backwater Cypress Launch",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "13 miles of Bayou D'Arbonne in 17,400-acre overflow swamp • Holland's Bluff kayak launch • Winter wood ducks & eagles",
+        "directions": "From West Monroe, drive north on LA-143 for 7.2 mi to the signed D'Arbonne NWR Headquarters (11372 Hwy 143; 32.64190, -92.19190). Turn west onto gravel Holland's Bluff Rd right at the refuge entrance and follow it 1.5 mi down to the Holland's Bluff Boat Launch on Bayou D'Arbonne.",
+        "notes": "Sitting in a natural overflow basin below upland pine hills, winter and spring floods let you kayak straight through flooded water-oak timber under bald eagles. When waters recede in late summer, dry gravel bluff trails open up to hikers.",
+        "gearTips": "Kayak or canoe, waterproof GPS/map, binoculars, and heavy bug spray in warm months.",
+        "secondaryCoords": "Refuge Headquarters (LA-143): 32.64190, -92.19190",
+        "warning": "Winter/spring Ouachita floods submerge refuge roads; active hunting Oct–Feb—wear blaze orange.",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.8451,
+          32.9101
+        ]
+      },
+      "properties": {
+        "id": "la-ag-40-chemin-a-haut-bayou-bartholomew-bluff",
+        "order": 40,
+        "title": "Chemin-A-Haut Bluff & Bayou Bartholomew",
+        "region": "North Louisiana — Driskill & Poverty Point",
+        "category": "OVERLOOK",
+        "categoryLabel": "High-Road Bayou Bluff",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "High sandy bluff over 364-mi Bayou Bartholomew (world's longest bayou) • Historic Native dry ridge • Quiet cypress paddling",
+        "directions": "From Bastrop, drive north on US-425 for 9.5 mi toward the Arkansas border, then turn east onto LA-139 for 1.5 mi into Chemin-A-Haut State Park on the wooded bluff above the confluence of Bayou Bartholomew and Chemin-A-Haut Bayou.",
+        "notes": "French explorers dubbed this ridge 'Chemin-A-Haut' ('High Road') because Native travelers walked it to skirt Delta floods. Launch below the bluff into Earth's longest bayou (check levels/strainers after storms) for empty cypress bends.",
+        "gearTips": "Canoe or kayak for Bayou Bartholomew, binoculars, camp stove, and mosquito repellent.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Louisiana)",
+        "stateCode": "la"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "tn_adventure_guide",
+  "metadata": {
+    "title": "Outland Tennessee Adventure Guide",
+    "stateCode": "tn",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Tennessee",
+    "regions": [
+      "Cumberland Plateau & Savage Gulf",
+      "Cherokee NF & Smokies Backcountry",
+      "Big South Fork & Obed Wild & Scenic",
+      "Highland Rim & Middle TN Waterfalls & Caves",
+      "West TN, Reelfoot & Hatchie Swamps"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.361,
+          35.8407
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-01-lost-creek-falls-cave",
+        "order": 1,
+        "title": "Lost Creek Falls & Sinkhole Cave",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Cave",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft falls that pours out of a hillside cave and drops straight into a sinkhole • Filming location for the 1994 Jungle Book • Backroad access off Lost Creek Rd near Sparta",
+        "directions": "From the White County Courthouse in Sparta, go south on E. Maple St for one block and turn right onto Young St, which becomes Hickory Valley Rd. Drive 3.4 mi to the fork and bear left onto Lost Creek Rd. Follow Lost Creek Rd 5.6 mi, make a hard right to stay on Lost Creek Rd (straight dead-ends), and drive 2.4 mi past the State Natural Area boundary to a small gravel lot on the right at 0.3 mi. Walk 0.2 mi down wooden stairs into the karst sink.",
+        "notes": "Lost Creek pours straight out of a hillside cave, falls 40 ft over mossy limestone, and vanishes right back underground. Flow peaks after winter and spring rains, and the shaded sink stays about 15 degrees cooler in August.",
+        "gearTips": "Grippy water-resistant trail shoes for slick mossy limestone boulders; headlamp if inspecting the twilight zone at the cave mouth (do not enter gated or closed bat passages).",
+        "secondaryCoords": "Virgin Falls Trailhead (Scott's Gulf, 5 mi E): 35.85394, -85.28225",
+        "warning": "Slick limestone around the sinkhole; state natural area caves are closed to protect bats.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.3308,
+          35.83923
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-02-virgin-falls-sheep-cave",
+        "order": 2,
+        "title": "Virgin Falls & Sheep Cave Backcountry",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "110-ft falls emerging from one cave shelf and dropping into another • 9-mi round trip past Big Laurel Falls, Big Branch Falls, and Sheep Cave • Backcountry cable creek crossing",
+        "directions": "From Sparta, take US-70 East toward Crossville for 11.0 mi to DeRossett. Turn right (south) onto Eastland Rd and drive 6.0 mi to Scott's Gulf Rd; turn right following signs for Bridgestone/Firestone Centennial Wilderness. Follow Scott's Gulf Rd 2.0 mi to the Virgin Falls Trailhead parking lot on the right (35.85394, -85.28225). Hike 4.5 mi down into the Caney Fork gorge past Big Laurel Falls and the cable crossing to the main amphitheater.",
+        "notes": "A full underground stream blasts out of a cave ledge and drops 110 ft into a sinkhole below. Save your legs for the walk back—nearly 900 vertical feet of rocky sandstone climbing out of the gorge.",
+        "gearTips": "Sturdy hiking boots, trekking poles for the steep 900-ft climb out, water filter, and at least 3 liters of water in warmer months.",
+        "secondaryCoords": "Trailhead parking: 35.85394, -85.28225",
+        "warning": "No cell service and creeks flash-flood fast; reserve overnight permits online first.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.35014,
+          35.66305
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-03-cane-creek-cable-trail-gorge",
+        "order": 3,
+        "title": "Cane Creek Gorge & Cable Trail (Fall Creek Backcountry)",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Gorge & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Steel-cable scramble straight down into Cane Creek Gorge • 85-ft Cane Creek Falls and Rockhouse Falls from the canyon floor • Links to the 13-mi Lower Loop backcountry camps",
+        "directions": "From Spencer, drive east on TN-30 for 9.5 mi and turn right onto TN-284 West into Fall Creek Falls State Park. Follow Village Camp Rd and park at the Nature Center lot (35.66209, -85.34966). Cross the suspension footbridge over Cane Creek Cascades, veer onto the signed Cable Trail, and descend the steep rocky chute using anchored steel cables to the gorge floor.",
+        "notes": "Skip the busy rim overlooks at Fall Creek Falls and drop 0.3 mi down the Cable Trail to boulders beneath Cane Creek and Rockhouse falls. Backpackers can link the 13-mi Lower Loop; hard freezes hang huge ice curtains here.",
+        "gearTips": "Gloves with palm grip for wet steel cables, high-traction approach shoes, drybag for camera gear, and headlamp for backcountry overnighters.",
+        "secondaryCoords": "Nature Center parking: 35.66209, -85.34966",
+        "warning": "Near-vertical cable scramble gets icy or slick in rain—skip during high water.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.65943,
+          35.4515
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-04-stone-door-savage-gulf",
+        "order": 4,
+        "title": "Great Stone Door Crack & Laurel Gulf Overlook",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Rim & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "10-ft-wide, 100-ft-deep vertical sandstone cleft dropping into Savage Gulf • Historic Native American passage from plateau to canyon floor • West-facing rim views over old-growth timber",
+        "directions": "From I-24 Exit 134 at Monteagle, head south on US-41A for 1.2 mi, then turn left onto TN-56 North through Tracy City and Altamont for roughly 20.0 mi into Beersheba Springs. Watch for the Savage Gulf State Park sign and turn right onto Stone Door Rd; drive 1.5 mi to the dead-end Ranger Station lot (35.44791, -85.65452). Hike 0.9 mi out the Stone Door Trail past Laurel Gorge Overlook to the vertical sandstone crack.",
+        "notes": "The Great Stone Door splits the escarpment like a heavy door left ajar, with stone steps winding down into cool Big Creek Gulf. Exposed rim slabs catch killer late-day light—tack on the 1.2-mi Laurel Falls spur if creeks are up.",
+        "gearTips": "Sturdy boots for wet stone steps inside the chasm, windbreaker for exposed bluff gusts, and offline topo maps if linking down to Big Creek Gulf backcountry camps.",
+        "secondaryCoords": "Stone Door Ranger Station: 35.44791, -85.65452",
+        "warning": "Unfenced 100-ft sandstone drops along the rim; watch slick rock and sunny-ledge copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.5935,
+          35.4069
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-05-suter-falls-collins-gulf",
+        "order": 5,
+        "title": "Suter Falls & Collins Gulf Backcountry",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Falls",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft triple-drop Suter Falls with a suspension footbridge • Deeper backcountry route to Horsepound Falls and Schwoon Spring • Sawmill and Stagecoach primitive gorge camps",
+        "directions": "From the junction of TN-56 and TN-108 in Altamont, drive 5.2 mi east on TN-108 into Gruetli-Laager and turn north (left) onto 55th Ave. Follow 55th Ave 2.7 mi straight to its dead-end at the Collins West Trailhead gravel parking lot (35.41280, -85.59200). Hike 0.4 mi along the Collins Rim Trail, then turn left onto the Collins Gulf Trail dropping sharply down into the gorge to Suter Falls.",
+        "notes": "Collins Gulf is the quietest arm of Savage Gulf. Past Suter Falls and its swaying footbridge, hike to Horsepound Falls and Schwoon Spring—where an icy underground stream pours straight from boulders—along an 1800s stagecoach road.",
+        "gearTips": "Backpacking pack with water filter, sturdy ankle-supporting boots for boulder-strewn gorge trails, and trekking poles for the steep rim climb.",
+        "secondaryCoords": "55th Ave / Collins West Trailhead: 35.41280, -85.59200",
+        "warning": "Steep slippery gorge switchbacks and zero cell service; reserve backcountry sites online.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.71667,
+          35.26861
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-06-lone-rock-coke-ovens",
+        "order": 6,
+        "title": "Lone Rock Beehive Coke Ovens",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Industrial Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Rows of 1883 sandstone beehive coke ovens built by Tennessee Coal & Iron Co. • Convict-leasing history behind the plateau coal wars • 1.3-mi loop around spring-fed Grundy Lakes",
+        "directions": "From downtown Tracy City on US-41, head south for 0.5 mi and watch for the brown South Cumberland State Park / Grundy Lakes sign on the edge of town. Turn left onto Lakes Rd and drive 0.5 mi to the lower lake parking area near 587 Lakes Rd (35.27040, -85.71640). Follow the 1.3-mile Lone Rock Trail around the shoreline straight to the weathered arched stone ovens.",
+        "notes": "Built in 1883 and worked largely by leased convicts—sparking the 1891–92 Coal Creek War—these stone beehive ovens baked coal into coke. Walk the ridge behind them for old quarry cuts and tram grades (stay off the crumbling stone domes).",
+        "gearTips": "Sturdy walking shoes, camera with wide-angle lens for the arched masonry rows, and bug spray near the lakeshore in summer.",
+        "secondaryCoords": "Grundy Lakes parking: 35.27040, -85.71640",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.7401,
+          35.2153
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-07-fiery-gizzard-raven-point",
+        "order": 7,
+        "title": "Fiery Gizzard Gorge & Raven Point Overlook",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge & Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "180-degree sandstone prow high over Fiery Gizzard Gorge • Sycamore Falls, Blue Hole Falls, and the 'Fruit Bowl' boulder field on the way • Father Adamz backcountry tent pads",
+        "directions": "From I-24 Exit 134 at Monteagle, drive east on US-64 / US-41 / TN-56 into Tracy City. Turn onto Railroad Ave and follow brown signs onto Fiery Gizzard Rd (131 Fiery Gizzard Rd) to the Grundy Forest Trailhead lot (35.26420, -85.74310). Hike 4.5 miles south through the rocky boulder maze of Fiery Gizzard Gorge, grind up the steep rim switchbacks, and take the short marked spur out onto the exposed sandstone prow of Raven Point (35.21530, -85.74010).",
+        "notes": "Northern Fiery Gizzard packs hemlock rockhouses, cascades, and slow sandstone boulder-hopping before climbing to Raven Point. Loop back along the upland Dog Hole Trail (9.5 mi total) so you don't repeat the rock maze.",
+        "gearTips": "High-ankle boots with sticky rubber soles, trekking poles, 3+ liters of water, and headlamp in case the slow rock-hopping pace pushes past dusk.",
+        "secondaryCoords": "Grundy Forest Trailhead: 35.26420, -85.74310",
+        "warning": "Technical boulder-hopping slows pace way down; unfenced sheer drops at Raven Point.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.91033,
+          35.11967
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-08-buggytop-lost-cove-cave",
+        "order": 8,
+        "title": "Buggytop Cave (Lost Cove Portal)",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Cave & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "100-ft-wide, 80-ft-tall cave mouth discharging Crow Creek from underground • 4-mi round trip in Carter State Natural Area • Cave interior open May 1–Aug 31 by permit only",
+        "directions": "From Sewanee on US-41A, turn south onto TN-56 (Sherwood Rd) and descend off the plateau for roughly 7.0 mi toward Sherwood in Franklin County. Look for the signed gravel pullout for Carter State Natural Area / Buggytop Trail on the left side of TN-56 (35.11536, -85.92499). Hike 2.0 mi over the ridge and down steep rocky limestone switchbacks to the cave portal.",
+        "notes": "Buggytop opens into a 100-ft-wide, 80-ft-tall stone arch where icy Crow Creek spills over mossy slabs. The surface trail to the mouth stays open all year, while going inside requires a May–Aug state park cave permit.",
+        "gearTips": "Hiking boots with deep lugs for slippery mud and wet limestone; if entering legally in summer, bring a climbing helmet, 3 independent light sources, spare batteries, and sturdy wet-wading footwear.",
+        "secondaryCoords": "TN-56 Trailhead parking: 35.11536, -85.92499",
+        "warning": "Cave closed Sept–Apr for bats (permit needed May–Aug); Crow Creek flash-floods fast.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.706,
+          35.1439
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-09-denny-cove-falls",
+        "order": 9,
+        "title": "Denny Cove Sandstone Crag & Denny Falls",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Crag",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "70-ft veil falls in a sandstone rockhouse • Climbing crag protected by SCC & state park • 2.8-mi hike, quieter than Foster Falls",
+        "directions": "From Jasper near I-24, take US-41 North up the plateau escarpment toward Tracy City for roughly 8.5 mi (passing between Castle Rock and Foster Falls). Turn into the signed gravel Denny Cove Trailhead lot directly off US-41 near the Foster Falls Volunteer Fire Dept (35.15000, -85.70830). Hike the Denny Cove Trail down off the bluff and follow the Waterfall Trail spur for a 2.8-mile round-trip to Denny Falls.",
+        "notes": "Climbers and South Cumberland State Park teamed up to save this cove of overhanging orange sandstone. Denny Falls draws a fraction of Foster Falls' traffic—go in late winter or spring after rain when the 70-ft veil fills the rockhouse.",
+        "gearTips": "Sturdy hiking shoes for loose boulder fields and stone steps, rain shell in mist-heavy flow, and climbing rack/helmet if sampling the established sport routes along the bluff.",
+        "secondaryCoords": "US-41 Trailhead parking: 35.15000, -85.70830",
+        "warning": "Watch for rockfall below climbing walls and slick mossy talus at the waterfall base.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.16109,
+          35.76355
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-10-mount-cammerer-fire-tower",
+        "order": 10,
+        "title": "Mount Cammerer Stone Fire Lookout",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "1937 octagonal stone-and-timber CCC fire lookout at 4,928 ft • Wraparound catwalk views over Pigeon River Gorge and the Smokies • 11.1-mi round trip with 3,000+ ft of gain",
+        "directions": "From I-40 Exit 435 near Newport, head south on TN-32 for 11.5 mi into the Cosby entrance of Great Smoky Mountains National Park. Drive 2.1 mi up Cosby Entrance Rd to the hiker parking lot near Cosby Campground / Low Gap Trailhead (35.75590, -83.20780). Climb 2.9 mi up Low Gap Trail to the Appalachian Trail, turn left (north) on the AT for 2.1 mi, then take the rocky 0.6-mile Mount Cammerer Spur Trail straight to the 1937 stone fire tower (35.76355, -83.16109).",
+        "notes": "CCC crews quarried ridge stone in 1937 for this rare eastern octagonal fire lookout. Crisp autumn mornings often pack Pigeon River Gorge below with white cloud inversions while the summit sits bright in the sun.",
+        "gearTips": "Layers and windproof shell (summit gusts can drop windchill 20+ degrees below Cosby valley), trekking poles for 3,000+ ft elevation gain, headlamp, and GSMNP parking tag.",
+        "secondaryCoords": "Low Gap / Cosby Trailhead Parking: 35.75590, -83.20780",
+        "warning": "GSMNP parking tag required; exposed 4,928-ft catwalk is hazardous in lightning or ice.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.64413,
+          35.61286
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-11-middle-prong-cadillac-wreck",
+        "order": 11,
+        "title": "Middle Prong Trail — 1930s Car Wreck & Indian Flats Falls",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Ruins & Falls",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Rusted 1920s/30s car chassis off the Middle Prong logging grade • Little River Lumber Co. railroad grades and stone chimneys • Triple-tiered Indian Flats Falls at mile 4",
+        "directions": "From Townsend, take Laurel Creek Rd toward Cades Cove and turn left at the Townsend Wye onto Tremont Rd. Drive 2.0 mi past the Tremont Institute, continuing onto gravel Upper Tremont Rd for 3.0 mi to the dead-end trailhead lot (35.61800, -83.67350). Hike 2.0 mi up the old logging railroad grade of Middle Prong Trail and watch closely on the right for a faint, unmarked social spur slipping into the rhododendron to the rusted 1930s car chassis (35.61286, -83.64413); push to mile 4.0 for triple-tiered Indian Flats Falls (35.59241, -83.63296).",
+        "notes": "Tremont once hummed with Shay locomotives, steam skidders, and CCC camps. Stroll the gentle railbed past the rusted 'Cadillac wreck,' mossy chimneys, and iron stove parts up to three-tiered Indian Flats Falls (leave all historic artifacts untouched).",
+        "gearTips": "Trail shoes or boots, camera, offline topo map to locate the unmarked spur trails, and required GSMNP parking pass.",
+        "secondaryCoords": "Upper Tremont Trailhead: 35.61800, -83.67350; Indian Flats Falls: 35.59241, -83.63296",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.63,
+          35.69389
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-12-walker-sisters-homestead",
+        "order": 12,
+        "title": "Walker Sisters Log Homestead (Little Greenbrier)",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Backcountry Homestead",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "1840s hand-hewn chestnut log cabin, springhouse, and corn crib • Five sisters stayed on a lifetime lease until 1964 • 1882 Little Greenbrier Schoolhouse along the approach",
+        "directions": "From Townsend or Gatlinburg along Little River Rd inside Great Smoky Mountains National Park, turn into Metcalf Bottoms Picnic Area (35.68350, -83.57900). Cross the footbridge behind the picnic pavilion and climb 0.6 mi on the Metcalf Bottoms Trail to the historic Little Greenbrier Schoolhouse. Continue 1.1 mi up the Little Brier Gap Trail, then turn left onto the signed 0.2-mile spur to the homestead.",
+        "notes": "When the Smokies bought out mountain farms, the five unmarried Walker sisters held out for a lifetime lease, weaving and farming by hand until 1964. Hit this quiet cove on a weekday morning—trillium blankets Little Greenbrier in April.",
+        "gearTips": "Daypack, walking shoes, GSMNP parking tag, and wildflower field guide in April when trillium carpets Little Greenbrier.",
+        "secondaryCoords": "Metcalf Bottoms Trailhead: 35.68350, -83.57900",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.0646,
+          35.3553
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-13-falls-branch-falls-citico",
+        "order": 13,
+        "title": "Falls Branch Falls (Citico Creek Wilderness)",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "70–80-ft tiered falls inside Citico Creek Wilderness • Trailhead off the Cherohala Skyway above 4,200 ft • 2.6-mi round trip with far fewer visitors than Bald River",
+        "directions": "From the Cherohala Skyway Visitor Center in Tellico Plains, drive east up the Cherohala Skyway (TN-165 East) for 22.0 mi toward the NC state line. Turn left (north) into the West Rattlesnake Rock Parking Area (35.34680, -84.06120). Locate Falls Branch Trail (#87) at the northwest corner of the lot and hike 1.3 mi (2.6 mi round-trip) steeply down into the Citico Creek Wilderness gorge to the falls.",
+        "notes": "Tucked inside 16,000-acre Citico Creek Wilderness away from Tellico roadside crowds, this 4,200-ft start pushes spring late—flame azalea and rhododendron peak mid-to-late June, and winter freezes turn the cascade blue (watch Skyway ice).",
+        "gearTips": "Trekking poles for the steep 600-foot return climb, wind/rain layer for rapid Cherohala Skyway weather shifts, and offline maps (zero cell signal).",
+        "secondaryCoords": "West Rattlesnake Rock Parking: 35.34680, -84.06120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.323,
+          35.2967
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-14-conasauga-falls-cherokee",
+        "order": 14,
+        "title": "Conasauga Falls Backcountry Cascades",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Multi-tier falls dropping over dark slate cliffs • Rough gravel Forest Road 341 approach • Short, steep 0.7-mi hike off the Tellico Plains corridor",
+        "directions": "From the intersection of TN-68 and TN-165 in Tellico Plains, drive south on TN-68 for 2.0 mi and turn right onto unpaved Forest Service Road 341 (FR 341). Follow rough, rutted FR 341 deeper into Cherokee National Forest until the first gravel connector road branches right; follow it to its end at the small trailhead lot (35.29670, -84.32300). Hike roughly 0.7 mi down steep root-laced switchbacks into the creek hollow.",
+        "notes": "In the Unicoi Mountains outside Tellico Plains, Conasauga Creek tumbles over dark metamorphic ledges under big hemlocks. The 0.7-mi walk down goes quick, the climb back is steep, and rough gravel keeps low sedans out.",
+        "gearTips": "High-clearance vehicle for washed-out culverts on FR 341, grippy trail shoes for slick slate ledges, and bug spray in summer.",
+        "secondaryCoords": "",
+        "warning": "FR 341 gets rutted and muddy after rain; wet slate ledges around pools are very slick.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.53989,
+          35.24696
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-15-gee-creek-wilderness",
+        "order": 15,
+        "title": "Gee Creek Wilderness Quartzite Gorge",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Gorge & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "2,500-acre wilderness gorge cut into Starr Mountain quartzite • Unbridged wet creek fords toward Gee Creek Falls • Free dispersed camping on flat creek benches",
+        "directions": "From Etowah, drive 3.8 mi south on US-411 to the tiny community of Wetmore (about 1.0 mi north of the Hiwassee River bridge) and turn east onto Gee Creek Rd. Cross the active railroad tracks, bear right onto unpaved Wetmore Springs Rd (FS 2013), and follow it to its dead-end parking area at the wilderness boundary (35.24696, -84.53989). Follow Gee Creek Trail (#191) upstream into the narrow gorge.",
+        "notes": "At 2,500 acres, Gee Creek punches way above its size, carving a boulder-choked quartzite slot into Starr Mountain. Trail #191 makes several wet rock-hops before fading into upper-cascade bushwhacks, with free creekside camps.",
+        "gearTips": "Quick-dry wading shoes or trail runners you don't mind soaking, trekking poles for slick river cobbles, water filter, and offline topo map.",
+        "secondaryCoords": "",
+        "warning": "Unbridged creek fords turn impassable in rain; watch rattlesnakes and active rail tracks.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2965,
+          36.1334
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-16-unaka-mountain-fs230",
+        "order": 16,
+        "title": "Unaka Mountain Ridge & Beauty Spot (FS 230)",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD High-Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "5,180-ft spruce-fir ridge road (FS 230) along the TN–NC crest • Drive-up 360-degree Appalachian grass bald at Beauty Spot • Free high-elevation dispersed USFS roadside camps",
+        "directions": "From Erwin, take TN-395 / Rock Creek Rd east and climb 8.5 mi steeply to Indian Grave Gap on the NC state line. Turn right (south) onto unpaved Forest Service Road 230 (Unaka Mountain Rd) and grind 2.2 mi along the rocky ridge to the treeless 360-degree Appalachian grass bald at Beauty Spot (36.11670, -82.33260), then continue ~3.3 mi farther along FS 230 into the dark 5,180-foot spruce-fir summit forest of Unaka Mountain (36.13340, -82.29650).",
+        "notes": "FS 230 climbs past 5,000 ft through mossy red spruce that feels closer to Maine than Tennessee. Beauty Spot, a treeless grassy bald right on the AT, serves up big sunsets and Milky Way views right off existing roadside camp pads.",
+        "gearTips": "High-clearance AWD/4WD vehicle (mud ruts and exposed rock shelves), recovery strap, warm four-season sleeping bag even in summer nights, and full tank of fuel from Erwin.",
+        "secondaryCoords": "Beauty Spot Grass Bald (FS 230): 36.11670, -82.33260",
+        "warning": "FS 230 closes mid-Dec to mid-Mar for winter ice; check Cherokee NF Helene cleanup alerts.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.1352,
+          36.2728
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-17-laurel-fork-falls-pond-mtn",
+        "order": 17,
+        "title": "Laurel Fork Falls (Pond Mountain Wilderness)",
+        "region": "Cherokee NF & Smokies Backcountry",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "55-ft gorge falls in a dark-rock amphitheater inside Pond Mountain Wilderness • Steep stone-staircase descent on the Appalachian Trail • Cold plunge pool for July–August swims",
+        "directions": "From Hampton in Carter County, drive east on US-321 / TN-67 for 1.8 mi and turn right onto narrow Dennis Cove Rd (watch for the small Cherokee National Forest sign). Wind 4.0 mi up tight mountain curves to the gravel Appalachian Trail hiker parking lot on the left (36.26423, -82.12316). Follow white AT blazes ~1.2–1.3 mi northwest (~2.4–2.6 mi round trip) down into Laurel Fork Gorge and descend the steep quarried-stone stairs directly to the 55-foot plunge pool (36.27280, -82.13520).",
+        "notes": "Laurel Fork squeezes through a dark vertical slot and drops 55 ft into a chilly July swimming hole. Walk 0.3 mi downstream on the AT to spot tall stone bridge piers from an old narrow-gauge logging railroad (Laurel Fork Shelter burned).",
+        "gearTips": "Hiking boots with reliable grip for wet stone steps, swimsuit and towel in July–August, and trekking poles for the 600-foot climb back out.",
+        "secondaryCoords": "Dennis Cove Road AT Trailhead: 36.26423, -82.12316",
+        "warning": "Never climb wet ledges beside the falls; check Cherokee NF for post-Helene downed timber.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7355,
+          36.54091
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-19-twin-arches-big-south-fork",
+        "order": 19,
+        "title": "Twin Arches Sandstone Bridge Complex",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Backcountry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "South Arch spans 135 ft and stands 103 ft high • Walk underneath both sandstone bridges and across the top • 4.6-mi loop past Jake's Place pioneer ruins and Charit Creek",
+        "directions": "From Jamestown, drive 1.6 mi north on US-127, then turn right onto TN-154 North for 10.8 mi. Turn right onto unpaved Divide Rd (1.9 mi past the TN-297 junction) and follow it east 3.9 mi to Twin Arches Rd. Turn right onto Twin Arches Rd and drive 2.1 mi to the end at the trailhead parking lot (36.54172, -84.73568). Hike 0.7 mi down steep wooden ladders and steps straight to the North and South Arches.",
+        "notes": "South Arch spans 135 ft and rises 103 ft inside a shaded hemlock gorge—western scale right on the Cumberland Plateau. Do the full 4.6-mi loop for deep rockhouses, Jake's Place pioneer ruins, and the Charit Creek Lodge valley.",
+        "gearTips": "Sturdy hiking shoes for steep timber ladders and sand-covered sandstone steps, headlamp for exploring deep cliff overhangs, and offline maps (zero cell signal).",
+        "secondaryCoords": "Twin Arches Trailhead Lot: 36.53640, -84.73760",
+        "warning": "Unfenced sheer ledges atop both arches; gravel approach roads washboard after storms.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7673,
+          36.5316
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-20-slave-falls-needle-arch",
+        "order": 20,
+        "title": "Slave Falls Rockhouse & Needle Arch",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Arch",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft wet-weather falls spilling over a big sandstone rockhouse • Thin 40-ft Needle Arch on the same loop • 3.8-mi loop on Big South Fork's western rim",
+        "directions": "From Jamestown, head north on US-127 for 1.6 mi, turn right on TN-154 North for 10.8 mi, and turn right onto unpaved Divide Rd. Drive east past Middle Creek Trailhead, then turn right onto Fork Ridge Rd and follow it 1.5 mi to the Sawmill Trailhead gravel lot on the left (36.52817, -84.77923). Hike the 3.8-mile Slave Falls Loop clockwise ~1.8 mi east into the quiet sandstone hollow of Slave Falls (36.53160, -84.76730) and take the short spur to Needle Arch.",
+        "notes": "Local history holds that freedom seekers sheltered inside the big sandy rockhouse behind Slave Falls. Water runs Dec–May or right after summer cloudbursts; add the 0.5-mi spur to narrow Needle Arch (stay off its fragile crest).",
+        "gearTips": "Hiking boots, trekking poles, water filter, and camera tripod for long exposures inside the shadowy sandstone rockhouse.",
+        "secondaryCoords": "Sawmill Trailhead Parking: 36.52817, -84.77923",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.6504,
+          36.42034
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-21-honey-creek-loop",
+        "order": 21,
+        "title": "Honey Creek Loop & Indian Rockhouse",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Extreme Backcountry Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Widely called Tennessee's toughest day hike (5.5 mi, 4–6 hours) • Creek-bed walking, boulder tunnels, timber ladders, and big rockhouses • Ends at the 350-ft Honey Creek Overlook",
+        "directions": "From Allardt, take TN-52 East for 5.5 mi, turn left onto Mt. Helen Rd (continuing on Old Mt. Helen Rd toward Burnt Mill Bridge), then follow brown NPS signs onto Honey Creek Rd and Honey Creek Overlook Rd to the trailhead lot (36.42034, -84.65040). Hike the 5.5-mile loop counter-clockwise (recommended by rangers) so you ascend rather than descend the slickest ladder and boulder drops.",
+        "notes": "Honey Creek crams every plateau obstacle into 5.5 miles: creek-bed wading, house-sized boulder squeezes, wet rockhouses, and prehistoric Indian Rockhouse before climbing to a 350-ft river overlook (NPS permit for off-trail camp).",
+        "gearTips": "Drainable trail shoes with aggressive wet-rock traction (your feet WILL get wet), drybag for electronics, 3 liters of water, and headlamp—never start after noon.",
+        "secondaryCoords": "",
+        "warning": "Skip during high water—canyon floods fast with technical scrambles and zero cell service.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.6564,
+          36.4727
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-22-angel-falls-overlook",
+        "order": 22,
+        "title": "Angel Falls Gorge Rim Overlook",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "400-ft cliff-edge view straight down onto Class IV Angel Falls rapid • ~3-mi climb each way from Leatherwood Ford on the John Muir Trail • Strong autumn foliage and hawk-watching perch",
+        "directions": "From Oneida, drive west on TN-297 for 9.8 mi down steep switchbacks into the Big South Fork gorge and park at the Leatherwood Ford Trailhead right beside the river bridge (36.47770, -84.66780). Cross to the west bank, follow the Grand Gap / John Muir Trail north along the river, then grind steeply up sandstone switchbacks ~3.0 mi one-way to the 400-foot exposed sandstone rim at Angel Falls Overlook (36.47270, -84.65640).",
+        "notes": "Angel Falls here is a churning Class IV boulder rapid in the Big South Fork, not a waterfall. You can hear the whitewater echoing 400 ft up through the hemlocks—extend onto the 12-mi Grand Gap Loop for a full-day outing.",
+        "gearTips": "Hiking boots, binoculars for spotting whitewater kayakers and hawks below, 2+ liters of water, and trekking poles for the steep rim climb.",
+        "secondaryCoords": "Leatherwood Ford Trailhead (TN-297): 36.47770, -84.66780",
+        "warning": "Unfenced 400-ft cliff drops along the prow; spring high water makes rapids below lethal.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.69842,
+          36.58771
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-23-no-business-creek-ghost-town",
+        "order": 23,
+        "title": "No Business Creek Ghost Settlement & Boyatt Farm",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Homestead",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Abandoned 1800s hollow settlement in northern Big South Fork • Stone chimneys, family cemeteries, and Ranse Boyatt Farm site • Rugged Terry Cemetery Rd approach",
+        "directions": "From Jamestown, drive north on US-127 and TN-154 toward the Kentucky state line, then turn east onto Divide Rd. Drive 4.1 mi to the major fork, bear left for 0.6 mi, and turn right onto unpaved Terry Cemetery Rd. Continue 5.3 mi down rough dirt past Terry Cemetery to the backcountry parking lot and map kiosk (36.57575, -84.68277). Hike or ride down the steep old wagon road into No Business Creek valley toward the Ranse Boyatt Farm site (36.58771, -84.69842).",
+        "notes": "Over forty families once farmed this hollow—lore says a settler told census takers they had 'no business' down here. Emptied by the 1960s, it leaves hand-stacked rock fences, root cellars, old apple trees, and iron grave markers in the woods.",
+        "gearTips": "High-clearance vehicle for rutted Terry Cemetery Rd, offline GPS topo map, sturdy boots for muddy horse-trail crossings, and tick repellent.",
+        "secondaryCoords": "Terry Cemetery Trailhead: 36.57575, -84.68277",
+        "warning": "Skip low sedans on Terry Cemetery Rd after rain; trail crosses unbridged creek with horses.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.8875,
+          36.5292
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-24-pogue-creek-canyon-dark-sky",
+        "order": 24,
+        "title": "Pogue Creek Canyon & Dark-Sky Sanctuary",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon & Dark-Sky Field",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Silver-tier International Dark Sky Park (adjacent to Pickett State Park) • 3,000-acre sandstone gorge with large rockhouses and mesa overlooks • Open astronomy field right off TN-154",
+        "directions": "From Jamestown, drive north on US-127 for 20.0 mi to the junction with TN-154, then turn east (right) onto TN-154 for 8.0 mi toward Pickett State Park. Watch for the gravel parking lot and open astronomy viewing field of Pogue Creek Canyon State Natural Area on the left (north) side of TN-154 (36.52920, -84.88750). Follow the Canyon Overlook or Upper Canyon trails down into the sandstone gorge.",
+        "notes": "Bordering Pickett State Park, Pogue Creek hides 200-ft sandstone walls, hemlock gorges, and rare cliffside sandwort. On moonless summer and fall nights, the open trailhead astronomy field pulls a razor-sharp Milky Way (use red lights only; camp next door at Pickett).",
+        "gearTips": "Red-beam headlamp (never use bright white lights in the astronomy field!), binoculars or star chart, hiking boots, and warm jacket for crisp plateau nights.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.71525,
+          36.10113
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-25-lilly-bluff-overlook-obed",
+        "order": 25,
+        "title": "Lilly Bluff Overlook & Clear Creek Boulders",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "OVERLOOK",
+        "categoryLabel": "Dark-Sky Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Rim boardwalk above Clear Creek's sandstone boulder field • Steep sandstone roof-climbing walls directly below the rim • Certified International Dark Sky Park stargazing perch",
+        "directions": "From the Obed Wild & Scenic River Visitor Center in Wartburg, drive west on TN-62 for 7.0 mi toward Lancing and turn left onto Ridge Rd. Follow Ridge Rd 3.2 mi down into the canyon, crossing single-lane Lilly Bridge over Clear Creek, and park in the paved lot immediately on the right (36.10202, -84.71744). Hike 0.5 mi up the Bridge Trail / Overlook Trail to the wooden deck perched over the gorge.",
+        "notes": "Clear Creek carved a 400-ft sandstone canyon and dumped house-sized boulders across the swim holes below Lilly Bridge. Directly underfoot sits South Clear, one of the East's steepest sport crags—stay after dark for Dark Sky Park stargazing.",
+        "gearTips": "Approach shoes for scrambling Clear Creek boulders, headlamp for night viewing, and crash pad or climbing gear if heading down the climbers' spur.",
+        "secondaryCoords": "Lilly Bridge Trailhead Parking: 36.10202, -84.71744",
+        "warning": "Skip swimming in high water—Clear Creek boulder hydraulics are deadly; stay on overlooks.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5764,
+          36.082
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-27-potters-falls-catoosa",
+        "order": 27,
+        "title": "Potter's Falls & Crooked Fork Swimming Hole",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Swimming Hole Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "18-ft horseshoe sandstone ledge falls on Crooked Fork Creek • Local Morgan County swimming hole with flat sunning slabs • Short 100-ft walk down from Potters Falls Rd bridge",
+        "directions": "From Main St (US-27 / TN-62) in Wartburg, turn south onto Old Mill Rd for 0.5 mi, then turn left onto Potters Falls Rd. Drive 1.5 mi down the narrow rural lane to the bridge over Crooked Fork Creek and pull cleanly off onto the small gravel roadside turnout (36.08200, -84.57640). Follow the short, worn dirt footpath ~100 feet down the wooded bank directly to the waterfall amphitheater.",
+        "notes": "Crooked Fork fans over an 18-ft curved sandstone ledge into a clear Morgan County swimming hole away from main Obed lots. Spring and early summer bring the best flow; summer weekends fill the few roadside pull-offs early.",
+        "gearTips": "Water shoes for submerged sandstone ledges, swimsuit, pack-out trash bag, and patience parking carefully on the narrow shoulder.",
+        "secondaryCoords": "",
+        "warning": "Tight pull-offs sit on a blind curve near private banks; stay on the creek path and don't dive.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.60778,
+          36.06278
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-28-window-cliffs-natural-area",
+        "order": 28,
+        "title": "Window Cliffs Natural Arches & Cane Creek Crossings",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Creek Hike",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow limestone spine pierced by natural cliff windows above Cane Creek • 18 unbridged creek crossings (9 each way) on a 5.4-mi out-and-back • Side cascades down the gorge walls",
+        "directions": "From I-40 Exit 280 at Baxter, drive south on TN-56 for 5.0 mi, then turn left onto Old Cane Creek Rd. Follow winding rural Old Cane Creek Rd roughly 2.5 mi straight to its dead-end at the Window Cliffs State Natural Area gravel lot (36.06278, -85.60778). Follow the blazed trail across 9 unbridged Cane Creek crossings before climbing steeply up the knife-edge limestone ridge to the natural rock windows.",
+        "notes": "Nine shin-to-knee-deep Cane Creek fords each way lead up onto a knife-edge limestone spine pierced by natural cliff windows looking straight into the valley. Burgess Falls sits close enough to pair on the same trip.",
+        "gearTips": "Quick-dry trail runners or sturdy strapped creek sandals (no barefoot wading), trekking poles for slippery creek bedrock, dry socks for the drive home, and 2+ liters of water.",
+        "secondaryCoords": "",
+        "warning": "Never hike after heavy rain—Cane Creek closes all 18 fords; unfenced 100-ft spine drops.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.63511,
+          35.80892
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-29-rock-island-great-falls-mill",
+        "order": 29,
+        "title": "Rock Island Great Falls Gorge & 1892 Cotton Mill",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Waterfalls & Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "80-ft Twin Falls pouring horizontally out of the limestone cliff wall • 1892 red-brick Great Falls Cotton Mill overlooking a 30-ft horseshoe drop • Limestone boulder gorge and swimming pools",
+        "directions": "From McMinnville, take US-70S East for 13.0 mi toward Sparta, turn left onto TN-287 / Powerhouse Rd, and follow signs 2.5 mi into Rock Island State Park. Park at the Great Falls Powerhouse lot directly beside 80-foot Twin Falls (35.80892, -85.63511) to scramble down into the limestone boulder gorge, then cross the bridge above Great Falls Dam to see the weathered 1892 red-brick Cotton Mill ruins (35.80580, -85.62240).",
+        "notes": "After TVA built Great Falls Dam in 1916, pressurized reservoir water broke through limestone fissures to pour straight out of the cliff as 80-ft Twin Falls. Check TVA generation schedules before exploring the lower limestone swim holes.",
+        "gearTips": "Sticky-sole water shoes for slick limestone slabs, drybag, and check TVA Great Falls generation schedule before descending into the gorge.",
+        "secondaryCoords": "1892 Cotton Mill overlook: 35.80580, -85.62240",
+        "warning": "TVA dam releases flood the gorge fast—leave the riverbed immediately if sirens sound.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.557,
+          35.7726
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-30-big-bone-cave-saltpeter",
+        "order": 30,
+        "title": "Big Bone Cave — 1812 Saltpeter Mining Ruins",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mine & Cave",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Preserved 1812 wooden saltpeter leaching vats • Discovery site of giant Ice Age ground sloth • Seasonal ranger-led cave tours",
+        "directions": "From US-70S roughly 6.0 mi east of Rock Island in Van Buren County, turn south onto Bone Cave Rd and follow local signs down McCoy Rd / Big Bone Cave Rd to the Big Bone Cave State Natural Area lot (35.77260, -85.55700). Note that cave interior access is managed by Rock Island State Park and requires booking a seasonal ranger-guided historic tour.",
+        "notes": "Bone-dry upper passages kept 200-year-old wooden saltpeter vats, ladders, and tram rails from 1812 and Civil War mining intact. Miners also dug up a giant Ice Age ground sloth here in 1811—tour seasonally via Rock Island State Park.",
+        "gearTips": "Sturdy closed-toe boots, light jacket (cave stays 58°F year-round), and headlamp/flashlight for ranger-led tours.",
+        "secondaryCoords": "",
+        "warning": "Gated cave—unauthorized entry prohibited to protect bats and 1812 wood; book ranger tours.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.17916,
+          35.41286
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-31-machine-falls-short-springs",
+        "order": 31,
+        "title": "Machine Falls & Busby Falls (Short Springs)",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft-wide curtain falls in a mossy limestone bowl • Four-falls chain including Upper/Lower Busby Falls and Adams Falls • Heavy April wildflower display",
+        "directions": "From downtown Tullahoma, drive northeast on US-41A for 1.5 mi, turn right onto Short Springs Rd for 1.4 mi, then turn left onto Powell Rd and park in the gravel lot beside the water tower (35.40730, -86.17456). Cross Powell Rd onto the Short Springs State Natural Area trailhead and follow the Machine Falls Loop (~1.6 mi round-trip) down wooden stairs into the mossy Bobo Creek amphitheater at Machine Falls (35.41286, -86.17916).",
+        "notes": "An 1800s water-powered sawmill gave Machine Falls its name. Short Springs packs four cascades into 420 quiet acres—don't skip the spur to Upper and Lower Busby Falls, and come in April for bluebells, trillium, and bloodroot.",
+        "gearTips": "Trail shoes with solid wet-rock grip, tripod for misty curtain shots, and bug spray in humid summer afternoons.",
+        "secondaryCoords": "Powell Rd Water-Tower Parking: 35.40730, -86.17456",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.8648,
+          35.7257
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-32-piney-falls-walk-behind-gorge",
+        "order": 32,
+        "title": "Piney Falls Walk-Behind 80-ft Gorge & Cable Descent",
+        "region": "Cumberland Plateau & Savage Gulf",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Old-Growth Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "80-ft walk-behind Upper Piney Falls rockhouse • Cable-assisted descent into old-growth gorge • 40-ft Lower Piney Falls on 2-mi loop",
+        "directions": "From Spring City on US-27, climb northwest up the Cumberland escarpment on TN-68 West ~7.5 miles into Grandview (or head south from Crossville on TN-68), then turn south onto Firetower Road (Hillary Rd). Drive roughly 1.3 miles past 1712 Firetower Rd to the signed Piney Falls State Natural Area gravel lot on the right (35.73111, -84.86361). Hike the rugged 2.0-mile loop dropping via anchored steel cables to walk directly behind 80-foot Upper Piney Falls (35.72570, -84.86480) and continue down to Lower Piney Falls.",
+        "notes": "Protected for its old-growth hemlock and poplar cove, Piney Falls trades resort crowds for a steep Rhea County hollow. Grab the anchored cables to step right behind the 80-ft curtain—after winter rain, the roar fills the rockhouse.",
+        "gearTips": "High-traction boots, light utility gloves for gripping damp steel descent cables, rain shell for walk-behind spray, and pair on the same day with nearby Stinging Fork Falls 6 miles southwest.",
+        "secondaryCoords": "Firetower Rd Trailhead Parking: 35.73111, -84.86361; Stinging Fork Falls (6 mi SW): 35.72201, -84.92662",
+        "warning": "Cable-assisted steps get icy in winter and slick after rain; day-use only, no camping.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.2677,
+          35.4624
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-33-stillhouse-hollow-falls",
+        "order": 33,
+        "title": "Stillhouse Hollow Falls Ravine",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Highland Rim Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "75-ft spring-fed falls stepping down mossy limestone ledges • Easy-to-miss brown sign off four-lane US-43 • Shaded Western Highland Rim hollow named for old moonshine stills",
+        "directions": "From Columbia, drive south on US-43 for roughly 21.0 mi (about 3.5 mi north of Summertown near Rockdale). Watch carefully on the right (west) side of the highway for the small brown Stillhouse Hollow Falls State Natural Area sign and gravel driveway (35.46240, -87.26770). Hike 0.6 mi down the wooded ravine footpath past an old dry-stacked field wall to the waterfall base.",
+        "notes": "Constant limestone springs that once fed moonshine stills keep this 75-ft cascade flowing down mossy steps. Signal early—the small sign off 65-mph US-43 flies right by, keeping weekday mornings in the 0.6-mi ravine practically deserted.",
+        "gearTips": "Trail shoes with decent tread for muddy ravine switchbacks and wet limestone rocks; bring bug spray in late spring and summer.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.12206,
+          36.14683
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-34-narrows-harpeth-bell-tunnel",
+        "order": 34,
+        "title": "Narrows of the Harpeth & 1818 Montgomery Bell Tunnel",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Tunnel & Bluff",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "290-ft 1818 hand-blasted limestone water tunnel • Bluff overlook above 5-mi Harpeth horseshoe • Float 5 mi back to your own car",
+        "directions": "From I-40 Exit 188 at Kingston Springs, head north on Luyben Hills Rd to US-70 West, turn right onto Cedar Hill Rd (which becomes Narrows of the Harpeth Rd), and follow signs roughly 3.5 mi to the Harpeth River State Park gravel lot (36.15202, -87.11843). Walk 0.2 mi left along the river to the tunnel outfall waterfall, then climb the steep 0.4-mile Bluff Overlook Trail above the river narrows.",
+        "notes": "In 1818 enslaved laborers blasted this 290-ft tunnel through solid limestone to drop the Harpeth 16 ft across a five-mile bend and power Pattison Forge. Put a kayak in upstream and float all five miles back to within 100 yards of your car.",
+        "gearTips": "Water shoes for exploring the river gravel bar below the tunnel waterfall, camera, and kayak/canoe if running the 5-mile self-shuttle Harpeth bend.",
+        "secondaryCoords": "Narrows parking lot: 36.15202, -87.11843",
+        "warning": "Never swim or paddle into the 1818 tunnel—submerged logs and strong suction are lethal.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.45773,
+          36.12247
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-35-frozen-head-fire-tower-backcountry",
+        "order": 35,
+        "title": "Frozen Head 3,324-ft Summit Tower & Barkley Backcountry",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "OVERLOOK",
+        "categoryLabel": "High-Peak Tower & Wilderness",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "3,324-ft summit with steel 360-degree tower • Views from Cumberland Plateau to Smokies • 50+ mi of steep Barkley Marathons trails",
+        "directions": "From Wartburg in Morgan County, drive east on TN-62 for 4.0 miles, turn left (north) onto Flat Fork Rd (TN-116), and follow brown park signs 2.0 miles straight into Frozen Head State Park (964 Flat Fork Rd; 36.12600, -84.50100). Climb ~7.0 miles one-way (over 2,000 ft vertical gain) via the North Old Mac / Lookout Tower Trail or Chimney Top route straight up to the 3,324-foot summit deck (36.12247, -84.45773)—add the short lower spur to 24-ft Debord Falls.",
+        "notes": "Winter ice caps named Frozen Head, and 24,000 acres of brutal roadless coves made it home to the Barkley Marathons. Climb the 3,324-ft steel tower for dawn cloud inversions and October color; primitive tent pads take a free online booking.",
+        "gearTips": "Trekking poles for 2,000+ ft elevation climb, 3 liters of water (upper ridges stay dry), windbreaker for the exposed 3,324-ft deck, and offline topo map.",
+        "secondaryCoords": "Flat Fork Valley Trailhead: 36.12600, -84.50100",
+        "warning": "Check tnstateparks.com/parks/frozen-head before driving—trail work shifts open summit routes.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.4794,
+          35.4639
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-36-metal-ford-buffalo-river",
+        "order": 36,
+        "title": "Metal Ford & Buffalo River Gravel-Bar Backcountry",
+        "region": "Highland Rim & Middle TN Waterfalls & Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "River Camp & Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Historic Natchez Trace limestone ford on the unimpounded Buffalo River • Launch for multi-day paddle-in chert gravel-bar floats • Clear spring-fed smallmouth bass stream",
+        "directions": "From Hohenwald in Lewis County, head south on US-412 / TN-20 to access the Natchez Trace Parkway, then drive south along the Parkway to Milepost 382.8. Turn into the signed Metal Ford access pullout where the Parkway bridges the Buffalo River (35.46390, -87.47940); primitive river access and the historic Trace crossing lie a short walk from the lot.",
+        "notes": "Hard gravel-and-bedrock 'metal' on the riverbed let pioneer wagons and Choctaw and Chickasaw traders ford on the Old Natchez Trace. Tennessee's longest unimpounded river drifts past limestone bluffs and gravel bars—verify public bars before overnighting.",
+        "gearTips": "Canoe or sit-inside kayak, drybags, water filter, polarized sunglasses for spotting smallmouth bass, and tick/chigger spray in summer.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3186,
+          36.4668
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-37-reelfoot-bayou-du-chien",
+        "order": 37,
+        "title": "Reelfoot Lake — Bayou du Chien Earthquake Cypress Swamp",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "Earthquake Cypress Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Flooded bald-cypress swamp created by the 1811–1812 New Madrid earthquakes • Old fluted cypress trunks and knees in black-water sloughs • Winter bald eagle roosting area, December–February",
+        "directions": "From Union City, drive west on TN-22 for 15.0 mi toward Samburg, then turn north onto TN-157 toward Walnut Log. Follow TN-157 roughly 9.0 mi to Walnut Log Rd and the Bayou du Chien / Reelfoot Lake Biological Station boardwalk corridor (36.46680, -89.31860). Launch a canoe or walk the elevated cypress slough boardwalks early at first light.",
+        "notes": "The 1811–1812 New Madrid quakes briefly ran the Mississippi backward and sank 15,000 acres of forest into a shallow cypress lake. Paddle Bayou du Chien at sunrise for hollow fluted trunks, July lotus blooms, and winter bald eagles (Dec–Feb).",
+        "gearTips": "Kayak or shallow-draft canoe (submerged cypress stumps wreck boat props), binoculars, telephoto lens, and strong DEET spray from May through October.",
+        "secondaryCoords": "",
+        "warning": "Submerged cypress stumps wreck props outside marked lanes; watch cottonmouths on logs.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.97556,
+          36.64
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-38-lbl-great-western-iron-furnace",
+        "order": 38,
+        "title": "Land Between the Lakes — 1854 Great Western Iron Furnace",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1854 Stone Iron Furnace & LBL",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft 1854 cut-limestone iron furnace on The Trace • Gateway to TN-side LBL gravel roads & camps • Relic of vanished Model, TN",
+        "directions": "From Dover in Stewart County, drive west on US-79 for 3.5 miles to the South Welcome Station of Land Between the Lakes National Recreation Area and turn north onto The Trace (Woodlands Trace National Scenic Byway). Drive roughly 10.5 miles north through unbroken USFS timberland to the signed gravel pullout on the east side right beside the 40-foot stone stack of Great Western Furnace (36.64000, -87.97556). Branch west onto unpaved Forest Service roads toward Fort Henry Trails and remote Kentucky Lake coves.",
+        "notes": "Built in 1854 near vanished Model, TN, this 40-ft cut-limestone blast furnace closed just two years later during the 1856 iron-belt panic. Stay off the loose stone walls, and grab a $7 LBL permit to camp quiet gravel spurs down along Kentucky Lake.",
+        "gearTips": "High-clearance vehicle helpful for exploring gravel back-cove spurs off The Trace, offline LBL MVUM map (spotty signal across the peninsula), headlamp, and tick/chigger spray.",
+        "secondaryCoords": "Fort Henry Backcountry Trailhead (LBL TN): 36.51940, -88.03610",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.8901,
+          36.1936
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-39-big-cypress-tree-obion",
+        "order": 39,
+        "title": "Big Cypress Tree Sanctuary & Obion River Sloughs",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "Bottomland Swamp Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of the ~1,300-yr-old 'Tennessee Titan' cypress • Raised boardwalk through tupelo-cypress sloughs • Quiet natural area off US-45E",
+        "directions": "From Greenfield in Weakley County on US-45E, turn west onto Big Cypress Rd (watch for small brown State Natural Area signs on the south edge of town) and drive 3.5 mi straight into the Middle Fork Obion River bottomlands to the gravel parking lot at 295 Big Cypress Rd (36.19360, -88.89010). Walk the elevated boardwalk and muddy levee paths deep into the tupelo-cypress backwaters.",
+        "notes": "Lightning shattered the ~1,300-year-old 'Tennessee Titan' cypress in 1976, leaving its weathered stump along a quiet Obion River bottomland boardwalk. Skip after winter/spring floods, and listen for barred owls and prothonotary warblers.",
+        "gearTips": "Waterproof boots (lowland levee paths flood after rain), binoculars, camera, and strong mosquito repellent May–September.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.261,
+          35.4987
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-40-hatchie-nwr-oneal-lake",
+        "order": 40,
+        "title": "Hatchie NWR — Oneal Lake & Wild Cypress Sloughs",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Bottomland Refuge & Paddle",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Last unchannelized, free-flowing major river in the Lower Mississippi Valley • 11,500 acres of oxbow lakes, gravel refuge roads, and cypress-tupelo sloughs • Flatwater canoeing on Oneal Lake",
+        "directions": "From I-40 Exit 52 near Brownsville in Haywood County, drive south on TN-76 for 0.8 mi and turn right into the Hatchie National Wildlife Refuge headquarters entrance (35.49870, -89.26100). Stop for a refuge road map at the kiosk, then explore Oneal Lake's quiet boardwalk and canoe launch or drive miles of unpaved levee tracks out to Powell and Windrow lakes.",
+        "notes": "Unlike straightened West Tennessee rivers, the Hatchie still wanders across a four-mile floodplain of tupelo and bald cypress. Slip a kayak onto Oneal Lake at dawn, or drive gravel levee lanes in fall when cypress needles turn rust-orange (check spring floods).",
+        "gearTips": "Canoe or kayak, high-clearance vehicle for muddy back-refuge gravel roads, tick/chigger spray, and blaze orange during autumn refuge deer/small-game hunts.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3497,
+          35.0292
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-41-ghost-river-wolf-swamp",
+        "order": 41,
+        "title": "Ghost River Swamp (Wolf River — Bateman Bridge)",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "SCENIC",
+        "categoryLabel": "Paddle-Only Cypress Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "8.5-mi flooded bald-cypress paddle where the Wolf River channel dissolves into Spirit Lake • Route marked only by blue reflective diamonds on cypress trunks • Canoe or kayak only",
+        "directions": "From Moscow in Fayette County, head east on TN-57 for 3.2 mi toward La Grange, then turn right (south) onto Bateman Rd and drive ~3.5 mi south straight down to the gravel canoe ramp at Bateman Bridge over the Wolf River (35.02920, -89.34970). For the classic 8.5-mile downstream float through Spirit Lake, shuttle upstream to the La Grange Rd (TN-18) put-in (35.04190, -89.24560), or paddle upstream into Spirit Lake and back from Bateman Bridge.",
+        "notes": "Locals call this 8.5-mi Wolf River stretch the Ghost River because the channel vanishes into a flooded cypress maze called Spirit Lake. Watch closely for blue reflective diamonds nailed high on trunks—miss one and you'll loop dead-end sloughs.",
+        "gearTips": "Short maneuverable kayak or solo canoe (10–14 ft handles tight cypress logjams best), GPS track loaded offline, drybag, water, and strong bug spray.",
+        "secondaryCoords": "La Grange upstream launch: 35.04190, -89.24560",
+        "warning": "Easy to get turned around in Spirit Lake—pack offline GPS and skip flooded strainers.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.8423,
+          35.6362
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-42-fort-pillow-bluff-earthworks",
+        "order": 42,
+        "title": "Fort Pillow Loess Bluffs & 1861 Earthworks",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Earthworks & Bluffs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "1861–1864 Civil War trenches & gun batteries • Steep Chickasaw Loess Bluffs above the Mississippi • 20 mi of ridge trail & shelters",
+        "directions": "From US-51 in Henning (Lauderdale County), drive west on TN-87 for 16.5 mi toward the Mississippi River, turn right onto TN-207 North, and follow signs onto Park Rd straight into Fort Pillow State Historic Park (35.63620, -89.84230). Hike the backcountry Yellow or Red loop trails past the reconstructed inner fort and deep into miles of original outer Civil War trench lines.",
+        "notes": "Built on steep wind-blown silt bluffs in 1861, Fort Pillow saw the grim April 1864 battle and massacre of surrendering Union troops, mostly Black soldiers. Beyond the inner battery, 1,600 wooded ravine acres hide overgrown earthworks and ridge camps.",
+        "gearTips": "Hiking boots for slick clay/loess ravine slopes, offline trail map, tick repellent (heavy ticks in West TN woods), and flashlight if overnighting in backcountry shelters.",
+        "secondaryCoords": "",
+        "warning": "Wet loess bluffs slump easily—stay back from cliff edges and off fragile 1861 earthworks.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.0684,
+          35.3337
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-43-meeman-shelby-chickasaw-bluff",
+        "order": 43,
+        "title": "Meeman-Shelby Forest — Chickasaw Bluff #3 Backcountry",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Bluff Forest Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "12,500 acres of Mississippi River bottomland and Chickasaw Bluff #3 ravines • 8-mi Chickasaw Bluff Trail through beech, tulip poplar, and cypress • River-landing sunset views past barge traffic",
+        "directions": "From Memphis, take US-51 North to Millington, turn west onto Shelby Rd / Watkins Rd (TN-388), and follow brown park signs west onto Benjestown Rd and Riddick Rd straight into Meeman-Shelby Forest State Park (35.33370, -90.06840). Park near the Nature Center for the 8-mile Chickasaw Bluff Trail, or drive down Piersol Lake Rd toward the remote Mississippi River boat ramp.",
+        "notes": "Twenty miles north of Memphis, city sprawl drops into deep loess hollows, big bottomland oaks, and deer-and-owl trails along Chickasaw Bluff. Roll down Piersol Lake Rd at sunset to watch towboats push barges past empty sandbars.",
+        "gearTips": "Sturdy trail boots, strong tick and mosquito repellent, water filter, and spare dry clothes if exploring lower river floodplains.",
+        "secondaryCoords": "Chickasaw Bluff / Piersol area: 35.37100, -90.06500",
+        "warning": "Never swim in the Mississippi—fierce currents and barge wakes are lethal; spring floods cover lowlands.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.7914,
+          36.0597
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-44-devils-breakfast-table-catoosa",
+        "order": 44,
+        "title": "Devil's Breakfast Table & Daddys Creek Gorge (Catoosa WMA)",
+        "region": "Big South Fork & Obed Wild & Scenic",
+        "category": "OVERLOOK",
+        "categoryLabel": "Monolith Overlook & Wild Gorge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 44",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Mushroom-shaped sandstone rock formation perched beside Daddys Creek Gorge • Unpaved Catoosa WMA gravel-road approach • Connects onto the Cumberland Trail along a Class IV whitewater canyon",
+        "directions": "From I-40 Exit 329 at Crab Orchard, take Hebbertsburg Rd north roughly 11.5 mi into Catoosa Wildlife Management Area, then follow unpaved Otter Creek Rd / Firetower Rd gravel roads to the Devil's Breakfast Table Cumberland Trailhead right beside the one-lane Daddys Creek bridge (36.05880, -84.79230; or approach from Genesis Rd on the north). The sandstone table rock sits right above the gorge here (36.05970, -84.79140); hike south on the Cumberland Trail (~4 mi out-and-back for gorge overlooks and the Rain House rockhouse, or continue south toward the Peavine Rd access near 36.00090, -84.82540).",
+        "notes": "Erosion carved a flat mushroom block of sandstone right beside Daddys Creek, a remote Class IV Obed tributary. After winter or spring rains, water pounds through house-sized boulders below the Cumberland Trail, where tent pads pull dark plateau skies.",
+        "gearTips": "High-clearance vehicle helpful for rough washboarded Catoosa WMA gravel roads, offline topo maps (zero cell service), lugged boots for slick gorge boulders, and blaze orange during autumn TWRA hunts.",
+        "secondaryCoords": "Devil's Breakfast Table / Daddys Creek Bridge Trailhead: 36.05880, -84.79230; South Peavine Section Access: 36.00090, -84.82540",
+        "warning": "Catoosa WMA roads close Feb 1–late Mar and for quota hunts—check TWRA open dates first.",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.974,
+          36.0887
+        ]
+      },
+      "properties": {
+        "id": "tn-ag-45-pilot-knob-johnsonville-wrecks",
+        "order": 45,
+        "title": "Pilot Knob Overlook & Sunken Johnsonville Gunboats",
+        "region": "West TN, Reelfoot & Hatchie Swamps",
+        "category": "OVERLOOK",
+        "categoryLabel": "Highpoint & Historic Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest natural point in West TN (669 ft) • Overlooks sunken 1864 Battle of Johnsonville wrecks • 20 mi of oak-hickory ridge trails",
+        "directions": "From I-40 Exit 133 near Camden in Benton County, drive north on Birdsong Rd for 6.5 mi to US-70 East, turn right toward Camden, then turn north onto TN-191 (Pilot Knob Rd) in Eva. Follow winding TN-191 North roughly 7.0 mi straight to its high summit terminus inside Nathan Bedford Forrest State Park (36.08870, -87.97400).",
+        "notes": "Steamboat pilots used West Tennessee's highest natural point (669 ft) long before Kentucky Dam flooded the valley in 1944. Look across the channel toward Old Johnsonville, where 1864 Confederate shells sank four Union gunboats and 14 transports still resting underwater.",
+        "gearTips": "Binoculars for scanning Kentucky Lake and bald eagles, hiking boots for the 20-mile backcountry Trail of History loop, and windbreaker on the exposed knob.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Tennessee)",
+        "stateCode": "tn"
+      }
+    }
+  ]
+}

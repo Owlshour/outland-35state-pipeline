@@ -1,0 +1,1208 @@
+{
+  "type": "FeatureCollection",
+  "name": "wy_adventure_guide",
+  "metadata": {
+    "title": "Outland Wyoming Adventure Guide",
+    "stateCode": "wy",
+    "pinCount": 41,
+    "source": "Outland Backcountry Research — Wyoming",
+    "regions": [
+      "Wind River / Absaroka",
+      "Bighorn Mountains",
+      "Medicine Bow / Snowy Range / Laramie",
+      "Red Desert / Killpecker / Flaming Gorge",
+      "Black Hills / Devils Tower"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.62667,
+          44.94444
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-01-clay-butte-fire-lookout",
+        "order": 1,
+        "title": "Clay Butte Fire Lookout",
+        "region": "Wind River / Absaroka",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "1942 timber lookout at 9,811 ft over Beartooth Lake • 360° Pilot & Index Peak views • 2.8-mi gravel spur",
+        "directions": "From Cooke City, MT, drive east 18 mi into Wyoming on US-212 (Beartooth Highway) past Beartooth Lake and turn north onto signed Clay Butte Road (FS-142). Climb 2.8 mi of rocky gravel switchbacks to the summit turnaround and walk 150 yards to the wooden lookout tower.",
+        "notes": "Built on a bare clay knob in 1942, this tower serves up Greater Yellowstone peaks without a park gate—late afternoon lights up Pilot and Index Peaks head-on. Open roughly late June–mid-Oct; drop off the knob if thunder builds.",
+        "gearTips": "Passenger cars make it up FS-142 slowly in dry summer (high-clearance helps on potholes); bring a windproof jacket, binoculars, and bear spray.",
+        "secondaryCoords": "Beartooth Lake (US-212 junction): 44.94646, -109.59426",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.29556,
+          43.87556
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-02-kirwin-ghost-town",
+        "order": 2,
+        "title": "Kirwin Ghost Town & Earhart Cabin Site",
+        "region": "Wind River / Absaroka",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4WD Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,200-ft Absaroka mining camp hit by 1907 slide • Amelia Earhart's unfinished cabin logs • Wood River 4x4 fords",
+        "directions": "From Meeteetse on WY-120, take WY-290 west 11 mi, continue straight onto County Road 4DT (Wood River Road) for 16 mi to the Shoshone National Forest boundary, then follow rough Forest Road 200 roughly 12 mi upriver across multiple rocky creek fords to the gated Kirwin parking loop.",
+        "notes": "Kirwin peaked near 200 miners before a 1907 avalanche wrecked the camp. In 1936 Amelia Earhart started building a quiet Wood River meadow cabin shortly before vanishing over the Pacific—its notched foundation logs still sit there.",
+        "gearTips": "High-clearance 4x4 vehicle (multiple rocky Wood River crossings), full spare tire, bear spray, waterproof boots, and offline Shoshone NF maps.",
+        "secondaryCoords": "Kirwin Parking Loop: 43.87637, -109.29793",
+        "warning": "4WD fords run unsafe in June melt (snowbound into late June, no cell); grizzlies, skip ruins.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.87667,
+          43.48139
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-03-union-pass-triple-divide",
+        "order": 3,
+        "title": "Union Pass — Continental Triple Divide",
+        "region": "Wind River / Absaroka",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overland Pass",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,210-ft Continental Divide overland route • Triple Divide watershed split • Wind River & Gros Ventre views",
+        "directions": "From Dubois, drive 11 mi west on US-26/287 and turn south onto signed Union Pass Road (FS-263 / FS-370600). Climb 19 mi of graded-to-rough forest gravel through lodgepole timber and open parks to the 9,210-ft Union Pass monument; continue south another 25 mi to reach Green River Lakes.",
+        "notes": "Crossed by Shoshone travelers and 1811 Astorians, this high gravel track links Dubois and Pinedale. Just north rises Triple Divide Peak, where raindrops falling yards apart split toward the Pacific, Atlantic, and Gulf of California.",
+        "gearTips": "High-clearance AWD/4WD, full fuel tank from Dubois or Pinedale, spare tire, bear spray, and cold-weather camp gear for subalpine meadows.",
+        "secondaryCoords": "",
+        "warning": "4WD road snow-closes into late June and ruts wet; grizzly country—store food bear-safe.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.85814,
+          43.31712
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-04-green-river-lakes-squaretop",
+        "order": 4,
+        "title": "Green River Lakes & Squaretop Mountain",
+        "region": "Wind River / Absaroka",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "11,695-ft granite wall of Squaretop Mtn • 18.5-mi washboard dead-end • Bridger Wilderness north portal",
+        "directions": "From Pinedale, drive west 6 mi on US-191 and turn north onto WY-352 past Cora for 25 mi to the Bridger-Teton National Forest boundary. Pavement ends at washboard gravel Green River Lakes Road (FS-600/FR-650); follow it 18.5 mi straight to the campground and Highline Trailhead lot.",
+        "notes": "Eighteen miles of washboard gravel keep tour buses out of this glacier-carved valley. Stroll 3.5 flat miles along the east shore at dawn before canyon winds erase Squaretop's reflection, or launch a canoe on clear Green headwaters.",
+        "gearTips": "Good tires for 18 mi of washboard gravel, bear spray and bear-proof food storage, mosquito headnet in July, and a canoe or kayak if camping.",
+        "secondaryCoords": "Squaretop Mountain Summit: 43.22361, -109.79083",
+        "warning": "Active grizzly country (strict food storage rules) and afternoon canyon gusts capsize boats.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.27056,
+          42.68833
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-06-big-sandy-opening",
+        "order": 6,
+        "title": "Big Sandy Opening — Cirque of the Towers",
+        "region": "Wind River / Absaroka",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Portal & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "9,080-ft Wind River trailhead camp • Gateway to granite Cirque of the Towers • Golden-trout lakes & meadows",
+        "directions": "From Pinedale, drive south 13 mi on US-191, turn east on WY-353 past Boulder for 16 mi, continue onto Big Sandy-Elkhorn Road, bear onto Lander Cutoff Road (CR-132), and follow washboard Big Sandy Opening Road (FS-370850) north roughly 10 mi to the USFS campground and trailhead.",
+        "notes": "At the end of 30+ miles of sage-to-pine gravel, Big Sandy launches the classic 9-mile climb over Jackass Pass to Pingora and Wolf's Head. Pass snow clears late July–September; bring strong bug spray for July mosquitoes.",
+        "gearTips": "High-clearance recommended for washboard FS-370850, bear canister, strong mosquito repellent, water filter, and a 20°F sleeping bag.",
+        "secondaryCoords": "",
+        "warning": "Afternoon lightning hits Wind River passes regularly; strict bear-safe food storage applies.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.88241,
+          42.72172
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-07-popo-agie-falls",
+        "order": 7,
+        "title": "Popo Agie Falls Natural Waterslide",
+        "region": "Wind River / Absaroka",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Rock Waterslide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Glacier-polished granite natural waterslide • Cold Wind River swimming hole • 3-mi RT hike from Bruce's Bridge",
+        "directions": "From Lander, drive southwest 9 mi on paved WY-131 (Sinks Canyon Road) through Sinks Canyon State Park into Shoshone National Forest to Bruce's Bridge Parking Area (Middle Fork Trailhead). Hike 1.5 mi uphill along rocky pine benches to the granite gorge and lower pool.",
+        "notes": "Once spring snowmelt drops after mid-July, Lander locals hike in with swim trunks to zip down the smooth granite chute below the main falls into a deep, crisp pool. Hit it early morning before afternoon crowds claim the ledges.",
+        "gearTips": "Quick-dry shorts and grippy water shoes, sturdy trail shoes for the 3-mile round trip, towel, and bear spray.",
+        "secondaryCoords": "",
+        "warning": "Deadly May–June snowmelt currents; wait for summer low water and check pool depth first.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.81241,
+          42.74562
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-08-sinks-canyon-the-sinks",
+        "order": 8,
+        "title": "Sinks Canyon — The Sinks Cavern",
+        "region": "Wind River / Absaroka",
+        "category": "SCENIC",
+        "categoryLabel": "Vanishing River & Karst Cavern",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "River vanishes into a limestone cavern • Re-emerges 0.25 mi below with MORE water • Giant trout at The Rise",
+        "directions": "From downtown Lander, take WY-131 (Sinks Canyon Road) southwest 6.5 mi into the limestone canyon to the marked Sinks Canyon State Park pullouts for The Sinks cavern overlook and The Rise spring pool 0.25 mi down-canyon.",
+        "notes": "Dye tests proved Popo Agie water takes two hours winding through flooded karst just a quarter-mile underground—and exits at The Rise with higher volume than entered. After the overlooks, climb canyon trails for limestone views.",
+        "gearTips": "Polarized sunglasses to spot big trout in The Rise pool, light layers for cool canyon shade, and a climbing rack if hitting nearby sandstone walls.",
+        "secondaryCoords": "Sinks Canyon State Park Core: 42.72278, -108.87504",
+        "warning": "Lethal siphon currents inside The Sinks—never enter water; fishing is banned at The Rise.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.68056,
+          42.53306
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-09-miners-delight-ghost-town",
+        "order": 9,
+        "title": "Miners Delight Ghost Town",
+        "region": "Wind River / Absaroka",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "1868 gold-rush camp in an 8,245-ft aspen gulch • Arrested-decay BLM log cabins • Quieter than South Pass City",
+        "directions": "From Lander, drive south 25 mi on WY-28 toward South Pass, turn east onto Atlantic City Road (CR-237) past Atlantic City, then follow gravel Fort Stambaugh Loop roughly 2.5 mi northeast on signed BLM roads into the meadow of Miners Delight (Hamilton City).",
+        "notes": "Named for its 1868 quartz lode, Miners Delight boomed briefly before a lone caretaker watched it until 1907. Unlike restored tourist towns, BLM keeps these hand-hewn cabins standing quietly in arrested decay among aspens.",
+        "gearTips": "High-clearance helpful on dusty gravel loops, sturdy boots, windbreaker (breezes stay cold at 8,200 ft), and camera.",
+        "secondaryCoords": "Atlantic City Historic Junction: 42.49662, -108.73067",
+        "warning": "Federal law protects all relics—leave artifacts, skip shafts; snow closes access Nov–May.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.92498,
+          44.89744
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-10-bucking-mule-falls",
+        "order": 10,
+        "title": "Bucking Mule Falls — Devil Canyon",
+        "region": "Bighorn Mountains",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "200-ft snowmelt falls into 1,500-ft Devil Canyon • 6-mi ridge hike past moose meadows • Quiet west-Bighorn rim",
+        "directions": "From Lovell, climb east roughly 33 mi up steep 10%-grade US-14A (Medicine Wheel Passage) onto the Bighorn crest. Turn north onto signed Forest Road 14 (Bald Mountain / Devil Canyon Road) and drive gravel roughly 6 mi north to Bucking Mule Falls Trailhead; hike 3 mi one-way through spruce meadows to the rim overlook.",
+        "notes": "Snowmelt plunges straight off limestone caprock into Devil Canyon on the Bighorns' west flank. Bring binoculars to spot bighorn sheep bedded on opposite shaded ledges and golden eagles riding canyon thermals (open late June–fall).",
+        "gearTips": "High-clearance vehicle for rocky FR-14, trekking poles, 2+ liters water, windbreaker, binoculars, and bear spray.",
+        "secondaryCoords": "FR-14 Bucking Mule Trailhead: 44.88432, -107.90621",
+        "warning": "Watch brakes on 10% US-14A grades; 4WD FR-14 snow-closes into late June, unfenced rim drops.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.91541,
+          44.85542
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-11-porcupine-falls",
+        "order": 11,
+        "title": "Porcupine Falls",
+        "region": "Bighorn Mountains",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-stage cascade down mossy Bighorn granite • 90 wooden stairs into a misty alcove • Cold boulder wading pool",
+        "directions": "From Lovell, head east 33 mi up US-14A (or west 25 mi from Burgess Junction) and turn north onto gravel Forest Road 13 near Porcupine Ranger Station. Connect quickly onto Forest Road 149 (Porcupine Falls Road) to the small turnaround lot, then descend the steep 0.4-mi trail and wooden staircase to the canyon floor.",
+        "notes": "Most US-14A traffic heads straight for the Medicine Wheel and skips this quiet granite pocket. Late June brings peak spray—watch icy early-season stairs and slick pool rocks, and pace the 90-stair climb back out at 8,800 ft.",
+        "gearTips": "Grippy hiking shoes for damp wooden stairs and mossy boulders, rain shell during June flow, and a camera.",
+        "secondaryCoords": "Porcupine Falls Trailhead: 44.86042, -107.90881",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.78917,
+          44.80639
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-12-bald-mountain-city",
+        "order": 12,
+        "title": "Bald Mountain City Ghost Town",
+        "region": "Bighorn Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s gold camp at 9,200 ft in northern Bighorns • Cabin outlines, sluice iron & graves • Moose-rich tundra",
+        "directions": "From Burgess Junction, drive west roughly 21 mi on US-14A (or 35 mi east from Lovell) toward Bald Mountain Campground. Turn off US-14A onto signed Forest Road 11 / Bald Mountain City spur roads to reach the scattered townsite ruins along the subalpine creek flats.",
+        "notes": "Around 1,500 miners rushed up here in 1890 before fine flour gold proved too costly to recover and the camp emptied within five years. Stroll the open foundations in July lupine once US-14A opens—leave every rusted relic untouched.",
+        "gearTips": "Warm windbreaker (nights freeze even in July at 9,200 ft), waterproof boots for boggy creek meadows, and offline Bighorn NF map.",
+        "secondaryCoords": "Bald Mountain Summit: 44.79011, -107.83248",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.33008,
+          44.84691
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-13-tongue-river-canyon",
+        "order": 13,
+        "title": "Tongue River Canyon & Caves",
+        "region": "Bighorn Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon & Wild Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-ft Madison Limestone walls along Tongue River • High karst cave portals • Blasted-shelf trout trail",
+        "directions": "From Ranchester on I-90, drive west 6 mi on US-14 to Dayton, turn west onto WY-343 (Tongue River Road), and continue 4.5 mi to the Sheridan County Picnic Ground and Tongue River Canyon Trailhead (#002) at the box-canyon mouth.",
+        "notes": "Trail #002 hugs a hand-blasted limestone ledge above pocket-water rapids. After the 2024 Elk Fire and April 2026 slide repairs, the trail reopened in Sept 2026—check weather closely before heading down the canyon.",
+        "gearTips": "Sturdy boots, trekking poles, 2 liters water, and a full caving kit (helmet, 3 light sources, WNS-clean gear) ONLY if trained in horizontal karst caving.",
+        "secondaryCoords": "Upper Canyon Trail Access: 44.81514, -107.47497",
+        "warning": "Skip canyon in rain (post-2024 burn debris flows); wild cave needs full gear and 3 lights.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.38167,
+          44.74253
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-14-black-mountain-lookout",
+        "order": 14,
+        "title": "Black Mountain Fire Lookout",
+        "region": "Bighorn Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,489-ft 1939 CCC timber lookout on stone base • 100-mi Cloud Peak & Pryor views • Rocky 4x4 FR-222 climb",
+        "directions": "From Dayton, drive 15 mi west up steep US-14 into the Bighorns and turn south onto gravel Forest Road 16 (Black Mountain Road) for roughly 6 mi. Connect onto rough rocky spur FS-222 / Trail #011 climbing the final ridge; high-clearance 4WD rigs can crawl near the top while lower vehicles park early and hike the last mile.",
+        "notes": "Though the 1939 CCC cab sits boarded up, its bare summit rim sweeps from Cloud Peak snowfields down 5,000 feet onto Sheridan's foothills. Parts of FR-16 burned in 2024—check Bighorn NF alerts before rolling up.",
+        "gearTips": "High-clearance 4WD with sturdy tires for FS-222, windproof shell, binoculars, and offline Bighorn NF MVUM.",
+        "secondaryCoords": "Burgess Junction (US-14 / US-14A): 44.76996, -107.51981",
+        "warning": "Check post-Elk Fire FR-16 alerts for snags, rocky 4WD FR-222 ledges, and summit lightning.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.21583,
+          44.25833
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-16-west-tensleep-lake",
+        "order": 16,
+        "title": "West Tensleep Lake — Cloud Peak Gateway",
+        "region": "Bighorn Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Lake & Wilderness Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "9,900-ft spruce-rimmed lake below Cloud Peak • Gateway to Misty Moon & Lake Helen • Cutthroat & golden trout",
+        "directions": "From Ten Sleep, drive northeast 20 mi up US-16 (Cloud Peak Skyway) past Meadowlark Lake, then turn north onto signed West Tensleep Road (FS-27 / FR-522). Follow graded gravel 7 mi uphill through pine benches to West Tensleep Lake Campground and the wilderness trailhead.",
+        "notes": "Even without tackling 25-mile Cloud Peak, camping here and day-hiking 4 miles to Lake Helen gets you deep into granite peaks off a short gravel drive. Go mid-June–Sept for misty dawns with feeding moose, watching afternoon thunder.",
+        "gearTips": "Warm 20°F sleeping bag (frost hits even in August at 9,900 ft), fly rod with dry flies, rain shell, and mosquito repellent in July.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.54133,
+          44.29924
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-17-medicine-lodge-petroglyphs",
+        "order": 17,
+        "title": "Medicine Lodge Sandstone Petroglyphs",
+        "region": "Bighorn Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "750-ft red sandstone cliff with 10,000 years of art • Shady cottonwood creek bottom • Low-key foothills camp",
+        "directions": "From Manderson on US-16/20, head east 22 mi on WY-31 to Hyattville. Turn north onto signed Cold Springs Road (County Road 52) and drive 6 mi past red-rock valley ranches into Medicine Lodge State Archaeological Site.",
+        "notes": "Digs beneath this overhanging cliff revealed 60 cultural layers spanning 10,000 years along clear Medicine Lodge Creek. Visit in low late-afternoon sun when raking shadows bring shield-bearing warriors, elk, and bighorns to life.",
+        "gearTips": "Binoculars to inspect high cliff glyphs without crossing barriers, camera with zoom lens, and fishing gear for clear creek trout.",
+        "secondaryCoords": "",
+        "warning": "Never touch or climb near protected sandstone carvings; check grass for ticks and snakes.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.69957,
+          44.18742
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-18-crazy-woman-canyon",
+        "order": 18,
+        "title": "Crazy Woman Canyon Backcountry Road",
+        "region": "Bighorn Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Canyon Gorge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Single-lane dirt shelf between 800-ft canyon walls • Boulder-choked trout creek below • Creekside camp benches",
+        "directions": "From Buffalo, drive south 13 mi on I-25 (or WY-196) to Exit 286 (Trabing / Crazy Woman Creek), head west on WY-196 toward Kaycee, then turn west onto signed Crazy Woman Canyon Road (FS-33). Follow the 13.2-mi unpaved single-lane gorge road all the way up to US-16.",
+        "notes": "Carved into the southeast Bighorns, FS-33 hugs sheer granite and red-limestone cliffs with blind bends and trout pullouts feet from your tires. Reopened after bridge work under strict spring-thaw and daylight-only rules.",
+        "gearTips": "High-clearance SUV or truck (no trailers or RVs), spare tire, offline Bighorn NF map, and fishing rod.",
+        "secondaryCoords": "Western US-16 Canyon Junction: 44.16258, -106.91781",
+        "warning": "Closed roughly March 1–June 20 and at night; unguarded blind 4WD hairpins, no trailers.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.61139,
+          42.73361
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-19-ayres-natural-bridge",
+        "order": 19,
+        "title": "Ayres Natural Bridge",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft red sandstone arch with a live creek below • Shaded box canyon off Oregon Trail • Quiet weekday swims",
+        "directions": "From I-25 roughly 12 mi west of Douglas (or 38 mi east of Casper), take Exit 151 (Natural Bridge) and drive south 4.5 mi on paved Converse County Road 13 into the red-walled LaPrele Creek gorge and county park lot.",
+        "notes": "One of only three US natural bridges with live creek water running underneath, Ayres was a favorite shade stop off the dusty Oregon Trail. Open April–Oct (best on quiet weekday mornings); stay off the arch top and watch rocky slopes.",
+        "gearTips": "Water shoes for wading cool LaPrele Creek below the arch, wide-angle camera lens, and picnic lunch.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.44194,
+          42.26778
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-20-laramie-peak",
+        "order": 20,
+        "title": "Laramie Peak Summit",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "10,275-ft lone granite spire seen 100 mi away • 10.4-mi RT climb to summit boulders • Old fire-lookout perch",
+        "directions": "From Douglas, drive south on WY-94 to Esterbrook Road (CR-5), continue south onto Forest Road 671, bear northeast onto FS-661, and follow gravel roughly 47 mi total to Friend Park Campground and Laramie Peak Trailhead (#2). Hike 5.2 mi (2,800 ft gain) steeply up to the granite summit blocks.",
+        "notes": "For 19th-century wagon trains crossing Nebraska, Laramie Peak's blue silhouette meant the Rockies had arrived. Forty-seven miles of gravel keep Friend Park quiet—start before 8 AM to beat afternoon wind and storms (no cell signal).",
+        "gearTips": "High-clearance recommended for long gravel FS-671/661 approaches, $5 USFS day-use cash, 3 liters water, wind jacket, and trekking poles.",
+        "secondaryCoords": "Friend Park Trailhead (#2): 42.25581, -105.48568",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.51768,
+          41.45205
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-21-kennaday-peak-lookout",
+        "order": 21,
+        "title": "Kennaday Peak Fire Lookout",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "10,788-ft Medicine Bow summit & rental cab • 360° Snowy Range & Mt. Zirkel views • Rocky 6.5-mi FR-215 climb",
+        "directions": "From Saratoga, drive east 14 mi on WY-130 (Snowy Range Scenic Byway) to Brush Creek Road (FS-100) and turn north/east. Drive 6 mi on gravel FS-100, turn left onto steep rocky Forest Road 215, and climb 6.5 mi to the exposed 10,788-ft summit lookout clearing.",
+        "notes": "Nearly 11,000 feet above the North Platte, Kennaday is one of Wyoming's highest drivable summits. Even when the Recreation.gov rental cab is booked or boarded up, the bare tundra crest opens clean views in every direction.",
+        "gearTips": "High-clearance AWD/4WD for rocky FS-215, heavy jacket even in August (steady subalpine wind), binoculars, and offline Medicine Bow NF map.",
+        "secondaryCoords": "",
+        "warning": "Rocky 4WD FR-215 snow-blocks into late June/July; respect cab locks and beat afternoon storms.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.32004,
+          41.36003
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-22-medicine-bow-peak",
+        "order": 22,
+        "title": "Medicine Bow Peak Quartzite Crest",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Peak & Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "12,018-ft white quartzite crest over glacial tarns • Loop past Lake Marie & Lookout • 2-billion-year-old fossils",
+        "directions": "From Laramie, drive west 35 mi on WY-130 (Snowy Range Scenic Byway) past Centennial to the Lake Marie / Lakes Trailhead lot at 10,600 ft. Hike the 6.8-mi loop climbing white quartzite switchbacks to the 12,018-ft summit and descending past Gap Lakes.",
+        "notes": "Pale Medicine Peak Quartzite makes the Snowy Range look snow-capped even in August. Start early for views over ten glacial lakes, and inspect dolomite ledges near Lake Marie for 2-billion-year-old fossilized stromatolite reefs.",
+        "gearTips": "Sturdy ankle boots for sharp quartzite talus, warm wind shell, trekking poles, microspikes in June/early July, and $5 USFS parking fee.",
+        "secondaryCoords": "West Lake Marie Trailhead: 41.35837, -106.29465",
+        "warning": "WY-130 closes mid-Nov–late May; drop off the exposed 12,000-ft ridge before noon thunder.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.44741,
+          43.36771
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-23-granite-hot-springs",
+        "title": "Granite Hot Springs & Granite Falls",
+        "region": "Wind River / Absaroka",
+        "category": "WATERFALL",
+        "categoryLabel": "Hot Springs & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1933 CCC stone geothermal pool at 7,000 ft • 40-ft Granite Falls & wild seep below • Ski- or sled-only in winter",
+        "directions": "From Hoback Junction (13 mi south of Jackson), drive southeast 10.5 mi on US-189/191 and turn left (northeast) onto signed Granite Creek Road (FS-30500). Follow washboard gravel 10.0 mi up the valley—stopping at Mile 9.5 for the Granite Falls pullout—to the stone pool lot (road closes to wheeled vehicles Dec 1–May 1 for over-snow travel).",
+        "notes": "Hand-built by the CCC below the Gros Ventres, this stone pool runs ~93°F in summer snowmelt and climbs to a steamy 112°F in winter when reaching it means a 10-mile ski or sled ride. Check the wild creek seep 0.5 mi downstream.",
+        "gearTips": "Small cash day-use fee for the developed pool (~$8–$10), swimsuit and quick-dry towel, bear spray in summer, and skis/fatbike/winter layers for the 20-mi round-trip winter haul.",
+        "secondaryCoords": "Granite Falls & Wild Creek Seep: 43.36521, -110.44352",
+        "warning": "Cars closed Dec 1–May 1 (pool shuts briefly Nov/spring); check USFS status in grizzly zone.",
+        "order": 23,
+        "guidePage": "Spot 23",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.37693,
+          41.15681
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-25-vedauwoo-granite-labyrinth",
+        "order": 25,
+        "title": "Vedauwoo Sherman Granite Labyrinth",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Labyrinth & Crags",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1.4-billion-year-old stacked granite boulders • Offwidth cracks & beaver-pond draws • Free FR-700 outer camping",
+        "directions": "From I-80 midway between Laramie and Cheyenne, take Exit 329 (Vedauwoo) and head east 1 mi on Vedauwoo Glen Road (FS-700) into Medicine Bow National Forest. Skip the front picnic lot and continue 2 to 4 mi deeper along dirt FS-700 past the Nautilus monolith for quieter boulder mazes and dispersed campsites.",
+        "notes": "Pronounced 'VEE-da-voo,' this coarse pink Sherman Granite playground forms chimneys, caves, and classic cracks at 8,200 ft. Walk the 3-mi Turtle Rock Loop at dawn for mule deer and beaver ponds—watch rough rock scrapes and winter chill.",
+        "gearTips": "Sticky approach shoes for scrambling coarse crystal granite, tape gloves if climbing offwidths, windbreaker, and $5 day-use pass (free camping along outer FR-700).",
+        "secondaryCoords": "Turtle Rock / Box Canyon Trailhead: 41.15538, -105.35393",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.39806,
+          41.13111
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-26-ames-monument-sherman",
+        "order": 26,
+        "title": "Ames Monument & Sherman Ghost Town",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Pyramid & Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft solid granite pyramid alone on the steppe • Vanished Sherman railhead at 8,247 ft • Old pioneer cemetery",
+        "directions": "From I-80 take Exit 329 (Vedauwoo), turn south onto Monument Road (Albany County Road 234 / West Vedauwoo Road), and drive 2 mi south across rolling granite prairie to the 60-foot pyramid and historic rail-grade interpretive loop.",
+        "notes": "Designed by H.H. Richardson to honor Union Pacific's financiers, this eerie 60-ft stone pyramid stood beside the Transcontinental Railroad's highest pass until tracks moved south in 1901. Expect brisk pass winds; respect cemetery fences.",
+        "gearTips": "Standard car handles CR-234 in dry weather (watch winter snowdrifts), windproof jacket, and headlamp or camera for late light.",
+        "secondaryCoords": "Original Sherman Rail Townsite: 41.09776, -105.35082",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.2681,
+          41.1741
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-27-hidden-falls-crow-creek",
+        "order": 27,
+        "title": "Hidden Falls — Crow Creek Granite Gorge",
+        "region": "Medicine Bow / Snowy Range / Laramie",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft granite gorge falls on Crow Creek • Pink Sherman Granite slabs • 3.6-mi trail in Curt Gowdy State Park",
+        "directions": "From Cheyenne, drive west 24 mi on WY-210 (Happy Jack Road) into Curt Gowdy State Park, turning south past Granite Springs Reservoir to the Crow Creek Trailhead lot. Hike 1.8 mi up Crow Creek Trail through willow flats and granite narrows to the falls alcove.",
+        "notes": "A mossy 25-foot waterfall is a sweet surprise on the dry eastern Laramie Range. Late April through June brings peak snowmelt before flows taper by August—scramble sunny granite slabs above the alcove for wide park views.",
+        "gearTips": "Sturdy hiking shoes for rocky creek crossings, Wyoming State Parks day-use pass, water, and wind layer.",
+        "secondaryCoords": "Crow Creek / Hidden Falls Trailhead: 41.17430, -105.24620",
+        "warning": "Mossy granite slabs by the chute turn slick; prairie rattlesnakes warm on sunny rocks.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.63319,
+          42.2401
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-28-honeycomb-buttes",
+        "order": 28,
+        "title": "Honeycomb Buttes Badlands WSA",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Badlands Wilderness",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "41,000-acre striped red & violet Red Desert badlands • Roadless rims by Oregon Buttes • Desert elk & pronghorn",
+        "directions": "From Farson on US-191, head east 38 mi on WY-28 toward South Pass, then turn southeast onto remote dirt County Road 10-446 (transitioning into County Road 4-74 / Continental Divide Rim tracks). Drive roughly 15 mi of sandy-clay BLM road south along the boundary of Oregon Buttes and Honeycomb Buttes WSAs.",
+        "notes": "One of the West's quietest badlands tracts erodes into sharp banded clay ridges and deep coulees along the Great Divide Basin. Reach the rim an hour before sunset when low light sets the ironstone bands glowing against open sage.",
+        "gearTips": "High-clearance 4WD with full spare, extra 5-gallon fuel can, 3+ gallons water, satellite communicator, and offline BLM Red Desert maps.",
+        "secondaryCoords": "Oregon Buttes Landmark Ridge: 42.25495, -108.85673",
+        "warning": "50+ mi from gas, water, or cell; never take 4WD onto Red Desert clay with rain on radar.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.91098,
+          42.02023
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-29-blue-forest-petrified-wood",
+        "order": 29,
+        "title": "Blue Forest — Eden Valley Petrified Wood",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Fossil Woods",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "50-million-year-old blue chalcedony petrified wood • Algae-encased Eocene logs • Legal BLM hand-dig collecting",
+        "directions": "From Farson, head west roughly 28 mi across BLM dirt roads via Big Sandy Reservoir / Blue Rim approaches toward the Eden Valley badlands (or approach north from I-80 via Green River/Fontenelle roads to BLM parking waypoint 42.00644, -109.90884). Final sandy rutted two-tracks require high-clearance.",
+        "notes": "Trees falling into ancient Lake Gosiute got coated in carbonate algae and turned into pale sky-blue and amber chalcedony wood. Bring a pick to work loose shale on open BLM parcels—personal collecting allows 25 lbs plus one piece/day.",
+        "gearTips": "High-clearance 4WD, rock hammer, safety goggles, heavy leather gloves, 5-gallon buckets, 3 gallons drinking water, and offline BLM parcel map.",
+        "secondaryCoords": "Blue Forest Access Waypoint: 42.00644, -109.90884",
+        "warning": "Verify BLM lines off private claims, never undercut dig walls, and skip 4WD clay after rain.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.96673,
+          41.96669
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-30-steamboat-mountain",
+        "order": 30,
+        "title": "Steamboat Mountain — Red Desert Highpoint",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Desert Mesa",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,693-ft basalt mesa—Red Desert highpoint • 100-mi views over Killpecker & Wind Rivers • Rare desert elk herd",
+        "directions": "From Rock Springs, drive north 11 mi on US-191, turn east onto County Road 4-17 (Tri-Territory Road), and navigate northeast roughly 22 mi across BLM sagebrush and oilfield gravel tracks toward the north flank of Steamboat Mountain. Climb rocky clay-bench two-tracks strictly in dry weather to the mesa rim.",
+        "notes": "Protected by a 1.2-million-year-old lava cap while surrounding badlands washed away, Steamboat forms a juniper island where desert elk graze beside wild horses. Camp along the breezy basalt rim for sunrise over Killpecker Dunes.",
+        "gearTips": "High-clearance 4WD (only when completely dry), full spare tire, extra fuel, binoculars, wind-anchored tent, and offline BLM map.",
+        "secondaryCoords": "",
+        "warning": "Even brief storms turn 4WD clay benches into wheel-locking grease; zero services or cell.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.08057,
+          41.96113
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-31-killpecker-sand-dunes",
+        "order": 31,
+        "title": "Killpecker Sand Dunes",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Active Sand Dunes & Dark Skies",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "North America's largest living dune field (55 mi) • Booming 100-ft crescent dunes • Summer buried-snow ice lenses",
+        "directions": "From Rock Springs, drive north 11 mi on US-191 and turn right (east) onto County Road 4-17 (Tri-Territory Road). Follow graded-to-sandy CR 4-17 roughly 16 mi northeast past White Mountain and Boar's Tusk junctions, then follow signed BLM dune spurs north to the staging rim and dispersed camp flats.",
+        "notes": "Sprawling across 109,000 desert acres, Killpecker buries winter drifts so deep that frozen meltwater ponds occasionally pop up in July. Hike east into quiet wilderness dunes past the OHV zone to hear dry slip faces hum.",
+        "gearTips": "High-clearance 4WD with tire deflator and air compressor, recovery traction boards, sand stakes, sun protection, and 3+ gallons water.",
+        "secondaryCoords": "",
+        "warning": "Air down 4WD tires on soft margins, fly a whip flag in OHV play zones, watch blind crests.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.19722,
+          41.96278
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-32-boars-tusk",
+        "order": 32,
+        "title": "Boar's Tusk Volcanic Spire",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Plug & Spire",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "400-ft jagged volcanic spire off Killpecker Valley • Rare 2.5-million-year-old lamproite neck • 30-mi landmark",
+        "directions": "From Rock Springs, travel north 10 mi on US-191 to milepost 10 and turn right (east) onto County Road 4-17 (Tri-Territory Road). Follow CR 4-17 northeast for 18 mi, then turn west onto the signed BLM dirt Boar's Tusk access spur and drive 3 mi to the base of the volcanic spire.",
+        "notes": "This dark crag is the hardened throat of an extinct volcano flecked with golden mica crystals after its outer ash cone eroded away. Stroll the rocky apron at sunset as wild horses cross alkali flats and prairie falcons dive overhead.",
+        "gearTips": "High-clearance vehicle for rutted dirt/clay spur, sturdy boots for loose volcanic scree, camera, and plenty of drinking water.",
+        "secondaryCoords": "Boar's Tusk Spur Base: 41.96136, -109.19964",
+        "warning": "4WD clay turns impassable wet, and crumbling volcanic rock is loose—do not climb the spire.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.25976,
+          41.88955
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-33-white-mountain-petroglyphs",
+        "order": 33,
+        "title": "White Mountain Sandstone Petroglyphs",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Dakota Sandstone rimrock with Plains & Shoshone art • Views to Boar's Tusk • Quiet remote BLM cliff boardwalk",
+        "directions": "From Rock Springs, drive north 10 mi on US-191 and turn right (east) onto County Road 4-17 (Tri-Territory Road / CR 4-18). Continue northeast 13.5 mi along rough dirt road to the signed White Mountain Petroglyphs turnoff; turn left and drive 2 mi to the BLM lot and short footpath.",
+        "notes": "Pecked 200 to 1,000 years ago into ochre cliffs facing morning light, crisp panels show mounted Plains riders, birthing figures, and elk. Pair on a dry day with Boar's Tusk and Killpecker right up CR 4-17 for a full Red Desert loop.",
+        "gearTips": "High-clearance SUV/truck for washboard dirt, polarizing lens or binoculars, windbreaker, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "Sacred protected rock art—never touch, rub, or climb; 4WD clay road locks up after rain.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.31732,
+          41.26663
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-34-adobe-town-skull-creek",
+        "order": 34,
+        "title": "Adobe Town Badlands — Skull Creek Rim",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote 4WD Badlands",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "85,000 roadless acres of Red Desert hoodoo badlands • Siltstone towers & arches • Zero-traffic overland solitude",
+        "directions": "From Rock Springs, take I-80 east to Exit 142 (Bitter Creek Road / County Road 19) and drive 26 mi south past Eversol Ranch across empty sagebrush flats. Bear left onto rough sandy BLM Road 4412 and follow unsigned high-clearance two-tracks southeast onto Skull Creek Rim overlooking the badlands basin.",
+        "notes": "Named by cowboys for siltstone towers resembling ruined mud-brick towns, Adobe Town is the wildest badlands pocket in Wyoming. Drop a GPS pin before descending Skull Creek Rim—every clay gully looks identical from down inside.",
+        "gearTips": "High-clearance 4WD with recovery gear and full spare, extra 10 gallons fuel, 5 gallons water, offline GPS tracks (no signs, no cell), and satellite SOS.",
+        "secondaryCoords": "",
+        "warning": "Extreme 4WD isolation and clay grease—never enter with rain on radar; no fossil collecting.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.44181,
+          41.35135
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-35-firehole-canyon",
+        "order": 35,
+        "title": "Firehole Canyon & Chimney Rock (Flaming Gorge)",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Red-Rock Shoreline Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Red sandstone Chimneys rising out of Flaming Gorge • Sheltered dawn paddling coves • Desert bighorn & ospreys",
+        "directions": "From Rock Springs, head west briefly on I-80 and exit south onto US-191 (Flaming Gorge Road) for 13 mi. Turn west onto signed Firehole Canyon Road (Forest Road 106) and follow paved-to-gravel red-rock ridges 9 mi down to Firehole Canyon Campground and shoreline boat launches.",
+        "notes": "While powerboats pack Flaming Gorge's Utah end, Wyoming's Firehole stays calm—red sandstone spires tower straight out of quiet coves. Launch kayaks early wearing a PFD before 35-mph afternoon Wyoming winds whip up whitecaps.",
+        "gearTips": "Kayak or paddleboard (morning calm only), sun canopy, sturdy stakes for gusty desert evenings, and water shoes for rocky coves.",
+        "secondaryCoords": "Firehole Canyon Camp: 41.34972, -109.45139",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.61861,
+          41.21972
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-36-piedmont-charcoal-kilns",
+        "order": 36,
+        "title": "Piedmont Stone Charcoal Kilns",
+        "region": "Red Desert / Killpecker / Flaming Gorge",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Kilns",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Three intact 30-ft stone beehive kilns from 1869 • Fueled Utah smelters off original rail line • Walk-up domes",
+        "directions": "From I-80 roughly 18 mi east of Evanston (or 15 mi west of Fort Bridger), take Exit 24 (Leroy / Piedmont Road) and drive south 8.5 mi on graded gravel Uinta County Road 173 following signs to Piedmont Charcoal Kilns State Historic Site.",
+        "notes": "Built of native sandstone in 1869 to char Muddy Creek timber for Salt Lake ironworks, three 30-foot stone cones still stand alone in the sage after tracks moved in 1901. Skip climbing the 155-year-old mortar; winter snow drifts CR-173.",
+        "gearTips": "Standard car handles CR-173 easily when dry; bring a wide-angle lens for late-afternoon light on the stone domes and a windbreaker.",
+        "secondaryCoords": "Piedmont Historic Townsite: 41.21606, -110.62739",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.9189,
+          43.6536
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-37-darby-wind-cave",
+        "title": "Darby Canyon Wind Cave & Subterranean Falls",
+        "region": "Wind River / Absaroka",
+        "category": "WATERFALL",
+        "categoryLabel": "Cave Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "accessLevel": "Open / Public",
+        "highlights": "Alpine waterfall pouring from a 9,000-ft cave mouth • Subterranean ice drafts on quiet Teton side • 6-mi climb",
+        "directions": "From Driggs, ID on ID-33, drive south 3.5 mi, turn east onto Ski Hill Rd / E 2000 S, then follow Darby Canyon Rd east across the Wyoming state line into Caribou-Targhee National Forest roughly 7 mi to the dead-end Darby Canyon Trailhead (43.68660, -110.96880). Hike 3.0 mi steeply uphill (1,800 ft gain) along Trail #025 into Jedediah Smith Wilderness; keep right past the faint upper ice-cave split to reach the waterfall cave portal.",
+        "notes": "Watching a cold white stream burst straight out of a dark limestone cave mouth high in Darby Canyon feels unreal. Go late July–September when snow clears and lower creek flow lets you feel freezer-cold air right at the twilight rim.",
+        "gearTips": "Waterproof boots for wet limestone ledges, bright headlamp plus backup light, warm fleece jacket for freezing cave air, bear spray (active grizzly territory), and trekking poles for the steep descent.",
+        "secondaryCoords": "Darby Canyon Trailhead: 43.68660, -110.96880",
+        "warning": "Snow and high runoff last into late June (grizzly zone); skip flooded cave without gear.",
+        "order": 37,
+        "guidePage": "Spot 37",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.40861,
+          44.59472
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-38-cook-lake-bear-lodge",
+        "order": 38,
+        "title": "Cook Lake — Bear Lodge Backcountry Basin",
+        "region": "Black Hills / Devils Tower",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Forest Lake & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet 31-acre pine lake in Bear Lodge Mtns • 1.2-mi pale sandstone cliff loop • Dispersed forest camp spurs",
+        "directions": "From Sundance, take US-14 west 1.4 mi to Forest Route 838 (Warren Peak Road) and turn right (north). Follow graded gravel FR-838 for 12.9 mi to FR-843, turn right 5.4 mi to FR-842, and drive 1.1 mi into Cook Lake Recreation Area and the Cliff Trailhead.",
+        "notes": "Most Black Hills traffic pushes into South Dakota and misses Wyoming's peaceful Bear Lodge canyons. Walk the 1.2-mile cliff loop overlooking trout water, birch groves, and whitetails—gravel roads get slick in rain and close in winter.",
+        "gearTips": "Good tires for 20 mi of forest gravel, canoe or float tube (electric/non-motorized only), fly rod, and tick repellent in spring.",
+        "secondaryCoords": "Sundance FR-838 Turnoff: 44.40637, -104.37578",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.44397,
+          44.47607
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-39-warren-peak-lookout",
+        "order": 39,
+        "title": "Warren Peak Fire Lookout",
+        "region": "Black Hills / Devils Tower",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout & Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "6,656-ft Bear Lodge highpoint & steel lookout • Sightlines to Devils Tower & Black Elk Peak • Easy ridge drive",
+        "directions": "From Sundance, head west 1.4 mi on US-14 and turn north onto gravel Forest Road 838 (Warren Peak Road). Climb 5.5 mi north along ponderosa ridgelines, then bear left onto signed Warren Peak Lookout spur road (FR-838.1A) for the steep final 0.8 mi to the summit clearing.",
+        "notes": "Five air-miles north of Sundance, this wooded crest looks 16 miles northwest to Devils Tower and south to Inyan Kara Mountain. The staffed lookout cab stays locked to visitors, and FR-838 closes to winter snow late fall through spring.",
+        "gearTips": "High-clearance preferred for the rocky summit spur, binoculars, windbreaker, and offline Black Hills NF MVUM map.",
+        "secondaryCoords": "Sundance / US-14 FR-838 Access: 44.40637, -104.37578",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.15667,
+          44.53583
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-40-vore-buffalo-jump",
+        "order": 40,
+        "title": "Vore Buffalo Jump Gypsum Sinkhole",
+        "region": "Black Hills / Devils Tower",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Sinkhole & History",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "50-ft collapsed gypsum sinkhole holding 20,000+ bison • Plains game trap (1500–1800 AD) • Active dig site",
+        "directions": "From I-90 between Sundance and the South Dakota line, take Exit 205 (Beulah) and drive west 3.5 mi along Old US Highway 14 (or take Exit 199 and drive east 3 mi on Old US-14) to the Vore Buffalo Jump pullout and trail overlooking the sinkhole.",
+        "notes": "Hidden in rolling grass swells until you reach the rim, this 200-foot sinkhole served five Plains tribes for three centuries. Layered sediments preserve stacked bison bone beds with obsidian and agate points traded from across the West.",
+        "gearTips": "Binoculars and camera for viewing the excavated bone-bed stratigraphy, sun hat, and verify seasonal summer hours (typically May–Sept).",
+        "secondaryCoords": "",
+        "warning": "Open seasonally (typically May–Sept); keep off unstable sinkhole banks and active digs.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.11472,
+          44.49083
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-41-sand-creek-ranch-a",
+        "order": 41,
+        "title": "Sand Creek Gorge & Historic Ranch A",
+        "region": "Black Hills / Devils Tower",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Spring Creek Canyon",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Spring-fed 52°F trout creek in red-rock gorge • Historic 1932 timber Ranch A lodge • Quiet canyon trails south",
+        "directions": "From I-90 Exit 205 at Beulah (near the South Dakota border), head south on County Road 141 / Sand Creek Road for 6.5 mi winding through canyon pastures past the historic Ranch A bridge into public Black Hills National Forest trailheads and creek access.",
+        "notes": "Fed by constant 52-degree karst springs, Sand Creek stays crystal-clear and ice-free all winter with wary wild brown trout. Keep rolling south past historic Ranch A onto gravel FS-863 for quiet hikes up Hospital and Boundary Gulches.",
+        "gearTips": "Lightweight 3-to-4-weight fly rod with 6X tippet, wading boots, hiking shoes for canyon trails, and Outland public/private parcel map.",
+        "secondaryCoords": "",
+        "warning": "Strict Wyoming streambed laws—wade and fish strictly on marked public easements and NF land.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.07542,
+          44.35451
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-42-cement-ridge-lookout",
+        "order": 42,
+        "title": "Cement Ridge Fire Lookout",
+        "region": "Black Hills / Devils Tower",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,647-ft lookout on the WY–SD Black Hills crest • Spearfish Canyon & Terry Peak views • Rocky 4WD ridge climb",
+        "directions": "From I-90 east of Sundance, take Exit 191 (Moskee Road / CR-141) south roughly 10 mi, turn east onto Grand Canyon Road (FS-875), connect onto Rattlesnake Canyon Road (FS-804), and climb steeply north on rocky Forest Road 850 to the Cement Ridge summit lookout.",
+        "notes": "Just west of busy Spearfish Canyon, Cement Ridge delivers wide Black Hills horizons with zero pavement crowds. The staffed cab is locked, so wander the pale limestone rimrock instead—look closely for Paleozoic marine shell fossils.",
+        "gearTips": "High-clearance 4WD for steep rocky FS-850, spare tire, windbreaker, binoculars, and Black Hills NF MVUM map.",
+        "secondaryCoords": "",
+        "warning": "Lookout cab is staff-only; rocky 4WD FR-850 gates for snow and turns slick clay in rain.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.34991,
+          44.21331
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-43-inyan-kara-mountain",
+        "order": 43,
+        "title": "Inyan Kara Mountain Sacred Laccolith",
+        "region": "Black Hills / Devils Tower",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Peak & History",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 43",
+        "accessLevel": "Verify Land Access",
+        "highlights": "6,368-ft volcanic laccolith rising 2,000 ft • 1874 '74 CUSTER' summit carving • Sacred Lakota & Cheyenne peak",
+        "directions": "From Sundance, drive south roughly 10 mi along WY-116 / County Road 75 (Skull Creek Road) toward Upton, then follow county and Black Hills National Forest gravel tracks near Green Mountain / Schlup Roads to verified public Forest Service access corridors wrapping around the base.",
+        "notes": "Known in Lakota as 'Mountain Within a Mountain,' Inyan Kara's horseshoe core towers off the plains; George Custer climbed it in July 1874, chiseling his name near top. Verify public forest corridors carefully before heading up.",
+        "gearTips": "High-clearance 4WD, offline Outland public-land parcel layer (essential to avoid crossing private ranch strips), hiking boots, and water.",
+        "secondaryCoords": "",
+        "warning": "Private ranches ring base—verify Black Hills NF corridors on Outland Maps, no trespass.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.10944,
+          43.53083
+        ]
+      },
+      "properties": {
+        "id": "wy-ag-45-rochelle-hills-thunder-basin",
+        "order": 45,
+        "title": "Rochelle Hills Badlands (Thunder Basin)",
+        "region": "Black Hills / Devils Tower",
+        "category": "SCENIC",
+        "categoryLabel": "Scoria Badlands & Grasslands",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 45",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Red baked-shale clinker breaks & ponderosa ridges • Pronghorn & burrowing owl prairie • Dispersed USFS camps",
+        "directions": "From Wright on WY-59 (or southwest from Newcastle via WY-450), drive east on WY-450 across the Powder River Basin and turn south onto signed Thunder Basin National Grassland gravel roads (such as Piney Creek / Rochelle Hills FS-900 series spurs) strictly on verified public USFS parcels.",
+        "notes": "Ancient underground coal fires baked overlying clay into brick-red scoria rimrock dotted with pines and chokecherry draws. Keep Outland's public land layer up—Thunder Basin is a tight checkerboard of open grassland and ranches.",
+        "gearTips": "High-clearance 4WD (scoria-clay roads turn slick when wet), offline Thunder Basin NG / Outland parcel overlay, full spare tire, and extra water.",
+        "secondaryCoords": "Rochelle Hills Western Escarpment: 43.49192, -105.27560",
+        "warning": "Verify USFS vs. private ranch checkerboard lines (no trespass) and skip 4WD clay in rain.",
+        "sourceCredit": "Outland Adventure Guide (Wyoming)",
+        "stateCode": "wy"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "ma_adventure_guide",
+  "metadata": {
+    "title": "Outland Massachusetts Adventure Guide",
+    "stateCode": "ma",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Massachusetts",
+    "regions": [
+      "Berkshires & Hoosac Range",
+      "Pioneer Valley & Franklin County",
+      "Quabbin Reservoir & Central MA",
+      "North Shore, MetroWest & Harbor",
+      "Cape Cod & South Coast"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.06764,
+          42.6765
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-02-spruce-hill-hoosac-range",
+        "order": 2,
+        "title": "Spruce Hill & Hoosac Range Ledges",
+        "region": "Berkshires & Hoosac Range",
+        "category": "OVERLOOK",
+        "categoryLabel": "Ridge & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Open white-quartz ledges directly over the Hoosac Tunnel bore • Wide view across Adams straight at Mount Greylock's east wall • Quiet 4.6-mi ridge out-and-back",
+        "directions": "From downtown North Adams, drive east on MA-2 (Mohawk Trail) for 4.5 mi past the Hairpin Turn and just past the Western Summit scenic overlook. Pull into the marked BNRC Hoosac Range Reserve dirt parking lot on the south side of MA-2 (42.69652, -73.06481). Follow the white-blazed Busby Trail and Hoosac Range Trail south 2.3 mi along the undulating ridge to the open bald ledges.",
+        "notes": "Hiking 1,000+ ft straight above the Hoosac Tunnel bore, this quiet 4.6-mi ridge breaks onto bare white quartz slabs dropping hard into the Hoosic Valley—a dead-on morning view of Mount Greylock's east wall without auto-road crowds.",
+        "gearTips": "Sturdy lugged hiking boots for slick quartz slabs, windbreaker for the exposed ridge, and microspikes from November through April.",
+        "secondaryCoords": "Hoosac Range Reserve MA-2 Trailhead: 42.69652, -73.06481 | South Ridge Viewpoint Knob: 42.67008, -73.06899",
+        "warning": "Unguarded sheer bedrock drop-offs on the west rim; heavy winds and sudden fog sweep the crest.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.17014,
+          42.66231
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-03-money-brook-falls-hopper",
+        "order": 3,
+        "title": "Money Brook Falls & The Hopper",
+        "region": "Berkshires & Hoosac Range",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "~80-ft mountain cascade inside Mount Greylock's Hopper bowl • Old-growth red spruce and hemlock ravine • Steep descent in and back out",
+        "directions": "From mid-May to late October, drive north from Lanesborough or south from North Adams onto Notch Rd inside Mount Greylock State Reservation to the Money Brook Trail pullout (42.66449, -73.16611). Descend the steep cut-off trail 0.8 mi into the ravine to the falls. In winter or off-season when Notch Rd is gated, hike 3.5 mi one-way uphill from the year-round Haley Farm lot at the end of Hopper Rd in Williamstown (42.65552, -73.20534).",
+        "notes": "Tucked inside The Hopper—a 1,000-acre glacial bowl sheltering some of MA's biggest old-growth red spruce and hemlocks—Money Brook drops 80 ft over mossy steps. Hit May snowmelt or fall storms before August shrinks it to ribbons.",
+        "gearTips": "Trekking poles for the steep root-tangled descent and climb back out, grippy trail shoes, and offline topo maps.",
+        "secondaryCoords": "Notch Rd seasonal parking: 42.66449, -73.16611 • Year-round Hopper Rd lot: 42.65552, -73.20534",
+        "warning": "Notch Rd closes seasonally roughly Nov 1–mid-May; mossy schist ledges around the base get slick wet.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.19442,
+          42.64361
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-04-stony-ledge-sperry-camp",
+        "order": 4,
+        "title": "Stony Ledge & Sperry Backcountry Camp",
+        "region": "Berkshires & Hoosac Range",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Cliff",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 4",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Cliff promontory jutting out over Mount Greylock's Hopper bowl • Primitive walk-in tent platforms and lean-to at Sperry Road Campground • Sunset perch above 2,500 ft",
+        "directions": "From Lanesborough, take Rockwell Rd north 6.2 mi up Mount Greylock to the signed Sperry Rd junction on the left (seasonal auto road open mid-May through Oct). Drive 1.2 mi down rough gravel Sperry Rd to the turnaround parking near the campground and walk 0.2 mi onto the rocky bluff. Year-round access requires a strenuous 3.4-mi climb up the Hopper Trail from Haley Farm at the end of Hopper Rd in Williamstown.",
+        "notes": "Sperry Road Campground offers quiet walk-in tent pads and a lean-to above 2,500 ft, just steps from Stony Ledge's cliff prow. Looking east across the wooded bowl of The Hopper straight at 3,491-ft Greylock is pure big-woods magic.",
+        "gearTips": "Reserve Sperry tent platforms in advance via ReserveAmerica in season; pack warm layers (summit winds run 10-15°F colder than Williamstown) and bear-safe food storage.",
+        "secondaryCoords": "Year-round Hopper Rd trailhead: 42.65552, -73.20534",
+        "warning": "Rockwell & Sperry roads close late Oct–mid-May; active black bears at Sperry camps—use bear boxes.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.00343,
+          42.62453
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-05-tannery-falls-savoy",
+        "order": 5,
+        "title": "Tannery Falls & Ross Brook Chasm",
+        "region": "Berkshires & Hoosac Range",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "~80-ft stepped falls in a dark hemlock ravine • Parallel Parker Brook Falls steps away • Remote high-elevation dirt roads in Savoy Mountain State Forest",
+        "directions": "From MA-2 (Mohawk Trail) in Florida, turn south onto Central Shaft Rd / North County Rd toward Savoy Mountain State Forest, or from Adams head east on MA-116 South then north onto New State Rd and Black Brook Rd to Tannery Rd. Park at the Tannery Falls Trailhead pullout on Tannery Rd (42.62209, -73.00514) and hike 0.3 mi down stone and timber stairs along Ross Brook into the chasm.",
+        "notes": "Ross Brook steps 80 ft down dark metamorphic ledges into a cool hemlock chasm while Parker Brook tumbles into the same gorge right beside it. Named for an old hemlock-bark tannery upstream, it stays crisp and empty on weekday mornings.",
+        "gearTips": "Grippy footwear for wet timber steps and muddy roots, rain shell for spring mist, and high-clearance vehicle for rutted Savoy forest dirt roads.",
+        "secondaryCoords": "Tannery Rd trailhead parking: 42.62209, -73.00514",
+        "warning": "Tannery Rd closes Dec 1–spring mud as a snowmobile trail; never climb above the falls.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.01574,
+          42.25509
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-06-becket-historic-quarry",
+        "order": 6,
+        "title": "Becket Historic Granite Quarry",
+        "region": "Berkshires & Hoosac Range",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Quarry & Relics",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Rusting 1920s quarry trucks, derrick hardware, and blacksmith shop ruins • Flooded granite pits and drill-split quarry walls • Free land-trust backcountry trail",
+        "directions": "From US-20 in Becket, locate the junction of US-20, MA-8 North, and Bonny Rigg Hill Rd. Turn onto Bonny Rigg Hill Rd and follow it to the four-way junction, then turn left onto Quarry Rd. Continue to the Becket Land Trust gravel lot on the right near 456 Quarry Rd. Hike 0.5 mi uphill along the old quarry haul road past interpretive posts to the main pit and rusting machinery.",
+        "notes": "Mid-century crews simply walked away from the Chester-Hudson Granite Quarry and left the iron where it sat. Free land-trust trails pass a fallen blacksmith shop, coiled derrick cable, split blocks, and 1920s trucks in white birches.",
+        "gearTips": "Sturdy ankle-supporting boots for sharp granite talus and rusty steel shards, headlamp for inspecting rock overhangs, and tick repellent.",
+        "secondaryCoords": "Becket Land Trust Parking (456 Quarry Rd): 42.24262, -73.01713",
+        "warning": "Unfenced vertical quarry walls, deep flooded pits, and sharp rusted machinery—no climbing or swimming.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9939,
+          42.3126
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-07-keystone-arch-bridges",
+        "order": 7,
+        "title": "Keystone Arch Bridges Gorge",
+        "region": "Berkshires & Hoosac Range",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Arches",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "1839–1841 dry-laid granite railroad arch bridges — first of their kind in the US • ~70-ft mortarless stone arches over the West Branch Westfield River • Steep unmarked scramble paths to the river cobbles",
+        "directions": "From US-20 in downtown Chester, turn north onto Middlefield Rd and drive 2.5 mi upstream alongside the West Branch Westfield River to the tiny Keystone Arch Bridges kiosk at Hebert Cross Rd (42.31219, -72.99231; only a handful of spots — overflow parks down at Chester Elementary). Walk the abandoned 1841 Western Railroad bed 2.5 mi north along the gorge to stand directly under the 70-ft double-arch granite spans.",
+        "notes": "Built in 1839–1841 by Scottish masons with zero mortar—every 70-ft granite arch locks purely by gravity—these rail bridges carried steam trains until 1912. Take unmarked paths off the old railbed down to river cobbles right underneath.",
+        "gearTips": "Sturdy trail shoes for steep dirt bank descents, wide-angle camera lens, and bug spray in late spring along the river corridor.",
+        "secondaryCoords": "Hebert Cross Rd Trailhead Pullout: 42.31219, -72.99231",
+        "warning": "Steep unfenced embankments above rocky rapids; stay well back from active CSX tracks across the gorge.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.4529,
+          42.0535
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-08-sages-ravine-gorge",
+        "order": 8,
+        "title": "Sages Ravine Gorge & AT Backcountry Camp",
+        "region": "Berkshires & Hoosac Range",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Gorge & Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Mossy quartzite cascade gorge on the MA/CT border • Deep cold plunge pools under big hemlocks • Designated Appalachian Trail tent pads in the woods",
+        "directions": "From Great Barrington, take MA-23 West and MA-41 South (Undermountain Rd) toward Sheffield, then turn right onto Mount Washington Rd / East St climbing into Mount Washington State Forest. Continue past forest headquarters to the dirt MA-CT state-line lot on East St (42.04931, -73.46702). Hike 1.0 mi east along the Northwest Rd fire track to join the Appalachian Trail, then descend north into the ravine.",
+        "notes": "One of southern New England's wildest mountain gorges, funneling cold water down 15–25 ft quartzite ledges and deep hemlock pools on the MA/CT line. Link it with Race Brook Falls and Mt. Race's cliff crest for a solid AT overnight.",
+        "gearTips": "Backpacking filter for stream water, bear hang kit or Ursack, offline GPS map (zero cell signal), and quick-dry sandals for stream wading.",
+        "secondaryCoords": "East St State-Line Dirt Lot: 42.04931, -73.46702 | Race Brook Falls Lower Trailhead: 42.08962, -73.41119",
+        "warning": "Camp only at designated AT pads north of the CT line (no fires); dirt East St isn't winter plowed.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.74871,
+          42.65054
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-09-catamount-hill-ghost-town",
+        "order": 9,
+        "title": "Catamount Hill Ghost Town & McLeod Pond",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Cellar Holes",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1800s hilltop farm village now back in forest • Over 30 cellar holes, small cemetery, and an 1812 flag monument • Quiet wooded McLeod Pond",
+        "directions": "From MA-2 in Shelburne Falls, head north on MA-112 (Jacksonville Rd) through Colrain for 5.8 mi, then turn left onto Heath Rd and left onto Stacy Rd / South Catamount Hill Rd into Catamount State Forest. Park at the South Catamount trailhead pullout (42.63494, -72.74155) and hike 1.4 mi north on rough forest tracks toward McLeod Pond and the old hilltop settlement.",
+        "notes": "Roughly 30 Scottish-Irish farm families cleared this hilltop—and raised the first US flag over a public schoolhouse in 1812—before emptying post-Civil War. Wander stone walls, cellars (watch hidden wells and unplowed roads), and McLeod Pond.",
+        "gearTips": "Compass or offline trail map (crisscrossing logging grades are lightly signed), waterproof boots for boggy forest tracks, and insect repellent.",
+        "secondaryCoords": "South Catamount / Stacy Rd Trailhead: 42.63494, -72.74155 | Catamount Hill Cellar-Hole Crest: 42.65724, -72.73836",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.24613,
+          42.71524
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-11-royalston-falls-gorge",
+        "order": 11,
+        "title": "Royalston Falls Glacial Gorge",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "WATERFALL",
+        "categoryLabel": "Glacial Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "~45-ft waterfall dropping into a circular granite pothole gorge • Remote northern stretch of the Tully and New England Trails • Backcountry lean-to 0.2 mi downstream",
+        "directions": "From MA-2 Exit 77, head west on MA-2A into Athol, bear right onto Chestnut Hill Ave / Athol Rd north through Royalston Center, and follow MA-68 North to its junction with MA-32. Turn right onto MA-32 North for 1.7 mi to the signed Trustees parking pullout on the right just short of the New Hampshire line. Hike 0.7 mi east through tall pines to the granite chasm.",
+        "notes": "Glacial meltwater drilled a circular granite pothole here, and Falls Brook pours 45 ft straight into it between mossy walls. A backcountry lean-to sits 0.2 mi downstream on the 22-mi Tully Trail loop linking Doane's and Spirit Falls.",
+        "gearTips": "Waterproof boots (muddy approach in spring), microspikes for icy gorge overlooks in winter, and bug net in June black-fly season.",
+        "secondaryCoords": "",
+        "warning": "Route 32 lot isn't plowed in winter; steep granite gorge rims have fatal drops—stay behind barriers.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.20501,
+          42.66889
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-12-spirit-falls-jacobs-hill",
+        "order": 12,
+        "title": "Spirit Falls & Jacobs Hill",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-tiered ~30-ft cascade tucked off the Tully Trail • Quiet rocky ledges on Jacobs Hill • Two miles north of busier Doane's Falls",
+        "directions": "From MA-2 Exit 77, take MA-2A West into Athol, cross the Millers River bridge, and follow Chestnut Hill Ave / Athol Rd north toward Royalston. Turn onto MA-68 North and look closely for the tiny 3-car Trustees pullout for Jacobs Hill Reservation on the side of MA-68. Follow the yellow-blazed trail 0.5 mi downhill into the wooded hollow to Spirit Falls, or continue 1.1 mi up to Jacobs Hill ledge.",
+        "notes": "Most drivers stop at Doane's Falls and blow past the tiny 3-car Rt 68 pullout for Spirit Falls two miles north. The brook fans 30 ft down mossy granite steps—go April–June or after rain before August dries it, and add Jacobs Hill.",
+        "gearTips": "Trail runners or hiking boots for slick wet ledges, tripod for low-light woodland shots, and tick spray.",
+        "secondaryCoords": "Nearby Doane's Falls five-tier cascade: 42.64889, -72.20194",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.41781,
+          42.64362
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-13-crag-mountain-ledges",
+        "order": 13,
+        "title": "Crag Mountain & Brush Mountain Ledges",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Wide open granite slabs atop 1,503-ft Crag Mountain • Clear views north to Mount Monadnock and across the Connecticut River • Rugged stretch of the New England Trail",
+        "directions": "From MA-2 in Erving, turn north onto MA-63 in Millers Falls and drive 4.9 mi north toward Northfield, then turn right onto Gulf Rd and right onto Mountain Rd to the New England Trail / Four Corners parking area in Northfield State Forest. Follow the white-blazed trail south 1.8 mi up steady rocky grades across Brush Mountain to the bald summit slabs of Crag Mountain.",
+        "notes": "Skip Monadnock's lines for this bare 1,503-ft granite whaleback dotted with pitch pines and late-July lowbush blueberries (stay off bare rock in lightning or ice). The ridge walk from Brush Mountain sweeps from the Berkshires into NH.",
+        "gearTips": "Grippy approach shoes or hiking boots, 2 liters of water (dry exposed ridge), and a picking container in late July for wild blueberries.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.53302,
+          42.60561
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-14-barton-cove-dinosaur-tracks",
+        "order": 14,
+        "title": "Barton Cove Dinosaur Footprint Quarry",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil & Geology Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "200-million-year-old Early Jurassic theropod tracks in river sandstone • Historic Lily Pond quarry bed along the Connecticut River • Short wooded cove trails",
+        "directions": "From I-91 Exit 43 in Greenfield, drive east on MA-2 (Mohawk Trail) for 4.8 mi crossing the Connecticut River into Gill, just west of the French King Bridge. Turn right onto Barton Cove Rd into the FirstLight Barton Cove recreation area and park near the nature center/day-use lot. Walk 0.4 mi along the marked Lily Pond nature loop to the tilted red sandstone bedding planes.",
+        "notes": "Flagstone farmers uncovered hundreds of 200-million-year-old three-toed Jurassic theropod tracks here before the word 'dinosaur' even existed—no chiseling or casting, and watch poison ivy. Low morning or late-day sun makes the prints pop.",
+        "gearTips": "Polarized sunglasses and low-angle daylight for spotting faint tracks; pack a kayak or paddleboard to explore Barton Cove's calm backwaters.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.53389,
+          42.49917
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-15-sunderland-caves-mt-toby",
+        "order": 15,
+        "title": "Sunderland Caves & Mount Toby Fire Tower",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "SCENIC",
+        "categoryLabel": "Talus Caves & Fire Tower",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep conglomerate talus caves that hold ice into June • Climbable 1939 steel fire tower at 1,269 ft • Maze of mossy crevices plus Roaring Falls",
+        "directions": "From the junction of MA-116 and MA-47 in Sunderland, drive north on MA-47 for 2.1 mi toward Montague. Just past the town line, turn right onto Reservation Rd and continue 0.5 mi to the gated UMass Mount Toby Forest parking lot. Follow the Robert Frost Trail and marked Caves Trail roughly 1.1 mi east into the boulder ravines, then continue uphill to the summit fire tower (42.48778, -72.53750).",
+        "notes": "Giant Jurassic conglomerate slabs peeled off Mt. Toby after glaciation, piling into damp crawl-through caves that hold ice into June. Pair the crevices with the climbable 1939 steel fire tower or loop down past Roaring Falls.",
+        "gearTips": "Bright headlamp (essential for deep conglomerate fissures), durable gloves for scrambling wet rock, and an offline map for Mount Toby's confusing logging-road web.",
+        "secondaryCoords": "Mount Toby Summit Fire Tower: 42.48778, -72.53750",
+        "warning": "Avoid deep fissures Nov–Apr to protect hibernating bats; slick boulders, vertical cracks, and porcupines.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.62051,
+          42.28006
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-16-eyrie-house-ruins-mt-tom",
+        "order": 16,
+        "title": "Eyrie House Ruins & Mount Tom B-17 Ridge",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Summit Ruins & Crash Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone foundations of a burned 1861 mountaintop hotel on basalt cliffs • 1946 B-17 crash wreckage and memorial south along the ridge • Fall hawk-migration spine",
+        "directions": "From I-91 Exit 23 in Holyoke, take US-5 North for 2.1 mi and turn left onto Reservation Rd into Mount Tom State Reservation. Follow Reservation Rd to the Lake Bray or Christopher Clarke Rd parking area, then hike 0.7 mi steeply up the Metacomet-Monadnock Trail to the stone foundations of the Eyrie House atop Mount Nonotuck. Continue 2.5 mi south along the basalt ridge to reach the B-17 crash memorial (42.24583, -72.64278).",
+        "notes": "Built in 1861 by an innkeeper rumored to keep caged rattlesnakes on the porch, Eyrie House burned to its basalt cellars in 1901. Walk 2.5 mi south along the hawk-watching ridge to the 1946 B-17 crash site honoring 25 lost airmen.",
+        "gearTips": "Lugged boots for sharp volcanic traprock talus, binoculars (strong September broad-winged hawk migration ridge), and plenty of water.",
+        "secondaryCoords": "Mount Tom B-17 Crash Memorial & Debris Field: 42.24583, -72.64278",
+        "warning": "Sheer 200-ft basalt cliff drops on the west rim; leave 1946 B-17 crash wreckage untouched as a memorial.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.22751,
+          42.42194
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-17-dana-common-drowned-town",
+        "order": 17,
+        "title": "Dana Common — Drowned Town Square",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Drowned Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Preserved town square of Dana, disincorporated in 1938 for the Quabbin Reservoir • Cellar holes, old street markers, and granite thresholds • Flat 3.6-mi round-trip walk or bike",
+        "directions": "From the junction of MA-122 and MA-32A in Petersham, drive south on MA-32A (Hardwick Rd) for 0.3 mi, passing directly underneath the high-tension power lines. Turn right into the Gate 40 pullout (42.44080, -72.20960; guardrail marked G-40). Walk or ride a gravel bike 1.8 mi straight down the old paved road past the gate directly into Dana Common.",
+        "notes": "While Enfield, Greenwich, and Prescott sank under Quabbin Reservoir in 1938, Dana Center sat just above water and was razed to its cellars—old maples still frame the green along a flat 3.6-mi walk or bike (no dogs, wading, or camping).",
+        "gearTips": "Gravel or mountain bike makes it easy to explore side roads out to the Graves Landing shoreline; bring binoculars for bald eagles along the coves.",
+        "secondaryCoords": "Quabbin Gate 40 parking on MA-32A: 42.44080, -72.20960",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.26564,
+          42.47759
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-18-soapstone-hill-quabbin",
+        "order": 18,
+        "title": "Soapstone Hill Overlook & Quabbin Gate 37",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "OVERLOOK",
+        "categoryLabel": "Reservoir Panorama",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Open 180-degree bluff view down the Quabbin Reservoir islands • Old soapstone (steatite) ridge once quarried locally • Quiet dirt-road approach through Gate 37",
+        "directions": "From MA-122 in Petersham/New Salem, turn south onto Monson Turnpike Rd (narrow dirt lane off West St / Birch Dr) to the yellow DCR barrier at Quabbin Gate 37. Walk west past the gate on the main forestry road, turn right onto Service Road 37-2, and watch sharp on the left — the subtle blazed Soapstone Hill spur ducks into the pines uphill and is very easy to walk straight past without offline GPS.",
+        "notes": "From this quiet 888-ft former soapstone knob off Gate 37, trace sunken Swift River ridges between Prescott and Dana while eagles and loons work the channels (Quabbin bans dogs, drones, fires). Early October color beats Quabbin Park.",
+        "gearTips": "Offline GPS track (junction from Road 37-2 onto the summit spur is easy to walk past), binoculars, and sturdy boots for steep rocky footing.",
+        "secondaryCoords": "Enfield Lookout (southern Quabbin Park option): 42.30920, -72.33510",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.33684,
+          42.47364
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-19-quabbin-gate-22-shoreline",
+        "order": 19,
+        "title": "Quabbin Gate 22 & Drowned Valley Coves",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Watershed Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Old colonial roadway running straight into Quabbin's northern coves • Gravel beaches, stone bridge abutments, and quiet loon coves • Almost no foot traffic on the New Salem shore",
+        "directions": "From MA-2 in Orange, drive south on US-202 for 7.4 mi through New Salem, then turn right onto Shutesbury Rd (watch for small DCR watershed signage) and follow it to the dead-end gravel turnaround at Gate 22. Hike south and east past the yellow barrier ~1.2 mi down the old sunken roadbed to reach quiet cobblestone coves and old farm cellar walls.",
+        "notes": "Past Gate 22, an old colonial town road and pasture stone walls march straight under clear Quabbin water along quiet coves—respect watershed rules (no dogs, wading, camping; gates shut at dusk). Dawn walks often spot moose tracks and otters.",
+        "gearTips": "Binoculars for wildlife spotting, hiking poles, tick spray (heavy deer population), and shore-fishing tackle if targeting lake trout or salmon in season.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.32591,
+          42.54029
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-20-bears-den-gorge",
+        "order": 20,
+        "title": "Bear's Den Gorge & Swift River Mill Ruins",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge & Mill Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "12-ft cascade dropping into a narrow dark granite gorge • Mossy 19th-century stone sawmill ruins • Glacial potholes along the Swift River",
+        "directions": "From MA-2 Exit 71, drive south on US-202 for 4.8 mi into New Salem until US-202 briefly joins MA-122 South. Immediately turn right onto Elm St, make a quick left onto Neilson Rd, and drive 0.5 mi to the small Trustees gravel pullout on the right near 18 Neilson Rd (42.54397, -72.32117). Follow the hemlock footpath 0.25 mi down to the granite gorge rim and old stone dam abutments.",
+        "notes": "Just north of Quabbin, this pocket 6-acre reservation funnels the Swift River over a 12-ft drop past glacial potholes and mossy 1800s stone sawmill walls. Local lore says bears denned under the shady overhangs—either way, it stays crisp in July.",
+        "gearTips": "Grippy footwear for damp pine needles and granite ledges; pair with nearby Quabbin Gate 22 just 3 miles south.",
+        "secondaryCoords": "Neilson Rd Trustees Trailhead Pullout: 42.54397, -72.32117",
+        "warning": "Steep unfenced ledges above swift spring gorge water; keep off wet granite walls around the millrace.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.35501,
+          42.69112
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-21-mount-grace-fire-tower",
+        "order": 21,
+        "title": "Mount Grace Fire Tower & Backcountry Shelter",
+        "region": "Pioneer Valley & Franklin County",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Tower & Shelter",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 68-ft 1939 steel fire tower on northern Worcester/Franklin county's high peak • Timber lean-to shelter near the summit • Quiet New England Trail climb",
+        "directions": "From MA-2 in Orange, drive north on MA-78 for 7.6 mi into remote Warwick Center and continue north on MA-78 (Northfield Rd) 1.5 mi to the Mount Grace State Forest parking area on the left. Follow the white-blazed New England Trail 1.6 mi uphill through hemlock and birch woods, passing an old ski-trail cut, to the 1,617-foot summit and fire tower.",
+        "notes": "The 1939 fire tower's cab stays locked, but open steel stairs clear the canopy for 360-degree views to Monadnock, Greylock, and Vermont's Green Mountains—skip in storms or ice. A quiet lean-to sits just north of the summit.",
+        "gearTips": "Wind shell for the exposed tower landing, headlamp for sunset/sunrise climbs, and microspikes on steep ice-coated northern slopes in winter.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.00123,
+          42.40085
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-22-rutland-prison-camp-ruins",
+        "order": 22,
+        "title": "Rutland Prison Camp Ruins",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Prison Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete cellblocks, solitary cells, and vaulted root cellar out in the pines • Built in 1903 as an open-air tuberculosis prison farm • Public watershed trail access",
+        "directions": "From MA-122A in Rutland, head northwest on MA-122 for 2.3 mi, turn left onto Intervale Rd, and park legally near the junction of Intervale Rd and gated Prison Camp Rd (do not drive past closed DCR gates). Walk roughly 1.2 mi down unpaved Prison Camp Rd through tall white pines straight into the concrete ruins scattered on both sides of the track.",
+        "notes": "Opened in 1903 as an open-air tuberculosis farm prison and razed in 1934 to keep sewage out of the Ware River watershed, Rutland still hides poured-concrete solitary cells, an arched underground root cellar, and boiler footings in the pines.",
+        "gearTips": "Bright headlamp for inspecting the dark arched root cellar and solitary cells, sturdy boots over broken concrete rubble, and blaze orange during autumn hunting season.",
+        "secondaryCoords": "Intervale Rd / Prison Camp Rd Gate Parking: 42.39787, -72.00069",
+        "warning": "Crumbling concrete roofs, exposed rebar, and open foundation drops—stay off slabs and obey DCR gates.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.71201,
+          42.12921
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-23-purgatory-chasm",
+        "order": 23,
+        "title": "Purgatory Chasm Granite Fissure",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Chasm & Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Quarter-mile-long, ~70-ft-deep glacial-meltwater granite rift • Tight boulder squeezes like Fat Man's Misery and Devil's Coffin • Canyon floor runs ~15°F cooler in summer",
+        "directions": "From MA-146 in Sutton (10 mi south of Worcester), take the Purgatory Rd exit west and follow Purgatory Rd 1.1 mi to the DCR reservation lot (198 Purgatory Rd). Skip the main picnic crowds at dawn by dropping straight down the rock stairway into the chasm floor and returning along the rocky Charley's Loop rim trail.",
+        "notes": "Dodge midday school buses by arriving at 6:30 AM midweek for empty 70-ft gneiss walls, Fat Man's Misery, and cave-like Devil's Coffin. Trapped cold air keeps the glacial-rift canyon floor roughly 15°F cooler than the rim in July.",
+        "gearTips": "Sticky-rubber trail shoes or approach shoes for polished gneiss boulders, headlamp for squeezing into Corn Crib and Devil's Pulpit alcoves.",
+        "secondaryCoords": "",
+        "warning": "Closes in winter ice when boulder scrambles turn lethal; skip after rain when polished granite gets slick.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.86221,
+          42.52331
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-24-crow-hill-ledges",
+        "order": 24,
+        "title": "Crow Hill Ledges & Midstate Crags",
+        "region": "Quabbin Reservoir & Central MA",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff & Crag Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "~100-ft granite cliff rising straight above Crow Hill Pond • Longtime central Mass climbing crag, boulder overhangs, and Wachusett views • On the 92-mi Midstate Trail",
+        "directions": "From MA-2 Exit 95 in Leominster/Fitchburg, take MA-31 South (Princeton Rd) for 3.6 mi into Leominster State Forest. Turn right into the Crow Hill Pond parking lot off MA-31. Walk north along the west edge of the pond 0.4 mi, then scramble up the steep yellow-blazed Midstate Trail climbing alongside the granite cliff base to the open summit ledges.",
+        "notes": "Central Mass climbers have worked Crow Hill's fractured gneiss walls since the 1960s, while mossy talus below hides cool overhangs. From the top Midstate Trail ledges you gaze straight down on Crow Hill Pond and across to Mt. Wachusett.",
+        "gearTips": "Grippy approach shoes for the steep rocky ascent, climbing rack/pads if tackling the crags, and bug spray around Crow Hill Pond in June.",
+        "secondaryCoords": "",
+        "warning": "Sheer 100-ft unguarded cliff right beside the trail; keep clear of the base when climbers are overhead.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.65417,
+          42.63889
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-25-dogtown-common-babson-boulders",
+        "order": 25,
+        "title": "Dogtown Common Ghost Village & Babson Boulders",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Village & Oddity",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "3,600-acre boulder-choked Cape Ann ghost village abandoned by 1830 • 36 numbered colonial cellar holes • Two dozen Depression-era boulders carved with slogans",
+        "directions": "Take MA-128 North to Exit 11 (Grant Circle Rotary) in Gloucester and exit onto MA-127 North toward Lanesville. Take an immediate right onto Poplar St, then a quick left onto Cherry St and climb 1.0 mi uphill to the brown Dogtown Commons sign at Dogtown Rd (42.62912, -70.66251). Drive 500 ft up the unpaved track to the small lot and hike north along Dogtown Rd and Babson Boulder Trail.",
+        "notes": "Abandoned by 1830 to stray dogs and cellar holes, this 3,600-acre Cape Ann boulder maze also hides 24 Depression-era boulders chiseled with mottoes like 'COURAGE' and 'KEEP OUT OF DEBT.' Carry an offline map, check ticks, and watch bikes.",
+        "gearTips": "Mandatory offline GPS trail map (hundreds of unmarked, identical granite woods roads make getting turned around famously easy), sturdy boots, and tick protection.",
+        "secondaryCoords": "Cherry St / Dogtown Rd Trailhead: 42.62912, -70.66251",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.63311,
+          42.68941
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-26-halibut-point-quarry",
+        "order": 26,
+        "title": "Halibut Point & Babson Farm Granite Quarry",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Quarry & Headland",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Flooded 19th-century Cape Ann granite quarry yards from the open Atlantic • Huge quarry grout piles and a WWII fire-control tower • Wide granite-shelf tidepools",
+        "directions": "Follow MA-128 North to its end in Gloucester, then follow MA-127 North (Eastern Ave / Granite St) around Cape Ann into Rockport for 4.8 mi. Turn left onto Gott Ave following state park signs to the Halibut Point parking lot. Walk 0.4 mi down the gravel haul road past the WWII concrete fire-control tower to the flooded Babson Farm Quarry rim and coastal granite ledges.",
+        "notes": "Quarried until 1929 for New England paving blocks, the rain-filled granite pit sits yards from open Atlantic surf under a WWII spotting tower. Explore low-tide pools on the ledges—clear days show Maine's Mt. Agamenticus 40 miles off.",
+        "gearTips": "Grippy water-friendly footwear for wet coastal granite shelves, windproof layer, and tide chart for exploring the lower headland ledges.",
+        "secondaryCoords": "",
+        "warning": "No swimming in the deep flooded quarry pit; rogue storm swells regularly wash lower granite sea ledges.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.77641,
+          42.70281
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-27-sandy-point-plum-island",
+        "order": 27,
+        "title": "Sandy Point Barrier Spit (Plum Island)",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Barrier Island Spit",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Undeveloped southern tip of Plum Island past 6 mi of wildlife refuge • Cobble-and-granite shore facing Ipswich Bay • Dark eastern horizon and strong bird migration",
+        "directions": "From I-95 Exit 86 in Newburyport, take MA-113 East 2.8 mi into Newburyport, turn right on Water St / Plum Island Tpke across the Plum Island River bridge, and turn right onto Sunset Dr into Parker River National Wildlife Refuge. Drive 6.2 mi south down the paved-then-gravel refuge road all the way to the tiny Sandy Point State Reservation parking lot at the extreme southern tip.",
+        "notes": "A 50-car cap past six miles of wildlife refuge keeps North Shore beach crowds away from Plum Island's undeveloped southern cobble spit. Dead low tide opens wide flats full of hermit crabs, with harbor seals hauled out across the sound.",
+        "gearTips": "Arrive at dawn (lot fills quickly on summer weekends), pack binoculars, tide chart, and strong bug spray for notorious July greenhead flies.",
+        "secondaryCoords": "",
+        "warning": "Seasonal plover closures (Apr–Aug), refuge fees/sunset gates, and very swift tidal rips at the inlet.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.98332,
+          42.48209
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-28-dungeon-rock-lynn-woods",
+        "order": 28,
+        "title": "Dungeon Rock Pirate Tunnel",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Hand-Dug Rock Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "135-ft tunnel hand-blasted through solid porphyry in the 1850s • Dug by spiritualist Hiram Marble looking for pirate Thomas Veale's treasure • Inside 2,200-acre Lynn Woods",
+        "directions": "From US-1 near Lynnfield, take Walnut St east 1.8 mi into Lynn and turn left onto Pennybrook Rd to the Lynn Woods Great Woods entrance lot (42.48014, -70.99467). Hike 0.8 mi east along Dungeon Rd through rocky porphyry woods to the iron-gated bedrock cave entrance. Check your calendar before going: rangers typically unlock the tunnel gate ONLY May 1 through Oct 31, Sunday through Thursday from 8:00 AM to 2:00 PM (closed Fridays & Saturdays).",
+        "notes": "Acting on seance tips about pirate treasure sealed in a 1658 quake, Hiram Marble and his son spent 28 years hand-blasting 135 ft into solid porphyry without finding a coin. Pair the cold chamber with Burrill Hill's 1936 stone tower.",
+        "gearTips": "Powerful flashlight or headlamp (interior stairs are wet and pitch black), grippy shoes, and a light layer for the 50°F tunnel air.",
+        "secondaryCoords": "Pennybrook Rd / Great Woods Entrance Lot: 42.48014, -70.99467",
+        "warning": "Iron gate unlocked May–Oct Sun–Thu 8 AM–2 PM only (locked Fri/Sat/winter); wet, pitch-black rock steps.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.46054,
+          42.41002
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-29-assabet-river-wwii-bunkers",
+        "order": 29,
+        "title": "Assabet River WWII Munitions Bunkers",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Bunkers & Refuge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Rows of earth-mounded WWII concrete ammo igloos in the pine woods • Former Fort Devens Sudbury Training Annex • 2,230-acre wildlife refuge",
+        "directions": "From MA-27 in Maynard or Sudbury, follow Hudson Rd west toward Stow/Hudson and turn onto Winterberry Way to the Assabet River National Wildlife Refuge main parking lot (42.40083, -71.46345). Hike or gravel-bike 1.1 mi north along Winterberry Trail and Patrol Rd past Puffer Pond to encounter dozens of numbered steel-door concrete bunkers tucked into the forest slopes.",
+        "notes": "Built in 1942 to stash high explosives inland from Boston Harbor, 50 earth-mounded concrete igloos like stenciled 'Bunker 318' now sit quietly beside beaver marshes and heron rookeries inside a 2,230-acre refuge—stick to trails and sealed exteriors.",
+        "gearTips": "Gravel bike or hiking boots for covering the 15-mile refuge network, binoculars for osprey and otter watching at Puffer Pond.",
+        "secondaryCoords": "Refuge main entrance (Winterberry Way): 42.40083, -71.46345",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.95093,
+          42.70731
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-30-dunbar-brook-old-growth",
+        "order": 30,
+        "title": "Dunbar Brook Old-Growth Gorge & Falls",
+        "region": "Berkshires & Hoosac Range",
+        "category": "WATERFALL",
+        "categoryLabel": "Old-Growth Gorge & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 30",
+        "accessLevel": "Open / Public",
+        "highlights": "~300-year-old old-growth hemlock and yellow birch ravine • Stepped boulder cascades in roadless Monroe State Forest • Backcountry lean-to and zero cell signal",
+        "directions": "From MA-2 (Mohawk Trail) just east of the Deerfield River in Florida, turn north onto River Rd (Monroe Bridge Rd) following the Deerfield River gorge 2.8 mi toward Monroe Bridge. Pull into the marked Dunbar Brook Trailhead lot on the left just past the Florida–Monroe town line (42.70450, -72.95265). Hike 1.1 mi uphill past the powerline cut into the silent old-growth hemlock ravine following the brook past stepped cascades to the backcountry picnic/shelter clearing.",
+        "notes": "Too steep and boulder-choked for 19th-century loggers, this tucked-away Monroe State Forest ravine shelters 300-year-old hemlocks, yellow birches, stepped cascades, and a quiet lean-to. Zero cell service keeps it peaceful all summer.",
+        "gearTips": "Offline topo maps mandatory (zero signal in Deerfield gorge), waterproof lugged boots for wet roots and stream crossings, and bug head-net in June.",
+        "secondaryCoords": "River Rd Trailhead Parking: 42.70450, -72.95265",
+        "warning": "Steep root-slick ravine and unbridged brook crossings swell fast in rain; blind curves on River Rd.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.84273,
+          42.19996
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-31-mount-blue-spring-wompatuck",
+        "order": 31,
+        "title": "Mount Blue Artesian Spring & Wompatuck WWII Bunkers",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "SCENIC",
+        "categoryLabel": "Artesian Spring & WWII Bunkers",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Flowing roadside artesian spring where locals fill water jugs year-round • Over 100 abandoned WWII/Cold War ammo bunkers in the pine woods • Former Hingham Naval Ammunition Depot nuclear-depth-charge Bunker N9",
+        "directions": "From MA-3A or MA-228 in Hingham, turn east onto Free St and left onto Union St into Wompatuck State Park (main entrance 42.21741, -70.86680). Follow the paved park road roughly 2.2 mi deep into the forest past the visitor center straight to the Mount Blue Spring pullout and stone/shed tap (42.19996, -70.84273). From the spring, bike or hike the abandoned military rail grades and singletrack north/west into the former Depot Annex grid around Bunker N9 (42.20630, -70.84710).",
+        "notes": "South Shore locals haul crates of jugs all year to cold roadside Mount Blue Spring, right beside 100+ WWII/Cold War concrete ammo igloos—including former nuclear-depth-charge Bunker N9—scattered through Wompatuck's pines (exteriors only).",
+        "gearTips": "Clean water jugs and funnel for the spring (untreated natural spring — filter/treat per your comfort), gravel or mountain bike for covering the huge bunker grid, and offline Trailforks map.",
+        "secondaryCoords": "WWII Bunker N9 & Depot Annex Grid: 42.20630, -70.84710 | Union St Main Entrance: 42.21741, -70.86680",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.93141,
+          42.30172
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-32-fort-andrews-peddocks-island",
+        "order": 32,
+        "title": "Fort Andrews Ghost Base — Peddocks Island",
+        "region": "North Shore, MetroWest & Harbor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Island Ghost Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Abandoned 1904 coastal artillery post on Peddocks Island's East Head • Endicott concrete mortar batteries, parade ground, and decaying brick barracks • Ferry or boat access",
+        "directions": "Board the seasonal Boston Harbor Islands ferry from Long Wharf in Boston or Hingham Shipyard directly to the Peddocks Island pier (May–October), or cross Hull Gut from Pemberton Point in Hull (experienced sea kayakers only — currents run up to 4 knots). Walk 0.4 mi east up the gravel road past the visitor center straight into the abandoned Fort Andrews compound.",
+        "notes": "Guarding Boston's south channel through both World Wars and housing 1,000+ Italian POWs before closing in 1947, East Head's brick gym, guardhouses, and Endicott mortar pits tangle in vines. Waterfront yurts and tent pads let you overnight.",
+        "gearTips": "Headlamp for viewing exterior casemate alcoves, sturdy boots, water (limited potable faucets), and windproof jacket for the harbor crossing.",
+        "secondaryCoords": "",
+        "warning": "Stay out of fenced condemned brick buildings (collapse/asbestos); check return ferry times closely.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.05331,
+          42.03152
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-33-north-truro-air-force-station",
+        "order": 33,
+        "title": "North Truro Air Force Station & Highland Bluffs",
+        "region": "Cape Cod & South Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Radar Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Active FAA/NORAD golf-ball radome atop 120-ft Atlantic clay cliffs • 1951–1994 SAGE Cold War radar base, cleared back to coastal heathland in 2024 • Nearby 1850s stone Jenny Lind Tower and empty bluff trails",
+        "directions": "Drive north on US-6 up Outer Cape Cod into North Truro and take the Highland Light exit. Turn right onto Highland Rd, right onto South Highland Rd for 0.6 mi, and left onto Old Dewline Rd all the way to the Highlands Center within Cape Cod National Seashore. Walk the public gravel paths and coastal bluff trails circling the repurposed arts center and the fenced perimeter of the old base.",
+        "notes": "Skip outdated urbex guides: in 2024 the NPS cleared 44 hazmat-laden Cold War barracks back to coastal heathland. The humming white FAA golf-ball radome still tops the 120-ft cliffs, with the odd 1850s stone Jenny Lind Tower 0.2 mi away.",
+        "gearTips": "Binoculars for offshore whale watching from the nearby Jenny Lind Tower bluffs, wind shell, and camera.",
+        "secondaryCoords": "Jenny Lind Tower Landmark: 42.02944, -70.05639",
+        "warning": "Stay on public roads/trails—fenced active FAA radome is restricted federal land; unstable 120-ft cliffs.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.16181,
+          42.07462
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-34-race-point-oversand-dune-shacks",
+        "order": 34,
+        "title": "Race Point Oversand Corridor & Dune Shacks",
+        "region": "Cape Cod & South Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Oversand & Dunes",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4WD oversand beach corridor along Cape Cod's outer Atlantic tip • Historic weathered dune shacks tucked into the Peaked Hill Bars • Dark-sky outer shoreline",
+        "directions": "Drive US-6 North all the way into Provincetown, turn right onto Race Point Rd for 1.8 mi to the Cape Cod National Seashore Race Point Oversand Station (42.08121, -70.21612) to inspect gear and air down tires. Drive east along the marked outer beach corridor toward Peaked Hill Bars. Foot access to the Dune Shacks Trail starts from the small unmarked roadside pullout on the north side of US-6 roughly 0.9 mi east of Snail Rd.",
+        "notes": "Weathered cedar shacks built from shipwreck timber sit tucked in Peaked Hill Bars dunes where Kerouac and Eugene O'Neill once lived off-grid. Air down past Race Point Light at low tide with an ORV permit—humpbacks breach off the bar.",
+        "gearTips": "NPS ORV permit required (plus mandatory shovel, tow strap, jack board, tire gauge, spare tire, and airing down to 12-15 PSI for sugar-deep sand); self-contained 4WD campers may stay overnight in designated zones.",
+        "secondaryCoords": "Race Point Oversand Station: 42.08121, -70.21612",
+        "warning": "Deep soft sand buries 2WD/AWD crossovers fast; Apr–Aug plover closures; respect inhabited dune shacks.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0703,
+          41.88511
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-35-great-island-jeremy-point",
+        "order": 35,
+        "title": "Great Island Trail & Jeremy Point Sandbar",
+        "region": "Cape Cod & South Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Coastal Trek",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "8.8-mi round-trip hike over pitch-pine ridges and shifting sand spits • Archaeological site of the 1690s Smith Whalers' Tavern • Empty Cape Cod Bay shoreline",
+        "directions": "From US-6 in Wellfleet, turn left onto Main St, bear left onto Commercial St, right onto Holbrook Ave, and follow Chequessett Neck Rd 3.1 mi west across the dike to the Great Island Trail parking lot (41.93176, -70.06654). Hike south 2.4 mi past Great Island Tavern site to Great Beach Hill, then continue 2.0 mi along the narrow sandbar to Jeremy Point.",
+        "notes": "Most walkers bail after the first soft-sand mile, leaving four outer miles of pitch-pine bluffs and Cape Cod Bay shore practically empty in July. Spot fiddler crabs in the Gut marsh and markers from the 1690s Smith Whalers' Tavern.",
+        "gearTips": "Minimum 3 liters of water (zero shade on the outer spit), gaiters or barefoot sandals for deep beach sand, sunscreen, and a current Wellfleet tide chart.",
+        "secondaryCoords": "Great Island Trail parking: 41.93176, -70.06654",
+        "warning": "Tide trap: Jeremy Point's low sandbar floods completely on incoming tides—turn around by falling/low tide.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9339,
+          41.4189
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-36-cuttyhunk-wwii-bunker",
+        "order": 36,
+        "title": "Cuttyhunk Island WWII Lookout Bunker & Gosnold's Island",
+        "region": "Cape Cod & South Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Outer Island WWII Bunker",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "p. 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Weathered concrete WWII U-boat spotting bunker atop 154-ft Lookout Hill • Car-free outermost inhabited Elizabeth Island (winter pop. ~10) • 1602 Gosnold Island fort monument, cobble surfcasting bars, and dark skies",
+        "directions": "From I-195 Exit 26 in New Bedford, drive south to State Pier (41.63519, -70.91981) and board the Cuttyhunk Ferry Co. passenger boat (1-hour crossing across Buzzards Bay; no visitor cars allowed) or cross by seaworthy boat/charter. From Cuttyhunk harbor, walk 0.7 mi uphill along dirt lanes past weathered cedar cottages to the concrete WWII spotting bunker on Lookout Hill (41.41890, -70.93390), then hike 1.2 mi west to Barges Beach and Gosnold's Island.",
+        "notes": "While Martha's Vineyard jams up across the sound, tiny car-free Cuttyhunk keeps golf-cart dirt lanes, open heath, and a concrete WWII U-boat bunker atop Lookout Hill. Walk to West End Pond's 1602 Gosnold fort monument—18 years before Plymouth.",
+        "gearTips": "Check the seasonal ferry schedule tightly (limited off-season runs), pack a windproof shell, binoculars, a headlamp if staying overnight for dark-sky ocean stargazing, and a surfcasting rod.",
+        "secondaryCoords": "New Bedford State Pier Ferry Dock: 41.63519, -70.91981",
+        "warning": "No visitor cars and scarce off-season services—don't miss the ferry; stay off private Nashawena.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.3328,
+          41.73344
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-37-sandy-neck-4wd-barrier-beach",
+        "order": 37,
+        "title": "Sandy Neck 4WD Barrier Beach & Primitive Camp",
+        "region": "Cape Cod & South Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Beach & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 37",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6-mi undeveloped barrier dune spit separating Barnstable Harbor from Cape Cod Bay • Legal 4WD oversand trails and self-contained overnight beach camping • Hike-in dune tent sites",
+        "directions": "From US-6 Exit 63 (Chase Rd / MA-149) in West Barnstable, head north on MA-149 to MA-6A (Old King's Highway). Turn left onto MA-6A West for 2.1 mi, then turn right onto Sandy Neck Rd and follow it 1.0 mi to the Barnstable gatehouse and ORV deflation station. From here 4WD permit holders access 6 miles of outer beach and dune tracks, while hikers can trek the interior Marsh Trail to the east tip.",
+        "notes": "Six miles of wild dunes stretch toward abandoned Sandy Neck Light past diamondback terrapins, pitch-pine swales, and prime Cape striper surfcasting. Self-contained 4WD rigs camp right on the sand, or hikers reserve remote dune tent sites.",
+        "gearTips": "Town of Barnstable ORV permit and mandatory recovery gear (air down to 12-15 PSI, shovel, jack board, tow strap, full-size spare); surf rod and headlamp for night tides.",
+        "secondaryCoords": "Sandy Neck Gatehouse & ORV Deflation Station: 41.73525, -70.38477",
+        "warning": "Strict 4WD deep sand—AWD crossovers bury fast without clearance; plover closures restrict May–July.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.95927,
+          41.65717
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-38-monomoy-morris-island",
+        "order": 38,
+        "title": "Monomoy National Wildlife Refuge & Morris Island",
+        "region": "Cape Cod & South Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Barrier Refuge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "7,600-acre coastal wilderness shifting with every nor'easter • Big gray seal haul-outs and low-tide flats • Abandoned Monomoy Point Lighthouse reachable by boat",
+        "directions": "From MA-28 in Chatham Center, head south down Main St past Chatham Light onto Bridge St / Morris Island Rd across the dike onto Morris Island, and turn left onto Wikis Way to the small 15-space USFWS gravel trailhead lot at 30 Wikis Way (41.65717, -69.95927; the old Morris Island visitor center was demolished in April 2024 due to bluff collapse). Walk the 0.8-mi Morris Island loop overlooking Stage Harbor and the South Monomoy wilderness spit.",
+        "notes": "Losing 30–45 ft of bluff a year, Morris Island saw its cliffside visitor center torn down in 2024 (now at 791 Main St). Mainland paths still drop to low-tide flats gazing across the cut at 7,600 roadless Monomoy acres and gray seal haul-outs.",
+        "gearTips": "Spotting scope or 10x binoculars, tide chart (critical if walking the south flats), waterproof sandals, and wind-resistant shell.",
+        "secondaryCoords": "New Mainland USFWS Visitor Center (791 Main St, Chatham): 41.68360, -69.96170",
+        "warning": "Tiny 15-car lot (go early) and eroding bluffs; never wade to South Monomoy—deadly rips and white sharks.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.0891,
+          41.7633
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-39-assonet-ledge-quarry",
+        "order": 39,
+        "title": "Assonet Ledge & Ledge Pond Granite Quarry",
+        "region": "Cape Cod & South Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Flooded Quarry & Cliffs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "~90-ft 19th-century granite quarry cliff dropping straight into deep Ledge Pond • Inside 5,400-acre Freetown-Fall River State Forest • Rock climbing and pitch-pine woods",
+        "directions": "From MA-24 North/South near Freetown, take Exit 9 onto Copicut Rd east. Follow Copicut Rd to its junction with Bell Rock Rd (near the Wampanoag Reservation sign) and turn right onto Bell Rock Rd to the DCR gravel trailhead gate on the right (41.76345, -71.08787). Hike or mountain bike 1.1 mi northeast along the sandy forest track to the towering rim overlooking Ledge Pond.",
+        "notes": "Cut by 1800s granite crews before groundwater flooded the pit, Assonet Ledge drops nearly 90 ft straight into deep green water inside 5,400-acre Freetown-Fall River State Forest. Skip Bridgewater Triangle hype—it's just a rugged crag.",
+        "gearTips": "Sturdy boots or mountain bike for loose sandy woods roads, tick repellent, and offline trail map (numerous intersecting dirt tracks).",
+        "secondaryCoords": "Bell Rock Rd DCR Trailhead Gate: 41.76345, -71.08787",
+        "warning": "Swimming and cliff jumping into Ledge Pond are strictly prohibited after fatalities on submerged rock.",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.03904,
+          41.49177
+        ]
+      },
+      "properties": {
+        "id": "ma-ag-40-gooseberry-island-wwii-towers",
+        "order": 40,
+        "title": "Gooseberry Island WWII Observation Towers",
+        "region": "Cape Cod & South Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Towers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin weathered concrete WWII fire-control towers overlooking Buzzards Bay • Mile-long rocky peninsula pointing toward Cuttyhunk and the Elizabeth Islands • Surfcasting and dark-sky point",
+        "directions": "From I-195 Exit 16 in Westport, drive south on MA-88 for 9.7 mi straight to the ocean at Horseneck Beach State Reservation. Turn left onto John Reed Rd / East Beach Rd for 0.8 mi, then turn right across the rocky wave-swept causeway onto Gooseberry Island and park in the free DCR gravel lot. Walk 0.5 mi south down the center sandy track to the twin concrete towers and cobble point.",
+        "notes": "Built in WWII to spot U-boats across Buzzards Bay, twin concrete towers guard this rocky mile-long peninsula aiming straight at Cuttyhunk—leave sealed doors shut, watch storm-surge causeway tides, and go in late fall for stripers and falcons.",
+        "gearTips": "Heavy windproof layer (almost always blowing hard off Buzzards Bay), sturdy boots for slick cobble beaches, binoculars, and headlamp for night surfcasting.",
+        "secondaryCoords": "Fort Rodman & Battery Milliken (New Bedford): 41.59306, -70.90139",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Massachusetts)",
+        "stateCode": "ma"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "nd_adventure_guide",
+  "metadata": {
+    "title": "Outland North Dakota Adventure Guide",
+    "stateCode": "nd",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — North Dakota",
+    "regions": [
+      "Little Missouri Badlands & Maah Daah Hey",
+      "Turtle Mountains & Pembina Gorge",
+      "Missouri River & Lake Sakakawea",
+      "Sheyenne National Grassland & East",
+      "Cold War & Prairie Ghost Towns"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.44333,
+          46.59833
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-01-burning-coal-vein-columnar-junipers",
+        "order": 1,
+        "title": "Burning Coal Vein & Columnar Junipers",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "SCENIC",
+        "categoryLabel": "Geologic Oddity & Camp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare spire-shaped columnar Rocky Mountain junipers • Subterranean lignite seam that burned for nearly a century • Primitive badlands camp near Maah Daah Hey south terminus",
+        "directions": "From Amidon, drive 2.0 mi west on US-85, turn west onto the signed gravel road for 1.0 mi, then turn north onto County Road 742 (FS Rd 742). Follow CR-742 north 9.0 mi across open badlands benches to the Burning Coal Vein Campground sign, then turn east 1.0 mi into the campground and trailhead loop.",
+        "notes": "An underground lignite seam smoldered here for nearly a century until the late 1970s, baking clay into red clinker. Just below the rim grows North Dakota's best grove of narrow spire-shaped columnar junipers—once blamed on coal smoke.",
+        "gearTips": "Carry plenty of water (hand pump is seasonal), windproof tent stakes, and offline maps; avoid clay roads completely during or after rain.",
+        "secondaryCoords": "",
+        "warning": "Bentonite gumbo on CR-742 turns grease-slick when wet and stops 4WD—skip past rim in storms.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3024,
+          46.3867
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-02-white-butte-nd-highpoint",
+        "order": 2,
+        "title": "White Butte — North Dakota Highpoint",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Butte",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Highest natural point in North Dakota at 3,506 ft • Open 360-degree views across Chalky Buttes and Slope County • Pale bentonite badlands scramble to summit ammo-box register",
+        "directions": "From Amidon, drive 2.0 mi east on US-85 to the green White Butte sign, turn right (south) onto gravel 140th Ave SW for 5.0 mi, turn right (west) onto 69th St SW for 1.0 mi, then turn left (south) onto White Butte Trail Rd for ~0.7 mi to the gravel trailhead lot and red Dennis family donation box. Do NOT drive past the parking boundary—latch the pasture gate behind you and walk the mowed track and rock cairns south ~1.8 mi one-way to the summit.",
+        "notes": "North Dakota's 3,506-foot roof sits on private Dennis family ranchland graciously kept open (drop a suggested $5 at the trailhead box). Scramble pale bentonite benches past soaring golden eagles to sign the summit ammo box.",
+        "gearTips": "Cash ($5 suggested) for the iron-ranger donation box, lugged boots for slick bentonite clay, sun hat, and 2+ liters of water (zero shade).",
+        "secondaryCoords": "Trailhead parking: 46.41010, -103.30050",
+        "warning": "Private ranch access—stay on the marked trail, shut gates, leash dogs, and watch rattlers.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3876,
+          47.3235
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-03-maah-daah-hey-ice-caves",
+        "order": 3,
+        "title": "Maah Daah Hey Ice Caves",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Fissure Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Naturally refrigerated sandstone cliff fissures holding ice deep into summer • Hidden spur off Mileposts 108–109 of the Maah Daah Hey Trail • Sculpted honeycomb badlands rock walls",
+        "directions": "From Grassy Butte on US-85, drive south 7.5 mi to the signed Ice Caves / Magpie access corridor (FS Rd 712/711) heading west into Little Missouri National Grassland. Park at the official Ice Caves Trailhead pullout (47.32017, -103.39494), then hike roughly 0.6–0.7 mi northeast/east off the Maah Daah Hey Trail (between Mileposts 108 and 109) along the marked spur straight into the north-facing sandstone cliff talus.",
+        "notes": "Deep sandstone slump fractures trap winter air under house-sized blocks, holding solid ice into July while the badlands bake at 95°F. Drop carefully into the chilled vents where lush ferns grow feet away from prickly pear cactus.",
+        "gearTips": "Headlamp, grippy approach shoes for sandstone talus, and extra water; high-clearance vehicle helpful on rutted USFS gravel.",
+        "secondaryCoords": "Ice Caves Trailhead (FS Rd 711 / MDH): 47.32017, -103.39494",
+        "warning": "Loose sandstone overhang slabs and rattlers on sunny ledges; check clay roads after rain.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5372,
+          47.2954
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-04-devils-pass-ridge",
+        "order": 4,
+        "title": "Devil's Pass — Maah Daah Hey Ridge",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "OVERLOOK",
+        "categoryLabel": "Knife-Edge Badlands Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Razor-thin badlands clay spine with sheer 150-ft drops on both sides • Milepost 100–102 highlight along the Maah Daah Hey Trail • Wide-open Magpie Creek canyon views",
+        "directions": "From US-85 north of Fairfield, turn west on FS Rd 712 (Magpie Rd) and follow gravel 15.5 mi to Magpie Campground, or continue south on FS Rd 711 to the Devil's Pass trailhead pullout near 47.29560, -103.56570. Hike or mountain-bike east along the turtle-post-marked Maah Daah Hey Trail roughly 1.5–2.5 mi (depending on trailhead) onto the narrow scoria-and-clay saddle.",
+        "notes": "Midway along the 144-mile Maah Daah Hey Trail, Devil's Pass pinches to a few feet wide between twin badlands drainages. Dawn light cuts crisp shadows across striped clay buttes and brings bighorn sheep out on lower benches.",
+        "gearTips": "Trekking poles or MTB dismount mindset on exposed edge, wind shell, and at least 3 liters of water; zero water sources along the ridge.",
+        "secondaryCoords": "West trailhead access: 47.29560, -103.56570",
+        "warning": "Exposed 150-ft crumbling clay drops on both sides—skip the spine in wind or wet bentonite.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4122,
+          47.4899
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-05-china-wall-badlands",
+        "order": 5,
+        "title": "China Wall — Maah Daah Hey Trail",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "SCENIC",
+        "categoryLabel": "Badlands Fin & Trail",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Several-hundred-foot eroded clay-and-sandstone wall fin • Remote northern Maah Daah Hey Trail near Milepost 130 • Virtually zero crowds outside endurance bike season",
+        "directions": "From Grassy Butte, drive 7.5 mi north on US-85 to the Bennett Campground sign, turn west onto FS Rd 824 (6th St NW) for 4.0 mi, then follow signs south to Bennett Campground (47.49100, -103.34800). Hike or ride west along the Maah Daah Hey Trail roughly 3.5 mi through rugged cedar coulees to Milepost 130 where the sheer linear wall rises immediately east of the trail.",
+        "notes": "Erosion around a tough clinker-and-sandstone seam left China Wall standing like a narrow rampart across the canyon floor. Most folks stick to paved park overlooks, leaving mule deer, turkeys, and prairie falcons to outnumber hikers.",
+        "gearTips": "Offline GPS track, puncture-resistant bike tires or sturdy hiking boots for cactus and sharp scoria, and extra water from Bennett's seasonal hand pump.",
+        "secondaryCoords": "Bennett Campground TH: 47.49100, -103.34800",
+        "warning": "No cell reception and exposed sun—confirm Bennett Rd isn't rain-soaked clay off US-85.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.62028,
+          47.23389
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-06-elkhorn-ranch-backcountry",
+        "order": 6,
+        "title": "Elkhorn Ranch Unit (Remote Badlands)",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ranch Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Most remote, unstaffed third unit of Theodore Roosevelt NP • Quiet cottonwood river bottom where TR's 1884 cabin stood • Stone foundation stones and undisturbed badlands silence",
+        "directions": "From Medora, head west on I-94 to Exit 10 (Sentinel Butte), turn north onto County Road 11 for 8.7 mi, jog right to stay on CR-11 for 6.5 mi, then turn left onto Belle Lake Rd / Forest Highway 2 for ~10.0 mi past USFS Elkhorn Campground to the NPS trailhead lot (47.23473, -103.62775). Walk the flat 0.7-mi mowed path east through old cottonwoods to the weathered cabin foundation stones beside the Little Missouri River.",
+        "notes": "The forgotten, unstaffed third unit of Theodore Roosevelt NP has zero pavement and often not another rig for hours. Low foundation stones mark TR's 1884 cabin on a quiet cottonwood bend where you hear the exact same magpies and current.",
+        "gearTips": "High-clearance 4WD/AWD vehicle, full-size spare tire, offline maps, bug spray for riverbottom mosquitoes, and plenty of fuel before leaving I-94.",
+        "secondaryCoords": "NPS Elkhorn Ranch Trailhead parking: 47.23473, -103.62775",
+        "warning": "25 mi of dirt with zero cell; last 3 miles turn impassable wet—check NPS road status first.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.59471,
+          46.99708
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-07-petrified-forest-backcountry",
+        "order": 7,
+        "title": "Petrified Forest Backcountry Loop",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "SCENIC",
+        "categoryLabel": "Petrified Forest & Wilderness",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Massive 55-million-year-old petrified bald cypress stumps • Remote western wilderness corner of TRNP South Unit • 10-mile full loop linking North and South petrified plateaus",
+        "directions": "Take I-94 Exit 10 west of Medora (do NOT use older West River Rd GPS routes that dead-end at private closures), turn right onto CR-11 and immediately right again for 3.7 mi. Turn right on 30th St SW for 3.5 mi, left onto Wannagan Creek Rd at Durham Ranch for 3.2 mi, right onto unmarked Road 730 for 4.4 mi, then left 1.0 mi to the Petrified Forest Trailhead parking lot.",
+        "notes": "America's third-largest petrified wood concentration sits out this lonely western spur, with 55-million-year-old bald cypress stumps poking from gray clay bowls. Hike 1.5 miles to North Forest or link the full 10-mile wild-horse loop.",
+        "gearTips": "High-clearance vehicle for rough ranch roads, offline GPX (the turn onto Rd 730 is unsigned), sun hat, and 3+ liters of water for the exposed loop.",
+        "secondaryCoords": "North Petrified Forest Plateau: 46.99604, -103.60486",
+        "warning": "Taking petrified wood is a federal offense; watch grazing bison/rattlers and skip wet clay.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4485,
+          47.59471
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-08-sperati-point-achenbach",
+        "order": 8,
+        "title": "Sperati Point & Achenbach Backcountry",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow clay peninsula jutting high above the Little Missouri River • Gateway to the 18-mile Achenbach Wilderness Loop • Longhorn steer and bighorn sheep habitat below the rim",
+        "directions": "From Watford City, drive 14.0 mi south on US-85 to the Theodore Roosevelt National Park North Unit entrance, then follow the 14.0-mi North Unit Scenic Drive to its paved terminus at Oxbow Overlook (47.60344, -103.44216). Pick up the Achenbach Trail heading south/southwest along the grassy mesa rim roughly 0.9 mi out to the narrow tip of Sperati Point.",
+        "notes": "Almost everyone snaps Oxbow Overlook and leaves, missing Sperati Point less than a mile down the Achenbach Trail. The narrow finger looks over an ancestral Little Missouri basin, with a full 18-mile overnight river-ford loop below.",
+        "gearTips": "Binoculars for scanning the cliffs for bighorn sheep, sturdy hiking boots, and a free NPS backcountry permit if camping overnight along Achenbach.",
+        "secondaryCoords": "Oxbow Overlook trailhead: 47.60344, -103.44216",
+        "warning": "Unfenced clay cliffs crumble wet; give wild bison 25+ yards—bulls often bed on the trail.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.59395,
+          46.67728
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-09-bullion-butte-roadless-mesa",
+        "order": 9,
+        "title": "Bullion Butte Roadless Mesa (Little Missouri NG)",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "OVERLOOK",
+        "categoryLabel": "Roadless Mesa & Off-Trail Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Towering 3,370-ft flat-topped badlands mesa dropping nearly 1,000 ft to the Little Missouri • Federal Inventoried Roadless Area with zero maintained trails or crowds • Checkerboard scoria-road 4x4 approach and rugged cross-country scree ascent",
+        "directions": "From Medora, drive south roughly 24–26 mi via East River Rd / Billings County scoria-and-clay backcountry routes (check Dakota Prairie Grasslands MVUM and Outland Maps parcel layers carefully—private ranch parcels checkerboard the base). Park strictly on legal public USFS road shoulders outside the federal Roadless Area boundary, then bushwhack west/northwest up steep grass slopes and sandstone boulder fields onto the broad flat caprock.",
+        "notes": "South of I-94, away from paved park loops, this broad flat-topped mesa has zero trails, zero guardrails, and almost zero traffic. Hike off-trail up grass and talus to sheer 1,000-foot drops straight into Little Missouri River bends.",
+        "gearTips": "High-clearance 4WD for dry scoria/clay roads, Outland Maps public/private parcel layer + USFS MVUM (mandatory!), lugged boots for steep loose talus, and 3+ liters of water.",
+        "secondaryCoords": "Bullion Creek badlands drainage north: 46.71196, -103.59630",
+        "warning": "Checkerboard ranch lines—verify USFS parcels offline; no vehicles in Roadless Area or wet clay.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.47333,
+          47.30805
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-10-magpie-creek-camp",
+        "order": 10,
+        "title": "Magpie Creek Backcountry Camp",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp & Trailhead",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Secluded primitive USFS camp shaded by badlands cottonwoods • Direct trailhead launchpad for Devil's Pass and the Ice Caves • Pitch-black Bortle 2 night skies far from oil-patch flares",
+        "directions": "From Fairfield on US-85, drive north roughly 6.0 mi to the signed Magpie Camp turnoff and head west on gravel FS Rd 712. Follow FS Rd 712 west and southwest for 15.5 mi across rolling sagebrush benches and creek crossings, then turn northeast 0.25 mi into the shaded USFS campground loop and Maah Daah Hey trailhead.",
+        "notes": "The core quiet basecamp of Little Missouri National Grassland: first-come cottonwood shade, vault toilets, and a seasonal hand pump right on the Maah Daah Hey between Devil's Pass and the Ice Caves, with coyotes barking after dark.",
+        "gearTips": "Bring all drinking water (or heavy-duty filter), high-clearance vehicle, spare tire, and extra fuel; nearest services are 30+ miles away.",
+        "secondaryCoords": "",
+        "warning": "FR 712 clay creek flats turn impassable in rain—don't get trapped in bottoms during storms.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.2786,
+          47.58635
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-11-ccc-campground-long-x",
+        "order": 11,
+        "title": "CCC Campground & Long X Crossing",
+        "region": "Little Missouri Badlands & Maah Daah Hey",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Historic Camp & Trailhead",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "1930s Civilian Conservation Corps stone picnic shelter and trailhead • Official northern terminus of the 144-mile Maah Daah Hey Trail • Historic Long X cattle-drive crossing on the Little Missouri",
+        "directions": "From Watford City, drive 15.0 mi south on US-85, crossing the Little Missouri River at the Long X Bridge just south of the TRNP North Unit entrance. Immediately south of the bridge, turn west onto Long X Road (FS Rd 842) and continue 1.0 mi gravel directly into the shaded CCC Campground loop.",
+        "notes": "1930s CCC crews hand-cut local sandstone for this shaded campground right beside the 1880s Long X longhorn cattle crossing. Use it to start south up the Maah Daah Hey or launch canoes north—check the Long X river gauge before paddling.",
+        "gearTips": "Bring insect repellent in early summer, plenty of drinking water if the pump is shut off in shoulder seasons, and river shoes if launching a canoe near Long X Bridge.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.0639,
+          48.9419
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-12-pembina-gorge-overlook",
+        "order": 12,
+        "title": "Pembina Gorge Rim Overlook & Trails",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Overlook & Backcountry",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Deepest river gorge in North Dakota carved by glacial Lake Agassiz meltwater • Largest unbroken eastern deciduous forest in the state • 30+ miles of non-motorized and OHV rim trails plus Pembina River paddling",
+        "directions": "From Walhalla, drive 6.0 mi west on County Road 55 (Gorge Rd) into the Pembina Gorge State Recreation Area, following signs north up the winding gravel escarpment road to the Pembina Gorge Trailhead (48.94270, -98.09040) and rim overlook pullouts. For a river run, put in upstream at Vang Bridge on CR-55 and float through the gorge back toward Walhalla.",
+        "notes": "Few expect a 300-foot forested canyon just south of Manitoba, yet moose, black bears, and pileated woodpeckers thrive across 12,500 public acres here. Late September lights up the birch and oak canopy, and gravel bars occasionally yield fossils.",
+        "gearTips": "Sturdy hiking boots or high-clearance rig for wet shale slopes, tick spray in spring, binoculars, and drybag if paddling the shallow riffles of the Pembina River.",
+        "secondaryCoords": "Main Gorge Trailhead: 48.94270, -98.09040",
+        "warning": "Steep shale trails slick up in rain; watch shared OHV traffic and wear orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.9213,
+          48.897
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-13-tetrault-woods-gorge",
+        "order": 13,
+        "title": "Tetrault Woods State Forest & Overlook",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "State Forest & Primitive Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "420-acre dense bur oak and basswood state forest • Quiet wooded ridge overlook above the Pembina River floodplain • Dispersed primitive walking trails with zero entrance fee",
+        "directions": "From Walhalla, drive 1.5 mi south on ND-32 along the eastern rim of the Pembina Escarpment. Watch for the North Dakota Forest Service Tetrault Woods State Forest sign on the west side of ND-32 and turn into the small gravel parking area and trailhead kiosk.",
+        "notes": "Right south of Walhalla where the Pembina River spills onto the flat Red River Valley, this free 420-acre bur oak and basswood forest stays wonderfully quiet. Early walks through damp ravines regularly flush drumming ruffed grouse and deer.",
+        "gearTips": "Tick and mosquito repellent from May through August, waterproof hiking shoes for muddy bottomland swales, and blaze orange during autumn deer/grouse seasons.",
+        "secondaryCoords": "",
+        "warning": "Active public fall hunting—check ND Game & Fish dates and wear blaze orange off-summer.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.7513,
+          48.7771
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-14-gunlogson-boreal-springs",
+        "order": 14,
+        "title": "Gunlogson Nature Preserve Boreal Springs",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Spring-Fed Boreal Preserve",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "200-acre spring-fed boreal woodland pocket on the Tongue River • Cold artesian fens sheltering rare orchids, ferns, and 300-year-old oaks • Quiet 3-mile boardwalk and woodland foot-trail loop",
+        "directions": "From Cavalier, drive 5.0 mi west on ND-5 into Icelandic State Park (state park day pass required). Follow the park drive past the visitor center and Lake Renwick to the Gunlogson State Nature Preserve trailhead parking area along the south edge of the Tongue River woods.",
+        "notes": "Cold artesian springs seep straight from sandhills into the Tongue River, turning this preserve into a pocket of northern Minnesota with 300-year-old oaks and lady's slippers. Foot traffic only—stay on the 3-mile boardwalk and paths (no pets).",
+        "gearTips": "Waterproof boots (boardwalks can be slick), heavy-duty mosquito spray in June–July, binoculars, and ND State Park daily/annual pass.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.89083,
+          48.93694
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-15-gingras-trading-post",
+        "order": 15,
+        "title": "Gingras Trading Post (1840s Métis Fur Post)",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Fur-Trade Post",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Hand-hewn oak log fur-trading store and Red River frame house from the 1840s • Oldest surviving structures tied to the Pembina Métis buffalo trade • Quiet wooded bluff along the Pembina River",
+        "directions": "From Walhalla, drive 1.5 mi northeast on ND-32, then turn east onto the signed Gingras Trading Post State Historic Site access road for roughly 0.5 mi to the small shaded gravel lot beside the restored hand-hewn oak log buildings.",
+        "notes": "Built in the 1840s by Métis trader Antoine Gingras, these dovetailed oak-log buildings anchored the Red River oxcart trail to St. Paul. Even off-season, wander the quiet wooded bluff to inspect hand-cut Red River frame joinery.",
+        "gearTips": "Camera, insect repellent along the wooded bluff, and check State Historical Society seasonal hours if you want interior access (grounds open year-round).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.1958,
+          48.8517
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-16-butte-st-paul-overlook",
+        "order": 16,
+        "title": "Butte St. Paul Glacial Promontory",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "Glacial Escarpment Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "2,300-foot wooded promontory on the southern Turtle Mountain rim • Wide views across the flat Souris River plain below • 1850 Father Belcourt stone cairn and quiet 0.5-mi summit loop",
+        "directions": "From Dunseith on US-281, drive 6.5–7.0 mi west on ND-5 (or from Bottineau, drive 11.5–12.0 mi east on ND-5), then turn north onto 23rd Ave NE for ~3.1 mi following Butte St. Paul State Recreation Area signs. Turn right onto the wooded gravel park track for 0.5 mi to the small trailhead lot and picnic grounds at the base of the knoll.",
+        "notes": "Rising sharply over the flat Souris glacial lakebed, this Turtle Mountain promontory was an old Ojibwe and Métis landmark. A steep half-mile climb through paper birch reaches Father Belcourt's 1850 stone cairn—gold aspen peak late September.",
+        "gearTips": "Sturdy shoes for the short steep gravel/dirt climb, binoculars, and windbreaker on the exposed crest.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.8665,
+          48.9739
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-17-wakopa-wma-backcountry",
+        "order": 17,
+        "title": "Wakopa Wildlife Management Area",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boreal Forest & Canoe Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "6,700+ acres of wild Turtle Mountain aspen forest and glacial lakes • Primitive canoe portages linking Dion, Hooker, and Gravel Lakes • Prime moose, loon, and ruffed grouse country along the Canadian border",
+        "directions": "From St. John on ND-30/ND-43, drive 4.0 mi west on ND-43 along the northern Turtle Mountains, then turn north onto Three Sisters Cove Rd / WMA access gravel roads (near 48.97390, -99.86650) to reach the Wakopa WMA trailheads, primitive campsites, and hand-launch lake landings.",
+        "notes": "North Dakota's wildest northwoods backcountry packs 6,700 acres of kettle lakes, beaver marshes, and birch ridges against the 49th parallel. Slide a light canoe onto Hooker or Gravel Lake at dusk for calling loons and browsing moose.",
+        "gearTips": "Canoe or kayak, compass/offline topo (the forested moraine knobs all look identical), mosquito headnet in June, and blaze orange during autumn hunting.",
+        "secondaryCoords": "",
+        "warning": "Check ND WMA hunting/motor rules and stay south of the unmarked Canadian border cutline.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.50504,
+          48.94456
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-18-strawberry-lake-homen-forest",
+        "order": 18,
+        "title": "Strawberry Lake & Homen State Forest",
+        "region": "Turtle Mountains & Pembina Gorge",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "State Forest Camp & Trout Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Secluded non-motorized rainbow trout lake ringed by aspen woods • Surrounded by 4,740 acres of Homen State Forest trails • First-come primitive shoreline camping far quieter than Lake Metigoshe",
+        "directions": "From Bottineau, drive 8.0 mi north on ND-43 / Lake Metigoshe Rd, turn west onto the signed Strawberry Lake / Homen State Forest gravel road (106th St NE corridor) and follow it roughly 4.5 mi through rolling birch hills to the small ND Forest Service campground and hand-launch boat landing on the north shore.",
+        "notes": "Just west of busy Lake Metigoshe, non-gasoline Strawberry Lake stays whisper-quiet inside Homen State Forest. Step from camp straight onto kettle-hole two-tracks where wild strawberries carpet clearings in June and aspens glow in October.",
+        "gearTips": "Kayak or float tube with light spinning/fly rod for trout, drinking water (primitive forest camp), and high-clearance tires for muddy spring forest tracks.",
+        "secondaryCoords": "Homen State Forest central block: 48.94570, -100.24890",
+        "warning": "Forest tracks go unplowed in winter and rut in spring thaw; wear orange in fall hunts.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.7461,
+          47.5525
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-19-little-missouri-state-park",
+        "order": 19,
+        "title": "Little Missouri State Park Backcountry",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Badlands Canyon Trails & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "6,000+ acres of raw, untamed badlands along the Little Missouri arm of Sakakawea • 45+ miles of steep unmarked-feeling canyon trails • Primitive dark-sky camping with almost zero crowds",
+        "directions": "From Killdeer, drive 17.0 mi north on ND-22 across the rolling prairie benches, then turn east onto the signed gravel access road (910 103rd Ave NE) and descend roughly 2.5 mi down the steep canyon switchbacks into the park's primitive campground and trailhead hub.",
+        "notes": "North Dakota's most rugged state park skips pavement for 45 miles of lightly signed clay singletrack plunging into juniper canyons above Sakakawea. Hike the Badlands loop at sunrise for mule deer and golden eagles working the rim.",
+        "gearTips": "Offline GPS topo (trails braid easily across clay washes), 3+ liters of water, ND State Park pass, and sturdy boots for steep loose scoria slopes.",
+        "secondaryCoords": "",
+        "warning": "Open seasonally (May–Oct); steep clay canyon trails slick up fast in storms, watch rattlers.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.003,
+          47.4522
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-20-killdeer-mountains-wma",
+        "order": 20,
+        "title": "Killdeer Mountains Wildlife Management Area",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "OVERLOOK",
+        "categoryLabel": "Forested Mesa & Public WMA",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Verify Land Access",
+        "highlights": "6,000+ acres of public WMA forest and volcanic-capped mesas • Paper birch and bur oak ravines rising 1,000 ft above the plains • Historic 1864 Battle of Killdeer Mountain corridor",
+        "directions": "From Killdeer, head west roughly 9.5 mi on county gravel roads (ND-200 west to 109th Ave NW / WMA signed grid), then turn north 1.0 mi, west 1.0 mi, and north 5.0 mi into the western public tracts of Killdeer Mountains WMA. Use Outland public-land parcel overlays to park strictly on signed ND Game & Fish WMA pullouts before hiking up the woody draws.",
+        "notes": "Volcanic limestone rimrock catches enough moisture here to grow paper birch, aspen, and spring creeks right out of dry shortgrass plains. Hike public WMA tracts for elk, sharp-tailed grouse, and sweeping Little Missouri views.",
+        "gearTips": "Outland Maps public/private parcel layer (essential here!), sturdy hiking boots, binoculars, and high-clearance vehicle for rough Dunn County gravel.",
+        "secondaryCoords": "Killdeer Mts highpoint area: 47.45190, -102.90940",
+        "warning": "Checkerboard public/private ranches (including Medicine Hole)—verify parcel lines first.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.44431,
+          47.00753
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-21-chase-lake-federal-wilderness",
+        "order": 21,
+        "title": "Chase Lake Federal Wilderness Overlook",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "OVERLOOK",
+        "categoryLabel": "Federal Wilderness & Two-Track",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "One of North Dakota's three federal Wilderness Areas (4,155 acres) • Reached only via rough minimum-maintenance prairie two-tracks • Massive alkali pothole lake hosting one of North America's largest white pelican colonies",
+        "directions": "From I-94 Exit 230 at Medina, drive 11.0 mi north on Stutsman County Hwy 68 (gravel), turn west onto county gravel for 7.0 mi following sparse refuge pointers, then turn south onto minimum-maintenance prairie trail two-tracks winding down to the Chase Lake Pass public viewing overlook (47.00753, -99.44431). Do NOT attempt the final prairie track when wet.",
+        "notes": "Deep in unplowed Missouri Coteau pothole country, Chase Lake is nothing but wind, needlegrass, white alkali flats, and thousands of white pelicans spiraling overhead spring through summer. Bring binoculars—not a billboard in sight.",
+        "gearTips": "High-clearance 4WD/AWD for rutted minimum-maintenance prairie tracks, spotting scope or 10x binoculars, offline topo maps, and full gas tank from Medina or Jamestown.",
+        "secondaryCoords": "Chase Lake alkali basin center: 47.00842, -99.44203",
+        "warning": "Islands/shores closed for nesting pelicans—view from perimeter overlook only; skip wet clay.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.9888,
+          47.985
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-22-missouri-yellowstone-confluence",
+        "order": 22,
+        "title": "Missouri-Yellowstone Confluence & Fort Buford",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "SCENIC",
+        "categoryLabel": "Great Rivers Confluence & Fort",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Wild meeting of the free-flowing Yellowstone and upper Missouri Rivers • Adjacent 1866 Fort Buford stone powder magazine where Sitting Bull surrendered • Cottonwood sandbars, paddlefish water, and Lewis & Clark camp",
+        "directions": "From Williston, drive 22.0 mi southwest on ND-1804 toward the Montana border, turning south onto 39th Lane NW at the signed Fort Buford / Confluence turnoff near the ND-58 junction. Continue 1.0 mi to the Confluence parking lot and riverside trails; Fort Buford State Historic Site lies 0.5 mi west along the same bottomland road.",
+        "notes": "Stand at the cottonwood point as the silt-heavy Yellowstone slams into the cooler Missouri in a sharp two-tone current seam (skip wading the fast eddies). Walk half a mile west at golden hour to Fort Buford's 1866 stone powder magazine.",
+        "gearTips": "Bug spray for riverbottom mosquitoes, binoculars for bald eagles and migrating sandhill cranes, and walking shoes for the riverside loop.",
+        "secondaryCoords": "Fort Buford Historic Site: 47.98600, -104.00120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.40336,
+          48.64168
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-23-lostwood-prairie-wilderness",
+        "order": 23,
+        "title": "Lostwood National Wildlife Refuge & Wilderness",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Federal Prairie Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "One of only three federal Wilderness Areas in North Dakota (5,577 acres) • Unplowed Missouri Coteau glacial pothole hills and alkali lakes • Wooden observation tower and 7-mile foot trail through sharp-tailed grouse leks",
+        "directions": "From Kenmare, drive 18.0 mi south on ND-8 to the signed Lostwood National Wildlife Refuge headquarters (8315 Highway 8) on the west side of the highway. Continue onto the seasonal 7-mile gravel auto-tour loop or park at the headquarters trailhead to hike west on foot into the roadless Lostwood Wilderness.",
+        "notes": "Pure unplowed northern Great Plains—rolling glacial knobs dotted with prairie potholes and salty shorelines. Go late April–May for dawn sharp-tailed grouse dancing on hilltop leks; foot-only past Wilderness signs, auto loop May–Sept.",
+        "gearTips": "Spotting scope or binoculars, waterproof hiking boots for boggy draws, wind jacket, and offline maps—there are few visual landmarks in the rolling coteau.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.86,
+          48.7797
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-24-writing-rock-petroglyphs",
+        "order": 24,
+        "title": "Writing Rock Thunderbird Petroglyphs",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyphs & Camp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Ancient pecked thunderbird petroglyphs on glacial granite boulders • Remote Divide County hilltop with open 360-degree prairie views • Quiet uncrowded primitive camping under dark skies",
+        "directions": "From Grenora in far northwestern ND, drive 12.0 mi north and east on county gravel roads toward Alkabo (follow ND-50 east to 143rd Ave NW north, then east on 94th St NW following blue State Historic Site signs) to the small hilltop park and protective shelter enclosing the boulders.",
+        "notes": "Tucked up by the Montana and Saskatchewan borders, two giant glacial granite boulders bear ancient pecked thunderbird carvings. Low sunrise light or a raking flashlight makes the grooves pop—admire without touching, and enjoy the empty camp.",
+        "gearTips": "Low-angle flashlight for viewing faint grooves (never chalk or touch the stone), offline maps, full gas tank from Williston or Crosby, and wind-rated tent.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.2753,
+          47.2519
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-25-fort-clark-earthlodges",
+        "order": 25,
+        "title": "Fort Clark Earthlodge & Fur Post Ruins",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Archaeological Village & Fur Post",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Untouched 1820s–1860s Mandan and Arikara earthlodge depressions • Footprints of two rival fur-trading posts on a quiet Missouri River bluff • Visited by Catlin, Bodmer, and Audubon before the 1837 smallpox tragedy",
+        "directions": "From Washburn on US-83, drive 8.0 mi west on ND-200A across the Missouri River toward Hensler, then turn north onto the signed gravel access road roughly 1.0 mi to the unstaffed Fort Clark State Historic Site parking lot on the river bluff.",
+        "notes": "No reconstructed stockades here—just over 100 untouched Mandan and Arikara earthlodge depressions and 1831 fur-post cellars in native grass. Walk the bluff loop late afternoon when low sun shadows every ring; look only, never dig.",
+        "gearTips": "Walking boots, binoculars for bald eagles along the river cottonwoods below, and tick repellent in spring.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.0047,
+          47.2072
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-26-cross-ranch-river-bottoms",
+        "order": 26,
+        "title": "Cross Ranch Free-Flowing Missouri Bottoms",
+        "region": "Missouri River & Lake Sakakawea",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild River Bottoms & Trails",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "One of the last unchannelized, free-flowing stretches of the Missouri River • 16 miles of backcountry trails through old-growth cottonwoods and bison prairie • Primitive walk-in river camps and back-channel sandbars",
+        "directions": "From Washburn, drive west on ND-200A across the Missouri River for 4.5 mi, then turn south onto gravel County Road 1806 / Cross Ranch Rd and continue 9.0 mi south through river bluffs to the Cross Ranch State Park entrance and river-bottom trailheads.",
+        "notes": "One of the last free-flowing, unchannelized stretches of the Missouri River borders a 5,500-acre bison preserve. Canoe shifting sandbars from the park ramp or walk Matah Trail into old cottonwood bottoms for wood ducks and giant snappers.",
+        "gearTips": "Canoe/kayak with drybags, heavy-duty bug spray in summer, ND State Park daily/annual pass, and sturdy boots for sandy prairie bluff trails.",
+        "secondaryCoords": "",
+        "warning": "Garrison Dam water stays frigid even in July with swift snag currents—always wear a PFD.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.90113,
+          46.5033
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-27-mineral-springs-waterfall",
+        "order": 27,
+        "title": "Mineral Springs Waterfall (Sheyenne Forest)",
+        "region": "Sheyenne National Grassland & East",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Natural Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "North Dakota's ONLY natural publicly accessible waterfall • Spring-fed mineral cascade hidden deep in Sheyenne River State Forest • 4.4-mile round-trip hike along the blue-blazed North Country Trail",
+        "directions": "From Fargo, take I-29 south 17.0 mi to Exit 48 (ND-46 West), drive 47.0 mi west on ND-46, then turn south on 124th Ave SE for 7.2 mi. Turn right on Valley Rd 1.4 mi, right on 62nd St 0.7 mi, left back on Valley Rd 0.9 mi, and left on 122nd Ave SE across the Sheyenne River bridge to the Mineral Springs trailhead lot (46.50275, -97.87819). Hike 2.2 mi west on the blue-blazed North Country Trail to the spring-fed cascade.",
+        "notes": "North Dakota's only natural public waterfall drops 8 feet over iron-stained shale inside a mossy oak-and-basswood hollow along the North Country Trail. Cold groundwater keeps it trickling in August, with peak flow in April–May.",
+        "gearTips": "Waterproof boots for boggy hillside seeps, tick repellent from April–July, and offline maps; trailhead is small and unstaffed.",
+        "secondaryCoords": "Trailhead parking: 46.50275, -97.87819",
+        "warning": "Sheyenne State Forest trail closes during Nov deer gun season—verify dates in late fall.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.20254,
+          46.52401
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-28-jorgens-hollow-sheyenne",
+        "order": 28,
+        "title": "Jorgen's Hollow & North Country Trail",
+        "region": "Sheyenne National Grassland & East",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp & Prairie Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Semi-primitive campground in glacial Lake Agassiz sandhills • Eastern gateway to 31 miles of North Country Trail across tallgrass savanna • Greater prairie-chicken booming grounds nearby in spring",
+        "directions": "From Lisbon, drive east on ND-27 for 17.0 mi to McLeod, then follow Richland County gravel roads northeast roughly 14.0 mi (via CR-53 / 158th Ave SE and 59th St SE following USFS brown signs) directly into Jorgen's Hollow Campground and the North Country National Scenic Trail East Trailhead (46.52362, -97.20326).",
+        "notes": "Built on wind-blown glacial Lake Agassiz dunes, Sheyenne National Grassland is the Northern Plains' biggest intact tallgrass savanna. Camp here to step straight onto sandy North Country singletrack—shut walk-through cattle gates behind you.",
+        "gearTips": "Heavy-duty tick and deer-fly spray (essential in the oak savanna!), gaiters for tall grass and burrs, and high-clearance tires for loose sand tracks.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.24087,
+          46.52695
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-29-mirror-pool-oxbow-fens",
+        "order": 29,
+        "title": "Mirror Pool WMA Oxbow & Calcareous Fens",
+        "region": "Sheyenne National Grassland & East",
+        "category": "SCENIC",
+        "categoryLabel": "Spring Fen & River Paddle",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Rare spring-fed peat fens and glassy river oxbows inside Sheyenne sandhills • Hand-launch canoe access on the wild Sheyenne River Water Trail • Ancient basswood-oak floodplain forest hiding rare bog flora",
+        "directions": "From Sheldon in Ransom County, follow ND Game & Fish directions: drive 8.0 mi east on county gravel roads, turn south 4.5 mi, then head east 2.0 mi along the Ransom–Richland county line corridor into the signed Mirror Pool WMA gravel pullout and hand-launch landing beside the old Sheyenne River oxbow (46.52695, -97.24087).",
+        "notes": "Cold artesian seepage sustains rare peat fens and crescent oxbows packed with boreal plants right inside the sandhills. Slide a kayak down the bank under silver maples for beaver lodges and barred owls—expect a few logjam portages.",
+        "gearTips": "Lightweight canoe or kayak, muck boots for fen edges, bug net/DEET in summer, and offline parcel maps along the checkerboard WMA boundary.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.9672,
+          46.1194
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-30-hankinson-hills-sandhills",
+        "order": 30,
+        "title": "Hankinson Hills Sandhills Loop",
+        "region": "Sheyenne National Grassland & East",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Sandhills Trail & Primitive Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "8-mile multi-use backcountry loop winding over wooded glacial sand dunes • Quiet southern unit of Sheyenne National Grassland • Secluded bur oak and aspen knolls 3 miles outside Hankinson",
+        "directions": "From I-29 Exit 8, drive west on ND-11 through Hankinson and continue 2.0 mi past town. Turn north onto 165th Ave SE for 1.5 mi, then turn west onto 91st St SE following brown USFS Hankinson Hills signs directly into the shaded sandhills campground and 8-mile trailhead loop.",
+        "notes": "This quiet southern Sheyenne unit rolls 8 miles across stabilized glacial dunes cloaked in twisted bur oaks, aspen, and sedge pockets. Late May brings wild columbine and prairie smoke—step downhill to let passing trail horses go by.",
+        "gearTips": "Water (seasonal campground pump), tick repellent, trail runners or hiking boots suitable for soft sand, and blaze orange during autumn hunting.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.94911,
+          46.63117
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-31-little-yellowstone-springs",
+        "order": 31,
+        "title": "Little Yellowstone Park Artesian Springs",
+        "region": "Sheyenne National Grassland & East",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Springs & Scenic Ravine",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold bubbling hillside artesian springs along the Sheyenne River Valley • Steep wooded ravine bluffs with 1930s WPA stone bridges and picnic shelters • Quiet county park on the Sheyenne Scenic Byway",
+        "directions": "From I-94 Exit 292 at Valley City, drive south on ND-1 for 10.0 mi, turn east onto ND-46 for 6.0 mi to Kathryn, then follow Barnes County Rd 21 (Sheyenne River Valley National Scenic Byway) roughly 4.5 mi south along the wooded bluffs directly into Little Yellowstone Park.",
+        "notes": "Locals have filled water jugs at these cold hillside mineral springs for over a century. Tucked inside a steep Sheyenne meltwater ravine, this rustic park pairs hand-laid 1930s WPA bridges with steep ridge paths that shine in mid-October.",
+        "gearTips": "Clean jugs (filter/treat natural spring water per your comfort), picnic gear, and sturdy shoes for damp wooded hillside footpaths.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.9413,
+          46.51863
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-32-fort-ransom-earthworks",
+        "order": 32,
+        "title": "Old Fort Ransom Frontier Earthworks",
+        "region": "Sheyenne National Grassland & East",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Frontier Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Visible dry-moat earthworks and stone foundations of an 1867 U.S. Army frontier fort • Open ridge overlook straight down the Sheyenne River Valley • Paired with nearby Fort Ransom State Park and historic Sunne Farm",
+        "directions": "From Lisbon, drive 14.0 mi northwest on ND-27 and Walt Hjelle Parkway (Ransom County Rd 1) into the tiny valley village of Fort Ransom. Just southwest of town, follow the signed gravel spur road uphill along County Rd 1 roughly 0.6 mi to the Fort Ransom State Historic Site parking area atop the bluff.",
+        "notes": "Garrisoned from 1867 to 1872 along the Montana wagon road, Fort Ransom left clean square earthen ramparts, a dry moat, and cellar holes high above the Sheyenne Valley. Pair this quiet historic walk with nearby Fort Ransom State Park trails.",
+        "gearTips": "Wind shell for the exposed hilltop ramparts, binoculars, and walking shoes; zero admission fee at the unstaffed historic bluff.",
+        "secondaryCoords": "Fort Ransom State Park / Sunne Farm: 46.54444, -97.93611",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.19435,
+          48.26863
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-33-churchs-ferry-drowned-ghost-town",
+        "order": 33,
+        "title": "Churchs Ferry — Drowned Devils Lake Ghost Town",
+        "region": "Sheyenne National Grassland & East",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Ghost Town & Basin",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Entire prairie railroad town swallowed and bought out by rising Devils Lake • Dead-end streets, drowned shelterbelts, and skeletal trees sticking out of expanding water • Disincorporated ghost settlement down to single-digit residents along US-2",
+        "directions": "From Devils Lake, drive 18.0 mi northwest on US-2 directly into the nearly vanished townsite of Churchs Ferry on the northwestern edge of the expanding Devils Lake basin (just south of the US-2 / US-281 junction). Cruise slowly along the public street grid and public US-281 / county gravel shoulders to see abandoned blocks, FEMA buyout lots, and drowned shoreline corridors.",
+        "notes": "Closed-basin Devils Lake jumped over 30 vertical feet after 1993, tripling in size and triggering federal buyouts that dissolved Churchs Ferry. Dead-end grids, drowned shelterbelts, and skeletal cottonwoods now stand straight in open water.",
+        "gearTips": "Camera with 35mm and telephoto lenses for stark flooded-tree silhouettes at sunrise or storm dusk, binoculars for pelicans and grebes along the backwaters, and stay strictly on firm public gravel.",
+        "secondaryCoords": "Minnewaukan drowned highway corridor (16 mi S): 48.06944, -99.24722",
+        "warning": "A few occupied homes remain—stay on public streets and never drive onto flooded grades.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.1319,
+          47.5074
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-36-oscar-zero-minuteman-silo",
+        "order": 36,
+        "title": "Oscar-Zero Launch Control & November-33 Silo",
+        "region": "Cold War & Prairie Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War ICBM Silo & Bunker",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Intact underground Minuteman III Launch Control Center 50 ft beneath the prairie • Unstaffed November-33 concrete missile silo blast door 7 mi southeast • Preserved Cold War blast doors, shock-mounted console, and blast-valves",
+        "directions": "From Cooperstown on ND-45, drive 4.0 mi north on ND-45 to 555 113th ½ Ave NE, where the fenced Oscar-Zero Missile Alert Facility sits just west of the highway. To see the actual ICBM launcher site, drive 7.0 mi southeast via ND-45 and Griggs County grid roads to November-33 (11620 2nd St NE; 47.43990, -98.06640), where you can walk right up to the massive concrete silo blast lid.",
+        "notes": "Ride a freight elevator 50 feet down past an 8-ton blast door into the last Minuteman launch bunker deactivated from Grand Forks AFB. Then drive out to lonesome November-33 where a 110-ton concrete lid once hid an ICBM amid soybeans.",
+        "gearTips": "Check seasonal tour hours for underground capsule access at Oscar-Zero (closed some winter weekdays); November-33's exterior fenced pad is viewable year-round.",
+        "secondaryCoords": "November-33 Missile Silo: 47.43990, -98.06640",
+        "warning": "Guided reservation required for the underground capsule; stay outside fences at November-33.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.49861,
+          46.77222
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-37-sims-ghost-town",
+        "order": 37,
+        "title": "Sims Ghost Town & Scandinavian Church",
+        "region": "Cold War & Prairie Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prairie Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1880s coal-mining and brickmaking boomtown reduced to grassy streets • Historic 1884 Sims Scandinavian Lutheran Church and parsonage still standing • Quiet stop off the Old Red / Old 10 backroad",
+        "directions": "From Mandan, drive 35.0 mi west on I-94 to the Almont exit (Exit 117 / ND-31 south), then follow the Old Red / Old 10 Scenic Byway and signed Morton County gravel road south roughly 4.5 mi through Almont into the sleepy valley site of Sims.",
+        "notes": "Over 500 coal miners and Scandinavian settlers packed this railroad stop before a 1906 track reroute emptied town overnight. Only the white 1884 Lutheran church, parsonage, cemetery, and cellar pits remain in rolling Morton County hills.",
+        "gearTips": "Camera with wide and medium lenses, windbreaker, and respect quiet cemetery etiquette.",
+        "secondaryCoords": "",
+        "warning": "Surrounding homesteads are private—stick to public roads and church grounds; don't enter.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -101.93389,
+          48.34639
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-38-tagus-ghost-town",
+        "order": 38,
+        "title": "Tagus Ghost Town",
+        "region": "Cold War & Prairie Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prairie Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Abandoned Mountrail County railroad town with roofless brick bank vault • Weathered false-front wooden ruins along empty gravel blocks • Great Northern Railway ghost stop 2 mi north of US-2",
+        "directions": "From Minot, drive 40.0 mi west on US-2 past Berthold into eastern Mountrail County, then turn north onto the signed Tagus gravel county road (54th Ave NW) and travel 2.0 mi north directly onto the quiet main street grid of the abandoned townsite.",
+        "notes": "Once a bustling 1900 Great Northern wheat town, Tagus drained to near zero after farm consolidation and a US-2 bypass. Its roofless brick bank vault and tilting false fronts make raw dusk photos—respect the couple of edge homesteads.",
+        "gearTips": "Camera, telephoto lens for photographing fragile ruins cleanly from the public street, and sturdy boots if stepping onto gravel road verges.",
+        "secondaryCoords": "",
+        "warning": "Private structurally rotten buildings—photograph from public streets only, never enter.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.25306,
+          48.295
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-39-wheelock-ghost-town",
+        "order": 39,
+        "title": "Wheelock Ghost Town",
+        "region": "Cold War & Prairie Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prairie Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Weathered false-front main street and abandoned wooden grain elevator • Classic Williams County railroad ghost town between Epping and Ray • Clean sunrise light on bleached wood against open Bakken skies",
+        "directions": "From Williston, drive 24.0 mi east on US-2 past Epping (or 6.0 mi west from Ray), then turn north onto the signed Wheelock gravel road (119th Ave NW) for roughly 0.4 mi directly onto Wheelock's quiet historic main street.",
+        "notes": "This former Great Northern grain stop still holds a crisp row of bleached clapboard false-front stores, an old hall, and a tall weathered wooden elevator right by the tracks. Early eastern light hits the peeling storefronts best.",
+        "gearTips": "Wide-angle and 50mm lenses, tripod for sunrise/sunset, and watch for heavy oilfield truck traffic along nearby US-2.",
+        "secondaryCoords": "",
+        "warning": "Private monitored lots and fragile ruins—stick strictly to public streets, never force doors.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.16233,
+          47.12721
+        ]
+      },
+      "properties": {
+        "id": "nd-ag-40-arena-ghost-town",
+        "order": 40,
+        "title": "Arena Ghost Town",
+        "region": "Cold War & Prairie Ghost Towns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prairie Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Lone white St. John's Lutheran Church standing out on empty plains • Rusted twin grain elevators and vanished Northern Pacific branchline • Deep central Burleigh County solitude miles off pavement",
+        "directions": "From Bismarck, drive northeast on ND-14 north of Wing to ND-36 east, then head roughly 8.0 mi east on ND-36 and turn south onto signed Burleigh County gravel roads (410th St NE / 249th Ave NE grid) roughly 3.0 mi into the lonesome prairie townsite of Arena.",
+        "notes": "Peaking in the 1920s along a Northern Pacific branchline pulled in the 1980s, Arena sits deep in Burleigh County pothole pastures. Its lone white clapboard church, rusted twin grain bins, and grassy intersections stay dead silent.",
+        "gearTips": "High-clearance or all-season tires for Burleigh County gravel, camera for storm-cloud backdrops, and offline maps—cell signal fades across the grid.",
+        "secondaryCoords": "",
+        "warning": "Private townsite lots and church grounds—view strictly from public gravel lanes.",
+        "sourceCredit": "Outland Adventure Guide (North Dakota)",
+        "stateCode": "nd"
+      }
+    }
+  ]
+}

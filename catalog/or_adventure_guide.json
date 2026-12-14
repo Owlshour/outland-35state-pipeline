@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "or_adventure_guide",
+  "metadata": {
+    "title": "Outland Oregon Adventure Guide",
+    "stateCode": "or",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Oregon",
+    "regions": [
+      "Cascades / Columbia Gorge",
+      "Coast Range / Southern Coast",
+      "Eastern / Steens / Alvord / Owyhee",
+      "Wallowas / Blue Mountains",
+      "Central / High Desert / Lava Caves"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.80982,
+          45.58402
+        ]
+      },
+      "properties": {
+        "id": "or-ag-01-wahtum-lake-chinidere-mountain",
+        "order": 1,
+        "title": "Wahtum Lake & Chinidere Mountain",
+        "region": "Cascades / Columbia Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Lake & Lookout Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Glacial tarn in Hatfield Wilderness • Old 4,670-ft lookout pad with 4-volcano views • Direct PCT link",
+        "directions": "From Hood River, drive south on OR-281 (Dee Hwy) for 11.5 miles and bear right across the East Fork Hood River toward Lost Lake. About 0.5 miles past the West Fork bridge, turn right onto narrow paved Forest Road 13 for 4 miles, then keep right on FR-1310 to the Wahtum Lake Trailhead. Drop down to the lake, join PCT #2000 east, and climb Chinidere Mountain Trail #445 roughly 2.2 miles to the rocky summit.",
+        "notes": "Wahtum Lake sits 4,000 ft above Gorge traffic among subalpine firs and wild huckleberries. Scramble up to the old Chinidere lookout pad for Hood, Adams, St. Helens, and Rainier—go July–Oct once FR-1310 melts out and watch the steep north drop.",
+        "gearTips": "Northwest Forest Pass or day-use fee, trekking poles for the steep rocky top, windbreaker for the exposed ridge, and drinking water (none at trailhead).",
+        "secondaryCoords": "Wahtum Lake Trailhead: 45.57731, -121.79204 | Wahtum Lake Shore: 45.58191, -121.79459",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.64582,
+          45.39902
+        ]
+      },
+      "properties": {
+        "id": "or-ag-02-tilly-jane-aframe-cabin",
+        "order": 2,
+        "title": "Tilly Jane A-Frame Backcountry Cabin",
+        "region": "Cascades / Columbia Gorge",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Historic Backcountry Cabin",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1939 CCC timberline ski cabin at 5,700 ft • Wood-stove A-frame sleeping 20 • Gateway to Eliot Glacier",
+        "directions": "From Hood River, drive south on OR-35 for 13.1 miles and turn right (west) onto Cooper Spur Rd 0.3 miles past milepost 74. Drive 2.4 miles and turn left onto Cloud Cap Rd (Forest Road 3512). In winter and spring, park at Tilly Jane Sno-Park and skin or snowshoe 2.7 miles up Tilly Jane Ski Trail #643 (1,900 ft gain); mid-July through September, drive rough FR-3512 to Tilly Jane Campground and walk 0.25 miles to the cabin.",
+        "notes": "CCC crews built this steep-roofed hemlock A-frame on Mt. Hood's north flank in 1939 with upstairs bunks and a cast-iron woodstove. Winter Recreation.gov bookings go fast; summer hikers from Cloud Cap can still peek in en route to Eliot Glacier.",
+        "gearTips": "Oregon Sno-Park Permit (Nov–Apr) or Northwest Forest Pass (summer), headlamp, sleeping pad and warm bag if staying overnight, backcountry skis or snowshoes in winter, and stove or water filter.",
+        "secondaryCoords": "Tilly Jane Sno-Park (Winter Trailhead): 45.41444, -121.60139",
+        "warning": "Overnights require Recreation.gov bookings; winter trail #643 crosses avalanche terrain and whiteouts.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.87562,
+          45.26428
+        ]
+      },
+      "properties": {
+        "id": "or-ag-03-devils-peak-fire-lookout",
+        "order": 3,
+        "title": "Devil's Peak Fire Lookout",
+        "region": "Cascades / Columbia Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "Hike-In Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Unlocked 1952 fire lookout free first-come overnight • Mt. Hood west glacier views • Salmon-Huckleberry ridge",
+        "directions": "From US-26 east of Zigzag near Rhododendron, turn south onto Still Creek Rd (Forest Road 2610 / 2612) and drive 4 miles to the unsigned Cool Creek Trailhead (#794) on the right (park off the road on the left shoulder). Climb 3.5 steep miles (~3,000 ft gain) up Cool Creek Trail to Hunchback Mountain Trail #793, bear right, and take the short left spur to the 5,045-ft lookout.",
+        "notes": "Volunteer stewards keep this 1952 glass-walled lookout open for free first-come stays (sleeps 2–4, so pack a backup tent and carry water—none up top). Late summer after snow clears, high-clearance Sherar Burn Rd cuts the hike to 1.2 miles.",
+        "gearTips": "Carry all drinking water (no water on the ridge), backup tent in case the cab is full, headlamp, stove, and warm layers for windy 5,000-ft nights.",
+        "secondaryCoords": "Cool Creek Trailhead (#794): 45.29748, -121.88451",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.56521,
+          44.92658
+        ]
+      },
+      "properties": {
+        "id": "or-ag-04-abiqua-falls",
+        "order": 4,
+        "title": "Abiqua Falls Basalt Amphitheater",
+        "region": "Cascades / Columbia Gorge",
+        "category": "WATERFALL",
+        "categoryLabel": "Basalt Column Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "92-ft falls over orange-lichen basalt columns • Fixed-rope canyon drop • Newly secured Oregon State Parks access",
+        "directions": "From Scotts Mills east of Silverton, drive east up Crooked Finger Rd NE for 10.8 miles until pavement ends. Turn right onto unmarked gravel logging spur CF-300 and stay right at forks down deep ruts and rocks to the lower clearing — passenger cars should park near the upper gravel pullouts and walk the extra 1.8 miles. From the lower trailhead, drop 0.8 miles down the steep creek bank using fixed handlines to the falls.",
+        "notes": "Dropping 92 feet over fluted basalt columns into a cold bowl, Abiqua moved from private Mount Angel Abbey ground into permanent Oregon State Parks ownership in Sept 2026. Catch it after spring rain or winter freezes when huge icicles coat the wall.",
+        "gearTips": "High-clearance 4WD for lower CF-300, grippy waterproof boots, leather work gloves for muddy fixed ropes, rain shell for mist, and offline maps.",
+        "secondaryCoords": "CF-300 Lower Gate Trailhead: 44.93098, -122.56763",
+        "warning": "Rough 4WD CF-300, slick mud rope descent, and no cell; day-use only, respect neighboring timberland.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.9925,
+          44.3606
+        ]
+      },
+      "properties": {
+        "id": "or-ag-05-clear-lake-submerged-forest",
+        "order": 5,
+        "title": "Clear Lake Submerged Ancient Forest",
+        "region": "Cascades / Columbia Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Submerged Forest & Springs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "3,000-year-old drowned 120-ft firs standing upright • 100-ft visibility spring water • 5-mi lava shoreline loop",
+        "directions": "From Eugene/Springfield, drive east on OR-126 (McKenzie Hwy) for 70 miles (18 miles past McKenzie Bridge), or head south on OR-126 from the US-20 Santiam Pass junction. Avoid the busy resort dock by parking at Cold Water Cove Campground / Day Use on the east shore (off OR-126) to launch your own kayak or pick up the 5-mile lava-rock shoreline loop.",
+        "notes": "A 3,000-year-old basalt flow dammed the upper McKenzie, preserving whole Douglas-fir trunks upright under crystal 38°F spring water. Paddle the calm north basin at dawn (wear a PFD in icy water) or walk the 5-mile shoreline lava loop.",
+        "gearTips": "Polarized sunglasses (necessary to cut surface glare and spot sunken trunks), kayak or rowboat rental, sturdy waterproof shoes, and warm layers.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28726,
+          43.70401
+        ]
+      },
+      "properties": {
+        "id": "or-ag-06-mccredie-hot-springs",
+        "order": 6,
+        "title": "McCredie Hot Springs",
+        "region": "Cascades / Columbia Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Undeveloped rock pools along Salt Creek • 100°F soaks to 160°F+ vents • Year-round Willamette NF day-use",
+        "directions": "From Eugene, drive southeast on OR-58 (Willamette Pass Hwy) roughly 50 miles (9 miles east of Oakridge) to the signed USFS McCredie Day Use Area parking lot between mileposts 46 and 47. Park with a Northwest Forest Pass or $5 day-use fee and walk the flat 0.3-mile trail to the north-bank pools along Salt Creek.",
+        "notes": "Geothermal seeps up to 163°F feed hand-stacked cobble pools right beside cold Salt Creek snowmelt. Midweek autumn and winter mornings stay quietest, and low late-summer water lets you wade over to the quieter south-bank pools.",
+        "gearTips": "Northwest Forest Pass or $5 cash, grippy river sandals, quick-dry towel, warm layers for after soaking, and drinking water.",
+        "secondaryCoords": "",
+        "warning": "Test pools first—vents top 160°F; skip Salt Creek crossings in high runoff, sunrise-to-sunset only.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.65628,
+          43.57512
+        ]
+      },
+      "properties": {
+        "id": "or-ag-07-bohemia-city-musick-mine",
+        "order": 7,
+        "title": "Bohemia City & Musick Mine District",
+        "region": "Cascades / Columbia Gorge",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & 4WD Mines",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1860s gold ridge at 5,500 ft in the Calapooyas • 1893 post office & guard station • 4WD climb by Fairview Peak",
+        "directions": "From I-5 Exit 174 in Cottage Grove, drive east 20.5 miles up Row River Rd / Brice Creek (Forest Road 22). Turn right onto Forest Road 2212 (signed Fairview Peak) and climb 8.3 rough gravel miles, staying right at forks, to Champion Saddle. Turn left onto rugged 4WD Forest Road 2460 up to the Bohemia Mountain / Fairview Peak saddle, Musick Guard Station, and Bohemia City townsite.",
+        "notes": "Staked in 1863 by James 'Bohemia' Johnson, this snowy ridge once ran stamp mills and aerial tramways. Follow the public Forest Service road past the weathered 1893 post office to the saddle below Fairview Peak for Three Sisters views.",
+        "gearTips": "High-clearance 4WD with tough tires, offline USFS MVUM/topo maps, full tank from Cottage Grove, and basic recovery gear.",
+        "secondaryCoords": "Musick Mine Workings: 43.57806, -122.65389 | Musick Guard Station: 43.58083, -122.63972",
+        "warning": "Rocky 4WD shelf roads snow in into late June; stick to public roads—Musick cabins are private.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.71556,
+          43.22472
+        ]
+      },
+      "properties": {
+        "id": "or-ag-08-yakso-falls",
+        "order": 8,
+        "title": "Yakso Falls",
+        "region": "Cascades / Columbia Gorge",
+        "category": "WATERFALL",
+        "categoryLabel": "Old-Growth Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "70-ft fan waterfall in Umpqua NF old-growth • Fern canyon off OR-138 • Pair with Hemlock Falls nearby",
+        "directions": "From Roseburg, drive east on OR-138 past Glide to milepost 17 and turn right (south) onto County Road 17 (Little River Rd). Drive 20 paved miles until pavement turns to gravel Forest Road 27, then continue 7 miles uphill to Lake in the Woods Campground on the right. Park in day-use parking and cross FR-27 to Trail #1519 for a 0.75-mile descent to the falls.",
+        "notes": "Named for an Indigenous phrase meaning 'hair of a woman,' Yakso fans 70 feet down mossy basalt well off busy Highway 138. Pace yourself for the short uphill climb out (watch wet rock and winter snow on FR-27), and walk over to Hemlock Falls too.",
+        "gearTips": "Waterproof boots for wet fern-lined singletrack, camera tripod for shady canyon light, and offline maps past Glide.",
+        "secondaryCoords": "Lake in the Woods Campground Trailhead: 43.21736, -122.72389",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.68632,
+          43.05452
+        ]
+      },
+      "properties": {
+        "id": "or-ag-09-south-umpqua-falls-waterslide",
+        "order": 9,
+        "title": "South Umpqua Falls Natural Waterslide",
+        "region": "Cascades / Columbia Gorge",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Waterslide & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Water-worn basalt chutes & deep green pools • Warm July–August mountain swimming • Forest camp & fish ladder",
+        "directions": "From I-5 Exit 98 at Canyonville, drive east on OR-227 for 15 miles past Tiller Ranger Station, continuing straight onto County Road 46 / Forest Road 28 (South Umpqua Rd). Follow FR-28 roughly 20 miles upriver past Dumont Creek Campground to the signed South Umpqua Falls Picnic Area and Campground, then walk 0.2 miles down to the bedrock shelves.",
+        "notes": "Warmer than snowmelt rivers farther north, the broad South Umpqua turns prime for July–August swimming where it spills 15 feet down polished basalt chutes. Shaded campsites along FR-28 make it an easy overnight summer base.",
+        "gearTips": "Grippy water shoes (algae-coated rock is slick barefoot), drybag, swimsuit, and offline maps past Tiller.",
+        "secondaryCoords": "",
+        "warning": "Algae-slick basalt hides submerged rocks—check depth before sliding and skip spring snowmelt.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.76097,
+          45.36178
+        ]
+      },
+      "properties": {
+        "id": "or-ag-10-munson-creek-falls",
+        "order": 10,
+        "title": "Munson Creek Falls (Coast Range Tallest)",
+        "region": "Coast Range / Southern Coast",
+        "category": "WATERFALL",
+        "categoryLabel": "Old-Growth Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Tallest Coast Range waterfall at 319 ft • Old-growth Sitka spruce & sword ferns • Easy 1.5-mi detour off US-101",
+        "directions": "From Tillamook, drive south on US-101 for 7 miles and watch for the brown Oregon State Parks sign turning left (east) onto gravel Munson Creek Rd. Drive 1.5 miles to the dead-end trailhead lot at the canyon bottom, then walk the 0.3-mile old-growth trail along Munson Creek to the lower waterfall viewpoint.",
+        "notes": "Just 1.5 miles off Highway 101, Munson Creek tumbles 319 feet through giant Sitka spruce and mossy nurse logs. Visit after winter or spring coastal rain for peak flow, and stay on the open lower viewpoint past upper slide barriers.",
+        "gearTips": "Rain jacket and mud-worthy boots (trail stays wet most of the year), plus lens cloth for spray.",
+        "secondaryCoords": "Munson Creek State Natural Site Lot: 45.36460, -123.77227",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.75778,
+          45.21583
+        ]
+      },
+      "properties": {
+        "id": "or-ag-11-mount-hebo-radar-station",
+        "order": 11,
+        "title": "Mount Hebo Cold War Air Force Radar Site",
+        "region": "Coast Range / Southern Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Radar Summit",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "3,154-ft former 1957–80 USAF radar summit • Clear-day Pacific-to-Cascades views • Concrete pads & grass balds",
+        "directions": "From US-101 in Hebo (south of Tillamook), head southeast on OR-22 for 0.25 miles and turn left (east) onto Forest Service Road 14 (Mount Hebo Rd). Climb 8 winding paved-and-gravel miles past Hebo Lake Campground to the open 3,154-foot summit meadow and old radar-station footprint.",
+        "notes": "Over 150 Air Force personnel tracked Pacific airspace from white radomes up here until 1980, when barracks gave way to restored silverspot-butterfly meadows. Go on clear summer days (FS-14 is unplowed and foggy in winter) for huge coastal views.",
+        "gearTips": "Windproof rain shell (coastal gusts hit the bare ridge hard), binoculars for coastal ship traffic or whales, and boots if hiking Pioneer-Indian Trail #1300.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.6302,
+          45.2063
+        ]
+      },
+      "properties": {
+        "id": "or-ag-12-niagara-pheasant-creek-falls",
+        "order": 12,
+        "title": "Niagara Falls & Pheasant Creek Falls",
+        "region": "Coast Range / Southern Coast",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Twin Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Twin 100+ ft Coast Range falls yards apart • Rough 6.8-mi gravel climb in Siuslaw NF • Best Nov–May after rain",
+        "directions": "From US-101 at Beaver (south of Tillamook), drive east on Blaine Rd / Upper Nestucca River Rd for 13.7 miles past Blaine and Elk Bend Campground to Forest Road 8533 (just past milepost 14). Turn right (south) onto gravel FR-8533 and grind 6.8 rough, winding miles uphill, staying on the main gravel road through logging junctions, to the signed Niagara Falls Trailhead (#1379; 45.21419, -123.62768). Hike 1.0 mile through ferns and big Sitka spruce down to both waterfalls.",
+        "notes": "With Valley of the Giants closed by a landslide until at least 2027, this old-growth Siuslaw canyon is the northern Coast Range's top waterfall stop. Hit it November–May after heavy rain when both 100-ft chutes roar into mossy bowls.",
+        "gearTips": "High-clearance vehicle with full-size spare for rough FR-8533 gravel, rain jacket, mud-gripping boots, and offline Siuslaw NF maps (zero cell signal).",
+        "secondaryCoords": "Niagara Falls Trailhead (#1379, FR-8533): 45.21419, -123.62768",
+        "warning": "Storm-prone 4WD gravel collects downed trees and slides with zero cell—check Siuslaw NF alerts.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.81583,
+          43.93139
+        ]
+      },
+      "properties": {
+        "id": "or-ag-13-kentucky-falls",
+        "order": 13,
+        "title": "Kentucky Falls Twin Cascades",
+        "region": "Coast Range / Southern Coast",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Twin Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Three 100-ft falls, two plunging side-by-side • 18 mi into Siuslaw logging roads • 2.2-mi old-growth descent",
+        "directions": "From Eugene, drive west on OR-126 roughly 32 miles to milepost 26.5 just east of Mapleton and turn left (south) onto Siuslaw River Rd (FR-4390) for 1.6 miles. Turn right across Whittaker Creek Bridge for 1.5 miles, left uphill onto Dunn Ridge Rd (18-8-28.1) for 7 miles to the T, left on Knowles Creek Rd (18-8-9) for 2.8 miles, veer right on FR-23 for 1.6 miles, then right on FR-919 for 2.8 miles to the trailhead lot.",
+        "notes": "A winding forest-road maze keeps crowds thin. Drop 2.2 miles through towering Douglas-firs past Upper Kentucky to a deck where Lower Kentucky and North Fork Smith Falls plunge 100 feet side-by-side—just save legs for the uphill return.",
+        "gearTips": "High-clearance vehicle for potholed gravel spurs, downloaded offline map (zero cell coverage), Northwest Forest Pass, and waterproof hiking boots.",
+        "secondaryCoords": "Upper Kentucky Falls: 43.92820, -123.80248 | Kentucky Falls Trailhead: 43.92824, -123.79392",
+        "warning": "Unsigned 4WD logging-road maze with active timber trucks and no cell—track exact turns offline.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.93232,
+          43.48456
+        ]
+      },
+      "properties": {
+        "id": "or-ag-14-golden-and-silver-falls",
+        "order": 14,
+        "title": "Golden and Silver Falls",
+        "region": "Coast Range / Southern Coast",
+        "category": "WATERFALL",
+        "categoryLabel": "Twin Old-Growth Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin 200+ ft falls in a myrtlewood canyon • Named for settler Dr. C.B. Golden • Quiet 3-mi gravel dead-end",
+        "directions": "From US-101 in Coos Bay, head east onto Coos River Hwy (OR-241) and follow it 21 miles past Allegany as it becomes East Fork Rd and Glenn Creek Rd. Continue the final 3 miles up the narrow, potholed single-lane gravel dead-end to the Golden and Silver Falls State Natural Area picnic lot and trailheads.",
+        "notes": "Inland from Coos Bay, Golden Falls (254 ft) and Silver Falls (200+ ft) pour through Oregon myrtlewood and 300-year-old spruce. Take the short forks to both—watch blind curves on the narrow drive in and slick mud on the upper Golden rim spur.",
+        "gearTips": "Mud-worthy boots, rain layer for coastal drizzle, and slow speed on the narrow 3-mile gravel spur.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.5355,
+          42.87584
+        ]
+      },
+      "properties": {
+        "id": "or-ag-15-blacklock-point-floras-cliffs",
+        "order": 15,
+        "title": "Blacklock Point & Floras Lake Sea Cliffs",
+        "region": "Coast Range / Southern Coast",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wild Coastal Headland",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "150-ft sandstone cliffs & jasper pocket coves • Unsigned Airport Rd trailhead • Cape Blanco views south",
+        "directions": "On US-101 between Bandon and Port Orford (near milepost 293 just south of Denmark and Pacific High School), turn west onto unsigned Airport Rd and drive 3 miles past cranberry bogs to the gravel dead-end at the Cape Blanco State Airport fence. Hike roughly 1.8 miles west through boggy shore-pine woods to the cliff edge at Blacklock Point.",
+        "notes": "Zero signs on US-101 keep this southern headland quiet even in August. Follow the cliff edge over black sea stacks toward Floras Lake, or pick down steep paths to driftwood coves scattered with coastal jasper and agates.",
+        "gearTips": "Knee-high muck boots or waterproof gaiters (woods trail floods ankle-deep in wet months), windproof shell, and a tide chart before dropping to beaches.",
+        "secondaryCoords": "",
+        "warning": "Unfenced crumbling 150-ft cliffs and sneaker waves—check tides before dropping to cove beaches.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.39981,
+          42.59292
+        ]
+      },
+      "properties": {
+        "id": "or-ag-16-sisters-rock-sea-cave",
+        "order": 16,
+        "title": "Sisters Rock Sea Cave & Headland",
+        "region": "Coast Range / Southern Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Sea Cave & Pocket Beach",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Wave-cut sea cave through 'Big Sister' monolith • Unsigned pullout to twin beaches • Wild Curry County headland",
+        "directions": "On US-101 roughly 11 miles south of Port Orford (13 miles north of Gold Beach near Milepost 314), watch closely for an unsigned gravel pullout beside a road cut overlooking the big headland rocks. Park fully off the pavement and walk 0.4 miles down the old rock-quarry track to twin pocket beaches and the sea cave punching through Big Sister.",
+        "notes": "Traffic flies past this unmarked state park pullout. At low tide, Pacific swells boom right through the collapsed tunnel inside the largest rock stack; wander out along the mossy headland spine for jagged Curry County coast views.",
+        "gearTips": "Low-tide chart, grippy shoes for wet rock, windbreaker, and careful exit/entry onto high-speed US-101.",
+        "secondaryCoords": "US-101 gravel pullout near MP 314: 42.59581, -124.39902",
+        "warning": "Crumbling unguarded cliffs and sneaker waves inside the cave—watch surf from high dry rock only.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.41833,
+          42.42167
+        ]
+      },
+      "properties": {
+        "id": "or-ag-17-ss-mary-d-hume-shipwreck",
+        "order": 17,
+        "title": "SS Mary D. Hume Shipwreck",
+        "region": "Coast Range / Southern Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Shipwreck",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "1881 Port Orford cedar whaler in Rogue River mud • Worked 97 years on the Pacific • Exposed ribs at low tide",
+        "directions": "From US-101 in Gold Beach, cross the 1932 Isaac Lee Patterson Bridge over the Rogue River and immediately turn onto Harbor Way toward the Port of Gold Beach boat basin. Follow the waterfront lane to the shallow south mudflats near the harbor slips where the exposed wooden hull frame is visible from dry shore.",
+        "notes": "Built on the Rogue in 1881, she hunted Arctic whales and hauled Alaska cargo for 97 years before sinking in 1985 during restoration. Low and negative tides bare her cedar ribs and iron spikes—view from dry shore and stay out of soft mud.",
+        "gearTips": "Check for low or negative tide to see the full hull, camera with polarizing filter, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.80573,
+          42.22083
+        ]
+      },
+      "properties": {
+        "id": "or-ag-18-babyfoot-lake-kalmiopsis",
+        "order": 18,
+        "title": "Babyfoot Lake & Kalmiopsis Rim",
+        "region": "Coast Range / Southern Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Botanical Wilderness Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Siskiyou glacial tarn on Kalmiopsis rim • Rare weeping Brewer spruce & cobra lilies • 14-mi gravel mountain climb",
+        "directions": "From Cave Junction on US-199, drive north 5 miles and turn left onto Eight Dollar Rd (Forest Road 4201, signed Kalmiopsis Wilderness). Cross the Illinois River and climb 13.5 rough gravel miles to the main fork at Forest Road 140. Bear left onto FR-140 south for 0.5 miles to the 4,340-ft Babyfoot Lake Trailhead (#1124A), then hike 1.2 miles down into the lake basin.",
+        "notes": "Serpentine rock here sustains Ice Age relict Brewer spruce, cobra lilies, and rare Kalmiopsis shrubs. Though past fires scorched surrounding ridges, Babyfoot's sheltered cirque lake stayed lush, cool, and swimmable all summer.",
+        "gearTips": "High-clearance 4WD for rough FR-4201, sturdy boots, water filter, extra water for exposed burned ridges, and offline maps.",
+        "secondaryCoords": "Babyfoot Lake Trailhead (#1124A): 42.22502, -123.79302",
+        "warning": "Rough potholed 4WD gravel with zero cell; never camp under standing dead fire snags in wind.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.31892,
+          43.32142
+        ]
+      },
+      "properties": {
+        "id": "or-ag-19-leslie-gulch-juniper-gulch",
+        "order": 19,
+        "title": "Leslie Gulch & Juniper Gulch Spires",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Volcanic Canyon & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Honeycombed volcanic spires in an ancient caldera • Bighorn sheep on high ledges • BLM Slocum Creek camp",
+        "directions": "From US-95 roughly 27 miles north of Jordan Valley (or south from Homedale, ID), turn west onto McBride Creek Rd for 8 miles to Rockville. Turn north onto Succor Creek Rd for under 2 miles, then left (west) onto signed Leslie Gulch Rd. Drive 11 miles of gravel down through the canyon cliffs to Juniper Gulch Trailhead, or 15 miles total to Slocum Creek Campground near Owyhee Reservoir.",
+        "notes": "Sliced through a 15-million-year-old caldera, Leslie Gulch walls rise in ochre spires dotted with endemic wildflowers. Hike 1.5 miles up Juniper Gulch in April or May before brutal summer heat, and glass high ledges at dawn for bighorn sheep.",
+        "gearTips": "High-clearance vehicle, full tank of gas and ALL drinking water (none in canyon), binoculars for bighorn sheep, and offline BLM maps.",
+        "secondaryCoords": "Juniper Gulch Trailhead: 43.30800, -117.30400",
+        "warning": "4WD clay turns impassable in rain and canyons flash-flood; camp only at Slocum Creek, no cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.461,
+          43.1461
+        ]
+      },
+      "properties": {
+        "id": "or-ag-20-jordan-craters-coffee-pot",
+        "order": 20,
+        "title": "Jordan Craters & Coffee Pot Crater",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Crater & Lava Field",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "3,200-year-old pahoehoe lava & spatter cones • Scramble into 150-ft red Coffee Pot Crater • Remote BLM lava field",
+        "directions": "From Jordan Valley, drive north on US-95 roughly 9 miles, then turn west onto signed BLM gravel roads through the Cow Creek / Blowout Reservoir grid toward Jordan Craters. Follow rough volcanic BLM tracks northwest roughly 18 miles, then turn up the final 1.4-mile Coffeepot Crater spur to the rim pullout.",
+        "notes": "Barely 3,200 years old, this 27-square-mile basalt field still looks freshly cooled with ropy lava and cracked pressure ridges. Walk the 1-mile rim trail and drop down loose red cinder into the vent where ferns hide in cool basalt cracks.",
+        "gearTips": "High-clearance 4WD with thick-ply tires and full-size spare, tough lug-soled leather boots (fresh basalt shreds light sneakers), 4L water, and offline BLM maps.",
+        "secondaryCoords": "",
+        "warning": "Never drive in rain—clay traps trucks for days; summer lava tops 120°F, zero water or cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.62833,
+          42.83917
+        ]
+      },
+      "properties": {
+        "id": "or-ag-21-pillars-of-rome",
+        "order": 21,
+        "title": "Pillars of Rome Clay Hoodoos",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "SCENIC",
+        "categoryLabel": "Badlands & Fossils",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Verify Land Access",
+        "highlights": "100-ft fluted ivory clay cliffs over Owyhee River • Miocene lakebed badlands • Sharp late-afternoon shadows",
+        "directions": "From US-95 at Rome (36 miles southwest of Jordan Valley and 12 miles northeast of Burns Junction), turn northwest at the highway sign onto Rome Rd for 3.5 miles of graded gravel. Turn right briefly onto Old North Hwy, then left onto Kiger Rd near the mailbox cluster; the fluted ivory bluffs rise along the left side of the valley.",
+        "notes": "Carved from pale Miocene lakebed sediments and volcanic ash, these 100-foot fluted columns stretch for miles along the Owyhee and gave the nearby crossing of Rome its name. Late-afternoon sun throws crisp shadows across the badlands.",
+        "gearTips": "Full fuel tank from Jordan Valley or Burns (services in Rome are limited/seasonal), telephoto lens, and offline maps (zero cell service).",
+        "secondaryCoords": "",
+        "warning": "Cliff bases sit on private ranchland—view from public roads/BLM only, verify parcels, obey fences.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.86074,
+          42.72337
+        ]
+      },
+      "properties": {
+        "id": "or-ag-22-oregon-sunstone-collection-area",
+        "order": 22,
+        "title": "Oregon Sunstone Public Collection Area",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "SCENIC",
+        "categoryLabel": "Sunstone Rockhounding",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4-sq-mi free BLM sunstone digging area • Surface-pick champagne & copper-red feldspar • Quiet Rabbit Basin camping",
+        "directions": "From US-395 north of Lake Abert (near milepost 64), turn east onto County Road 3-10 (Hogback Rd) for 20.2 miles to County Road 3-11 (or 10 miles north from Plush). Turn onto CR 3-11 for 0.5 miles, left onto BLM Road 6155 for 8.25 miles, left onto BLM Road 6115 for 5 miles, then right onto BLM Road 6195 to the signed BLM Sunstone Collection Area vault toilet and shade kiosks.",
+        "notes": "Weathered from porous basalt across Rabbit Basin, clear feldspar gems glint right on top of desert dirt after rain, while shallow screening turns up prized copper-red schiller stones. Stay strictly inside the orange BLM boundary posts.",
+        "gearTips": "High-clearance vehicle with tough tires and full-size spare (sharp rock flats tires routinely), 1/4-inch sifting screen, rock hammer, knee pads, sun hat, and gallons of water.",
+        "secondaryCoords": "East BLM Sunstone Dig Reference: 42.72500, -119.85170",
+        "warning": "4WD advised on desert grids; stay inside orange BLM posts—adjacent mines are private, no water/cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56472,
+          42.66592
+        ]
+      },
+      "properties": {
+        "id": "or-ag-23-kiger-gorge-steens-east-rim",
+        "order": 23,
+        "title": "Kiger Gorge & Steens Mountain East Rim",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fault-Block Summit Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "9,731-ft scarp dropping 5,000 ft to Alvord Desert • Glacial U-shaped Kiger Gorge • Oregon's highest drivable road",
+        "directions": "From Burns, drive southeast on OR-78 for 2 miles, turn right onto OR-205 south for 60 miles to Frenchglen, and turn east onto the gravel Steens Mountain Loop Rd. Climb 23 gravel miles to the Kiger Gorge Overlook spur (42.7085, -118.5752), then continue 2.7 miles up the main loop and turn left 0.3 miles onto the East Rim Overlook spur at 9,731 feet.",
+        "notes": "Steens tilts gradually upward through aspens before shearing off a vertical mile straight down onto the Alvord salt flats. Watch lower valleys for wild Kiger mustangs and walk the short crest path to the 9,733-ft true summit.",
+        "gearTips": "Full tank from Burns or Frenchglen, sturdy full-size spare for sharp basalt gravel, warm windproof jacket even in August, and binoculars.",
+        "secondaryCoords": "Kiger Gorge Overlook: 42.70851, -118.57522",
+        "warning": "Upper road opens roughly July–mid-Oct; unfenced 5,000-ft drops, sudden hail/lightning, zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.53238,
+          42.50809
+        ]
+      },
+      "properties": {
+        "id": "or-ag-25-alvord-desert-frog-springs-camp",
+        "order": 25,
+        "title": "Alvord Desert Playa Camp (Frog Springs)",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dry Lakebed Playa Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Free BLM camping on a 7x12-mi dry alkali lakebed • Bortle-1 skies under Steens wall • Frog Springs playa access",
+        "directions": "From Burns, drive southeast on OR-78 for 65 miles, turn right (south) onto gravel East Steens / Folly Farm Rd for 40 miles (or approach paved from the south via OR-205 through Frenchglen and Fields north on East Steens Rd), then turn east onto the signed BLM Frog Springs Access Rd vault-toilet pullout and drive straight onto the dry playa.",
+        "notes": "Once summer bakes this 84-square-mile playa into hard polygonal clay, drive out and pitch camp under Steens Mountain's 5,000-ft wall. Fuel up and grab a thick milkshake at tiny Fields Station 25 miles south before rolling onto the pan.",
+        "gearTips": "Heavy-duty steel tent stakes or sandbags (playa gusts flatten flimsy tents), camp stove (ground fires banned on playa), 5+ gallons of water, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "Never drive on damp playa or before rain—wet alkali needs costly off-road tows; no open fires.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.69162,
+          42.50082
+        ]
+      },
+      "properties": {
+        "id": "or-ag-26-hart-mountain-hot-springs",
+        "order": 26,
+        "title": "Hart Mountain Refuge Hot Springs",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Hot Spring & Camp",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Stone-walled 102°F soak at 5,960 ft • Pronghorn & bighorn sheep tablelands • Free dark-sky refuge campground",
+        "directions": "From Plush north of Lakeview (via US-395 / OR-140 / Plush Cutoff), climb steep gravel Hart Mountain Rd / Rock Creek Rd roughly 24 miles east up the fault scarp to Refuge Headquarters. From Headquarters, drive 4.4 miles south along signed Hot Springs Rd directly to the free first-come Hot Springs Campground and both geothermal pools.",
+        "notes": "High on sagebrush tablelands in Hart Mountain Antelope Refuge, this open-air stone bathhouse stays around 102°F under brilliant dark skies. A smaller natural mud-bottom pool sits a short walk away and is usually empty at sunrise.",
+        "gearTips": "High-clearance vehicle with durable tires (heavy washboard gravel beats up passenger shocks), ALL drinking water (none on site), camp stove (campfires prohibited), and warm layers for frosty 6,000-ft nights.",
+        "secondaryCoords": "",
+        "warning": "4WD gravel turns impassable in winter snow and spring mud; no soap in pools, no fires, 24-ft max.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.26542,
+          42.27538
+        ]
+      },
+      "properties": {
+        "id": "or-ag-27-willow-creek-hot-springs",
+        "order": 27,
+        "title": "Willow Creek Desert Hot Springs",
+        "region": "Eastern / Steens / Alvord / Owyhee",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Desert Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Unmarked free BLM soak 34 mi SE of Fields • Clear 102°F gravel pools • Pueblo & Trout Creek Mountain views",
+        "directions": "From Fields south of the Alvord Desert, drive south on OR-205 / Fields-Denio Rd for 8 miles and turn left (east) onto graded gravel Whitehorse Ranch Ln. Drive 23 miles east until an unsigned dirt two-track branches right (south) across the sagebrush; follow that clay track 2.5 miles to the primitive BLM vault toilet, camp flats, and pools.",
+        "notes": "Far past the Alvord crowd, Willow Creek stays wonderfully raw—no fees, fences, or cell bars. Clear 102°F spring water fills twin rock-lined gravel pools facing the Trout Creek Mountains; pitch camp at least 100 feet back from the water.",
+        "gearTips": "High-clearance 4WD, offline GPS pin (the 2.5-mile spur is completely unmarked), extra fuel from Fields or Denio NV, drinking water, and bug spray in late spring.",
+        "secondaryCoords": "",
+        "warning": "Final 2.5-mi dirt spur turns to sticky clay in rain—4WD dry weather only; camp 100+ ft back.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.68678,
+          45.80462
+        ]
+      },
+      "properties": {
+        "id": "or-ag-28-dug-bar-imnaha-canyon",
+        "order": 28,
+        "title": "Dug Bar & Imnaha Canyon 4WD Descent",
+        "region": "Wallowas / Blue Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Canyon & Historic Crossing",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Only Oregon drive down to northern Hells Canyon • 1877 Chief Joseph Snake crossing • 29-mi narrow rocky shelf",
+        "directions": "From Joseph, drive northeast 30 miles on OR-350 to the small town of Imnaha (last store and fuel). Turn north out of Imnaha on Lower Imnaha Rd (County Road 755) for 6.5 miles until it becomes rough Forest Road 4260 (Dug Bar Rd). Crawl 22 slow, narrow, rocky miles (plan 2+ hours) along exposed canyon benches down to the Snake River boat ramp and primitive riverside camps.",
+        "notes": "In May 1877, Chief Joseph and hundreds of Nez Perce families crossed the surging Snake River right here during their flight from the Wallowas. Reaching the bar today means two slow low-range hours down a stark, hot river gorge.",
+        "gearTips": "True high-clearance 4WD with low range and AT tires (no trailers or wide dually trucks), full-size spare and recovery gear, extra gas from Enterprise or Joseph, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "Narrow 4WD shelf with unguarded drops, closed Dec–Apr; summer tops 105°F with snakes and no cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.82327,
+          45.75379
+        ]
+      },
+      "properties": {
+        "id": "or-ag-29-buckhorn-overlook-imnaha",
+        "order": 29,
+        "title": "Buckhorn Overlook (Imnaha Gorge)",
+        "region": "Wallowas / Blue Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "5,200-ft rim dropping 3,000 ft into Imnaha Canyon • Seven Devils views over Zumwalt • Quiet forest camp 1 mi back",
+        "directions": "From Enterprise, head south on OR-82 for 3.5 miles, turn left onto Crow Creek Rd for 5 miles, then turn right onto OK Gulch / Zumwalt-Imnaha Rd for 9.5 miles across open bunchgrass prairie. Follow Zumwalt-Buckhorn Rd / Forest Road 46 roughly 23 gravel miles north to FR-780 and turn right 1.3 miles to the overlook lot (Buckhorn Campground sits at mile 0.3).",
+        "notes": "Way quieter than Hat Point, Buckhorn peers 3,000 feet down fluted ridges to the Imnaha River with Idaho's Seven Devils rising east. Open June–Sept (no water or cell on the 40-mi gravel drive); hit late May–June for Zumwalt wildflowers.",
+        "gearTips": "High-clearance vehicle comfortable on 35+ miles of gravel, binoculars for canyon raptors and elk, full gas tank from Enterprise, and all drinking water.",
+        "secondaryCoords": "Buckhorn Campground nearby: 45.75481, -116.83622",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.66292,
+          45.43792
+        ]
+      },
+      "properties": {
+        "id": "or-ag-30-hat-point-overlook-lookout",
+        "order": 30,
+        "title": "Hat Point Overlook & Fire Lookout",
+        "region": "Wallowas / Blue Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Rim & Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,980-ft Hells Canyon rim 5,600 ft above Snake • 1924 steel fire lookout tower • 24-mi single-lane gravel climb",
+        "directions": "From Joseph, drive 30 miles northeast on OR-350 into Imnaha, then continue straight onto steep gravel Hat Point Rd (Forest Road 4240 / 2640). Climb 22 narrow, winding miles past Saddle Creek Campground and historic Memaloose Guard Station Airstrip; 0.5 miles past Memaloose, turn right onto Forest Road 315 for 1.5 miles to the Hat Point Overlook and fire tower.",
+        "notes": "Peer over a vertical mile straight down to the Snake River while Idaho's 9,393-ft Seven Devils soar right across the gorge. Climb the lower catwalk of the 1924 steel fire tower and walk the rim to spot tiny jet boats far below.",
+        "gearTips": "High-clearance vehicle with solid brakes and full-size spare (no trailers or RVs), extra fuel from Joseph or Enterprise, warm jacket, and drinking water.",
+        "secondaryCoords": "",
+        "warning": "Steep single-lane 4WD road has unguarded drops and snow into July; zero cell service or water.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.20432,
+          45.20822
+        ]
+      },
+      "properties": {
+        "id": "or-ag-31-aneroid-lake-mining-cabins",
+        "order": 31,
+        "title": "Aneroid Lake & Historic Mining Cabins",
+        "region": "Wallowas / Blue Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Basin & Cabins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "7,500-ft Eagle Cap granite tarn • 1900s log cabins on private south shore • 12.5-mi RT Wallowa glacial hike",
+        "directions": "From Joseph, drive south 7 miles on OR-82 past Wallowa Lake to the south end of the highway at the paved Wallowa Lake Trailhead loop. Fill out a free self-issued Eagle Cap Wilderness permit at the kiosk and hike East Fork Trail #1804 uphill 6.2 miles (~3,000 ft gain) past the old water dam and Roger Lake into the Aneroid Lake basin.",
+        "notes": "Tucked under Pete's Point, Aneroid pairs cold brook-trout fishing with 1900s log cabins built by prospector 'Silvertip' Seeber. Camp only along the public north and east shores, well clear of the private south-end cabin inholding.",
+        "gearTips": "Backpacking kit with warm sleeping bag (freezing nights even in August), water filter, fly rod for brook trout, and bear-safe food hang.",
+        "secondaryCoords": "Wallowa Lake Trailhead: 45.27551, -117.21852 | Public North Shore Camp: 45.21121, -117.20132",
+        "warning": "Free wilderness permit required; south-shore Camp Halton cabins are private—do not trespass.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.19268,
+          45.00821
+        ]
+      },
+      "properties": {
+        "id": "or-ag-32-cornucopia-ghost-town",
+        "order": 32,
+        "title": "Cornucopia Gold Mining Ghost Town",
+        "region": "Wallowas / Blue Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Alpine Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1880s–1941 hard-rock gold boomtown • Weathered mills & avalanche chutes • Backdoor Eagle Cap trailhead",
+        "directions": "From Halfway in Pine Valley (off OR-86 east of Baker City), head northwest on North Main St onto Halfway-Cornucopia Hwy (County Road 413) past Carson. At the fork past Carson, bear left onto narrow dirt Forest Road 413 and climb 5 mountain miles up Pine Creek canyon to the 4,741-ft Cornucopia townsite and trailheads.",
+        "notes": "Cornucopia pulled $10M in gold from under Cornucopia Peak before WWII closed it overnight in 1941, leaving bunkhouses and jail ruins to 20-ft winters. Stick strictly to the public road and trailheads climbing north toward Pine Lakes.",
+        "gearTips": "High-clearance vehicle for narrow FR-413, camera, hiking boots if continuing into Eagle Cap Wilderness, and full fuel tank from Halfway.",
+        "secondaryCoords": "",
+        "warning": "Much of the townsite and cabins are private—stay on public corridors, no trespass, avoid old adits.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49778,
+          44.79628
+        ]
+      },
+      "properties": {
+        "id": "or-ag-33-fremont-powerhouse-ruins",
+        "order": 33,
+        "title": "Fremont 1908 Hydroelectric Powerhouse",
+        "region": "Wallowas / Blue Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Hydro Plant",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact 1908 Pelton-wheel hydro plant • Fed by an 8-mi flume from Olive Lake • Preserved timber worker cottages",
+        "directions": "From Baker City, drive west on OR-7 for 20 miles to Forest Road 73, turn north through Sumpter and continue 17 miles to Granite. From Granite, drive west 6 miles on County Road 24 / Forest Road 10; where the main creek road bends left, stay right uphill on FR-10 following USFS signs to the Fremont Powerhouse Historic Site.",
+        "notes": "Built in 1908 to power Blue Mountain gold mines from water dropping 1,000 feet off Olive Lake, Fremont ran until 1967. Original generators, marble switchboards, and cottages stand tucked in the pines—open roughly June–Oct once FR-10 clears.",
+        "gearTips": "High-clearance helpful on forest spurs, camera, lunch (pairs well with Olive Lake Campground 6 miles uphill), and offline maps.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.56163,
+          44.71387
+        ]
+      },
+      "properties": {
+        "id": "or-ag-34-vinegar-hill-4wd-summit",
+        "order": 34,
+        "title": "Vinegar Hill 4WD Summit & Lookout Site",
+        "region": "Wallowas / Blue Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Alpine Summit",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,131-ft Greenhorn Mountains highpoint • Loose rocky 4WD ridge climb • 360° Elkhorn-to-Cascades views",
+        "directions": "From Sumpter or Austin Junction on OR-7 in the Blue Mountains, follow the Malheur/Umatilla forest road network west toward Greenhorn and the Vinegar Hill-Indian Rock ridge (Forest Road 2010). Climb steep, loose, rocky shelf tracks up FR-2010 nearly to the 8,131-foot former fire lookout crest.",
+        "notes": "From this windswept 8,131-ft crest, crisp autumn mornings open views from the Elkhorns and Strawberry Mountain all the way to the Cascades. The old summit cab is gone, though neighboring Indian Rock still holds an active lookout.",
+        "gearTips": "True high-clearance 4WD with sturdy AT tires, offline MVUM/topo maps (zero cell service), handsaw or chainsaw for early-season blowdown, and wind shell.",
+        "secondaryCoords": "",
+        "warning": "Steep loose 4WD climb stays snow-blocked into late June/July, with heavy summit lightning risk.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.49667,
+          44.70861
+        ]
+      },
+      "properties": {
+        "id": "or-ag-35-greenhorn-ghost-town",
+        "order": 35,
+        "title": "Greenhorn Ghost Town (Oregon's Highest)",
+        "region": "Wallowas / Blue Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Mountain Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Oregon's highest ghost town at 6,300 ft • Bank ruins & 1963 'stolen jail' lore • Surrounded by national forest",
+        "directions": "From Sumpter, head south on OR-410 for 3 miles to the T-intersection with OR-7 and turn right (west). Follow OR-7 roughly 30 miles through Whitney Valley toward Austin Junction, then turn right (north) onto rough gravel Greenhorn Rd (Forest Road 503B) and climb 6 rocky miles to the 6,300-foot townsite.",
+        "notes": "Incorporated in 1903, tiny Greenhorn became legend in June 1963 when Grant County history buffs drove up at midnight and hauled the whole 1910 log jail 30 miles to Canyon City to save it. Foundations and rusted iron scatter the pines.",
+        "gearTips": "High-clearance vehicle for rocky FR-503B, camera, sturdy boots, and offline topo maps (zero cell signal).",
+        "secondaryCoords": "",
+        "warning": "4WD snowbound Nov–May; several cabins are private—stick to public roads and stay out of old mines.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.6853,
+          44.30694
+        ]
+      },
+      "properties": {
+        "id": "or-ag-36-strawberry-mountain-slide-lake",
+        "order": 36,
+        "title": "Strawberry Lake & Slide Lake Basin",
+        "region": "Wallowas / Blue Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Cirque & Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Landslide-dammed lake & 60-ft falls under Strawberry Mtn • Slide Lake upper cirque • Quiet John Day wilderness",
+        "directions": "From US-26 in Prairie City, turn south on South Main St for 0.5 miles, left onto Bridge St, then immediate right onto County Road 60. Drive 7 miles as pavement switches to gravel, continuing 2 rougher miles on Forest Road 6001 to its end at Strawberry Campground and Basin Trailhead (#375). Hike 1.5 miles to Strawberry Lake, then continue past Strawberry Falls toward Little Strawberry and Skyline Trail #385 to Slide Lake.",
+        "notes": "Rising sharply above John Day ranch country, Strawberry Mountain packs five life zones into one climb. Most hikers stop at Strawberry Lake, leaving the 60-ft upper falls and rocky Slide Lake cirque peaceful once snow clears after June.",
+        "gearTips": "Northwest Forest Pass, daypack or overnight kit, water filter, sturdy boots, and warm rain shell for afternoon Blue Mountain squalls.",
+        "secondaryCoords": "Strawberry Basin Trailhead (#375): 44.31983, -118.67938",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.09562,
+          45.24152
+        ]
+      },
+      "properties": {
+        "id": "or-ag-37-white-river-falls-powerhouse",
+        "order": 37,
+        "title": "White River Falls & 1910 Powerhouse Ruins",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "90-ft glacial waterfall in dry basalt canyon • 1910–1960 concrete hydro ruins • Steep canyon mist trail",
+        "directions": "From The Dalles, drive south on US-197 for 28 miles to just past Milepost 33, then turn left (east) onto OR-216 (4.5 miles east of Tygh Valley) and drive 4 miles to the White River Falls State Park lot on the right. Follow the steep, rocky 0.5-mile canyon trail down from the upper viewpoint past the brink to the abandoned powerhouse floor.",
+        "notes": "Cutting through Wasco County wheat fields, the White River drops 90 feet where crews lowered turbines down the basalt in 1910 to power local towns for fifty years. Walk down into the spray beside the stripped concrete powerhouse.",
+        "gearTips": "Grippy shoes for steep loose basalt scree, camera, and plenty of water (canyon bakes in summer).",
+        "secondaryCoords": "State Park upper viewpoint lot: 45.24421, -121.09722",
+        "warning": "Closed Nov–mid-March; watch unfenced cliffs, slick wet basalt, rattlesnakes, and crumbling walls.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.35332,
+          44.38052
+        ]
+      },
+      "properties": {
+        "id": "or-ag-38-alder-springs-whychus-creek",
+        "order": 38,
+        "title": "Alder Springs & Whychus Creek Canyon",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Desert Canyon Springs",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Cold blue-green springs in a basalt rim gorge • Hike to Whychus–Deschutes confluence • Crooked River Grasslands",
+        "directions": "From US-20 between Sisters and Bend, turn north on Fryrear Rd, cross OR-126 onto Holmes Rd, and at Milepost 7 turn left onto rough dirt Forest Road 6360 (or from US-97 north of Terrebonne take Lower Bridge Rd 12 mi, left on Holmes Rd 2 mi, right on FR-6360). Drive 5 rutted miles down FR-6360, turn right 1 mile on FR-040 to Alder Springs Trailhead (#855), and hike 1.5 miles down into the canyon.",
+        "notes": "Rattle five miles across dry juniper rimrock, then drop into a canyon where cold clear springs burst from mossy talus into Whychus Creek. Push 1.5 miles downstream (with a chilly calf-deep ford) for quiet camps at the Deschutes.",
+        "gearTips": "High-clearance vehicle for deeply rutted FR-6360, wading sandals for the Whychus Creek ford, 3L water, and sun hat.",
+        "secondaryCoords": "",
+        "warning": "4WD gate locks Dec 1–March 31 for wildlife; expect scorching summer heat and canyon rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.71583,
+          44.34861
+        ]
+      },
+      "properties": {
+        "id": "or-ag-39-skylight-cave-lava-tube",
+        "order": 39,
+        "title": "Skylight Cave Lava Tube",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Skylight Lava Tube",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Three ceiling holes throwing sunbeams into a lava tube • 15-ft fixed steel ladder • 900-ft dark basalt tunnel",
+        "directions": "Do NOT trust Google Maps blindly — it routes onto tire-shredding spur tracks. From Sisters, drive northwest on US-20 past Black Butte Ranch, turn left onto McAllister Rd for 0.25 miles, turn right onto Forest Road 2061 for 5.5 miles, left onto FR-1028 for 1 mile, then left onto FR-260 for 1 mile to the small pullout and sunken cave opening on the right.",
+        "notes": "Drop down the 15-ft steel ladder on a clear summer morning between 9:00 and 10:30 AM, when angled sunbeams slice through three aligned roof holes onto the 42°F floor. Going the opposite way leads 900 feet into pitch-black lava tube.",
+        "gearTips": "Two independent bright headlamps with spare batteries, warm fleece (40°F inside even on 95°F days), sturdy closed-toe boots, and clean cave gear (White-Nose Syndrome decontamination).",
+        "secondaryCoords": "",
+        "warning": "Strictly closed Sept 15–April 30 for hibernating bats; slick ladder rungs, sharp lava, zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.07442,
+          43.55736
+        ]
+      },
+      "properties": {
+        "id": "or-ag-40-glass-buttes-obsidian-fields",
+        "order": 40,
+        "title": "Glass Buttes Obsidian Rockhounding Area",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Obsidian Rockhounding",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Square miles of BLM volcanic glass • Free collecting of rainbow & mahogany obsidian • Wide-open desert camping",
+        "directions": "From Bend, drive east on US-20 roughly 77 miles (between Brothers and Hampton, 40 miles west of Burns) to Milepost 77. Turn south off the highway onto the main BLM gravel entrance road — shiny black glass chips cover the roadbed — and follow the network of high-desert two-tracks up to the rainbow, sheen, and midnight-lace digging pits.",
+        "notes": "Millions of tons of glassy obsidian litter these eroded hills, drawing rockhounds and flintknappers from all over. Stroll lower juniper slopes for mahogany and snowflake chunks, or hit upper BLM pits for rainbow and gold-sheen stone (250 lb/yr limit).",
+        "gearTips": "High-clearance vehicle with thick-ply tires, full-size spare and plug kit (obsidian slices rubber fast), heavy leather work gloves, safety goggles, 5-gallon buckets, and plenty of water.",
+        "secondaryCoords": "US-20 MP 77 East BLM Entry Corridor: 43.56042, -120.00512",
+        "warning": "Sharp obsidian slices tires, paws, and skin; wet clay turns impassable, zero cell—4WD advised.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.86562,
+          43.52262
+        ]
+      },
+      "properties": {
+        "id": "or-ag-41-derrick-cave-lava-tube",
+        "order": 41,
+        "title": "Derrick Cave Wild Lava Tube",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Lava Tube & Fallout Relic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 41",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,200-ft BLM lava tube with 30-ft ceiling • 1960s Cold War fallout shelter markings • Mid-tunnel collapsed skylight",
+        "directions": "From Bend, drive east on US-20 for 45 miles, turn right (south) onto Moffitt Rd continuing onto Forest Road 2312, turn left on Sand Springs Rd (NF-23), then turn left onto rough volcanic NF-2325 to the BLM Derrick Cave entrance (or from Fort Rock take Cabin Lake Rd north to NF-23 and right on NF-2325, avoiding locked private shortcuts).",
+        "notes": "Out in Devils Garden northeast of Fort Rock, Derrick Cave opens like an underground subway 30 feet high and 50 feet wide. Faded 1960s civil-defense markings linger where officials once cached fallout rations for 1,200 people.",
+        "gearTips": "High-clearance 4WD vehicle, TWO reliable headlamps per person with spare batteries, helmet for low ceiling sections, sturdy ankle boots, and warm jacket.",
+        "secondaryCoords": "",
+        "warning": "Remote 4WD lava tracks turn slick in mud/snow (no cell); watch rockfall—no fires, camping, or pets.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.19835,
+          43.40291
+        ]
+      },
+      "properties": {
+        "id": "or-ag-42-hole-in-the-ground-maar-crater",
+        "order": 42,
+        "title": "Hole-in-the-Ground Volcanic Maar Crater",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Explosion Crater",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Mile-wide, 400-ft-deep volcanic maar crater • Apollo astronaut geology training area • Quiet rim pine camping",
+        "directions": "From Bend, drive south on US-97 for 29 miles (2 miles past La Pine), turn left onto OR-31 east for 25 miles (between mileposts 25 and 26), and turn left (north) onto gravel Forest Road 3125 (Breakup Rd). Drive 2.5 miles staying left at forks, turn right onto FR-3130 for 1.2 miles to a powerline corridor, then turn left onto bumpy cinder Road 200 for 0.2 miles to the wooded crater rim.",
+        "notes": "Once mistaken for a meteor crater, this mile-wide ponderosa bowl blew out in steam explosions 50,000 years ago when magma hit groundwater. A pine-needle path drops to the quiet flat floor where voices carry straight across the bowl.",
+        "gearTips": "High-clearance vehicle for loose volcanic cinders on Road 200, sturdy boots for the rim-to-floor walk, and offline Deschutes NF maps.",
+        "secondaryCoords": "Crater Rim Road 200 Pullout: 43.41282, -121.20532",
+        "warning": "High-clearance 4WD cinder roads snow shut fall–spring and get soft when wet; zero cell service.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.37113,
+          43.35641
+        ]
+      },
+      "properties": {
+        "id": "or-ag-43-lost-forest-research-natural-area",
+        "order": 43,
+        "title": "Lost Forest Research Natural Area",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Desert Pine Forest Anomaly",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,000-acre Ice Age pine forest in high desert • 600-year-old ponderosas on <9 in rain • Borders Christmas Dunes",
+        "directions": "From Christmas Valley, drive east 8 miles on Christmas Valley Rd (County Road 5-14), turn left (north) onto Fossil Lake Rd (CR 5-14D) and drive 8.1 miles to the T-junction at Lost Forest Ln (43.35560, -120.52143). Turn right (east) onto sandy, washboarded Lost Forest Ln (BLM Road 6151) and continue 5 miles into the desert ponderosa pines.",
+        "notes": "Porous dune sand traps winter snowmelt fast enough to sustain 600-year-old ponderosa pines 40 miles from the nearest forest. Free dispersed camping is legal along designated pine roads right beside the drifting dunes—bring all water.",
+        "gearTips": "High-clearance 4WD with tire deflator and shovel for deep sandy ruts, full tank from Christmas Valley, 5+ gallons water, and offline BLM maps.",
+        "secondaryCoords": "Fossil Lake Rd / Lost Forest Ln Junction: 43.35561, -120.52143 | Western Dunes/Pines Entry: 43.35242, -120.45122",
+        "warning": "Deep sand traps 2WD rigs; stay strictly on designated roads inside the RNA—no water or cell signal.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.667,
+          43.3289
+        ]
+      },
+      "properties": {
+        "id": "or-ag-44-crack-in-the-ground-fissure",
+        "order": 44,
+        "title": "Crack in the Ground Volcanic Fissure",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Slot Fissure",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2-mi, 70-ft-deep volcanic tension rift • Naturally 20°F cooler on the slot floor • Jagged basalt BLM scramble",
+        "directions": "From Christmas Valley, head east roughly 11 miles on paved Christmas Valley Hwy (County Road 5-14) to the signed Crack-in-the-Ground turnoff heading north (left). Follow BLM signs turning left onto washboarded gravel Lava Craters Rd and drive 7 dusty miles to the BLM trailhead lot and vault toilet at the fissure mouth.",
+        "notes": "Split open 1,000+ years ago when shifting lava buckled, this 2-mile fracture lets you walk between vertical 70-ft basalt walls barely 10 feet apart. Cold air pools so deep on the floor that ice patches linger into June while the rim bakes.",
+        "gearTips": "High-clearance vehicle for heavy gravel washboards, sturdy lug boots for jagged basalt talus scrambling, light fleece for the cold fissure floor, and 3L water.",
+        "secondaryCoords": "BLM Trailhead & Vault Toilet: 43.33250, -120.67110",
+        "warning": "Access turns slick in rain/snow (4WD); watch warm-rim rattlesnakes, loose sharp rock, and no cell.",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.21452,
+          42.54682
+        ]
+      },
+      "properties": {
+        "id": "or-ag-45-abert-rim-fault-scarp",
+        "order": 45,
+        "title": "Abert Rim Fault-Block Scarp Overlook",
+        "region": "Central / High Desert / Lava Caves",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fault Scarp & Wild Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "North America's longest basalt fault scarp (2,500 ft) • Towers over alkali Lake Abert • Bighorn sheep habitat",
+        "directions": "From Lakeview, drive north 26 miles on US-395 (or south from Burns/Wagontire via US-395) alongside the 30-mile sheer basalt wall of Abert Rim and Lake Abert below. Pull off at signed BLM watchable-wildlife gravel turnouts along the highway, or access upper-rim backcountry tracks via Tague's Butte (42.3884, -120.2347) from the south.",
+        "notes": "US-395 hugs 30 miles of sheer dark basalt towering 2,500 feet above Lake Abert. Pull into BLM turnouts to glass talus chutes for desert bighorn sheep and eagles—top off fuel beforehand and watch for rockfall beneath the cliffs.",
+        "gearTips": "Full fuel tank from Lakeview or Burns (zero services along US-395), binoculars, windproof shell, and extra water.",
+        "secondaryCoords": "Tague's Butte upper rim access: 42.38841, -120.23472",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Oregon)",
+        "stateCode": "or"
+      }
+    }
+  ]
+}

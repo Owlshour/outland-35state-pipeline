@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "nv_adventure_guide",
+  "metadata": {
+    "title": "Outland Nevada Adventure Guide",
+    "stateCode": "nv",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Nevada",
+    "regions": [
+      "Ruby Mountains & Northeast",
+      "Central Great Basin & Toiyabe",
+      "Western Nevada, Black Rock & Sheldon",
+      "Southern Nevada, Mojave & Gold Butte",
+      "Nye & Esmeralda Ghost-Town Corridor"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.43202,
+          41.87352
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-01-jarbidge-ghost-town-canyon",
+        "order": 1,
+        "title": "Jarbidge Ghost Town & Canyon",
+        "region": "Ruby Mountains & Northeast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1909 gold town in a 2,000-ft rhyolite gorge • Last US stagecoach robbery site • Free creekside USFS camps",
+        "directions": "From Elko, drive north on SR 225 for 66.5 mi past Wild Horse Reservoir, then turn right onto Charleston-Jarbidge Rd (Elko County Rd 748). Follow 42.0 mi of rough dirt and gravel over 8,400-ft Coon Creek Summit (summer only—impassable in winter) before dropping steeply along the Jarbidge River into town. In winter, enter from the north via Rogerson, Idaho.",
+        "notes": "Forty miles off pavement, Jarbidge feels frozen in 1916—the year Ben Kuhl robbed the mail stage here in the first U.S. palm-print conviction. Rusted cyanide tanks, old headframes, and shaded USFS camps line the clear river gorge.",
+        "gearTips": "High-clearance 4WD, full-size spare, extra 5-gallon fuel can (fuel in town is sporadic or unavailable), fishing rod for redband trout, and offline maps.",
+        "secondaryCoords": "Coon Creek Summit pass: 41.78942, -115.49815",
+        "warning": "Southern 4WD approach over Coon Creek Summit snows in Nov–late June; verify pass clearance.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.05612,
+          41.22812
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-02-metropolis-ghost-town",
+        "order": 2,
+        "title": "Metropolis Ghost Town",
+        "region": "Ruby Mountains & Northeast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Lone 1912 red-brick school arch in open sage • Bank vault & hotel cellars • Failed dry-farming boomtown",
+        "directions": "From Wells on I-80, take Exit 352 north onto 6th St / Metropolis Rd straight across the railroad tracks. Follow the graded dirt county road 12.1 mi north-northwest through open rangeland until the brick arch of the abandoned Lincoln School appears on the right; the ruined hotel foundation and pioneer cemetery sit within 0.6 mi along the old grid.",
+        "notes": "Planned in 1911 as a lush farming city with a three-story hotel, Metropolis fell to water lawsuits, Mormon crickets, and drought by 1942. Late sun lights up the lone brick arch—don't climb the fragile wall, and watch open-range cattle.",
+        "gearTips": "Camera and tripod for sunrise or sunset light, closed-toe boots for broken glass and rusty wire, and a wind layer.",
+        "secondaryCoords": "Metropolis Pioneer Cemetery: 41.23642, -115.06184",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.92812,
+          41.25472
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-03-twelve-mile-hot-springs",
+        "order": 3,
+        "title": "Twelve Mile (Bishop Creek) Hot Springs",
+        "region": "Ruby Mountains & Northeast",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Natural 102°F creek & stone pools in Bishop Canyon • Open sage benches north of Wells • Quiet US-93 soak",
+        "directions": "From Wells, drive north on US-93 for 11.2 mi to the unpaved ranch/BLM track branching west just north of the Bishop Creek canyon bridge (roughly 1.0 mi north of milepost 84). Follow the rough dirt track ~1.2 mi west along the creek bottom—watching BLM markers versus private ranch fences—to the gravel pullout by the rock-lined pools.",
+        "notes": "Fault vents feed 102°F mineral water straight into cool Bishop Creek where locals stack river cobbles to mix ideal soaking temps. Crisp spring mornings pair canyon steam with pronghorn grazing along the volcanic rim.",
+        "gearTips": "High-clearance rig for the rutted creek approach, water sandals for mossy cobbles, towel, and an offline parcel boundary map.",
+        "secondaryCoords": "US-93 Bishop Creek turnoff: 41.25124, -114.90685",
+        "warning": "Verify BLM vs. private ranch parcels (shut gates); sits in Oxley Fire scar—avoid in rain.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.87222,
+          40.55052
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-04-spruce-mountain-ghost-town",
+        "order": 4,
+        "title": "Sprucemont Ghost Town & Killie Mine",
+        "region": "Ruby Mountains & Northeast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1869 silver-lead ruins on 10,262-ft Spruce Mtn • Ore bins, slag heaps & cabins • 4WD track to bristlecones",
+        "directions": "From Wells, drive south on US-93 for 36.8 mi to signed dirt Sprucemont Rd branching east across Independence Valley (just south of the Tobar turnoff). Follow dusty graded gravel 7.8 mi east into the foothills and stone-walled ruins of Sprucemont; high-clearance 4WD rigs can climb rocky mining tracks past the Monarch and Killie Mine adits toward the subalpine ridge.",
+        "notes": "Worked from 1869 into the 1940s, Spruce Mountain scatters timber ore chutes, stone dugouts, and slag heaps across pinyon ridges. Push higher in summer to stand beneath 3,000-year-old Great Basin bristlecone pines on top.",
+        "gearTips": "High-clearance 4WD with tough sidewalls for sharp limestone scree, full-size spare, offline maps, and a headlamp for looking into portals from outside.",
+        "secondaryCoords": "Spruce Mountain 10,262-ft summit: 40.55212, -114.82172",
+        "warning": "4WD track with unmarked vertical shafts and rotten collars—leash dogs, skip mine openings.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.38139,
+          40.61502
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-05-island-lake-ruby-mountains",
+        "order": 5,
+        "title": "Island Lake Glacial Cirque (Ruby Mountains)",
+        "region": "Ruby Mountains & Northeast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "9,700-ft turquoise glacial tarn in the Rubies • Steep 2-mi trail from Lamoille Canyon • Wild snowcock & goats",
+        "directions": "From Elko, drive southeast on SR 227 for 19.5 mi to Lamoille Canyon Scenic Byway just before Lamoille. Turn right and climb 12.0 mi up the glacier-carved canyon road to Road's End Trailhead (8,800 ft). Hike 2.0 mi up Island Lake Trail (#045), gaining 950 vertical feet through subalpine whitebark pine into the granite lake bowl.",
+        "notes": "Hanging falls drop off 11,000-ft granite walls into clear alpine water—as un-desert as Nevada gets. Pack a light rod for brook trout and listen at dawn for whistling Himalayan snowcock (snow lingers into late June; watch afternoon storms).",
+        "gearTips": "Warm alpine layers (freezing nights even in August), water filter, fly rod or spinner, trekking poles, and binoculars for mountain goats.",
+        "secondaryCoords": "Road's End Trailhead (Lamoille Canyon): 40.60556, -115.37583",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.48982,
+          40.19852
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-06-cave-creek-spring-ruby-marshes",
+        "order": 6,
+        "title": "Cave Creek Artesian Spring & Ruby Marshes",
+        "region": "Ruby Mountains & Northeast",
+        "category": "SCENIC",
+        "categoryLabel": "Artesian Spring & Marsh",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Turquoise subterranean creek bursting from a cave • Vast desert marsh under Ruby Mtns • Sandhill cranes & bass",
+        "directions": "From Elko, drive south on SR 227 and SR 228 through Jiggs for 46.5 mi, then turn left (east) onto graded gravel Harrison Pass Rd (County Rd 718) and cross the Ruby Mountains 17.5 mi into Ruby Valley. Turn right (south) onto Ruby Valley Rd (CR 788) for 13.8 mi to Ruby Lake National Wildlife Refuge headquarters and the short signed path to the Cave Creek cave mouth.",
+        "notes": "Over 200 karst springs drain Ruby Mountain snowmelt into a lush wetland oasis. Peer into Cave Creek's arched mouth where icy blue water boils out under limestone cliffs, then kayak tule channels for cranes and bass.",
+        "gearTips": "Kayak or canoe for marsh channels, binoculars for trumpeter swans and canvasbacks, bug spray in June and July, and a full fuel tank leaving Elko.",
+        "secondaryCoords": "Cave Creek historic trailhead: 40.20083, -115.49250",
+        "warning": "Stay out of the flooded cave mouth—submerged siphons kill; obey refuge boating closures.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.22167,
+          41.31417
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-07-tuscarora-ghost-town",
+        "order": 7,
+        "title": "Tuscarora Ghost Town",
+        "region": "Ruby Mountains & Northeast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "1867 silver-gold camp under Mount Blitzen • Rusted cyanide vats & wood false-fronts • Living pottery-kiln hamlet",
+        "directions": "From Elko, drive north on SR 225 for 25.0 mi, turn left onto SR 226 (Deep Creek Hwy) for 18.0 mi northwest through Independence Valley, then turn left onto unpaved Tuscarora Rd for 9.0 mi climbing into the volcanic foothills. Park along the main dirt street near the leaning timber stables, stone bank shell, and hillside mine dumps.",
+        "notes": "Tuscarora boomed to 5,000 residents—including one of Nevada's largest historic Chinatowns—before fires emptied it. A handful of residents still fire clay pottery kilns while 1870s cabins and rusty boilers slowly weather nearby.",
+        "gearTips": "Camera, sturdy boots for uneven mine dumps, food and water (no stores or gas in town), and high clearance if continuing into nearby Taylor Canyon.",
+        "secondaryCoords": "SR 226 / Tuscarora Rd turnoff: 41.34842, -116.07152",
+        "warning": "Active semi-ghost town with private homes—respect residents and avoid open hillside shafts.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.85132,
+          40.05202
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-08-goshute-cave",
+        "order": 8,
+        "title": "Goshute Cave (Cherry Creek Range)",
+        "region": "Ruby Mountains & Northeast",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Wild unlit BLM limestone cave in Cherry Creeks • Intact flowstone & soda straws • Steep wilderness climb",
+        "directions": "From Ely, drive north on US-93 for 50.0 mi to signed gravel Cherry Creek Rd (SR 489) and go west 9.0 mi to Cherry Creek. Head north on the valley dirt road ~9.5 mi to the signed Goshute Canyon Wilderness spur turning west into the limestone foothills; high-clearance 4WD reaches the canyon parking area, followed by a steep 1.2-mi rocky climb to the gated cave portal.",
+        "notes": "Zero paths, railings, or lights—Goshute Cave stays genuinely wild inside Goshute Canyon Wilderness, protecting calcite columns and rare blind pseudoscorpions. Confirm seasonal BLM bat-gate rules before making the drive.",
+        "gearTips": "Climbing helmet with chinstrap, three independent light sources per person, kneepads, gloves, warm layer (cave stays near 48°F), vertical gear, and high-clearance 4WD.",
+        "secondaryCoords": "Cherry Creek historic village: 39.90382, -114.88914",
+        "warning": "Check BLM Ely bat-closure permits; vertical entry needs rope gear, helmet, and 3 lights.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.51122,
+          40.32492
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-09-harrison-pass-ruby-crest",
+        "order": 9,
+        "title": "Harrison Pass & Ruby Crest Overlook",
+        "region": "Ruby Mountains & Northeast",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "7,247-ft gravel pass across the Ruby spine • South end of 38-mi Ruby Crest Trail • Late-Sept golden aspens",
+        "directions": "From Elko, take SR 227 south 6.5 mi, turn right onto SR 228 through Jiggs for 39.8 mi, then turn left (east) onto graded gravel Harrison Pass Rd (Elko County Rd 718). Climb 10.5 mi up aspen-lined gravel switchbacks to the 7,247-ft pass, where signed pullouts and the Ruby Crest South Trailhead look over Huntington Valley and Ruby Marsh.",
+        "notes": "Way quieter than Lamoille Canyon, Harrison Pass carries gravel rigs from Elko steppe to Ruby Valley past free Green Mountain Creek camps and golden September aspens. Unplowed Nov–May, and red clay turns slick in afternoon rain.",
+        "gearTips": "AWD or high-clearance rig (graded gravel ruts deeply after snowmelt), spare tire, warm camp layers, and binoculars for mule deer and golden eagles.",
+        "secondaryCoords": "Ruby Crest South Trailhead: 40.33031, -115.51442",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.85822,
+          39.32692
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-10-spencer-hot-springs",
+        "order": 10,
+        "title": "Spencer Hot Springs",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Cattle-trough & stone tubs on an open travertine mound • Sunset views of Toiyabe snowfields • Free BLM camps",
+        "directions": "From Austin on US-50, drive east 12.2 mi over Austin Summit and turn right (south) onto SR 376 toward Tonopah. After 4.5 mi, turn left (east) onto unsigned gravel Spencer Hot Springs Rd (opposite milepost 11), run 6.5 mi of washboarded dirt across the sagebrush flat, and bear right up the chalky white mound to the camp loop and tubs.",
+        "notes": "Piped 104°F geothermal water fills ranch stock troughs right on the sage bench while wild burros wander by below 11,000-ft peaks. Tweak the PVC inlet valve to dial in temp, and hit midweek or shoulder seasons for solo tubs.",
+        "gearTips": "Sandals for crusty travertine gravel, warm robe and beanie for cold Great Basin nights, shovel and pack-out trash bags, and plenty of drinking water.",
+        "secondaryCoords": "SR 376 gravel turnoff: 39.34284, -116.95621",
+        "warning": "Uphill spring-head boils above 140°F—hand-test water first and keep dogs away from source.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.48643,
+          39.25299
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-11-hamilton-ghost-town-treasure-hill",
+        "order": 11,
+        "title": "Hamilton Ghost Town & Treasure Hill",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1869 silver ruins at 8,050 ft • Stone bank vault, hotel walls & iron jail • Rough 4WD climb up Treasure Hill",
+        "directions": "From Ely, drive west on US-50 for 36.2 mi past Ruth and Moorman Ranch, then turn left (south) onto graded dirt White Pine County Rd 29 (signed Hamilton / Illipah). Climb 10.6 mi through pinyon-juniper canyons to the windy saddle ruins of Hamilton; high-clearance 4WD tracks push another 2.5 mi south up rocky switchbacks to Treasure City atop 9,200-ft Treasure Hill.",
+        "notes": "The 1868 White Pine Rush turned Hamilton into a 10,000-person county seat with 100 saloons before an 1885 fire wiped it out. At 8,000 feet among aspens, the fireproof stone bank vault and hilltop graveyard still stand proud.",
+        "gearTips": "High-clearance 4WD with sturdy sidewalls (especially for Treasure Hill), extra wind layers, offline topo maps, and a full fuel tank from Ely or Eureka.",
+        "secondaryCoords": "Treasure City summit ruins: 39.22862, -115.47914",
+        "warning": "4WD road snowbound late Nov–May; dozens of open unguarded mine shafts dot Treasure Hill.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.07992,
+          39.49362
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-12-stokes-castle-austin",
+        "order": 12,
+        "title": "Stokes Castle",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Three-story 1897 granite watchtower over Reese Valley • Built by a rail baron for 1 month • Open sunset perch",
+        "directions": "From downtown Austin on US-50, drive west down the steep grade 0.5 mi to the west edge of town and turn left (south) onto rough paved-then-gravel Stokes Castle Rd (just below the Pony Express marker). Climb 0.9 mi up narrow rocky switchbacks to the small gravel loop below the stone tower.",
+        "notes": "Railroad magnate Anson Phelps Stokes modeled this 1897 three-story stone tower after an Italian fortress with 50-mile valley balconies—then stayed barely one summer month before selling out. Interior is fenced; stay off old walls.",
+        "gearTips": "Camera for low-angle evening light across the valley, windbreaker, and take it slow on the narrow gravel turnaround.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.37656,
+          38.90012
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-13-south-twin-river-arc-dome",
+        "order": 13,
+        "title": "South Twin River & Arc Dome Wilderness",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Deep granite gorge into 11,773-ft Arc Dome Wilderness • Dozen+ clear creek fords • Quiet Toiyabe backcountry",
+        "directions": "From Austin on US-50, drive east 12.2 mi, turn south on SR 376 through Big Smoky Valley for 46.5 mi past Carvers, then turn right (west) onto unsigned gravel South Twin River Rd (Forest Road 080) roughly 3 mi south of the North Twin River turnoff. Drive 4.8 mi west up the rocky alluvial fan to the primitive USFS trailhead and dispersed camps where South Twin Trail (#102) enters the narrow gorge.",
+        "notes": "Nevada's largest wilderness stays blissfully empty even in July. Hiking up South Twin means crossing clear trout water over a dozen times between 1,000-ft granite walls before climbing to high meadows and old miners' cabins.",
+        "gearTips": "High-clearance vehicle for FR 080 washouts, quick-drying trail shoes for constant wet crossings, water filter, ultralight rod, and offline maps.",
+        "secondaryCoords": "Columbine Campground (Arc Dome west trailhead): 38.96042, -117.43981",
+        "warning": "4WD access; May–early June snowmelt runs thigh-deep and swift—go late June through October.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.06806,
+          38.38889
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-14-lunar-crater-maar-overlook",
+        "order": 14,
+        "title": "Lunar Crater Volcanic Maar Overlook",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "400-ft-deep, 3,800-ft-wide volcanic maar crater • Apollo 14 & 16 astronaut training site • Rim dispersed camps",
+        "directions": "From Tonopah, drive east on US-6 for 69.5 mi across Hot Creek Valley to the signed dirt Backcountry Byway turnoff on the right (south) for Lunar Crater (about 20 mi east of Warm Springs). Follow volcanic-cinder gravel 6.8 mi south across black lava flows, turning right onto the short rough rim spur to the overlook edge and primitive BLM camp pads above the pit.",
+        "notes": "Blasted out when rising magma hit deep groundwater, Lunar Crater trained Apollo 14 and 16 crews before their Moon walks. With 4WD, continue south on the 24-mile dirt loop past Easy Chair Crater and The Wall lava cliffs.",
+        "gearTips": "High-clearance AWD/4WD with a real spare (sharp basalt cinders slice street tires), full fuel tank leaving Tonopah or Ely, windproof camp gear, and extra water.",
+        "secondaryCoords": "US-6 Lunar Crater Backcountry Byway turnoff: 38.45812, -116.01245",
+        "warning": "70+ mi from gas, water, or tows (no cell)—pack recovery gear, keep 4WD off wet playas.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.66662,
+          39.03022
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-15-dianas-punch-bowl",
+        "order": 15,
+        "title": "Diana's Punch Bowl (Devil's Cauldron)",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "SCENIC",
+        "categoryLabel": "Geothermal Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft travertine dome hiding a 145°F turquoise cauldron • Empty Monitor Valley views • Off-grid US-50 detour",
+        "directions": "From Austin on US-50, drive east 12.2 mi, turn south on SR 376 for 19.5 mi, then turn left (east) onto graded gravel Monitor Valley Rd (SR 82 / Nye County Rd) over Petes Summit into Monitor Valley. Drive 26.5 mi south past Potts Ranch until a pale travertine dome rises 75 ft off the sagebrush flat on the right; take the short unmarked dirt spur to the base and walk 100 yards up the crusty rim.",
+        "notes": "Peer 30 feet down into a steaming limestone sinkhole known historically as the Devil's Cauldron. Skip Potts Ranch north (private borders, no tubs left) and roll west to Spencer Hot Springs if you want a legal public soak.",
+        "gearTips": "High-clearance vehicle for long Monitor Valley washboards, spare tire, camera, and plenty of water and fuel (nearest gas is 55+ miles away).",
+        "secondaryCoords": "Spencer Hot Springs (legal public soak, 25 mi NW): 39.32695, -116.85822",
+        "warning": "140°F–180°F water inside slick undercut travertine—never enter or let kids/dogs near rim.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.20833,
+          38.84412
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-16-lexington-arch-great-basin",
+        "order": 16,
+        "title": "Lexington Arch (Great Basin Backcountry)",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Six-story natural limestone arch in Great Basin NP • One of the West's largest limestone spans • Quiet 4WD",
+        "directions": "From Baker on SR 487 (east of Great Basin NP), drive south ~11.2 mi into Snake Valley past Pruess Lake to the signed dirt Lexington Creek Rd turning right (west) near the NV/UT line. Follow rough, boulder-strewn 4WD canyon gravel ~10.5 mi west uphill to the flood-relocated makeshift trailhead (~1 mi short of the original lot), then hike 2.8 mi one-way (5.6 mi RT, 1,220 ft gain) through burned slopes, mountain mahogany, and pine to the arch.",
+        "notes": "While crowds stick to Lehman Caves and Wheeler Peak, this 60-ft-tall limestone span hides in quiet southeast park backcountry—the last remaining doorway of an ancient dissolved cave lifted high with the Snake Range.",
+        "gearTips": "High-clearance 4WD (rocky washes and ledges on Lexington Creek Rd), sturdy boots, 3L water (sparse shade after past fires), and an offline park map.",
+        "secondaryCoords": "Lexington Arch 4WD Trailhead: 38.85152, -114.17762 | SR 487 Turnoff: 38.84215, -114.04184",
+        "warning": "4WD road washes out in storms, slicks in wet clay, and snow-closes—check Baker Visitor Ctr.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.73782,
+          39.44872
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-17-hickison-petroglyph-camp",
+        "order": 17,
+        "title": "Hickison Petroglyph Site & BLM Camp",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Ancient volcanic-tuff petroglyphs off US-50 • Free 16-site pinyon BLM camp • Monitor & Big Smoky views",
+        "directions": "From Austin, drive east on US-50 for 24.0 mi over Hickison Summit (6,546 ft), then turn left (north) onto the signed paved-then-gravel Hickison Petroglyph Recreation Area spur. Drive 0.5 mi into the sheltered pinyon-juniper hollow with 16 free first-come campsites, and walk the 0.5-mi rocky loop past carved volcanic boulders and ridge overlooks.",
+        "notes": "For 10,000 years, this low pass funneled deer and bighorn past spiral and sheep carvings. Camp free under dark skies and walk the ridge at sunrise for crisp low-angle shadows—look only and never touch protected rock art.",
+        "gearTips": "Self-contained water (no potable water at camp), warm sleeping bag (6,500-ft nights get cold), binoculars, and camera.",
+        "secondaryCoords": "Hickison Summit US-50 turnoff: 39.44352, -116.74651",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.95139,
+          39.28583
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-18-garnet-hill-rockhounding",
+        "order": 18,
+        "title": "Garnet Hill BLM Rockhounding Ridge",
+        "region": "Central Great Basin & Toiyabe",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "BLM rhyolite ridge studded with dark-red garnets • Free legal hand-tool collecting • Wide Steptoe Valley views",
+        "directions": "From Ely, drive west on US-50 for 5.0 mi, turn right (north) onto paved Ruth/Garnet Hill Rd (White Pine County Rd 44) for 0.8 mi, then turn right onto the signed gravel Garnet Hill Recreation Area road. Follow the rocky track 3.2 mi up the sagebrush hills to the BLM picnic loop and pink-gray rhyolite slopes.",
+        "notes": "Gas pockets in cooling lava crystallized translucent dark-red almandine garnets here 35 million years ago. Scan washes right after rain for loose stones, or tap loose talus with safety glasses inside the signed BLM hand-dig zone.",
+        "gearTips": "Rock hammer, crack hammer and cold chisel, heavy safety glasses, leather gloves, cloth specimen bag, and high-ankle boots.",
+        "secondaryCoords": "US-50 / County Rd 44 turnoff: 39.26412, -114.97864",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.20491,
+          41.35351
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-19-soldier-meadows-hot-springs",
+        "order": 19,
+        "title": "Soldier Meadows Hot Springs",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Clear 102°F thermal creek north of Black Rock Playa • Endangered dace habitat & 1865 cavalry ruins • Wild drive",
+        "directions": "From Gerlach, head north on County Rd 34 for 13.0 mi, bear right onto gravel Soldier Meadows Rd along the west rim of the Black Rock Playa, and grind 44.5 mi north over heavy washboard and sharp volcanic gravel past Soldier Meadows Guest Ranch. Stay on the public BLM road north of the private ranch fence 2.5 mi to the signed BLM Soldier Meadows Campground and soaking creek.",
+        "notes": "Where flat white Black Rock Playa hits basalt mesas, Soldier Meadows offers clear 102°F creek pools, a basic BLM cabin, and dead-quiet nights beside stone walls of an 1865 cavalry outpost guarding emigrant wagons.",
+        "gearTips": "High-clearance 4WD with two spares or a solid plug kit, extra 10 gallons of fuel, 5+ gallons of water, shovel, and offline BLM maps.",
+        "secondaryCoords": "Soldier Meadows Rd / CR 34 turnoff: 40.82412, -119.34265",
+        "warning": "4WD access—skip wet playa; endangered dace habitat (no soap, digging, or upstream vents).",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.49159,
+          41.49017
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-20-high-rock-canyon-stevens-camp",
+        "order": 20,
+        "title": "High Rock Canyon & Stevens Camp",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Camp & Canyon",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "30-mi 4WD basalt gorge on 1849 Emigrant Trail • Axle-grease pioneer signatures • Stone Stevens Camp cabin",
+        "directions": "From Gerlach, drive north on County Rd 34 for 46.5 mi past Fly Ranch and the Leadville turnoff to signed unpaved High Rock Canyon Rd branching right (east) near the south mouth. Shift into 4WD and crawl 28.0 mi north along the rough creek-bottom emigrant track—crossing rocky washes under 500-ft volcanic walls—to the stone ruins and primitive BLM campsites at Stevens Camp.",
+        "notes": "Thousands of 1849 Gold Rush wagons scraped wheel ruts into rock and signed axle-grease names inside alcoves here. Today it's a true multi-day overland run among wild mustangs, chukar, and golden eagles overhead.",
+        "gearTips": "True high-clearance 4WD with skid plates and full-size spare, winch or traction boards, extra fuel cans, offline GPS tracks, and a satellite communicator.",
+        "secondaryCoords": "High Rock Canyon southern mouth (off CR 34): 41.21942, -119.35412",
+        "warning": "4WD gorge strictly closed to vehicles Feb 1 to second Saturday in May for raptors and mud.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.71722,
+          41.67952
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-21-blue-lakes-pine-forest-range",
+        "order": 21,
+        "title": "Blue Lakes Alpine Cirque (Pine Forest Range)",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Camp & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,000-ft glacial tarn 3,500 ft over Black Rock Desert • Limber pines & Lahontan cutthroat • Rough 4WD climb",
+        "directions": "From Winnemucca, drive north on US-95 for 31.5 mi, turn left onto SR 140 west toward Denio for 50.5 mi, then turn left (south) onto unpaved Alta Creek / Leonard Creek Rd roughly 10 mi east of Denio Junction (or enter via Knott Creek Rd 10.1 mi west of Denio Junction). Grind 15.5 mi south up steep, rocky 4WD mountain switchbacks past Onion Valley Reservoir to the Blue Lakes BLM trailhead and primitive lakeside camps.",
+        "notes": "High above dry Highway 140 flats, a granite cirque cradles deep blue trout water right below 9,428-ft Duffer Peak. Camp under gnarled limber pines, scramble Duffer for 100-mile views, and cast small dry flies at dusk.",
+        "gearTips": "True high-clearance 4WD (rock ledges and tight switchbacks rule out trailers and sedans), warm alpine sleeping bag, fly rod, water filter, and spare fuel from Denio Junction.",
+        "secondaryCoords": "Denio Junction (last fuel & supplies): 41.91942, -118.63415",
+        "warning": "Snow blocks upper 4WD road past Onion Valley into late June/July, with zero cell or towing.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.59002,
+          41.74002
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-22-massacre-rim-dark-sky-sanctuary",
+        "order": 22,
+        "title": "Massacre Rim Dark Sky Sanctuary",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Dark Sky Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Bortle-1 International Dark Sky Sanctuary • Open basalt rimrock by Sheldon NWR • Pronghorn & sage-grouse",
+        "directions": "From Cedarville, California, drive east on SR 299 / Nevada SR 8A for 41.0 mi past Vya across far northwest Washoe County into the wide sagebrush basin south of Sheldon NWR. Turn north onto rough unpaved BLM ranch and rimrock tracks roughly 10 mi east of Vya (near Massacre Lakes) and climb 6.0 mi onto the open basalt rim bench for wide 360-degree horizon camping.",
+        "notes": "More than 100 miles from city light domes, clear summer nights here let the Milky Way cast faint shadows across alkali flats below. Bring binoculars at dusk for pronghorn antelope and sage-grouse on open steppe.",
+        "gearTips": "High-clearance 4WD with tough all-terrain tires (sharp volcanic basalt rock), red-light headlamp for stargazing, extra fuel and water, and warm layers year-round.",
+        "secondaryCoords": "Massacre Rim WSA southern rim bench: 41.48882, -119.61602",
+        "warning": "60+ mi from gas (no cell); 4WD volcanic clay tracks turn impassably sticky after rain.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.78502,
+          40.46611
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-23-seven-troughs-ghost-town",
+        "order": 23,
+        "title": "Seven Troughs Ghost Town",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1907 gold canyon with stone vaults & headframes • Site of 1912 Mazuma flash flood • Deserted mining tracks",
+        "directions": "From Lovelock on I-80, take Exit 106 and drive west on West Broadway / Seven Troughs Rd (Pershing County Rd) heading northwest across Lovelock Valley for 27.5 mi of dusty washboard gravel past the old site of Vernon. Continue straight up Seven Troughs Canyon past the washed-out Mazuma ruins for 3.2 mi of rough rocky dirt into the timber relics and hillside dumps of Seven Troughs.",
+        "notes": "High-grade gold veins sparked a roaring 1907 rush here until a 1912 cloudburst sent a wall of mud through lower Mazuma and broke the camp. Rusted boilers, stone vaults, and leaning timber headframes still cling to canyon walls.",
+        "gearTips": "High-clearance 4WD, sturdy boots for rusty metal and broken glass, full-size spare, camera, and plenty of water.",
+        "secondaryCoords": "Mazuma flash-flood ruins (canyon mouth): 40.44812, -118.76542",
+        "warning": "4WD tracks cross active mining claims—check parcels and stay out of fenced zones/shafts.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.05306,
+          39.43944
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-24-wonder-ghost-town",
+        "order": 24,
+        "title": "Wonder Silver-Mining Ghost Town",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Stepped 1911 concrete cyanide mill ruins • Stone walls, timber shafts & bare graveyard • Off-US-50 detour",
+        "directions": "From Fallon, drive east on US-50 for 46.5 mi past Sand Mountain and Middlegate Station (passing the Fairview turnoff), then turn left (north) onto unsigned graded gravel Wonder Rd roughly 4 mi east of the SR 121 Dixie Valley turnoff. Follow the rough dusty canyon road 10.2 mi north into the Clan Alpine foothills to the concrete mill terraces, stone dugouts, and hillside graveyard.",
+        "notes": "Pulling $6M in silver and gold from 1906 to 1919, Wonder grew to 1,500 folks lit by a 130-mile desert power line. Huge concrete mill terraces still cascade down the slope overlooking Dixie Valley's fault-scarp flats.",
+        "gearTips": "High-clearance vehicle for rocky washboards, offline maps, sturdy boots, camera, and a lunch or fuel stop at Middlegate Station on US-50.",
+        "secondaryCoords": "US-50 / Wonder Rd turnoff: 39.30614, -118.07542",
+        "warning": "4WD access; watch steep concrete mill drops and uncapped shafts, skip canyon in monsoons.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.62697,
+          39.40669
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-25-grimes-point-hidden-cave",
+        "order": 25,
+        "title": "Grimes Point Petroglyphs & Hidden Cave",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "150+ basalt boulders with 8,000-year-old carvings • Wave-cut Hidden Cave duck-decoy cache • Easy US-50 stop",
+        "directions": "From Fallon, drive east on US-50 for 12.2 mi to the signed Grimes Point Archaeological Area turnoff on the left (north). Drive the short paved-and-gravel spur 0.5 mi to the BLM kiosk and lot, walk the 0.6-mi interpretive loop through carved volcanic boulders, and hike the steeper 0.5-mi path uphill to the gated Hidden Cave shoreline alcove.",
+        "notes": "Glacial Lake Lahontan waves carved Hidden Cave here 8,000 years ago, where Paiute ancestors later cached tule duck decoys and baskets for millennia. Stroll the boulders late afternoon when low sun makes pit-and-groove art pop.",
+        "gearTips": "Sturdy walking shoes for volcanic rubble, binoculars, water, and check the Churchill County Museum schedule in Fallon for free ranger-guided interior tours of Hidden Cave.",
+        "secondaryCoords": "",
+        "warning": "Protected archaeological site—never touch or climb carved rock; watch warm lava for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.39708,
+          39.30853
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-26-sand-mountain-singing-dune",
+        "order": 26,
+        "title": "Sand Mountain Singing Dune & Pony Express Ruins",
+        "region": "Western Nevada, Black Rock & Sheldon",
+        "category": "SCENIC",
+        "categoryLabel": "Dunes & Ruins",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "600-ft booming dune humming low bass notes • 1860 Pony Express stone ruins • Rare endemic blue butterfly",
+        "directions": "From Fallon, drive east on US-50 for 24.5 mi to the signed Sand Mountain Recreation Area road branching left (north) beside the sand ridge. Drive the paved-then-packed-sand entrance road 2.8 mi to the BLM fee kiosk and camp flats; stop 1.2 mi before the kiosk to walk the short loop around the excavated 1860 Pony Express stone station ruins.",
+        "notes": "Winds off dry Lake Lahontan built one of Earth's few singing dunes—sliding dry sand hums a deep bass drone audible hundreds of yards away. Hike the 600-ft crest at sunrise before buggies wake for Stillwater Range views.",
+        "gearTips": "BLM day-use fee ($40 weekly pass), gaiters or sandals for deep soft sand, plenty of water, sunglasses, and heavy sand stakes if camping.",
+        "secondaryCoords": "Sand Springs Pony Express Station ruins: 39.28612, -118.41484",
+        "warning": "Heavy weekend OHV bowls—hike weekday mornings outside riding zones; respect butterfly fences.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.21267,
+          36.44714
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-28-little-finland-gold-butte",
+        "order": 28,
+        "title": "Little Finland (Hobgoblin's Playground)",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Labyrinth",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Wafer-thin red Aztec sandstone fins & dragons • Remote Gold Butte Monument • Rough 4WD wash approach",
+        "directions": "From Mesquite on I-15, take Exit 112 south on SR 170 through Bunkerville for 4.8 mi, cross the Virgin River, and turn left onto paved Gold Butte Rd for 21.0 mi to Whitney Pocket. Continue south on rough unpaved Gold Butte Rd 5.5 mi to the signed Mud Wash turnoff on the right (west), then run the sandy, rocky narrow 4WD track 8.5 mi down Mud Wash and left up the short rocky spur to the red-rock bench.",
+        "notes": "Nicknamed Hobgoblin's Playground, this compact sandstone outcrop eroded into thousands of jagged ribs, twisted dragons, and fragile orange lacework. Arrive two hours before sunset when western light ignites the rock.",
+        "gearTips": "True high-clearance 4WD (deep wash sand and rock ledges), shovel and traction boards, offline GPS tracks (unmarked wash forks), extra water, and a tripod.",
+        "secondaryCoords": "Mud Wash turnoff off Gold Butte Rd: 36.49412, -114.13284",
+        "warning": "4WD Mud Wash flash-floods in rain; wafer-thin fins snap cleanly—never climb or lean.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.14009,
+          36.52327
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-29-whitney-pocket-gold-butte",
+        "order": 29,
+        "title": "Whitney Pocket & Falling Man Petroglyphs",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Red-and-cream Aztec sandstone maze • 1930s CCC stone catchment dam • Free Gold Butte basecamp & rock art",
+        "directions": "From Mesquite on I-15, take Exit 112 south on SR 170 for 4.8 mi across the Virgin River, then turn left onto broken-asphalt Gold Butte Rd and drive 21.0 mi south to the end of pavement at Whitney Pocket. Dispersed campsites sit right among the sandstone domes; drive 4.0 mi further south on dirt Gold Butte Rd and west 1.2 mi to the short trail to the Falling Man petroglyph panel.",
+        "notes": "Ancient travelers camped beside these water pockets long before the 1930s CCC mortared its stone dam. Best Oct–April (110°F+ summers, zero gas/water/cell)—makes a killer free base for Gold Butte mines; never touch rock art.",
+        "gearTips": "High-clearance vehicle recommended even on potholed paved Gold Butte Rd, self-contained water and shade canopy, offline BLM map, and headlamp for evening scrambling.",
+        "secondaryCoords": "Devil's Throat Sinkhole (13 mi south on dirt): 36.42584, -114.16042",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.74252,
+          35.99942
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-30-goldstrike-canyon-hot-springs",
+        "order": 30,
+        "title": "Goldstrike Canyon Hot Springs",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "SCENIC",
+        "categoryLabel": "Hot Springs & Slot Canyon",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Mojave slot scramble with eight fixed-rope drops • Sandbagged 98°F–109°F tubs • Colorado River canyon outlet",
+        "directions": "From Boulder City, drive east on I-11 / US-93 toward Hoover Dam and take Exit 2 (Hoover Dam Lodge / Nevada Way), turning immediately left onto the paved-then-gravel frontage road heading northeast 0.6 mi to the signed Goldstrike Canyon Trailhead lot. Hike 2.5 mi southeast down the sandy volcanic wash—climbing down eight steep boulder chokestones fitted with fixed ropes—to the canyon hot springs and river cove.",
+        "notes": "Slicing Black Canyon less than two miles below Hoover Dam, Goldstrike pairs a fun fixed-rope boulder scramble with steaming volcanic seepage pools ranging 98°F–109°F right above the cold Colorado River.",
+        "gearTips": "Grippy trail shoes for wet rock, lightweight gloves for fixed ropes, 3+ liters of water, dry bag, headlamp, and swimsuit.",
+        "secondaryCoords": "Goldstrike Canyon Trailhead parking: 36.00628, -114.77593",
+        "warning": "Closed May 15–Sept 30 (and 95°F+ days) for lethal heat; heads above water, avoid rain.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.61015,
+          36.3027
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-31-robbers-roost-cave",
+        "title": "Robbers Roost Outlaw Cave (Spring Mountains)",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "SCENIC",
+        "categoryLabel": "Outlaw Cave & Crag",
+        "guideSection": "Hidden Gems & Oddities",
+        "accessLevel": "Open / Public",
+        "highlights": "8,300-ft limestone outlaw cave in ponderosas • Short rocky karst scramble • 30°F cooler than Las Vegas",
+        "directions": "From Las Vegas, drive north on US-95 to Exit 95B, turn west onto SR 157 (Kyle Canyon Rd) for 16.5 mi, then turn right (north) onto SR 158 (Deer Creek Rd) climbing 3.5 mi toward Lee Canyon. Park in the signed Robbers Roost paved turnout on the east side (36.30404, -115.60499), cross SR 158 carefully at the marked crosswalk, and hike 0.35 mi up steep rocky switchbacks into the limestone cave alcove.",
+        "notes": "Legends say 1800s horse thieves hid stolen stock up in this cool Mount Charleston pocket. While Mary Jane Falls stays storm-closed through 2027, Robbers Roost is open—scramble past the alcove onto limestone fins over Kyle Canyon.",
+        "gearTips": "Grippy approach shoes for slick polished limestone steps, headlamp for the shadowed rear crevices, light wind layer (chilly at 8,300 ft), and climbing gear if doing nearby sport routes.",
+        "secondaryCoords": "SR 158 Deer Creek Trailhead Turnout: 36.30404, -115.60499",
+        "warning": "Unfenced ledges and winter ice above cave; watch fast blind SR 158 curves and never bolt.",
+        "order": 31,
+        "guidePage": "Spot 31",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.21809,
+          36.63175
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-32-hidden-forest-cabin-desert-nwr",
+        "order": 32,
+        "title": "Hidden Forest Backcountry Cabin",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Shelter",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Intact 1880s pine log cabin at 7,850 ft • Free first-come shelter & woodstove • 5.5-mi bighorn canyon hike",
+        "directions": "From Las Vegas, drive north on US-95 ~23 mi past Centennial Hills and turn right (east) onto Corn Creek Rd for 4.0 mi to Corn Creek Field Station. Turn left (north) onto unpaved Alamo Rd for 17.5 mi of washboard desert gravel, then turn right onto rough sandy Hidden Forest Rd (Deadman Wash) for 3.7 mi of high-clearance 4WD climbing to Deadman Canyon trailhead. Hike 5.5 mi steadily up the canyon trail into the ponderosa grove hiding the cabin.",
+        "notes": "Rumored to be an outlaw hideout, this sturdy log cabin sits in cool ponderosa and white fir 5,000 feet above the Mojave floor. Desert bighorn browse nearby limestone cliffs, and decades of hiker logbooks wait inside.",
+        "gearTips": "High-clearance 4WD for Deadman Wash, 4+ liters water (Wiregrass Spring dries up in drought), warm sleeping bag for 7,850-ft nights, headlamp, and satellite messenger.",
+        "secondaryCoords": "Deadman Canyon 4WD trailhead: 36.62894, -115.28789",
+        "warning": "Open fires strictly banned (stoves only); 4WD Deadman Wash scours in storms—check FWS.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.77002,
+          37.45806
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-33-delamar-ghost-town",
+        "order": 33,
+        "title": "Delamar Ghost Town ('The Widowmaker')",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Golden-stone walls of 1894 'Widowmaker' gold camp • Huge mill ruins, stone jail & cemeteries • Remote drive",
+        "directions": "From Alamo on US-93, drive north 12.2 mi and turn right (east) on US-93 toward Caliente for 21.8 mi over Oak Springs Summit. Turn right (south) onto signed dirt Delamar Rd roughly 14 mi west of Caliente and drive 13.5 mi south across Delamar Dry Lake playa and up the rocky mountain canyon straight into the sandstone ruins and mill terraces.",
+        "notes": "Dry-milling $13M of hard quartzite gold filled town with deadly silica dust, killing hundreds of miners and earning the grim nickname 'Widowmaker.' Roofless golden stone walls and hilltop graves still gaze over empty playa.",
+        "gearTips": "High-clearance AWD/4WD, full-size spare for sharp quartzite road rock, plenty of water, camera, and offline Lincoln County maps.",
+        "secondaryCoords": "Delamar Cemetery & canyon entrance: 37.54444, -114.82528",
+        "warning": "4WD access; deep open glory holes, collapsed stopes, and toxic tailings—avoid all shafts.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.36161,
+          37.60319
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-34-mount-irish-shaman-petroglyphs",
+        "order": 34,
+        "title": "Mount Irish Shaman Petroglyphs",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Amber tuff spires with rare Pahranagat Anthropomorphs • Basin & Range Monument • Empty Hiko Valley views",
+        "directions": "From Alamo on US-93, drive north 15.0 mi to Ash Springs and continue 4.5 mi to the junction of SR 318 and SR 375 (Extraterrestrial Highway). Turn left onto SR 375 for 3.2 mi, turn right (north) onto unsigned graded gravel Mail Summit Rd for 5.0 mi, then bear left onto rocky Logan Canyon Rd for 4.2 mi to the signed BLM Mount Irish Archaeological District kiosk and red-tuff boulder trail.",
+        "notes": "Headdressed Pahranagat Man figures sit pecked deep into warm amber volcanic boulders, dating back 1,000 to 4,000 years. Scramble carefully around big blocks to spot sheltered upper panels overlooking Hiko Valley.",
+        "gearTips": "High-clearance vehicle for rocky Logan Canyon dirt, camera with polarizing filter, plenty of water, sun hat, and an offline BLM monument map.",
+        "secondaryCoords": "Shaman Hill main boulder cluster: 37.60639, -115.37833",
+        "warning": "4WD access in protected rock-art district—never touch or climb carvings; camp outside site.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.68562,
+          35.22712
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-35-christmas-tree-pass-grapevine-canyon",
+        "order": 35,
+        "title": "Christmas Tree Pass & Grapevine Canyon",
+        "region": "Southern Nevada, Mojave & Gold Butte",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "700+ ancient petroglyphs in a spring canyon mouth • 17-mi granite boulder dirt pass • Spirit Mountain views",
+        "directions": "From Laughlin, drive west on SR 163 for 6.5 mi and turn right (north) onto signed graded gravel Christmas Tree Pass Rd. After 1.9 mi, turn left onto the 0.8-mi dirt spur to Grapevine Canyon Trailhead (0.25-mi walk into the petroglyph-lined mouth), then climb 14.5 mi north and west along winding dirt switchbacks over Christmas Tree Pass out to US-95 near Searchlight.",
+        "notes": "Sacred Spirit Mountain (Avi Kwa Ame) towers above Grapevine Canyon's hundreds of geometric and bighorn carvings before this gravel pass winds past Joshua trees over Lake Mohave. Skip washes in rain and leave glyphs and trees natural.",
+        "gearTips": "High-clearance SUV or AWD (graded gravel gets washboarded and rocky), sturdy shoes for sandy wash scrambling, water, and binoculars.",
+        "secondaryCoords": "Christmas Tree Pass Summit Saddle (USGS GNIS): 35.26055, -114.74497",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.35132,
+          37.84612
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-37-boundary-peak-nevada-highpoint",
+        "order": 37,
+        "title": "Boundary Peak — Nevada State Highpoint",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 37",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "13,147-ft Nevada highpoint in White Mtns • Loose talus past 4,000-yr bristlecones • Mount Whitney views",
+        "directions": "From Dyer in Fish Lake Valley on SR 264, drive north 5.5 mi to US-6, turn left (west) onto US-6 for 13.0 mi toward Queen Valley, then turn left (south) onto rough unpaved Trail Canyon Rd (Forest Road 10042) climbing into the White Mountains. High-clearance 4WD reaches the 8,850-ft Trail Canyon Trailhead at 7.8 mi; hike 4.2 mi and 4,300 vertical feet of loose scree and ridge scrambling to the 13,147-ft top.",
+        "notes": "Half a mile inside Nevada from California's Montgomery Peak, Boundary is a lung-burning 8.5-mi talus grind with huge High Sierra sweeps. Wash the scree dust off afterward down at Fish Lake Valley Hot Well.",
+        "gearTips": "True high-clearance 4WD for steep Trail Canyon ruts, trekking poles, ankle gaiters for scree, 4+ liters water (zero water above Trail Canyon saddle), and a cold-weather shell.",
+        "secondaryCoords": "Trail Canyon 4WD Trailhead: 37.85645, -118.34707",
+        "warning": "4WD Trail Canyon Rd; altitude, loose talus, and lightning—start pre-dawn late June–Oct.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.87612,
+          38.59642
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-38-belmont-ghost-town-courthouse",
+        "order": 38,
+        "title": "Belmont Ghost Town & Mill Smokestacks",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1876 red-brick Nye County Courthouse • Tall silver-mill brick chimneys • Standing false-fronts & graveyard",
+        "directions": "From Tonopah, drive east on US-6 for 5.0 mi, turn left (north) onto paved SR 376 for 13.0 mi, then turn right onto paved-then-graded Monitor Valley Rd (SR 82 / Nye County Rd) climbing northeast 27.5 mi past the Manhattan turnoff into Belmont. Check out the brick courthouse on the west hill and walk 1.0 mi east on the dirt track to the big brick stamp-mill smokestacks.",
+        "notes": "Nye County's seat from 1867 until Tonopah stole the crown in 1905, Belmont remains one of Nevada's finest brick-and-stone ghost towns. Check for 1910 pencil graffiti inside the courthouse if open, then hit the mill chimneys at dusk.",
+        "gearTips": "Camera, sturdy boots, food, and a full fuel tank from Tonopah (a weekend saloon opens seasonally, but there is no reliable gas or grocery).",
+        "secondaryCoords": "Monitor-Belmont Brick Mill Ruins: 38.59042, -116.86314",
+        "warning": "Quiet semi-ghost town with private homes—respect yards, leave relics, avoid open hill shafts.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.5897,
+          38.8747
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-39-berlin-ichthyosaur-ghost-town",
+        "order": 39,
+        "title": "Berlin-Ichthyosaur Ghost Town & Fossil House",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact 1897 gold camp & standing 30-stamp mill • 50-ft Triassic marine ichthyosaur fossils • Quiet state park",
+        "directions": "From Gabbs on SR 361, turn east onto SR 844 (signed Berlin-Ichthyosaur) and drive 21.5 mi over the paved-then-gravel Shoshone Mountains road straight into the state park canyon. Park beside the standing wooden cabins, assay office, and sheet-metal stamp mill of Berlin, then continue 1.8 mi uphill to the quarry barn sheltering fossilized marine reptiles.",
+        "notes": "Two miles divide a standing 1900 blacksmith shop and stamp mill from a 225-million-year-old ocean floor of bus-sized Shonisaurus skeletons. Remote dead-end roads keep camp quiet—check seasonal Fossil House tour hours before going.",
+        "gearTips": "Nevada State Park day-use fee, warm layers (6,800-ft elevation), full fuel tank leaving Gabbs or Austin, and a headlamp if staying in the juniper campground.",
+        "secondaryCoords": "Ichthyosaur Fossil Quarry House: 38.87812, -117.56145",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.36502,
+          37.35472
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-40-gold-point-ghost-town",
+        "order": 40,
+        "title": "Gold Point Ghost Town",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "50+ standing turn-of-the-century wooden cabins • Vintage 1917 post office & headframes • Quieter than Rhyolite",
+        "directions": "From Goldfield on US-95, drive south 26.5 mi to Lida Junction, turn right (west) onto SR 266 for 7.6 mi across Lida Valley, then turn left (south) onto paved-then-gravel SR 774 (Gold Point Rd). Follow SR 774 for 7.4 mi directly into the weathered timber cabins, rusted 1930s ore trucks, and hillside shafts of Gold Point.",
+        "notes": "Renamed Gold Point in the 1920s after deeper drifts struck rich ore, this Esmeralda camp survived fire and scrappers thanks to steady local care. Stroll past the 1917 post office, old iron, and saloon museum facing Slate Ridge.",
+        "gearTips": "Camera, sturdy walking shoes, cash donation for museum upkeep, full fuel tank from Beatty or Tonopah, and plenty of water.",
+        "secondaryCoords": "SR 266 / SR 774 turnoff: 37.45482, -117.36715",
+        "warning": "Respect private caretakers' cabins; stay out of closed shafts and snake-harboring woodpiles.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.43122,
+          38.37132
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-41-tybo-ghost-town-charcoal-kilns",
+        "order": 41,
+        "title": "Tybo Ghost Town & Stone Charcoal Kilns",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Two intact 1874 stone beehive charcoal kilns • Crumbling adobe smelter & Tybo ruins • Deep solitude off US-6",
+        "directions": "From Tonopah, drive east on US-6 for 58.2 mi (roughly 9 mi east of Warm Springs junction) and turn left (north) onto unsigned graded dirt Tybo Rd climbing across Hot Creek Valley toward the foothills. Drive 9.0 mi north up the rocky canyon through the ruined stone buildings and wood frames of Tybo townsite, then push 1.8 mi further up the rough narrow canyon track to two stone charcoal kilns tucked against the cliff.",
+        "notes": "Built in 1874 by Italian carbonari without blueprints, these 22-ft fieldstone domes still stand tight while the 1,000-person silver boomtown below dissolved back into sagebrush—far emptier than Ward Ovens near Ely.",
+        "gearTips": "High-clearance 4WD with good tires (rocky washouts above townsite), full spare, extra water and fuel, camera, and offline topo maps.",
+        "secondaryCoords": "Tybo main townsite ruins: 38.37000, -116.40111",
+        "warning": "Unmaintained 4WD track scours in monsoons; never climb fragile kilns or approach shafts.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.98389,
+          37.85972
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-42-fish-lake-valley-hot-well",
+        "order": 42,
+        "title": "Fish Lake Valley Hot Well",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Steaming concrete soak facing 13,147-ft Boundary Peak • Free BLM desert flats • Ideal post-hike soak",
+        "directions": "From Dyer in Fish Lake Valley on SR 264, drive north 5.0 mi, turn right (east) onto graded gravel Gap Springs Rd (Esmeralda County Rd) for 5.2 mi across open sagebrush toward the Silver Peak Range, then turn left (north) onto the signed dirt Hot Well spur for 3.2 mi straight to the artesian well, concrete soaking pool, and fire-ring campsites.",
+        "notes": "Tapping a 105°F geothermal aquifer from an old oil well, this spacious concrete tub easily fits a dozen soakers beneath White Mountain snowfields and starry winter skies. Skip glass on deck and avoid muddy flats after rain.",
+        "gearTips": "Towel, flip-flops, headlamp, warm windproof robe for stepping out into freezing valley air, and plenty of drinking water.",
+        "secondaryCoords": "SR 264 / Gap Springs Rd junction: 37.75242, -118.06584",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.2905,
+          36.4254
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-43-devils-hole-ash-meadows",
+        "title": "Devils Hole & Crystal Spring (Ash Meadows)",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "SCENIC",
+        "categoryLabel": "Geothermal Chasm & Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "accessLevel": "Open / Public",
+        "highlights": "500+ ft tectonic chasm holding rare pupfish • Sloshes during distant Pacific quakes • Turquoise Crystal Spring",
+        "directions": "From Amargosa Valley (US-95 & NV-373), drive south on NV-373 for 12.5 mi toward Death Valley Junction, then turn left (east) onto signed Spring Meadows Rd (use the West Entrance off NV-373—avoid South Entrance storm-repair detours) into Ash Meadows National Wildlife Refuge. Follow refuge gravel ~6.5 mi past Crystal Spring Visitor Center to the signed Devils Hole lot (36.42457, -116.28882) and short fenced viewing walk.",
+        "notes": "Dropping deeper than divers have mapped, 92°F Devils Hole acts like a natural seismograph—sloshing wildly minutes after major Pacific earthquakes. After the viewing deck, drive 2 miles west for the boardwalk over clear Crystal Pool.",
+        "gearTips": "Binoculars to spot 1-inch blue pupfish on the shallow sunlit limestone shelf (no flash photography), sun hat, 3L drinking water, and a full fuel tank from Beatty or Pahrump.",
+        "secondaryCoords": "Devils Hole Viewing Deck: 36.42457, -116.28882 | Crystal Pool Boardwalk: 36.42028, -116.32381",
+        "warning": "Crossing the Devils Hole fence is a camera-monitored felony; no swimming here or Crystal Pool.",
+        "order": 43,
+        "guidePage": "Spot 43",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.78028,
+          38.04722
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-44-monte-cristos-castle-badlands",
+        "order": 44,
+        "title": "Monte Cristo's Castle Volcanic Badlands",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Chalk-white & ochre volcanic tuff hoodoo maze • Off-grid Esmeralda badlands off US-6 • Pure Milky Way camping",
+        "directions": "From Tonopah, drive west on US-6/US-95 for 33.5 mi to Blair Junction (SR 265 turnoff toward Silver Peak), continue west on US-6 for 3.6 mi, and turn right (north) onto unsigned rough gravel Monte Cristo Rd into the Monte Cristo Range. Follow the rocky two-track 7.8 mi north—bearing right at major forks onto the sandy wash skirt—until white sculpted tuff spires rise straight off the desert floor.",
+        "notes": "Wind and cloudbursts sculpted Miocene ash layers into pale turrets, fins, and alcoves across empty Esmeralda County. Pitch camp right beside white rock walls under dark skies 30 miles from any glow.",
+        "gearTips": "High-clearance 4WD with sturdy tires, offline GPS satellite imagery (faint unsigned mining tracks criss-cross the range), tripod for night photography, and extra water.",
+        "secondaryCoords": "US-6 / Monte Cristo dirt turnoff: 38.02145, -117.85412",
+        "warning": "Unsigned 4WD mining tracks (no cell)—carry offline maps and never climb crumbly ash spires.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.58498,
+          36.64738
+        ]
+      },
+      "properties": {
+        "id": "nv-ag-45-big-dune-amargosa-camp",
+        "order": 45,
+        "title": "Big Dune Backcountry Camp (Amargosa Valley)",
+        "region": "Nye & Esmeralda Ghost-Town Corridor",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "500-ft golden five-pointed star sand dune • Free BLM perimeter camping • Funeral Mountains dusk views",
+        "directions": "From Beatty on US-95, drive south 23.0 mi toward Las Vegas to Valley View Rd in Amargosa Valley (just west of milepost 26), turn right (south) on paved Valley View Rd for 2.2 mi, then turn left onto signed graded dirt Big Dune Access Rd. Follow dusty washboard gravel 2.5 mi southeast straight to the sand wall and hard-packed camping flats around its base.",
+        "notes": "Crosswinds pile Mojave sand into a 500-ft star dune hosting four endemic desert beetles found nowhere else. Skip holiday crowds and camp midweek Nov–March for silent dawn climbs along the golden spine.",
+        "gearTips": "High-clearance rig if pulling close to soft sand margins (2WD is fine on hard-packed main flats), plenty of water, sandboard, heavy wind stakes, and a flashlight.",
+        "secondaryCoords": "US-95 / Valley View Rd turnoff: 36.68214, -116.61245",
+        "warning": "Stay outside fenced beetle habitat, watch fast weekend sand rails, avoid 115°F summer heat.",
+        "sourceCredit": "Outland Adventure Guide (Nevada)",
+        "stateCode": "nv"
+      }
+    }
+  ]
+}

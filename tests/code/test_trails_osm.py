@@ -290,15 +290,21 @@ class TestPoiExclusionsAndSpatialMasks(unittest.TestCase):
                 self.assertIsNone(classify_poi_tags(tags, state_code="mt"))
 
     def test_valid_natural_pois_and_categories(self) -> None:
+        # Untagged OSM POIs MUST emit accessType="unknown" (never green "public_free" without explicit fee=no!)
         wf = classify_poi_tags({"waterway": "waterfall", "name": "Morrell Falls"}, state_code="mt")
         assert wf is not None
         self.assertEqual(wf["category"], "waterfall")
-        self.assertEqual(wf["accessType"], "public_free")
+        self.assertEqual(wf["accessType"], "unknown")
         self.assertEqual(wf["sourceLicense"], "ODbL 1.0")
+
+        wf_free = classify_poi_tags({"waterway": "waterfall", "name": "Morrell Falls", "fee": "no"}, state_code="mt")
+        assert wf_free is not None
+        self.assertEqual(wf_free["accessType"], "public_free")
 
         hs = classify_poi_tags({"natural": "hot_spring", "name": "Jerry Johnson Hot Springs"}, state_code="id")
         assert hs is not None
         self.assertEqual(hs["category"], "hot_spring")
+        self.assertEqual(hs["accessType"], "unknown")
         self.assertTrue(len(hs["description"]) > 10)
 
         cg = classify_poi_tags(
@@ -710,6 +716,155 @@ class TestEndToEndSyntheticPbfAndArtifacts(unittest.TestCase):
         self.assertIsNone(classify_poi_tags({"natural": "hot_spring", "name": "Hot spring hiking trails"}, state_code="la"))
         self.assertIsNone(classify_poi_tags({"tourism": "viewpoint", "man_made": "tower", "name": "WEBQ-AM (Harrisburg)"}, state_code="il"))
         self.assertIsNone(classify_poi_tags({"tourism": "viewpoint", "name": "WSILTV 3 (Harrisburg) Tower"}, state_code="il"))
+
+    def test_p0_p1_commercial_military_offices_sanctuary_and_exact_borders(self) -> None:
+        # 1. Military, trailer/mobile-home, youth/scout, casino & commercial KOA/Jellystone/RV resorts MUST be excluded
+        excluded_pois = [
+            {"tourism": "camp_site", "name": "Fam Camp", "operator": "Dover Air Force Base"},
+            {"tourism": "camp_site", "name": "Peregrine Pines Family Camp", "operator": "Air Force Academy"},
+            {"tourism": "camp_site", "name": "AFB Campground"},
+            {"tourism": "camp_site", "name": "Base Camp", "landuse": "military"},
+            {"tourism": "camp_site", "name": "Navy Recreation Camp"},
+            {"tourism": "camp_site", "name": "Marine Corps Camp"},
+            {"tourism": "camp_site", "name": "Lazy Days Trailer Park"},
+            {"tourism": "camp_site", "name": "Shady Pines Mobile Home Park"},
+            {"tourism": "camp_site", "name": "Long Term Camp", "permanent_camping": "only"},
+            {"tourism": "camp_site", "name": "Lums Pond Youth Camping"},
+            {"tourism": "camp_site", "name": "Peters Scout Camp", "operator": "Delaware Forest Service"},
+            {"tourism": "camp_site", "name": "YMCA Camp Roger", "operator": "YMCA"},
+            {"tourism": "camp_site", "name": "Camp Fife", "operator": "Boy Scouts of America"},
+            {"tourism": "camp_site", "name": "Whitlash 4-H Campground"},
+            {"tourism": "camp_site", "name": "Singing Hills Girlscout Camp"},
+            {"tourism": "camp_site", "name": "Kewadin RV Park (Kewadin Casino)"},
+            {"tourism": "camp_site", "name": "West Glacier KOA"},
+            {"tourism": "camp_site", "name": "Yellowstone Park KOA", "brand": "KOA"},
+            {"tourism": "camp_site", "name": "Jellystone Park"},
+            {"tourism": "camp_site", "name": "Sun Outdoors North Moab"},
+            {"tourism": "camp_site", "name": "The River's Edge RV Resort"},
+            {"tourism": "camp_site", "name": "Alpen Rose RV Park"},
+            {"tourism": "camp_site", "name": "Sourdough Campground & RV Park"},
+            {"tourism": "camp_site", "name": "Country Oaks Campground & Rv"},
+            {"tourism": "camp_site", "name": "Sula Resort"},
+            {"natural": "hot_spring", "name": "Hot Springs"},
+            {"natural": "hot_spring", "name": "Joyful Journey Hot Springs", "operator": "Joyful Journey Hot Springs Spa"},
+            # Non-recreation offices / city halls / visitor centers / headquarters / ranger districts
+            {"tourism": "viewpoint", "name": "Buffalo City Hall Observation Deck"},
+            {"tourism": "camp_site", "name": "Tahquamenon Falls Visitor Center"},
+            {"tourism": "camp_site", "name": "Park Headquarters"},
+            {"highway": "trailhead", "name": "Sulphur Ranger District"},
+            {"tourism": "viewpoint", "name": "Fairview Ranger Station"},
+            {"tourism": "viewpoint", "name": "Municipal Roof", "amenity": "townhall"},
+        ]
+        for tags in excluded_pois:
+            with self.subTest(excluded=tags):
+                self.assertIsNone(classify_poi_tags(tags, state_code="de"))
+
+        # 2. Legitimate public campgrounds (incl. USACE & benign words like Sparrow/Lodgepole/Mariner) KEPT with unknown fee when untagged!
+        for ok_tags in (
+            {"tourism": "camp_site", "name": "Devils Creek Campground", "operator": "US Army Corps of Engineers"},
+            {"tourism": "camp_site", "name": "Sparrow Rapids Campground", "operator": "United States Forest Service"},
+            {"tourism": "camp_site", "name": "Lodgepole Campground", "operator": "US Forest Service"},
+            {"tourism": "camp_site", "name": "Mariner Park"},
+            {"tourism": "camp_site", "name": "Cape Henlopen State Park Campground"},
+        ):
+            res = classify_poi_tags(ok_tags, state_code="mt")
+            self.assertIsNotNone(res, f"Should keep legitimate campground: {ok_tags}")
+            assert res is not None
+            self.assertEqual(res["accessType"], "unknown")
+
+        # 3. Foot-only Nature Sanctuaries (Estivant Pines / Michigan Nature Association / motor_vehicle=no) MUST NEVER become OHV_STAGING!
+        # Bare generic "Trailhead" with Michigan Nature Association is dropped completely:
+        self.assertIsNone(
+            classify_poi_tags({"highway": "trailhead", "name": "Trailhead", "operator": "Michigan Nature Association"}, state_code="mi")
+        )
+        # Named Estivant Pines Sanctuary Trailhead & generic foot-only trailhead next to an OHV road stay trailhead (trailerParking=False):
+        estivant_props = classify_poi_tags(
+            {"highway": "trailhead", "name": "Estivant Pines Sanctuary Trailhead", "operator": "Michigan Nature Association"},
+            state_code="mi",
+        )
+        foot_only_props = classify_poi_tags(
+            {"highway": "trailhead", "name": "Pine Ridge Trailhead", "foot": "yes", "motor_vehicle": "no"},
+            state_code="mi",
+        )
+        assert estivant_props is not None and foot_only_props is not None
+        self.assertEqual(estivant_props["category"], "trailhead")
+        self.assertFalse(estivant_props["trailerParking"])
+        self.assertEqual(foot_only_props["category"], "trailhead")
+        self.assertFalse(foot_only_props["trailerParking"])
+
+        nearby_ohv = [{
+            "type": "Feature",
+            "geometry": mapping(LineString([(-87.8780, 47.4455), (-87.8770, 47.4465)])),
+            "properties": classify_ohv_way({"highway": "track", "4wd_only": "yes", "surface": "dirt", "name": "Burma Road"}, state_code="mi"),
+        }]
+        pois_in = [
+            {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-87.87761, 47.44565]}, "properties": estivant_props},
+            {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-87.87750, 47.44580]}, "properties": foot_only_props},
+        ]
+        _, c_ohv, c_pois = apply_spatial_masks([], nearby_ohv, pois_in, wilderness_polys=[], nps_polys=[])
+        enriched = enrich_and_dedupe_pois(c_pois, [], c_ohv)
+        self.assertEqual(len(enriched), 2)
+        for pf in enriched:
+            self.assertEqual(pf["properties"]["category"], "trailhead")
+            self.assertFalse(pf["properties"]["trailerParking"])
+            self.assertFalse(any(k.startswith("_") for k in pf["properties"]))
+
+        # 4. Exact state polygon containment: AK drops BC Canada POIs; HI drops Nihoa Island NWR (lat>22.3 / lon<-160.3)
+        with tempfile.TemporaryDirectory() as td:
+            tdir = Path(td)
+            ak_poly = Polygon([(-131.5, 55.0), (-130.1, 55.0), (-130.1, 56.2), (-131.5, 56.2), (-131.5, 55.0)])
+            ak_pois = [
+                {
+                    "type": "Feature",
+                    "geometry": {"type": "Point", "coordinates": [-130.5, 55.5]},
+                    "properties": classify_poi_tags({"tourism": "viewpoint", "name": "Ketchikan Overlook"}, state_code="ak"),
+                },
+                {
+                    "type": "Feature",
+                    "geometry": {"type": "Point", "coordinates": [-129.9023, 56.04848]},
+                    "properties": classify_poi_tags({"tourism": "camp_site", "name": "Clements Lake Recreation Site"}, state_code="ak"),
+                },
+            ]
+            ak_stats = build_state_osm_pack(
+                "ak", [], [], ak_pois,
+                wilderness_polys=[], nps_polys=[],
+                state_geom=ak_poly,
+                out_dir=tdir / "out", stats_dir=tdir / "stats",
+                upload=False, delete_local_after_upload=False,
+            )
+            self.assertEqual(ak_stats["destinationCount"], 1)
+            conn = sqlite3.connect(str(tdir / "out" / "ak" / "ak_trails_osm_search.db"))
+            try:
+                titles = [r[0] for r in conn.execute("SELECT title FROM places").fetchall()]
+                self.assertEqual(titles, ["Ketchikan Overlook"])
+            finally:
+                conn.close()
+
+            hi_pois = [
+                {
+                    "type": "Feature",
+                    "geometry": {"type": "Point", "coordinates": [-159.65, 22.17]},
+                    "properties": classify_poi_tags({"tourism": "viewpoint", "name": "Kalalau Lookout"}, state_code="hi"),
+                },
+                {
+                    "type": "Feature",
+                    "geometry": {"type": "Point", "coordinates": [-161.92745, 23.06277]},
+                    "properties": classify_poi_tags({"tourism": "viewpoint", "name": "Lookout Platform"}, state_code="hi"),
+                },
+            ]
+            hi_stats = build_state_osm_pack(
+                "hi", [], [], hi_pois,
+                wilderness_polys=[], nps_polys=[],
+                out_dir=tdir / "out", stats_dir=tdir / "stats",
+                upload=False, delete_local_after_upload=False,
+            )
+            self.assertEqual(hi_stats["destinationCount"], 1)
+            conn = sqlite3.connect(str(tdir / "out" / "hi" / "hi_trails_osm_search.db"))
+            try:
+                titles = [r[0] for r in conn.execute("SELECT title FROM places").fetchall()]
+                self.assertEqual(titles, ["Kalalau Lookout"])
+            finally:
+                conn.close()
 
 
 if __name__ == "__main__":

@@ -703,6 +703,115 @@ class TestTrailsGovETL(unittest.TestCase):
         self.assertAlmostEqual(sc_fats[0]["geometry"]["coordinates"][1], 33.60795, places=3)
         self.assertAlmostEqual(ct_rock[0]["geometry"]["coordinates"][1], 41.4250, places=3)
 
+    def test_p1_p2_morrison_wy_allowed_vehicles_offices_tbd_federal_and_exact_borders(self) -> None:
+        import zipfile
+        from pipeline.trails_rec.gov_builder import (
+            normalize_blm_rec_site,
+            normalize_gov_agency_operator,
+            parse_ridb_zip_to_destinations,
+        )
+
+        # 1. Morrison Jeep Trail reassigned cleanly from MT to WY at Clarks Fork lower trailhead (44.8462, -109.3145)
+        curated = load_curated_ohv_destinations(DEFAULT_OHV_DIRECTORY_PATH)
+        self.assertFalse(any("morrison" in f["properties"]["name"].lower() for f in curated["mt"]))
+        wy_morrison = [f for f in curated["wy"] if "morrison" in f["properties"]["name"].lower()]
+        self.assertEqual(len(wy_morrison), 1)
+        self.assertAlmostEqual(wy_morrison[0]["geometry"]["coordinates"][1], 44.8462, places=4)
+        self.assertAlmostEqual(wy_morrison[0]["geometry"]["coordinates"][0], -109.3145, places=4)
+
+        # 2. Structured allowedVehicles populated on curated OHV parks (not duplicated into description!)
+        ut_sh = [f for f in curated["ut"] if "sand hollow" in f["properties"]["name"].lower()]
+        self.assertEqual(len(ut_sh), 1)
+        self.assertEqual(ut_sh[0]["properties"].get("allowedVehicles"), 'Full-Size 4x4, SxS/UTV, 50" ATV, Moto')
+        self.assertNotIn("Allowed:", ut_sh[0]["properties"].get("description", ""))
+        self.assertEqual(wy_morrison[0]["properties"].get("allowedVehicles"), "4x4, Full-Size 4x4")
+
+        # 3. Admin offices (Ranger District, Ranger Station, Visitor Center, Headquarters) excluded across USFS & BLM
+        for bad_nm in (
+            "Sulphur Ranger District, near Winter Park & Granby",
+            "Parks Ranger District",
+            "Yampa Ranger District",
+            "Fairview Ranger Station",
+            "Buckhorn Ranger Station",
+            "Pompeys Pillar National Monument and Visitor Center",
+            "Arctic Interagency Visitor Center",
+            "Park Headquarters",
+        ):
+            self.assertIsNone(
+                normalize_usfs_rec_site(
+                    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-106.0, 40.0]}, "properties": {"RECAREA_NAME": bad_nm, "SITE_TYPE": "TRAILHEAD", "MARKERACTIVITY": "OHV Riding"}},
+                    state_code="co",
+                ),
+                f"USFS should exclude office: {bad_nm}",
+            )
+            self.assertIsNone(
+                normalize_blm_rec_site(
+                    {"type": "Feature", "geometry": {"type": "Point", "coordinates": [-106.0, 40.0]}, "properties": {"RecAreaName": bad_nm}},
+                    layer_kind="trailhead",
+                    state_code="co",
+                ),
+                f"BLM should exclude office: {bad_nm}",
+            )
+
+        # 4. Literal "TBD" trails excluded across USFS & BLM
+        line_geom = {"type": "LineString", "coordinates": [[-105.56, 40.08], [-105.54, 40.09]]}
+        for bad_t in ("TBD", "tbd", "TBD 1"):
+            self.assertIsNone(
+                normalize_usfs_mtb_feature(
+                    {"type": "Feature", "geometry": line_geom, "properties": {"TRAIL_NAME": bad_t, "TRAIL_TYPE": "TERRA", "BICYCLE_MANAGED": "01/01-12/31", "SEGMENT_LENGTH": 1.1}},
+                    state_code="co",
+                )
+            )
+            self.assertIsNone(
+                normalize_blm_ohv_feature(
+                    {"type": "Feature", "geometry": line_geom, "properties": {"ROUTE_PRMRY_NM": bad_t, "PLAN_ASSET_CLASS": "Transportation System - Road", "PLAN_OHV_ROUTE_DSGNTN": "OPEN", "PLAN_ALLOW_MODE_TRNSPRT": "ALL_MOTO_VEH"}},
+                    default_route_type="road",
+                    is_limited=False,
+                    state_code="co",
+                )
+            )
+
+        # 5. Raw "FEDERAL" agency/operator strings mapped cleanly (never emitted raw)
+        self.assertEqual(normalize_gov_agency_operator("FEDERAL", "FEDERAL", name="Arapaho National Forest Camp"), ("USFS", "USDA Forest Service"))
+        self.assertEqual(normalize_gov_agency_operator("FEDERAL", "FEDERAL", name="BLM Moab Trailhead"), ("BLM", "Bureau of Land Management"))
+        self.assertEqual(normalize_gov_agency_operator("FEDERAL", "FEDERAL", name="Generic Backcountry Site"), ("Federal Public Land", "Federal Public Land"))
+
+        # 6. Exact state polygon containment in RIDB parser + office exclusion + raw FEDERAL cleanup
+        with tempfile.TemporaryDirectory() as td:
+            zpath = Path(td) / "ridb.zip"
+            co_poly = Polygon([(-109.05, 37.0), (-102.05, 37.0), (-102.05, 41.0), (-109.05, 41.0), (-109.05, 37.0)])
+            wy_poly = Polygon([(-111.05, 41.0), (-104.05, 41.0), (-104.05, 45.0), (-111.05, 45.0), (-111.05, 41.0)])
+            fl_poly = Polygon([(-87.6, 24.5), (-80.0, 24.5), (-80.0, 30.7), (-87.6, 30.7), (-87.6, 24.5)])
+            ga_poly = Polygon([(-85.6, 30.7), (-80.8, 30.7), (-80.8, 35.0), (-85.6, 35.0), (-85.6, 30.7)])
+            state_polys = {
+                "co": {"geom": co_poly, "buffered": co_poly.buffer(0.02)},
+                "wy": {"geom": wy_poly, "buffered": wy_poly.buffer(0.02)},
+                "fl": {"geom": fl_poly, "buffered": fl_poly.buffer(0.02)},
+                "ga": {"geom": ga_poly, "buffered": ga_poly.buffer(0.02)},
+            }
+            with zipfile.ZipFile(zpath, "w") as zf:
+                zf.writestr("Organizations_API_v1.csv", "OrgID,OrgAbbrevName,OrgName\n1,FEDERAL,FEDERAL\n")
+                zf.writestr("FacilityAddresses_API_v1.csv", "FacilityID,AddressStateCode\n10,FL\n11,CO\n12,CO\n13,CO\n")
+                zf.writestr(
+                    "Facilities_API_v1.csv",
+                    "FacilityID,ParentOrgID,FacilityName,FacilityTypeDescription,FacilityLatitude,FacilityLongitude,Enabled,Reservable,FacilityDescription,FacilityUseFeeDescription,Keywords,FacilityEmail\n"
+                    "10,1,Hales Landing Park,Campground,30.84761,-84.66019,true,true,Lake Seminole camp,,camping,\n"
+                    "11,1,Purgatory Gulch Trailhead,Trailhead,41.13336,-106.77625,true,false,Trailhead,,hiking,\n"
+                    "12,1,Sulphur Ranger District,Facility,40.08,-105.94,true,false,OHV office,,ohv,\n"
+                    "13,1,Stillwater Campground,Campground,40.20,-105.87,true,true,Arapaho camp,,camping,\n",
+                )
+            ridb = parse_ridb_zip_to_destinations(zpath, state_polys)
+            # Hales Landing (30.84761 in GA) MUST route to GA, NOT FL!
+            self.assertEqual([f["properties"]["name"] for f in ridb["fl"]], [])
+            self.assertEqual([f["properties"]["name"] for f in ridb["ga"]], ["Hales Landing Park"])
+            # Purgatory Gulch (41.13336 in WY) MUST route to WY, NOT CO! Sulphur Ranger District dropped!
+            self.assertEqual([f["properties"]["name"] for f in ridb["wy"]], ["Purgatory Gulch Trailhead"])
+            self.assertEqual([f["properties"]["name"] for f in ridb["co"]], ["Stillwater Campground"])
+            # Raw FEDERAL agency/operator MUST NOT appear!
+            self.assertNotEqual(ridb["co"][0]["properties"]["agency"].upper(), "FEDERAL")
+            self.assertNotEqual(ridb["co"][0]["properties"]["operator"].upper(), "FEDERAL")
+            self.assertEqual(ridb["co"][0]["properties"]["agency"], "Federal Public Land")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "vt_adventure_guide",
+  "metadata": {
+    "title": "Outland Vermont Adventure Guide",
+    "stateCode": "vt",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — Vermont",
+    "regions": [
+      "Northeast Kingdom & Victory Basin",
+      "Champlain Valley & Lake Islands",
+      "Central Green Mountains & Quarries",
+      "Green Mountain NF & Glastenbury",
+      "Southern Vermont & Somerset"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.82781,
+          44.54812
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-02-victory-basin-wma",
+        "order": 2,
+        "title": "Victory Basin Boreal Bog & Moose Meadows",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Boreal Bog & Wildlife",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "5,000-acre black-spruce and tamarack bog in one of Vermont's emptiest corners • Dawn moose, black bear, and boreal birds • Old 19th-century logging railbed you can walk",
+        "directions": "From US-2 in North Concord (9 mi east of St. Johnsbury), turn north onto Victory Rd and drive 6.8 mi up the unpaved valley road into the tiny unpopulated town of Victory. Park at the marked Vermont Fish & Wildlife pullouts along Victory Rd near Damon's Crossing or Bog Rd, then walk the flat old Victory Branch logging railbed or paddle the slow meanders of the Moose River.",
+        "notes": "Saved from a 1960s federal dam plan, this flat 5,000-acre boreal bog holds early-June moose in lily marshes plus spruce grouse and gray jays. Expect wet boots, deep April mud on Victory Rd, and give rutting bull moose wide berth in Sept–Oct.",
+        "gearTips": "Muck boots or a canoe/kayak for the Moose River, 10x binoculars, a head net for June black flies and deer flies, and offline maps (no cell service).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.03081,
+          44.72972
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-03-mount-pisgah-willoughby",
+        "order": 3,
+        "title": "Mount Pisgah & Lake Willoughby Fjord Cliffs",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fjord Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Roughly 1,000-ft cliffs dropping into 300-ft-deep Lake Willoughby • Pulpit Rock and the South/North Overlook ledges • Arctic-alpine cliff plants",
+        "directions": "From I-91 Exit 23 in Lyndonville, drive north on US-5 for 8.6 mi to West Burke, then bear right onto VT-5A North for 6.5 mi toward the south shore of Lake Willoughby. Pull into the South Trailhead parking area on the west side of VT-5A (44.71081, -72.02382), cross the road carefully, and climb the steep 1.6-mi South Trail up timber switchbacks to Pulpit Rock and the summit ledges.",
+        "notes": "Glaciers carved Lake Willoughby 300 ft deep between Mount Pisgah and Mount Hor, leaving west-facing cliffs lined with peregrine nests and rare arctic-alpine plants. Almost the entire 1,500-ft drop plunges right beneath the overlooks.",
+        "gearTips": "Sturdy boots, a wind layer for drafts coming through the gap, and microspikes — ice hangs on in the shaded upper ledges well into May.",
+        "secondaryCoords": "VT-5A South Trailhead parking: 44.71081, -72.02382",
+        "warning": "Unfenced sheer cliff rims with loose scree—watch kids/dogs; honor spring peregrine cliff closures.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.98831,
+          44.76612
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-04-bald-mountain-westmore",
+        "order": 4,
+        "title": "Bald Mountain Fire Tower (Westmore)",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Tower Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 35-ft steel fire tower (1953) on 3,315-ft Bald Mountain • Spruce-fir summit looking over Lake Willoughby into Quebec • Quiet 4-mile round trip from Long Pond",
+        "directions": "From VT-5A on the east shore of Lake Willoughby in Westmore, turn east onto Long Pond Rd (gravel) and follow it 2.4 mi past Long Pond to the signed Long Pond Trailhead pullout. Hike 2.0 mi north and east up steady mossy grades through yellow birch and balsam fir—or take the steeper 1.6-mi Mad Brook Trail off VT-114 in Newark—directly to the weathered steel fire tower.",
+        "notes": "East of Willoughby Gap and far quieter than Pisgah, this 4-mi climb leads to an open 1953 steel fire tower cab sweeping from the Presidentials to Jay Peak and southern Quebec. Rough unplowed Long Pond Rd in winter; skip the tower in storms.",
+        "gearTips": "Wind jacket for the cab, waterproof boots for the muddy upper Long Pond Trail, and offline NEK topo maps.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.09112,
+          44.73431
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-05-wheeler-mountain-slabs",
+        "order": 5,
+        "title": "Wheeler Mountain Granite Slabs",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Dome & Crags",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep bare granite slabs up to a 2,371-ft rocky dome • Straight-on view of Lake Willoughby's cliffs and Mount Pisgah • Local climbing slabs along the route",
+        "directions": "From US-5 in Sutton (between West Burke and Barton), turn east onto gravel Wheeler Mountain Rd (across from Annis Brook Ln) and drive about 2.0 mi into Willoughby State Forest to the small marked trailhead lot on the left (44.72039, -72.09989; fits about 5 cars). Hike roughly 1.2 mi steeply uphill on the regraded main trail, finishing on open granite slabs to the bare summit.",
+        "notes": "Shorter and quieter than Pisgah, this rocky dome climbs warm, sun-baked exfoliating granite slabs facing straight across at Lake Willoughby's cliffs. Follow current state blazes past mid-mountain climbing ledges where roped parties work.",
+        "gearTips": "Sticky-rubber trail or approach shoes for smooth granite; a wind shell; late-afternoon light is best on the Pisgah cliffs.",
+        "secondaryCoords": "Wheeler Mountain Rd trailhead: 44.72039, -72.09989",
+        "warning": "Smooth granite slabs get dangerously slick in rain, wet leaves, or ice; tiny lot and unplowed winter road.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.78051,
+          44.88291
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-06-lewis-pond-nulhegan",
+        "order": 6,
+        "title": "Lewis Pond Overlook & Nulhegan Basin Roads",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Boreal Overlook",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "16 miles of gravel timber roads into the uninhabited Nulhegan Basin • Ledge overlook above Lewis Pond and unbroken spruce • Primitive camping and paddling",
+        "directions": "From VT-105 between Island Pond and Bloomfield in the Silvio O. Conte National Fish & Wildlife Refuge, turn north onto gravel Henshaw Rd and drive 4.7 mi. Bear slightly right onto Four Mile Rd for 3.9 mi, turn left onto Lewis Pond Rd for 6.5 mi, then turn left onto steep, rocky Lewis Pond Overlook Rd for 1.2 mi to the summit parking turnaround and rocky ledge viewpoint.",
+        "notes": "Lewis is an unorganized town with zero year-round residents—just 16 miles of spruce flats, alder bogs, and timber gravel. Drop down to Lewis Pond to paddle with loons or scan muddy Nulhegan bogs for moose sign in total solitude.",
+        "gearTips": "High-clearance AWD/4WD with a full-size spare and a plug kit (sharp logging gravel cuts street tires), extra fuel (no gas nearby), and offline maps.",
+        "secondaryCoords": "",
+        "warning": "Loaded logging trucks own these narrow dirt roads (headlights on, yield early); closed winter/mud, no cell.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.38481,
+          44.97251
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-07-big-falls-missisquoi",
+        "order": 7,
+        "title": "Big Falls of the Missisquoi Gorge",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "WATERFALL",
+        "categoryLabel": "River Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft stepped falls where the whole Missisquoi River squeezes through a dark schist canyon • One of the biggest undammed falls in northern Vermont • Deep potholes a few miles from the Quebec border",
+        "directions": "From VT-100 / VT-101 in Troy (just 3 miles south of the Canadian border), turn east onto River Rd and follow it 1.9 mi north along the Missisquoi River to the unmarked dirt pullout for Big Falls State Park on the left. Walk 0.15 mi down the rooty hemlock path to the bedrock gorge and terraced cliff ledges.",
+        "notes": "Tucked in quiet Orleans County, the whole Missisquoi pinches into an S-curved schist slot and drops 40 ft into boiling potholes. April snowmelt shakes the rock underfoot; August brings warm sunbathing ledges—just stay out of the cauldron.",
+        "gearTips": "Grippy shoes or boots, dry bag for electronics, and a wide-angle lens to get the whole S-curve.",
+        "secondaryCoords": "",
+        "warning": "Deadly underwater siphons and whirlpools in the main cauldron—never swim at the base; unfenced rims.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.65314,
+          44.63116
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-08-maidstone-lake-backcountry",
+        "order": 8,
+        "title": "Maidstone Lake Boreal Shore & Remote Camps",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Glacial Lake Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Clear 748-acre, 121-ft-deep glacial lake 5 miles up a gravel road • Lean-tos and lake trout fishing • Very dark night skies",
+        "directions": "From VT-102 in Maidstone (11 mi north of Guildhall along the Connecticut River), turn west onto State Forest Hwy / Maidstone Lake Rd and climb 5.0 mi through dense spruce-fir forest to Maidstone State Park on the eastern shore. Reserve remote lakeside lean-tos on the South Loop or hike the 1.2-mi trail to quiet West Mountain wetland coves.",
+        "notes": "Five gravel miles off VT-102 in Vermont's emptiest county, this 121-ft-deep glacial lake stays icy cold all summer with native lake trout and nesting loons. Grab a quiet walk-in South Loop lean-to under New England's darkest skies.",
+        "gearTips": "Canoe or kayak for the western coves, a warm bag even in July, and a Vermont State Parks reservation in summer.",
+        "secondaryCoords": "Maidstone Lake North Shore Boat Access: 44.63871, -71.64341",
+        "warning": "Forest Hwy isn't winter plowed and park gates outside Memorial–Columbus Day; zero cell service.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.35041,
+          44.18302
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-09-button-bay-fossil-bluffs",
+        "order": 9,
+        "title": "Button Bay Clay Concretions & Fossil Bluffs",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Bluffs & Concretions",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Disk-shaped clay concretions ('buttons') weathering out of the Lake Champlain banks • 450-million-year-old Ordovician reef fossils in dark limestone • Straight view across to the Adirondack High Peaks",
+        "directions": "From US-7 in Vergennes, turn west onto Panton Rd for 3.6 mi, then turn right onto Basin Harbor Rd for 2.1 mi and left onto Button Bay State Park Rd for 0.8 mi to the park entrance. Walk out to the rocky Button Point Natural Area peninsula at the north end of the bay to examine exposed fossil limestone ledges and clay banks.",
+        "notes": "Glacial Lake Vermont clay hardened around mineral grains into smooth button-shaped disks still weathering out along shore. Stroll out to Button Point for 450-million-year-old reef fossils in dark limestone facing Mount Marcy across the lake.",
+        "gearTips": "Hand lens for the fossils, wind layer, kayak to paddle around Button Island, and binoculars for fall waterfowl.",
+        "secondaryCoords": "",
+        "warning": "State park fee May–Oct (walk-in off-season); collecting clay buttons or hammering fossils is prohibited.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.34002,
+          44.85281
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-10-fisk-quarry-chazy-reef",
+        "order": 10,
+        "title": "Fisk Quarry & Goodsell Ridge 480-Myr Fossil Reef",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Reef & Quarry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Among the world's oldest known diverse reefs (~480 million years) • Old black-marble quarry walls cut straight through fossil reef mounds • Free Lake Champlain Land Trust preserves",
+        "directions": "From US-2 on North Hero / Alburgh, take VT-129 West across the causeway onto remote Isle La Motte, turn left onto Main St, and follow West Shore Rd south 3.1 mi to the Fisk Quarry Preserve parking pullout on the left. Also visit Goodsell Ridge Preserve 1.5 mi northeast at 69 Pine St (44.87402, -73.33901) to walk open limestone pastures covered in swirling prehistoric snails.",
+        "notes": "Worked from 1790 to 1906 for black 'Champlain Marble,' saw-cut quarry walls slice straight through a 480-million-year-old reef packed with coiled Maclurites snails and sponges—look only (no hammers) and watch the deep flooded quarry rim.",
+        "gearTips": "Spray bottle of plain water (wet limestone makes the white calcite fossils pop), hand lens, and walking shoes.",
+        "secondaryCoords": "Goodsell Ridge Fossil Preserve (69 Pine St): 44.87402, -73.33901",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.20802,
+          44.80301
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-11-woods-island-wilderness",
+        "order": 11,
+        "title": "Woods Island Boat-In Wilderness",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Wilderness Island",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "125-acre uninhabited, car-free island in northern Lake Champlain • Five primitive tent sites, widely spaced • Kayak or small-boat access only",
+        "directions": "From I-89 Exit 19 in St. Albans, drive west on VT-36 for 5.2 mi to Kill Kare State Park at the tip of Hathaway Point, or launch from the Georgia Shore boat access. Paddle roughly 2 miles northwest across open water (calm morning windows only) to the marked landing cove on the south shore of Woods Island.",
+        "notes": "Once farmed and later a hunting preserve, this uninhabited 125-acre Champlain island has grown back to oak-hickory woods, shale bluffs, and pebble coves. Five widely spaced primitive sites (no power or water) book through VT State Parks.",
+        "gearTips": "Sea kayak (14+ ft, spray skirt, PFD), dry bags, all drinking water or a filter, stove, and an advance VT State Parks camping reservation.",
+        "secondaryCoords": "",
+        "warning": "Lake Champlain kicks up steep 3–4 ft chop fast in wind—check forecasts, cross early, and pack out all trash.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.60818,
+          44.74634
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-12-devils-gulch-ritterbush",
+        "order": 12,
+        "title": "Devil's Gulch Boulder Chasm & Ritterbush Pond",
+        "region": "Northeast Kingdom & Victory Basin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boulder Chasm & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "p. 12",
+        "accessLevel": "Open / Public",
+        "highlights": "0.2-mile boulder trench on the Long Trail with ladders and crawl-under slabs • Cold air and snow pockets under the boulders into early summer • 4.8-mile loop past Ritterbush Pond",
+        "directions": "From VT-100 in Eden Mills, turn north onto VT-118 (Belvidere Rd) climbing toward Belvidere Corners for 4.2 mi to the signed Eden's Crossing Long Trail parking lot near 4731 Belvidere Rd (44.76225, -72.58848). Hike south along the white-blazed Long Trail (or loop clockwise via the Babcock Trail past Ritterbush Pond at 44.74647, -72.59964) roughly 2.4 mi into the tight boulder canyon of Devil's Gulch.",
+        "notes": "A pocket-sized Mahoosuc Notch on the Long Trail: house-sized schist blocks form a cold 0.2-mi trench of ladders, crawl-unders, and early-summer snow pockets. Close the 4.8-mi loop past peaceful Ritterbush Pond for lunch.",
+        "gearTips": "Sticky-rubber shoes or boots, a slim daypack (big packs snag in the squeezes), headlamp for the dark alcoves, and poles for the muddy approaches.",
+        "secondaryCoords": "Eden's Crossing Long Trail Lot (VT-118): 44.76225, -72.58848 | Ritterbush Pond: 44.74647, -72.59964",
+        "warning": "Ice and wet moss linger into May—skip in rain or frost; honor mid-April to Memorial Day mud closures.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.18302,
+          44.95002
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-13-missisquoi-maquam-bog",
+        "order": 13,
+        "title": "Missisquoi Delta & Maquam Floating Bog",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Wild River Delta & Bog",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "6,700-acre bird-foot river delta at the north end of Lake Champlain • Maquam Bog, a large black-spruce peat bog • Silver-maple floodplain channels for kayaks",
+        "directions": "From I-89 Exit 21 in Swanton, drive west on VT-78 for 3.2 mi across the Missisquoi River to the Missisquoi National Wildlife Refuge Visitor Center and Louie's Landing / Charcoal Creek boat launches (44.96611, -73.20002). Hike the 1.5-mile Black Creek / Discovery Trail or paddle Dead Creek and Big Marsh Slough skirting Maquam Bog.",
+        "notes": "Right against Quebec, flooded silver-maple channels feel more bayou than Green Mountains, sheltering Vermont's largest great blue heron rookery, ospreys, and nesting eagles. Next-door Maquam Bog floats tamarack and wild cranberries.",
+        "gearTips": "Canoe or kayak (the only way into the interior sloughs), binoculars, dry bag, and serious bug repellent May–July.",
+        "secondaryCoords": "Refuge HQ & VT-78 Canoe Launches: 44.96611, -73.20002 | Maquam Bog Southern Edge: 44.93282, -73.17402",
+        "warning": "Seasonal Mar–Aug waterfowl slough closures apply; never walk onto the fragile floating peat bog mat.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.24871,
+          44.48841
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-14-lone-rock-point-overthrust",
+        "order": 14,
+        "title": "Lone Rock Point & Champlain Thrust Fault",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Geology Cliff & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Classic exposure of the Champlain Thrust Fault: old Cambrian dolostone pushed on top of younger black shale • Cliffs up to ~100 ft over Lake Champlain • Cedar bluff trails on a quiet peninsula",
+        "directions": "From downtown Burlington, head north on North Ave (VT-127) for 1.8 mi and turn left onto Institute Rd past Burlington High School to the Rock Point / Episcopal Diocese parking area (free day pass required — get it online or at the Rock Point kiosk; you can also walk in from the Island Line Rail Trail / North Beach). Follow the 1.5-mile bluff trail to Eagle Bay and the fault overhang.",
+        "notes": "One of North America's textbook geology stops: pale Cambrian dolostone shoved flat over dark crumbly Ordovician shale along the Champlain Thrust Fault. Walk the cedar bluff trails at sunset looking west toward the Adirondacks.",
+        "gearTips": "Free Rock Point visitor pass (get it before you arrive), trail shoes for rooty rims, and a headlamp if staying past sunset.",
+        "secondaryCoords": "",
+        "warning": "Private Diocese land open by pass—stay on marked trails; crumbling 100-ft undercut cliffs (no jumping).",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2804,
+          44.06145
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-15-snake-mountain-hotel-ruins",
+        "order": 15,
+        "title": "Snake Mountain & Grand View Hotel Ruins",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cliff Ruins & Overlook",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete foundation of the 1870 Grand View Mountain House on the cliff edge • 1,287-ft summit view across Dead Creek to the Adirondacks • Old hotel carriage road for the climb",
+        "directions": "From VT-17 in Addison (west of New Haven Junction), turn south onto unpaved Mountain Rd and drive 2.5 mi to the signed Snake Mountain WMA parking lot near 2514 Mountain Rd (44.04924, -73.29218). Hike 1.8 mi up the wide, rocky 1870 carriage road through oak-hickory woods to the concrete hotel foundation on the western cliff rim.",
+        "notes": "From 1870 to 1925, coaches hauled guests up this carriage road to a mountaintop hotel perched over the Champlain Thrust cliff. Its broad open concrete foundation now doubles as a perch over Dead Creek's fall snow geese and the High Peaks.",
+        "gearTips": "Binoculars (fall hawk migration and snow geese over Dead Creek), boots for loose carriage-road cobbles, and a wind layer.",
+        "secondaryCoords": "Mountain Rd West Trailhead (2514 Mountain Rd): 44.04924, -73.29218",
+        "warning": "Unguarded sheer cliff right beside the hotel slab; private land borders the east ridge—stay on WMA trails.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.38171,
+          43.82581
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-16-mount-independence-ruins",
+        "order": 16,
+        "title": "Mount Independence 1776 Star Fort Ruins",
+        "region": "Champlain Valley & Lake Islands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Revolutionary Fort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "One of the best-preserved Revolutionary War archaeological sites in the country • 1776 cannon battery, star-fort earthworks, and hospital foundations • Peninsula bluffs facing Fort Ticonderoga",
+        "directions": "From VT-22A in Orwell, turn west onto VT-73 West for 2.3 mi, turn left onto Mount Independence Rd, and follow the quiet rural lane 3.7 mi straight to the peninsula trailhead and museum lot. Hike the 6 miles of color-coded wildflower and woodland loops out to the North Point battery ledges overlooking the narrow throat of Lake Champlain.",
+        "notes": "Twelve thousand Continental troops fortified this bluff in 1776 facing Fort Ticonderoga before slipping away in 1777 ahead of Burgoyne. Never built over, its oak woods still preserve undisturbed hut hearths, hospital stones, and gun batteries.",
+        "gearTips": "Hiking shoes for the 6 miles of loops, tick repellent, and binoculars to look across at Fort Ticonderoga.",
+        "secondaryCoords": "",
+        "warning": "Museum fee May–Oct (grounds open on foot off-season); metal detecting/digging is illegal; heavy ticks.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.0215,
+          44.00113
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-17-lucky-seven-spring-ripton",
+        "order": 17,
+        "title": "Lucky Seven Roadside Artesian Spring (Ripton)",
+        "region": "Central Green Mountains & Quarries",
+        "category": "SCENIC",
+        "categoryLabel": "Roadside Artesian Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Steel pipe running nonstop into an old metal trough • Local stop for filling jugs and camp coffee water • Dirt-road drive along the North Branch of the Middlebury River",
+        "directions": "From US-7 in East Middlebury, climb east on VT-125 for 4.8 mi into Ripton village, then turn left just past the Ripton Country Store onto unpaved Lincoln Rd (heading north toward Lincoln Gap). Drive 2.3 mi up the quiet dirt road alongside the North Branch of the Middlebury River; look on the left bank for the small pull-off and steel pipe gushing nonstop into a large metal watering trough (44.00113, -73.02150).",
+        "notes": "Ripton locals fill five-gallon carboys in about a minute from this nonstop steel pipe pouring cold Green Mountain groundwater into an old trough (untreated; pull well off Lincoln Rd for logging trucks). Great fill-up en route to Lincoln Gap.",
+        "gearTips": "Clean jugs and a short funnel. Untreated spring — filter or boil if you want to be sure.",
+        "secondaryCoords": "Ripton VT-125 / Lincoln Rd Turnoff: 43.97440, -73.03844",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.86425,
+          44.09548
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-18-warren-falls-gorge",
+        "order": 18,
+        "title": "Warren Falls Emerald Gorge & Potholes",
+        "region": "Central Green Mountains & Quarries",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge & Swimming Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Mad River chutes and deep clear pools in a green schist gorge • Smooth bedrock ledges and potholes • Busy local swimming hole — go early",
+        "directions": "From Waitsfield, drive south on VT-100 for 7.2 mi past Warren village to the signed National Forest Warren Falls parking lot on the west side of VT-100 (44.09417, -72.86384), roughly 2.5 mi south of the Sugarbush Access Rd junction. Walk 0.2 mi north along the forested footpath down to the upper and lower gorge ledges.",
+        "notes": "The Mad River carves three clear emerald pools linked by folded green-schist chutes. Summer afternoons turn into a zoo with tow trucks working VT-100, so show up at 7 AM or on a crisp September weekday for quiet ledges.",
+        "gearTips": "Sticky water sandals, dry bag, towel, and quick-dry layers — the Mad River runs cold even in August.",
+        "secondaryCoords": "VT-100 trailhead parking: 44.09417, -72.86384",
+        "warning": "Strong spring hydraulics and flash surges—scout submerged rocks before jumping; VT-100 shoulder is towed.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.90039,
+          43.93479
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-19-texas-falls-hancock",
+        "order": 19,
+        "title": "Texas Falls Boiling Boulder Gorge",
+        "region": "Central Green Mountains & Quarries",
+        "category": "WATERFALL",
+        "categoryLabel": "Glacial Pothole Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Mountain brook grinding big potholes through a tight bedrock slot • Footbridge right over the cascades • Quiet 1.2-mile woods loop",
+        "directions": "From the junction of VT-100 and VT-125 in Hancock, head west on VT-125 climbing toward Middlebury Gap for 3.2 mi, then turn right onto National Forest Road 39 (Texas Falls Rd) and drive 0.4 mi to the USFS parking lot (43.93795, -72.90479). Walk 150 yards to the footbridge spanning the upper gorge, then continue along the quiet 1.2-mile loop past mossy boulders.",
+        "notes": "Named for a vanished 1840s settlement called 'Texas,' snowmelt grinds giant swirling potholes right under a wooden footbridge in a tight bedrock slot. Easy 1.2-mi woods loop that pairs cleanly with a drive over Middlebury Gap.",
+        "gearTips": "Grippy boots for the damp loop and a wide-angle lens for shooting down into the slot from the footbridge.",
+        "secondaryCoords": "USFS Texas Falls trailhead lot: 43.93795, -72.90479",
+        "warning": "USFS prohibits swimming and climbing past barriers after fatal siphon slips; Road 39 closes in winter.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.47871,
+          44.15811
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-20-millstone-hill-granite-quarries",
+        "order": 20,
+        "title": "Millstone Hill Abandoned Granite Quarries",
+        "region": "Central Green Mountains & Quarries",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Granite Quarries",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "70+ flooded 1800s granite quarries inside Barre Town Forest • 100-ft grout piles, drill-hole walls, and rusted derrick anchor pins • Big network of hiking and mountain-bike trails",
+        "directions": "From I-89 Exit 6 in South Barre, drive east on VT-63 and turn right on VT-14 South into South Barre, then turn left onto Sterling Hill Rd / Websterville Rd climbing up Millstone Hill for 2.8 mi to the public Barre Town Forest trailhead at 44 Barclay Quarry Rd (44.15651, -72.46851). Blazed trails wind past flooded pits like Grand Lookout, Canyon, and Harrington Quarries.",
+        "notes": "Barre was America's granite capital, leaving 70+ old pits filled with clear turquoise groundwater inside Barre Town Forest. Hiking and bike trails weave straight across towering waste-stone grout piles studded with rusty iron turnbuckles.",
+        "gearTips": "Hiking shoes or a mountain bike, offline Trailforks map (70+ intersections), and a camera for the pits.",
+        "secondaryCoords": "Barre Town Forest trailhead (Barclay Quarry Rd): 44.15651, -72.46851",
+        "warning": "Unfenced 100-ft quarry drops and submerged iron—never swim in pits; stay out of active Rock of Ages blasts.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.88201,
+          44.31602
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-21-camels-hump-b24-wreckage",
+        "order": 21,
+        "title": "Camel's Hump Alpine Ridge & B-24 Bomber Wreckage",
+        "region": "Central Green Mountains & Quarries",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Plane Wreck & Alpine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Wing wreckage from a 1944 B-24J Liberator just below the 4,083-ft summit • Treeless arctic-alpine summit • 6.2-mile loop",
+        "directions": "From I-89 Exit 11 in Richmond, drive south on Huntington Rd 7.1 mi through Huntington village, turn left onto Camels Hump Rd, and climb 3.4 mi of winding gravel to the Burrows Trailhead lot. Hike 2.1 mi up Burrows Trail to Hut Clearing, head south past the summit ridge junction onto the Alpine Trail, and walk 0.2 mi down through stunted spruce krummholz directly to the weathered aluminum wing sections and memorial plaque of the 1944 B-24J.",
+        "notes": "In October 1944 a B-24J bomber struck Camel's Hump's snowy west shoulder—nine crew died, while one gunner survived two freezing days. A wing section and plaque sit just below Vermont's highest undeveloped, lift-free arctic summit (4,083 ft).",
+        "gearTips": "Real wind shell, warm hat and fleece (the summit is windy year-round), 2.5 L water, poles, and microspikes October–May.",
+        "secondaryCoords": "Camel's Hump 4,083-ft Alpine Summit: 44.31840, -72.88510",
+        "warning": "Stay on bare rock above treeline and leave B-24 memorial pieces untouched; mud closures Apr–May; cold storms.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.06261,
+          43.90421
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-22-falls-of-lana-silver-lake",
+        "order": 22,
+        "title": "Falls of Lana & Silver Lake Backcountry",
+        "region": "Central Green Mountains & Quarries",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Cascade & Lake",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft tiered cascade on Sucker Brook below Mount Moosalamoo • Trail continues 1.4 mi past the falls to motorless Silver Lake • Walk-in USFS tent sites at the lake",
+        "directions": "From US-7 in Salisbury (between Middlebury and Brandon), turn east onto VT-53 toward Lake Dunmore and drive 4.5 mi to the signed Falls of Lana / Silver Lake parking pullout on the east side of VT-53 (43.90511, -73.06281) just south of Branbury State Park. Hike 0.7 mi uphill alongside Sucker Brook's lower plunge pools and upper canyon flumes, or continue another 0.9 mi to secluded Silver Lake.",
+        "notes": "Silver Lake's outflow tumbles 100 ft down a twisting quartzite gorge into calm pools near the trailhead—just watch slick rock near the upper canyon edge. Most hikers turn back early, so push 1.4 mi up to motorless Silver Lake and Rattlesnake Point.",
+        "gearTips": "Water filter and bear-hang cord if camping at Silver Lake; lugged boots for wet roots and the gorge overlooks.",
+        "secondaryCoords": "VT-53 trailhead lot: 43.90511, -73.06281",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.29458,
+          44.29648
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-23-owls-head-groton-shelter",
+        "order": 23,
+        "title": "Owl's Head Stone Shelter & Kettle Pond Cliffs",
+        "region": "Central Green Mountains & Quarries",
+        "category": "OVERLOOK",
+        "categoryLabel": "CCC Cliff Shelter & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "CCC fieldstone shelter (1934) on bare granite ledges • View over Kettle Pond, Lake Groton, and on to the White Mountains • 26,000-acre Groton State Forest",
+        "directions": "From US-2 in Marshfield (east of Montpelier), turn south onto VT-232 entering Groton State Forest and drive 4.2 mi to Lanesboro Rd (unpaved) on the left. Follow Lanesboro Rd 1.1 mi up to the Owl's Head parking lot (44.29811, -72.29488) and hike the steep, stone-stepped 0.3-mi spur — or take the 3.6-mi Osmore Pond / Kettle Pond trail loop — to the granite summit.",
+        "notes": "Built by the CCC in 1934 atop 1,958-ft bare granite ledges, this cozy fieldstone shelter overlooks Kettle Pond, Lake Groton, and the distant White Mountains. Pair it with Spruce Mountain Fire Tower six miles southwest for a full day.",
+        "gearTips": "Hiking shoes, a wind layer for the open ledge, and a headlamp for sunrise over Franconia Ridge.",
+        "secondaryCoords": "Owl's Head upper lot: 44.29811, -72.29488 • Spruce Mountain Fire Tower: 44.23427, -72.35481",
+        "warning": "Lanesboro Rd closes roughly mid-Oct–Memorial Day (adds 1.5-mi walk/ski); unguarded cliff edges by shelter.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.93511,
+          43.98673
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-24-skylight-pond-breadloaf",
+        "order": 24,
+        "title": "Skylight Pond & Breadloaf Wilderness Shelter",
+        "region": "Central Green Mountains & Quarries",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "High Alpine Tarn & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Small mountain pond at about 3,400 ft in the Breadloaf Wilderness • Skyline Lodge, an enclosed GMC shelter with a porch over the water • About 5 miles round trip, roughly 1,500 ft of gain",
+        "directions": "From VT-125 in Ripton (just east of the Bread Loaf campus), turn north onto gravel Natural Turnpike Rd (USFS Rd 59) and drive 2.7 mi to the signed Skylight Pond Trailhead pullout on the right. Climb steadily about 2.5 mi (~1,500 ft) on switchbacks up an old woods road, cross the Long Trail at the ridge col, and drop briefly to Skylight Pond.",
+        "notes": "Tucked at 3,400 ft off the Long Trail amid spruce, boulders, and bog mats, Skyline Lodge is one of VT's finest enclosed shelters—waking to dawn mist off its porch is unbeatable. Natural Turnpike Rd closes Dec–spring thaw (max 10 per group).",
+        "gearTips": "Tent as backup (the lodge fills in thru-hiker season), water filter, a 20–30°F bag, bear-hang kit, and cash for the GMC caretaker fee in season.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.11151,
+          43.00621
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-25-glastenbury-fayville-ghost-town",
+        "order": 25,
+        "title": "Glastenbury & Fayville Ghost Logging Village",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Wilderness",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Cellar holes of the vanished logging and charcoal towns of Glastenbury and Fayville • Middle of the roadless 'Bennington Triangle' • Old kiln sites, rail grades, and slag",
+        "directions": "From US-7A in East Arlington, head east on East Arlington Rd / Old Mill Rd toward Kelley Stand Rd and access Forest Service Trail #374 (Fayville Trail start near 43.01431, -73.10472) along Warm Brook—or approach the southern ghost-town slopes from 449 North Branch St in Bennington (42.89021, -73.16751) hiking east into Green Mountain National Forest.",
+        "notes": "Once home to 240 loggers, brick charcoal kilns, and a Bennington trolley line until an 1898 flood wrecked it, Glastenbury holds under 10 people across 44 square miles today. Rail spikes, cellars, and 1940s 'Bennington Triangle' lore linger.",
+        "gearTips": "Offline USFS topo and a compass (no cell service, faint overgrown grades), waterproof boots for boggy crossings, and an emergency bivy.",
+        "secondaryCoords": "Fayville Trail #374 access: 43.01431, -73.10472 • North Branch St TH: 42.89021, -73.16751",
+        "warning": "Remote blowdown country with fast weather—leave your exact route plan; respect posted private inholdings.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.07171,
+          42.97781
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-26-glastenbury-mountain-tower",
+        "order": 26,
+        "title": "Glastenbury Mountain Fire Tower & Goddard Shelter",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wilderness Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Climbable 1927 steel fire tower on 3,748-ft Glastenbury Mountain • Goddard Shelter just below the summit • Roughly 20-mile round trip",
+        "directions": "From Bennington, drive east on VT-9 for 4.5 mi into Woodford, then turn left onto Harbour Rd (Old Harbour Rd) and park strictly on the municipal water-tank side at the designated pullout (42.89451, -73.08502; opposite side is private). Hike north on the Bald Mountain–Woodford Trail and West Ridge Trail to join the Long Trail / Appalachian Trail, pushing 10 miles north to Goddard Shelter (42.97411, -73.07171) and the summit fire tower.",
+        "notes": "As far from pavement as the southern New England AT gets: this 20-mi round trip tops out at a climbable 1927 fire tower sweeping across southern VT, Mt. Greylock, and the Taconics. Most backpackers overnight just below at Goddard Shelter.",
+        "gearTips": "Overnight backpacking kit (it's a very long day hike), water filter for the spring near Goddard Shelter, warm wind layer, and offline GPS track.",
+        "secondaryCoords": "Harbour Rd water-tank trailhead: 42.89451, -73.08502 • Goddard Shelter: 42.97411, -73.07171",
+        "warning": "Park ONLY on Harbour Rd's water-tank side (opposite side tows); stay off the steel tower in storms or ice.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.93955,
+          43.42896
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-27-white-rocks-ice-beds",
+        "order": 27,
+        "title": "White Rocks Quartzite Cliffs & Summer Ice Beds",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "SCENIC",
+        "categoryLabel": "Quartzite Talus & Ice Beds",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Pale Cheshire quartzite cliffs above a huge boulder talus field • Shaded crevices that hold ice into July • Cliff-top overlook above Wallingford",
+        "directions": "From US-7 in Wallingford (9 mi south of Rutland), turn east onto VT-140 for 2.1 mi, then turn right onto Sugar Hill Rd / FR 52 into the White Rocks Picnic Area lot (43.45131, -72.94291). Hike 1.1 mi south on the Ice Beds Trail straight into the chilled white quartzite talus amphitheater, then climb 1.2 mi up the Keewaydin / White Rocks Trail to the sheer 2,660-ft pale cliff overlook above Wallingford.",
+        "notes": "Winter cold sinks deep beneath fridge-sized Cheshire quartzite blocks here, pouring chilled air out of shaded cracks even on hot July afternoons—don't crawl under shifting talus, and note the picnic road closes in winter. Add the cliff overlook.",
+        "gearTips": "Ankle-supporting boots for the talus, a light fleece if you hang around the ice beds, and a headlamp for looking into the cracks.",
+        "secondaryCoords": "White Rocks Picnic Area & Ice Beds Trailhead: 43.45131, -72.94291",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.95601,
+          43.40021
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-28-little-rock-pond-lt",
+        "order": 28,
+        "title": "Little Rock Pond Wilderness Shelter",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Glacial Pond & Shelter",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear 18-acre pond ringed by quartzite ledges • Long Trail/AT shelter plus tent platforms • Easy 2-mile approach",
+        "directions": "From US-7 in Danby/Mount Tabor, turn east onto Brooklyn Rd / Forest Road 10 (National Forest access road), drive 1.8 mi east, and park in the signed Long Trail / Appalachian Trail parking lot on the north side of FR 10. Hike 2.0 mi north along gently climbing forested switchbacks directly to the rock-lined southern shore of Little Rock Pond.",
+        "notes": "An easy 2-mi stroll reaches this clear 18-acre quartzite-rimmed pond with a tiny rocky island and refreshing summer swim. Camp only at the Long Trail shelter or numbered pads (north shore fills early Fridays; FR 10 closes in winter).",
+        "gearTips": "Water filter, bear-hang kit (bears are active along the AT corridor), cash for the GMC caretaker fee in summer, and a tent or hammock.",
+        "secondaryCoords": "Little Rock Pond Shelter: 43.39839, -72.95555",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.92845,
+          43.35404
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-29-old-job-big-branch-ruins",
+        "order": 29,
+        "title": "Old Job Ghost Logging Camp & Big Branch Gorge",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Logging Camp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Site of Silas Griffith's 1890s 'Old Job' logging camp, now inside Big Branch Wilderness • Rusted boilers, stone dam abutments, and old rail grades • Lean-to beside Big Branch",
+        "directions": "From US-7 in Mount Tabor (just south of Danby), head east onto Brooklyn Rd which becomes unpaved USFS Forest Road 10 climbing into the Green Mountain National Forest. Follow FR 10 roughly 3.8 mi, then turn right onto rough seasonal USFS Road 30 and continue to the signed Old Job Trailhead lot on the right (43.34268, -72.92872). Hike 1.2 mi north along the grassy logging grade past cellar stones directly to Old Job Shelter.",
+        "notes": "Vermont's first millionaire, Silas Griffith, ran steam sawmills, boardinghouses, and narrow-gauge logging trains in this basin in the 1890s. Now reclaimed inside Big Branch Wilderness, rusty boilers and dam stones line clear brook-trout pools.",
+        "gearTips": "High-clearance vehicle for rutted Forest Road 30, waterproof boots for unbridged crossings, a fly rod, and offline USFS maps.",
+        "secondaryCoords": "Old Job Trailhead on USFS Rd 30: 43.34268, -72.92872",
+        "warning": "Forest Rds 10 & 30 close winter/mud season; Big Branch surges fast after heavy rain; leave historic iron.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.96428,
+          43.84479
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-30-mount-horrid-great-cliff",
+        "order": 30,
+        "title": "Mount Horrid Great Cliff & Brandon Gap",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sheer Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "p. 30",
+        "accessLevel": "Open / Public",
+        "highlights": "400-ft cliff dropping into Brandon Gap • Short, steep 1.6-mile Long Trail climb from the 2,170-ft pass • Peregrine falcon nesting cliff and view down the Rochester valley",
+        "directions": "From US-7 in Brandon (or VT-100 in Rochester), climb steep, twisting VT-73 to the 2,170-ft height-of-land at Brandon Gap and pull into the signed Long Trail parking area on the north side of the highway (43.83980, -72.96700). Hike north on the white-blazed Long Trail 0.8 mi steeply up boulder ledges and roots, then take the short marked east spur out to the edge of the Great Cliff.",
+        "notes": "Barely a mile up the Long Trail from Brandon Gap, the wooded crest breaks off abruptly at a 400-ft overhanging wall peering straight down on VT-73 and east toward the Whites. Push another 0.4 mi north for Mount Horrid's wooded summit.",
+        "gearTips": "Lugged boots (wet schist slabs on the last pitch), binoculars for peregrines after the August reopening, and a wind layer for gusts through the gap.",
+        "secondaryCoords": "Brandon Gap Long Trail Parking (VT-73): 43.83980, -72.96700 | Mount Horrid Summit: 43.85040, -72.96700",
+        "warning": "Seasonal peregrine closure (typically Mar 15–Aug 1) shuts the cliff spur; sheer 400-ft unfenced drop.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.5173,
+          43.2085
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-31-brockways-mills-gorge",
+        "order": 31,
+        "title": "Brockways Mills Granite Gorge & Rail Trestle",
+        "region": "Southern Vermont & Somerset",
+        "category": "WATERFALL",
+        "categoryLabel": "Granite Gorge & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow 70-ft granite slot cut by the Saxtons River • Railroad trestle across the top of the gorge • Ledge cascades, potholes, and 1800s mill abutments",
+        "directions": "From I-91 Exit 6 near Bellows Falls/Rockingham, drive north on US-5 briefly then west on VT-103 for 3.6 mi toward Chester. Turn left (south) onto Brockways Mills Rd just before the bridge, cross the narrow metal bridge over the gorge, and pull into the small unpaved turnout just south of it (43.20700, -72.51620; do not block driveways). Informal footpaths follow the rim and drop to the lower ledges — go carefully.",
+        "notes": "Completely hidden just off VT-103, the Saxtons River plunges into a tight 70-ft granite slot spanned by the Green Mountain Railroad trestle. Mossy 1800s wool and grist mill walls cling to the canyon ledges—April snowmelt roars.",
+        "gearTips": "Grippy shoes for slick ledges, a wide-angle lens to get the trestle and gorge together, and a dry bag in summer.",
+        "secondaryCoords": "Brockways Mills Rd Gorge Pullout: 43.20700, -72.51620",
+        "warning": "Never walk the active railroad trestle; unfenced 70-ft cliffs, strong spring undertow, and private parcels.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.96401,
+          43.51602
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-32-clarendon-gorge-bridge",
+        "order": 32,
+        "title": "Clarendon Gorge Suspension Bridge",
+        "region": "Green Mountain NF & Glastenbury",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon & Suspension Bridge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Cable suspension footbridge high over a bedrock gorge • Mill River chutes between carved rock walls • Appalachian Trail / Long Trail crossing",
+        "directions": "From the junction of US-7 and VT-103 just south of Rutland, drive southeast on VT-103 for 2.3 mi into Clarendon and pull into the marked Appalachian/Long Trail parking lot on the right side of the highway. Walk 150 yards south on the white-blazed trail to the suspension bridge over the Mill River.",
+        "notes": "Dropping straight out of sight yards off VT-103, this swaying AT/LT cable suspension footbridge looks straight down at Mill River chutes cutting carved bedrock walls. Want a leg-burner? Continue southbound 1.8 mi up toward Beacon Hill.",
+        "gearTips": "Grippy boots if scrambling down side paths to the lower ledges, camera, and microspikes in icy shoulder seasons.",
+        "secondaryCoords": "",
+        "warning": "Don't bounce or crowd the suspension bridge; wet steep rock and deadly fast Mill River water at high flow.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.94773,
+          42.98123
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-33-somerset-reservoir-backcountry",
+        "order": 33,
+        "title": "Somerset Reservoir & Ghost Town Shoreline",
+        "region": "Southern Vermont & Somerset",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Remote Reservoir",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,600-acre undeveloped reservoir in a town with essentially no residents • 9.5-mile rough forest road keeps the crowds down • Boat-in coves and nesting loons",
+        "directions": "From VT-9 roughly 5 mi west of Wilmington (or 2.1 mi east of the VT-8 junction in Searsburg), watch for the easy-to-miss turn north onto Somerset Rd (USFS Forest Road 71). Drive 9.5 mi north on the bumpy gravel road past Somerset Dam to the southern boat launch and picnic turnaround.",
+        "notes": "A giant 1913 earth-fill dam drowned the logging village of Somerset, leaving a 1,600-acre cottage-free, powerline-free reservoir in an empty town. Launch at sunrise to glide past spruce islands while ospreys and eagles hunt.",
+        "gearTips": "High-clearance vehicle for washboard and potholes on FR 71, canoe or kayak with PFD, bear-safe food storage, and offline maps (no cell service).",
+        "secondaryCoords": "Somerset Dam & South Boat Launch: 42.97334, -72.94265",
+        "warning": "Somerset Rd closes roughly Dec–mid-May; fierce winds whip whitecaps down the 5-mi lake—hug shore.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.02944,
+          43.11306
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-34-lye-brook-falls",
+        "order": 34,
+        "title": "Lye Brook Falls 125-Foot Cascade",
+        "region": "Southern Vermont & Somerset",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "125-ft stepped cascade, one of Vermont's tallest • Inside the 18,000-acre Lye Brook Wilderness • 2.3-mile hike on an old logging railroad grade",
+        "directions": "From US-7 in Manchester Center, drive 0.25 mi east on VT-11/VT-30, turn right (south) onto East Manchester Rd for 1.0 mi, turn left onto Glen Rd just before the overpass, and bear right onto Lye Brook Access Rd to the USFS lot (43.15894, -73.04117). Hike 2.3 mi south up the old logging railroad grade climbing steadily into Lye Brook Wilderness directly to the 125-foot terraced waterfall.",
+        "notes": "Following an old logging railroad grade 2.3 mi into Lye Brook Wilderness, you reach one of VT's tallest stepped cascades (125 ft)—mind slick mossy quartzite at the base and stay off the top lip. Roars in May melt and freezes blue in January.",
+        "gearTips": "Waterproof boots for rocky stream crossings, a rain shell for spray, and microspikes or crampons for a winter visit.",
+        "secondaryCoords": "Lye Brook Access Rd Trailhead: 43.15894, -73.04117 | Remote Bourn Pond Shelter: 43.10621, -73.00231",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.92517,
+          43.08617
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-35-stratton-pond-fire-tower",
+        "order": 35,
+        "title": "Stratton Mountain Fire Tower & Stratton Pond",
+        "region": "Southern Vermont & Somerset",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Tower & Pond",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Summit where James P. Taylor conceived the Long Trail (1909) and Benton MacKaye the Appalachian Trail (1921) • Climbable 1934 steel fire tower at 3,940 ft • Stratton Pond backcountry below",
+        "directions": "From VT-100 in West Wardsboro, take Stratton-Arlington Rd (unpaved Kelley Stand Rd / USFS FR 6) west 7.4 mi to the signed Long Trail / Appalachian Trail crossing lot. Hike north 3.8 mi steadily up through spruce forest to the steel fire tower on Stratton's wooded summit, or continue 2.8 mi further north to the shelter and swim rocks at Stratton Pond (43.10050, -72.96389).",
+        "notes": "Skip the north-side ski lifts and hike from Kelley Stand Rd (closed Dec–mid-May) to the 3,940-ft peak where both the Long Trail and AT were conceived. Its 1934 fire tower (skip in lightning/ice) overlooks Somerset, Greylock, and Monadnock.",
+        "gearTips": "High-clearance vehicle for seasonal Kelley Stand Rd, a wind jacket for the cab, water filter, and overnight gear if looping to Stratton Pond.",
+        "secondaryCoords": "Stratton Pond Wilderness Shelter: 43.10050, -72.96389",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.94439,
+          43.04396
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-36-grout-pond-kelly-stand",
+        "order": 36,
+        "title": "Grout Pond & Kelly Stand Backcountry Camps",
+        "region": "Southern Vermont & Somerset",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Hike-In & Paddle-In Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "84-acre high-elevation pond ringed by walk-in and canoe-in tent sites • No motors; red spruce and loons • Off Kelley Stand Rd",
+        "directions": "From VT-100 in West Wardsboro, follow Stratton-Arlington Rd (Kelley Stand Rd) west 6.2 mi (or drive east 9.5 mi from East Arlington over the unpaved pass midpoint at 43.05361, -73.01641) to the signed Grout Pond Recreation Area entrance on the south side. Park at the USFS day-use/overnight lot (43.04553, -72.95457) and walk or paddle 0.3 to 1.2 mi to the shoreline tent sites.",
+        "notes": "Perched above 2,200 ft amid red spruce, tamarack, and bog shoreline, motor-free Grout Pond feels pure North Woods rather than southern Vermont ski country. Walk-in and paddle-in tent sites guarantee zero generators and mirror-calm dawns.",
+        "gearTips": "Some sites are reservable on Recreation.gov and some are first-come — check before summer weekends. Bring a canoe/kayak, bear-hang bag, and warm night layers.",
+        "secondaryCoords": "Grout Pond USFS parking: 43.04553, -72.95457 • Kelley Stand Rd pass: 43.05361, -73.01641",
+        "warning": "Kelley Stand Rd closes to vehicles in winter (ski-in only); zero cell service—pack out every scrap of trash.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.76343,
+          43.13758
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-37-hamilton-falls-west-river",
+        "order": 37,
+        "title": "Hamilton Falls & Abandoned West River Railbed",
+        "region": "Southern Vermont & Somerset",
+        "category": "WATERFALL",
+        "categoryLabel": "125-Foot Gorge Cascade",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "125-ft terraced waterfall on Cobb Brook • Approach on the 1880 West River Railroad grade • Big spring whitewater below Ball Mountain Dam",
+        "directions": "From VT-30 in Jamaica village, turn east onto Depot St / Salmon Hole Ln into Jamaica State Park (small seasonal parking fee; or park outside gate off-season). Hike 1.8 mi north along the flat abandoned West River Railroad bed hugging the river bend, then turn left uphill onto the blue-blazed Hamilton Falls Trail for 1.2 mi climbing directly to the timber viewing platform overlooking the cascade.",
+        "notes": "Walk the flat 1880 West River Railroad grade—nicknamed '36 Miles of Trouble' before the 1927 flood washed out its bridges—straight toward Cobb Brook's 125-ft dark-rock staircase and lively spring whitewater.",
+        "gearTips": "Sturdy shoes for the steep climb off the railbed, a polarizing filter, and a rain shell in snowmelt season.",
+        "secondaryCoords": "Lower trail junction near falls: 43.13616, -72.76217",
+        "warning": "No swimming or climbing the slick 125-ft chute (multiple fatalities); Ball Mountain Dam releases swell river.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.85511,
+          43.09702
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-38-pikes-falls-chute",
+        "order": 38,
+        "title": "Pikes Falls Emerald Rock Chute",
+        "region": "Southern Vermont & Somerset",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Chute & Pool",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "18-ft bedrock chute into a clear mountain pool • Smooth rock terraces off a dirt Windham County road • Local swimming spot",
+        "directions": "From VT-30 in Jamaica (or Rawsonville), turn south onto VT-100 South for 1.5 mi, then turn right onto gravel Pikes Falls Rd climbing west toward Stratton for 2.9 mi. Watch on the left for a small dirt pull-off along the brook (43.09802, -72.85276) and hike 0.15 mi down the rooty hemlock slope to the rock chute and plunge pool.",
+        "notes": "Tucked off a dirt Windham County lane (never block narrow driveways on residential Pikes Falls Rd), cold runoff blasts down a smooth 18-ft diagonal bedrock chute into a deep emerald pool—mind slick submerged rocks after rain. Great post-hike plunge.",
+        "gearTips": "Grippy sandals or trail shoes for the steep bank, dry bag, and towel. Pull-off holds only 5–6 cars.",
+        "secondaryCoords": "Pikes Falls Rd gravel pullout: 43.09802, -72.85276",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.91461,
+          42.79361
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-39-harriman-glory-hole-spillway",
+        "order": 39,
+        "title": "Harriman Reservoir 'Glory Hole' Spillway",
+        "region": "Southern Vermont & Somerset",
+        "category": "SCENIC",
+        "categoryLabel": "Engineering Oddity & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "160-ft-wide concrete 'morning glory' bell-mouth spillway, largest of its kind in the US when built in 1924 • Drops about 180 ft through bedrock • Odd, quiet engineering stop above the Deerfield Valley",
+        "directions": "From VT-9 in Wilmington, drive south on VT-100 for 6.4 mi into Whitingham, then turn right onto Dam Rd / Readsboro Rd following brown recreation signs 1.8 mi down to the signed Harriman Dam / Glory Hole Overlook pullout just north of the 200-foot earthen dam. Walk up to the fenced overlook looking straight down into the concrete funnel.",
+        "notes": "Built in 1924 as America's largest 'morning glory' bell-mouth spillway, this 160-ft concrete funnel can swallow 35,000 cfs straight down 180 ft through bedrock. Dry most of the year, it spills dramatically when full in late April or early May.",
+        "gearTips": "Long or wide lens for spring overflow; dirt shoreline roads and the Hoot, Toot & Whistle trail are nearby.",
+        "secondaryCoords": "",
+        "warning": "Extreme intake hazard: stay outside fences and keep boats far outside the buoyed spillway exclusion ring.",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.00038,
+          42.80814
+        ]
+      },
+      "properties": {
+        "id": "vt-ag-40-dutch-hill-ghost-ski-area",
+        "order": 40,
+        "title": "Dutch Hill Abandoned Ski Area",
+        "region": "Southern Vermont & Somerset",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Ski Area & Glades",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Ski area that ran 1944–1985, now national forest backcountry ski terrain • Rusted T-bar towers, concrete lift footings, and hand-cut hardwood glades • Public Green Mountain National Forest land",
+        "directions": "From the junction of VT-9 and VT-8 in Searsburg, drive south on VT-8/VT-100 for 5.2 mi into the quiet hamlet of Heartwellville (Readsboro). Park in the signed Dutch Hill Backcountry Ski / Green Mountain National Forest gravel lot on the west side of VT-100 directly across from the old base clearing, and hike or skin 1.1 mi up historic Windmill and Yankee Doodle trails to the 2,470-foot summit.",
+        "notes": "Shuttered in 1985 and grown back to birch and maple, this national forest hillside now hosts volunteer-cleared backcountry ski glades alongside rusted T-bar towers and warming-hut ruins—unpatrolled winter terrain, so carry self-rescue gear.",
+        "gearTips": "Touring skis or snowshoes in winter (no lifts), boots in fall for foliage views over the Hoosac and Green Mountain ridges.",
+        "secondaryCoords": "Heartwellville Base Lot (VT-100): 42.80991, -73.01471",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Vermont)",
+        "stateCode": "vt"
+      }
+    }
+  ]
+}

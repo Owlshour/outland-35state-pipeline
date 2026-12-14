@@ -1,0 +1,1411 @@
+{
+  "type": "FeatureCollection",
+  "name": "co_adventure_guide",
+  "metadata": {
+    "title": "Outland Colorado Adventure Guide",
+    "stateCode": "co",
+    "pinCount": 48,
+    "source": "Outland Backcountry Research — Colorado",
+    "regions": [
+      "San Juan Mountains",
+      "Sawatch / Collegiate / Leadville",
+      "Flat Tops / Northwest / Dinosaur",
+      "Front Range / Sangre de Cristo",
+      "Western Slope / Uncompahgre / Canyons of the Ancients"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.36204,
+          37.8691
+        ]
+      },
+      "properties": {
+        "id": "co-ag-01-carson-ghost-town",
+        "order": 1,
+        "title": "Carson Ghost Town (Wager Gulch)",
+        "region": "San Juan Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Straddles the 11,600-ft Continental Divide with standing 1880s log cabins • Way fewer people than Animas Forks; looks down into Lost Trail Creek • 1880s silver/gold camp sitting right on open alpine tundra",
+        "directions": "From Lake City, head south on CO-149 for 2.1 mi and turn right onto County Road 30 (Alpine Loop / Cinnamon Pass Rd) past Lake San Cristobal. Follow CR 30 up the Lake Fork for 10.6 mi to the signed Wager Gulch turnoff on the left (CR 36 / BLM 3308). Climb the steep, rocky switchbacks of Wager Gulch for 4.2 mi to the collapsed timber mills and cabins lining the Continental Divide saddle.",
+        "notes": "Split into Old Carson (Atlantic side) and New Carson (Pacific side) in 1881 so miners could dodge winter drifts. Timber cabins and rusted boilers still sit on open tundra; late July through September brings wildflowers and dry roads.",
+        "gearTips": "True 4WD with low range, skid plates, sturdy lug tires, warm windproof layers for 11,600 ft, and offline topo maps.",
+        "secondaryCoords": "Wager Gulch turnoff from CR 30: 37.90195, -107.38210",
+        "warning": "Private mining claims mix with BLM land—stay on public lanes and watch for open shafts.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.57471,
+          37.91205
+        ]
+      },
+      "properties": {
+        "id": "co-ag-02-sound-democrat-mill",
+        "order": 2,
+        "title": "Sound Democrat Mill & Placer Gulch",
+        "region": "San Juan Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stamp Mill",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Multi-story 1906 wooden mill still standing high in the basin • Up Placer Gulch, a short detour most Animas Forks traffic skips • Intact ore tramway towers and alpine cirque backdrop",
+        "directions": "From Silverton, drive northeast on County Road 2 (Animas River Rd) toward Eureka and Animas Forks for 9.3 mi to the Placer Gulch junction (CR 9) just past the old Eureka townsite. Turn left onto Placer Gulch and climb 2.8 mi up loose scree and narrow shelf switchbacks; the massive weathered timber mill rises directly beside the track near the head of the basin.",
+        "notes": "Built in 1906 to mill Silver Queen ore, this stabilized wood-and-iron mill sits up quiet Placer Gulch while crowds pile into Animas Forks. Late afternoon sun lights up the iron-stained slopes behind it in near silence.",
+        "gearTips": "High-clearance 4WD, strong brakes for the descent, camera with wide-angle lens, and rain shell for fast-moving afternoon thunderstorms.",
+        "secondaryCoords": "Eureka / Placer Gulch Junction (CR 2): 37.87972, -107.56506",
+        "warning": "Stay outside fenced mill ruins and nearby mine openings; snow usually lingers into July.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.69644,
+          37.91466
+        ]
+      },
+      "properties": {
+        "id": "co-ag-03-yankee-girl-mine",
+        "order": 3,
+        "title": "Yankee Girl Mine & Red Mountain District",
+        "region": "San Juan Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mine Headframe",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 3",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Leaning four-story timber shaft house against rust-red peaks • Produced millions in high-grade silver-copper ore in the 1880s • Surrounded by ghost cabins, rail grades, and iron-stained tailings",
+        "directions": "From Ouray, drive south on US-550 (Million Dollar Highway) for 11.4 mi toward Red Mountain Pass to the signed Red Mountain Mining District overlook and Ouray County Road 31 turnoff on the left (east). Follow the dirt grade of CR 31 for 0.6 mi past the historic Guston townsite ruins to the public viewing pullout overlooking the Yankee Girl shaft house.",
+        "notes": "An 1882 deer hunt turned up silver-copper ore so rich it shipped straight to smelters on Otto Mears' rail line. Morning light from US-550 or CR 31 fires up the rust-orange cliffs behind the preserved leaning shaft house.",
+        "gearTips": "High-clearance AWD or 4WD for CR 31, sturdy boots for rocky tailings, and telephoto lens to photograph details without crossing boundary lines.",
+        "secondaryCoords": "US-550 Red Mountain Overlook turnoff: 37.91542, -107.70215",
+        "warning": "Private claims and deep vertical shafts surround the site—obey boundary signs and stay out of adits.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.78417,
+          37.87891
+        ]
+      },
+      "properties": {
+        "id": "co-ag-04-wheeler-geologic-area",
+        "order": 4,
+        "title": "Wheeler Geologic Area",
+        "region": "San Juan Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Badlands & Hoodoos",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Maze of white-and-ochre volcanic tuff spires at 11,900 ft • Colorado's first National Monument (1908), later de-designated for remoteness • Guarded by 14 miles of gnarly mud-bog and boulder 4WD track",
+        "directions": "From Creede, drive southeast on CO-149 for 7.3 mi and turn left (northeast) onto Forest Road 600 (Pool Table Rd). Drive 9.8 mi on graded dirt up to Hanson's Mill Trailhead, where standard vehicles must stop and hike 7 mi via East Bellows Trail #790. High-clearance 4WD rigs can continue 14 mi further on brutal, boulder-strewn FR 600 (allow 2.5–3 hours one way) to the Wheeler backcountry parking area, then walk 0.5 mi to the amphitheater.",
+        "notes": "These white volcanic tuff spires look surreal rising out of dark spruce. The 14-mile jeep slog weeds out casual traffic, so you often get the 1930s log shelter to yourself—camp outside the boundary on Rio Grande NF.",
+        "gearTips": "Lifted 4WD with lockers/mud tires, tow strap, saw for deadfall, extra fuel, and full backpacking gear if hiking from Hanson's Mill.",
+        "secondaryCoords": "Hanson's Mill 2WD Trailhead: 37.81335, -106.73721",
+        "warning": "FR 600 holds deep mud and snow until July; no camping or fires inside the formation boundary.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.9475,
+          37.5085
+        ]
+      },
+      "properties": {
+        "id": "co-ag-05-rainbow-hot-springs",
+        "order": 5,
+        "title": "Rainbow Hot Springs",
+        "region": "San Juan Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Rock-ringed 102°F–106°F pools beside the West Fork, inside the Weminuche Wilderness • 5.3-mi trail from West Fork TH (longer while FR 648 flood closure stays active) • Icy San Juan River plunge pools right beside the hot tubs",
+        "directions": "From Pagosa Springs, drive east on US-160 toward Wolf Creek Pass for 14.5 mi to Forest Road 648 (West Fork Rd). CRITICAL 2026 UPDATE: Severe flooding washed out bridges and USFS Forest Order 02-13-06-25-19 closed West Fork Bridge and FR 648 to motor vehicles through Dec 31, 2028 (unless rescinded)—check Pagosa Ranger District before going, as walking from the US-160 gate adds ~2.5 mi each way to the official 5.3-mi one-way West Fork Trail (#561) hike.",
+        "notes": "Twin rock-ringed pools settle around 102–106°F from July to October once spring runoff drops (May–June floods the lower tub cold). The road closure keeps day-hikers thin—backpack in for a quiet soak under dark skies.",
+        "gearTips": "Water shoes for slippery river rock and creek crossings, headlamp for dusk hikes out, microfiber towel, bear hang or canister, and water filter.",
+        "secondaryCoords": "West Fork Trailhead (FR 648): 37.44425, -106.90312",
+        "warning": "FR 648 flood closure remains active (check Pagosa USFS); no soap and camp 100+ ft from water.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.11758,
+          37.74694
+        ]
+      },
+      "properties": {
+        "id": "co-ag-06-geyser-warm-spring",
+        "order": 6,
+        "title": "Geyser Warm Spring (Dunton)",
+        "region": "San Juan Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Geyser & Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Colorado's only true cold-water geyser, surging every 30 to 40 minutes • Milky blue-green soaking pool in aspen and fir • Free National Forest soak, a couple miles from the pricey Dunton resort",
+        "directions": "From Dolores, drive northeast on CO-145 for 11.8 mi and turn left onto West Dolores River Rd (Forest Road 535 / CR 38). Follow FR 535 north along the river for 17.5 mi (passing Burro Bridge Campground) to the signed Geyser Spring Trailhead pullout on the right, roughly 2 mi south of Dunton. Hike 1.4 mi south up Trail #643 through aspen groves to the steaming travertine basin.",
+        "notes": "This rare cold-water geyser burps up milky 82°F mineral water every half hour like lukewarm club soda. It sits on public San Juan NF land just past Dunton—an easy soak after driving Bolam Pass or camping the West Dolores.",
+        "gearTips": "Swimsuit, quick-dry towel, sandals for sharp travertine crust, and bug spray in early summer.",
+        "secondaryCoords": "Geyser Spring Trailhead (FR 535): 37.75833, -108.12008",
+        "warning": "Heavy CO2 gas pools above the water on calm days—keep your head up and never submerge your face.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.84668,
+          37.88463
+        ]
+      },
+      "properties": {
+        "id": "co-ag-07-alta-lakes-ghost-town",
+        "order": 7,
+        "title": "Alta Ghost Town & Alta Lakes Camp",
+        "region": "San Juan Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Ghost Town & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Weathered 1877 silver camp and historic boardinghouse below Palmyra Peak • Secluded 11,300-ft glacially carved lakes with free designated camp pads • Site of the world's first long-distance AC power transmission line",
+        "directions": "From Telluride, drive south on CO-145 past Mountain Village for 5.4 mi and turn left (east) onto Alta Lakes Road (Forest Road 632) right near the highway bend. Climb 3.9 mi up the narrow, rocky shelf road past the leaning cabins and boardinghouse of Alta Ghost Town, then continue 0.4 mi further to the dispersed USFS campsites encircling the three Alta Lakes.",
+        "notes": "Tesla and Westinghouse sent the world's first long-distance AC power 2.6 miles up here in 1891 to run the stamp mill. Calm mornings mirror Palmyra Peak across the clear lakes, with cutthroat cruising the shallows.",
+        "gearTips": "High-clearance AWD/4WD for rough bedrock ledges on FR 632, cold-weather sleeping bag even in August, fly rod, and leveling blocks.",
+        "secondaryCoords": "Alta Ghost Town ruins: 37.88583, -107.85167",
+        "warning": "Narrow shelf road with few pullouts; use numbered pads (snowbound to late June) and respect private cabins.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.77735,
+          37.97251
+        ]
+      },
+      "properties": {
+        "id": "co-ag-08-governor-basin-virginius",
+        "order": 8,
+        "title": "Governor Basin & Virginius Mine",
+        "region": "San Juan Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Alpine Basin & Ruins",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "12,000-ft glacial cirque ringed by ragged 13ers • Clinging cliffside ruins of the Virginius and Mountain Top silver mines • Far less traffic than adjacent Yankee Boy Basin",
+        "directions": "From Ouray, drive south on US-550 for 0.8 mi and turn right onto Camp Bird Road (Ouray County Road 361). Follow CR 361 up Canyon Creek for 6.5 mi past the Camp Bird Mine to the signed fork for Yankee Boy Basin; keep left onto Governor Basin Road (CR 26A / FR 853.1C). Crawl 2.6 mi up tight rock ledges and shelf switchbacks into the upper alpine amphitheater beneath Mount Emma and Gilpin Peak.",
+        "notes": "Most Ouray Jeeps veer right into Yankee Boy Basin, leaving this rougher left fork remarkably quiet. Miners worked above 12,000 feet through deadly slides—an 1883 avalanche buried the boardinghouse—and tram cables still dangle overhead.",
+        "gearTips": "High-clearance 4WD with low range and tough sidewalls, jacket for biting alpine wind, binoculars to scan cliffside mine adits and mountain goats.",
+        "secondaryCoords": "CR 26A / Governor Basin turnoff: 37.97931, -107.75899",
+        "warning": "Private claims border Revenue-Virginius—stick to CR 26A, yield uphill, and skip fenced mine portals.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.0949,
+          37.4834
+        ]
+      },
+      "properties": {
+        "id": "co-ag-09-piedra-falls",
+        "order": 9,
+        "title": "Piedra Falls",
+        "region": "San Juan Mountains",
+        "category": "WATERFALL",
+        "categoryLabel": "Volcanic Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "~40-ft falls pouring through a slot in dark volcanic rock • 20 miles of gravel from US-160, so the crowds thin out • Misty little amphitheater with dispersed camping along the forest roads",
+        "directions": "From Pagosa Springs, turn north off US-160 onto Piedra Road (Forest Road 631) near the west edge of town. Follow FR 631 north for 17.6 mi (pavement turns to gravel) and turn right onto Middle Fork Road (FR 636). Drive 2.0 mi on FR 636, then turn right onto East Toner Road (FR 637) for 0.8 mi to the Piedra Falls Trailhead parking lot; hike 0.5 mi up Trail #671 along the East Fork Piedra River.",
+        "notes": "While crowds pull off at roadside Treasure Falls, this gravel detour hides a misty volcanic amphitheater. Late May–June snowmelt shakes the canyon with spray; late September wraps FR 631/636 in golden aspen and quiet dispersed camps.",
+        "gearTips": "Grippy trail shoes for slick spray-coated basalt rocks, rain shell during peak June runoff, and camera tripod for silky water exposures.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.6198,
+          37.9205
+        ]
+      },
+      "properties": {
+        "id": "co-ag-10-poughkeepsie-gulch-lake-como",
+        "order": 10,
+        "title": "Poughkeepsie Gulch & Lake Como",
+        "region": "San Juan Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Technical 4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Technical 4WD climb featuring the steep rock ledge known as The Wall • Glacial alpine tarn at 12,200 ft ringed by 13,000-ft volcanic ridges • Direct link into Hurricane Pass, California Pass, and Engineer Pass",
+        "directions": "From Ouray, drive south on US-550 for 2.1 mi to the Mineral Creek / Engineer Pass turnoff (CR 18) on the left. Follow the rough bedrock shelf of Mineral Creek for 4.2 mi to the signed Poughkeepsie Gulch trail junction (FR 878) on the right. Climb 3.4 mi up steep ledges, creek crossings, and The Wall rock obstacle (bypass available) to emerge at the windswept turquoise basin of Lake Como.",
+        "notes": "This 1870s ore trail is the spicy detour off the Alpine Loop, climbing to a stark glacial bowl under Hurricane Peak. Even taking the Wall bypass means off-camber boulders and lingering drifts—go early to beat noon lightning.",
+        "gearTips": "Lifted 4WD with low range, rear locker strongly recommended, rock sliders, winch/recovery gear, spotter, and warm storm layers.",
+        "secondaryCoords": "Poughkeepsie Gulch lower trailhead: 37.95690, -107.62640",
+        "warning": "Technical 4WD with axle-breaking rock at The Wall; snowbound to mid-July—never run solo.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.40889,
+          38.64583
+        ]
+      },
+      "properties": {
+        "id": "co-ag-11-alpine-tunnel-palisades",
+        "order": 11,
+        "title": "Alpine Tunnel & The Palisades",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Railroad Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Highest railroad tunnel in North America when bored (11,523 ft, 1881) • 430-foot dry-laid granite retaining wall clinging to a sheer cliff • Restored telegraph office, stone enginehouse ruins, and turntable pit",
+        "directions": "From US-50 at Parlin (12 mi east of Gunnison), turn north on County Road 76 and drive 15.5 mi through Ohio City to Pitkin. Continue northeast out of Pitkin on Cumberland Pass Road (FR 765) for 5.0 mi, then turn right onto Alpine Tunnel Road (FR 839). Follow the old narrow-gauge railroad grade 7.2 mi past Sherrod Loop and across the hand-stacked stone shelf of The Palisades to the West Portal historic site.",
+        "notes": "Bored in 1881 and sealed by a 1910 cave-in, the Alpine Tunnel took 400,000 board feet of redwood timbering. With Palisades stone-wall repairs done, FR 839 reopens in summer—park short of the big portal boulder and walk to the telegraph office.",
+        "gearTips": "High-clearance 2WD/AWD or 4WD (rough rock ledges near top), sturdy boots, windbreaker, and camera for The Palisades shelf.",
+        "secondaryCoords": "The Palisades stone retaining wall: 38.62940, -106.40030",
+        "warning": "Narrow shelf along The Palisades has unguarded cliff drops and rockfall; snow clears late June.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.3466,
+          39.07714
+        ]
+      },
+      "properties": {
+        "id": "co-ag-12-interlaken-historic-resort",
+        "order": 12,
+        "title": "Interlaken Historic Resort Ruins",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Lakeside Ghost Resort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1880s resort on the far side of Twin Lakes • Walk through the empty two-story hotel, octagonal privy, and cupola cabin • Accessible only by a scenic 2.3-mile shoreline hike or kayak paddle",
+        "directions": "From the junction of US-24 and CO-82 (15 mi south of Leadville), drive west on CO-82 for 2.3 mi and turn left (south) onto Lake County Road 25 toward Twin Lakes Dam. Cross the dam and drive 0.6 mi to the Colorado Trail / Interlaken Trailhead parking area. Follow the level lakeside trail west for 2.3 mi through sage and lodgepole pine directly into the weathered resort grounds.",
+        "notes": "Silver baron James Dexter added a dance pavilion and octagonal cupola cabin here in 1883 before dam water cut off the road. Paddling across Twin Lakes at dawn before the wind picks up is the local shortcut—please stay off the fragile porches.",
+        "gearTips": "Comfortable trail shoes, sun protection, wind jacket (Twin Lakes funnels strong afternoon gusts), or touring kayak with PFD.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4321,
+          38.74352
+        ]
+      },
+      "properties": {
+        "id": "co-ag-13-mirror-lake-tincup-pass",
+        "order": 13,
+        "title": "Mirror Lake & Tincup Pass Camp",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine 4WD Lake & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Clear 10,950-ft lake just below Tincup Pass • Secluded dispersed camping and brook trout fishing above historic Tincup • Direct staging point for the rocky 12,154-ft Tincup Pass 4WD crossing",
+        "directions": "From Buena Vista, take US-24/285 south 7.5 mi to Nathrop and turn right onto Chaffee County Road 162 through St. Elmo (16.5 mi), then climb rough 4WD Tincup Pass (FR 267) 8.5 mi west over the divide—OR approach easier from the Gunnison side via Taylor Park Reservoir (CR 742) and CR 765 through Tincup townsite for 3.2 mi east to the signed Mirror Lake spur.",
+        "notes": "Glass-calm mornings reflect Mount Emma straight across the lake. Coming up from Tincup on the west is mellow enough for stock SUVs, while the St. Elmo east climb over Tincup Pass is rocky and lined with old stagecoach walls.",
+        "gearTips": "High-clearance 4WD for Tincup Pass (high-clearance 2WD/AWD from Tincup side), fly rod with dry flies, warm camp layers, and bear-safe food storage.",
+        "secondaryCoords": "Tincup Pass Summit (12,154 ft): 38.71527, -106.43447",
+        "warning": "Tincup Pass stays snowed in until early July; camp back in signed USFS pads off the shoreline.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.44083,
+          38.98472
+        ]
+      },
+      "properties": {
+        "id": "co-ag-14-winfield-clear-creek-camp",
+        "order": 14,
+        "title": "Winfield Ghost Town & Clear Creek Camp",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Ghost Town & Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Preserved 1880s silver-mining ghost town at 10,200 ft under three 14ers • Miles of free forested dispersed camping along Clear Creek Canyon • Historic schoolhouse, assay office, and trailhead to La Plata & Huron Peak",
+        "directions": "From Buena Vista, drive north on US-24 for 15.2 mi (just north of Granite) and turn left (west) onto Chaffee County Road 390 (Clear Creek Rd). Follow CR 390 west along the reservoir and up the glaciated canyon for 11.4 mi—passing the sister ghost town of Vicksburg at mile 7.4—until the graded gravel road reaches the cabins of Winfield at the confluence of the North and South Forks.",
+        "notes": "Winfield boomed to 1,500 people and three saloons before the 1893 Silver Crash emptied it overnight. Volunteers open the log schoolhouse on summer weekends; respect private cabins in town and camp on signed San Isabel NF pads past Vicksburg.",
+        "gearTips": "Standard vehicle reaches Winfield (4WD needed if continuing up South Fork toward Huron Peak or Lulu Gulch), camp chairs, fishing rod, and bear box.",
+        "secondaryCoords": "Vicksburg Ghost Town (en route): 38.99861, -106.37611",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.18613,
+          39.28138
+        ]
+      },
+      "properties": {
+        "id": "co-ag-15-mosquito-pass-north-london",
+        "order": 15,
+        "title": "Mosquito Pass & North London Mill",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "OVERLOOK",
+        "categoryLabel": "13,185-ft 4WD Pass & Mill",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "One of the highest drivable passes in North America (13,185 ft) • Enormous 1883 North London Mill and mine office perched on the east climb • Big views across the Sawatch 14ers and South Park basin",
+        "directions": "From Alma on CO-9, turn west onto Park County Road 12 (Mosquito Pass Rd) on the north edge of town. Follow CR 12 west for 6.8 mi up Mosquito Gulch past the restored North London Mill office and massive tailings piles; from there, low-range 4WD climbs steep, rocky switchbacks another 3.7 mi to the windswept 13,185-ft summit saddle connecting down Lake County CR 3 into Leadville.",
+        "notes": "Dubbed the 'Highway of Frozen Death' in the 1880s, this pass where Father John Dyer snowshoed winter mail still bristles with old tram towers. It usually melts out mid-July with wide views across the Sawatch 14ers.",
+        "gearTips": "High-clearance 4WD with low range and tough tires (sharp talus cuts street tires), cold-weather wind gear, spare tire checked, and oxygen/hydration awareness at 13,185 ft.",
+        "secondaryCoords": "North London Mill & Office: 39.29443, -106.15308",
+        "warning": "Clear the 13,185-ft crest before noon lightning; steep shelf drops and private claims line the pass.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.2462,
+          38.6741
+        ]
+      },
+      "properties": {
+        "id": "co-ag-16-mount-antero-aquamarine",
+        "order": 16,
+        "title": "Mount Antero Aquamarine Diggings",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "SCENIC",
+        "categoryLabel": "High-Alpine Gem District",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Highest gem-bearing pegmatite field in North America (up to 13,800 ft) • Source of Colorado's state gemstone—deep blue beryl aquamarine & smoky quartz • Brutal shelf-road 4WD ascent with views across the Arkansas Valley",
+        "directions": "From Nathrop on US-285, drive west on Chaffee County Road 162 (Chalk Creek Rd) for 8.6 mi to the signed Baldwin Gulch turnoff (Forest Road 277) on the left (south). Ford Baldwin Creek and grind 7.5 mi up boulder-choked switchbacks and exposed talus shelves to the upper parking saddle near 13,500 ft below Mount Antero's west shoulder.",
+        "notes": "Gem-blue beryl has drawn rockhounds up this granite ridge since 1885. Even without swinging a hammer, the white bench above timberline shows off glistening quartz float, canvas dig camps, and huge Collegiate Peaks views.",
+        "gearTips": "Lifted 4WD with low range, armor/skid plates, sturdy boots, windproof shell, and BLM mining-claim maps if rockhounding.",
+        "secondaryCoords": "Baldwin Gulch (FR 277) turnoff from CR 162: 38.70930, -106.29160",
+        "warning": "Prime gem pockets sit on staked private claims—never dig without written owner permission or enter pits.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.4781,
+          39.415
+        ]
+      },
+      "properties": {
+        "id": "co-ag-17-holy-cross-city-ghost-town",
+        "order": 17,
+        "title": "Holy Cross City Ghost Town",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Hardcore 4WD Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 11,428-ft 1880s gold camp at the end of one of Colorado's nastiest jeep trails • Collapsed cabins, ore carts, and rusted stamp-mill machinery in boggy alpine meadow • Quiet basin right on the Holy Cross Wilderness boundary",
+        "directions": "From Minturn, drive south on US-24 for 9.5 mi (passing Red Cliff) to the signed Homestake Road turnoff (Forest Road 703) on the right. Follow gravel FR 703 for 7.3 mi to the Holy Cross City Trailhead (FR 759) on the right just below Homestake Reservoir. Standard vehicles park here to hike 4.0 mi up the rocky jeep track; heavily modified 4WD rigs crawl the boulder gardens and French Creek crossing to the townsite.",
+        "notes": "An 1880 gold rush built two hotels here before 15-foot snowpacks shuttered town by 1883. Because the boulder creek crossing stops most Jeeps, hiking the 8-mile round-trip from FR 703 is often faster and gives you the rusted boilers in peace.",
+        "gearTips": "If driving: 35-inch+ tires, lockers, winch, and skid plates. If hiking: waterproof boots, trekking poles, bug spray for wet meadows, and rain shell.",
+        "secondaryCoords": "",
+        "warning": "French Creek and Cleveland Rock break axles; snow holds to mid-July and cabins are collapsing.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.3228,
+          39.44306
+        ]
+      },
+      "properties": {
+        "id": "co-ag-18-camp-hale-wwii-ruins",
+        "order": 18,
+        "title": "Camp Hale WWII 10th Mountain Ruins",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Military Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete bunkers, rifle-range target trenches, and barracks foundations from 1942 • Training ground of the 10th Mountain Division ski troopers and US ski industry • Miles of free Pando Valley dispersed camping and backcountry trails",
+        "directions": "From Leadville, drive north on US-24 over Tennessee Pass for 17.5 mi into the broad glacial bowl of the Eagle River valley. Turn right (east) onto Camp Hale Road (Forest Road 714) directly across from the main memorial pullout; explore the concrete foundations, artillery pads, and target bunkers scattered across the valley floor and lower Resolution Creek roads (FR 702).",
+        "notes": "Over 15,000 10th Mountain ski troopers trained here in 1942 before assaulting Italy and later founding Vail and Aspen. Skip past the highway signs to FR 714 along the east hills for concrete target trenches, bunkers, and stone mule stables.",
+        "gearTips": "Any vehicle for main valley loops (high-clearance for side spur roads), headlamp for examining concrete range trenches, and layers for freezing valley nights.",
+        "secondaryCoords": "",
+        "warning": "Former live-fire training ground—never touch suspicious rusted metal or ordnance; report finds to USFS.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.23444,
+          38.72056
+        ]
+      },
+      "properties": {
+        "id": "co-ag-19-agnes-vaille-falls",
+        "order": 19,
+        "title": "Agnes Vaille Falls",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "WATERFALL",
+        "categoryLabel": "Alpine Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "150-foot horsetail cascade plummeting down white Chalk Cliffs granite • Short 0.5-mile rocky scramble tucked directly below 14,197-ft Mount Princeton • Surrounded by shimmering white kaolinite talus and quiet creek pools",
+        "directions": "From Nathrop on US-285 (8 mi south of Buena Vista), turn west onto Chaffee County Road 162 (Chalk Creek Rd). Drive 7.2 mi past Mount Princeton Hot Springs and Cascade Campground to the signed Agnes Vaille Falls trailhead pullout on the right (north) side of the road. Hike 0.5 mi up the steep, boulder-strewn trail switching back through pine and scree directly to the base of the falls.",
+        "notes": "Named for mountaineer Agnes Vaille, this cascade plunges straight out of chalk-white granite below Mount Princeton. June runoff shakes the canyon floor with mist, while winter freezes the whole drop into a blue-white ice pillar.",
+        "gearTips": "Sturdy hiking boots for loose talus switchbacks, trekking poles, and windbreaker for the cold waterfall draft.",
+        "secondaryCoords": "",
+        "warning": "Chalk Cliffs shed loose rockfall—stay off steep scree chutes and watch icy boulders in spring.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.89111,
+          39.01194
+        ]
+      },
+      "properties": {
+        "id": "co-ag-20-conundrum-hot-springs",
+        "order": 20,
+        "title": "Conundrum Hot Springs",
+        "region": "Sawatch / Collegiate / Leadville",
+        "category": "SCENIC",
+        "categoryLabel": "Alpine Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "One of the highest natural hot springs in North America at ~11,200 ft • 8.5-mile wilderness trek up glaciated Conundrum Creek valley • Steaming 102°F mineral pools ringed by jagged 13,000-ft Elk Mountain walls",
+        "directions": "From the west-end Aspen roundabout on CO-82, turn south onto Castle Creek Road for 5.0 mi, then turn right onto Conundrum Road (CR 15A) and drive 1.1 mi to the Conundrum Creek Trailhead (#1981) parking lot. Hike 8.5 mi south (2,500 ft elevation gain) up Conundrum Creek through aspen valleys and three log-bridged creek crossings to the steaming main soaking pool below Triangle Pass.",
+        "notes": "The 2018 permit system cured the trash and crowds here. The main gravel pool sits right around 100–102°F with cooler rock pockets down the meadow—slip in at sunrise when it's nothing but steam and 13,000-foot walls.",
+        "gearTips": "Approved hard-sided bear canister (mandatory), trekking poles, water filter, quick-dry towel, warm down puffy for chilly alpine evenings, and sturdy boots.",
+        "secondaryCoords": "Conundrum Creek Trailhead: 39.12415, -106.85118",
+        "warning": "Year-round Recreation.gov overnight permit required; bear canisters mandatory, no dogs or campfires.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.73803,
+          40.78762
+        ]
+      },
+      "properties": {
+        "id": "co-ag-21-irish-canyon-petroglyphs",
+        "order": 21,
+        "title": "Irish Canyon Petroglyphs",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Fremont-style petroglyphs pecked into the cliff varnish • 6-mile canyon cutting through Colorado's emptiest corner • Free BLM primitive camp right at the mouth of the canyon",
+        "directions": "From Maybell on US-40, head northwest on CO-318 for 41.5 mi across open sagebrush desert toward Browns Park, then turn right (north) onto Moffat County Road 10N. Drive 4.4 mi north on well-maintained gravel into the dramatic red-quartzite mouth of Irish Canyon; park at the signed BLM rock-art pullout on the right and walk short paths along the varnished sandstone ledges.",
+        "notes": "Once an outlaw shortcut into Browns Park, this quartzite gorge hides Fremont bighorn sheep, spirals, and broad-shouldered figures. Low afternoon sun makes the rock art pop—look without touching, and enjoy zero-service desert quiet.",
+        "gearTips": "Full fuel tank from Craig or Maybell (zero services for 50+ mi), binoculars for high cliff panels, offline maps, and extra water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.75798,
+          40.72235
+        ]
+      },
+      "properties": {
+        "id": "co-ag-22-vermillion-falls",
+        "order": 22,
+        "title": "Vermillion Falls",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Desert Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Roughly 25-ft desert waterfall dropping over red sandstone ledges • Most people blow past it on CO-318 without knowing it's there • Plunge pool framed by rock ledges near Browns Park",
+        "directions": "From Maybell, drive northwest on CO-318 about 41.5 mi to Moffat County Road 10N (the Irish Canyon turnoff), then continue roughly 1 mi farther on CO-318 to around milepost 20. Take the short BLM dirt spur south toward Vermillion Creek and walk to the rim above the falls; the creek drops over red sandstone ledges just below.",
+        "notes": "Nothing in the CO-318 sagebrush hints at a waterfall until Vermillion Creek suddenly drops over a red sandstone ledge. It runs muddy red in spring melt and settles to a clear green pool by summer—a great leg-stretch toward Lodore.",
+        "gearTips": "High-clearance vehicle for sandy BLM spurs, sturdy shoes with grip on sandstone rimrock, sun hat, and plenty of drinking water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.888,
+          40.7272
+        ]
+      },
+      "properties": {
+        "id": "co-ag-23-gates-of-lodore",
+        "title": "Gates of Lodore Canyon & Lodore Trail",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon Portal & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer 2,000-ft crimson Uinta quartzite portals swallowing the Green River • Year-round first-come cottonwood camp at the dead-end of remote CO-318 • Short 1.5-mi round-trip trail to an overlook of the canyon mouth",
+        "directions": "From Maybell on US-40, drive northwest 49.5 mi along lonely CO-318 into Browns Park, then turn left (south) onto signed Moffat County Road 34 / 34N (Gates of Lodore Rd). Follow 6.5 mi of paved-then-graded gravel south straight to the dead-end Dinosaur National Monument boat ramp, first-come cottonwood campground, and Lodore Trailhead.",
+        "notes": "Skip Dinosaur's busy Utah quarry for this 55-mile dead-end cottonwood camp. Walk the 1.5-mile Lodore Trail onto the red quartzite bench where Powell launched in 1869, and stay past dark for some of Colorado's blackest night skies.",
+        "gearTips": "Standard 2WD reaches the campground on dry gravel (slick when wet), full gas tank from Craig or Maybell (zero services for 55+ mi), mosquito spray in June, and extra drinking water in winter when spigots turn off.",
+        "secondaryCoords": "Gates of Lodore Canyon Portal Overlook: 40.71330, -108.89289",
+        "warning": "",
+        "order": 23,
+        "guidePage": "Spot 23",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.152,
+          40.03498
+        ]
+      },
+      "properties": {
+        "id": "co-ag-24-devils-causeway-flat-tops",
+        "order": 24,
+        "title": "Devil's Causeway (Flat Tops)",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "OVERLOOK",
+        "categoryLabel": "Knife-Edge Basalt Skywalk",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "3-to-4-foot-wide volcanic rock bridge at 11,800 feet • Big drops off both sides at once • Sits on the edge of the Flat Tops Wilderness plateau",
+        "directions": "From Yampa on CO-131, turn west onto Routt County Road 7 (Bear River Rd) and drive 6.5 mi to the forest boundary where it becomes Forest Road 900. Continue 9.2 mi on rough gravel to the end of FR 900 at Stillwater Reservoir Trailhead (10,259 ft). Hike 3.0 mi up East Fork Trail #1119 past Little Causeway Lake, climbing steeply up loose volcanic scree onto the plateau rim and the narrow stone land bridge.",
+        "notes": "This volcanic spine pinches to three or four feet wide for 50 feet before opening onto the Flat Tops tundra. Turning around at the start of the bridge is totally respectable and still gives you lakes, basalt cliffs, and summering elk.",
+        "gearTips": "Grippy approach shoes or hiking boots, trekking poles (stow before crossing the narrow spine), windproof jacket, and water filter.",
+        "secondaryCoords": "Stillwater Reservoir Trailhead (FR 900): 40.02894, -107.12160",
+        "warning": "Fatal unguarded drop-offs on both sides—skip crossing in wind, wet rock, or storms; snow lingers to late June.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.53445,
+          39.86784
+        ]
+      },
+      "properties": {
+        "id": "co-ag-25-spring-cave-white-river",
+        "order": 25,
+        "title": "Spring Cave (South Fork White River)",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "SCENIC",
+        "categoryLabel": "Karst River Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Big limestone cave mouth with an underground river pouring out • Over 1.2 miles of mapped wild karst passages with deep emerald sump lakes • Steep 0.8-mile cliffside climb above the South Fork White River canyon",
+        "directions": "From Meeker on CO-13, drive east on Rio Blanco County Road 8 along the White River for 20.5 mi to Buford, then turn right (south) onto County Road 10 (South Fork Rd / FR 200). Follow FR 200 south for 10.5 mi into the deep canyon to South Fork Campground and the signed Spring Cave Trailhead (#1834). Hike 0.8 mi steeply up switchbacks to the huge arched cave portal pouring cold water down the cliff.",
+        "notes": "Snowmelt rivers beneath the Flat Tops roar out of this 40-foot limestone arch in spring. Casual hikers should stick to the dry entrance gallery—waist-deep freezing water and pitch darkness start just a few hundred feet in.",
+        "gearTips": "Three independent light sources (headlamp + backups), helmet, sturdy boots with wool socks, warm fleece (42°F cave air), and clean non-caved gear.",
+        "secondaryCoords": "",
+        "warning": "Closed Aug 15–Apr 15 for bats; free signed USFS cave form and WNS gear decon required to enter.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.92951,
+          40.8428
+        ]
+      },
+      "properties": {
+        "id": "co-ag-26-hahns-peak-fire-lookout",
+        "order": 26,
+        "title": "Hahns Peak Fire Lookout",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Stone Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Small stone-and-timber fire lookout (authorized 1912) on top of 10,839-ft Hahns Peak • 360-degree views stretching from the Mount Zirkel Wilderness into Wyoming • Historic gold-rush ruins of Columbine and Hahns Peak Village below",
+        "directions": "From Steamboat Springs, drive north on Routt County Road 129 for 29.0 mi past Steamboat Lake to the historic settlement of Columbine. Turn right (east) onto Forest Road 490 (Columbine Rd) and follow rough dirt 2.5 mi up to the signed Hahns Peak Trailhead (#1158) near the old mining saddle. Hike 1.8 mi steeply up switchbacks across loose volcanic scree (1,600 ft gain) to the tiny stone lookout crowning the summit.",
+        "notes": "Authorized in 1912, this restored stone-and-timber cab sits alone above North Park with views from the Zirkel crest into Wyoming. Start early to beat afternoon summit storms and admire the historic stone walls from the ground.",
+        "gearTips": "High-clearance vehicle for FR 490, sturdy hiking boots for loose talus, trekking poles, binoculars, and windproof layer for exposed summit gusts.",
+        "secondaryCoords": "Hahns Peak Lake Picnic / FR 486 junction: 40.83961, -106.99387",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.54556,
+          39.96639
+        ]
+      },
+      "properties": {
+        "id": "co-ag-27-radium-hot-springs",
+        "order": 27,
+        "title": "Radium Hot Springs (Warm Springs)",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "SCENIC",
+        "categoryLabel": "River-Edge Warm Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Primitive rock-walled warm pool tucked beside the Upper Colorado River • Rock ledges across the river that people jump from • Free BLM backcountry trailhead off remote Trough Road",
+        "directions": "From Kremmling, drive south on CO-9 for 2.1 mi and turn right (west) onto Grand County Road 1 (Trough Rd). Follow graded dirt Trough Rd southwest along Gore Canyon ~12 mi and turn right onto signed Warm Springs Road (do NOT park along Radium Rd / CR 11 or Mugrage Campground—that old access is permanently closed for bighorn sheep). Drive 0.9 mi down Warm Springs Rd to the official BLM Warm Springs Trailhead parking area (39.95983, -106.54055) and hike ~1 mi down to the Colorado River rock pool.",
+        "notes": "More of a cozy 82–85°F warm spring than a scalding soak, Radium shines July through October once spring runoff drops. Rafters stop after Pumphouse Rapid, and Trough Road has plenty of quiet BLM dispersed camping nearby.",
+        "gearTips": "Grippy river sandals, swimsuit, quick-dry towel, headlamp if soaking at sunset, and drinking water for the dusty hike back up.",
+        "secondaryCoords": "Official BLM Warm Springs Trailhead: 39.95983, -106.54055",
+        "warning": "Old Radium Rd access is closed—use BLM Warm Springs lot only; check cliff-jump depth and watch for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.3975,
+          40.6653
+        ]
+      },
+      "properties": {
+        "id": "co-ag-28-sand-wash-basin-wild-horses",
+        "order": 28,
+        "title": "Sand Wash Basin Wild Horse Backcountry",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild Horse Desert & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "~157,000-acre BLM herd area of badlands and wild horses • Painted clay mesas, dry arroyos, and near-total solitude for dispersed camping • Very dark night skies and wildlife tracking across Moffat County",
+        "directions": "From Maybell on US-40, drive northwest on CO-318 for 16.5 mi and turn right (north) onto Moffat County Road 67 (signed Sand Wash Basin HMA). Follow CR 67 north 5.5 mi past the BLM information kiosk and explore the maze of sandy BLM loop tracks (CR 67, CR 126, and spur routes toward the watering holes and Sand Wash Rim).",
+        "notes": "This remote badlands basin feels more like southern Wyoming than the Rockies. Bring binoculars at dawn or dusk to watch wild mustang bands—including Picasso's lineage—file down striped clay ridges alongside pronghorn and golden eagles.",
+        "gearTips": "High-clearance 4WD with good spare tire and tire-plug kit, binoculars/telephoto lens, extra 5 gallons of water, full fuel tank from Craig, and offline BLM maps.",
+        "secondaryCoords": "Interior watering hole & badland flats: 40.72142, -108.50397",
+        "warning": "Clay tracks turn impassable wet (no cell service); stay 100 ft from horses and 1/4 mi off water holes.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.37871,
+          40.45441
+        ]
+      },
+      "properties": {
+        "id": "co-ag-29-cross-mountain-canyon",
+        "order": 29,
+        "title": "Cross Mountain Canyon (Yampa Gorge)",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wilderness Gorge & Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow 1,000-foot gorge the Yampa cuts straight through Cross Mountain • Home to Class V whitewater, bighorn sheep, and remote BLM canyon rims • Almost zero foot traffic compared to Dinosaur National Monument",
+        "directions": "From Maybell on US-40, drive west for 14.2 mi toward Dinosaur (near milepost 44) and turn right (north) onto Moffat County Road 85. Follow dirt CR 85 and connecting BLM Road 1551 for 5.2 mi north along the Yampa River floodplain to the East Cross Mountain BLM recreation site and primitive river access; hike west along the canyon rim bench above the churning Class V gorge.",
+        "notes": "Instead of looping around Cross Mountain, the Yampa slices straight through a 1,000-foot limestone block in a narrow vertical slot famed among extreme kayakers. From the rim you watch booming whitewater and bighorn sheep below.",
+        "gearTips": "High-clearance vehicle for rough clay BLM spurs, binoculars for spotting bighorn on opposite ledges, sturdy boots, and plenty of water.",
+        "secondaryCoords": "East Cross Mountain BLM Access (CR 85): 40.48572, -108.32248",
+        "warning": "Dirt tracks slick up after rain; keep kids and dogs well back from unfenced 1,000-ft rims above Class V rapids.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.0034,
+          40.4333
+        ]
+      },
+      "properties": {
+        "id": "co-ag-30-teller-city-ghost-town",
+        "order": 30,
+        "title": "Teller City Ghost Town",
+        "region": "Flat Tops / Northwest / Dinosaur",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Forest Ghost Town Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Dozens of decaying 1880s hand-hewn log cabins hidden deep in North Park pine • Once held 1,300 miners, 27 saloons, and the grand Yates House hotel • Quiet Routt National Forest backcountry trail with moose in Jack Creek bog",
+        "directions": "From Walden on CO-125, drive south 16.5 mi to Rand and turn left (east) onto Jackson County Road 21 (Jack Creek Rd), or approach from Gould via CR 21 south. Follow CR 21 to Forest Road 740 (Teller Divide Rd) and drive 5.6 mi east up the rocky, rutted forest track to the signed Teller City interpretive parking clearing; walk 0.3 mi through lodgepole pine to the scattered cabin ruins.",
+        "notes": "Booming in 1879 with 27 saloons and two newspapers, Teller City folded just six years later when ore couldn't pay remote freight. Over 50 moss-draped cabins and rusted stoves hide in the pines—watch the willow bogs for moose at dusk.",
+        "gearTips": "High-clearance 4WD for rocky waterbars on FR 740, bug spray (heavy mosquitoes June–July), sturdy boots, and offline USFS MVUM map.",
+        "secondaryCoords": "",
+        "warning": "Protected historic cabins—stay off unstable log walls and leave iron intact; FR 740 holds snow to mid-June.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5786,
+          39.9808
+        ]
+      },
+      "properties": {
+        "id": "co-ag-31-caribou-ghost-town",
+        "order": 31,
+        "title": "Caribou Ghost Town & Mining District",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Windswept Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Stone-wall ruins and a pioneer cemetery at ~10,000 ft on a wind-scoured saddle • 1869 silver camp whose silver bricks paved the Teller House walk for President Grant's 1873 visit • Gateway to Mud Lake and the rugged Caribou Flats 4WD trail network",
+        "directions": "From Nederland, take CO-72 north 0.5 mi to the roundabout and head west on Boulder County Road 128 (Caribou Rd) for 5.2 mi up a steep, winding dirt climb to the Five Points junction and historic Caribou townsite. High-clearance 4WD rigs can explore further west along Forest Road 505 / CR 128J toward the upper mine dumps and Continental Divide overlooks (seasonal mud closures apply).",
+        "notes": "Twice burned by howling Chinook wildfires, Caribou once yielded the solid silver bricks laid as a sidewalk for President Grant in Central City. Stone vault walls and a wind-scoured hilltop cemetery still hold out against fierce gusts.",
+        "gearTips": "High-clearance AWD/4WD for rough ruts on CR 128, warm windbreaker year-round, sturdy boots, and check Outland parcel layers.",
+        "secondaryCoords": "",
+        "warning": "Private claims, open shafts, and mud/wildlife gates (winter–mid-June) surround town; stay on public roads.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.68278,
+          39.93417
+        ]
+      },
+      "properties": {
+        "id": "co-ag-32-rollins-pass-needles-eye",
+        "order": 32,
+        "title": "Rollins Pass & Needle's Eye Tunnel",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Rail Pass & Trestles",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "11,676-ft Continental Divide route following the 1904 Moffat Road standard-gauge grade • Towering hand-built timber trestles perched above Yankee Doodle Lake • Dramatic rock-cut portal of the collapsed Needle's Eye Tunnel",
+        "directions": "From Rollinsville on CO-119, turn west onto Gilpin County Road 16 (Tolland Rd / Moffat Rd) for 4.8 mi past Tolland to the East Portal of the Moffat Tunnel, where the road becomes Forest Road 149 (Rollins Pass East). Climb 14.0 mi of relentless washboard and embedded cobbles past Yankee Doodle Lake and Jenny Lake to the rock blockade below Needle's Eye Tunnel, then walk 0.7 mi to Corona Summit.",
+        "notes": "Before the Moffat Tunnel opened in 1928, steam trains spent 41% of their budget fighting 40-foot snowdrifts over this crest. Walk past Corona's decaying snowshed timbers at the summit for straight-down views into Winter Park.",
+        "gearTips": "High-clearance SUV or 4WD with aired-down tires (20–25 psi saves fillings on brutal embedded rock), spare tire, windproof layer, and hiking shoes for the summit walk.",
+        "secondaryCoords": "Corona Ghost Town Ruins: 39.93550, -105.68410",
+        "warning": "Needle's Eye Tunnel is permanently closed for rockfall—no through-route; snow usually clears mid-July.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.4322,
+          37.8558
+        ]
+      },
+      "properties": {
+        "id": "co-ag-33-medano-pass-primitive-road",
+        "order": 33,
+        "title": "Medano Pass Primitive Road & Camps",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Sand & Creek Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "22-mile backcountry 4x4 traverse through deep sand dunes and nine creek crossings • 21 free first-come designated primitive campsites tucked along Medano Creek • Back-door route into Great Sand Dunes far from the main visitor lot",
+        "directions": "From Great Sand Dunes National Park entrance on CO-150, drive past Piñon Flats Campground to the signed Medano Pass Primitive Road trailhead on the right. Air down tires at the dedicated pullout before crossing the Point of No Return (mile 2.4); grind 5.2 mi through soft sand washes and creek crossings to reach the first of 21 numbered National Preserve backcountry campsites, continuing up to 9,982-ft Medano Pass and CO-69.",
+        "notes": "One road takes you from Wet Mountain pines over the Sangre crest right into the dunes. Every free numbered creekside pad has a steel bear box and fire ring, and the Castle Creek spur opens onto untouched eastern sand.",
+        "gearTips": "Mandatory high-clearance 4WD with low range, portable air compressor to air down to 18–20 psi and reinflate, shovel, recovery traction boards, and bear-safe camp discipline.",
+        "secondaryCoords": "South sand entrance near Piñon Flats: 37.80350, -105.49570",
+        "warning": "True 4WD low-range only (sand tows top $1,000); open late May–Nov, lock all food inside bear boxes.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.6553,
+          38.0961
+        ]
+      },
+      "properties": {
+        "id": "co-ag-34-hermit-pass",
+        "order": 34,
+        "title": "Hermit Pass",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "OVERLOOK",
+        "categoryLabel": "13,060-ft 4WD Crest Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "One of Colorado's highest motorized 4WD dead-ends at 13,060 feet • Looks almost 5,500 ft down into the San Luis Valley • Passes Hermit Lake and Horseshoe Lake tucked in granite cirques",
+        "directions": "From Westcliffe on CO-69, drive west on Hermit Road (Custer County Road 160) for 5.0 mi across ranchland to the San Isabel National Forest boundary, where it becomes Forest Road 300. Continue 6.5 mi up steep rocky ledges and creek crossings past Hermit Lake (11,300 ft) and tight switchbacks to the narrow windswept saddle of Hermit Pass between Eureka Mountain and Rito Alto Peak.",
+        "notes": "While most Sangre de Cristo summits take brutal hikes, this old mining track puts capable 4x4s straight onto the 13,060-foot knife-edge. Look west across the San Luis Valley and east over Custer County's dark-sky ranch basin.",
+        "gearTips": "True 4WD with low range, solid tires, skid plates, cold-weather wind layers, and fly rod for Hermit & Horseshoe Lakes.",
+        "secondaryCoords": "",
+        "warning": "Steep rocky switchbacks with no trailer room; snowbound to mid-July with frequent noon crest lightning.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5318,
+          37.9294
+        ]
+      },
+      "properties": {
+        "id": "co-ag-35-music-pass-sand-creek-lakes",
+        "order": 35,
+        "title": "Music Pass & Lower Sand Creek Lake",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Cirque Backpacking",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "11,473-ft glacial lake under Tijeras Peak and Milwaukee Peak • Rough 4WD trailhead climb up FR 568 to 11,400-ft Music Pass • Prime backcountry trout fishing and alpine camping inside Great Sand Dunes Preserve",
+        "directions": "From Westcliffe, drive south on CO-69 for 11.2 mi and turn right (west) onto Colfax Lane (CR 119) for 6.5 mi, then turn left on CR 119 / Music Pass Road (Forest Road 568). Standard cars park at the Grape Creek / Rainbow Trail lot (adds 2.5 mi); high-clearance 4WD climbs rough boulder steps 2.5 mi up to Upper Music Pass Trailhead. Hike 1.0 mi over 11,380-ft Music Pass, then drop 2.4 mi into Sand Creek basin to Lower Sand Creek Lake.",
+        "notes": "Named for wind humming through the pass trees, this is the quiet alpine back door to Great Sand Dunes. Lower Sand Creek Lake is packed with native Rio Grande cutthroat, and 1.1 miles higher sits stark Upper Lake under Music Mountain.",
+        "gearTips": "High-clearance 4WD for upper trailhead, backpacking tent rated for fierce ridge wind, water filter, bear hang/canister, and lightweight spinning or fly rod.",
+        "secondaryCoords": "Upper Music Pass 4WD Trailhead: 37.95500, -105.45700",
+        "warning": "No vehicles or bikes past Music Pass (wilderness); no fires above treeline and sleet hits even in July.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.55306,
+          37.61889
+        ]
+      },
+      "properties": {
+        "id": "co-ag-36-zapata-falls",
+        "order": 36,
+        "title": "Zapata Falls",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Grotto Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "~30-ft waterfall hiding inside a dim, mossy rock slot • Requires wading straight up icy South Zapata Creek over slick boulders • Sweeping overlooks of the entire Great Sand Dunes dune field from the BLM trailhead",
+        "directions": "From US-160 east of Alamosa, drive north on CO-150 toward Great Sand Dunes National Park for 11.5 mi and turn right (east) onto Zapata Falls Road (BLM Rd 5415). Climb 3.5 mi up the access road to the BLM Zapata Falls parking lot and campground overlooking the San Luis Valley. Hike 0.5 mi up the rocky trail to South Zapata Creek, then wade 100 yards upstream between vertical mossy canyon walls into the echoing waterfall chamber.",
+        "notes": "Hidden until you splash around the dark rock corner, Zapata Falls stays 20 degrees cooler than the scorching valley below. Deep winter freezes it into a blue ice column for microspikes, and BLM rim camps watch sunset light up the dunes.",
+        "gearTips": "Neoprene booties or old trail shoes with sticky rubber (flip-flops fail instantly on slippery boulders), trekking pole for balance in swift snowmelt, and microspikes in winter.",
+        "secondaryCoords": "Zapata Falls BLM Trailhead: 37.62160, -105.55946",
+        "warning": "Icy creek numbs feet fast on slick boulders; skip wading during swift May–June snowmelt runoff.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.5204,
+          37.9522
+        ]
+      },
+      "properties": {
+        "id": "co-ag-37-spanish-cave-marble-mountain",
+        "order": 37,
+        "title": "Spanish Cave (Marble Mountain Caves)",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "SCENIC",
+        "categoryLabel": "High-Alpine Wild Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Wild limestone cave entrance around 11,600 ft on Marble Mountain • Old lost-Spanish-gold and Maltese-cross folklore • Deep, cold vertical pitches—serious caver territory only",
+        "directions": "From Westcliffe, drive south on CO-69 for 11.2 mi to Colfax Lane (CR 119), head west 6.5 mi, and take the rough North Colony / Marble Mountain approach toward the Rainbow Trail (#1336) and South Colony / Marble Mountain spur. Hike roughly 4.5 mi and gain over 2,600 ft up steep, poorly marked talus and timber to the pale gray limestone band wrapping Marble Mountain's northeast face.",
+        "notes": "1860s prospectors found old iron tools and a carved Maltese cross near the mouth, sparking generations of lost-Spanish-gold lore. Non-cavers: just hiking up to feel cold air pour out and take in Wet Mountain Valley views is plenty.",
+        "gearTips": "Sturdy hiking boots, GPS/offline topo (upper route is faint), warm jacket for 36°F air pouring out of the shaft; technical SRT vertical caving gear, helmet, and NSS training required to go past the entrance.",
+        "secondaryCoords": "",
+        "warning": "USFS permit and full vertical SRT gear required past the mouth (36°F wet pits); snow blocks Oct–June.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.12417,
+          38.51944
+        ]
+      },
+      "properties": {
+        "id": "co-ag-38-phantom-canyon-tunnels",
+        "order": 38,
+        "title": "Phantom Canyon Narrow-Gauge Tunnels",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Rail Gorge & Tunnels",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1894 Florence & Cripple Creek narrow-gauge grade blasted through granite • Two hand-carved one-lane rock tunnels and historic curved steel truss bridges • Ghost townsite of Adelaide and free BLM creekside camp alcoves",
+        "directions": "From US-50 east of Cañon City (near Florence), turn north onto Fremont County Road 67 (Phantom Canyon Rd / Gold Belt Tour). Follow the winding gravel canyon grade north along Eightmile Creek for 11.8 mi through soaring red-and-gray granite walls to Tunnel No. 1 and the historic curved steel bridge just north of the Adelaide ghost townsite, continuing 18 mi north to Victor.",
+        "notes": "Blasted fast in 1894 to haul Cripple Creek gold until 1912 floods washed out the rails, this grade hugs raw granite ledges. Drive south-to-north to hug the inside wall, and stop by Tunnel No. 1 to spot hand-drilled blast holes.",
+        "gearTips": "Any standard high-clearance car (NO RVs or trailers over 25 ft), horn to honk before blind one-lane tunnels, flashlight to inspect stonework, and watch for wildlife.",
+        "secondaryCoords": "",
+        "warning": "Blind one-lane rock tunnels, unguarded drops, and rain rockfall—check Fremont County alerts when wet.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.10184,
+          39.26039
+        ]
+      },
+      "properties": {
+        "id": "co-ag-39-devils-head-fire-lookout",
+        "order": 39,
+        "title": "Devil's Head Fire Lookout",
+        "region": "Front Range / Sangre de Cristo",
+        "category": "OVERLOOK",
+        "categoryLabel": "Active Cliffside Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Last continuously staffed fire lookout remaining on Colorado's Front Range • 143 steep wooden stairs bolted directly up a 9,748-ft Pikes Peak granite spire • On a clear day you see from Pikes Peak to Longs Peak and out onto the plains",
+        "directions": "From Sedalia on US-85, drive west on CO-67 for 10.3 mi and turn left (south) onto Rampart Range Road (Forest Road 300). Follow graded dirt FR 300 south for 8.8 mi to the signed Devil's Head Trailhead and picnic area on the left. Hike 1.4 mi up Trail #611 (940 ft elevation gain) through giant granite boulders and Douglas fir to the base of the sheer crag, then climb the 143 bolted wooden steps to the cab.",
+        "notes": "Once staffed by pioneering lookout Helen Dowe, this glass cab surveys 3 million acres of Pike NF from 143 bolted granite stairs. Go in summer once Rampart Range Rd clears snow, and scan the pink gravel below for tiny smoky quartz shards.",
+        "gearTips": "Grippy trail shoes for steep stairs, water, binoculars, wind layer, and check USFS Pike-San Isabel alerts before driving Rampart Range Road.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.80959,
+          38.39814
+        ]
+      },
+      "properties": {
+        "id": "co-ag-41-hanging-flume-dolores",
+        "order": 41,
+        "title": "Hanging Flume (Dolores River Canyon)",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cliffside Gold-Mining Flume",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "1891 wooden flume bolted to a vertical sandstone cliff high above the Dolores • Carpenters worked hanging off the cliff to build it • Empty canyon country far off I-70",
+        "directions": "From Naturita, drive northwest on CO-141 (Unaweep-Tabeguache Scenic Byway) along the San Miguel and Dolores Rivers for 19.2 mi (passing the Uravan overlook) to the signed BLM Hanging Flume Overlook pullout on the left, roughly 5 mi north of the San Miguel–Dolores confluence. Walk the short interpretive overlook trail for direct cliff-face views across the river at the preserved wooden brackets.",
+        "notes": "Miners spent $173,000 in 1889–91 bolting a 13-mile wooden flume onto sheer Wingate sandstone walls, only to fold when the river gold proved too fine. Look closely from the CO-141 pullout to spot original iron pins beside the 2012 replica.",
+        "gearTips": "Binoculars or telephoto lens to pick out original cliff brackets and iron pins across the canyon, extra fuel (long gaps between Naturita and Gateway), and sun hat.",
+        "secondaryCoords": "Cliffside flume wall section: 38.40167, -108.79889",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.37897,
+          38.82859
+        ]
+      },
+      "properties": {
+        "id": "co-ag-43-big-dominguez-canyon",
+        "order": 43,
+        "title": "Big Dominguez Canyon Falls & Petroglyphs",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "WATERFALL",
+        "categoryLabel": "Red-Rock Canyon Falls & Rock Art",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-tiered sandstone waterfalls and emerald swimming holes inside a red-rock gorge • Lots of petroglyph panels along varnished cliff boulders • Quiet Gunnison River footbridge entry into Dominguez Canyon Wilderness",
+        "directions": "From Grand Junction, drive south on US-50 for 22.0 mi (passing Whitewater) and turn right (west) onto signed Bridgeport Road. Follow rough dirt Bridgeport Road 2.6 mi down toward the Gunnison River to the BLM Bridgeport Trailhead parking lot. Cross the pedestrian suspension bridge over the Gunnison River and railroad tracks, then hike 3.2 mi southwest up Big Dominguez Canyon past red sandstone cliffs to the waterfalls and petroglyph alcoves.",
+        "notes": "Utah-caliber red walls, cottonwood shade, and rock art with zero permits. Aim for April–May or October to skip 100°F heat, and scan the dark varnished boulders just past mile 2.5 for bighorn and bear-paw petroglyphs (look, don't touch).",
+        "gearTips": "Sturdy hiking shoes + sandals for swimming holes, 3 liters of water, water filter, sun hat, and watch for rattlesnakes in spring/fall.",
+        "secondaryCoords": "Bridgeport BLM Trailhead: 38.84950, -108.37240",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.8623,
+          39.1649
+        ]
+      },
+      "properties": {
+        "id": "co-ag-44-rattlesnake-canyon-arches",
+        "order": 44,
+        "title": "Rattlesnake Canyon Arches",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Natural Arch Wilderness",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Second-highest concentration of natural sandstone arches in the world outside Arches NP • Nine massive sculpted spans including 120-ft Cedar Tree Arch and Centennial Arch • Behind ~13.5 miles of rough ledgy 4WD road across Black Ridge",
+        "directions": "From Fruita on I-70, drive south on CO-340 to the West Entrance of Colorado National Monument and climb Rim Rock Drive 5.5 mi to the Glade Park / DS Rd exit; turn right onto BS Rd and follow signed Black Ridge Access Roads—Upper Black Ridge Rd is open April 15–Aug 14, and Lower Black Ridge Rd is open Aug 15–Feb 14 (both close Feb 15–April 14 for mud/wildlife). Grind 13.5 mi of rugged slickrock ledges in high-clearance 4WD to the Upper Trailhead, then hike the 2.5-mi loop past nine arches.",
+        "notes": "While Arches NP runs timed entry and traffic jams, you can sit under 120-foot Cedar Tree Arch here in total silence. Fourteen miles of ledgy 4WD keeps tour buses away, and late sun fires up the orange Entrada sandstone.",
+        "gearTips": "True high-clearance 4WD with tough sidewalls and full spare, 3+ liters of water, grippy approach shoes for slickrock benches, and offline BLM maps.",
+        "secondaryCoords": "Upper Rattlesnake Arches Trailhead: 39.14640, -108.85220",
+        "warning": "Seasonal BLM road rotation (both close Feb 15–Apr 14 for mud/wildlife); never drive wet clay on Black Ridge.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.6165,
+          38.9868
+        ]
+      },
+      "properties": {
+        "id": "co-ag-45-mica-mine-bangs-canyon",
+        "order": 45,
+        "title": "Mica Mine & Ladder Canyon",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Shimmering Abandoned Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Old pegmatite mine where the walls are covered in sheet mica • Approached through a sculpted red-rock slot wash lined with granite boulders • Easy 2.8-mile round-trip Bangs Canyon backcountry hike near Grand Junction",
+        "directions": "From Grand Junction, take CO-340 south across the Colorado River, turn left onto Monument Rd / D Road, then right onto Little Park Road and climb 9.2 mi up into Bangs Canyon SRMA to the signed Bangs Canyon / Mica Mine Trailhead parking lot on the left. Hike 1.4 mi down into sandy Ladder Canyon wash, following cairns past giant granite boulders directly to the glittering white-quartz and silver-mica mine dumps and open adit.",
+        "notes": "Early 1900s miners blasted straight into this granite pegmatite dike to pull translucent muscovite mica sheets for stove windows. Even outside in the sunny canyon wash, tailings glitter like broken glass alongside big quartz-mica walls.",
+        "gearTips": "Sturdy boots for sandy wash and bouldering, flashlight to peer into the portal from outside, sunglasses (glaring mica reflections), and water.",
+        "secondaryCoords": "Bangs Canyon Trailhead: 38.98872, -108.61761 | Ladder Canyon Wash: 38.98453, -108.62769",
+        "warning": "Don't enter deep mine adits—old timbers and loose rock can collapse; admire mica from the open portal only.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.9722,
+          37.45454
+        ]
+      },
+      "properties": {
+        "id": "co-ag-46-painted-hand-pueblo",
+        "order": 46,
+        "title": "Painted Hand Pueblo",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Puebloan Tower Ruins",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 46",
+        "accessLevel": "Open / Public",
+        "highlights": "13th-century Ancestral Puebloan masonry tower perched atop a giant boulder • Vivid red and white handprint pictographs tucked underneath the cliff overhang • Usually empty, deep inside Canyons of the Ancients National Monument",
+        "directions": "From Pleasant View on US-491 (north of Cortez), turn west onto Montezuma County Road CC for 7.1 mi to CR 10, turn south 3.8 mi, then turn west onto signed BLM Road 4531 toward Hovenweep / Painted Hand. Follow rough, sandy dirt BLM 4531 for 3.6 mi to the small trailhead kiosk; hike 0.4 mi down a cairned sandstone bench directly to the perched stone tower and sheltered pictograph alcove.",
+        "notes": "Built around AD 1250 before the Puebloan migration south, this boulder-top D-shaped watchtower looks out toward Sleeping Ute Mountain. Unlike Mesa Verde, you'll usually have the kivas and red handprints to yourself—admire without touching.",
+        "gearTips": "High-clearance 2WD/AWD for rocky BLM 4531 (impassable when muddy), binoculars, plenty of water, and offline BLM monument map.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.81664,
+          37.34502
+        ]
+      },
+      "properties": {
+        "id": "co-ag-47-sand-canyon-cliff-dwellings",
+        "order": 47,
+        "title": "Sand Canyon Cliff Dwellings Trail",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ruins Canyon Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 47",
+        "accessLevel": "Open / Public",
+        "highlights": "6.5-mile canyon trail past dozens of unexcavated cliff dwellings • Walk beneath Castle Rock Pueblo, Saddlehorn Pueblo, and Double Cliff House • Red-rock slickrock alcoves, ancient spring seeps, and zero entrance fees",
+        "directions": "From Cortez, drive west on US-160/491 south 1.5 mi and turn right (west) onto Montezuma County Road G (McElmo Canyon Rd). Follow paved CR G west through red sandstone cliffs for 12.1 mi to the signed Sand Canyon / Castle Rock Pueblo Trailhead parking lot on the right. Hike north up Sand Canyon Trail past the prominent butte of Castle Rock into the labyrinth of side-canyon cliff dwellings.",
+        "notes": "Over 200 Ancestral Puebloan stone structures tuck into high sandstone alcoves along this free BLM canyon trail. Walk in spring or fall to beat desert heat, stay on the trail out of dwellings, and scan upper ledges for intact roof vigas.",
+        "gearTips": "Grippy trail runners or hiking boots, binoculars for spotting high cliff granaries, 3 liters of water, and sun protection (shared with mountain bikes—listen on corners).",
+        "secondaryCoords": "Upper Sand Canyon Pueblo Trailhead (CR N): 37.34148, -108.81764",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.10389,
+          39.05889
+        ]
+      },
+      "properties": {
+        "id": "co-ag-48-crystal-mill",
+        "order": 48,
+        "title": "Crystal Mill (Sheep Mountain Power House)",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1892 River Powerhouse",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 48",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1892 wooden compressed-air powerhouse hanging over the Crystal River • Five miles of rocky, narrow shelf road up the Crystal River from Marble • Surrounded by the historic silver-mining cabins of Crystal Ghost Town",
+        "directions": "From Carbondale on CO-82, drive south on CO-133 for 27.5 mi to the Marble turnoff (Gunnison County Rd 3) and drive 6.2 mi east into Marble. From Beaver Lake, high-clearance 4WD climbs 4.8 mi of steep, narrow, boulder-studded CR 3 along the roaring Crystal River gorge to the public road pullout above Crystal Mill. No 4WD? Park in Marble and hike or e-bike the road.",
+        "notes": "Locals call it a mill, though this 1892 wooden powerhouse actually ran compressed-air rock drills for Sheep Mountain silver mines. Roll up at dawn to beat rental-Jeep convoys on the shelf road—especially during late September aspen peak.",
+        "gearTips": "High-clearance 4WD (or hike/e-bike 9.6 mi RT from Marble), cash ($10–$20) if entering the private river-level photo area, tripod, and warm morning layers.",
+        "secondaryCoords": "Marble Townsite / CR 3 Start: 39.07221, -107.18894",
+        "warning": "Mill and riverbank below CR 3 are private (waiver/fee to leave road); yield to uphill traffic on shelf.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -107.04667,
+          39.015
+        ]
+      },
+      "properties": {
+        "id": "co-ag-49-devils-punchbowl-schofield",
+        "order": 49,
+        "title": "Devil's Punchbowl & Schofield Pass",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Cascade & Infamous 4WD Pass",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 49",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Snowmelt waterfall dropping into a tight rock bowl • Sits along Schofield Pass—one of Colorado's deadliest narrow shelf roads • Accessible far more safely by hiking 2 miles down from the Crested Butte side",
+        "directions": "From Crested Butte, drive north on Gothic Road (Gunnison County Road 317) past Mt. Crested Butte and the Gothic biological station for 12.8 mi (road turns to rough gravel past Gothic) to the 10,707-ft Schofield Pass summit and parking area. Park here and hike 1.8 mi down the notorious rocky cliff shelf toward Crystal to peer straight down into the roaring turquoise waterfalls of Devil's Punchbowl.",
+        "notes": "Stock high-clearance SUVs reach Schofield Pass fine from Crested Butte, but the 3 miles dropping past Devil's Punchbowl eat vehicles on wet shale ledges. Hiking down from the pass lets you enjoy the falls and snow bridges stress-free.",
+        "gearTips": "High-clearance AWD/4WD to Schofield Pass summit (built rock crawler + spotter only if attempting the Punchbowl drop), sturdy trail boots, and rain jacket.",
+        "secondaryCoords": "Devil's Punchbowl gorge shelf: 39.03900, -107.07800",
+        "warning": "Extreme shelf road past Schofield Pass—don't drive past summit unless dry and rigged; swift gorge currents.",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.3274,
+          38.6694
+        ]
+      },
+      "properties": {
+        "id": "co-ag-50-escalante-potholes-captain-smith",
+        "order": 50,
+        "title": "Escalante Potholes & Captain Smith's Cabin",
+        "region": "Western Slope / Uncompahgre / Canyons of the Ancients",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon Potholes & Hermit Cabin",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 50",
+        "accessLevel": "Open / Public",
+        "highlights": "Sculpted red-sandstone creek potholes carved into slickrock swimming basins • Hand-stacked 1911 stone hermit cabin built by Civil War vet Captain Henry Smith • Quiet cottonwood canyon drive with remote Uncompahgre Plateau rim views",
+        "directions": "From Delta, drive northwest on US-50 for 10.8 mi (toward Grand Junction) and turn left (southwest) onto Escalante Canyon Road (Delta County Road 650 / BLM Rd 650). Follow the graded dirt canyon road southwest along Escalante Creek for 10.5 mi to the roadside pullout for Captain Smith's Cabin (short walk across the creek bed), then continue 1.2 mi further up-canyon to the signed Potholes Recreation Site.",
+        "notes": "Civil War vet Captain Henry Smith hand-stacked this cliffside sandstone cabin around 1911 without a wagon. A mile upstream, smooth slickrock potholes glow amber in afternoon sun—great hot-day swimming when skies are dry and clear.",
+        "gearTips": "Any 2WD vehicle reaches the Potholes on dry gravel (high-clearance if continuing up toward Divide Road), water shoes for slippery slickrock, flashlight for cabin ruins, and drinking water.",
+        "secondaryCoords": "Captain Smith's Stone Cabin (mile 10.5): 38.68050, -108.31120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Colorado)",
+        "stateCode": "co"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "id_adventure_guide",
+  "metadata": {
+    "title": "Outland Idaho Adventure Guide",
+    "stateCode": "id",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Idaho",
+    "regions": [
+      "Panhandle / Selkirk / St. Joe",
+      "Salmon River / Sawtooth / Frank Church",
+      "Owyhee Canyonlands",
+      "Craters / Lost River / Lemhi",
+      "Southeast / Caribou / Bear River"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.1683,
+          48.9846
+        ]
+      },
+      "properties": {
+        "id": "id-ag-01-copper-falls",
+        "order": 1,
+        "title": "Copper Falls",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "160-ft falls 1 mi south of Canada • Steep cedar-gorge descent to creek base • Quiet Kaniksu NF pullout off US-95",
+        "directions": "From Bonners Ferry, drive north on US-95 nearly to the Canadian border at Eastport. About 1 mile south of the border crossing (just past the Moyie River bridge near the duty-free shop), turn right onto Copper Falls Rd / National Forest Road 2517. Follow NFR-2517 as pavement turns to gravel for 2.3 miles past Copper Creek Campground to the signed Trail #201 pullout and pit toilet.",
+        "notes": "Easy to breeze past on the way to BC, this 160-ft Kaniksu drop stays light on foot traffic. The 1.4-mile loop hits an upper deck before dipping down wet cedar roots to a mossy creek pocket—best May–June once winter snow melts off NFR-2517.",
+        "gearTips": "Grippy trail shoes for slick cedar roots, bug spray in June, and bear spray in grizzly-occupied Selkirk/Cabinet border country.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.81045,
+          48.74235
+        ]
+      },
+      "properties": {
+        "id": "id-ag-02-lionhead-natural-waterslide",
+        "order": 2,
+        "title": "Lionhead Natural Waterslide",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Waterslide",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Polished granite backcountry waterslide • Cold Selkirk pools on Lion Creek • Old-growth cedar PNT approach",
+        "directions": "From Priest River, take ID-57 north 22 miles, turn right toward Coolin for 5 miles, then head north on East Shore Rd for 22 miles to the Lionhead Campground entrance. Instead of turning left into the campground, turn right onto rough gravel Forest Road 42. Stay left at the 1-mile fork and drive 5 miles up rutted rock and water bars to the concrete barricade trailhead; hike 1.5 miles up Lion Creek, wading the stream to the granite chutes.",
+        "notes": "Longtime Priest Lake favorite up Lion Creek. Coarse granite shreds swimsuits in one run, so locals cut leg holes in heavy contractor trash bags for slide shorts—wait until mid-July through early September when runoff calms down.",
+        "gearTips": "High-clearance 4WD for FR-42, heavy-duty contractor trash bags, secure wading shoes (no flip-flops), and bear spray.",
+        "secondaryCoords": "Lionhead Campground / FR-42 turnoff: 48.74540, -116.83680",
+        "warning": "Rutted 4WD FR-42; wait for lower summer flows and check plunge pools for submerged logs first.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.6977,
+          48.61906
+        ]
+      },
+      "properties": {
+        "id": "id-ag-03-chimney-rock-mount-roothaan",
+        "order": 3,
+        "title": "Chimney Rock & Mount Roothaan",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Spire & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "200-ft freestanding Selkirk granite spire • 360° Priest Lake & border views • Mountain-goat talus country",
+        "directions": "From Coolin at the south end of Priest Lake, drive north on East Lakeshore Rd for 7.3 miles and turn right immediately past Hunt Creek Bridge onto Forest Road 24 (Hunt Creek Rd). Drive 4.3 miles, bear left onto FR-2 for 1.5 miles, bear right onto FR-25 for 3.4 miles, then turn right on FR-254 for 1.0 mile to Horton Ridge Trailhead (Trail #256). Hike 3 miles to the Roothaan saddle and traverse rocky talus to Chimney Rock's base.",
+        "notes": "Summiting the 200-ft spire takes technical climbing gear, but the ridge scramble to Mount Roothaan and the base apron only needs steady boots. Expect mountain goats, sweeping views into Canada, zero cell bars, and snow well into July.",
+        "gearTips": "High-clearance 4WD for upper Hunt Creek logging spurs, sturdy alpine boots, gaiters early season, water filter, and bear spray.",
+        "secondaryCoords": "Horton Ridge Trailhead #256: 48.60796, -116.73559",
+        "warning": "Rough 4WD forest spurs lead to exposed talus; Chimney Rock spire needs technical climbing gear.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.17076,
+          48.36635
+        ]
+      },
+      "properties": {
+        "id": "id-ag-04-char-falls",
+        "order": 4,
+        "title": "Char Falls",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "50-ft Cabinet Mountains plunge falls • Quiet 0.6-mi gated logging-road walk • Dispersed camp flats nearby",
+        "directions": "From Sandpoint, drive east on ID-200 for 12 miles to milepost 42 just west of Hope and turn left onto Trestle Creek Rd (Forest Road 275). Stay on FR-275 for roughly 16 miles (keeping slight left at mile 5.2 to stay on Trestle Creek), then turn right onto Lightning Creek Rd (FR-419) for 0.6 miles to a wide dirt turnout on the left. Walk the gated old logging road 0.6 miles one-way to the falls.",
+        "notes": "Sixteen miles of Kaniksu gravel up Trestle Creek keep Char Falls peaceful compared to closer Sandpoint stops. Watch for the faint steep bootpath dropping to the plunge pool, with flat dispersed camp pullouts back along the road.",
+        "gearTips": "High-clearance vehicle for rocky FR-275/419 stretches, waterproof hiking boots, offline topo maps, and bear spray.",
+        "secondaryCoords": "Lightning Creek Trailhead pullout: 48.36194, -116.17625",
+        "warning": "Remote 4WD logging roads with timber trucks, washouts, and no cell; slick drop to the falls base.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.82492,
+          47.71172
+        ]
+      },
+      "properties": {
+        "id": "id-ag-05-settlers-grove-ancient-cedars",
+        "order": 5,
+        "title": "Settlers Grove of Ancient Cedars",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Grove",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Spared by the 1910 Big Burn • 500–1,000-year-old redcedars 8 ft wide • Shady 1.8-mi creek loop",
+        "directions": "From Coeur d'Alene, take I-90 east to Exit 43 (Kingston) and drive north on Forest Highway 9 (Coeur d'Alene River Rd) for 26 miles to the hamlet of Eagle near Murray. In Eagle, turn left onto Forest Road 152 for 1.3 miles, then bear left onto narrow single-lane Forest Road 805 for 5.6 miles straight to the Settlers Grove Trailhead (#162) parking area.",
+        "notes": "This damp West Fork Eagle Creek bottom stayed wet enough to survive the 3-million-acre 1910 wildfire, saving giant redcedars up to eight feet thick. Stroll the cool 1.8-mi loop June–Oct—drive slow on narrow FR-805 for logging trucks.",
+        "gearTips": "AWD or high-clearance vehicle helpful on potholed FR-805; sturdy walking shoes, offline maps, and extra fuel from Kingston.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.81883,
+          47.51883
+        ]
+      },
+      "properties": {
+        "id": "id-ag-06-burke-ghost-town-hecla-canyon",
+        "order": 6,
+        "title": "Burke Ghost Town & Hecla Mine Canyon",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Verify Land Access",
+        "highlights": "300-ft-wide Silver Valley ghost canyon • Concrete Hecla & Star Mine walls • Site of 1899 mine wars",
+        "directions": "From I-90 at Wallace, take Exit 62 and head north on State Highway 4 (Burke-Canyon Creek Rd) up the steep, narrow gorge. Drive 6.5 miles northeast through the old mining hamlets of Gem and Black Bear until the canyon pinches around the abandoned concrete ruins of Burke and the upper Hecla Mine complex.",
+        "notes": "Burke Canyon ran so tight that the Tiger Hotel straddled both creek and tracks, letting freight trains rumble right through its lobby while shops rolled up awnings. Concrete Hecla and Star mine walls still loom over the public highway.",
+        "gearTips": "Zoom lens for shooting ruins from the public road shoulder; drive slowly and respect residents still living lower in the canyon.",
+        "secondaryCoords": "Hecla Mine corridor west flank: 47.50820, -115.86610",
+        "warning": "Ruins and mines are private or active cleanup sites—do not trespass; photograph from SH-4 only.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.0242,
+          47.24845
+        ]
+      },
+      "properties": {
+        "id": "id-ag-07-marble-creek-splash-dam-ruins",
+        "order": 7,
+        "title": "Marble Creek Splash Dam & Logging Ruins",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Logging Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1915–1931 timber-crib splash dam remains • Rusted steam donkeys & replica flume • Remote white-pine gorge",
+        "directions": "From St. Maries, head east on Forest Highway 50 (St. Joe River Rd) for 35 miles to the Marble Creek Historical Site picnic area at the confluence. For the backcountry ruins, turn south onto gravel Forest Road 321 (Marble Creek Rd) and drive past the 9-Mile bridge to access Trail #261 and upper drainage spurs leading to rusted logging iron and Splash Dams #2 and #3.",
+        "notes": "Between 1915 and 1931, loggers stacked white pine behind timber splash dams, then blew the gates to flush drives down to the St. Joe. Rotting crib timbers, steam-donkey sled iron, and old camp clearings still line the quiet upper creek.",
+        "gearTips": "High-clearance vehicle for FR-321, waterproof boots for creek-side walking, offline topo maps, and bear spray.",
+        "secondaryCoords": "",
+        "warning": "4WD gravel access; rotting century-old splash dams are unstable—view from shore and never climb.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.3732,
+          46.9924
+        ]
+      },
+      "properties": {
+        "id": "id-ag-08-emerald-creek-star-garnet-area",
+        "order": 8,
+        "title": "Emerald Creek Star Garnet Area",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "One of only two star-garnet spots on Earth • Public USFS sluice & screen trenches • Permit-only cedar valley",
+        "directions": "From St. Maries, drive south on State Highway 3 for 25 miles toward Clarkia. Turn right (west) onto Forest Service Road 447 near the Emerald Creek Campground junction and follow the gravel road 6 miles up the East Fork of Emerald Creek to the USFS garnet area parking lot and check-in cabin.",
+        "notes": "Idaho's purplish-red 4- and 6-ray star garnets occur naturally only here and in India. USFS runs rotating dig trenches by Recreation.gov ticket, though gravel ran out early in June 2026—check St. Joe Ranger District before driving in.",
+        "gearTips": "Rubber knee boots or old wading sneakers, quick-dry clothes, sun hat, specimen bags, and a bright penlight to check for star rays (USFS provides digging tools).",
+        "secondaryCoords": "SH-3 / Emerald Creek Rd Turnoff Area: 47.00781, -116.32582",
+        "warning": "Advance Recreation.gov permit required; confirm active dig status with USFS before making the drive.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.35153,
+          47.05659
+        ]
+      },
+      "properties": {
+        "id": "id-ag-09-red-ives-upper-st-joe-camp",
+        "order": 9,
+        "title": "Red Ives & Upper St. Joe Dispersed Camp",
+        "region": "Panhandle / Selkirk / St. Joe",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp & River",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Remote upper St. Joe gravel corridor • 1930s CCC guard station & cabin • Free riverside camps along FR-218",
+        "directions": "From St. Maries, follow Forest Highway 50 (St. Joe River Rd) east through Avery and continue another 29 miles upriver past Gold Creek. Turn south onto narrow single-lane gravel Red Ives Rd (Forest Road 218) and drive 10 miles upstream to the historic Red Ives Guard Station, with dispersed river campsites scattered along FR-218 beyond.",
+        "notes": "Past Avery, pavement and cell bars vanish as the St. Joe narrows into crystal cutthroat water. Red Ives Cabin books on Recreation.gov, while pine benches and gravel flats further up narrow FR-218 offer quiet free dispersed camping.",
+        "gearTips": "Fly rod with barbless hooks (catch-and-release westslope cutthroat rules), water filter, full fuel tank from St. Maries, offline maps, and bear-safe food storage.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.03504,
+          46.46402
+        ]
+      },
+      "properties": {
+        "id": "id-ag-10-weir-creek-hot-springs",
+        "order": 10,
+        "title": "Weir Creek Hot Springs",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "SCENIC",
+        "categoryLabel": "Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "105°F–108°F granite soak above Weir Creek • 0.6-mi cedar-gorge climb off US-12 • Quieter than Jerry Johnson",
+        "directions": "From Kooskia, drive east on US-12 along the Lochsa River for 68 miles to Milepost 142.1 (or 75 miles west from Missoula over Lolo Pass). Pull carefully into the small unsigned gravel turnout with a vault toilet on the north side of the highway near a blind curve, then hike steeply uphill 0.6 miles along Weir Creek on rooty singletrack to the stacked-stone pools.",
+        "notes": "The upper granite ledge pool holds 105°F–108°F even when winter icicles hang off the cedars, while lower creek rock dams run cooler. Hit it right after the 6:00 AM daily opening for empty steaming water before highway crowds wake up.",
+        "gearTips": "Microspikes in winter/spring for icy trail roots, quick-dry towel, headlamp near dusk, and sandals for wet rock ledges.",
+        "secondaryCoords": "",
+        "warning": "Strictly closed 8:00 PM–6:00 AM (no camping); MP 142.1 highway pullout sits on a blind curve.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.46892,
+          45.62986
+        ]
+      },
+      "properties": {
+        "id": "id-ag-11-pittsburg-landing-petroglyphs",
+        "order": 11,
+        "title": "Pittsburg Landing Petroglyphs",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "SCENIC",
+        "categoryLabel": "Petroglyphs & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Nez Perce rock art on Hells Canyon basalt • 16.5-mi switchback gravel drop • Snake River bench camping",
+        "directions": "From White Bird on US-95 (near milepost 222, 27 miles north of Riggins), exit onto Old Hwy 95 for 1 mile to cross the Salmon River bridge. Immediately after the bridge, turn left onto Deer Creek Rd (Forest Road 493) and drive 16.5 miles up over the mountain saddle and down steep gravel switchbacks into Hells Canyon. Near the river bottom, turn onto FR-493A to Upper Pittsburg Landing and the rock art trail.",
+        "notes": "Dark basalt boulders on the floor of North America's deepest gorge hold centuries-old Nez Perce petroglyphs and faded red pictographs marking ancestral winter villages. Go April–May or October before summer canyon heat clears 105°F.",
+        "gearTips": "Use low gear descending FR-493 to save brakes; bring binoculars for higher panels, plenty of water, and snake-aware boots.",
+        "secondaryCoords": "Lower Pittsburg Landing Ramp & Camp: 45.61872, -116.46361",
+        "warning": "Steep road snows in Nov–Apr; watch 105°F summer heat, snakes, and poison ivy—don't touch rock art.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.49472,
+          45.36861
+        ]
+      },
+      "properties": {
+        "id": "id-ag-12-heavens-gate-overlook-lookout",
+        "order": 12,
+        "title": "Heaven's Gate Overlook & Fire Lookout",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook & Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,429-ft Seven Devils crest 7,000 ft over Snake • Four-state views (ID, OR, WA, MT) • Active summer lookout",
+        "directions": "From Riggins, drive south on US-95 for 1.3 miles to the Seven Devils / Heaven's Gate sign just south of the USFS office and turn west onto Seven Devils Rd (Forest Road 517). Climb 17.5 miles up steep, narrow, rocky switchbacks past Windy Saddle Campground to the FR-517 terminus, then hike 0.2 miles up Trail #73 to the lookout platform.",
+        "notes": "Perched over 7,000 vertical feet above the Snake River, Heaven's Gate looks across Hells Canyon to Oregon's Wallowas with the jagged Seven Devils rising right behind you. Staffed July–August and welcoming to respectful day visitors.",
+        "gearTips": "High-clearance vehicle with good cooling system and low-range brakes (no trailers/RVs), windproof shell even in August, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "Steep cliff-edged 4WD FR-517 stays snowbound into late June/July, with high summit lightning risk.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.8413,
+          45.1589
+        ]
+      },
+      "properties": {
+        "id": "id-ag-13-loon-lake-b23-bomber-crash",
+        "order": 13,
+        "title": "Loon Lake B-23 Dragon Bomber Crash Site",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Wreckage",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact aluminum fuselage of a 1943 WWII B-23 • Belly-landed on frozen lake, all 8 survived • 11-mi alpine hike",
+        "directions": "From McCall, drive west on ID-55 briefly, turn north onto Warren Wagon Rd and drive 35 miles (pavement ends around mile 28 past Secesh). Roughly 8 miles past the Burgdorf junction, turn right onto Forest Road 378 to its end at Chinook Campground Trailhead. Hike Trail #081/#084 toward Loon Lake (~5.5 miles one-way), cross Loon Creek on the southwest shore, and follow the short unmaintained spur into the timber to the wreckage.",
+        "notes": "Caught in a Jan 1943 blizzard, the pilot set this B-23 Dragon down on frozen Loon Lake; all eight crew survived, and three snowshoed 40 miles for rescue. Hike it June–Nov and leave all federally protected wreckage untouched in the firs.",
+        "gearTips": "Daypack with 3L water for the ~11-mile round-trip, creek-crossing shoes for Loon Creek, and bug spray in July.",
+        "secondaryCoords": "Chinook Campground Trailhead (FR-378): 45.21400, -115.80870",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.52675,
+          45.10337
+        ]
+      },
+      "properties": {
+        "id": "id-ag-14-bighorn-crags-wilderness-gateway",
+        "order": 14,
+        "title": "Bighorn Crags Wilderness Gateway & Camp",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Camp & Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,678-ft trailhead camp into Frank Church spires • Access to Ship Island & Cathedral Lakes • 50+ mi remote gravel",
+        "directions": "From North Fork on US-93, drive west on Salmon River Rd (Forest Road 030) for 24 miles to Panther Creek. Turn left (south) onto Panther Creek Rd (FR-055) for 28 miles to historic Forney, then turn northwest onto rugged Forest Roads 112 and 113 and climb 22 steep, rocky miles directly to Crags Campground at road's end.",
+        "notes": "Sitting at 8,678 feet on the edge of the 2.3-million-acre Frank Church Wilderness, these 14 primitive first-come sites put you straight onto trails for granite spires and high tarns—74 miles from US-93 keeps it far quieter than the Sawtooths.",
+        "gearTips": "High-clearance 4WD with full-size spare (no trailers or RVs), extra gas can, cold-weather sleeping bag even in August, water filter, and satellite communicator.",
+        "secondaryCoords": "",
+        "warning": "50+ miles of rough 4WD mountain gravel with zero cell or water; usually snowbound into early July.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.17302,
+          44.96742
+        ]
+      },
+      "properties": {
+        "id": "id-ag-15-roosevelt-lake-submerged-ghost-town",
+        "order": 15,
+        "title": "Roosevelt Lake Submerged Ghost Town",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Submerged Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Gold town drowned by a 1909 mudslide • Sunken log walls visible in low water • Remote Thunder Mtn district",
+        "directions": "From the tiny backcountry town of Yellow Pine, drive east on Stibnite Rd for 13.5 miles, then turn onto rough Forest Road 375. Climb 14 steep, rocky miles up and over 8,590-foot Monumental Summit to the Roosevelt Trailhead, then hike roughly 1 mile down Monumental Creek to the shoreline of Roosevelt Lake.",
+        "notes": "A slow May 1909 mudslide dammed Monumental Creek and flooded this gold camp while townsfolk floated out belongings by raft. Low late-summer lake water reveals sunken log foundations, pilings, and rusted mining iron underneath.",
+        "gearTips": "High-clearance 4WD with sturdy AT tires, recovery gear, spare fuel from Cascade or McCall, polarized sunglasses for spotting sunken timbers, and satellite messenger.",
+        "secondaryCoords": "Roosevelt Trailhead: 44.95110, -115.18160",
+        "warning": "Rough 4WD FR-375 has steep drops, sharp rock, zero cell, and snow into July; check wildfire alerts.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.69552,
+          44.56709
+        ]
+      },
+      "properties": {
+        "id": "id-ag-16-vulcan-hot-springs",
+        "order": 16,
+        "title": "Vulcan Hot Springs",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "SCENIC",
+        "categoryLabel": "Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Steaming hillside pool in Boise NF • 0.8-mi pine walk along Warm Springs Creek • Free Stolle Meadows camping",
+        "directions": "From Cascade, drive east on Warm Lake Rd (NF-22) for 32 miles toward Warm Lake, then turn south onto dirt Stolle Meadows Rd (Forest Road 474). Follow FR-474 south 6 miles across the broad meadow to the Tyndall / Vulcan Trailhead vault toilet and dispersed campsites. Cross the road to Trail #072 and hike 0.8 miles over log footbridges to the springs.",
+        "notes": "Scalding hillside vents spill down a mossy chute into a rock pool cooling to ~102°F–106°F (silt shifts depth year to year). Six miles of dirt road filter out highway crowds, and free Stolle Meadows camps make dawn soaks effortless.",
+        "gearTips": "High-clearance vehicle for rutted FR-474, headlamp for twilight return, mosquito spray in early summer, and sandals for muddy pool banks.",
+        "secondaryCoords": "Tyndall / Vulcan Trailhead (FR-474): 44.57395, -115.68330",
+        "warning": "4WD road snow-closes fall–May; test water (vents top 185°F) and keep your head above the pool.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.28558,
+          44.52844
+        ]
+      },
+      "properties": {
+        "id": "id-ag-17-dagger-falls-middle-fork-salmon",
+        "order": 17,
+        "title": "Dagger Falls & Middle Fork Salmon Boundary",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "15-ft granite falls on Middle Fork Salmon • Wild Chinook leaping July–Aug • Pine camp 1 mi above Boundary Creek",
+        "directions": "From Stanley, drive west on ID-21 for 23 miles (between mileposts 109 and 110) and turn north onto Bear Valley Rd / Forest Road 579 (Dagger Falls Rd). Drive 25 rough, narrow, winding gravel miles down Bear Valley Creek to the Dagger Falls overlook, fish ladder, and primitive wooded campground just upstream of Boundary Creek.",
+        "notes": "Every July and August, endangered wild Chinook finish a 900-mile run from the ocean and leap this 15-foot granite shelf at 5,800 ft. Boundary Creek's famous Middle Fork raft launch sits a mile below; shoulder-season weekdays stay quiet.",
+        "gearTips": "High-clearance vehicle (no trailers over 16 ft), polarized sunglasses to spot leaping Chinook, warm layers for frosty Bear Valley nights, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "Narrow rocky 4WD FR-579 carries heavy raft trailers on blind bends; snowbound into late May/June.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.73594,
+          44.27038
+        ]
+      },
+      "properties": {
+        "id": "id-ag-18-sunbeam-dam-ruins-hot-springs",
+        "order": 18,
+        "title": "Sunbeam Dam Ruins & River Hot Springs",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Dam & Springs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "1910 hydro dam dynamited in 1934 for salmon • Riverside hot pools by stone bathhouse ruins • Easy SH-75 pullout",
+        "directions": "From downtown Stanley, drive northeast downriver on State Highway 75 for 12 miles (just past the Yankee Fork Rd confluence). Pull into the signed gravel turnout on the river (left) side of the highway; the blasted concrete abutments of Sunbeam Dam span the Salmon River directly below, with the steaming springs and stone bathhouse shell along the bank.",
+        "notes": "Built in 1910 for a gold mine, this dam choked Salmon River salmon runs until someone blew a hole through its north wall with dynamite in 1934. Right beside the stone bathhouse ruins, hot seeps mix with cold river water in cobble pools.",
+        "gearTips": "Water shoes for hot-rock channels and river gravel, towel, and work gloves if shifting river rocks to mix cold water into hot seeps.",
+        "secondaryCoords": "",
+        "warning": "Source vents emerge near 165°F and burn before mixing; spring runoff floods river pools May–June.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.01962,
+          44.17431
+        ]
+      },
+      "properties": {
+        "id": "id-ag-19-goat-lake-sawtooth-basin",
+        "order": 19,
+        "title": "Goat Lake Off-Trail Alpine Basin",
+        "region": "Salmon River / Sawtooth / Frank Church",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Off-Trail Alpine Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Milky-turquoise cirque lake at 8,220 ft • Unmaintained boulder scramble by falls • Off-trail Sawtooth basin",
+        "directions": "From Stanley, drive west on ID-21 roughly 3.5 miles to milepost 188 and turn left onto gravel Iron Creek Rd (Forest Road 619) for 5.5 miles to the Iron Creek Trailhead. Sign a free self-issued wilderness permit, hike south past the Alpine Lake junction onto the Alpine Way Trail toward Goat Creek, then follow cairned user tracks 0.7 miles steeply up loose boulders beside Goat Creek Falls into the 8,220-ft basin.",
+        "notes": "Sitting off the maintained USFS trail system, a steep 0.7-mile boulder scramble beside Goat Creek Falls filters out casual crowds. Aim for late July through September beneath soaring 10,000-ft granite walls.",
+        "gearTips": "Trekking poles for loose granite scree, WAG bags (shallow alpine soils), water filter, wind layers, and offline GPS track for the unmaintained scramble.",
+        "secondaryCoords": "Iron Creek Trailhead: 44.19860, -115.01390",
+        "warning": "Free wilderness permit required at trailhead; steep loose scramble by falls, no campfires in basin.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.82311,
+          42.70546
+        ]
+      },
+      "properties": {
+        "id": "id-ag-20-box-canyon-springs-waterfall",
+        "order": 20,
+        "title": "Box Canyon Springs & Turquoise Waterfall",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "WATERFALL",
+        "categoryLabel": "Spring & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "11th-largest North American spring • Constant 58°F clear blue pools & 20-ft falls • Cable-assisted canyon path",
+        "directions": "From I-84 Exit 155 at Wendell, drive south on S Idaho St / 1500 E for 6.5 miles, turn right (west) onto 3400 S for 1.5 miles, then left onto Box Canyon Rd following Thousand Springs State Park signs to the rim parking lot ($7 day fee or Idaho State Parks Passport; 42.70770, -114.80220). Hike west along the flat rim trail 0.5 miles to view the canyon, then scramble steeply down the rocky boulder chute (assisted by handrail cables) 0.7 miles to the 20-ft waterfall and river pools.",
+        "notes": "Right under flat farmland, the Snake River aquifer bursts from black basalt at 180,000 gal/min and a steady 58°F, lining clear blue pools with maidenhair ferns. Hit a weekday morning; watch poison ivy and strong current below the falls.",
+        "gearTips": "Grippy approach shoes for steep loose basalt descent, $7 vehicle fee cash/pass, long pants for canyon-floor poison ivy and stinging nettle, and 2L water.",
+        "secondaryCoords": "Box Canyon Rim Trailhead Parking: 42.70770, -114.80220",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.39391,
+          43.37204
+        ]
+      },
+      "properties": {
+        "id": "id-ag-21-boise-meridian-initial-point",
+        "order": 21,
+        "title": "Boise Meridian Initial Point",
+        "region": "Owyhee Canyonlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Survey Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1867 brass survey monument anchoring all Idaho • Solitary black lava cone • 360° sunrise views to the Owyhees",
+        "directions": "From Kuna south of Boise, drive straight south on South Swan Falls Rd for 7.8 miles until you spot the brown BLM sign for Initial Point on the east (left) side. Turn left onto the graded gravel spur; the final 0.25-mile pitch climbs sharply up jagged volcanic basalt to the summit survey platform — park at the base and walk up without high-clearance 4WD.",
+        "notes": "In April 1867, surveyor Peter W. Bell hauled brass transit gear up this lone volcanic cone to set Idaho's Principal Meridian—the origin for every township and section in the state (and namesake of Meridian due north). Killer sunset perch.",
+        "gearTips": "High-clearance 4WD for the rocky final quarter-mile (or sturdy boots to walk from the base), windbreaker, and headlamp for sunset/stargazing.",
+        "secondaryCoords": "",
+        "warning": "Final 0.25-mi 4WD basalt climb shreds street tires; watch for desert rattlesnakes in warm weather.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.43106,
+          43.29227
+        ]
+      },
+      "properties": {
+        "id": "id-ag-22-wees-bar-petroglyphs",
+        "order": 22,
+        "title": "Wees Bar Basalt Petroglyphs",
+        "region": "Owyhee Canyonlands",
+        "category": "SCENIC",
+        "categoryLabel": "Petroglyphs & River Trek",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Nearly 100 flood-rolled boulders with ancient carvings • 10-mi RT Snake River hike or bike • Priest Ranch ruins",
+        "directions": "From Kuna, drive south on Swan Falls Rd roughly 20 miles all the way down into the Snake River canyon to Swan Falls Dam and park near the historic powerhouse. Walk or mountain bike across the steel-grate dam walkway to the south bank, turn left (downstream) onto the riverside jeep track, and travel 4 miles past the stone Priest Ranch orchard ruins to the melon-gravel boulder field of Wees Bar.",
+        "notes": "Dumped 15,000 years ago by the Bonneville Flood, house-sized basalt 'melon gravels' carry hundreds of Shoshone-Paiute sheep, human, and geometric carvings. The 10-mile trek (or kayak float) keeps this corner of Birds of Prey NCA quiet.",
+        "gearTips": "Mountain bike or sturdy hiking boots, at least 3L water (zero shade), binoculars for prairie falcons overhead, and spring/autumn timing.",
+        "secondaryCoords": "Swan Falls Dam Trailhead & Powerhouse: 43.24330, -116.37940",
+        "warning": "Severe heat and active rattlesnakes May–Sept; dam grate hurts dog paws, don't touch rock art.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.73306,
+          43.01694
+        ]
+      },
+      "properties": {
+        "id": "id-ag-23-silver-city-ghost-town",
+        "order": 23,
+        "title": "Silver City Ghost Town",
+        "region": "Owyhee Canyonlands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "70+ preserved 1860s timber buildings off-grid • 6,168-ft Owyhee gulch • Masonic Hall, schoolhouse & cemetery",
+        "directions": "From Marsing on US-95, drive southeast on ID-78 for 10.5 miles past Murphy to milepost 34 and turn right (southwest) onto Silver City Rd. Climb 23 rough, rocky, winding gravel miles over New York Summit into the Owyhee Mountains until the shelf road drops steeply into Jordan Creek gulch and the wooden boardwalks of Silver City.",
+        "notes": "Founded in the 1864 silver rush, Silver City never burned and never got wired for power, leaving 70 weathered wood buildings on dirt lanes with zero cell bars. Stroll public streets and drop into the seasonal 1866 Idaho Hotel (late May–Sept).",
+        "gearTips": "High-clearance vehicle with durable tires and full-size spare, full fuel tank from Marsing/Nampa, drinking water, and cash for the seasonal hotel.",
+        "secondaryCoords": "",
+        "warning": "Rocky 4WD road snow-closes Nov–late May; obey the 5 mph limit and stay out of private buildings.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.70457,
+          43.00683
+        ]
+      },
+      "properties": {
+        "id": "id-ag-24-war-eagle-mountain-4wd-summit",
+        "order": 24,
+        "title": "War Eagle Mountain 4WD Summit & Mines",
+        "region": "Owyhee Canyonlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook & Mines",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,041-ft 4WD shelf crest above Silver City • 1868 underground mine-war workings • 100-mi views into Nevada",
+        "directions": "From Silver City (23 miles up Silver City Rd off ID-78 near Murphy), continue east past town onto the steep, rocky 4WD shelf track climbing the north and east flanks of War Eagle Mountain. Follow the rough quartz-strewn switchbacks past old mine dumps and communication towers nearly to the 8,041-foot summit crest.",
+        "notes": "In 1868, rival silver crews fought an underground gun battle inside this mountain over ore rich enough to whittle with a knife. Low-range rigs crawl past bleached headframes and white quartz tailings to sweeping Owyhee and Nevada views.",
+        "gearTips": "True 4WD with low range and thick-sidewall AT/MT tires, tire plug kit and compressor, offline topo maps, and warm wind layer.",
+        "secondaryCoords": "Silver City base townsite: 43.01694, -116.73306",
+        "warning": "Steep exposed 4WD shale roads stay snowed in into mid-June; stay out of mine adits and shafts.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.10556,
+          42.73028
+        ]
+      },
+      "properties": {
+        "id": "id-ag-25-little-jacks-creek-wilderness",
+        "order": 25,
+        "title": "Little Jacks Creek Wilderness Canyon",
+        "region": "Owyhee Canyonlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Canyon & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,000-ft sheer rhyolite gorge in Owyhee plateau • Bighorn sheep & native redband trout • Off-trail backcountry",
+        "directions": "From Grand View on ID-78, drive east 2 miles to Mud Flat Rd (Owyhee Uplands Backcountry Byway) and turn right (south). Either drive 7.6 miles and turn left on Shoofly Cutoff Rd to Halfway Gulch / Little Jacks Basin dirt tracks, or continue 19 miles south on Mud Flat Rd to Poison Creek Recreation Site and rough 4WD Perjue Canyon western rim spurs.",
+        "notes": "Little Jacks slices 1,000 feet into red volcanic tableland where springs sustain cottonwoods and native redband trout all summer. Zero maintained trails past the mouth—expect raw canyon bushwhacking, bighorn glassing, and dark skies.",
+        "gearTips": "High-clearance 4WD with recovery gear, full spare, water filter, offline topo maps, gaiters for cheatgrass and sage, and satellite communicator.",
+        "secondaryCoords": "Upper Little Jacks rim approach: 42.68620, -116.18910",
+        "warning": "4WD Owyhee clay turns impassable when wet; expect zero cell, extreme summer heat, and rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.6708,
+          42.6921
+        ]
+      },
+      "properties": {
+        "id": "id-ag-26-bruneau-canyon-overlook",
+        "order": 26,
+        "title": "Bruneau Canyon Overlook",
+        "region": "Owyhee Canyonlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "800-ft sheer dark-rhyolite slot 1,300 ft wide • Sudden gorge in flat sagebrush • Free BLM dispersed rim camps",
+        "directions": "From ID-51 in the tiny town of Bruneau, turn east onto Hot Springs Rd right beside the One Stop Cafe and zero your odometer. Follow the paved-to-graded gravel road 15.6 miles south into the empty plateau, then turn right (southwest) at the wooden BLM 'Canyon Overlook' sign and drive 3.1 washboarded gravel miles to the rim loop and vault toilet.",
+        "notes": "Miles of flat sagebrush give zero warning until the plateau drops 800 vertical feet into a stark rhyolite trench threading the Bruneau River. Camp back on BLM flats for coyote choruses, Milky Way skies, and low sunrise light down the slot.",
+        "gearTips": "High-clearance vehicle comfortable on rough washboards, windproof jacket, binoculars for golden eagles and rafters below, and extra water.",
+        "secondaryCoords": "Hot Springs Rd BLM Turnoff: 42.70992, -115.62185",
+        "warning": "Skip the clay track when wet; sheer 800-ft unfenced drops sit past the railing with minimal cell.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.78917,
+          42.61194
+        ]
+      },
+      "properties": {
+        "id": "id-ag-28-north-fork-owyhee-crossing",
+        "order": 28,
+        "title": "North Fork Owyhee Crossing & Backcountry Camp",
+        "region": "Owyhee Canyonlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Canyon Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7-site BLM camp in a red rhyolite canyon • North Fork Owyhee Wilderness gateway • Hoodoos & redband trout",
+        "directions": "From Jordan Valley, OR on US-95, head southeast onto the Owyhee Uplands Backcountry Byway (Mud Flat Rd / Juniper Mountain Rd) into Idaho and drive roughly 28 miles of rough gravel and volcanic rock across high juniper tablelands until the road drops steeply to the bridge crossing the North Fork Owyhee River and the primitive BLM campground.",
+        "notes": "Twenty-eight miles past pavement and cell towers, seven primitive BLM sites tuck beneath red volcanic spires pinching the North Fork Owyhee. Walk upstream into wild hoodoo canyons with zero gates and some of Idaho's darkest skies.",
+        "gearTips": "High-clearance 4WD with full-size spare, all drinking water (none on site), full fuel tank from Jordan Valley or Grand View, and offline topo maps.",
+        "secondaryCoords": "",
+        "warning": "Nearly 30 miles of 4WD dirt turn impassable in rain/snowmelt; zero cell, water, or road signs.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.26975,
+          44.4588
+        ]
+      },
+      "properties": {
+        "id": "id-ag-29-gilmore-ghost-town",
+        "order": 29,
+        "title": "Gilmore Mining Ghost Town",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Verify Land Access",
+        "highlights": "7,165-ft silver-lead ghost town under Lemhi peaks • 1902 log cabins & mercantile shell • Open May–Oct off ID-28",
+        "directions": "From Salmon, drive southeast on State Highway 28 for roughly 60 miles past Leadore (or northwest from Mud Lake on ID-28 just over 7,188-ft Gilmore Summit). Watch just northwest of the summit for the short dirt turnoff on the west foothills side of ID-28 leading straight up into the historic townsite lane.",
+        "notes": "Gilmore once buzzed with 500 miners shipping silver-lead ore out on the Gilmore & Pittsburgh Railroad until the 1929 crash tore up the tracks for scrap. Dozens of weathered log cabins and ore chutes still line the dirt lane May–October.",
+        "gearTips": "Sturdy shoes around rusty nails and old timbers, wind layer, and offline maps (zero cell coverage in the upper Lemhi Valley).",
+        "secondaryCoords": "",
+        "warning": "Mixed private parcels—verify lines, stick to public lanes, obey signs, and stay out of buildings.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.31832,
+          44.43261
+        ]
+      },
+      "properties": {
+        "id": "id-ag-30-meadow-lake-lemhi-camp",
+        "order": 30,
+        "title": "Meadow Lake Alpine Camp (Lemhi Range)",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "High-Alpine Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,160-ft glacial cirque camp in the Lemhis • Ringed by 11,000-ft limestone walls • Direct Lemhi Crest access",
+        "directions": "From Leadore on ID-28, head south roughly 15 miles toward Gilmore Summit, then turn west onto gravel Meadow Lake Rd (Forest Road 002) near the Gilmore area. Grind 6 steep, rocky, switchbacking miles up into the high Lemhi Range straight to the 9,160-foot alpine cirque basin and primitive Salmon-Challis campground.",
+        "notes": "Perched at 9,160 feet right above Gilmore, this cirque tarn stays blissfully quieter than the Sawtooths. Whitebark pines frame chilly August mornings, golden September foliage lower down, and straight-out-of-camp ridge scrambles.",
+        "gearTips": "High-clearance vehicle for steep rocky FR-002, sub-freezing sleeping gear even in July/August, water filter, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "Steep 4WD gravel snow-closes into late June/July; expect hail and freezing nights above 9,000 ft.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.17889,
+          44.31111
+        ]
+      },
+      "properties": {
+        "id": "id-ag-31-birch-creek-charcoal-kilns",
+        "order": 31,
+        "title": "Birch Creek Beehive Charcoal Kilns",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Kilns & Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Four intact 1886 brick beehive charcoal ovens • Fired the Viola lead-silver smelter • Open Lemhi Range bench",
+        "directions": "From Dubois on I-15, head west on ID-22 for 30.5 miles, turn right (north) onto ID-28 for 36.8 miles up Birch Creek Valley, and watch for the signed Charcoal Kilns turnoff heading west (left). Follow the graded gravel road 5 miles straight up the alluvial fan to the Caribou-Targhee parking area and brick kilns.",
+        "notes": "Sixteen brick domes once slow-burned Douglas fir into smelter charcoal here in 1886; four still stand on the sage bench, and stepping inside still smells faintly of century-old woodsmoke. Day-use only (winter snow blocks access; don't climb brick).",
+        "gearTips": "Sun protection and warm layer for brisk valley winds; day-use site only (free dispersed camping sits lower down on BLM/USFS land).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.78114,
+          44.13739
+        ]
+      },
+      "properties": {
+        "id": "id-ag-32-borah-peak-chicken-out-ridge",
+        "order": 32,
+        "title": "Borah Peak & Chicken-Out Ridge (ID Highpoint)",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "12,662-ft Idaho highpoint in Lost River Range • Class 3 Chicken-Out Ridge scramble • 1983 quake fault scarp",
+        "directions": "From Mackay, drive northwest on US-93 for 20.5 miles (between mileposts 129 and 130, or 33 miles south of Challis) and turn east onto well-graded gravel Birch Springs / Borah Peak Access Rd. Drive 3 miles straight east across the visible 1983 earthquake scarp to the 7,400-ft Birch Springs trailhead, primitive campground, and vault toilets.",
+        "notes": "The October 1983 M6.9 quake hoisted Borah nearly seven feet in seconds, leaving a raw fault scarp you cross driving in. The 4-mile climb packs 5,260 feet of gain across airy Chicken-Out Ridge to huge Lost River and Lemhi views.",
+        "gearTips": "At least 4L water (zero water on route), grippy approach boots, helmet for loose rockfall, trekking poles, and ice axe/crampons if climbing before mid-July.",
+        "secondaryCoords": "Birch Springs Trailhead & Camp: 44.13249, -113.83468",
+        "warning": "Exposed Class 3 ridge and early snow-bridge hazard; start before dawn to beat afternoon lightning.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.72056,
+          43.87111
+        ]
+      },
+      "properties": {
+        "id": "id-ag-33-mackay-mine-hill-empire-mine",
+        "order": 33,
+        "title": "Mackay Mine Hill & Empire Mine Ruins",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4WD Mine Ruins Loop",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1880s high-country copper district • Aerial tram towers, Shay rail grades & Cossack Tunnel • Lost River views",
+        "directions": "From Mackay on US-93, turn southwest on Main St onto Smelter Ave, cross the Big Lost River, and drive 0.8 miles to the historic smelter ruin and official Mackay Mine Hill Tour trailhead. Climb unpaved BLM/USFS tour roads (FSR-207 / Mine Hill Bypass) into the White Knob Mountains to reach the 7,500–8,500-ft Empire Mine workings and tramway ruins.",
+        "notes": "Mackay's copper hill strings together collapsed ore bins, steel tramway towers, and tailings glinting with green malachite and blue azurite. Late spring through October delivers prime 4WD touring right across the valley from Borah Peak.",
+        "gearTips": "High-clearance 4WD or UTV, AT tires, offline MVUM/BLM map, rock hammer for public-land mineral spotting (outside active claims), and warm jacket.",
+        "secondaryCoords": "Mackay Mine Hill Tour Base / Smelter Ruins: 43.89020, -113.67457",
+        "warning": "4WD tour crosses private claims—obey all gates, stick to open routes, and stay out of old mines.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.02222,
+          43.39611
+        ]
+      },
+      "properties": {
+        "id": "id-ag-34-big-southern-butte-lookout",
+        "order": 34,
+        "title": "Big Southern Butte 4WD Lookout Summit",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Volcanic Summit",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,560-ft isolated rhyolite dome rising 2,500 ft • Steep 3.5-mi 4WD switchbacks • Goodale's Cutoff landmark",
+        "directions": "Do not take US-20 shortcuts through restricted INL land. From Atomic City on US-26, head south on Taber / Cedar Butte Rd for 1.8 miles, then follow BLM perimeter gravel roads west around the butte's base to Frenchman's Cabin (43.4292, -113.0575). Turn up the steep, rocky 4WD canyon road climbing 3.5 miles of tight switchbacks to the summit platform.",
+        "notes": "One of Earth's largest young rhyolite lava domes rises abruptly from the Snake River Plain, once guiding Goodale's Cutoff wagons for days. Clear mornings at the old lookout crest pick out the Tetons, Borah, and Craters of the Moon.",
+        "gearTips": "High-clearance 4WD vehicle (or hike the 3.5-mile road if the lower BLM gate is closed), heavy windbreaker, 2L water, and offline BLM maps.",
+        "secondaryCoords": "Frenchman's Cabin base turnoff: 43.42920, -113.05750",
+        "warning": "Steep loose 4WD road gates in winter/spring; never follow GPS onto restricted INL roads off US-20.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.68861,
+          43.11917
+        ]
+      },
+      "properties": {
+        "id": "id-ag-35-little-city-of-rocks-hoodoos",
+        "order": 35,
+        "title": "Little City of Rocks Volcanic Hoodoos",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "SCENIC",
+        "categoryLabel": "Hoodoos & Rock Labyrinth",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "Verify Land Access",
+        "highlights": "BLM Wilderness Study Area of tuff spires & arches • Indigenous rock art • Quiet volcanic cousin to City of Rocks",
+        "directions": "From Gooding, drive north on State Highway 46 for 13 miles into the Bennett Hills until you spot the brown BLM Little City of Rocks sign on the west (left) side. Turn west onto the dirt access track, keep right at the Y-fork, and drive 1.1 miles across a private-easement gate to the BLM trailhead parking area (walk from the highway pullout if wet or gated).",
+        "notes": "Just off ID-46, this compact volcanic wonderland packs ash-welded tuff spires, mushroom hoodoos, and wind-cut arches. Hike 1.5 miles up the creek draw in April–May for desert wildflowers and easy off-trail wandering among the fins.",
+        "gearTips": "Grippy scrambling shoes, 2L water, gaiters for ticks and cheatgrass in spring, and offline maps if exploring side draws.",
+        "secondaryCoords": "",
+        "warning": "Access crosses private pasture and closes when muddy—never bypass a closed gate; watch for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.2166,
+          42.94972
+        ]
+      },
+      "properties": {
+        "id": "id-ag-37-kings-bowl-great-rift",
+        "order": 37,
+        "title": "King's Bowl Lava Field & Great Rift",
+        "region": "Craters / Lost River / Lemhi",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Rift & Crater",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "280-ft volcanic explosion chasm on the Great Rift • Peer 100+ ft straight down • Pair with Bear Trap Lava Tube",
+        "directions": "From I-86 Exit 40 near American Falls, drive northeast on ID-39 past American Falls Dam, turn left (west/north) onto Center Pleasant Valley Rd (2600 S) for 7 miles, turn right (north) on Lava Bed Rd for 6 miles, then follow rough gravel Crystal Ice Cave Rd another 6 miles out across the Great Rift lava flows to the King's Bowl BLM trailhead.",
+        "notes": "About 2,250 years ago, magma hit groundwater and blasted this raw 100-ft-deep trench right through the basalt with zero visitor center today. Pair it with collapsed Bear Trap Cave five miles northwest for a full day on BLM lava tracks.",
+        "gearTips": "High-clearance 4WD with puncture-resistant tires, heavy-lug boots (fresh a'a lava shreds soft soles), spare water, and offline BLM maps.",
+        "secondaryCoords": "Bear Trap Lava Tube Cave nearby: 43.00916, -113.28726",
+        "warning": "4WD BLM tracks turn impassable when wet (no cell); watch unfenced chasm rims, sharp lava, and snakes.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.44472,
+          44.56241
+        ]
+      },
+      "properties": {
+        "id": "id-ag-38-sawtell-peak-overlook",
+        "order": 38,
+        "title": "Sawtell Peak Continental Divide Overlook",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Summit Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,884-ft drive-up Continental Divide summit • Island Park Caldera, Henrys Lake & Tetons • July–Aug wildflowers",
+        "directions": "From US-20 in Island Park roughly 1.5 miles north of Mack's Inn, turn west onto Sawtell Peak Rd (Caribou-Targhee Forest Road). Climb 13 steady, winding dirt-and-gravel miles up exposed mountainside switchbacks past subalpine meadows straight to the 9,884-foot summit FAA radar dome overlook.",
+        "notes": "Rising 3,500 feet above Island Park Caldera, Sawtell lays out Henrys Lake, Centennial Valley, Yellowstone's west rim, and the Tetons in a clean 360-degree sweep from the road. Pack a warm shell even in July—summit wind bites.",
+        "gearTips": "High-clearance AWD/4WD recommended for rocky upper switchbacks, warm windproof shell, binoculars, and full fuel tank from Island Park.",
+        "secondaryCoords": "",
+        "warning": "Unguarded 4WD shelf drop-offs stay snowbound into late June/July, with fast afternoon lightning.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.77908,
+          44.15855
+        ]
+      },
+      "properties": {
+        "id": "id-ag-39-civil-defense-cold-war-caves",
+        "order": 39,
+        "title": "Civil Defense Cold War Lava Caves",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "SCENIC",
+        "categoryLabel": "Lava Tube & Cold War Relic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "BLM lava tube stocked as a 1962 fallout shelter • Year-round ice pockets • Unmarked desert track off Salem Hwy",
+        "directions": "From the North Rexburg US-20 interchange, drive north on Salem Hwy for 16.5 miles past St. Anthony Sand Dunes toward Kilgore until you spot a small concrete marker/rock cairn on the east (right) side (44.10436, -111.80476). Turn right onto Civil Defense Cave dirt road for 5 rough miles, staying LEFT at the fork (44.14427, -111.76331), to the sunken lava-tube rim and weathered plaque on your right.",
+        "notes": "During the 1962 Cuban Missile Crisis, Fremont County stashed survival biscuits, water drums, and radiation kits in this big lava tube for 2,000 locals. Supplies are gone, leaving a rocky sink dropping into dark, icy passages under the sage.",
+        "gearTips": "High-clearance vehicle for rutted basalt road, TWO independent headlamps per person plus spare batteries, helmet, warm fleece, and lug-soled boots.",
+        "secondaryCoords": "Salem Hwy turnoff: 44.10436, -111.80476 | Stay-left fork: 44.14427, -111.76331",
+        "warning": "Closed winter–spring (verify BLM dates) for hibernating bats; glare ice floors and loose rock.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.97306,
+          43.78444
+        ]
+      },
+      "properties": {
+        "id": "id-ag-40-north-menan-butte-tuff-cone",
+        "order": 40,
+        "title": "North Menan Butte Volcanic Tuff Cone",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Crater Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Volcanic tuff cone rising 800 ft over farmland • 3.5-mi rim loop around a 500-ft bowl • Tetons & Snake views",
+        "directions": "From Idaho Falls, drive north on US-20 and exit west onto the Menan-Lorenzo Hwy just before crossing the Snake River. Drive 5.8 miles into Menan, turn right (north) onto N 3600 E / Twin Butte Rd crossing the river, and continue 4.2 miles north (staying straight past East Butte Rd) to the signed BLM North Menan Butte Trailhead lot on the right.",
+        "notes": "Blasted out 10,000 years ago when magma flashed groundwater into steam, this glassy brown tuff rim towers over the Snake River confluence. Hike the 3.5-mi loop early or late to beat summer heat, watch hawks on thermals, and keep an eye out for snakes.",
+        "gearTips": "Sturdy hiking shoes for steep loose tuff dust, wind layer, 2L water, and binoculars for raptors along the crater rim.",
+        "secondaryCoords": "BLM Trailhead Parking Lot: 43.78556, -111.99028",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.3772,
+          43.4413
+        ]
+      },
+      "properties": {
+        "id": "id-ag-41-fall-creek-falls-swan-valley",
+        "order": 41,
+        "title": "Fall Creek Falls (South Fork Snake)",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "WATERFALL",
+        "categoryLabel": "Travertine Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft tiered travertine falls into Snake River • Mossy shelves 0.25 mi off US-26 • Quick rim look or kayak base",
+        "directions": "From Idaho Falls, drive east on US-26 roughly 40 miles toward Swan Valley. Roughly 3.3 miles west of town, immediately beside the US-26 bridge over the South Fork Snake River, turn south onto gravel Fall Creek Rd (Forest Road 058). Drive a short quarter-mile along the canyon rim and park safely on the dirt road shoulder right beside the falls.",
+        "notes": "A quarter-mile off US-26 west of Swan Valley, mineral-crusted water pours 60 feet over mossy limestone terraces straight into the South Fork Snake. The rim look takes two minutes; reaching the base means a steep scramble or kayak paddle.",
+        "gearTips": "Grippy approach shoes for steep dusty/slick bank trails, drybag if paddling the South Fork, and fly rod for strong cutthroat water below.",
+        "secondaryCoords": "",
+        "warning": "Unfenced sheer 60-ft cliff edge sits right beside the road, with slick mossy rock on the scramble.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.26466,
+          43.10297
+        ]
+      },
+      "properties": {
+        "id": "id-ag-42-caribou-city-ghost-town",
+        "order": 42,
+        "title": "Caribou City Ghost Town",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4WD Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 42",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1870s gold camp under 9,803-ft Caribou Mtn • Hydraulic tailings & rusted iron • Rugged Caribou-Targhee 4WD loop",
+        "directions": "From US-30 near Soda Springs, head north on ID-34 past Henry and Grays Lake toward Tincup Creek / McCoy Creek forest access corridors in the Caribou-Targhee National Forest. Follow rugged Forest Service 4WD tracks up through Caribou Basin and Dan's Creek toward the northern base of Caribou Mountain where historic tailings and interpretive markers mark the old townsite.",
+        "notes": "After 'Caribou' Jesse Fairchilds struck placer gold in 1870, saloons and hydraulic monitors roared here until brutal winters drove miners out. Today quiet timber outlines, dredge cobbles, and trail signs sit across a peaceful mountain basin.",
+        "gearTips": "True high-clearance 4WD or UTV, offline Caribou-Targhee MVUM map, full fuel tank from Soda Springs or Alpine WY, recovery strap, and bear spray.",
+        "secondaryCoords": "",
+        "warning": "Steep, rutted 4WD tracks are impassable to cars and snowbound late Oct–May, with zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.54167,
+          42.695
+        ]
+      },
+      "properties": {
+        "id": "id-ag-43-formation-springs-travertine",
+        "order": 43,
+        "title": "Formation Springs Travertine Preserve",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "SCENIC",
+        "categoryLabel": "Springs & Travertine Cave",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold mineral springs building travertine pools • 10-ft Formation Cave • Quiet 195-acre Nature Conservancy preserve",
+        "directions": "From US-30 in downtown Soda Springs, drive north on State Highway 34 for 4 miles past the industrial corridor to milepost 60.8. Turn right (east) onto Trail Canyon Rd and continue 1.0 mile straight to the signed Formation Springs Preserve gravel parking area and kiosk on the left.",
+        "notes": "Four miles north of Soda Springs' timed geyser, cold calcium-rich water builds pale rimstone pools and a walk-in travertine cave. Visit dawn-to-dusk in spring or fall for elk and moose by the marsh boardwalks—stay on paths off fragile crust.",
+        "gearTips": "Headlamp for peering into Formation Cave's entrance passages, sturdy walking shoes, binoculars for wildlife, and mosquito spray near wetlands.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.56063,
+          42.2319
+        ]
+      },
+      "properties": {
+        "id": "id-ag-44-paris-ice-cave",
+        "order": 44,
+        "title": "Paris Ice Cave",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Ice Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Undeveloped 8,000-ft limestone summer ice cave • Free unlit alternative to Minnetonka • Bear River gravel drive",
+        "directions": "From US-89 in the town of Paris (just northwest of Bear Lake), turn west onto 2nd South St and follow Paris Canyon Rd (Forest Service gravel road) roughly 10 miles steadily uphill past Paris Springs Campground, staying on the main signed canyon track. Just before mile 10, park at the dirt pullout on the right and walk 75 yards to the cave mouth.",
+        "notes": "Heavy winter cold sinks into this 8,000-ft limestone pocket, keeping ice sheets and icicles solid straight through August heat. With zero tours, rails, or lights, bring bright headlamps and grippy boots for the boulder floor.",
+        "gearTips": "Bright headlamp plus backup flashlight, microspikes or high-traction lug boots for slick cave ice, and a warm fleece even in August.",
+        "secondaryCoords": "",
+        "warning": "Slick glare-ice boulders and low ceilings inside; gravel canyon road snow-closes late fall–spring.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.66116,
+          42.18561
+        ]
+      },
+      "properties": {
+        "id": "id-ag-45-cache-peak-independence-lakes",
+        "order": 45,
+        "title": "Cache Peak & Independence Lakes",
+        "region": "Southeast / Caribou / Bear River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Basin & Peak",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 45",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "10,339-ft Albion highpoint north of City of Rocks • Four glacial cirque lakes at 9,000 ft • Free trailhead camp",
+        "directions": "From Oakley (or ID-77 near Elba/Almo), drive east on Oakley-Elba / Birch Creek Rd and turn south onto Forest Road 562 (Independence Lakes Rd) heading up into the Sawtooth National Forest toward Finger Rock. Follow rough, narrowing FSR-562 past cattle guards and dispersed flats to its 7,760-ft terminus trailhead, then hike Trail #7035 3 miles uphill to the alpine lakes and south ridge of Cache Peak.",
+        "notes": "Just north of busy City of Rocks, four cold glacial tarns sit ringed by gnarled limber pine at 9,000 feet. Camp free at the shaded trailhead clearing, hike up early, and scramble open talus up Cache Peak for 100-mile Great Basin views.",
+        "gearTips": "High-clearance vehicle for rocky upper FSR-562, sturdy mountain boots, 3L water, wind layer, and trekking poles for Cache Peak scree.",
+        "secondaryCoords": "Independence Lakes Basin & Trailhead Approach: 42.21931, -113.67391",
+        "warning": "Final miles of FSR-562 are rutted and rocky (4WD); trailhead and lakes stay snowbound into June.",
+        "sourceCredit": "Outland Adventure Guide (Idaho)",
+        "stateCode": "id"
+      }
+    }
+  ]
+}

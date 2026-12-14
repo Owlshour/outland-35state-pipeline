@@ -1,0 +1,1324 @@
+{
+  "type": "FeatureCollection",
+  "name": "nh_adventure_guide",
+  "metadata": {
+    "title": "Outland New Hampshire Adventure Guide",
+    "stateCode": "nh",
+    "pinCount": 45,
+    "source": "Outland Backcountry Research — New Hampshire",
+    "regions": [
+      "White Mountain NF & Presidentials",
+      "Great North Woods & Nash Stream",
+      "Monadnock, Cardigan & Western Mines",
+      "Lakes Region, Belknap & Ossipee",
+      "Pawtuckaway & Seacoast Forts"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.7918,
+          44.0185
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-01-mt-waternomee-b18-wreck",
+        "order": 1,
+        "title": "Mount Waternomee B-18A Bomber Wreck",
+        "region": "White Mountain NF & Presidentials",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Plane Wreck & Bushwhack",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "1942 Douglas B-18A Bolo bomber debris field • Both radial engines, landing struts, and wing sections scattered on a spruce slope • Steep unmaintained herd path off gated Walker Brook Rd",
+        "directions": "From North Woodstock, drive west on NH-118 (Sawyer Highway) for 5.2 mi and turn right onto gravel Walker Brook Rd (FR 401). Drive 0.2 mi to the locked Forest Service gate (44.00861, -71.78244) and park cleanly on the shoulder (space for 4–6 cars). Walk past the gate up flat Walker Brook Rd 1.4 mi to the old log landing, then follow the unmaintained B-18 herd path climbing ~0.9 mi (1,000 ft gain) northwest up Mount Waternomee's southeastern flank straight into the wreckage field (historical roadside marker also sits north on NH-112 at Beaver Brook TH).",
+        "notes": "In January 1942 an Army B-18A bomber returning from anti-sub patrol crashed here in snow—townsfolk rescued five of seven crew in a midnight blizzard. Both radial engines, struts, and wing ribs still rest scattered in the spruce.",
+        "gearTips": "Offline GPS track, compass, gaiters, sturdy lugged boots, and work gloves; snowshoes or microspikes required November–May.",
+        "secondaryCoords": "Walker Brook Rd Gate Trailhead (NH-118): 44.00861, -71.78244 | Beaver Brook B-18 Historical Marker (NH-112): 44.04018, -71.79235",
+        "warning": "Steep, slick herd path and sharp aluminum—leave all war-memorial wreckage untouched.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.042483,
+          44.467023
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-02-mt-success-dc3-wreck",
+        "order": 2,
+        "title": "Mount Success DC-3 Plane Wreck",
+        "region": "White Mountain NF & Presidentials",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Plane Wreck & Ridge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1954 Northeast Airlines Flight 792 DC-3 wreckage • Large fuselage section and tail cone in subalpine fir • Mahoosuc ridge hike off an active logging road",
+        "directions": "From Berlin, cross the Androscoggin River on NH-16/Hutchins St and turn east onto Success Pond Rd, a rough active logging road. Drive 7.2 mi to the Success Trailhead pullout on the right (44.48764, -71.08421). Climb the steep, rooty Success Trail 2.9 mi to the Appalachian Trail near Mount Success summit, head south on the AT roughly 0.3 mi, then watch carefully on the right (west) for the subtle yellow-blazed AT corridor boundary / herd path ducking 0.15 mi into dense krummholz straight to the hollow DC-3 fuselage.",
+        "notes": "On Nov. 30, 1954, Northeast Airlines Flight 792 struck snowy Mount Success on approach to Berlin; five of seven survived 42 freezing hours awaiting rescue. Much of the riveted DC-3 fuselage, cockpit frame, and tail still sit in stunted fir.",
+        "gearTips": "High-clearance vehicle with full-size spare for Success Pond Rd's sharp slate washboards; layers for exposed ridge winds and offline topo map.",
+        "secondaryCoords": "Success Trailhead on Success Pond Rd: 44.48764, -71.08421",
+        "warning": "Active logging road (yield to timber trucks); faint summit herd path and jagged metal.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.43604,
+          44.05105
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-03-livermore-ghost-town",
+        "order": 3,
+        "title": "Livermore Ghost Town & Sawmill Ruins",
+        "region": "White Mountain NF & Presidentials",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mill",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 3",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1876 logging company town now inside the National Forest • Concrete powerhouse, mill foundations, and cellar holes • Old railroad grade along the Sawyer River",
+        "directions": "From Bartlett, drive west on US-302 for 3.6 mi (just past the Sawyer Rock Picnic Area) and turn left onto unpaved Sawyer River Rd (FR 34). Continue 1.9 mi along the Sawyer River until the gravel road curves near the Signal Ridge Trailhead pullout. Explore the mossy woods immediately north and south of the road between mile 1.5 and 2.0, where stone cellar holes, millrace channels, and powerhouse walls emerge from birch regrowth.",
+        "notes": "Once a buzzing lumber company town of 300 with its own standard-gauge railroad into Carrigain Notch, Livermore emptied after a 1927 flood and 1928 mill fire—still unincorporated with population zero. Go after leaf-drop to spot the powerhouse.",
+        "gearTips": "Sturdy hiking shoes, tick repellent in spring/summer, and a WMNF recreation pass if parking at the Signal Ridge lot.",
+        "secondaryCoords": "Sawyer River Rd junction off US-302: 44.06914, -71.40482",
+        "warning": "Sawyer River Rd gates closed Nov–May (adds 2 mi each way); watch sunken cellar pits.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.16218,
+          44.00426
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-04-moat-mountain-mineral-site",
+        "order": 4,
+        "title": "Moat Mountain Mineral Collecting Area",
+        "region": "White Mountain NF & Presidentials",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Gem Dig",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Legal smoky quartz, microcline, and occasional topaz digging • Vuggy Conway granite pockets in the national forest • Free self-issued trailhead collecting permit",
+        "directions": "From North Conway, take River Rd west across the Saco River to West Side Rd, turn left (south) for 1.6 mi, then turn right onto Passaconaway Rd. Drive 1.2 mi and turn right onto dirt High St; pass through the seasonal Forest Service gate at 1.4 mi, bear left at the Mineral Site sign at 1.7 mi, and drive 0.7 mi to the dead-end lot. Hike 0.9 mi uphill across a small stream to the pockmarked dig slopes.",
+        "notes": "One of New England's best legal crystal digs along the Conway granite contact zone. Regulars bring a 1/4-inch screen to sift tailings right after heavy rain for smoky quartz points, smoky citrine, and occasional pale-blue topaz.",
+        "gearTips": "Rock hammer, cold chisels, safety goggles, work gloves, small folding shovel, 5-gallon pail, and sifter screen (hand tools only; 50 lb personal-use limit).",
+        "secondaryCoords": "Moat Mountain Mineral Site parking: 44.02170, -71.16950",
+        "warning": "Fill out the free USFS kiosk permit before digging (no live-root digging); winter gate.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.38694,
+          44.11361
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-05-nancy-cascades",
+        "order": 5,
+        "title": "Nancy Cascades",
+        "region": "White Mountain NF & Presidentials",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Roughly 300-foot multi-tier cascade • Steep wet-slab climb beside the falls • Trail continues to Nancy Pond and an old-growth spruce stand",
+        "directions": "From Bartlett, drive northwest on US-302 through Crawford Notch for 6.4 mi (2.8 mi past Sawyer Rock Picnic Area and 0.9 mi past Notchland Inn) to the small unpaved Nancy Pond Trailhead pullout on the left (west) side of the highway (room for 6–8 cars). Hike the Nancy Pond Trail 2.4 mi steadily upward along Nancy Brook through old logging woods until the valley wall opens to the base of the massive 300-ft granite cascade.",
+        "notes": "Taller and far quieter than Crawford Notch's roadside drops, Nancy Cascades tumbles 300 vertical feet down pink granite ledges. Push 1.1 mi higher past the switchbacks to 3,100-ft Nancy Pond, ringed by uncut old-growth spruce-fir.",
+        "gearTips": "Sticky-rubber trail shoes or boots for wet rock ledges, trekking poles, and bug head-net in June; carry a WMNF parking pass.",
+        "secondaryCoords": "Nancy Pond Trailhead on US-302: 44.10467, -71.35374",
+        "warning": "Steep trail beside the 300-ft falls gets dangerously slick in melt or ice; stay off the lip.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.44681,
+          44.09361
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-06-mt-carrigain-fire-tower",
+        "order": 6,
+        "title": "Mount Carrigain Signal Ridge & Fire Tower",
+        "region": "White Mountain NF & Presidentials",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Steel observation tower with 43 of NH's 48 4,000-footers in view • Open, narrow Signal Ridge approach • Views into the Pemigewasset Wilderness",
+        "directions": "From Bartlett, drive west on US-302 for 3.6 mi and turn left onto Sawyer River Rd (FR 34). Drive 2.0 mi to the Signal Ridge Trailhead parking lot on the right. Hike 5.0 mi one-way (3,400 ft gain) up the Signal Ridge Trail, crossing Whiteface Brook twice before switching back steeply onto the narrow, bare granite crest of Signal Ridge and climbing the final 0.5 mi to the 4,700-ft wooded summit and open steel platform.",
+        "notes": "Sitting dead-center in the Whites, Carrigain's roofless 1939 steel tower clears the summit firs to showcase 43 of NH's 48 4,000-footers from Franconia Ridge to the Presidentials. Signal Ridge just below makes a killer windy lunch perch.",
+        "gearTips": "Wind shell, 3L water, headlamp for late descents, and trekking poles; USFS parking fee/pass required at Signal Ridge lot.",
+        "secondaryCoords": "Signal Ridge Trailhead: 44.04885, -71.43792",
+        "warning": "Sawyer River Rd closes Nov–May (adds 4 mi RT); stay off the metal tower in lightning.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.39152,
+          44.52891
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-07-unknown-pond-kilkenny",
+        "order": 7,
+        "title": "Unknown Pond Backcountry Tent Site",
+        "region": "White Mountain NF & Presidentials",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Alpine Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "3,200-ft mountain pond in the Kilkenny backcountry • Free first-come tent pads with a view of The Horn • Few hikers this far north of Route 2",
+        "directions": "From Stark on NH-110, turn south onto Mill Brook Rd (FR 11) and drive 4.5 mi down the winding gravel forest road to the small pullout just past the Mill Brook bridge (room for 5–6 vehicles). Follow the Unknown Pond Trail 3.2 mi south-southeast along Mill Brook and steadily uphill to the mossy shores of Unknown Pond and its tucked-away backcountry tent pads near the Kilkenny Ridge Trail junction.",
+        "notes": "Few hikers venture north of Route 2 into the Kilkenny backcountry, keeping this 3,200-ft pond peaceful even on holiday weekends. Watch boggy inlets for dawn moose, then scramble 0.8 mi up steep ledges to 3,905-ft The Horn.",
+        "gearTips": "Bear canister or hang kit, water filter, warm sleeping bag (temps plunge fast at 3,200 ft), and insect repellent.",
+        "secondaryCoords": "Unknown Pond North Trailhead (Mill Brook Rd): 44.56412, -71.41984",
+        "warning": "Mill Brook Rd gates in winter/mud; camp only on designated pads or >200 ft from water.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.48332,
+          43.82861
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-08-beede-falls-cow-cave",
+        "order": 8,
+        "title": "Beede Falls & Cow Cave",
+        "region": "White Mountain NF & Presidentials",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Boulder Cave",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "35-foot sloping granite cascade with a swimming pool • Cow Cave rock overhang a few minutes downstream • 1801 dirt Sandwich Notch Road",
+        "directions": "From Center Sandwich, take NH-109 west for 0.6 mi, turn right on Diamond Ledge Rd for 1.8 mi, and bear left onto rough unpaved Sandwich Notch Rd. Drive 1.0 mi to the small gravel Sandwich Notch Park parking lot on the left near Mead Base. Walk 0.25 mi down the signed Bearcamp River Trail to Beede Falls, then follow the rugged stream path another 0.2 mi downstream to scramble into Cow Cave.",
+        "notes": "Historic 1801 Sandwich Notch Rd winds past cellar holes, stone walls, and wild apple trees where 30+ families farmed before brutal winters drove them out. Cool off beneath 35-ft sloping Beede Falls, then poke inside nearby Cow Cave.",
+        "gearTips": "High-clearance AWD/4WD recommended if continuing west through the rocky middle miles of Sandwich Notch Rd; water shoes and dry bag for swimming.",
+        "secondaryCoords": "Diamond Ledge Rd / Sandwich Notch Rd junction: 43.81694, -71.47182",
+        "warning": "Narrow, unplowed Sandwich Notch Rd defeats low sedans and trailers; slick pool granite.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.10724,
+          44.43218
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-09-giant-falls-peabody-brook",
+        "order": 9,
+        "title": "Giant Falls on Peabody Brook",
+        "region": "White Mountain NF & Presidentials",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Ravine Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Roughly 80-foot multi-tier waterfall in a ravine • Birch woods and granite ravine above Shelburne • Far fewer people than the Pinkham Notch falls",
+        "directions": "From Gorham, head east on US-2 for 4.8 mi into Shelburne, turn left onto Meadow Rd across the Androscoggin River bridge, then turn right onto North Rd. Follow North Rd 1.3 mi to a tiny dirt pullout near the Austin Millbrook bridge (space for 3–4 cars). Hike the Peabody Brook Trail 1.4 mi uphill through quiet hardwoods, crossing the brook once, then take the signed 0.1-mi right spur into the steep ravine to the falls.",
+        "notes": "Dropping 80 ft over stepped dark ledges in a birch-and-hemlock ravine above Shelburne, Giant Falls sees a tiny fraction of Pinkham Notch's traffic 15 minutes away. Hit May melt or right after a downpour when water fills the whole face.",
+        "gearTips": "Waterproof boots for the unbridged brook crossing, trekking poles for muddy ravine switchbacks, and tripod for long exposures.",
+        "secondaryCoords": "Peabody Brook Trailhead (North Rd): 44.41319, -71.10491",
+        "warning": "Brook crossing turns waist-deep after heavy rain; steep drop-offs on the narrow spur.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.35368,
+          44.29648
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-10-jefferson-notch-caps-ridge",
+        "order": 10,
+        "title": "Jefferson Notch Road & Caps Ridge Overlook",
+        "region": "White Mountain NF & Presidentials",
+        "category": "OVERLOOK",
+        "categoryLabel": "High-Pass Overlook & Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Highest public road pass in NH at 3,008 ft • Boulder scrambling above treeline on the Caps within 1.2 mi • Close-up views of the Northern Presidentials",
+        "directions": "From Twin Mountain, drive east on US-302 for 4.9 mi, turn left onto Base Station Rd for 5.0 mi, then turn left onto gravel Jefferson Notch Rd just before the Cog Railway. Climb 5.8 mi up the twisting, steep dirt mountain road to the height-of-land parking lot at 3,008 ft (also reachable 6.0 mi south from US-2 in Randolph). Scramble 1.2 mi up the Caps Ridge Trail to the first open rocky 'Cap' ledge.",
+        "notes": "At 3,008 ft, NH's highest public road pass shaves miles off the climb to alpine rock—you're scrambling granite potholes on the Caps within 1.2 mi. Even stopping at the Lower Cap rewards you with eyeball-level views of Washington and Clay.",
+        "gearTips": "Windproof layers, gloves, 2L water, grippy approach shoes for hand-over-foot Class 2–3 boulder scrambles, and WMNF parking pass.",
+        "secondaryCoords": "Base Station Rd / Jefferson Notch Rd fork: 44.26542, -71.36614",
+        "warning": "Steep unpaved pass closes roughly Nov–May; alpine weather above treeline turns lethal fast.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.09507,
+          44.27673
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-11-wild-river-spider-bridge",
+        "order": 11,
+        "title": "Wild River Spider Bridge Ruins & Wilderness Camp",
+        "region": "White Mountain NF & Presidentials",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Camp & Ruins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Abutments of the washed-out Spider Bridge in roadless Wilderness • Wild River gravel bars and quiet backcountry camping • Old Hastings logging railroad bed",
+        "directions": "From Gilead, ME on US-2 (just east of the NH state line), turn south onto NH-113 (Evans Notch Rd) for 1.8 mi, then turn right onto gravel Wild River Rd (FR 12). Follow FR 12 southwest back into New Hampshire for 5.4 mi to the remote Wild River Campground and trailhead lot. Hike 2.7 mi up the wide old railroad-grade Wild River Trail to the Black Angel Trail junction and the weathered rock abutments of the retired Spider Bridge.",
+        "notes": "Grown wild over an 1890s logging operation, 23,700-acre Wild River Wilderness is among the WMNF's quietest corners. After 2005 floods washed out Spider Bridge, the USFS left just stone abutments, clear swimming holes, and solitude.",
+        "gearTips": "Neoprene wading shoes or sandals for the unbridged Wild River ford, bear-safe food storage, and offline topo map.",
+        "secondaryCoords": "Wild River Campground trailhead: 44.31684, -71.08462",
+        "warning": "Wild River Rd gates winter/mud; unbridged river ford turns impassable in melt or storms.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.43508,
+          44.66298
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-12-north-percy-peak",
+        "order": 12,
+        "title": "North Percy Peak Granite Dome",
+        "region": "Great North Woods & Nash Stream",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Dome Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Bare pink-granite cone over Nash Stream • Steep friction-slab climb on the NH 'Terrifying 25' list • Views into Vermont, Maine, and Quebec",
+        "directions": "From Groveton, drive north on US-3 for 3.6 mi to Stark/Stratford, turn right onto Emerson Rd, then left onto unpaved Nash Stream Rd. Continue 3.6 mi into Nash Stream State Forest to the signed Percy Peaks Trailhead pullout on the right (room for 8–10 cars). Hike the Old Summer Club Trail 1.4 mi to the col, then climb the steep Percy Loop Trail 0.9 mi directly up exposed granite slabs to the 3,413-ft bare summit.",
+        "notes": "North Percy's twin bare granite cones dominate northern Coos County—its final half-mile is classic dry-weather friction walking on NH's 'Terrifying 25.' Up top, views sweep across Christine Lake, Nash Stream Bog, and the Presidentials.",
+        "gearTips": "Sticky-sole approach shoes or hiking boots, plenty of water (none above the col), and windbreaker; skip the bare slabs completely in rain or ice.",
+        "secondaryCoords": "Percy Peaks Trailhead (Nash Stream Rd): 44.67677, -71.44984",
+        "warning": "Nash Stream Rd closes Dec–May; steep bare granite friction slabs are treacherous when wet.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.46752,
+          44.74397
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-13-sugarloaf-nash-stream",
+        "order": 13,
+        "title": "Sugarloaf Mountain (Nash Stream Forest)",
+        "region": "Great North Woods & Nash Stream",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "3,701-ft Cohos Trail summit with open ledges • Concrete footings of the fire lookout dismantled in 1982 • Bird's-eye view of Nash Stream Bog and the Percy Peaks",
+        "directions": "From Groveton, head north on US-3 for 3.6 mi, turn right on Emerson Rd, then left onto gravel Nash Stream Rd. Drive 9.1 mi deep into Nash Stream State Forest past Pond Brook to the small Sugarloaf Trailhead pullout on the left (watch for Cohos Trail markers). Climb the steep, rugged Sugarloaf Mountain Trail 1.9 mi (1,950 ft elevation gain) straight up mossy cliffs and spruce woods to the historic lookout summit.",
+        "notes": "Not Bethlehem's Sugarloaf—this 3,701-ft Cohos Trail summit overlooks 40,000-acre Nash Stream Forest, complete with rusted guy-wire anchors from its 1923–1982 fire lookout. Watch for peregrine falcons patrolling the bog valley below.",
+        "gearTips": "High-clearance vehicle recommended for washboarded upper Nash Stream Rd, trekking poles for the relentless 1,000-ft/mile grade, and blackfly head-net in May–June.",
+        "secondaryCoords": "Sugarloaf Trailhead (Nash Stream Rd): 44.73719, -71.43924",
+        "warning": "Seasonal gravel road has active logging trucks and zero cell signal; steep summit drops.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.30362,
+          44.86405
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-14-table-rock-dixville",
+        "order": 14,
+        "title": "Table Rock & Huntington Cascades (Dixville Notch)",
+        "region": "Great North Woods & Nash Stream",
+        "category": "OVERLOOK",
+        "categoryLabel": "Knife-Edge Spire & Falls",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow rock fin hanging 700 ft over Dixville Notch • 50-ft Huntington Cascades off the same pullout • Fall foliage view over Lake Gloriette",
+        "directions": "From Colebrook, drive east on NH-26 for 10.6 mi past the historic Balsams resort and Lake Gloriette to the Dixville Notch Wayside parking area on the right (south) side of the highway. Follow the steep, rocky Table Rock Trail (orange/yellow blazes) 0.7 mi up through spruce ledges to the promontory; detour 0.2 mi along Cascade Brook near the base to see the upper gorge of Huntington Cascades.",
+        "notes": "Projecting 150 ft long and barely 10 ft wide straight over Dixville Notch, Table Rock is NH's most exposed short hike. Go at first light in late September when mist fills Lake Gloriette and maples flame around the shuttered Balsams.",
+        "gearTips": "Grippy hiking boots, camera with wide-angle lens, and trekking poles for the loose scree descent.",
+        "secondaryCoords": "Dixville Notch Wayside parking: 44.86350, -71.30360",
+        "warning": "Unfenced 700-ft sheer drops on three sides with loose slate and gusts—skip in rain or wind.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.11342,
+          45.03531
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-15-garfield-falls-pittsburg",
+        "order": 15,
+        "title": "Garfield Falls",
+        "region": "Great North Woods & Nash Stream",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Timberlands Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "40-foot gorge waterfall on the East Branch of the Dead Diamond • Long drive in on North Country logging roads • Cold tannin-stained pool and mossy ledges",
+        "directions": "From Pittsburg village on US-3, drive north 5.8 mi to the First Connecticut Lake dam, turn right onto Magalloway Rd (rough gravel logging road), and continue 6.6 mi east toward the Maine border. Turn right onto Diamond Pond / Garfield Falls Rd (follow small wooden directional signs) and drive 2.8 mi to the dead-end clearing. Walk 0.2 mi down the hemlock footpath to the rock overlook and lower gorge pool.",
+        "notes": "Miles down timberland gravel east of First Connecticut Lake, the East Branch of the Dead Diamond squeezes through a dark slate chute into a 40-ft plunge. Spot moose tracks in road mud at dusk and native brook trout in the tannin pool.",
+        "gearTips": "High-clearance vehicle with good tires (sharp logging-road gravel), full gas tank from Pittsburg, bug spray, and fly rod if licensed.",
+        "secondaryCoords": "Magalloway Rd turnoff from US-3: 45.08462, -71.28194",
+        "warning": "Active logging roads with zero cell service; unplowed winter and closed spring mud season.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.21409,
+          45.24784
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-16-fourth-connecticut-lake",
+        "order": 16,
+        "title": "Fourth Connecticut Lake Border Trail",
+        "region": "Great North Woods & Nash Stream",
+        "category": "SCENIC",
+        "categoryLabel": "International Border Tarn",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Headwaters of the 410-mile Connecticut River • Trail follows the 20-ft cleared US–Canada border swath • Floating sphagnum bog with pitcher plants",
+        "directions": "From Pittsburg, follow US-3 north for 22.8 mi all the way to the U.S. Customs Border Inspection Station at the Quebec line. Park in the small Nature Conservancy trailhead pullout on the right 100 yards BEFORE the border booth (never cross the checkpoint). Climb the steep 0.6-mi path directly along the razor-straight international border cut past iron boundary monuments to the secluded 2-acre beaver tarn.",
+        "notes": "At 2,664 ft just yards south of Quebec, this tiny bog pond births the 410-mile Connecticut River. Walk the unusual 20-ft cleared border swath past iron monuments to spot carnivorous sundews, spruce grouse, and black-backed woodpeckers.",
+        "gearTips": "Waterproof boots (boggy footing), government photo ID in case Border Patrol queries trailhead vehicles, and warm layers.",
+        "secondaryCoords": "Border Station Trailhead parking (US-3): 45.25478, -71.21346",
+        "warning": "Stay strictly on the U.S. side of the cleared border swath—crossing into Canada is illegal.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.16249,
+          45.06285
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-17-magalloway-mountain-tower",
+        "order": 17,
+        "title": "Magalloway Mountain Fire Tower",
+        "region": "Great North Woods & Nash Stream",
+        "category": "OVERLOOK",
+        "categoryLabel": "North Woods Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Restored 37-ft fire tower at 3,383 ft (lookout dates to 1916) • Unbroken spruce-fir timberland into Maine and Quebec • Dirt-road trailhead well away from tourist traffic",
+        "directions": "From Pittsburg on US-3, turn right just north of First Connecticut Lake dam onto gravel Magalloway Rd and follow it east 4.7 mi to the signed Fire Tower Road turnoff on the right. Drive 1.2 mi up the rough rocky spur to the trailhead clearing (high-clearance vehicles can push to the upper lot). Hike the 0.8-mi Coot Trail (steep and direct) or 1.4-mi Bobcat Trail loop to the summit cab.",
+        "notes": "First erected in 1916 by timberland owners and restored for hikers, this remote 37-ft fire tower cab at 3,383 ft sweeps over First and Second Connecticut Lakes, Maine's Aziscohos Lake, and Mount Washington 55 miles south on clear days.",
+        "gearTips": "High-clearance AWD/4WD for the rocky access spur, binoculars, windbreaker for the open cab, and spare tire.",
+        "secondaryCoords": "Magalloway Mountain Trailhead: 45.07214, -71.17482",
+        "warning": "Roads gate/unplowed winter through spring mud; watch for weekday logging trucks on gravel.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.22699,
+          45.20677
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-18-deer-mountain-fire-tower",
+        "order": 18,
+        "title": "Deer Mountain Fire Tower Skeleton",
+        "region": "Great North Woods & Nash Stream",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Lookout Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Bare steel frame of a 1922 fire lookout • Cohos Trail ridge above Third Connecticut Lake • Watchman's cabin foundation in the spruce moss",
+        "directions": "From Pittsburg village, drive north on US-3 for 17.5 mi past Second Connecticut Lake to the primitive Deer Mountain State Campground entrance on the right (just south of Third Connecticut Lake). Park at the campground day-use/trailhead pullout and follow the yellow-blazed Cohos Trail (Deer Mountain Trail) 2.5 mi southeast up muddy moose-tracked spruce ridges to the 3,005-ft wooded summit and rusted steel tower frame.",
+        "notes": "Decommissioned in 1974 with cab and stairs stripped, Deer Mountain's 50-ft steel skeleton still rises above the spruce beside watchman cabin stones above Third Connecticut Lake. Expect bold Canada jays and boreal chickadees eyeing lunch.",
+        "gearTips": "Waterproof boots (muddy moose wallows along the ridge), offline GPS, and warm mid-layer; primitive campground nearby makes a great base.",
+        "secondaryCoords": "Deer Mountain Campground trailhead (US-3): 45.22418, -71.23912",
+        "warning": "Never climb the derelict rusted tower frame (no stairs); watch for moose on US-3 at dusk.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.12278,
+          44.97472
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-19-hell-gate-second-college-grant",
+        "order": 19,
+        "title": "Hell Gate Gorge & Second College Grant",
+        "region": "Great North Woods & Nash Stream",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild River Gorge & Bike/Hike",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Bedrock gorge on the Dead Diamond River • 27,000-acre Dartmouth-owned working forest with gated roads • Good brook trout water and old log-drive history",
+        "directions": "From Errol, drive north on NH-16 for 8.2 mi to the gated entrance of Dartmouth's Second College Grant on the left (just past the Diamond River bridge). Non-Dartmouth visitors must park outside the locked vehicle gate without blocking access, then bicycle or hike 8.5 mi north along the gravel Dead Diamond River Rd to the narrows of Hell Gate where the Little Dead Diamond joins the main river.",
+        "notes": "Granted to Dartmouth College in 1807, this wild 27,000-acre working forest makes a dreamy gravel-bike or backpacking run along gated river roads. At Hell Gate's slate narrows, spring log drives once jammed 40 ft high above prime trout water.",
+        "gearTips": "Gravel or mountain bike with spare tubes (makes the 17-mile round trip much faster), bear spray or canister, and wading shoes for fly fishing.",
+        "secondaryCoords": "Second College Grant entrance gate (NH-16): 44.87812, -71.05344",
+        "warning": "Vehicles past NH-16 gate require Dartmouth permits—public on foot/bike only; skip cabins.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.075,
+          44.7315
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-20-umbagog-remote-campsites",
+        "order": 20,
+        "title": "Umbagog Lake Remote Boat-Access Campsites",
+        "region": "Great North Woods & Nash Stream",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Paddle-In Wilderness Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "30+ boat-access-only campsites on an 8,000-acre lake • Nesting bald eagles, loons, and moose in the wetland coves • Very dark night skies on the NH–ME border",
+        "directions": "From Errol, head east on NH-26 for 7.2 mi to Umbagog Lake State Park Base Camp (44.70222, -71.05556). Check in with rangers for your reserved remote site, launch a canoe or sea kayak from the sheltered ramp, and paddle 2.5 mi north-northwest to Big Island's spruce-rimmed campsites (44.73150, -71.07500) or push farther north into the floating-bog coves of the Magalloway River.",
+        "notes": "Straddling the NH–ME border, shallow 8,000-acre Umbagog stays delightfully undeveloped with 30+ boat-access campsites on spruce points and islands. Paddle into Leonard Pond or the Magalloway mouth at sunrise for moose, eagles, and loons.",
+        "gearTips": "Sea kayak or stable touring canoe, PFD, dry bags, wind-resistant tent, and marine chart—Umbagog kicks up steep 2-foot whitecaps quickly in afternoon gusts.",
+        "secondaryCoords": "Umbagog Lake State Park Base Camp Launch: 44.70222, -71.05556",
+        "warning": "Advance NH State Parks booking required May–Oct; north-south winds whip heavy lake chop.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.99222,
+          43.58944
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-21-ruggles-mine",
+        "order": 21,
+        "title": "Ruggles Mine",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Pegmatite Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Oldest commercial mica mine in the U.S., opened 1803 • Blasted pegmatite caverns and open pit atop Isinglass Mountain • 150+ minerals including beryl, tourmaline, and autunite",
+        "directions": "From Danbury on US-4, drive northwest 4.9 mi into Grafton village, then turn left onto paved/gravel Ruggles Mine Rd (follow historic signs). Climb steeply up the eastern flank of Isinglass Mountain for 1.8 mi to the mine entrance gate and upper parking lot near the massive open-pit quarry wall.",
+        "notes": "America's oldest commercial mica mine (1803) reopened in June 2024 as a seasonal rockhounding and camping spot. Blasted pegmatite caverns atop Isinglass Mtn yield big mica books, smoky quartz, golden beryl, and UV-glowing autunite.",
+        "gearTips": "Safety glasses, rock hammer, UV flashlight (for fluorescent uranium minerals in the shade), sturdy boots, and a 5-gallon pail.",
+        "secondaryCoords": "Ruggles Mine Rd junction off US-4: 43.56812, -71.96484",
+        "warning": "Private paid-admission site (check rugglesmine.net)—never enter off-hours; wear eye gear.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.85556,
+          43.70722
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-22-sculptured-rocks",
+        "order": 22,
+        "title": "Sculptured Rocks Natural Area",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "SCENIC",
+        "categoryLabel": "Glacial Pothole Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft-deep granite gorge carved by glacial meltwater • Deep green pothole pools and rock chutes • Quieter Groton alternative to Franconia Notch",
+        "directions": "From Hebron on NH-3A (north end of Newfound Lake), head west onto North Groton Rd for 2.9 mi, then turn left onto Sculptured Rocks Rd (dirt/paved transition). Drive 1.7 mi to the signed NH State Natural Area parking lot right beside the Cockermouth River bridge; walk 100 yards upstream and downstream along the rim paths and boulder ledges.",
+        "notes": "Over 12,000 years ago, gritty glacial meltwater drilled deep potholes and fluted walls through Groton's 40-ft Cockermouth River granite gorge. Walk downstream past the bridge to ditch the main pool crowd for quiet green bends.",
+        "gearTips": "Grippy water sandals, dry bag, and swimsuit in July–August; carry out all trash as there are minimal facilities.",
+        "secondaryCoords": "Sculptured Rocks Rd parking lot: 43.70694, -71.85482",
+        "warning": "Dangerous spring/post-storm undertows and slick ledges; check pothole depth before jumping.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.86478,
+          43.65728
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-23-welton-falls",
+        "order": 23,
+        "title": "Welton Falls",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "25-foot horseshoe cascade in a hemlock gorge • Deep plunge pool on Cardigan's south flank • 2.4-mile loop away from the summit crowds",
+        "directions": "From Bristol on NH-104, turn north onto NH-3A for 1.8 mi, then turn left onto West Shore Rd / Fowler River Rd through Alexandria. Follow signs 5.9 mi up Shem Valley Rd to the AMC Cardigan Lodge parking area (free public trailhead access). Take the Manning Trail east 0.5 mi, turn right on Back 80 Trail 0.7 mi to the signed Welton Falls spur, and drop down wooden stairs into the gorge.",
+        "notes": "Fed by runoff off Mount Cardigan, the Fowler River spills 25 ft in a mossy horseshoe into a shaded fern amphitheater—skip summit crowds on this 2.4-mi loop for a crisp July dip (mind slick ledges and south-approach private signs).",
+        "gearTips": "Sturdy hiking shoes for rooty hemlock trails, towel and water shoes for dipping in the basin, and bug repellent.",
+        "secondaryCoords": "AMC Cardigan Lodge trailhead parking: 43.64842, -71.87815",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.91419,
+          43.64954
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-24-mt-cardigan-fire-tower",
+        "order": 24,
+        "title": "Mount Cardigan Fire Tower & Firescrew",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bald Granite Peak & Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Fire-stripped bare granite summit at 3,155 ft • 1924 state fire tower with views from the Greens to the Whites • Open granite ridge across to Firescrew",
+        "directions": "For the rugged, quieter western approach, drive US-4 west from Danbury for 7.8 mi into Canaan, turn right onto Orange Rd for 1.2 mi, then left on Cardigan Mountain Rd for 3.6 mi to the dead-end Cardigan Mountain State Park lot. Hike the West Ridge Trail 1.5 mi straight up onto open wind-scoured granite, climb the steel fire tower, then loop 0.9 mi north along the bare crest to twin peak Firescrew.",
+        "notes": "An 1855 wildfire burned Cardigan's thin soil down to bare granite, leaving a mile-long open ridge at just 3,155 ft. Its 1924 tower spots Monadnock, Camel's Hump, and the Whites—approach from western Orange to skip Alexandria crowds.",
+        "gearTips": "Wind shell (gusts rip across the open granite), sun protection, 2L water, and microspikes in shoulder seasons.",
+        "secondaryCoords": "West Ridge Trailhead (Orange side): 43.64618, -71.94362",
+        "warning": "Cardigan Mtn Rd gates in winter/mud; zero lightning cover above treeline—drop off early.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.03184,
+          43.82566
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-25-smarts-mountain-cabin",
+        "order": 25,
+        "title": "Smarts Mountain Fire Tower & Ranger Cabin",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Summit Cabin & Fire Tower",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Enclosed ranger cabin free for hikers • 40-ft steel fire tower on the Appalachian Trail • Quiet 3,238-ft Upper Valley peak looking at Moosilauke",
+        "directions": "From Lyme on NH-10, drive east on Dorchester Rd for 5.1 mi, turn left onto dirt Mousley Brook Rd (becomes Quinttown Rd) for 1.4 mi to the Dartmouth Outing Club Ranger Trailhead pullout on the right. Climb the steady Ranger Trail 3.2 mi (2,100 ft gain) through birch woods and spruce ledges to the 3,238-ft summit clearing, steel fire tower, and historic DOC ranger cabin.",
+        "notes": "Maintained by the Dartmouth Outing Club on the AT, quiet 3,238-ft Smarts pairs a 1933 steel fire tower with a free first-come summit cabin sleeping ~6 with wooden bunks (no open fires; rough seasonal dirt road). Sunrise stares straight at Moosilauke.",
+        "gearTips": "Warm sleeping bag, stove (no fires inside cabin), water filter (seasonal spring 0.1 mi south on AT can dry up late summer—carry full water from the base).",
+        "secondaryCoords": "Ranger Trailhead (Quinttown Rd, Lyme): 43.80312, -72.06745",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.51969,
+          42.86447
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-26-madame-sherri-castle-ruins",
+        "order": 26,
+        "title": "Madame Sherri Castle Ruins",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Forest Castle Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone chimney, staircase, and arch ruins on a wooded hillside • Remains of a 1930s costume designer's party house • 513-acre forest with a loop to Indian Pond",
+        "directions": "From Keene, drive west on NH-9 for 11.4 mi into Chesterfield, turn left onto Castle Rd for 1.6 mi, then turn right onto Gulf Rd and follow it 1.9 mi to the Society for the Protection of NH Forests trailhead lot on the left. Walk 0.2 mi up the Ann Stokes Loop trail to the mossy stone foundation and arched wall ruins, then continue the 2.2-mi loop past quiet Indian Pond and Daniels Mountain.",
+        "notes": "Paris costume designer 'Madame' Sherri's 1931 backwoods party house burned in 1962, and Hurricane Elsa partially felled its famous stone arch in 2021. Immediate stonework stays roped off, while the 513-acre loop to Indian Pond is wide open.",
+        "gearTips": "Hiking boots for the rocky ridge trail above Indian Pond, a headlamp if you're out near dusk, and a camera for foggy mornings.",
+        "secondaryCoords": "Madame Sherri Forest Trailhead (Gulf Rd): 42.86318, -72.51742",
+        "warning": "Ruins roped off after 2021 collapse—stay outside caution lines; Gulf Rd parking is tight.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.4695,
+          42.8251
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-27-kilburn-pond-pisgah",
+        "order": 27,
+        "title": "Kilburn Pond Backcountry (Pisgah State Park)",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Roadless Pond & Old Growth",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "13,300-acre roadless state park in SW New Hampshire • Kilburn Pond with ledgy cliff shoreline • Old-growth hemlock and white pine stands nearby",
+        "directions": "From Hinsdale on NH-119, drive east 1.4 mi, turn left onto North Hinsdale Rd for 1.8 mi, then turn right onto Kilburn Rd and drive 1.5 mi to the Kilburn Rd Trailhead gate. Hike 1.8 mi east along the rugged Kilburn Trail through rocky hardwood hollows and stone-wall cellar holes to the north shore of Kilburn Pond; connect 1.5 mi north along Kilburn Loop to sheer cliff bluffs.",
+        "notes": "New Hampshire's largest state park (13,300 roadless acres) stays completely raw—no paved roads, no motorboats, no cell signal, and day-use only (no camping). Hike past hurricane-spared old-growth pines to clear, cliff-rimmed Kilburn Pond.",
+        "gearTips": "Printed or offline trail map (intersections inside Pisgah are notoriously confusing), sturdy boots, tick spray, and lightweight hammock.",
+        "secondaryCoords": "Kilburn Rd Trailhead Gate: 42.84150, -72.48340",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.13498,
+          43.09405
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-28-pitcher-mountain-barrens",
+        "order": 28,
+        "title": "Pitcher Mountain Fire Tower & Blueberry Barrens",
+        "region": "Monadnock, Cardigan & Western Mines",
+        "category": "OVERLOOK",
+        "categoryLabel": "Blueberry Ridge & Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Open 360-degree summit on the Monadnock-Sunapee Greenway • Acres of wild highbush and lowbush blueberry barrens • Staffed fire lookout with sunset views",
+        "directions": "From Keene, drive north on NH-9 for 14.2 mi to Stoddard, then turn left onto NH-123 north for 4.8 mi to the signed Pitcher Mountain gravel parking lot on the left (east) side of the highway. Walk 0.4 mi steadily up the grassy/rocky open pasture trail past stone walls and wild blueberry thickets to the 2,153-ft bare summit and active fire tower.",
+        "notes": "Big 360-degree views toward Monadnock for minimal effort at 2,153 ft on the Monadnock-Sunapee Greenway (skip the metal tower in lightning and respect pasture fences). Late July–August blankets the ridge in wild blueberries—drop change in the honor box.",
+        "gearTips": "Berry pails in August, headlamp for sunset descents, and a windbreaker for the breezy tower stairs.",
+        "secondaryCoords": "NH-123 Trailhead parking: 43.09112, -72.13764",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.1303,
+          44.1675
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-29-doublehead-summit-cabin",
+        "order": 29,
+        "title": "Doublehead Summit Cabin (WMNF Backcountry)",
+        "region": "White Mountain NF & Presidentials",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Summit Cabin",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "p. 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1934 CCC log cabin at 3,053 ft on North Doublehead • Wood stove and bunks, no tent needed • Sunrise view of Mount Washington and the Carter-Moriah Range",
+        "directions": "From Jackson village on NH-16B, drive east on Carter Notch Rd for 1.8 mi, turn right onto Dundee Rd, and climb 2.1 mi to the signed Doublehead Ski Trail / Trailhead parking area on the left (44.15790, -71.14870). Hike or skin 1.8 mi steeply uphill (1,450 ft elevation gain) up the classic 1930s Doublehead Ski Trail straight to the summit clearing and timber cabin (44.16750, -71.13030).",
+        "notes": "Built by the CCC in 1934 for skiers on NH's earliest cut trails, this cozy USFS log cabin atop 3,053-ft North Doublehead sleeps 8 with bunks and a wood stove. Step to the west viewpoint at dusk for alpenglow on Tuckerman Ravine.",
+        "gearTips": "Advance cabin reservation required via Recreation.gov (books months ahead for winter weekends), pack ALL drinking water (none at the 3,053-ft summit!), sleeping pad/bag, headlamp, and microspikes or touring skis Nov–April.",
+        "secondaryCoords": "Doublehead Trailhead Parking (Dundee Rd): 44.15790, -71.14870",
+        "warning": "No summit water (haul every liter); steep icy Dundee Rd in winter; reserve on Recreation.gov.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.40363,
+          44.37007
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-30-jefferson-route-2-spring",
+        "order": 30,
+        "title": "Jefferson Route 2 Roadside Artesian Spring",
+        "region": "White Mountain NF & Presidentials",
+        "category": "SCENIC",
+        "categoryLabel": "Roadside Artesian Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Year-round cold spring on the US-2 roadside, piped from stone masonry • Locals fill jugs here for drinking and camp coffee • Direct view across to the Northern Presidentials",
+        "directions": "From Gorham, drive west on US-2 (Presidential Highway) for 11.8 mi through Randolph into Jefferson Highlands (or east 5.4 mi from Jefferson village on US-2). Watch closely along the north hillside shoulder of US-2 right between Boismont Dr (44.37007, -71.40363) and Carters Cut Rd (near the Black Velvet Rd / Valley Rd corridor) for the gravel pull-off, stone retaining masonry, and continuously flowing spout.",
+        "notes": "Labeled simply 'SPRING' on highway plans, this cold stone-walled pipe on US-2 has filled loggers' and campers' five-gallon coffee jugs for generations (untreated; pull fully off 55-mph traffic). Bonus: a direct view across to Adams and Madison.",
+        "gearTips": "Bring clean wide-mouth water jugs; untreated natural roadside spring — filter, boil, or drink according to your own comfort level.",
+        "secondaryCoords": "Jefferson Highlands US-2 / Black Velvet Rd Landmark: 44.37495, -71.40878",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.36937,
+          43.51795
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-31-belknap-mountain-fire-tower",
+        "order": 31,
+        "title": "Belknap Mountain Fire Tower & Range",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Range Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Highest peak in the Belknap Range (2,382 ft) • Steel fire tower with views over Winnipesaukee's islands • Ridge link to Gunstock and Mount Piper",
+        "directions": "From Gilford village, follow NH-11A east for 1.4 mi, turn right onto Belknap Mountain Rd for 2.3 mi, then turn right onto the narrow, steep Carriage Road for 1.4 mi to the upper trailhead lot (note: lower gate closes seasonally). Hike the 0.8-mi Red Trail or 1.4-mi Green/Blue loop past an abandoned granite quarry face to the open summit ledges and 1941 fire tower.",
+        "notes": "Mount Major grabs the crowds while higher 2,382-ft Belknap stays wonderfully peaceful above Lake Winnipesaukee's islands. Spot drill-marked granite and the old warden cabin along the Green Trail, then ridge-walk 1.3 mi north to Gunstock.",
+        "gearTips": "Hiking boots, wind shell, and microspikes in winter when the lower Carriage Road gate adds 1.4 mi each way.",
+        "secondaryCoords": "Upper Carriage Rd Trailhead: 43.52486, -71.38412",
+        "warning": "Steep, rutted Carriage Rd gates late fall through mud season—skip rough washouts in sedans.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.55761,
+          43.80952
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-32-mt-percival-caves-morgan-ladders",
+        "order": 32,
+        "title": "Mount Percival Caves & Mount Morgan Ladders",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "SCENIC",
+        "categoryLabel": "Boulder Caves & Ladders",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Tight granite boulder caves just below the Percival summit • Wooden ladders up Morgan's cliff • 5.2-mile ridge loop over Squam Lake",
+        "directions": "From Holderness on US-3, drive northeast on NH-113 for 4.8 mi to the Mount Morgan Trailhead lot on the left (north) side of the highway (the Percival lot sits 0.3 mi farther east). Climb Mount Morgan Trail 2.1 mi up steep granite ledges and wooden cliff ladders to 2,220-ft Morgan, follow the Crawford-Ridgepole Trail 0.9 mi east across the ridge to 2,212-ft Percival, and descend through the signed Caves Route.",
+        "notes": "Huge variety packed into a 5.2-mi loop over Squam Lake: climb Mount Morgan's wooden cliff ladders, then shed your pack to wriggle through Mount Percival's chilly dark granite boulder caves before breaking onto sunlit ledges.",
+        "gearTips": "Slim daypack (bulky packs wedge inside the tight cave squeeze), headlamp, grippy trail runners or boots, and gloves.",
+        "secondaryCoords": "Mount Morgan Trailhead (NH-113): 43.78940, -71.54892",
+        "warning": "Use signed Cliff bypasses in rain or ice; shaded granite caves hold ice well into May.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.29787,
+          43.72376
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-33-bald-knob-ossipee",
+        "order": 33,
+        "title": "Bald Knob (Ossipee Ring Dike)",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Caldera Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "1,801-ft open ledge above Lake Winnipesaukee • Trailhead into 5,500 acres of LRCT land in the Ossipee ring dike • Cascades along Shannon Brook",
+        "directions": "From Moultonborough on NH-25, turn east onto NH-109 for 3.6 mi, then left on NH-171 for 2.1 mi to the free Lakes Region Conservation Trust trailhead parking lot on the left (just west of the Castle in the Clouds main gate). Follow the wide carriage trail along Shannon Brook, branch right onto the Bald Knob Trail, and climb 1.8 mi (950 ft gain) to the open bare summit ledge.",
+        "notes": "Set on one of North America's cleanest eroded volcanic ring dikes, Bald Knob's 1,801-ft ledge stares right down on Winnipesaukee. Skip the paid mansion next door—this free LRCT lot unlocks 28 miles of carriage roads to Mt. Shaw and Falls of Song.",
+        "gearTips": "Hiking boots, 2L water, binoculars, and a windbreaker for the open ledge.",
+        "secondaryCoords": "Route 171 LRCT Trailhead parking: 43.71964, -71.33142",
+        "warning": "Steep unfenced southwest cliff edge; small lot fills before 8:30 AM on fall weekends.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.16781,
+          43.93146
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-34-madison-boulder",
+        "order": 34,
+        "title": "Madison Boulder Natural Area",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "SCENIC",
+        "categoryLabel": "Giant Glacial Erratic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest known glacial erratic in New England (~5,000 tons) • 83-ft-long block of Conway granite dropped by the ice sheet • Sandy pine woods away from Conway traffic",
+        "directions": "From Madison village on NH-113, drive north 2.4 mi past Silver Lake, then turn left onto unpaved Boulder Rd (signed for Madison Boulder Natural Area). Continue 0.8 mi down the narrow forest lane to the dead-end turnaround lot and walk 200 yards along the shaded pine footpath to the 83-by-37-foot granite boulder.",
+        "notes": "The Laurentide Ice Sheet hauled this 5,000-ton, 83-ft Conway granite monolith two miles and set it down in sandy woods 12,000 years ago—New England's largest erratic. Stroll around its frost-split overhangs (unplowed winter road; skip unpadded highballs).",
+        "gearTips": "Wide-angle lens and a person for scale (photos don't show the size without one), plus bug spray in summer.",
+        "secondaryCoords": "Boulder Rd turnoff from NH-113: 43.92482, -71.15644",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.26014,
+          43.86012
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-35-great-hill-hemenway-forest",
+        "order": 35,
+        "title": "Great Hill Fire Tower & Big Pines (Hemenway Forest)",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Forest & Lookout",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "2,100-acre state forest with 1930s CCC camp remains • Walk-up Great Hill fire tower facing the Sandwich Range • Tall old white pines at the Big Pines area",
+        "directions": "From Tamworth village, drive north on NH-113A for 1.6 mi, then turn right onto gravel Great Hill Rd and follow it 0.9 mi to the small dirt parking area beside the old cellar foundations. Hike the 0.8-mi Great Hill Fire Tower Trail north to the open steel tower cab, then connect 2.5 mi via the quiet forest road network west toward Big Pines Natural Area along NH-113A.",
+        "notes": "Worked by 1930s CCC crews whose stone walls and fire-pond dams still dot Tamworth's quiet 2,100-acre forest (unplowed dirt road; watch weekday logging). Great Hill's walk-up tower faces Chocorua, right near 140-ft old-growth white pines.",
+        "gearTips": "Trail map (numerous logging spur intersections), sturdy shoes, and binoculars for surveying the Sandwich Range.",
+        "secondaryCoords": "Big Pines Natural Area pullout (NH-113A): 43.87218, -71.27846",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.68924,
+          43.52396
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-36-old-hill-village-ruins",
+        "order": 36,
+        "title": "Old Hill Village Ghost Town (Franklin Falls Dam)",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Relocated Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Whole town abandoned around 1940 for an Army Corps flood reservoir • Cracked streets, sidewalks, and cellar holes running into the woods • Miles of free USACE biking and hiking trails",
+        "directions": "From Franklin, drive north on NH-3A for 6.4 mi into New Hill village, then turn right (east) onto Shop Rd / Old Town Rd to the USACE Needleshop Recreation Area parking lot (43.52933, -71.70486). Hike or gravel-bike 0.9 mi downhill along Needleshop Brook into the Pemigewasset River floodplain (43.52396, -71.68924) where Old Hill's grid of cracked sidewalks, concrete steps, rusted hydrants, and cellar foundations emerges from second-growth forest.",
+        "notes": "After the 1936 floods, the Army Corps moved the river town of Hill two miles uphill to build Franklin Falls Dam. Today free hiking and bike trails wind past cracked sidewalks, rusted hydrants, and concrete steps swallowed by maple woods.",
+        "gearTips": "Mountain or gravel bike (over 20 miles of singletrack and doubletrack wind through the USACE flood basin), tick repellent, and offline map.",
+        "secondaryCoords": "Old Town Rd / Needleshop USACE Trailhead: 43.52933, -71.70486",
+        "warning": "Active federal flood basin—river trails submerge fast in heavy rain; watch foundation pits.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.73412,
+          43.56821
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-37-profile-falls",
+        "order": 37,
+        "title": "Profile Falls (Smith River Gorge)",
+        "region": "Lakes Region, Belknap & Ossipee",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Falls & Swimming Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "30-foot multi-channel waterfall into a deep pool • Granite-walled swimming hole with boulder ledges • Quiet Army Corps river corridor on the Smith River",
+        "directions": "From Bristol on NH-3A, drive south 2.4 mi toward Hill, turn right onto unpaved/paved Mountain Hill Rd (just before the Smith River crossing), and follow it 0.4 mi to the gravel Army Corps trailhead parking area. Walk 0.25 mi down the steep wooded path to the boulder beach at the base of the falls and explore upriver along the Smith River gorge.",
+        "notes": "Once named for a cliffside stone profile, Profile Falls tumbles 30 ft down stepped granite into a clear, cold Smith River swimming basin. Past the main pool, faint angler paths trace quieter cascades and native trout water upstream.",
+        "gearTips": "Water shoes for mossy river boulders, swimsuit, dry bag, and mosquito repellent in the shaded ravine.",
+        "secondaryCoords": "Mountain Hill Rd parking lot: 43.56648, -71.73082",
+        "warning": "Never dive headfirst—submerged granite shelves shift depth; strong hydraulics in spring.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.17694,
+          43.11389
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-38-pawtuckaway-boulders-round-pond",
+        "order": 38,
+        "title": "Pawtuckaway Boulder Field & Round Pond",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "SCENIC",
+        "categoryLabel": "Glacial Boulder Maze & Pond",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 38",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Dense field of house-sized glacial boulders • Marshy Round Pond inside an old volcanic ring dike • South Mountain fire tower nearby",
+        "directions": "From Raymond on NH-101 (Exit 5), head north on NH-107 for 3.6 mi, turn right on Reservation Rd, and follow signs onto unpaved Round Pond Rd inside Pawtuckaway State Park. Drive 1.8 mi down the bumpy dirt woods road to the Round Pond / Boulder Trail parking lot. Explore the labyrinth of 30-foot granite erratics along Boulder Trail and Devil's Den, or hike 1.6 mi south up to the 908-ft South Mountain Fire Tower.",
+        "notes": "Inside a Jurassic volcanic ring dike lies one of the East's densest glacial boulder fields. World-class boulderers chase lines on 40-ft mossy blocks while hikers weave cool rock alleys and watch beavers cruise marshy Round Pond at dusk.",
+        "gearTips": "Grippy trail shoes or climbing shoes + crash pad, headlamp for exploring Devil's Den boulder crevices, and tick repellent.",
+        "secondaryCoords": "Round Pond Rd / Boulder Trail parking: 43.11284, -71.17512",
+        "warning": "Rutted seasonal Round Pond Rd closes in winter (use Reservation Rd gate); heavy deer ticks.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.71278,
+          43.05751
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-39-fort-stark-wwii-batteries",
+        "order": 39,
+        "title": "Fort Stark WWII Coastal Batteries",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "1900–1945 concrete gun batteries and bunkers • WWII fire-control tower over Portsmouth Harbor • Surf-washed ledges and tidepools on Jerry's Point",
+        "directions": "From Portsmouth, take NH-1B east across the drawbridge onto New Castle Island for 2.3 mi, then turn right onto Wild Rose Lane (just past the Coast Guard station turnoff). Drive 0.4 mi to the free Fort Stark State Historic Site parking lot at the tip of Jerry's Point; walk straight into the concrete gun batteries, ammo tunnels, and outer sea ledges.",
+        "notes": "Guarding Portsmouth Harbor since 1775, Jerry's Point mixes Endicott concrete gun batteries with WWII observation towers. Peer down dark stairwells, watch freighters pass Whaleback Light, and comb low-tide cobble coves for sea glass.",
+        "gearTips": "Strong headlamp for inspecting shadowed bunker magazines (non-gated areas), windbreaker for brisk salt spray, and tide chart.",
+        "secondaryCoords": "Wild Rose Lane parking lot: 43.05792, -70.71464",
+        "warning": "Wet ocean ledges and crumbling concrete—stay off gated battery drop-offs and storm surf.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.71583,
+          43.04472
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-40-fort-dearborn-odiorne-bunkers",
+        "order": 40,
+        "title": "Fort Dearborn WWII Casemates (Odiorne Point)",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Artillery Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Earth-covered WWII 16-inch gun casemate, Battery Seaman • Concrete plotting rooms and ammunition vaults in the coastal woods • Rocky tidepools and salt-marsh loops",
+        "directions": "From Portsmouth, drive south on NH-1A (Ocean Blvd) for 3.6 mi into Rye to the Odiorne Point State Park entrance on the left. Park near the southern trailhead lot (seasonal state park fee applies; free off-season walk-in), then follow the inland forest trails 0.4 mi south and west past Battery 204 to the huge earth-covered concrete mound of Battery Seaman in thick coastal pine and bittersweet.",
+        "notes": "Built in 1942 to defend Portsmouth Naval Shipyard, earth-covered Battery Seaman mounted two 16-inch guns firing 2,200-pound shells 25 miles. Sealed casemates and plotting rooms now hide in coastal woods steps from tidepools (leave doors shut; poison ivy).",
+        "gearTips": "Flashlight for peeking into exterior recesses, grippy shoes for barnacle-crusted tidepool ledges, and binoculars for Isles of Shoals views.",
+        "secondaryCoords": "Odiorne Point main entrance (NH-1A): 43.04684, -70.71912",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.09639,
+          43.19978
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-41-stonehouse-pond-cliffs",
+        "order": 41,
+        "title": "Stonehouse Pond Cliffs",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff Overlook & Pond",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "150-foot granite cliff dropping straight into a pond • SELT conservation land in Barrington • Sunrise from the cliff top and quiet non-motorized paddling",
+        "directions": "From Lee traffic circle, drive west on US-4 for 6.4 mi, turn right onto NH-9 east for 3.2 mi into Barrington, then turn left onto dirt Stonehouse Pond Rd. Follow the bumpy gravel lane 0.5 mi to the small dirt trailhead/cartop launch lot on the right. Hike the steep 0.7-mi loop trail clockwise along the western shore and up through laurel thickets to the open cliff-top overlook.",
+        "notes": "A Seacoast surprise: a sheer 150-ft granite wall dropping straight into clear spring-fed trout water in Barrington. Slip a light canoe right under the overhanging cliff, or hike the rim loop to watch autumn mist lift at sunrise.",
+        "gearTips": "Hiking boots for steep rocky switchbacks, binoculars (peregrine falcons occasionally inspect the cliff), or lightweight packraft/kayak.",
+        "secondaryCoords": "Stonehouse Pond Rd parking & cartop launch: 43.19684, -71.09792",
+        "warning": "Unfenced 150-ft sheer cliff drop at the overlook (leash dogs/kids); obey raptor closures.",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.70813,
+          42.88731
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-42-purgatory-falls-gorge",
+        "order": 42,
+        "title": "Purgatory Falls Gorge",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Waterfall & Potholes",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Three-tier waterfall chain in a hemlock ravine (Lower, Middle, Upper) • Large glacial pothole known as the Devil's Beanpot • 1.8-mile streamside walk between Lyndeborough and Mont Vernon",
+        "directions": "From Milford oval, head north on NH-13 for 4.2 mi into Mont Vernon, turn left onto Purgatory Rd for 1.6 mi, then turn left onto dirt Purgatory Falls Rd (Lyndeborough line) for 0.6 mi to the small gravel Upper Falls parking area (or approach from the southern Lower Falls lot off Old Temple Rd). Follow the shaded trail 0.9 mi downstream linking Upper, Middle, and the 35-ft Lower Purgatory Falls.",
+        "notes": "An easy 1.8-mi streamside hemlock walk links Lower, Middle, and Upper cascades plus a huge colonial-named pothole called the Devil's Beanpot—just watch unguarded ravine edges and algae-slick pools. Best in April or May snowmelt.",
+        "gearTips": "Waterproof hiking shoes for muddy roots and stream-edge rocks, bug repellent, and a tripod for long exposures.",
+        "secondaryCoords": "Upper Purgatory Falls Trailhead: 42.88985, -71.71096",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.33428,
+          43.11361
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-43-spruce-pond-bear-brook",
+        "order": 43,
+        "title": "Spruce Pond Backcountry & CCC Camp (Bear Brook)",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Pond & CCC Ruins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "10,000-acre park with 40+ miles of trail • Spruce Pond kettle bog • 1935 CCC camp buildings",
+        "directions": "From Suncook/Allenstown, drive east on NH-28 for 2.2 mi, turn right onto Deerfield Rd for 2.1 mi into Bear Brook State Park, then continue 1.5 mi past the historic CCC Camp museum area to the Hayes Field / Podunk Rd trailhead lot. Hike or mountain bike 2.2 mi north along the Pitch Pine and Bear Hill trails into the kettle basin around Spruce Pond.",
+        "notes": "Most visitors stop at Beaver Pond, leaving Bear Brook's northern 10,000 acres—eskers, 1700s homestead walls, and quiet Spruce Pond kettle bog—wide open (watch mountain bikes; camp in designated campground only). Don't miss the 1935 CCC log camp.",
+        "gearTips": "Mountain bike or sturdy trail runners, offline trail map (dense network of 40+ miles of singletrack and logging roads), and tick spray.",
+        "secondaryCoords": "Podunk Rd / Hayes Field Trailhead: 43.10614, -71.35182",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5978,
+          42.9858
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-44-uncanoonuc-incline-ruins",
+        "order": 44,
+        "title": "Mount Uncanoonuc Incline Railway Ruins",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Incline Railway",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Dead-straight 1907 incline railway cut up South Mountain • Rail spikes, stone piers, and summit hotel foundations • Views across southern NH, to Boston on clear days",
+        "directions": "From Goffstown village, drive south on NH-114 for 1.1 mi, turn right onto Mountain Rd for 1.8 mi, then turn left onto Mountain Base Rd for 0.6 mi to the signed Uncanoonuc Incline Trail parking lot on the right. Climb the 0.7-mi straight railway grade (700 ft gain) past rusted rail spikes and concrete piers to the 1,321-ft summit ruins and tower clearing.",
+        "notes": "From 1907 to 1941, counterbalanced electric cars hauled tourists straight up this steep track to a summit hotel before fire and war scrap ended it—mind loose cobbles in wet leaves/ice and fenced summit towers. Spot granite piers and old cable along the cut.",
+        "gearTips": "Boots with good ankle support (the loose, steep cobble grade is hard on knees coming down) and trekking poles.",
+        "secondaryCoords": "Incline Trailhead (Mountain Base Rd): 42.99044, -71.57593",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.61994,
+          42.78561
+        ]
+      },
+      "properties": {
+        "id": "nh-ag-45-monson-center-ghost-town",
+        "order": 45,
+        "title": "Monson Center 1737 Colonial Ghost Town",
+        "region": "Pawtuckaway & Seacoast Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Colonial Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Colonial settlement chartered 1737 and dissolved 1770 • A dozen-plus fieldstone cellar holes, wells, and old cart lanes • 300-acre SPNHF forest preserve",
+        "directions": "From Milford oval, head south on NH-13 for 1.8 mi, turn left onto Federal Hill Rd for 1.2 mi, then turn right onto gravel Adams Pond Rd (or park directly at the signed Monson Center / Gould House trailhead lot on Federal Hill Rd). Walk the wide 1740s King's Highway cart path 1.5 mi past labeled stone cellar holes, ancient rock-lined wells, and the preserved 1760s Gould House.",
+        "notes": "Chartered in 1737 and dissolved by 1770 after rocky soil beat back its ~30 families, Monson preserves its town common, walled pastures, and a dozen cellar holes inside a 300-acre preserve—watch deep old wells and no digging or metal detecting.",
+        "gearTips": "Walking shoes, tick repellent (heavy grassy meadows around old foundations), and binoculars for songbirds near Adams Pond.",
+        "secondaryCoords": "Federal Hill Rd Trailhead Parking: 42.78501, -71.61696",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Hampshire)",
+        "stateCode": "nh"
+      }
+    }
+  ]
+}

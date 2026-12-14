@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "sd_adventure_guide",
+  "metadata": {
+    "title": "Outland South Dakota Adventure Guide",
+    "stateCode": "sd",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — South Dakota",
+    "regions": [
+      "Black Hills & Spearfish Canyon",
+      "Badlands & Buffalo Gap",
+      "Cave Hills & Slim Buttes (Harding County)",
+      "Missouri River & Lake Oahe",
+      "Northeast Glacial Lakes & Sica Hollow"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.86358,
+          44.45086
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-01-community-caves-spearfish",
+        "order": 1,
+        "title": "Community Caves & Hidden Waterfall",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Cave & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep unmarked scramble to travertine limestone caves high above Spearfish Creek • Seasonal cascading veil pouring directly over the upper cave lip • Classic local Black Hills bushwhack hidden in plain sight",
+        "directions": "From the north end of Spearfish Canyon Scenic Byway (US-14A) in Spearfish, drive 2.8 mi south toward Mile Marker 13 and park at the wide gravel pullout on the west (right) side of the curve. Cross US-14A carefully on foot, drop down the steep social track to cross Spearfish Creek over rocks or downed logs, then climb the steep loose-gravel gully ~0.25 mi straight up into the limestone rock alcove.",
+        "notes": "Completely unsigned off the highway, this mossy travertine alcove hides high above Spearfish Creek. May–June snowmelt sends a curtain of water over the upper lip while winter freezes thick blue icicles—by late summer it slows to a cool drip.",
+        "gearTips": "Grippy lugged hiking shoes or trekking poles for steep loose scree, headlamp for the recessed alcoves, and dry socks for the Spearfish Creek crossing.",
+        "secondaryCoords": "",
+        "warning": "Steep loose scramble across fast US-14A traffic; skip during freeze-thaw rockfall or melting ice.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.88885,
+          44.39628
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-02-devils-bathtub-cleopatra",
+        "order": 2,
+        "title": "Devil's Bathtub Natural Rock Waterslide",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "WATERFALL",
+        "categoryLabel": "Swimming Hole & Waterslide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Polished limestone natural rock waterslide feeding a clear plunge pool • Multiple boulder-hopping crossings up spring-fed Cleopatra Creek • Mossy Spearfish Canyon side gorge",
+        "directions": "From Spearfish, drive 7.5 mi south on US-14A (Spearfish Canyon Scenic Byway) past Cleopatra Place, watching for brown Devil's Bathtub Parking signs. Turn left (east) into the large gravel lot beside the historic brick Homestake Hydroelectric Plant, then follow the trail starting at the northeast corner of the lot 0.8 mi up Cleopatra Creek (crossing the stream roughly a dozen times) to the sculpted limestone chutes.",
+        "notes": "Cleopatra Creek has polished a smooth bedrock chute and plunge bowl locals have slid into for generations. Beat crowds before 8 AM on summer weekdays; late July and August drop icy spring runoff to prime swimming-hole flow.",
+        "gearTips": "Closed-toe water shoes or river sandals with solid grip (do not wear flip-flops on slick wet limestone), drybag, and towel.",
+        "secondaryCoords": "Trailhead parking (Homestake Hydro): 44.39727, -103.89799",
+        "warning": "Limestone chute gets slick and homes border Cleopatra Place—stay strictly in the public creek trail.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.9114,
+          44.39374
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-03-eleventh-hour-gulch",
+        "order": 3,
+        "title": "Eleventh Hour Gulch Slot Canyon",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Slot Canyon & Ladder Scramble",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Secret narrow limestone box canyon hidden inches off US-14A • Homemade wooden ladders and bolted boulder scrambles over mossy wet chockstones • Shaded micro-gorge staying 20°F cooler than the rim",
+        "directions": "From Spearfish, drive south on US-14A past Bridal Veil Falls toward Mile Marker 20, watching for the giant 'Kissing Rocks' boulders perched in Spearfish Creek on the east side. Park at either small highway shoulder pullout (44.39192, -103.91154 south or 44.39399, -103.91046 north), then look on the west side of the highway near a white diamond road marker for the narrow unmarked slot opening.",
+        "notes": "Blink and you'll pass one of the Black Hills' wildest mini-adventures fifty yards off US-14A. Sheer 100-foot limestone walls pinch to arm's width, sending you up weathered ladders over mossy chockstones into a shaded spruce gorge.",
+        "gearTips": "High-traction approach shoes, lightweight headlamp, and pack straps cinched tight for squeezing past wet boulders.",
+        "secondaryCoords": "South Kissing Rocks pullout: 44.39192, -103.91154",
+        "warning": "Homemade wooden ladders rot or shift—test every rung and stay out in heavy rain or winter ice.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.4526,
+          43.9736
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-04-rockerville-gold-flume-tunnels",
+        "order": 4,
+        "title": "Rockerville 1880s Gold Flume Tunnels (Trail #50)",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Gold-Rush Tunnels & Flume",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Two hand-blasted 1880s gold-rush water-flume tunnels bored straight through Black Hills granite • Follows a 20-mile elevated wooden-trough mining grade above Spring Creek • Quiet wooded canyon hike far less crowded than Spearfish boardwalks",
+        "directions": "From Rapid City, drive southwest on US-16 to US-385 north toward Sheridan Lake (or 6 mi east of Hill City on US-385), then turn east onto Sheridan Lake South Shore / Calumet Rd (FS Rd 392) to the signed Calumet Trailhead near Sheridan Lake Dam (43.97360, -103.45260). Hike east along the narrow contour bench of Flume Trail #50 (#89/#50) ~0.5–1.0 mi below the dam to pass directly through both hand-blasted 1880s rock flume tunnels.",
+        "notes": "In 1880 miners built a 20-mile elevated wooden flume—blasting two dark tunnels straight through solid granite—to pipe Spring Creek water to Rockerville's dry gold diggings. Walk both cool bores and spot rusty spikes along the cliff shelf.",
+        "gearTips": "Headlamp or phone light for walking inside the dark hand-blasted tunnels, grippy trail shoes for loose pine duff on narrow hillside ledges, and water.",
+        "secondaryCoords": "Spring Creek Flume Trail eastern bench: 43.97080, -103.40870",
+        "warning": "Unreinforced 1880s rock tunnels drop occasional stone and hold spring ice; watch rattlers on warm ledges.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.96304,
+          44.47039
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-05-crow-peak-summit",
+        "order": 5,
+        "title": "Crow Peak Volcanic Summit Trail",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Peak & Ridge Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "5,785-foot Tertiary volcanic laccolith dome dominating the northern Black Hills • 6.5-mile round-trip climb gaining 1,550 ft through pine and aspen ridges • Open 360-degree views from Bear Butte to Devils Tower in Wyoming",
+        "directions": "From Spearfish, take I-90 west to Exit 8 (McNenny/Crow Peak), head south on Higgins Gulch Rd (FS Rd 214) roughly 5.5 mi past ranch meadows onto well-graded gravel directly to the signed Crow Peak Trailhead parking area (44.46700, -103.94771). Follow Trail #46 west and northwest 3.25 mi up steady switchbacks to the bare rocky summit.",
+        "notes": "Sacred to the Lakota as Paha Karitukateyapi, this volcanic laccolith punches cleanly above the northern Black Hills. On crisp autumn mornings the 5,785-foot cairn frames Bear Butte, Spearfish Canyon, and Devils Tower 50 miles west.",
+        "gearTips": "Trekking poles for the steep upper scree switchbacks, windproof shell, and 2–3 liters of water—zero water sources on the trail.",
+        "secondaryCoords": "Trailhead parking: 44.46700, -103.94771",
+        "warning": "Exposed rocky summit draws fast summer lightning—start early and drop down if storms build west.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.36691,
+          43.89344
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-06-hippie-hole-battle-creek",
+        "order": 6,
+        "title": "Hippie Hole (Battle Creek Big Falls)",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall & Pool",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "25-foot granite cascade spilling into a deep turquoise canyon swimming hole • Rugged 4WD Foster Gulch approach keeping casual tourists out • Steep 450-ft canyon descent into wild Battle Creek Gorge",
+        "directions": "From Keystone, drive 4.5 mi east on SD-40 toward Hermosa, turn north onto South Rockerville Rd, then turn east onto unmaintained Foster Gulch Rd (USFS dirt track). Pass the cattle guard and stay RIGHT at every fork down to the primitive trailhead clearing near the graffiti-marked boulder. Follow the steep, rocky unmarked social trail ~0.5–0.6 mi downhill (450-ft drop) to Battle Creek and Big Falls.",
+        "notes": "Marked Big Falls on topos and called Hippie Hole by every local, this turquoise granite plunge pool is South Dakota's best wild swimming spot. The loose climb back out burns in midday sun, so linger over lunch on warm slabs first.",
+        "gearTips": "High-clearance 4WD/AWD vehicle for deeply rutted Foster Gulch Rd, lugged trail shoes for the steep descent, water shoes, and long pants or wipes for trailside poison ivy.",
+        "secondaryCoords": "Foster Gulch Trailhead area: 43.88193, -103.33963",
+        "warning": "Foster Gulch Rd eats low cars; watch poison ivy and always check plunge depth for submerged logs.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.56381,
+          43.31942
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-07-cascade-falls-warm-springs",
+        "order": 7,
+        "title": "Cascade Falls & Warm Mineral Springs",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "WATERFALL",
+        "categoryLabel": "Warm Spring Waterfall & Pools",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Year-round 67°F geothermal spring-fed creek and cascading travertine pools • Shaded sandstone canyon pocket 9 mi south of Hot Springs • Warm-water ferns and clear turquoise wading terraces",
+        "directions": "From Hot Springs, drive 9.0 mi south on SD-71 through the rugged southern Black Hills hogback toward Ardmore. Turn west (right) directly into the signed J.H. Keith Cascade Falls Picnic Area (Black Hills National Forest), then follow the short stone footpath and stairs less than 0.1 mi down to the spring-fed limestone waterfalls and natural soaking pools.",
+        "notes": "Seven artesian springs near old Cascade ghost-resort ruins keep this clear mineral creek right at 67°F all year. Walk past the main stairs for quiet fern-shaded travertine shelves—step lightly on slick algae rock and skip glass or soap.",
+        "gearTips": "Water shoes for sharp mineral-encrusted travertine ledges, swimsuit, towel, and picnic supplies; zero admission fee.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.5324,
+          43.8658
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-08-black-elk-peak-lookout",
+        "order": 8,
+        "title": "Black Elk Peak — South Dakota Highpoint",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Stone Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest peak east of the Rocky Mountains at 7,244 ft • Hand-built 1938 CCC stone fire lookout tower perched on bare granite • Four-state views across South Dakota, Wyoming, Montana, and Nebraska",
+        "directions": "Main route: from Custer, drive 7.0 mi north on SD-89 / SD-87 into Custer State Park (park fee required) to Sylvan Lake Trailhead (43.84660, -103.56015) and hike Trail #9 north 3.3 mi (1,100 ft gain), looping back via Trail #4 past Little Devil's Tower. Quieter backdoor: approach from the northeast via Willow Creek Trailhead off Palmer Creek Rd (Trail #8, ~8.5 mi RT, zero Custer SP entrance booth).",
+        "notes": "Sacred as Hinhan Kaga, the highest peak east of the Rockies wears a 1938 CCC stone fire tower hauled up by pack mule. Start at dawn to beat Sylvan Lake crowds and catch mountain goats wandering across the granite ledges.",
+        "gearTips": "Layered wind shell (summit runs 15°F colder than Sylvan Lake), sturdy boots, headlamp for sunrise starts, and Custer State Park pass.",
+        "secondaryCoords": "Sylvan Lake Trailhead (Trail #9): 43.84660, -103.56015",
+        "warning": "Bare 7,244-ft granite draws frequent summer lightning—descend early and respect summit prayer cloths.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.53242,
+          43.84943
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-09-cathedral-spires-poets-table",
+        "order": 9,
+        "title": "Cathedral Spires & Secret Poet's Table",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "SCENIC",
+        "categoryLabel": "Granite Needles & Hidden Lore",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft granite fins of the Cathedral Spires National Natural Landmark • Unmarked 'Poet's Table' hidden in a granite alcove off Trail #4 • Classic Black Elk Wilderness scramble with handwritten journals",
+        "directions": "From Sylvan Lake on Needles Highway (SD-87), drive 0.9 mi east to the Little Devil's Tower Trailhead (43.84280, -103.55200) for Poet's Table, or continue 1.6 mi farther east along SD-87 to the hairpin turn at the Cathedral Spires Trailhead (43.84168, -103.53529). For Poet's Table, hike Trail #4 roughly 0.5 mi past the footbridge and watch for the unsigned social spur branching uphill left into the granite formations.",
+        "notes": "Weathered pegmatite spires frame one of the Black Hills' favorite hidden finds just west off Trail #4: Poet's Table II, rebuilt in 2018 with weatherproof journals in a quiet granite alcove. Note Needles Hwy closes in winter snow.",
+        "gearTips": "Grippy approach shoes for granite friction slabs, pen for the Poet's Table notebooks, Custer State Park pass, and offline topo for the unsigned spur.",
+        "secondaryCoords": "Cathedral Spires TH: 43.84168, -103.53529 | Little Devil's Tower / Poet's Table TH: 43.84280, -103.55200",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.7441,
+          43.8699
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-10-bear-mountain-fire-lookout",
+        "order": 10,
+        "title": "Bear Mountain 4WD Fire Lookout",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Fire Lookout & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,166-foot western Black Hills summit rivaling Black Elk Peak with 1% of the crowd • Historic USFS fire lookout cab perched over the Limestone Plateau • Remote rough Forest Service climb off Ditch Creek corridor",
+        "directions": "From Custer, drive west on US-16 roughly 5.0 mi, turn north onto Medicine Mountain Rd (FS Rd 297) and then west/north onto FS Rd 285 (Ditch Creek / Bear Mountain corridor). Follow the rocky, steep Forest Service spur road roughly 2.0 mi up to the Bear Mountain summit clearing and lookout tower.",
+        "notes": "Barely 78 feet shy of Black Elk Peak, this 7,166-foot western Limestone Plateau summit sees 1% of the crowd. From the windy rocky crest you stare across the pine sea of the Jasper Burn straight back to the Needles.",
+        "gearTips": "High-clearance 4WD/AWD vehicle, full-size spare tire, offline Black Hills NF MVUM map, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "Active USFS lookout—tower cab and stairs are closed to entry; rocky spur stays snowbound Nov–May.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.73485,
+          44.24396
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-11-custer-peak-fire-lookout",
+        "order": 11,
+        "title": "Custer Peak Fire Lookout Tower",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,804-foot active-era wooden fire lookout perched atop an igneous dome • Open 360-degree views across the central and northern Black Hills • Steep rough switchback climb or 1.5-mile walk from lower gate",
+        "directions": "From Lead/Deadwood, drive 12.0 mi south on US-385 to the signed Custer Peak Rd (FS Rd 217) heading west just north of Merritt. Follow gravel FS Rd 217 roughly 2.5 mi west to the summit spur turnoff; park at the lower clearing if conditions are rough and hike 1.5 mi uphill, or take high-clearance 4WD carefully up the rocky switchbacks to the summit.",
+        "notes": "First climbed by Custer's 1874 expedition and topped with a 1941 wooden cab, this igneous dome punches cleanly above the northern hills. Stick around the summit rocks for late light rolling across the Nemo ridges.",
+        "gearTips": "High-clearance 4WD or good hiking boots if walking from the lower spur, windproof jacket, and offline USFS MVUM map.",
+        "secondaryCoords": "",
+        "warning": "Working USFS lookout cab is closed to entry; steep rocky switchbacks stay snow-blocked into spring.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.33848,
+          43.96968
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-12-stratobowl-rim-overlook",
+        "order": 12,
+        "title": "Stratobowl Rim Historic Launch Basin",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Rim & Aerospace History",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural 400-ft-deep limestone bowl that launched 1930s stratospheric balloons • Site of the 1935 Explorer II world-record flight to 72,395 feet • Quiet 1.7-mile wooded trail to sheer cliff views",
+        "directions": "From Rapid City, drive 12.0 mi southwest on US-16 toward Rockerville and Keystone. Watch closely on the north (right) side of the divided highway near 13600 US-16 W for the signed Stratobowl Rim Trailhead pullout, then hike 0.85 mi one-way through ponderosa pine woods straight out to the cliffside rim overlook.",
+        "notes": "Its wind-sheltered limestone crater made this the birthplace of American spaceflight: in November 1935, Explorer II lifted off the green floor below to reach 72,395 feet and snap the first photo of Earth's curvature.",
+        "gearTips": "Sturdy hiking shoes, binoculars to spot the historical markers down on the private valley floor, and camera for late-afternoon light hitting the opposite cliffs.",
+        "secondaryCoords": "Stratobowl Launch Basin floor (view from rim only): 43.97665, -103.34574",
+        "warning": "Unfenced sheer 400-ft rim drops; the bowl floor itself is private—stay strictly on the USFS trail.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.3469,
+          43.7136
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-13-french-creek-natural-area",
+        "order": 13,
+        "title": "French Creek Backcountry Canyon",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Gorge & Creek Hike",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "12-mile wild granite canyon slicing across Custer State Park with zero roads • Over 25 shallow creek crossings beneath soaring vertical gorge walls • Prime off-the-grid backpacking with free-roaming bison and bighorn sheep",
+        "directions": "From Custer, drive east on US-16A into Custer State Park (park pass required) to Wildlife Loop Rd, then follow Wildlife Loop Rd to either the East Trailhead at French Creek Natural Area (43.71360, -103.34690) near the park's eastern edge or the West Trailhead near the French Creek Horse Camp. Hike in-and-out as far as you like or set a 12-mile shuttle across the entire gorge.",
+        "notes": "Skip Wildlife Loop bumper-to-bumper traffic and drop into this 12-mile roadless granite canyon with 25+ shallow creek crossings. Hike three miles west from the east trailhead to tight walls and clear pools full of wild trout.",
+        "gearTips": "Quick-dry trail runners or river sandals (you WILL get wet crossing French Creek repeatedly), water filter, Custer SP pass, and free backcountry registration at park HQ if overnighting.",
+        "secondaryCoords": "West Trailhead (French Creek Horse Camp off CSP 4): 43.71375, -103.45716",
+        "warning": "Wild bison and rattlers rest on narrow benches; check storms—French Creek flash-floods fast.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.84527,
+          43.7384
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-14-hell-canyon-limestone-loop",
+        "order": 14,
+        "title": "Hell Canyon Limestone Rim Trail",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Canyon Rim Loop Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "5.3-mile uncrowded loop climbing past pale Pahasapa limestone palisades • Clear views across the 2000 Jasper Fire mosaic and dry canyon narrows • Solitude just minutes west of Jewel Cave National Monument",
+        "directions": "From Custer, drive 16.0 mi west on US-16 past Jewel Cave National Monument toward Newcastle, WY. Watch closely on the north (right) side of US-16 for the signed Hell Canyon Trailhead parking lot (USFS), and start the 5.3-mi loop counter-clockwise up the creek draw before traversing high along the sunny limestone cliff benches.",
+        "notes": "Freighters named it for rough ledges that snapped wagon axles. Showing off the drier western Black Hills—pale Pahasapa cliffs, wild yucca, and golden eagles—this 5.3-mile loop near Jewel Cave often goes completely empty in spring or fall.",
+        "gearTips": "Sunscreen, 2+ liters of water (the limestone canyon is bone-dry), sturdy boots for loose scree switchbacks, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "No trail water and prairie rattlers love sunning on south-facing limestone slabs May–September.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.37991,
+          43.84138
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-15-spokane-ghost-town-mine",
+        "order": 15,
+        "title": "Spokane Ghost Town & Silver Mine",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Silver Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s Black Hills silver-and-lead ghost town deep in pine woods • Standing weathered schoolhouse, mine manager's house, concrete mill vaults, and rusted ore cars • Accessible via a quiet 0.5-mi walk on public Black Hills National Forest land",
+        "directions": "From Keystone, drive south on US-16A (Iron Mountain Rd) toward Custer State Park, turn east onto North Playhouse Rd / Spokane Creek Rd to Forest Service Road 330 (FR 330). Turn north onto FR 330, park at the gated Forest Service track on the right, and hike roughly 0.3–0.5 mi down the shaded old mining road straight into the ruins of Spokane.",
+        "notes": "South Dakota's best walkable public mining ghost town ran from 1890 into the 1940s. Stroll half a mile in the pines past the leaning white schoolhouse, concrete mill vaults, rusted ore cars, and James Shepard's 1908 grave marker.",
+        "gearTips": "Sturdy hiking boots (watch for hidden rusted iron and broken glass in tall grass), camera, and flashlight to peer into concrete foundations without entering unstable rooms.",
+        "secondaryCoords": "",
+        "warning": "Deep vertical mine shafts and collapsing roofs—never enter adits, ruins, or fenced shaft collars.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.86854,
+          44.39998
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-16-carbonate-ghost-town",
+        "order": 16,
+        "title": "Carbonate Ghost Town & Iron Hill Mine",
+        "region": "Black Hills & Spearfish Canyon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Remote 4WD Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 1881 silver-lead boomtown high above Spearfish Canyon • Massive Iron Hill mine dumps, stone smelter foundations, and hidden pioneer cemetery • Requires real 4x4 navigation past local 'Quandary Corner' forks",
+        "directions": "From Lead, drive northwest via US-14A / Maitland / Forest Road 628 into the northern Black Hills west of Spearfish Canyon, then turn south onto rough Forest Road 220 past the Hepler Game Production Area. Navigate carefully past the unsigned multi-way junction locals call 'Quandary Corner' using an offline Black Hills NF MVUM map to reach the quiet wooded clearings of Carbonate Camp and its hidden graveyard.",
+        "notes": "Carbonate boomed past 1,000 miners pulling silver-lead ore from Iron Hill before the 1893 crash wiped it out. Stone smelter footings, massive tailings, and tilted wooden headstones sit buried in quiet spruce woods off the highway.",
+        "gearTips": "High-clearance 4WD vehicle, offline MVUM/GPX track (forest two-tracks branch constantly), sturdy boots, and tick spray in spring.",
+        "secondaryCoords": "",
+        "warning": "Unguarded 1880s mine depressions, metal tailings, and private claims—check Outland parcel lines.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.57906,
+          43.69264
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-17-sheep-mountain-table",
+        "order": 17,
+        "title": "Sheep Mountain Table 4x4 Overlook",
+        "region": "Badlands & Buffalo Gap",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Badlands Mesa Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "High-clearance 4x4 climb onto a towering island mesa in the South Unit • Jagged white badlands spires dropping hundreds of feet on all sides • Wild, quiet counterpoint to the paved North Unit loop",
+        "directions": "From Rapid City, drive 48.0 mi southeast on SD-44 to the ghost town of Scenic, turn south onto SD-27 for 4.5 mi, then turn west/southwest onto unpaved Sheep Mountain Table Rd (Pennington County Rd 589). Climb ~5.0 mi up steep, rutted badlands clay switchbacks onto the grassy plateau top and continue slowly to the southern overlook spur (stop before the deepest clearance ruts).",
+        "notes": "Co-managed with the Oglala Sioux Tribe in the remote South Unit, Sheep Mountain feels like standing on a stone battleship prow above white badlands spires. Watch golden eagles ride cliff thermals as sunset turns the Black Hills indigo.",
+        "gearTips": "High-clearance 4WD vehicle, full-size spare tire, offline maps, extra water, and windproof layers—zero services or shade atop the mesa.",
+        "secondaryCoords": "Sheep Mountain Table plateau center: 43.68081, -102.57114",
+        "warning": "Bentonite clay turns axle-deep grease in rain—check radar first; respect Tribal lines and leave fossils.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.20154,
+          43.83465
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-18-deer-haven-sage-creek-wilderness",
+        "order": 18,
+        "title": "Deer Haven & Sage Creek Wilderness",
+        "region": "Badlands & Buffalo Gap",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Off-Trail Badlands Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Hidden green juniper pocket wedged high against sheer badlands spires • 64,000-acre roadless, trail-less Sage Creek Wilderness open to off-trail travel • Free backcountry camping under pitch-black skies",
+        "directions": "From Wall, drive south on SD-240 into Badlands National Park's Pinnacles Entrance, then drop south off SD-240 onto Conata Rd ~3.5 mi east of Pinnacles to Conata Picnic Area (43.83465, -102.20154). From the picnic area, navigate off-trail southwest / west-southwest (~1.7 mi straight line, ~2.2–2.5 mi weaving around clay washes) straight toward the dark-green juniper pocket wedged under the white badlands wall.",
+        "notes": "The classic off-trail Badlands overnight: a shaded pocket of twisted junipers walled by white cliffs where mule deer and bighorn dodge midday heat. Camp legally half a mile off roads out of sight—zero trails, zero fires, total silence.",
+        "gearTips": "Compass plus offline topo GPS, 4+ liters of water per person per day (ZERO reliable water in the wilderness), freestanding tent with wind stakes, and gaiters.",
+        "secondaryCoords": "Deer Haven Juniper Basin (off-trail): 43.81750, -102.22650",
+        "warning": "Trail-less wilderness with extreme heat, lightning, rattlers, and wild bison; carry all water, no fossils.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.2385,
+          43.8931
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-19-nomad-view-wall-rim-camp",
+        "order": 19,
+        "title": "Nomad View (The Wall Dispersed Rim Camp)",
+        "region": "Badlands & Buffalo Gap",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Free Cliff-Edge Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Free USFS cliff-rim boondocking perched right above Badlands National Park • Front-row sunrise views straight down into jagged white badlands spires • Dark Milky Way skies 6 miles south of Wall",
+        "directions": "From I-90 Exit 110 at Wall, drive 5.5 mi south on SD-240 toward the Pinnacles Entrance of Badlands National Park. Just before the park boundary—right across from the prominent communication towers—turn east (left) onto the rutted Buffalo Gap National Grassland dirt track running out along the grassy cliff rim ('The Wall') and claim an existing pullout.",
+        "notes": "Locally called 'The Wall,' this free Buffalo Gap boondocking strip sits right outside the park fence. Wake up ten yards off a sheer 200-foot drop into white badlands canyons while pronghorn graze the grass flats behind camp.",
+        "gearTips": "Heavy-duty wind stakes (prairie gusts hit 50+ mph regularly on the exposed rim), level blocks, extra water, and pack-in/pack-out toilet kit.",
+        "secondaryCoords": "",
+        "warning": "Dry rim—park only on existing pads (14-day limit), check fire bans, and stay off wet bentonite clay.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.84214,
+          43.88799
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-20-railroad-buttes-agate-beds",
+        "order": 20,
+        "title": "Railroad Buttes & Fairburn Agate Beds",
+        "region": "Badlands & Buffalo Gap",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & 4WD Badlands",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Classic Buffalo Gap National Grassland gravel beds yielding Fairburn Agates • Eroded mini-badlands formations and wide dispersed prairie terrain • Legal surface rockhounding for SD's banded state gemstone",
+        "directions": "From Rapid City, drive 21.0 mi east on SD-44 toward Farmingdale, then turn south (right) onto gravel 160th Ave (Farmingdale-Folsom Rd) for ~4.8–6.4 mi to the signed Buffalo Gap National Grassland parking/staging turnoffs entering Railroad Buttes (43.88799, -102.84214) and the southern FS Rd 505 agate bench (43.86639, -102.83056). Verify public vs. private grassland checkerboard lines on Outland Maps.",
+        "notes": "Ground zero for hunting banded Fairburn Agates washed out of ancient Black Hills limestone. Walk slowly facing low morning sun with a water spray bottle to mist dusty cobbles until bright red, gold, and white bands flash back.",
+        "gearTips": "Spray bottle of water, cloth rock pouch, walking stick (great for flipping cobbles without reaching into rattlesnake shade), sun hat, and high-clearance vehicle.",
+        "secondaryCoords": "South FS Rd 505 Agate Bench: 43.86639, -102.83056",
+        "warning": "Surface agate collecting for personal use only—never take vertebrate fossils; skip clay tracks wet.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.02775,
+          43.65875
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-21-french-creek-fairburn-agates",
+        "order": 21,
+        "title": "French Creek Agate Beds (Buffalo Gap NG)",
+        "region": "Badlands & Buffalo Gap",
+        "category": "SCENIC",
+        "categoryLabel": "Classic Agate Beds & Camp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Original discovery ground of the banded Fairburn Agate • Miles of open Buffalo Gap National Grassland gravel washes and badlands knolls • Quiet primitive USFS camp right beside the agate benches",
+        "directions": "From Hermosa on SD-79, drive 11.0 mi south on SD-79 to the tiny town of Fairburn, then turn east onto French Creek Road (Custer County gravel road) and travel 11.4 mi east directly to the signed USFS French Creek Campground and agate-bed access on the north side off FS Rd 7055.",
+        "notes": "Ancient Black Hills wash fans dumped jasper, prairie agate, and prized banded Fairburns across these quiet Buffalo Gap draws right after spring storms. Keep it to personal surface stones on public grass—leave all vertebrate fossils.",
+        "gearTips": "Water spray bottle, rockhound bag, hiking boots, plenty of drinking water (dry prairie camp), and Outland public-land boundary layer to avoid adjoining private pastures.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.15997,
+          43.93156
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-22-delta-09-minuteman-silo",
+        "order": 22,
+        "title": "Delta-09 Cold War Minuteman II Silo",
+        "region": "Badlands & Buffalo Gap",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War ICBM Silo",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Glass-enclosed underground nuclear missile silo displaying a disarmed Minuteman II ICBM • Active on 24/7 hair-trigger alert from 1963 to 1991 under Ellsworth AFB • Unstaffed self-guided prairie fence walk right beside a 110-ton concrete blast door",
+        "directions": "From Wall on I-90, drive 6.0 mi east to Exit 116 (Minuteman Missile Delta-09), turn south off the interstate and follow the short paved/gravel spur roughly 0.4 mi to the fenced Delta-09 Launch Facility parking lot. (For guided tours of the underground Delta-01 Launch Control bunker, continue east to Exit 127 / Visitor Center at Exit 131.)",
+        "notes": "Peering straight down through thick glass at a disarmed 1.2-megaton Minuteman II nose cone—surrounded only by meadowlarks and grass—hits hard. Under the START treaty, its 110-ton blast lid stays welded half-open for satellite checks.",
+        "gearTips": "Camera (cut glare on the viewing glass with a dark jacket or lens hood), and reserve Delta-01 underground bunker tickets well ahead on recreation.gov if pairing both sites.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.78583,
+          43.38833
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-23-craven-canyon-pictographs",
+        "order": 23,
+        "title": "Craven Canyon Ancient Pictographs",
+        "region": "Badlands & Buffalo Gap",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Hundreds of ancient red-ochre pictographs and pecked petroglyphs on sandstone cliffs • Archaic and Late Prehistoric rock art spanning up to 4,000 years • Quiet pine-and-juniper sandstone box canyon north of Edgemont",
+        "directions": "From Edgemont in Fall River County, drive roughly 7.0 mi north along County Road 18 / Craven Canyon gravel roads into the southern Black Hills National Forest hogback toward 43.38833, -103.78583. Park cleanly at the public Black Hills National Forest trailhead pullout and walk quietly along the sandy canyon floor scanning the vertical Dakota sandstone walls.",
+        "notes": "Way off the Black Hills tourist loop, this quiet pine sandstone box canyon holds 4,000 years of red-ochre shields, deer, and pecked glyphs. Pack binoculars to study high overhangs cleanly—never touch or wet the ancient pigments.",
+        "gearTips": "Binoculars (crucial for reading high cliff panels), sun protection, water, and Outland Maps parcel boundaries to stay strictly on Black Hills NF land.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -102.5549,
+          43.77971
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-24-scenic-badlands-ghost-town",
+        "order": 24,
+        "title": "Scenic Badlands Ghost Town",
+        "region": "Badlands & Buffalo Gap",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Badlands Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Sun-bleached Old West ghost town perched on the edge of the Badlands • Weathered Longhorn Saloon, wooden jailhouse, and rusted vintage trucks • Silent dust-bowl main street directly along SD Highway 44",
+        "directions": "From Rapid City, drive 48.0 mi southeast on paved SD-44 across rolling rangeland and badlands washes directly into the silent highway intersection of Scenic (just 4.5 mi north of the Sheep Mountain Table Rd turnoff). Pull cleanly onto the wide public shoulder along SD-44 to view and photograph the weathered wooden buildings from the public right-of-way.",
+        "notes": "Once a gritty 1910s rodeo and cattle-shipping stop, virtually all of Scenic was bought in 2011 and locked shut. Late afternoon sun raking the cracked paint of the Longhorn Saloon and wooden two-cell jail shoots cleanly off the highway.",
+        "gearTips": "Camera with 35mm and 85mm lenses for photographing cleanly from the public street corridor, and watch for fast highway traffic along SD-44.",
+        "secondaryCoords": "",
+        "warning": "Private property—do not trespass past fences or enter buildings; shoot strictly from public SD-44.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.65631,
+          43.01941
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-25-ardmore-prairie-ghost-town",
+        "order": 25,
+        "title": "Ardmore Dry-Farming Ghost Town",
+        "region": "Badlands & Buffalo Gap",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prairie Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Verify Land Access",
+        "highlights": "South Dakota's classic Dust Bowl railroad ghost town 1 mile north of Nebraska • Stark stone bank building, collapsing storefronts, and abandoned USDA dry-farming history • Lonesome sagebrush flats bordering Oglala National Grassland",
+        "directions": "From Hot Springs, drive 35.0 mi south on paved SD-71 past Cascade Falls through stark Fall River County sagebrush plains until you reach the abandoned townsite of Ardmore roughly 1.0 mi north of the Nebraska state line. View the decaying stone and wood facades strictly from the paved public road corridor.",
+        "notes": "Founded in 1889 with a federal dry-land farming station, Ardmore lost every business to the 1930s Dust Bowl and alkali water. Today the empty stone bank shell, sagging timber storefronts, and passing coal trains sit dead quiet.",
+        "gearTips": "Telephoto lens for shooting architectural textures cleanly from the public roadway, full fuel tank leaving Hot Springs or Crawford NE.",
+        "secondaryCoords": "",
+        "warning": "Private structurally collapsing ruins with nails and rattlers—stay strictly on public road corridors.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.17083,
+          45.5275
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-26-the-castles-slim-buttes",
+        "order": 26,
+        "title": "The Castles & Reva Gap (Slim Buttes)",
+        "region": "Cave Hills & Slim Buttes (Harding County)",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sandstone Spires & Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Towering 400-ft white sandstone and volcanic-ash spires rising out of ponderosa pines • Designated National Natural Landmark inside Custer Gallatin National Forest • Remote Reva Gap primitive campground right below the cliffs",
+        "directions": "From Buffalo in Harding County, drive 20.0 mi east on SD-20 through the rugged saddle of Slim Buttes, then turn south (right) onto Forest Road 3126 directly into Reva Gap Campground (45.52690, -103.17710). From the back of the campground, follow the rough social trail and steep pine ridges northeast ~0.5 mi to open views of the white turret walls of The Castles.",
+        "notes": "Up in South Dakota's emptiest county, Slim Buttes drops Utah-style white sandstone spires right into prairie pines. Stroll up from quiet Reva Gap Campground at sunset as 400-foot cliffs blaze orange without another rig for miles.",
+        "gearTips": "Bring all drinking water, offline Custer Gallatin NF Sioux Ranger District map, sturdy lugged hiking boots for loose cliff scree, and windproof tent.",
+        "secondaryCoords": "Reva Gap Campground: 45.52690, -103.17710",
+        "warning": "No cell or water; sandstone ledges crumble, rattlers bask on south slopes, and clay roads bog wet.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.48417,
+          45.87361
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-27-picnic-spring-north-cave-hills",
+        "order": 27,
+        "title": "Picnic Spring & North Cave Hills Rim",
+        "region": "Cave Hills & Slim Buttes (Harding County)",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Rimrock Camp & Mesa",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Secluded pine-shaded USFS spring camp beneath North Cave Hills sandstone cliffs • Endless cross-country rimrock hiking over isolated prairie mesa islands • Darkest stargazing skies in South Dakota near the North Dakota line",
+        "directions": "From Buffalo, drive 22.0 mi north on US-85, turn west (left) onto Tufte Rd for 4.0 mi, north 1.0 mi, west onto Fuller Pass Rd (FR 3114) for 1.0 mi, then south on FR 3123 for 0.25 mi into Picnic Spring Campground. (From Bowman, ND: 20.0 mi south on US-85, west 6.0 mi on Cox Rd, then south 3.5 mi just before the old church.)",
+        "notes": "Honeycombed sandstone cliffs ring this flat-topped pine mesa above sagebrush steppe near North Dakota. Base out of shaded Picnic Spring and scramble up the rimrock for 50-mile sightlines into Montana while wild turkeys wander past.",
+        "gearTips": "High-clearance 4WD/AWD vehicle, full fuel tank from Buffalo or Bowman, 4+ gallons of drinking water (do NOT drink local runoff creeks), and offline USFS MVUM.",
+        "secondaryCoords": "North Cave Hills South Rim: 45.83250, -103.47070",
+        "warning": "Don't drink surface water (historic upstream uranium runoff); respect Ludlow Cave closure orders.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.54083,
+          45.74278
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-29-south-cave-hills-rimrock",
+        "order": 29,
+        "title": "South Cave Hills Rimrock Backcountry",
+        "region": "Cave Hills & Slim Buttes (Harding County)",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote 4WD Mesa Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Untouched pine-forested sandstone tableland southwest of North Cave Hills • Wind-carved alcoves, vertical rimrock cliffs, and wide badlands views • Roadless-feeling solitude on public Custer Gallatin National Forest land",
+        "directions": "From Buffalo, drive 14.0 mi north on US-85, turn west onto signed Harding County gravel roads (near Ludlow / Cave Hills Rd corridor) and follow primitive USFS access tracks roughly 8.0–10.0 mi west and south to the eastern base of South Cave Hills (verify current open routes on the Sioux Ranger District MVUM before driving onto clay two-tracks).",
+        "notes": "Quieter and free of its northern twin's uranium scars, South Cave Hills rises 500 feet above the Harding County steppe in honeycombed cliffs topped with twisted pines—open off-trail wandering, deer benches, and total silence.",
+        "gearTips": "High-clearance 4WD with tough 10-ply tires (sharp scoria and gumbo ruts), offline MVUM/parcel maps, compass, and plenty of water and fuel.",
+        "secondaryCoords": "",
+        "warning": "Zero cell service and clay tracks turn impassable after a quarter-inch of rain; verify parcel lines.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.8902,
+          45.3836
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-30-short-pine-hills-mesas",
+        "order": 30,
+        "title": "Short Pine Hills Ponderosa Mesa Islands",
+        "region": "Cave Hills & Slim Buttes (Harding County)",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Forested Butte Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Twin pine-cloaked limestone-and-sandstone mesas rising like islands from sagebrush plains • Remote westernmost Custer Gallatin NF tracts in South Dakota • Classic dispersed hunting/overland camps with views into Montana",
+        "directions": "From Buffalo, drive roughly 25.0 mi west on SD-20 toward Camp Crook, turning south onto Harding County gravel roads toward the signed Custer Gallatin National Forest entrances for East Short Pine Hills (45.37580, -103.69830) or continuing south of Camp Crook along county roads east of the Little Missouri River to West Short Pine Hills (45.38360, -103.89020).",
+        "notes": "Split into East and West mesas above the Little Missouri valley, these 4,000-foot wooded plateaus feel like mini Black Hills on the Montana line. Dispersed pine camping brings crisp air, flushing grouse, and views toward Long Pines.",
+        "gearTips": "High-clearance 4WD vehicle, extra fuel can (services limited to Buffalo or Camp Crook), offline Sioux Ranger District MVUM, and heavy wind stakes.",
+        "secondaryCoords": "East Short Pine Hills: 45.37580, -103.69830",
+        "warning": "No water or cell; clay tracks turn sticky gumbo in rain, and strict seasonal fire bans apply often.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -103.7694,
+          45.4836
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-31-the-jumpoff-badlands",
+        "order": 31,
+        "title": "The Jumpoff Badlands Escarpment",
+        "region": "Cave Hills & Slim Buttes (Harding County)",
+        "category": "OVERLOOK",
+        "categoryLabel": "Hidden Badlands Escarpment",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Miles-long Cretaceous badlands break dividing the Grand and Little Missouri basins • Fossil-bearing Hell Creek formation mud buttes (including historic Torosaurus finds) • Virtually unknown outside Harding County ranchers and paleontologists",
+        "directions": "From Buffalo, head west on SD-20 roughly 12.0–15.0 mi toward Camp Crook, then follow signed Harding County gravel roads south across the rolling prairie ridge toward the sudden escarpment rim of The Jumpoff (45.48360, -103.76940). Stay strictly on public county road rights-of-way and verified state/public school-land sections along the overlook rim.",
+        "notes": "Drive west from Buffalo across flat grass and the ground suddenly plunges into miles of sculpted Hell Creek dinosaur mud buttes. Sunset over 'The Jumpoff' delivers raw badlands photography with zero guardrails or tour buses.",
+        "gearTips": "High-clearance vehicle, offline Outland Maps public-parcel layer (essential to distinguish state trust/BLM parcels from private ranches), binoculars, and full gas tank.",
+        "secondaryCoords": "",
+        "warning": "Checkerboard private ranchland and slick gumbo—never cross fenced pastures or collect public fossils.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.56236,
+          43.04919
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-32-fort-randall-chapel-ruins",
+        "order": 32,
+        "title": "Fort Randall Chalkstone Chapel Ruins",
+        "region": "Missouri River & Lake Oahe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Church Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "1875 hand-cut Niobrara chalkstone Gothic church ruins • Former U.S. Army frontier fort where Sitting Bull was held prisoner from 1881–1883 • Quiet grassy Missouri River bottomland immediately below Fort Randall Dam",
+        "directions": "From Pickstown on US-18 / US-281, cross Fort Randall Dam heading west into Gregory County, then turn south onto signed Stone Church Drive just west of the dam spillway. Follow the short paved/gravel park lane roughly 0.5 mi directly to the historic chalkstone chapel ruins, old fort parade ground, and frontier post cemetery.",
+        "notes": "Soldiers quarried white Niobrara chalk in 1875 to build this Gothic chapel where Sitting Bull was later held prisoner. Stroll the cottonwood parade ground at dusk as swallows dart through the roofless arches (stay behind the cables).",
+        "gearTips": "Camera (low golden-hour sun hits the pale chalk arches cleanly), binoculars for bald eagles along the adjacent Karl E. Mundt NWR river corridor in winter.",
+        "secondaryCoords": "Old Fort Randall Frontier Cemetery: 43.04278, -98.57000",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.17316,
+          43.41523
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-33-buryanek-chalkstone-bluffs",
+        "order": 33,
+        "title": "Buryanek Chalkstone Bluffs (Lake Francis Case)",
+        "region": "Missouri River & Lake Oahe",
+        "category": "OVERLOOK",
+        "categoryLabel": "Chalk Cliffs & River Shore",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer cream-and-gold Niobrara chalkstone cliffs plunging into clear Lake Francis Case • Remote west-bank Missouri River breaks far from interstate traffic • Quiet lakeside hiking, walleye water, and dark-sky shoreline camping",
+        "directions": "From Platte, drive 20.0 mi west and northwest on SD-44 across the Platte-Winner Bridge over Lake Francis Case into Gregory County. Watch for the signed Buryanek Recreation Area turnoff directly at the intersection of SD-44 and Buryanek Rd (27450 Buryanek Rd) and descend roughly 1.5 mi down the scenic breaks to the shoreline cliffs and campground.",
+        "notes": "Set on the quiet west bank of Lake Francis Case, grass breaks drop straight into sheer white Niobrara chalk walls packed with cliff-swallow nests. Launch a kayak early before 20-mph prairie winds kick up wide-fetch swells.",
+        "gearTips": "Kayak or paddleboard for calm morning water, SD State Park entrance license, binoculars for pelicans and ospreys, and windproof camp gear.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.27889,
+          44.14111
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-34-fort-pierre-national-grassland",
+        "order": 34,
+        "title": "Fort Pierre National Grassland Backcountry",
+        "region": "Missouri River & Lake Oahe",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Prairie Wilderness & Grouse Leks",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "116,000 acres of unplowed mixed-grass Missouri River breaks prairie • Prime spring sharp-tailed grouse and greater prairie-chicken booming blinds • Unlimited dispersed hiking, prairie pond fishing, and dark Bortle 2 stargazing",
+        "directions": "From Fort Pierre, drive 14.0 mi south on US-83 into the heart of Fort Pierre National Grassland, watching for signed gravel Forest Service roads heading east and west toward Richland Dam, Mallard Dam, and the grassland viewing blinds (central grassland corridor near 44.14111, -100.27889). Stop by or call the USFS office in Pierre for current prairie-chicken blind reservations and road alerts.",
+        "notes": "Ten minutes south of the capital, fences vanish into 116,000 acres of rolling bluestem and cedar draws. Every April, greater prairie-chickens and sharp-tailed grouse boom on hilltop leks—hike into free USFS viewing blinds before dawn.",
+        "gearTips": "Binoculars/spotting scope, high-clearance vehicle for unmaintained clay section-line tracks, offline USFS MVUM, and tick spray.",
+        "secondaryCoords": "",
+        "warning": "Pierre shale gumbo turns violently slick in light rain—stay on gravel when wet; watch cattle/rattlers.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.3624,
+          44.36117
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-35-la-framboise-island-trails",
+        "order": 35,
+        "title": "LaFramboise Island Wild River Trails",
+        "region": "Missouri River & Lake Oahe",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild River Island Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Untouched 3-mile forested Missouri River island completely closed to motor vehicles • Old-growth cottonwood canopy, sandy beaches, and 8+ miles of shaded singletrack • Prime bald eagle roosting and Bad River confluence views",
+        "directions": "From downtown Pierre on US-14 / US-83, drive south to the Missouri River waterfront and turn west onto Poplar Ave / Bad River causeway road along the southwest side of town to the signed LaFramboise Island Nature Area parking lot (44.36117, -100.36240). Walk or mountain-bike straight across the causeway onto the island's non-motorized trail loop.",
+        "notes": "Car-free and tangled in old cottonwoods right across from Pierre, this 3-mile Missouri island feels genuinely wild. Follow sandy outer singletrack to the south gravel bar for loafing white pelicans—stay on trails off poison ivy.",
+        "gearTips": "Mountain bike or trail runners, bug spray in mid-summer, binoculars, and SD State Park day/annual pass (no motor vehicles beyond the causeway lot).",
+        "secondaryCoords": "Island southern interior: 44.35276, -100.34819",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.3786,
+          44.3556
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-36-verendrye-bluff-oahe-breaks",
+        "order": 36,
+        "title": "Verendrye Hill & Cow Creek Oahe Breaks",
+        "region": "Missouri River & Lake Oahe",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Bluff & Lake Breaks",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Windswept river bluff where 1743 French explorers buried a lead claim plate • Rediscovered by schoolgirls in 1913—the oldest European relic found in the Dakotas • Paired with wild Missouri River breaks shoreline north at Cow Creek on Lake Oahe",
+        "directions": "From Fort Pierre (west of the Missouri River bridge from Pierre), drive west up Deadwood St / Verendrye Dr ~0.6 mi to the signed Verendrye National Historic Landmark overlook atop the bluff. To explore the rugged Lake Oahe river breaks north of Oahe Dam, continue 14.0 mi north of Pierre via SD-1804 to the signed Cow Creek Recreation Area turnoff (44.55389, -100.47528).",
+        "notes": "In 1743 French brothers buried a lead claim plate on this bare bluff—only for a schoolgirl to kick it loose 170 years later. Pair the wide river view with a sunset run north to Cow Creek's stark shale bluffs above Lake Oahe.",
+        "gearTips": "Windproof jacket (constant Missouri River valley updrafts), binoculars, and camera for dusk reflections over the Bad River mouth and Oahe breaks.",
+        "secondaryCoords": "Cow Creek Oahe Breaks: 44.55389, -100.47528",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -100.30596,
+          45.4486
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-37-evarts-missouri-ghost-town",
+        "order": 37,
+        "title": "Evarts Cattle-Crossing Ghost Town (Lake Oahe)",
+        "region": "Missouri River & Lake Oahe",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Submerged Frontier Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Wild 1900 pontoon-bridge cowtown and Milwaukee Road railhead on the Missouri • Open Lake Oahe river-breaks bluffs above the drowned stockyards • Paired with sister submerged ghost town LeBeau farther south along Oahe",
+        "directions": "From Mobridge, drive 6.0 mi east on US-12 to Glenham (where many original Evarts wooden buildings were hauled in 1907), then turn south onto Walworth County gravel grid roads roughly 6.0–7.0 mi toward the historic Missouri River breaks and shoreline bluffs overlooking the old Evarts bottomlands (45.44860, -100.30596). Verify public Corps of Engineers shoreline vs. private pasture lines on Outland Maps.",
+        "notes": "From 1900 to 1907 Evarts was Dakota's wildest cowtown, funneling range steers across a floating Missouri pontoon bridge into stockyards. When the rail bridged upstream at Mobridge, town emptied overnight and Lake Oahe drowned the flats.",
+        "gearTips": "Outland Maps parcel overlay (crucial for distinguishing USACE public shoreline from private grazing land), binoculars, and high-clearance tires for Walworth County gravel.",
+        "secondaryCoords": "LeBeau submerged townsite: 45.30550, -100.30000",
+        "warning": "Original townsite sits submerged or by private ranches—stick to public roads/USACE shores; skip wet gumbo.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.95861,
+          42.87444
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-38-spirit-mound-historic-prairie",
+        "order": 38,
+        "title": "Spirit Mound Historic Prairie Summit",
+        "region": "Missouri River & Lake Oahe",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sacred Prairie Knoll & Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Isolated Niobrara chalk knoll rising abruptly above the Vermillion River plain • Climbed by Lewis & Clark in August 1804 amid Plains legends of 'little spirits' • Restored tallgrass prairie trail with open 360-degree sunrise views",
+        "directions": "From Vermillion, drive 5.0 mi north on paved SD-19 (Stanford St) to the signed Spirit Mound Historic Prairie entrance and gravel parking lot near the junction of SD-19 and 312th St. Follow the 0.75-mi prairie gravel trail up the gentle flank directly to the summit overlooking the wide flat valley.",
+        "notes": "Rising 70 feet off a flat floodplain, this sacred chalk knoll drew Lewis & Clark nine hot miles off the river in August 1804 to investigate local spirit legends. Stay on the restored tallgrass trail where Clark counted 800 bison.",
+        "gearTips": "Walking shoes, windbreaker, binoculars for bobolinks and upland sandpipers in the restored tallgrass, and water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.24267,
+          45.7421
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-39-sica-hollow-trail-of-spirits",
+        "order": 39,
+        "title": "Sica Hollow — Trail of the Spirits Bogs",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "SCENIC",
+        "categoryLabel": "Haunted Spring Bogs & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Bubbling rusty-red iron-rich spring bogs steeped in Dakota folklore • Deep wooded glacial ravines carved into the Coteau des Prairies escarpment • National Natural Landmark with the 'Trail of the Spirits' boardwalk",
+        "directions": "From Sisseton, drive 15.0 mi northwest via SD-10 west and Roberts County 12 / Marshall County 10 north following brown state park signs to 44950 Park Rd directly into Sica Hollow State Park. Park at the main Trail of the Spirits trailhead lot to walk the shaded 1.0-mi boardwalk ravine loop, or explore 8+ miles of steep upland equestrian/hiking ridges.",
+        "notes": "Rust-red bubbling iron-bacteria bogs, glowing foxfire stumps, and cool ravine mist gave 'Shee-cha' its Dakota folklore. Stay on the boardwalk off boot-eating bog muck, and hit October for New England-grade sugar-maple color.",
+        "gearTips": "Waterproof boots (ravine trails stay damp from hillside seeps), heavy tick/mosquito repellent in June–July, SD State Park pass, and camera for autumn color.",
+        "secondaryCoords": "Sica Hollow Park HQ / Camp: 45.74135, -97.23231",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.53056,
+          45.65778
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-40-fort-sisseton-frontier-fort",
+        "order": 40,
+        "title": "Fort Sisseton 1864 Stone Frontier Fort",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1864 Frontier Stone Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Fourteen original 1864 stone and brick U.S. Army frontier buildings intact • Massive stone powder magazine, guardhouse cells, officers' row, and earthen moat • Isolated glacial-lakes peninsula feeling completely frozen in the 19th century",
+        "directions": "From Britton or Webster, take SD-20 to SD-25 north toward Eden, turn west inside Eden onto Broadway Ave / 122nd St for 5.0 mi, then turn north onto 434th Ave for 3.0 mi directly into the north gate of Fort Sisseton Historic State Park (11907 434th Ave, Lake City).",
+        "notes": "Set on a glacial-kettle island ringed by sloughs, these 14 original 1864 stone and brick buildings form the Northern Plains' best-preserved frontier fort. Skip June's festival for a crisp weekday stroll into the stone magazine and guardhouse.",
+        "gearTips": "SD State Park pass, binoculars for pelicans and migrating ducks on adjacent Kettle Lakes, and walking shoes.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.32466,
+          45.27263
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-41-bitter-lake-drowned-roads",
+        "order": 41,
+        "title": "Bitter Lake Drowned Grid Roads & Ghost Shore",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "SCENIC",
+        "categoryLabel": "Flooded Basin & Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Closed-basin inland sea that ballooned from ~1,500 acres to tens of thousands of acres • Abandoned Day County gravel grid roads plunging straight underwater and resurfacing across the bay • Wild walleye, pelican, and drowned-shoreline backcountry south of Waubay",
+        "directions": "From US-12 in Waubay (Day County), drive south on 445th Ave / Day County gravel section roads 3.5–4.5 mi directly to the northern shoreline and public Game, Fish & Parks boat-access points ringing Bitter Lake (45.27263, -97.32466). Explore open public gravel corridors along the north and west rims where older section-line roads now dead-end straight into open water.",
+        "notes": "A relentless wet cycle since the 1990s pushed this closed-basin kettle up dozens of feet, turning a shallow alkali slough into an inland sea. Old fence rows and gravel grid roads literally vanish straight beneath opaque blue water.",
+        "gearTips": "Kayak or small boat for paddling over submerged fence rows and drowned cottonwood snags (watch for hidden hazards), binoculars for huge pelican flocks, and offline satellite imagery so you don't trust obsolete road lines.",
+        "secondaryCoords": "Waubay Lake flooded north basin: 45.40836, -97.41051",
+        "warning": "Don't trust GPS routing here—obsolete township roads dive underwater; obey every Road Closed sign.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.1181,
+          45.6939
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-42-ordway-prairie-pothole-preserve",
+        "order": 42,
+        "title": "Ordway Prairie Glacial Pothole Preserve",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "SCENIC",
+        "categoryLabel": "Unplowed Bison & Pothole Prairie",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "7,800-acre Nature Conservancy preserve of untouched Missouri Coteau native grassland • Over 400 sparkling glacial pothole wetlands and a roaming conservation bison herd • Quiet self-guided hiking trail off SD-10 west of Leola",
+        "directions": "From the junction of SD-10 and SD-45 in Leola, drive 8.0 mi west on paved SD-10 until you spot the blue water tower on the north side marking the northeast corner of the preserve. Continue exactly 1.0 mi farther west on SD-10 to the signed Samuel H. Ordway, Jr. Memorial Preserve parking pullout and self-guided trail kiosk on the south side of the highway.",
+        "notes": "Over 300 native wildflower and grass species blanket 7,800 untouched Missouri Coteau acres with 400+ sparkling potholes right off SD-10. Bring a spotting scope at dawn in May–June for ferruginous hawks, godwits, and conservation bison.",
+        "gearTips": "Binoculars or spotting scope, waterproof hiking boots for dewy tall grass, tick spray, and windbreaker.",
+        "secondaryCoords": "",
+        "warning": "Bison graze fenced pastures—never cross interior fences, stick to the marked trail, and leave dogs home.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -97.33583,
+          45.42016
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-43-waubay-nwr-glacial-lakes",
+        "order": 43,
+        "title": "Waubay NWR Kettle Lakes & Lookout Tower",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Glacial Wildlife Refuge & Tower",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "4,650-acre maze of wooded glacial kettle lakes, floating bogs, and oak islands • 100-foot steel observation tower overlooking Spring Lake and rolling pothole hills • Quiet woodland trails rich with red-necked grebes, pelicans, and white-tailed deer",
+        "directions": "From US-12 at Waubay, drive 7.0 mi north on Day County Road 1 (following signed refuge routes off SD-25 / County Rd 1 & 3A north of Waubay toward Grenville) directly into the Waubay National Wildlife Refuge headquarters, trailhead parking, and the 100-ft lakeside observation tower.",
+        "notes": "In Dakota, 'Waubay' means 'where wild fowl build their nests'—climb the 100-foot steel tower (skip storms) over wooded kettle lakes to see why. Walk the 1.2-mile bur-oak Island Trail in May to watch western grebes dance across water.",
+        "gearTips": "Binoculars, bug spray for lakeside trails, waterproof hiking shoes, and camera with telephoto lens.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.67307,
+          45.40219
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-44-hartford-beach-prehistoric-village",
+        "order": 44,
+        "title": "Hartford Beach Prehistoric Village & Bluffs",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Prehistoric Village & Lake Bluffs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-year-old fortified Indigenous hilltop village moat overlooking Big Stone Lake • Steep glacial granite boulder shoreline and spring-fed oak ravines • Historic 1819 fur-trade outpost site and quiet wooded lake-bluff loops",
+        "directions": "From Milbank on US-12, drive 15.0 mi north on paved SD-15 past Corona, following signed state park turnoffs east along the southern shore of Big Stone Lake directly into Hartford Beach State Park. Follow the Prehistoric Village Trail up onto the wooded northern headland bluff above the lake.",
+        "notes": "Roughly 900 years ago, ancestral villagers dug a defensive dry moat across this Big Stone Lake peninsula—still crisp beneath old bur oaks today. Stick to marked paths over the earthworks, then drop down to granite cobbles and cold springs.",
+        "gearTips": "SD State Park pass, bug spray in early summer, sturdy shoes for the hilly ravine loops, and kayak if launching onto calm morning coves of Big Stone Lake.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.5172,
+          43.6876
+        ]
+      },
+      "properties": {
+        "id": "sd-ag-45-palisades-devils-gulch-quartzite",
+        "order": 45,
+        "title": "Palisades Quartzite Gorge & Devil's Gulch",
+        "region": "Northeast Glacial Lakes & Sica Hollow",
+        "category": "SCENIC",
+        "categoryLabel": "Quartzite Canyon & Climbing",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "50-foot vertical cliffs of 1.2-billion-year-old rose-pink Sioux Quartzite • Split Rock Creek cutting a steep rock gorge right through eastern prairie farmland • Paired with nearby Devil's Gulch chasm where outlaw Jesse James allegedly jumped his horse",
+        "directions": "From I-90 Exit 406 at Brandon, drive 10.0 mi north via SD-11 / Minnehaha County roads following signs east onto 256th St / 485th Ave directly into Palisades State Park near Garretson. Continue 2.5 mi north into the edge of Garretson to visit adjacent Devil's Gulch Park (43.72220, -96.50000) and its suspension footbridge spanning the sheer quartzite rift.",
+        "notes": "Split Rock Creek slices 50-foot vertical cliffs straight through 1.2-billion-year-old rose Sioux Quartzite—solid climbing walls and sunset reflections. Hop 5 minutes north to Devil's Gulch, where legend says Jesse James jumped his horse.",
+        "gearTips": "Sticky approach shoes for scrambling smooth quartzite ledges, SD State Park pass (Devil's Gulch city park is free), climbing rack if belaying, and kayak when Split Rock Creek runs clean.",
+        "secondaryCoords": "Devil's Gulch Chasm: 43.72220, -96.50000",
+        "warning": "Unfenced 50-ft pink quartzite cliffs slick up wet or frosty; keep kids close and don't dive murky pools.",
+        "sourceCredit": "Outland Adventure Guide (South Dakota)",
+        "stateCode": "sd"
+      }
+    }
+  ]
+}

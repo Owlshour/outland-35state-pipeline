@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "in_adventure_guide",
+  "metadata": {
+    "title": "Outland Indiana Adventure Guide",
+    "stateCode": "in",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Indiana",
+    "regions": [
+      "Hoosier National Forest & Deam Wilderness",
+      "Southern Karst, Caves & Springs",
+      "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+      "Indiana Dunes, Kankakee & Northern Rivers",
+      "Southeast & East-Central: Clifty, Muscatatuck & Whitewater"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.32132,
+          39.03461
+        ]
+      },
+      "properties": {
+        "id": "in-ag-01-hickory-ridge-fire-tower",
+        "order": 1,
+        "title": "Hickory Ridge 110-Foot Fire Tower",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "1936 CCC steel lookout, 110 ft, 133 open steps • 360° view over the 13,000-acre Charles C. Deam Wilderness • Fog in the hollows at dawn in October",
+        "directions": "2026 DETOUR: A storm-damaged section of Tower Ridge Rd is closed to vehicles, so come in on Hunter Creek Rd. From Bloomington, take IN-46 east 4.8 mi, then IN-446 south across Monroe Lake ~15.0 mi and turn left (east) on Hunter Creek Rd. Stay on it as it turns to gravel until it meets Tower Ridge Rd, bear right, and the tower's gravel lot is shortly on the left (200-yd walk to the base).",
+        "notes": "One of the region's last public fire towers you can legally climb: 133 open steel steps up a 1936 CCC lookout over unbroken Deam Wilderness ridges and Monroe Lake. Hit it 20 minutes before sunrise in mid-October for fog filling the hollows.",
+        "gearTips": "Wind layer (the open cab gets cold), binoculars, headlamp for dawn or dusk climbs.",
+        "secondaryCoords": "Hunter Creek Pond detour landmark: 39.02495, -86.32360",
+        "warning": "West Tower Ridge Rd has a 2026 storm closure—use Hunter Creek Rd off IN-446; skip tower in storms/wind.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.38621,
+          39.04485
+        ]
+      },
+      "properties": {
+        "id": "in-ag-02-patton-cave-deam-wilderness",
+        "order": 2,
+        "title": "Patton Cave (Deam Wilderness)",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Karst Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Limestone cave mouth at the base of a mossy ledge in the Deam Wilderness • About 5 mi round trip off Grubb Ridge • Cold air pours out of the entrance in summer",
+        "directions": "From the IN-46 / IN-446 junction east of Bloomington, take IN-446 south 12.3 mi across the Monroe Lake causeway and turn left (east) onto Tower Ridge Rd. Drive 4.3 mi to the Grubb Ridge Trailhead lot (39.03306, -86.34111), then hike northwest on Grubb Ridge Trail (#102) and the marked Patton Cave spur, which drops steeply into the hollow near Lake Monroe. Check Tower Ridge Rd status first (see the 2026 storm closure on the Hickory Ridge Fire Tower pin).",
+        "notes": "On a humid day you'll feel the steady 54°F draft pouring from this Mississippian limestone mouth before you even spot it. Treat the 5-mi hike off Grubb Ridge as a scenic wilderness walk to the mossy entrance, staying outside the bat closure.",
+        "gearTips": "Boots for steep, muddy descents, offline topo map, 2+ liters of water, trekking poles.",
+        "secondaryCoords": "Grubb Ridge trailhead: 39.03306, -86.34111",
+        "warning": "All Hoosier NF caves are closed by federal order for bat protection—view the mouth from outside only.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.3521,
+          39.0762
+        ]
+      },
+      "properties": {
+        "id": "in-ag-03-lake-monroe-peninsula-trail",
+        "order": 3,
+        "title": "Lake Monroe Peninsula Backcountry Trail",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Lakeside Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Free hike-in camping on Lake Monroe coves, no reservations • 4.6-mi trail down a wooded finger ridge in Indiana's only federal wilderness • Bald eagles and loons off the shoreline points",
+        "directions": "From Bloomington, take IN-46 east to IN-446 south for 12.3 mi, then turn left (east) onto gravel Tower Ridge Rd. Drive 4.3 mi to the Grubb Ridge Trailhead lot on the north side of the road. Follow the signed Peninsula Trail north 4.6 mi down the finger ridge to the tip at Lake Monroe. Check Tower Ridge Rd status first (see the 2026 storm closure on the Hickory Ridge Fire Tower pin).",
+        "notes": "Rare free, no-reservation lakeshore backpacking: follow a wooded finger ridge past 1800s Terril Cemetery to quiet coves on Lake Monroe's no-wake upper arm (expect horse mud in spring). Arrive Friday afternoon for top flat sites, 100+ ft off water.",
+        "gearTips": "Water filter (treat lake water), tent, bag to hang food away from raccoons, offline Deam Wilderness map.",
+        "secondaryCoords": "Grubb Ridge / Peninsula Trailhead lot: 39.03306, -86.34111",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.53878,
+          38.27745
+        ]
+      },
+      "properties": {
+        "id": "in-ag-04-hemlock-cliffs-box-canyon",
+        "order": 4,
+        "title": "Hemlock Cliffs Sandstone Box Canyon",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Box Canyon & Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Horseshoe sandstone box canyon with seasonal falls and big rock overhangs • Relict eastern hemlock and mountain laurel • 1.4-mi loop under the rockhouses",
+        "directions": "From I-64 Exit 86 (Sulphur/IN-37), drive north on IN-37 for 3.8 mi, turn left (west) onto Governors Trace Rd for 0.8 mi, turn right (north) onto Hatfield Rd for 0.9 mi, then turn left onto gravel Hemlock Cliffs Entrance Rd to the USFS trailhead lot and kiosk.",
+        "notes": "This horseshoe Mansfield sandstone canyon runs ten degrees cooler than the ridgetops, sheltering relict hemlocks and mountain laurel. After winter thaws or April storms, 30–50 ft falls pour over iron-stained overhangs you can walk behind.",
+        "gearTips": "Waterproof boots for creek crossings and wet sandstone steps, trekking poles, microspikes in February when the falls freeze into icicle curtains, offline map.",
+        "secondaryCoords": "Arrowhead Arch sandstone bridge (USGS, 0.8 mi E): 38.28278, -86.52528",
+        "warning": "Unfenced upper canyon rim; wet sandstone steps and boulders turn slick after rain or frost.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.46556,
+          38.11972
+        ]
+      },
+      "properties": {
+        "id": "in-ag-05-buzzard-roost-ohio-overlook",
+        "order": 5,
+        "title": "Buzzard Roost Ohio River Overlook",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote River Bluff",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "High bluff over a big bend of the Ohio River, Kentucky across the water • Primitive blufftop campsites under oaks • Quiet Perry County back road",
+        "directions": "From Tell City, drive east on IN-66 (Ohio River Scenic Byway) along the river for roughly 19.5 mi past Magnet to Buzzard Roost Rd (County Rd 67) on the left (north). Climb the steep winding gravel road roughly 1.3 mi up the bluff face to the small USFS Buzzard Roost Recreation Area overlook and primitive campground.",
+        "notes": "Named for turkey and black vultures riding updrafts off the south-facing cliff above a broad Ohio River bend into Kentucky. Watch towboats push grain barges far below from one of the quietest blufftop camps in Tell City Ranger District.",
+        "gearTips": "Binoculars for barges and raptors, wind layer, all your drinking water (no potable water on the bluff).",
+        "secondaryCoords": "",
+        "warning": "Steep switchbacked gravel road isn't trailer-friendly; unfenced cliff drops sit just past the deck.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.41056,
+          38.49167
+        ]
+      },
+      "properties": {
+        "id": "in-ag-06-lick-creek-pioneer-settlement",
+        "order": 6,
+        "title": "Lick Creek Pioneer Settlement Ruins",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Settlement & Cemetery",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of an 1817 free Black farming settlement inside Hoosier NF • Fieldstone grave markers, chimney piles, old wagon-road ruts • Quiet trail through second-growth timber",
+        "directions": "From Paoli, head southeast on US-150 for 6.5 mi to Chambersburg, then turn south onto gravel County Rd 500 E / Lick Creek Rd toward the Hoosier National Forest boundary. Follow signs along the forest road roughly 2.5 mi to the Lick Creek Trailhead parking pullout and walk 0.7 mi along the wooded corridor to the historic Thomas Cemetery and homestead sites.",
+        "notes": "Founded in 1817 by formerly enslaved Black pioneers and Quakers, Lick Creek grew to 1,500+ acres of farms with a church and school before post-Civil War hostility drove out the last families by 1911. Respect the mossy sandstone graves and chimney ruins.",
+        "gearTips": "Hiking shoes, offline USFS map, tick repellent in warm months.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.8978,
+          39.8472
+        ]
+      },
+      "properties": {
+        "id": "in-ag-07-thistlethwaite-falls-whitewater-fossils",
+        "order": 7,
+        "title": "Thistlethwaite Falls & Whitewater Gorge Fossil Beds",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "WATERFALL",
+        "categoryLabel": "Blasted Millrace Falls & Fossils",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Wide stepped falls from an 1815 blasted millrace • Legal creek-bed Ordovician fossil collecting • Easy gravel-bar scramble",
+        "directions": "From I-70 Exit 151A at Richmond, take US-27 south into north Richmond and turn east toward N 5th St / Waterfall Rd (near 65 Waterfall Rd; 39.84720, -84.89780). GPS apps can miss the gravel creekside pull-offs, so watch closely. Park in the gravel lot by the river and climb down the rocky bank paths to the base of the falls.",
+        "notes": "In 1815 Timothy Thistlethwaite blasted a millrace here, exposing a 440-million-year-old Ordovician seafloor. Unlike state preserves, you can flip wet gravel-bar shale to keep loose brachiopods, horn corals, and the lucky trilobite tail.",
+        "gearTips": "Creek shoes or boots that can get wet, small bag for fossils, hand lens, dry socks.",
+        "secondaryCoords": "Whitewater Gorge Park lower fossil access: 39.83250, -84.89950",
+        "warning": "Collect loose fossils in the public creek bed only (highway cuts are illegal); stay out in high water.",
+        "sourceCredit": "Outland Backcountry Research — Indiana",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.61222,
+          38.18833
+        ]
+      },
+      "properties": {
+        "id": "in-ag-08-jacob-rickenbaugh-stone-house",
+        "order": 8,
+        "title": "Jacob Rickenbaugh 1874 Sandstone House",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Homestead",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "1874 cut-sandstone farmhouse alone by Celina Lake • Former rural post office and stage stop • Trailhead for the 12-mi Two Lakes Loop",
+        "directions": "From I-64 Exit 79 (St. Croix/IN-37), drive south on IN-37 for 1.8 mi to the Indian-Celina Lakes Recreation Area entrance on the right (west). Follow the paved forest road around the north shore of Celina Lake to the trailhead lot near the north campground loop, then walk 0.3 mi south along the lakeshore path to the stone house.",
+        "notes": "Swiss mason Jacob Rickenbaugh built this hand-dressed sandstone house in 1874; it ran as the Celina Post Office until 1919 and survived the 1968 flooding of Celina Lake. Grounds stay open year-round—pair it with the bluff-lined 12-mi Two Lakes Loop.",
+        "gearTips": "Hiking boots for the Two Lakes Loop, headlamp for poking into the rock shelters, water filter if you camp out.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.58125,
+          37.95511
+        ]
+      },
+      "properties": {
+        "id": "in-ag-09-german-ridge-ccc-backcountry",
+        "order": 9,
+        "title": "German Ridge CCC Lake & Backcountry Loop",
+        "region": "Hoosier National Forest & Deam Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "24 mi of trail over the sandstone knobs of southern Perry County • 1930s CCC stone dam, beach shelter, and spring-fed 3-acre lake • Free dispersed forest camping, no interstate noise",
+        "directions": "From Tell City, drive east on IN-66 for 12.5 mi through Rome toward Derby, then turn left (north) onto German Ridge Rd (County Rd 31 / Forest Rd 101). Climb the twisting wooded ridge road roughly 2.8 mi to the German Ridge Recreation Area parking lot and trailheads.",
+        "notes": "CCC crews built the stone dam, shelters, and 3-acre lake in the late 1930s. Past the water, 24 miles of singletrack (shared with bikes and horses) wind past sandstone knobs, boulder creeks, and vanished German farms where daffodils still bloom each spring.",
+        "gearTips": "Backpacking or bikepacking kit (mountain bikes need a USFS trail permit), water filter, offline topo, tick spray.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.5225,
+          38.6225
+        ]
+      },
+      "properties": {
+        "id": "in-ag-10-wesley-chapel-gulf",
+        "order": 10,
+        "title": "Wesley Chapel Gulf & Lost River Boiling Spring",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Sinkhole & Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "8.3-acre karst collapse 'gulf' (largest in eastern US) • Underground Lost River boils up and sinks again • Hoosier NF landmark",
+        "directions": "From Orleans on IN-37, drive west on County Rd 500 N / Orangeville Rd about 4.0 mi toward Orangeville, then turn south onto County Rd 425 W / Wesley Chapel Rd. Pull into the small USFS gravel pullout and kiosk just west of Wesley Chapel Church (38.62250, -86.52250) and take the steep, muddy path down into the sinkhole.",
+        "notes": "A huge cavern roof collapsed here into a flat-bottomed sink ringed by mossy cliffs. After spring storms, the underground Lost River surges out of Boiling Spring across the whole basin floor before vanishing down swallow holes on the far wall.",
+        "gearTips": "Waterproof boots (the floor is slick mud after rain), trekking poles for the steep rim descent, offline GPS.",
+        "secondaryCoords": "Orangeville Rise resurgence (2 mi WNW): 38.63111, -86.55722",
+        "warning": "Crumbly 40-ft rim cliffs and sudden karst flooding in heavy rain—stay out of high water and vents.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.55722,
+          38.63111
+        ]
+      },
+      "properties": {
+        "id": "in-ag-11-orangeville-rise-lost-river",
+        "order": 11,
+        "title": "Orangeville Rise of the Lost River",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Subterranean River Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "The Lost River comes back to the surface in a 170-ft limestone amphitheater • End point of the 23-mi underground Lost River • Teal spring pool managed by The Nature Conservancy",
+        "directions": "From Orleans on IN-37, drive west on County Rd 800 N / Orangeville Rd 6.5 mi into the crossroads village of Orangeville. Continue just past the old store and bridge on the south edge of town to the small Nature Conservancy gravel pullout on the right, next to the spring.",
+        "notes": "After running 23 miles underground beneath Orange County farms, the Lost River wells up here from a 60-ft flooded conduit inside a mossy limestone amphitheater. Milky turquoise in fall drought, boiling brown after storms—enjoy strictly from the viewing deck.",
+        "gearTips": "Polarized sunglasses to see down into the vent, shoes for damp mossy rock.",
+        "secondaryCoords": "Wesley Chapel Gulf collapse window (2 mi ESE): 38.62250, -86.52250",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.4151,
+          38.7311
+        ]
+      },
+      "properties": {
+        "id": "in-ag-12-donaldson-cave-resurgence",
+        "order": 12,
+        "title": "Donaldson Cave Stream Resurgence",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon Cave Mouth & Stream",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "40-ft arched limestone cave mouth with a cold underground stream flowing out into a fern gorge • Next to old-growth Donaldson Woods Nature Preserve • Early blind-cavefish research site",
+        "directions": "From Mitchell on IN-37, take IN-60 east 3.2 mi into Spring Mill State Park. Skip the pioneer village lots and park at the Trail 4 / Donaldson Woods area; the 0.7-mi loop drops down limestone steps into the hollow facing the cave mouth.",
+        "notes": "Round Trail 4's bend and an underground stream pours out of a fern-framed 40-ft limestone arch where Carl Eigenmann studied blind cavefish in 1896. Even without a caving permit, the cool-air mouth beside old-growth Donaldson Woods is worth the hike.",
+        "gearTips": "Grippy boots for wet mossy steps, tripod for long exposures in the dim gorge, a light sweater even in July.",
+        "secondaryCoords": "Spring Mill Village trailhead corridor (USGS): 38.73505, -86.42693",
+        "warning": "Cave passage past entrance markers needs an IDNR/IKC permit & WNS decon; submerged siphons flood fast.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.79995,
+          38.68337
+        ]
+      },
+      "properties": {
+        "id": "in-ag-13-jug-rock-table-hoodoo",
+        "order": 13,
+        "title": "Jug Rock Table Hoodoo",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Freestanding Sandstone Hoodoo",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft freestanding sandstone pillar with a 45-ft flat caprock • Largest freestanding 'table rock' east of the Mississippi • Wooded Martin County ravine",
+        "directions": "From Shoals on US-50, head west across the East Fork White River bridge 0.8 mi to the west edge of town, then turn right (north) onto Jug Rock Rd / local access lane following small brown signs into Jug Rock Nature Preserve. Park in the small gravel pullout and walk 0.15 mi down the wooded slope to the base.",
+        "notes": "Looks transplanted straight from southern Utah: soft Mansfield sandstone eroded away beneath an iron-hardened caprock 60 ft up (look, don't climb or carve). Pair this quick ravine stop with The Pinnacle overlook above the White River bend in Shoals.",
+        "gearTips": "Shoes with grip for the steep, leafy dirt slope; wide-angle lens.",
+        "secondaryCoords": "Bluffs of Beaver Bend sandstone cliffs (2 mi S): 38.65800, -86.80680",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.85083,
+          38.62444
+        ]
+      },
+      "properties": {
+        "id": "in-ag-14-hindostan-falls-ghost-town",
+        "order": 14,
+        "title": "Hindostan Falls Ghost Town & River Ledge",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & River Falls",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of an 1818 river town and county seat emptied by an 1826 epidemic • Bedrock falls ledge across the whole East Fork White River • Post-holes from early mills cut into the river rock",
+        "directions": "From Shoals, head west on US-50 for 2.2 mi, turn left (south) onto IN-550 for 3.5 mi, then turn left (east) onto Hindostan Falls Rd and follow IDNR Public Fishing Area signs 1.6 mi down to the gravel riverside lot above the ledge.",
+        "notes": "Once a bustling 1820s county seat of 1,000+ until an 1826 summer epidemic emptied it almost overnight. At low late-summer water, walk the dry sandstone shelves by the falls to spot square mortise holes chiseled for 1819 millrace timbers.",
+        "gearTips": "Water shoes or wading boots, fishing rod (sauger, flathead catfish, and smallmouth below the ledge), binoculars.",
+        "secondaryCoords": "Lower bedrock waterfall ledge (USGS): 38.62255, -86.84917",
+        "warning": "Deadly boil below the ledge at medium or high flow—never wade or boat near it; wet sandstone is glass-slick.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.58234,
+          39.13558
+        ]
+      },
+      "properties": {
+        "id": "in-ag-15-leonard-springs-dam-caves",
+        "order": 15,
+        "title": "Leonard Springs Collapsed Caves & 1915 Dam Ruins",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Dam Ruins & Karst Springs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "1915 concrete waterworks dam ruins grown up in sycamores • Shirley and Leonard cave springs flowing from cliff bases • Steep 1.1-mi loop down into the old lakebed wetland",
+        "directions": "From I-69 Exit 114 (Fullerton Pike / Bloomington), drive west on Fullerton Pike for 2.2 mi, then turn right (north) onto S Leonard Springs Rd for 0.6 mi to the Leonard Springs Nature Park gravel lot at 2901 S Leonard Springs Rd on the left.",
+        "notes": "Bloomington built a concrete reservoir dam here in 1915 before karst sinkholes drained the lakebed, forcing abandonment in 1943. The steep 1.1-mi loop crosses mossy spillway ruins, wet-weather cave springs, and boardwalks over the old lakebed.",
+        "gearTips": "Waterproof boots (the spring-fed trail stays muddy), headlamp to look into cave openings from outside.",
+        "secondaryCoords": "",
+        "warning": "Cave interiors are closed for bats—stay on trail; watch footing on wet stone steps and unfenced 1915 spillway.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.56731,
+          39.03625
+        ]
+      },
+      "properties": {
+        "id": "in-ag-16-cedar-bluffs-limestone-sanctuary",
+        "order": 16,
+        "title": "Cedar Bluffs Limestone Cliff Sanctuary",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "OVERLOOK",
+        "categoryLabel": "Limestone Cliff & Creek",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "75-ft limestone cliff topped with old, stunted red cedars • Clear Creek running through a quiet Monroe County ravine • Small Nature Conservancy preserve away from campus crowds",
+        "directions": "From Bloomington, drive south on IN-37 for 7.5 mi, turn right (west) onto Smithville Rd, turn left at the T-intersection onto S Old State Rd 37 briefly, then turn immediate right (west) onto S Ketcham Rd. Continue 2.7 mi on winding rural blacktop to the tiny Nature Conservancy Cedar Bluffs sign and roadside gravel pullout on the left near 8484 S Ketcham Rd.",
+        "notes": "A quiet Nature Conservancy ridge pinched between Clear Creek and a deep ravine, crowned by gnarled 300-year-old red cedars barely 10 ft tall. Drop onto the cool north slope for mossy boulders, wild columbine, and clear creek pools.",
+        "gearTips": "Boots for steep, muddy ravine grades, trekking poles, offline map. Parking fits only 4–5 cars.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 75-ft limestone cliff edges; stay on the Ketcham Rd trail off bordering private lots.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.26818,
+          38.20004
+        ]
+      },
+      "properties": {
+        "id": "in-ag-17-adventure-hiking-trail-obannon",
+        "order": 17,
+        "title": "Adventure Hiking Trail (O'Bannon Woods & Blue River)",
+        "region": "Southern Karst, Caves & Springs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "25-Mile Backcountry Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "25-mi loop through the hollows of Harrison-Crawford State Forest • Five backpacker shelters and Ohio River bluff views • Crosses the Blue River karst hills",
+        "directions": "From I-64 Exit 105 (Corydon), drive south on IN-135 for 2.0 mi to IN-62 west for 8.5 mi, then turn left (south) onto IN-462 into O'Bannon Woods State Park and Harrison-Crawford State Forest. Park at the Rock Creek Trailhead off IN-462 north of Feller Rd (or register overnight backpacks at the park gatehouse).",
+        "notes": "25 miles of steady climbing across Harrison-Crawford oak ridges, sinkholes, and Ohio River bluffs maintained by Hoosier Hikers Council. Five three-sided shelters make multi-day loops easy—just pack extra water outside the creek bottoms.",
+        "gearTips": "3+ liters of water capacity and a filter, backpacking sleep kit, trekking poles, trail map from the gatehouse.",
+        "secondaryCoords": "O'Bannon Woods State Park HQ & gatehouse: 38.19955, -86.26480",
+        "warning": "Bone-dry karst ridges in summer/fall—cache water at road crossings; wear blaze orange in hunting season.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.33583,
+          40.21861
+        ]
+      },
+      "properties": {
+        "id": "in-ag-18-portland-arch-sandstone-bridge",
+        "order": 18,
+        "title": "Portland Arch Natural Sandstone Bridge",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural sandstone bridge over a tributary of Bear Creek • Cool gorge with relict white pines and Indiana's only native bush honeysuckle stand • No fee; two short loops",
+        "directions": "From Attica on US-41, drive south on US-41 for 5.0 mi, then turn right (west) onto gravel County Rd 650 N toward the tiny village of Fountain. Follow brown nature preserve signs roughly 2.0 mi onto Scout Camp Rd to the North and South trailhead parking lots.",
+        "notes": "A quiet free National Natural Landmark off gravel backroads: on the South Trail a stream cuts clean through Mansfield sandstone so you stroll right beneath the arch (no climbing on it). The North Trail passes mossy ledges holding relict white pines.",
+        "gearTips": "Grippy boots for wet sandstone steps and mud, trekking poles. Spring wildflowers and winter icicles are both worth the trip.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.04981,
+          39.94112
+        ]
+      },
+      "properties": {
+        "id": "in-ag-19-pine-hills-devils-backbone",
+        "order": 19,
+        "title": "Pine Hills Devil's Backbone Razorback Ridge",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "OVERLOOK",
+        "categoryLabel": "Razorback Canyon Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Indiana's first dedicated state nature preserve • Devil's Backbone and Turkey Backbone: rock ridges ~100 ft above creek meanders, down to 6 ft wide • Old hemlock and white pine, Honeycomb Rock",
+        "directions": "From Crawfordsville, drive southwest on IN-47 for 10.5 mi, then turn right (west) onto IN-234 for 4.5 mi to Shades State Park (7751 S 890 W, Waveland). Park at the Trail 10 lot inside Shades State Park and hike east across IN-234 directly into Pine Hills Nature Preserve via the steep wooden staircase.",
+        "notes": "Indiana's first state nature preserve protects razor-thin siltstone ridges carved by looping creeks—Devil's Backbone pinches to just 6 ft wide. Below, Honeycomb Rock and an 1868 blasted mill cut sit shaded by old hemlocks and white pines.",
+        "gearTips": "Boots with real grip (slick roots, narrow crests), trekking poles, dry socks for the creek-edge mud.",
+        "secondaryCoords": "Devil's Backbone razor crest (USGS): 39.94410, -87.04845",
+        "warning": "Unfenced 80–100 ft drops flank both sides of the 6-ft crest—keep kids close and skip in ice.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.06956,
+          39.93706
+        ]
+      },
+      "properties": {
+        "id": "in-ag-20-shades-silver-cascade-ravine",
+        "order": 20,
+        "title": "Shades State Park Silver Cascade & Pearl Ravine",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "WATERFALL",
+        "categoryLabel": "Ravine Ladders & Cascade",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft Silver Cascade in a dark shale bowl • Wooden ladders up the ravine walls on Trail 2 and Pearl Ravine • About half the foot traffic of Turkey Run",
+        "directions": "From Crawfordsville, take IN-47 southwest 10.5 mi to IN-234 west for 4.5 mi into Shades State Park (7751 S 890 W, Waveland). Park at the Dell / Hickory Shelter lot and take Trail 1 down through Devil's Punchbowl to Silver Cascade, then loop back up the Trail 2 ladders through Pearl Ravine.",
+        "notes": "Locals call Shades 'Turkey Run without the traffic jams.' Hemlock ravines plunge 200 ft to Sugar Creek past Silver Cascade and Devil's Punchbowl—link Trails 1, 2, and 5 for a rugged 3-mi ladder-and-creek-bed loop.",
+        "gearTips": "Trail shoes you don't mind soaking, gloves in winter for cold ladder rungs.",
+        "secondaryCoords": "Shades main trailhead: 39.93330, -87.06670",
+        "warning": "Wooden ravine ladders and shale creek beds turn treacherous when wet or icy; Pearl Ravine floods fast.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.20028,
+          39.88611
+        ]
+      },
+      "properties": {
+        "id": "in-ag-21-turkey-run-rocky-hollow-ladders",
+        "order": 21,
+        "title": "Rocky Hollow & Falls Canyon Ladders",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Slot Gorge & Ladders",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow sandstone canyons climbed by wooden ladders • The Punch Bowl, a glacial pothole in the bedrock • Old hemlocks and 70-ft canyon walls",
+        "directions": "From US-41 south of Veedersburg, turn east onto IN-47 for 2.2 mi into Turkey Run State Park (8121 E Park Rd, Marshall). Park near the Narrows / Suspension Bridge lot, cross the suspension bridge over Sugar Creek, and take Trail 3 into Bear Hollow, the Ladders, and Rocky Hollow–Falls Canyon Nature Preserve.",
+        "notes": "Beat the picnic crowds by crossing Sugar Creek early onto Trail 3. Glacial meltwater bored the Punch Bowl pothole and sliced sandstone corridors barely 15 ft wide, where you scramble wet boulders and wooden ladders under old hemlocks.",
+        "gearTips": "Sticky-rubber shoes that can get wet, dry socks. On weekends, be there before 8 AM or you'll be waiting in line at the ladders.",
+        "secondaryCoords": "Turkey Run Sugar Creek Narrows (USGS): 39.88504, -87.20779",
+        "warning": "Narrow creek canyons flood rapidly in storms, and wet or icy ladders get slick; stay off unfenced rims.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.2389,
+          40.3188
+        ]
+      },
+      "properties": {
+        "id": "in-ag-22-fall-creek-gorge-potholes",
+        "order": 22,
+        "title": "Fall Creek Gorge ('The Potholes')",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "WATERFALL",
+        "categoryLabel": "Glacial Potholes & Cascades",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Round potholes 10+ ft deep drilled into sandstone • Stepped cascades down a narrow rock chute • Nature Conservancy / NICHES Land Trust preserve",
+        "directions": "From Williamsport, drive east on IN-28 for 1.5 mi, turn left (north) onto US-41 for 1.8 mi, then turn right (east) onto gravel Potholes Rd. Drive 1.6 mi to the designated gravel parking lot on the left just before the Big Pine Creek bridge; hike the marked trail south along the rim and rock ledges.",
+        "notes": "Ice Age meltwater spun boulders in the creek bed to drill 10-ft potholes and stepped sandstone chutes. Hit this quiet NICHES/Nature Conservancy preserve after spring rain or on a crisp fall morning when tea-colored water spills rim to rim.",
+        "gearTips": "Shoes with solid grip, polarizer to cut glare on the pools.",
+        "secondaryCoords": "",
+        "warning": "No swimming, wading, cliff jumping, or roadside parking on Potholes Rd—deputies actively write tickets.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.81333,
+          39.43444
+        ]
+      },
+      "properties": {
+        "id": "in-ag-23-cataract-falls-mill-creek",
+        "order": 23,
+        "title": "Cataract Falls (Upper & Lower Mill Creek)",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "WATERFALL",
+        "categoryLabel": "Twin Limestone Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Indiana's largest waterfall by volume: an upper and lower drop about a mile apart • 1876 covered bridge over Mill Creek just above Upper Falls • Bedrock terrace viewpoint below Lower Falls",
+        "directions": "From I-70 Exit 41 (Cloverdale), take US-231 south 4.2 mi to IN-42, turn right (west) on IN-42 for 5.0 mi, then turn left (south) onto Cataract Rd / IN-243 following Lieber SRA signs to the Upper Falls lot (39.43444, -86.81333) and continue 1.0 mi downriver to the quieter Lower Falls lot (39.44230, -86.81930).",
+        "notes": "Indiana's biggest waterfall by volume drops over two buried bedrock ridges a mile apart—45-ft Upper Falls and 30-ft Lower Falls roar in March and April. Link both along the 1.2-mi bluff trail past the 1876 Smith-truss covered bridge.",
+        "gearTips": "Rain jacket for spray at high water, boots for the rocky connecting trail, tripod.",
+        "secondaryCoords": "Lower Falls access: 39.44230, -86.81930",
+        "warning": "No swimming or wading near either falls—strong undertows and slick submerged limestone shelves.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.96203,
+          39.60833
+        ]
+      },
+      "properties": {
+        "id": "in-ag-24-fern-cliff-quarry-grotto",
+        "order": 24,
+        "title": "Fern Cliff Abandoned Sandstone Quarry Grotto",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Quarry & Fern Gorge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Old sandstone quarry tied to the first contour Coca-Cola bottles • 60-ft mossy quarry walls with ferns and liverworts • National Natural Landmark down Putnam County gravel roads",
+        "directions": "From the courthouse square in Greencastle, drive west on Walnut St (which becomes County Rd 125 S) for 4.0 mi, turn left (south) onto CR 500 W (winding into CR 525 W, 550 W, and 600 W) for 3.0 mi, then turn right (west) onto CR 375 S directly to the small Nature Conservancy gravel parking lot for Fern Cliff Nature Preserve.",
+        "notes": "Early-1900s crews quarried pure Mansfield sandstone here for Terre Haute's Root Glass Company—maker of the 1915 contour Coke bottle. A century later, stick to marked trails through a mossy grotto packed with 20+ fern species and rare liverworts.",
+        "gearTips": "Waterproof boots for the boggy creek bottom and boardwalk, macro lens, offline map for the Putnam County gravel grid.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.75702,
+          39.20931
+        ]
+      },
+      "properties": {
+        "id": "in-ag-25-greens-bluff-hemlock-cliffs",
+        "order": 25,
+        "title": "Green's Bluff Hemlock Cliffs & Raccoon Creek",
+        "region": "West-Central Canyons: Turkey Run, Shades & Portland Arch",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Bluff Preserve",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1,100+ acres of sandstone cliffs, small caves & hemlocks • 4.5 mi of rugged HHC loops • Uncrowded Raccoon Creek bluffs",
+        "directions": "From Spencer, take IN-46 east briefly to IN-43 south for 5.0 mi, then turn right (west) onto Sherfield Rd (County Rd 525 S). Follow Sherfield Rd 1.0 mi to the T-intersection, turn left (south), and continue 0.4 mi until the pavement ends beside a tiny rural cemetery at the Green's Bluff Nature Preserve parking lot.",
+        "notes": "One of The Nature Conservancy's wildest Indiana preserves (no camping or cave entry), miles from state park crowds. Steep hemlock slopes drop to Raccoon Creek bluffs, wet-weather trickles, and April oak ridges glowing with fire pinks and trillium.",
+        "gearTips": "Trekking poles for the steep switchbacks, waterproof boots, offline GPS, 2 liters of water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.08463,
+          41.64519
+        ]
+      },
+      "properties": {
+        "id": "in-ag-26-cowles-bog-dune-descent",
+        "order": 26,
+        "title": "Cowles Bog & Great Marsh Dune Descent",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Fen, Dune & Wild Beach",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "4.7-mi loop through fen, black oak savanna, and wooded dunes • Ends with a steep sandy drop to a quiet, undeveloped Lake Michigan beach • Where Henry Cowles did early ecological succession research",
+        "directions": "From US-12 near Chesterton/Porter, turn north onto Mineral Springs Rd (between Kemil Rd and IN-149). Drive 0.8 mi north and turn right into the gravel Cowles Bog North Parking Lot (1450 N Mineral Springs Rd, Dune Acres) just before the town guardhouse.",
+        "notes": "You earn this quiet beach: hike 2+ miles through sedge marsh, black oak savanna, and towering dunes where botanist Henry Cowles pioneered succession theory in the 1890s, emerging on empty Lake Michigan sand with Chicago faint across the water.",
+        "gearTips": "Gaiters or low trail runners for loose sand climbs, wind shell, swimsuit in summer, National Park pass.",
+        "secondaryCoords": "",
+        "warning": "Stay on trail across the fragile fen; watch for Lake Michigan rip currents whenever waves top 2 ft.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.4615,
+          40.7584
+        ]
+      },
+      "properties": {
+        "id": "in-ag-28-france-park-quarry-waterfall",
+        "order": 28,
+        "title": "France Park — 1880s Flooded Quarry Waterfall & Sunken Plane",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Quarry & Waterfall",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "p. 28",
+        "accessLevel": "Open / Public",
+        "highlights": "1880s Kenneth Stone Quarry, now a 40-ft-deep spring-fed lake with cliff walls • Small limestone waterfall and rocky rim trail • Divers can visit a sunken school bus, cabin cruiser, and small plane",
+        "directions": "From Logansport in Cass County, drive 4.0 mi west on US-24 to the signed France Park entrance on the north side of the highway (4505 W US-24, Logansport; 40.75840, -86.46150). Pay the county day fee at the gatehouse, drive down to Elzbeck Lake (the flooded quarry; 40.75350, -86.45650), and walk the rim trail west to the waterfall.",
+        "notes": "Flooded by artesian springs in the late 1800s, the Old Kenneth Stone Quarry now hides a sunken small plane, school bus, and cruiser for certified divers. Above water, this Cass County park packs a tiered creek waterfall and wooded rim trails.",
+        "gearTips": "Gate fee (cash/card), boots for slick quarry ledges, scuba/snorkel gear if diving Elzbeck Lake (check Cass County dive check-in rules).",
+        "secondaryCoords": "Elzbeck Flooded Quarry Dive Lake: 40.75350, -86.45650",
+        "warning": "Unfenced 30–40 ft quarry cliffs drop into deep cold water—no cliff jumping; divers must check in with a buddy.",
+        "sourceCredit": "Outland Backcountry Research — Indiana",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.85023,
+          41.62121
+        ]
+      },
+      "properties": {
+        "id": "in-ag-29-pinhook-bog-quaking-peat",
+        "order": 29,
+        "title": "Pinhook Bog Floating Quaking Peat Mat",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "SCENIC",
+        "categoryLabel": "Carnivorous Glacial Bog",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "14,000-year-old kettle bog with a floating sphagnum mat • Pitcher plants, sundews, tamaracks, bog orchids • Upland Trail open daily; bog boardwalk only on ranger tours and summer open houses",
+        "directions": "From I-94 Exit 34A (US-421 south), drive south on US-421 for 4.8 mi to US-20 east for 3.2 mi, then turn right (south) onto N Wozniak Rd (or north off US-6 onto Wozniak Rd) to the paved NPS Pinhook Bog parking lot at 957 N Wozniak Rd, La Porte.",
+        "notes": "A stranded Ice Age ice block melted into a clay kettle, creating a northern tamarack bog floating over 50 ft of water with carnivorous pitcher plants and sundews. Hike the 2.1-mi Upland Trail any day, or book a ranger walk onto the quaking mat.",
+        "gearTips": "Bug spray (mosquitoes are heavy in summer), macro lens, waterproof shoes for the Upland Trail. Check NPS open-house dates.",
+        "secondaryCoords": "",
+        "warning": "Bog boardwalk stays locked outside NPS ranger tours and summer open houses—never climb perimeter fences.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.46005,
+          41.05009
+        ]
+      },
+      "properties": {
+        "id": "in-ag-30-kankakee-sands-bison-prairie",
+        "order": 30,
+        "title": "Kankakee Sands Bison Prairie & Bogus Island",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Bison & Sand Prairie",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "8,400+ acres of restored tallgrass prairie and sand dunes • ~100 bison on 1,000 acres of old Beaver Lake bottom • Bogus Island, said to be an 1840s counterfeiters' hideout",
+        "directions": "From Morocco on US-41, drive north on US-41 for 3.0 mi, turn right (east) onto County Rd 400 N for 1.0 mi, then turn right (south) onto gravel County Rd 400 W. Look for the signed Nature Conservancy Bison Viewing Area / Bogus Island Overlook gravel lot on the east side of the road.",
+        "notes": "Once Indiana's largest natural lake until 1800s ditches drained it, now 8,400+ acres of restored tallgrass prairie and dunes home to ~100 bison (stay outside electric fences). Climb the dune at Bogus Island—rumored 1840s counterfeiters' hideout—to spot the herd.",
+        "gearTips": "Binoculars or spotting scope (the bison may be far out), wind layer, sun protection.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.99501,
+          40.72603
+        ]
+      },
+      "properties": {
+        "id": "in-ag-31-seven-pillars-mississinewa",
+        "order": 31,
+        "title": "Seven Pillars of the Mississinewa",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "SCENIC",
+        "categoryLabel": "Carved River Pillars",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Limestone pillars and alcoves carved by the Mississinewa River • Sacred site of the Miami people • Best straight-on view is from the ACRES preserve across the river on the south bank",
+        "directions": "From Peru, take IN-124 east, turn south on County Rd 300 E, then take the next left onto Mississinewa Rd and go about 1.5 mi east to the ACRES Seven Pillars Nature Preserve lot on the right (3985 Mississinewa Rd). A 1.4-mi trail on the south bank gets you views across the river. Don't park on S Frances Slocum Trail road on the north side; it's closed to parking.",
+        "notes": "The Mississippian river carved rounded limestone buttresses and alcoves along this north bluff, sacred to the Miami Nation. Take in the classic straight-on view from ACRES preserve across the south bank, or paddle down from Peoria.",
+        "gearTips": "Kayak or canoe for a view from the river, polarizing filter, binoculars.",
+        "secondaryCoords": "",
+        "warning": "Sacred Miami site with restricted base access—never climb pillars; obey cables and private purple-paint lines.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.70722,
+          40.83006
+        ]
+      },
+      "properties": {
+        "id": "in-ag-32-hanging-rock-fossil-reef",
+        "order": 32,
+        "title": "Hanging Rock Silurian Fossil Reef Spire",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "OVERLOOK",
+        "categoryLabel": "Ancient Coral Reef Bluff",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "75-ft overhanging spire, the core of a 420-million-year-old Silurian coral reef • National Natural Landmark above the Wabash River • Short, steep trail up the back on ACRES land",
+        "directions": "From Wabash, drive east on US-24 for 5.5 mi to Lagro, turn right (south) on IN-524 across the Wabash River, then immediately turn left (east) onto E Hanging Rock Rd. Continue 1.2 mi to the tiny signed ACRES Land Trust roadside gravel parking pullout at 4552 E Hanging Rock Rd, Lagro.",
+        "notes": "Geologists call this a klint: the flinty core of a 420-million-year-old Silurian coral reef that outlasted glacial floods. Climb the steep ACRES footpath up the back to stand 75 ft over the river bend with ancient reef fossils right underfoot.",
+        "gearTips": "Grippy boots for the steep, rocky trail, binoculars. Fall color along the river is good.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 75-ft sheer drop to the Wabash at the tip—leash dogs and stay back when rock is wet or icy.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.68325,
+          40.81224
+        ]
+      },
+      "properties": {
+        "id": "in-ag-33-kissing-falls-kokiwanee",
+        "order": 33,
+        "title": "Kissing Falls & Kokiwanee Gorge",
+        "region": "Indiana Dunes, Kankakee & Northern Rivers",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Two mossy cascades meeting in a shaded side canyon of the Salamonie River • 140-acre ACRES preserve on a former 1940s Girl Scout camp • A short walk from the Salamonie Dam tailwaters",
+        "directions": "From Lagro on US-24, head south on IN-524 across the Wabash River for 1.8 mi, then turn left (east) onto County Rd 50 S to the Kokiwanee Nature Preserve north lot (5825 E 50 S, Lagro; 40.81944, -85.68292) or continue south to the Salamonie Dam tailwater access lot (40.81207, -85.68334) right beside the lower canyon trail to Kissing Falls.",
+        "notes": "Just below Salamonie Dam on a former 1940s Girl Scout camp, a spring stream splits around a mossy ledge and rejoins inside a ferny grotto. Go in spring or after heavy rain for full flow and wildflower-lined oak ravines above the river.",
+        "gearTips": "Waterproof boots for muddy gorge trails, tripod, tick repellent in spring and summer.",
+        "secondaryCoords": "Kokiwanee North trailhead: 40.81944, -85.68292",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.42831,
+          38.76112
+        ]
+      },
+      "properties": {
+        "id": "in-ag-34-clifty-falls-broughs-tunnel",
+        "order": 34,
+        "title": "Clifty Falls Tunnel Falls & 1852 Brough's Tunnel",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Rail Tunnel & Falls",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "83-ft Tunnel Falls in the Dean's Branch gorge • Brough's Tunnel, an unfinished 600-ft 1852 rail bore, closed indefinitely after a rockslide • Boulder-hopping the canyon floor on Trail 2",
+        "directions": "From Madison, enter Clifty Falls State Park via IN-56 (South Gate) or IN-62 (North Gate). Park at the Hoffman Falls / Trail 5 lot on the west side of the canyon for the Tunnel Falls overlook and the drop to Trail 2. Brough's Tunnel is closed indefinitely; stay clear of both portals while on Trail 5.",
+        "notes": "Rail promoter John Brough went broke in 1852 blasting 600 ft into the canyon wall—closed indefinitely after a portal rockslide. Trail 5 stays open around the gorge, and Trail 2 below 83-ft Tunnel Falls remains Indiana's best canyon boulder hop.",
+        "gearTips": "Waterproof boots with ankle support for the Trail 2 boulders, dry socks.",
+        "secondaryCoords": "Clifty Falls main cascade (USGS, 0.57 mi NW): 38.76645, -85.43635 | Campground hub: 38.76080, -85.41880",
+        "warning": "Brough's Tunnel is closed indefinitely for rockfall (plus Nov–Apr bat closure); Trail 2 wet boulders are slick.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.61917,
+          38.99056
+        ]
+      },
+      "properties": {
+        "id": "in-ag-35-muscatatuck-vinegar-mill-ruins",
+        "order": 35,
+        "title": "Muscatatuck Park & Vinegar Mill Quarry Ruins",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Stone Mill & Quarry Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "1850s limestone mill and vinegar works ruins and quarry cuts in a steep gorge • 50-ft Devonian limestone cliffs over the Vernon Fork, used by climbers • Indiana's former 4th state park, now a free county park",
+        "directions": "From North Vernon on US-50, drive south on IN-3 / IN-7 for 1.2 mi toward historic Vernon and turn left (east) into Muscatatuck Park (325 N State Hwy 3, North Vernon; 38.98730, -85.62200). Park near the stone shelter and hike the Vinegar Mill and River Bluff trails down into the wooded limestone gorge.",
+        "notes": "Indiana's fourth state park before turning free county park in 1968. Down along Vernon Fork, massive hand-dressed stone walls from an 1850s stone-cutting mill and vinegar factory stand half-swallowed by ferns beneath 50-ft limestone climbing cliffs.",
+        "gearTips": "Hiking shoes, climbing gear for the bolted crags, headlamp to look into quarry cracks, offline map.",
+        "secondaryCoords": "Muscatatuck Park entrance: 38.98730, -85.62200",
+        "warning": "Unfenced quarry and bluff edges throughout; stay clear beneath active climbing routes for loose rockfall.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.61722,
+          38.43003
+        ]
+      },
+      "properties": {
+        "id": "in-ag-37-rose-island-amusement-ruins",
+        "order": 37,
+        "title": "Rose Island Abandoned 1920s Amusement Park",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Flooded Ghost Resort Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "1920s river amusement park wrecked by the 1937 flood • Tiled pool, stone arch & midway ruins in the woods • Trail 3 & 1882 iron bridge",
+        "directions": "From I-65 Exit 9 (Sellersburg/IN-60), head east on IN-60 to IN-62 east through Charlestown into Charlestown State Park (12500 IN-62, Charlestown; open 7 AM–11 PM, gate fee applies). Drive to the Trail 3 parking area, descend the steep paved switchback hill (0.6 mi down), and cross the salvaged 1882 iron Portersville Bridge over Fourteenmile Creek directly onto Trail 7 (the Rose Island Loop).",
+        "notes": "Steamboats once packed Louisville crowds onto Rose Island's roller coaster, zoo, and giant tiled pool until the Jan 1937 flood buried it 10 ft deep. Cross the 1882 iron bridge to wander sycamore-choked pool ruins (save water for the 200-ft walk back up).",
+        "gearTips": "Good walking shoes and water; the climb back up Trail 3 is steep.",
+        "secondaryCoords": "Rose Island trailhead marker: 38.42590, -85.62050",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.69955,
+          39.23689
+        ]
+      },
+      "properties": {
+        "id": "in-ag-38-anderson-falls-limestone-horseshoe",
+        "order": 38,
+        "title": "Anderson Falls 100-Foot Limestone Horseshoe",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "WATERFALL",
+        "categoryLabel": "Wide Horseshoe Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "~100-ft-wide horseshoe falls over Laurel Limestone and Waldron Shale • Flat gravel bar right in front of the falls • Quiet Bartholomew County preserve off the main highways",
+        "directions": "From Columbus, drive east on IN-46 for 12.0 mi through Petersville, then turn left (north) onto County Rd 1140 E / Anderson Falls Rd just before Hartsville. Follow the rural county road roughly 1.2 mi to the small Anderson Falls Nature Preserve gravel parking lot on the east side.",
+        "notes": "Clifty Creek's Fall Fork fans across a 100-ft Silurian limestone horseshoe, undercutting softer shale beneath. In March–April after rain it pours wall to wall; during dry fall low water, sift the flat front gravel bar for tiny crinoid stems.",
+        "gearTips": "Creek shoes or boots that can get wet, wide-angle lens, tripod.",
+        "secondaryCoords": "",
+        "warning": "No swimming, and stay out from under the undercut shale lip—slabs shear loose after freeze-thaw.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.76361,
+          38.27556
+        ]
+      },
+      "properties": {
+        "id": "in-ag-39-falls-of-the-ohio-fossil-beds",
+        "order": 39,
+        "title": "Falls of the Ohio 390-Million-Year-Old Fossil Beds",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "SCENIC",
+        "categoryLabel": "Exposed Devonian Coral Reef",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "220 acres of exposed Devonian fossil beds, among the largest in the world • Walk over horn corals, honeycomb corals, and crinoid mats • Best August–October during the low-water window",
+        "directions": "From I-65 Exit 0 (Clarksville, just north of the Ohio River bridges), head west on W Court Ave / Riverside Dr for 1.1 mi directly into Falls of the Ohio State Park (201 W Riverside Dr, Clarksville). Park at the upper lot and hike down the paved ramp onto the expansive limestone fossil shelves along the Indiana riverbank.",
+        "notes": "The Ohio River's lone natural rapids—where Lewis and Clark recruited in 1803—reveal 220 acres of 390-million-year-old Devonian coral reef whenever dam gates close in Aug–Oct. Walk straight over ancient horn corals and crinoid mats.",
+        "gearTips": "Water shoes with grip (algae in the crevice puddles), hand lens, sun hat. Check McAlpine Dam river levels before you go.",
+        "secondaryCoords": "",
+        "warning": "Protected beds—no fossil collecting; heed McAlpine Dam sirens, as releases flood lower shelves rapidly.",
+        "sourceCredit": "Outland Adventure Guide (Indiana)",
+        "stateCode": "in"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.04095,
+          38.71135
+        ]
+      },
+      "properties": {
+        "id": "in-ag-40-knobstone-trail-spurgeon-hollow",
+        "order": 40,
+        "title": "Knobstone Trail — Spurgeon Hollow & Round Knob",
+        "region": "Southeast & East-Central: Clifty, Muscatatuck & Whitewater",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "48-Mile Backcountry Ridge Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "p. 40",
+        "accessLevel": "Open / Public",
+        "highlights": "48-mi trail over the 300-ft siltstone climbs of the Knobstone Escarpment • Free dispersed backpacking in Clark and Jackson-Washington State Forests • Spurgeon Hollow ridges and ~1,000-ft Round Knob",
+        "directions": "From I-65 Exit 29 (Scottsburg/Salem), drive west on IN-56 for 18.0 mi into Salem to the first stoplight, turn right (north) onto IN-135 for 3.5 mi, then turn right onto Delaney Park Rd. Continue 5.6 mi (bearing left past an old iron bridge at 4.4 mi) to the gravel Spurgeon Hollow Knobstone Trailhead access spur on the right (38.71135, -86.04095). Hike south into the rugged 48-mile ridge corridor toward Elk Creek and Round Knob (38.46500, -85.84360).",
+        "notes": "Indiana's favorite AT shakedown: 48 relentless miles of 300-ft climbs across wooded siltstone ridges with no pavement. Free dispersed camping 1+ mi from trailheads—Spurgeon Hollow drops you right into the rugged northern ridges.",
+        "gearTips": "3+ liters of water and a filter (the ridges are dry by late summer; cache water at county road crossings for multi-day trips), trekking poles, permethrin for ticks, blaze orange in fall.",
+        "secondaryCoords": "Round Knob (Knobstone Trail highpoint, Clark SF): 38.46500, -85.84360",
+        "warning": "Zero potable water on trail (creeks dry up late summer); active state-forest hunting—wear blaze orange in fall.",
+        "sourceCredit": "Outland Backcountry Research — Indiana",
+        "stateCode": "in"
+      }
+    }
+  ]
+}

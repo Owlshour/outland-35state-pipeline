@@ -1,0 +1,918 @@
+{
+  "type": "FeatureCollection",
+  "name": "de_adventure_guide",
+  "metadata": {
+    "title": "Outland Delaware Adventure Guide",
+    "stateCode": "de",
+    "pinCount": 31,
+    "source": "Outland Backcountry Research — Delaware",
+    "regions": [
+      "Brandywine & White Clay Valley",
+      "Trap Pond & Great Cypress Swamp",
+      "Cape Henlopen & Fort Miles WWII Coast",
+      "Bombay Hook, Prime Hook & Delaware Bayshore",
+      "Redden & Blackbird State Forests"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55889,
+          39.76861
+        ]
+      },
+      "properties": {
+        "id": "de-ag-01-alapocas-run-falls-quarry-cliff",
+        "order": 1,
+        "title": "Alapocas Run Waterfall & Blue Granite Quarry Cliffs",
+        "region": "Brandywine & White Clay Valley",
+        "category": "WATERFALL",
+        "categoryLabel": "Quarry Cliff & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Delaware's only natural climbing crag • Alapocas Run falls dropping to Brandywine Creek • 1800s Bancroft textile millrace across river",
+        "directions": "From I-95 Exit 8 (US-202 North / Concord Pike) in Wilmington, exit west on US-202, turn left on Weldin Rd / Alapocas Dr, or approach from the south via Rockland Rd and Kentmere Pkwy onto Mill Rd (500 Mill Rd) to the Bancroft Bridge lot. Cross the steel pedestrian bridge over Brandywine Creek and follow the paved Northern Delaware Greenway 0.25 mi east to the blue gneiss quarry wall and shaded cascade beside it.",
+        "notes": "Quarried in the 1800s for dark 'Brandywine blue granite,' this 45-ft wall is Delaware's lone outdoor crag right beside Alapocas Run's cascade. Top-rope climbers need a free annual Blue Ball Barn tag (no lead/bolts; slick wet slabs).",
+        "gearTips": "Sticky approach shoes or boots for mossy stream rocks; helmet, static anchor gear, and free State Park climbing tag if top-roping.",
+        "secondaryCoords": "Bancroft Bridge Parking Lot: 39.76838, -75.56211",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.56639,
+          39.81111
+        ]
+      },
+      "properties": {
+        "id": "de-ag-02-rocky-run-tulip-tree-woods",
+        "order": 2,
+        "title": "Rocky Run Cascades & Tulip Tree Woods Old-Growth",
+        "region": "Brandywine & White Clay Valley",
+        "category": "WATERFALL",
+        "categoryLabel": "Old-Growth Ravine & Cascades",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "200-yr-old uncut Piedmont tulip poplar woods • Rocky Run cascading over dark schist ledges • Mile-long 1800s dry-laid stone walls",
+        "directions": "From US-202 north of Wilmington, turn west on DE-92 (Naamans Rd / Thompson Bridge Rd) and drive 2.8 mi down into Brandywine Valley to the Thompson's Bridge lot on the left (or enter main Brandywine Creek State Park off Adams Dam Rd). Follow the blue-blazed Rocky Run Trail 0.6 mi south along the rocky creek, then link uphill into the Tulip Tree Woods Nature Preserve loop.",
+        "notes": "Once part of the Winterthur dairy estate that dodged the saw, these 140-ft uncut poplars shade a steep Piedmont creek and Italian-mason stone walls. Go after spring rain for foaming schist cascades and trout lilies (stay on trail; Mar–Nov fee).",
+        "gearTips": "Waterproof trail shoes for wet creek roots and rock-hops, tick repellent (heavy deer population here), and trekking poles for steep ravine slopes.",
+        "secondaryCoords": "Thompson's Bridge Trailhead Lot: 39.81750, -75.56910",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.57558,
+          39.83418
+        ]
+      },
+      "properties": {
+        "id": "de-ag-03-beaver-valley-woodlawn-tract",
+        "order": 3,
+        "title": "Beaver Valley & Woodlawn Tract — First State NHP",
+        "region": "Brandywine & White Clay Valley",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Piedmont Valley & Ruins Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "1,100 acres of rolling Brandywine hills (NPS) • 1800s stone springhouses & Beaver Creek fords • Free First State NHP woods on PA line",
+        "directions": "From US-202 near the Pennsylvania line north of Wilmington, turn west on Beaver Valley Rd (just north of DE-92) and wind 2.1 mi down into the hollow, turning south on Smith Bridge Rd to the Smith Bridge Picnic Area / First State National Historical Park trailhead overlooking Brandywine Creek. Link the Brandywine, Rocky Field, and Beaver Valley trails for a 5-mi figure-eight across boulder ridges and old stone farmsteads.",
+        "notes": "Still called 'Woodlawn' by locals, these 1,100 Brandywine acres anchor free First State NHP on the PA line. Spot mossy 1700s millraces and stone springhouses along Beaver Creek (day-use only; share trails with bikes/horses; check fall hunts).",
+        "gearTips": "Trail runners or hiking boots for rocky creek crossings, tick spray, and offline trail map (numerous unmarked horse and deer tracks cross the main loops).",
+        "secondaryCoords": "Beaver Valley Overlook / Ridge Center: 39.83070, -75.56350",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.67672,
+          39.80721
+        ]
+      },
+      "properties": {
+        "id": "de-ag-04-auburn-valley-yorklyn-mill-ruins",
+        "order": 4,
+        "title": "Auburn Valley & Yorklyn Mill Ruins",
+        "region": "Brandywine & White Clay Valley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mill Ruins & Creek",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "1800s brick snuff & vulcanized-fiber mill ruins • 1897 mansion & antique steam-car rail yard • Red Clay Creek gorge & iron bridges",
+        "directions": "From DE-41 (Lancaster Pike) in Hockessin, turn north on Yorklyn Rd (DE-82) and drive 1.1 mi down into the steep Red Clay Creek valley to the Auburn Valley State Park lot near Yorklyn Rd and Creek Rd. Follow the paved-and-gravel Yorklyn Bridge Trail and Oversee Farm Loop past the brick mill walls, stone millraces, and wooded creek gorge.",
+        "notes": "Red Clay Creek powered Garrett Snuff Mills and a vulcanized-fiber paper mill for 150+ years before floods left brick shells in a quiet ravine. Walk stone sluices and iron bridges uphill toward the 1897 Auburn Heights estate.",
+        "gearTips": "Trail shoes, camera for brick mill ruins in late-afternoon light, and binoculars for belted kingfishers along Red Clay Creek.",
+        "secondaryCoords": "Auburn Heights Overlook: 39.80920, -75.67970",
+        "warning": "Stay outside fenced remediation zones and stabilized brick ruins; Red Clay Creek rises fast in storms.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.64045,
+          39.74519
+        ]
+      },
+      "properties": {
+        "id": "de-ag-05-brandywine-springs-park-ruins",
+        "order": 5,
+        "title": "Brandywine Springs Abandoned Amusement Park Ruins",
+        "region": "Brandywine & White Clay Valley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Resort & Spring Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "1886–1923 trolley amusement park stone ruins • Original iron-rich mineral springhouse basin • Quiet hillside loop along Red Clay Creek",
+        "directions": "From DE-41 (Newport Gap Pike) just west of Elsmere, turn southwest on DE-34 (Faulkland Rd) and drive 1.4 mi to Brandywine Springs Park (3302 Faulkland Rd) on the left. Park near the lower picnic pavilion lot and walk the wooded interpretive ruins paths climbing behind the pavilions, where moss-covered carousel retaining walls, roller-coaster footers, and the mineral spring sit scattered in the trees.",
+        "notes": "Once an 1827 resort hotel and later an electric-trolley amusement park drawing 20,000 weekend riders until folding in 1923, second-growth woods now hide dance-hall piers, stone stairs, and the mineral springhouse (watch rubble off-trail).",
+        "gearTips": "Sturdy walking shoes for wet leaf-covered stone foundations, tick repellent, and an offline park history map to match concrete footers to the old rides.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.77352,
+          39.72225
+        ]
+      },
+      "properties": {
+        "id": "de-ag-06-arc-corner-tristate-marker",
+        "order": 6,
+        "title": "Arc Corner & Mason-Dixon Tri-State Marker",
+        "region": "Brandywine & White Clay Valley",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Border Survey Stones",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "1849 Twelve-Mile Circle boundary monument • Hike the Mason-Dixon 'Wedge' to DE–PA–MD stone • Quiet beech hollows in White Clay Creek",
+        "directions": "From I-95 Exit 1B (DE-896 North) through Newark, continue north on DE-896 (New London Rd) ~2.8 mi past downtown, turn left on Hopkins Rd, then left on Wedgewood Rd to the White Clay Creek State Park / Tri-State Trailhead lot near the end of Wedgewood Rd. Follow the signed Arc Corner / Mason-Dixon path 0.8 mi west through wooded ravines to the fenced 1849 Arc Corner stone, then push 0.9 mi west to the Tri-State Marker.",
+        "notes": "Tying the Mason-Dixon Line to Delaware's 12-mile circle arc left a half-mile sliver—the 'Wedge'—disputed until 1921. Both hand-carved boundary stones sit quietly out in White Clay Creek's tulip-poplar hollows.",
+        "gearTips": "Hiking boots for muddy clay creek bottoms, tick spray, and a GPS track (several side spurs split off the main Wedge trail).",
+        "secondaryCoords": "DE–PA–MD Tri-State Marker: 39.72331, -75.78850",
+        "warning": "Respect private yards along Wedgewood Rd and stay on state park trail; watch fall deer hunting.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.74973,
+          39.69103
+        ]
+      },
+      "properties": {
+        "id": "de-ag-07-curtis-paper-mill-dam-white-clay",
+        "order": 7,
+        "title": "Curtis Paper Mill Dam & White Clay Creek Gorge",
+        "region": "Brandywine & White Clay Valley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Paper Mill Dam & Gorge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of 1789 Curtis Paper Mill (oldest in US) • Whitewater weir on trout-stocked White Clay • Trail gateway to Middle Run singletrack",
+        "directions": "From downtown Newark, drive 1.1 mi north on DE-72 (Paper Mill Rd) past the University of Delaware campus, turning left on Old Paper Mill Rd immediately before crossing White Clay Creek into Curtis Mill Park (297 Paper Mill Rd). Walk down the gravel path beside the old mill spillway, check out the stone raceway walls, and cross onto the Pomeroy Trail heading north into White Clay Creek and Middle Run Valley.",
+        "notes": "Founded in 1789 as the Nonantum Mill and maker of fine rag paper for WWII surrender documents until closing in 1997, Curtis Mill's cleared site opens onto a stone gorge where spring trout anglers and herons work boulder eddies below the foaming weir.",
+        "gearTips": "Light hiking boots or wading sandals for rocky banks, binoculars, and a mountain bike if continuing north into Middle Run Valley.",
+        "secondaryCoords": "Middle Run Valley Natural Area Lot: 39.71570, -75.72340",
+        "warning": "Never swim or wade below the spillway—recirculating low-head dam hydraulics are deadly in high flow.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.48148,
+          38.52602
+        ]
+      },
+      "properties": {
+        "id": "de-ag-08-trap-pond-baldcypress-trail",
+        "order": 8,
+        "title": "Trap Pond Baldcypress Water Trail",
+        "region": "Trap Pond & Great Cypress Swamp",
+        "category": "SCENIC",
+        "categoryLabel": "Northernmost Baldcypress Swamp",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Northernmost natural bald-cypress stand in US • Dark tannin water trail through cypress knees • Paddle-in sandy hummock tent sites",
+        "directions": "From US-13 in Laurel (southern Sussex County), turn east on DE-24 for 4.2 mi, then turn right (south) on Trap Pond Rd (CR 449) and drive 1.3 mi into Trap Pond State Park. Follow signs to the Cypress Point boat launch on Bald Cypress Lane, put a kayak or canoe into the dark water, and paddle east along the marked Water Trail straight into the flooded cypress groves.",
+        "notes": "Dammed in the late 1700s for a sawmill, North America's northernmost natural bald-cypress stand feels like Louisiana with barred owls and rust-red November needles. Slip east into Terrapin and Raccoon ponds past knees (no motors; Mar–Nov fee).",
+        "gearTips": "Canoe or sit-inside kayak with bow line, drybag, headlamp for dusk owl listening, and strong mosquito/deer-fly repellent May–September.",
+        "secondaryCoords": "Trap Pond Park Gate (CR 449): 38.52690, -75.47540",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.46214,
+          38.52539
+        ]
+      },
+      "properties": {
+        "id": "de-ag-09-trussum-pond-mill-dam",
+        "order": 9,
+        "title": "Trussum Pond & 19th-Century Cypress Mill Dam",
+        "region": "Trap Pond & Great Cypress Swamp",
+        "category": "SCENIC",
+        "categoryLabel": "Secluded Cypress Millpond",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet 50-acre blackwater cypress millpond • Zero rentals or crowds right beside Trap Pond • 1800s earthen mill dam & James Branch",
+        "directions": "From the Trap Pond State Park main entrance on Trap Pond Rd, drive east on Trap Pond Rd (CR 449) 1.4 mi, turn left on Trussum Pond Rd (CR 450), and go 0.4 mi to the unpaved state gravel pullout right beside the old earthen millpond dam. Slide a kayak off the sandy bank (no trailers or gas motors) or walk the dam embankment looking into the flooded timber.",
+        "notes": "While weekenders pack Trap Pond next door, 50-acre Trussum stays dead quiet—a drowned 1800s gristmill cypress forest with zero rentals, restrooms, or cell. Launch at late-Oct dawn for fog around bronze trunks (watch shallow knees).",
+        "gearTips": "Short maneuverable kayak (10–12 ft works best for threading tight cypress knees), polarized sunglasses to spot submerged stumps, and bug spray.",
+        "secondaryCoords": "Trussum Pond Rd / Trap Pond Rd Turnoff: 38.51890, -75.46150",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.65649,
+          38.59952
+        ]
+      },
+      "properties": {
+        "id": "de-ag-11-woodland-cable-ferry-nanticoke",
+        "order": 11,
+        "title": "Woodland Cable Ferry & Nanticoke Backwaters",
+        "region": "Trap Pond & Great Cypress Swamp",
+        "category": "SCENIC",
+        "categoryLabel": "1793 Cable River Ferry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Free 3-car cable ferry operating since 1793 • Crosses the wide tidal Nanticoke off-highway • Pairs with old-growth Barnes Woods bluffs",
+        "directions": "From US-13 in Seaford, head west on Stein Hwy (DE-20) 1.3 mi, turn south on Woodland Rd (CR 78) past Barnes Woods Nature Preserve (38.62222, -75.64501), and wind 4.4 mi through rural pine farms down to the Nanticoke River slip at Woodland (38.59952, -75.65649). Roll onto the free DelDOT cable ferry ONLY during operating hours (Mon–Fri 7:00 AM–4:00 PM, closed 11:00 AM–12:00 PM lunch, CLOSED WEEKENDS) to cross toward Laurel and Broad Creek.",
+        "notes": "Operating free across the tidal Nanticoke since 1793, this three-car steel cable ferry is one of the last left in the East. Pair the crossing with Barnes Woods Nature Preserve 1.7 miles north to stroll under huge uncut river-bluff white oaks.",
+        "gearTips": "Camera for deck views, binoculars for bald eagles in riverfront snags, and a few minutes' patience for the 3-minute crossing.",
+        "secondaryCoords": "Barnes Woods Nature Preserve Trailhead: 38.62222, -75.64501",
+        "warning": "Runs Mon–Fri 7–4 only (11–12 lunch, closed Sat/Sun & often Thu AM); check live DelDOT advisories.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.67243,
+          38.564004
+        ]
+      },
+      "properties": {
+        "id": "de-ag-12-nanticoke-wildlife-phillips-landing",
+        "order": 12,
+        "title": "Nanticoke Wildlife Area — Phillips Landing",
+        "region": "Trap Pond & Great Cypress Swamp",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Tidal Swamp Launch & Woods",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Primitive gravel launch on Broad Creek & Nanticoke • 4,700 acres of inland dunes & white cedar • Quiet Chesapeake tidewater paddling",
+        "directions": "From DE-24 west of Laurel, turn northwest on Bethel Rd (CR 493), pass through the quiet 19th-century shipbuilding village of Bethel, and continue 3.8 mi west on Phillips Landing Rd into Nanticoke Wildlife Area. Follow the narrow tree-lined lane to its dead-end gravel ramp and rustic picnic clearing right at the Broad Creek–Nanticoke junction.",
+        "notes": "Facing the Chesapeake side far from beach crowds, Phillips Landing sits amid wild rice marshes and eagles where nearby Bethel once launched wooden schooners. Put a kayak in on a rising tide to slip into drowned cypress coves and sandy feeder creeks.",
+        "gearTips": "Touring kayak with tide chart (Nanticoke tide swings 2.5+ ft), binoculars, heavy tick and biting-fly spray, and Delaware Conservation Access Pass.",
+        "secondaryCoords": "",
+        "warning": "DNREC Conservation Access Pass required for vehicles; wear blaze orange during Sep–Jan hunting.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.07737,
+          38.48576
+        ]
+      },
+      "properties": {
+        "id": "de-ag-13-assawoman-mulberry-landing-tower",
+        "order": 13,
+        "title": "Assawoman Wildlife Area — Mulberry Landing Tower",
+        "region": "Trap Pond & Great Cypress Swamp",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Marsh Tower & Cove",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "3,100-acre pine & salt-pond bay peninsula • Wooden tower over freshwater impoundments • Sandy backroad loop to quiet bay landings",
+        "directions": "From DE-26 ~2.5 mi west of Bethany Beach, turn south on Double Bridges Rd (CR 361) for 2.0 mi, turn left on Camp Barnes Rd for 1.3 mi, then turn right on Mulberry Landing Rd into Assawoman Wildlife Area. Follow the sandy gravel lane 1.1 mi through pine woods to the wooden observation tower, boat launch, and short boardwalk on Little Assawoman Bay.",
+        "notes": "Ten minutes inland from packed Bethany Beach, Assawoman trades condos for sandy fire lanes, freshwater impoundments, endangered Delmarva fox squirrels, and wintering snow geese. Climb the wooden tower near sunset for marsh views with zero high-rises.",
+        "gearTips": "Spotting scope or binoculars, kayak for sheltered bay coves, greenhead fly repellent in July, and Delaware Conservation Access Pass.",
+        "secondaryCoords": "",
+        "warning": "DNREC Conservation Access Pass required; select dikes close for fall hunts and spring nesting.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.08694,
+          38.77722
+        ]
+      },
+      "properties": {
+        "id": "de-ag-14-fort-miles-battery-519",
+        "order": 14,
+        "title": "Fort Miles Battery 519 — Buried WWII Bunker",
+        "region": "Cape Henlopen & Fort Miles WWII Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Underground Coastal Bunker",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1943 concrete artillery casemate buried in dune • Built to fire 1,000-lb shells 17 mi offshore • Blast portals & 16-in USS Missouri barrel",
+        "directions": "From Lewes, drive east on Savannah Rd / Cape Henlopen Dr 2.4 mi through the Cape Henlopen State Park gate ($5–$10 seasonal fee). Turn right on Fort Miles Rd / Battery 519 Rd following signs for Fort Miles Historic Area and park in the sand-rimmed lot directly beneath the 80-foot grass-covered Great Dune concealing the concrete bunker portals.",
+        "notes": "Buried in the Great Dune in 1941–43 to guard Philadelphia shipping—and witness to U-858's surrender off this cape in May 1945—Battery 519's outer blast portals, 16-inch USS Missouri barrel, and dune trails shine year-round.",
+        "gearTips": "Light jacket (underground concrete stays 58°F year-round), headlamp for peering into exterior observation alcoves, and a windshell for the dune crest.",
+        "secondaryCoords": "Cape Henlopen State Park Gate: 38.77850, -75.10520",
+        "warning": "Interior access via scheduled Fort Miles tours only; stay off fenced dunes and sealed magazines.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.07112,
+          38.67815
+        ]
+      },
+      "properties": {
+        "id": "de-ag-15-wwii-fire-control-tower-3",
+        "order": 15,
+        "title": "WWII Fire Control Tower #3 (Tower Road)",
+        "region": "Cape Henlopen & Fort Miles WWII Coast",
+        "category": "OVERLOOK",
+        "categoryLabel": "WWII Coastal Observation Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "70-ft WWII concrete artillery spotting tower • Restored circular stairs to rangefinder deck • Open Rehoboth Bay & Atlantic surf views",
+        "directions": "From Dewey Beach, drive 1.4 mi south on DE-1 (Coastal Hwy) into Delaware Seashore State Park and turn left (east) on Tower Rd into the oceanside Tower Road beach lot. Walk 150 yards north along the timber boardwalk straight to the base of the concrete cylinder sitting on the primary dune line.",
+        "notes": "One of eleven stark coastal watchtowers built in 1941–43 to triangulate ships and U-boats for Fort Miles' big guns, Tower #3 is one of the few restored towers you can legally climb—and stands out starkly against storm clouds or stars all year.",
+        "gearTips": "Windbreaker for the exposed 70-ft upper deck, wide-angle lens for low dune shots, and a tripod for night-sky photography.",
+        "secondaryCoords": "",
+        "warning": "Stair climb opens seasonal volunteer hours only; stay off fenced dunes and check surf-vehicle permits.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.08468,
+          38.76596
+        ]
+      },
+      "properties": {
+        "id": "de-ag-16-herring-point-battery-walking-dunes",
+        "order": 16,
+        "title": "Herring Point Overlook, Battery Herring & Walking Dunes",
+        "region": "Cape Henlopen & Fort Miles WWII Coast",
+        "category": "OVERLOOK",
+        "categoryLabel": "Coastal Bluff, Bunker & Dunes",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Steepest coastal bluff in DE facing WWII towers • Buried Battery Herring concrete emplacements • 2.6-mi Walking Dunes burying live pines",
+        "directions": "Inside Cape Henlopen State Park, follow Cape Henlopen Dr past the Bathhouse turnoff and bear right on Dune Rd south ~1.1 mi to the Herring Point Overlook lot directly above the Atlantic. Walk west across the access road to see the concrete flank of Battery Herring (Battery 221) and loop 2.6 mi inland on the sandy Walking Dunes Trail through buried pine snags and maritime forest.",
+        "notes": "Delaware's steepest coastal bluff looks down on surf casters working striped bass below marching cylindrical WWII towers. Behind the lot, the 2.6-mi Walking Dunes Trail crosses a massive migrating 80-ft dune actively burying live pitch pines.",
+        "gearTips": "Sand-friendly trail shoes, windproof shell, polarized sunglasses, and plenty of water for soft-sand dune slogging.",
+        "secondaryCoords": "Battery Herring Concrete Emplacement: 38.76570, -75.08300",
+        "warning": "Stay off fenced dune vegetation; strong unguarded rip currents run off Herring Point.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0677,
+          38.6278
+        ]
+      },
+      "properties": {
+        "id": "de-ag-17-coin-beach-faithful-steward-wreck",
+        "order": 17,
+        "title": "Coin Beach — 1785 Faithful Steward Shipwreck Shore",
+        "region": "Cape Henlopen & Fort Miles WWII Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1785 Shipwreck Beach & 4x4 Surf",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of 1785 Faithful Steward coin shipwreck • 240-yr-old halfpennies still wash up in winter • Adjacent 4x4 surf-fishing beach crossings",
+        "directions": "From Dewey Beach, drive south on DE-1 (Coastal Hwy) 5.2 mi through Delaware Seashore State Park to the Savages Ditch Rd / Coin Beach lot just north of the Indian River Inlet Bridge (38.62788, -75.06917). Walk east over the primary dune line straight onto the Atlantic surf beach opposite the historic wreck marker (38.62780, -75.06770), where the ship broke apart ~100 yards offshore.",
+        "notes": "Wrecked here in September 1785 with 400 barrels of British copper halfpennies and gold guineas, the Faithful Steward still gives up corroded 1700s coins in the black-sand shell swash after big winter nor'easters scour the trough.",
+        "gearTips": "Tide chart (hunt dead low tide after strong winter east winds), polarized glasses, windproof layers, and check current Delaware State Parks metal-detecting / 4x4 surf-fishing permit rules first.",
+        "secondaryCoords": "Savages Ditch Rd / DE-1 Lot & Marker: 38.62788, -75.06917",
+        "warning": "Unguarded strong Indian River Inlet rip currents; 4x4 beach driving requires surf-fishing permit & gear.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58742,
+          39.53492
+        ]
+      },
+      "properties": {
+        "id": "de-ag-18-thousand-acre-marsh-augustine",
+        "order": 18,
+        "title": "Thousand Acre Marsh & Augustine Bayshore (Port Penn)",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "SCENIC",
+        "categoryLabel": "Tidal Marsh Dike & Bayshore",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-acre brackish marsh behind colonial dikes • Quiet Route 9 wildlife deck near Port Penn • Pairs with Augustine Beach bayshore ramp",
+        "directions": "From DE-1 Exit 142 (US-13 / St. Georges just south of the C&D Canal), head east on DE-72 and south on DE-9 (River Rd) ~3.8 mi past Port Penn; turn west on Thorntown Rd / Discovery Zone access (near 507 Thorntown Rd, Middletown) to reach the Thousand Acre Marsh Observation Deck in Augustine Wildlife Area's Ashton Tract (39.53492, -75.58742). Continue 1.6 mi south on DE-9 to visit rustic Augustine Beach and its bayfront boat ramp (39.51250, -75.57784).",
+        "notes": "Three miles east of DE-1 beach traffic, lonely Route 9 rolls past colonial Dutch-style marsh dikes that once supplied muskrat pelts and snapping turtles to Philadelphia. Hit the wooden deck late afternoon for eagles, harriers, and wintering pintails.",
+        "gearTips": "Binoculars or spotting scope, Delaware Conservation Access Pass for Wildlife Area lots, bug headnet May–September, and a gravel bike for quiet DE-9 / Thorntown Rd loops.",
+        "secondaryCoords": "Augustine Beach Bayshore Ramp: 39.51250, -75.57784",
+        "warning": "DNREC Access Pass required; wear blaze orange fall–winter and stay off private Wild Lands tracts.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0935,
+          38.6962
+        ]
+      },
+      "properties": {
+        "id": "de-ag-19-thompson-island-preserve",
+        "order": 19,
+        "title": "Thompson Island Preserve — Ancient Shell Midden",
+        "region": "Cape Henlopen & Fort Miles WWII Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Indigenous Site & Bay Peninsula",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet Rehoboth Bay loblolly-pine peninsula • 2,000+ yr-old Lenape & Nanticoke shell midden • Undeveloped woods 0.5 mi off Route 1",
+        "directions": "From DE-1 (Coastal Hwy) just south of Rehoboth Beach, turn right (west) on Bay Vista Rd, drive 0.5 mi, then turn right on Cedar St / Thompson Island Rd to the small unsigned gravel Delaware Seashore State Park pullout at road end (limited 6–8 spots—park neatly). Follow the sandy 0.7-mi footpath across low marsh bridges through loblolly pines to the oyster-shell bay point.",
+        "notes": "Half a mile off Route 1 traffic, this quiet pine peninsula preserves ancestral Lenape and Nanticoke graves and 2,000-year-old oyster middens (stay strictly on paths; no collecting, fires, or loose dogs). Scan the cove for terrapins.",
+        "gearTips": "Closed-toe trail shoes for sandy roots and sharp waterline oyster shells, tick spray, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.0772,
+          38.6145
+        ]
+      },
+      "properties": {
+        "id": "de-ag-20-burton-island-tidal-marsh-trail",
+        "order": 20,
+        "title": "Burton Island Tidal Marsh Trail",
+        "region": "Cape Henlopen & Fort Miles WWII Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild Marsh Island Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Undeveloped tidal marsh island by Inlet Bridge • 1.5-mi loop past driftwood & salt pannes • Active osprey platforms & bay views",
+        "directions": "From DE-1 just north of the cable-stayed Indian River Inlet Bridge, turn west into the Indian River Marina / Delaware Seashore State Park North Shore entrance and drive 0.4 mi back to the marina rear lot near the wooden footbridge kiosk. Cross the long timber footbridge over the tidal gut onto uninhabited Burton Island and follow the sandy loop counterclockwise along the bay rim.",
+        "notes": "Linked by a timber footbridge, this 1.5-mi salt-panne loop packs driftwood strands, fiddler-crab mudflats, bent cedars, and twilight views of the lit Inlet Bridge (low spots flood on king tides; give ospreys space).",
+        "gearTips": "Bug spray (salt-marsh mosquitoes bite hard at dusk), binoculars, waterproof shoes for king-tide puddles, and a headlamp if staying past sunset.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.47436,
+          39.25947
+        ]
+      },
+      "properties": {
+        "id": "de-ag-21-bombay-hook-bear-swamp-towers",
+        "order": 21,
+        "title": "Bombay Hook NWR — Bear Swamp & Shearness Towers",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "OVERLOOK",
+        "categoryLabel": "Marsh Dike Drive & Towers",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "12-mi gravel dike loop across Atlantic saltmarsh • Multi-story Bear Swamp & Shearness towers • 100,000+ Nov snow geese & 1753 Allee House",
+        "directions": "From DE-1 Exit 114 (Smyrna), drive east on DE-6 (Woodland Beach Rd) 5.1 mi, turn right on DE-9 South for 2.3 mi, then turn left on Whitehall Neck Rd (CR 85) and go 2.2 mi to the Bombay Hook National Wildlife Refuge gate ($4 vehicle fee / Federal Duck Stamp or America the Beautiful Pass). Follow the one-way gravel dike road past Raymond Pool to Bear Swamp Tower, then north to Shearness Pool Tower and Boardwalk.",
+        "notes": "Eight miles of raw Delaware Bay sky, golden cordgrass, and gravel dike roads topped by viewing towers. Every November 100,000+ snow geese lift in white clouds—hit the 1753 Allee House before dusk (stay on dikes; fierce summer greenheads).",
+        "gearTips": "Binoculars or car-window spotting scope, heavy greenhead-fly and mosquito spray May–September, and extra fuel (zero gas stations on DE-9).",
+        "secondaryCoords": "Shearness Pool Observation Tower: 39.27310, -75.43720",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.40111,
+          39.18528
+        ]
+      },
+      "properties": {
+        "id": "de-ag-22-port-mahon-abandoned-oyster-pier",
+        "order": 22,
+        "title": "Port Mahon Road & Abandoned Oyster Pier Ruins",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Oyster Pier & Bay Causeway",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Dead-end riprap marsh road & rotten oyster piers • Vanished 1903 lighthouse headland on DE Bay • Major May–June horseshoe crab & red-knot stop",
+        "directions": "From Dover, drive east on DE-8 (Forrest Ave / Division St) 4.1 mi to Little Creek, turn left (north) on DE-9 for 0.4 mi, then turn right on Port Mahon Rd (CR 89). Follow the flat marsh causeway 3.1 mi dead east as cordgrass closes in on both sides until the road hugs granite storm-riprap along the open bay out to the ruined timber pilings and public boat ramp.",
+        "notes": "Storms chewed away Port Mahon's old oyster-shucking wharf and 1903 lighthouse, leaving barnacled pilings in Delaware Bay surf. Roll out slowly at dawn in late May when thousands of horseshoe crabs spawn on the mudflats and migrating red knots feed.",
+        "gearTips": "Binoculars, telephoto lens, rubber boots for tidal spray puddles, and heavy biting-fly spray in warm months.",
+        "secondaryCoords": "Little Creek DE-9 / Port Mahon Rd Turnoff: 39.16780, -75.44860",
+        "warning": "Severe wave overwash on king tides/east winds—check DelDOT; skip saltwater, rotten pilings & AFB dock.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.50298,
+          39.33622
+        ]
+      },
+      "properties": {
+        "id": "de-ag-23-woodland-beach-taylors-gut",
+        "order": 23,
+        "title": "Woodland Beach — Taylor's Gut & Cedar Ghost Forest",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "SCENIC",
+        "categoryLabel": "Tidal Ghost Forest & Marsh",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Saltwater-drowned cedar & sweetgum ghost forest • 6,200-acre bayshore marsh & Taylor's Gut • Vanished 1880s steamboat resort site",
+        "directions": "From Smyrna (US-13), drive 5.6 mi east on DE-6 (Woodland Beach Rd) past the DE-9 junction into Woodland Beach Wildlife Area. Stop at the Taylor's Gut gravel pullout and observation dike along DE-9 just south of DE-6, or continue 2.2 mi east to the dead-end Woodland Beach public fishing pier and tidal ramp facing open Delaware Bay.",
+        "notes": "Hurricanes erased an 1880s Philadelphia paddle-wheeler resort here down to bare sand, leaving Taylor's Gut and Duck Creek lined with saltwater-drowned red cedar skeletons, bald eagles, and weathered crabbing piers across 6,200 quiet acres.",
+        "gearTips": "Kayak for winding tidal guts (time launches with slack tide), binoculars, bug headnet in summer, and Delaware Conservation Access Pass.",
+        "secondaryCoords": "Woodland Beach Pier & Ramp: 39.33330, -75.47470",
+        "warning": "DNREC Access Pass required; DE-6 east of DE-9 floods in surges; active waterfowl hunts fall–Jan.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.26845,
+          38.88052
+        ]
+      },
+      "properties": {
+        "id": "de-ag-24-prime-hook-fowler-beach-dunes",
+        "order": 24,
+        "title": "Prime Hook NWR — Fowler Beach Breached Dunes",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Breached Coast & Marsh",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Wild bay beach reshaped by Hurricane Sandy • Bleached pine & white-cedar ghost forests • 7-mi Prime Hook Creek canoe trail inland",
+        "directions": "From DE-1 ~4.5 mi north of the DE-16 (Broadkill Beach) junction, turn east on Slaughter Beach Rd (DE-36), turn right (south) on Bay Ave and follow Fowler Beach Rd south 2.4 mi to the dead-end Prime Hook NWR gravel lot behind the restored barrier dune. Walk over the sandy dune crossover onto miles of empty bay shore, or drive south to Refuge HQ on Turkle Pond Rd for the Prime Hook Creek canoe launch.",
+        "notes": "After Hurricane Sandy breached the dunes in 2012, managers let tidal flow reconnect across 4,000 marsh acres instead of walling off the bay—leaving bleached pine skeletons in salt creeks, miles of empty shell sand, and a 7-mi inland canoe trail.",
+        "gearTips": "High-ankle boots or sandals for soft sand and mudflats, binoculars for piping plovers and peregrines, and greenhead-fly spray June–August.",
+        "secondaryCoords": "Prime Hook NWR Headquarters & Creek Launch: 38.82990, -75.24830",
+        "warning": "Fowler Beach closes Mar 1–Sep 30 for nesting piping plovers; access roads flood in storm surges.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.32805,
+          39.00135
+        ]
+      },
+      "properties": {
+        "id": "de-ag-25-big-stone-beach-milford-neck",
+        "order": 25,
+        "title": "Big Stone Beach & Milford Neck Dead-End Bayshore",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Dead-End Bayshore",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Isolated dead-end Delaware Bay marsh lane • Named for colonial glacial-boulder landmark • Weathered stilt shacks facing tanker anchorage",
+        "directions": "From DE-1 ~4 mi north of Milford, turn east on Thompsonville Rd (CR 19) for 2.3 mi, turn left on Big Stone Beach Rd (CR 123), and drive 3.4 mi through flat farmland and encroaching tidal marsh until pavement breaks into rough shell-and-mud track right at the cluster of weathered stilt shacks and raw bay shore.",
+        "notes": "Named for a colonial glacial boulder landmark on the 10,000-acre Milford Neck corridor, this dead-end lane puts weathered stilt shacks across from ocean supertankers anchored offshore. Hit winter low tide for empty horizons and dark skies.",
+        "gearTips": "High-clearance vehicle for flooded shell ruts at road end, tide chart, rubber boots, and binoculars for scanning offshore tankers and wintering scoters.",
+        "secondaryCoords": "Thompsonville Rd / Big Stone Beach Rd Turnoff: 38.99980, -75.38920",
+        "warning": "Dawn-to-dusk primitive foot access only (zero lots/restrooms); king tides flood lane, respect private shacks.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.58111,
+          39.57306
+        ]
+      },
+      "properties": {
+        "id": "de-ag-26-fort-dupont-endicott-batteries",
+        "order": 26,
+        "title": "Fort DuPont Coastal Batteries (Battery Gibson & Read)",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1899 Concrete Gun Batteries",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Ivy-draped 1899–1904 concrete coastal batteries • Open ammo passages & disappearing-gun pits • Views across river to Fort Delaware",
+        "directions": "From DE-9 in Delaware City (just north of the Chesapeake & Delaware Canal), cross the old branch canal bridge south on Old Elm Ave into Fort DuPont State Park. Drive east past the red-brick officers' quarters to the Riverview Trail lot overlooking the Delaware River, then walk the wooded earthen embankments to explore the concrete gun emplacements of Battery Gibson, Battery Read, and Battery Elder.",
+        "notes": "Built in 1899–1904 to pair 12-inch disappearing rifles with island-fortress Fort Delaware offshore—and later holding 3,000 German POWs in WWII—Fort DuPont's ivy-draped gun pits and concrete passages sit right above the muddy C&D Canal mouth.",
+        "gearTips": "Headlamp or flashlight for inspecting open exterior gun wells and concrete overhangs, sturdy sneakers, and binoculars to glass Fort Delaware across the channel.",
+        "secondaryCoords": "Fort Delaware (Pea Patch Island Ferry View): 39.58944, -75.56750",
+        "warning": "Stay off unfenced concrete parapets and out of barred underground magazines; watch mossy broken steps.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.7518,
+          39.6387
+        ]
+      },
+      "properties": {
+        "id": "de-ag-27-iron-hill-whittaker-ore-pits",
+        "order": 27,
+        "title": "Iron Hill 1800s Whittaker Iron Ore Pits & Jasper Quarries",
+        "region": "Brandywine & White Clay Valley",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Iron Mines & Quarries",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "1700s–1890s iron-ore craters & flooded mine ponds • Ancient Indigenous jasper quarry pits • 1777 Battle of Cooch's Bridge skirmish site",
+        "directions": "From I-95 Exit 1A (DE-896 South) near Newark, drive 0.5 mi south to Old Baltimore Pike, turn left (east) for 1.1 mi, and turn left on Robert L. Melson Lane into Iron Hill Park (1337 Old Baltimore Pike; trailhead near 39.63140, -75.75710). Hike ~0.6 mi northeast along wooded ridge loops past the 1923 DuPont schoolhouse museum straight into the cratered mining bowls and water-filled Whittaker Ore Pits crowning Iron Hill (39.63870, -75.75180).",
+        "notes": "Indigenous stoneworkers quarried glossy jasper on this 327-ft ridge for millennia before Welsh colonists dug iron ore from the 1700s to 1890s. Visit leaf-off in late fall when hand-dug prospect craters and flooded pits jump out.",
+        "gearTips": "Sturdy hiking shoes for steep muddy crater rims and slick clay roots, tick spray in warm weather, and a flashlight for looking into recessed pit walls from trail edges.",
+        "secondaryCoords": "Iron Hill Park Trailhead (Old Baltimore Pike): 39.63140, -75.75710",
+        "warning": "Unfenced historic ore craters and flooded shafts—stay on trails; zero artifact or mineral collecting.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.46604,
+          38.74648
+        ]
+      },
+      "properties": {
+        "id": "de-ag-28-redden-gravelly-branch-sands",
+        "order": 28,
+        "title": "Redden State Forest — Gravelly Branch Sands",
+        "region": "Redden & Blackbird State Forests",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Sandy Backcountry Forest Roads",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote sugar-sand forestry tracks in Sussex • Atlantic white cedar & blackwater creeks • Quiet deep-woods Nanticoke headwaters",
+        "directions": "From Georgetown, drive ~5 mi west on DE-18 / DE-404, turn north on Deer Forest Rd (CR 565) or Gravelly Branch Rd into the western Redden State Forest / Chesapeake Forest tracts. Follow unsigned sandy dirt forestry lanes weaving along wooded ridges above Gravelly Branch, parking neatly off soft sand shoulders to hike down into the cedar bottomlands.",
+        "notes": "Skip Redden's main lodge for the western Gravelly Branch tracts—deep sugar-sand logging tracks, blackwater Nanticoke creeks, and fragrant Atlantic white cedar. Spring wakes hidden vernal pools with pink lady's slippers and loud chorus frogs.",
+        "gearTips": "High-clearance AWD/4WD vehicle (dry sugar sand and winter mud ruts swallow sedans), tow strap/traction boards, offline GPS maps, and tick repellent.",
+        "secondaryCoords": "Lower Gravelly Branch Crossing (Deer Forest Rd): 38.68650, -75.55576",
+        "warning": "Yield fast to logging trucks on narrow sandy lanes; heavy hunting Oct–Jan and zero cell in hollows.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.67569,
+          39.345401
+        ]
+      },
+      "properties": {
+        "id": "de-ag-29-blackbird-tybout-primitive-camps",
+        "order": 29,
+        "title": "Blackbird State Forest — Tybout Tract Primitive Camps",
+        "region": "Redden & Blackbird State Forests",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Free Primitive Forest Camps",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Delaware's best free primitive forest camps • 6,000+ acres of oaks & bald-cypress ponds • 40+ mi of quiet dirt lanes & singletrack",
+        "directions": "From US-13 ~2 mi north of Smyrna, turn west on Blackbird Forest Rd (DE-471) and drive 2.8 mi to the Blackbird State Forest Tybout Tract HQ (502 Blackbird Forest Rd). Check the kiosk map for designated primitive campsites down gravel spurs in the Tybout Tract and neighboring Bruce C. Ennis (Meadows) Tract 0.4 mi north.",
+        "notes": "Northern Delaware's closest taste of quiet dispersed camping across 6,000 oak-and-cypress acres: simple tent pads, fire rings, pit privies, and zero RV hookups. Walk the sandy Tybout Loop at dawn while barred owls still call over the forest ponds.",
+        "gearTips": "Self-contained camp kit (bring ALL drinking water—none at primitive sites), tick spray, and printed free Delaware Forest Service camping permit.",
+        "secondaryCoords": "Ennis (Meadows) Tract Trailhead: 39.35111, -75.67500",
+        "warning": "Free advance Delaware Forest Service permit required (no walk-ups); no alcohol, active fall/winter hunts.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.71632,
+          39.31233
+        ]
+      },
+      "properties": {
+        "id": "de-ag-30-blackbird-delmarva-bays-ponds",
+        "order": 30,
+        "title": "Blackbird Creek Delmarva Bays (Carolina Bays)",
+        "region": "Redden & Blackbird State Forests",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Elliptical Vernal Ponds",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Oval Ice Age seasonal ponds ('whale wallows') • Aligned uniformly NW-to-SE on coastal plain • Rare tiger-salamander & tree-frog pools",
+        "directions": "From Blackbird State Forest HQ (502 Blackbird Forest Rd), drive 1.5 mi southwest along Blackbird Forest Rd and rural Millington Rd / Cypress Branch roads into the southern Blackbird tracts bordering Maryland. Park at signed state forest pullouts and walk flat woods tracks straight up to the sandy-rimmed oval vernal basins inside the trees.",
+        "notes": "Called 'whale wallows' locally, these oval Ice Age depressions align NW-to-SE across the coastal plain. Dry grassy bowls by August, they fill with rainwater in March and erupt after dark with barking tree frogs and rare salamanders (never wade in).",
+        "gearTips": "Waterproof muck boots for spongy pond rims, headlamp for spring dusk frog listening (look, don't touch), and tick repellent.",
+        "secondaryCoords": "Blackbird State Forest HQ (502 Blackbird Forest Rd): 39.34540, -75.67569",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.6269,
+          39.0362
+        ]
+      },
+      "properties": {
+        "id": "de-ag-31-norman-wilder-petersburg-tracks",
+        "order": 31,
+        "title": "Norman G. Wilder Wildlife Area — Petersburg Tract",
+        "region": "Redden & Blackbird State Forests",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Forest Tracks",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,400+ acres of quiet Kent County oak-pine woods • Sandy forestry tracks & 1930s CCC fire lanes • Links south to remote Taber State Forest",
+        "directions": "From US-13 in Felton (south of Dover), head west on DE-12 (Midstate Rd) 3.4 mi, turn right on Petersburg Rd (CR 231), and go 1.9 mi into the oak-hickory interior of Norman G. Wilder Wildlife Area (Petersburg Tract). Follow the unpaved gravel-and-sand management roads to wooded pullouts and miles of unmarked dirt forestry tracks.",
+        "notes": "Assembled in the 1930s from played-out Depression farms, this 4,400-acre oak-pine block is one of central Delaware's quietest backwoods. String its sandy 1930s CCC fire lanes south into Taber State Forest near Burrsville for a full day of empty Delmarva dirt.",
+        "gearTips": "High-clearance vehicle for rutted dirt tracks and rain-filled clay potholes, Delaware Conservation Access Pass, compass/offline maps, and heavy tick spray.",
+        "secondaryCoords": "Taber State Forest Trailhead (Burrsville Rd): 38.86714, -75.70632",
+        "warning": "DNREC Access Pass required; heavy deer/turkey hunting (wear blaze orange) and seasonal road gates.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.52725,
+          39.38838
+        ]
+      },
+      "properties": {
+        "id": "de-ag-32-cedar-swamp-collins-beach-ghost-resort",
+        "order": 32,
+        "title": "Cedar Swamp WMA — Collins Beach Dead-End & 1878 Ghost Resort",
+        "region": "Bombay Hook, Prime Hook & Delaware Bayshore",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dead-End Marsh & Ghost Bayshore",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "5,500-acre brackish marsh & dead-end bay road • Site of 1870s steamboat resort lost in 1878 • Remote Collins Landing sunrise kayak ramp",
+        "directions": "From US-13 in Townsend (southern New Castle County), drive east on the DE-299 / DE-9 corridor south to Taylors Bridge, turn east on marsh-flanked Collins Beach Rd (39.38433, -75.53359), and follow it 2.4 mi through flat spartina grass to the dead-end DNREC public boat ramp at Collins Landing (39.38838, -75.52725). Launch a kayak into the tidal guts of Cedar Swamp Wildlife Area or glass the eroded shoreline across from the cooling towers of Artificial Island.",
+        "notes": "The Gale of 1878 smashed Collins Beach's steamboat resort piers and a century of erosion swallowed the rest. Today Cedar Swamp is one of Delaware's starkest dead-end backwaters—bent reeds, bald eagles, old duck blinds, and quiet sunrise kayak launches.",
+        "gearTips": "Kayak or small skiff (time tidal creek runs around mid-to-high tide), Delaware Conservation Access Pass, binoculars, and strong greenhead-fly spray May–September.",
+        "secondaryCoords": "Collins Beach Rd Marsh Approach: 39.38433, -75.53359",
+        "warning": "DNREC Access Pass required; Collins Beach Rd floods on king tides; fall/winter hunts & private marsh lines.",
+        "sourceCredit": "Outland Adventure Guide (Delaware)",
+        "stateCode": "de"
+      }
+    }
+  ]
+}

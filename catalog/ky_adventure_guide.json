@@ -1,0 +1,1296 @@
+{
+  "type": "FeatureCollection",
+  "name": "ky_adventure_guide",
+  "metadata": {
+    "title": "Outland Kentucky Adventure Guide",
+    "stateCode": "ky",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Kentucky",
+    "regions": [
+      "Red River Gorge & Daniel Boone NF",
+      "Big South Fork & Cumberland Plateau",
+      "Mammoth Cave & Western Karst & Springs",
+      "Eastern Kentucky, Pine Mountain & Bad Branch",
+      "Land Between the Lakes",
+      "Central Bluegrass Palisades"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.683889,
+          37.8375
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-01-auxier-ridge-double-arch",
+        "order": 1,
+        "title": "Auxier Ridge & Double Arch Loop",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "Knife-Edge Ridge & Arch",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow sandstone ridge looking across at Courthouse Rock and Haystack Rock • Double Arch has stone steps up onto its roof • About 7 mi as a loop",
+        "directions": "From Mountain Parkway Exit 33 at Slade, head south on KY-15 for 0.4 mi and turn left onto unpaved Tunnel Ridge Rd. Drive 3.7 mi all the way to the end loop lot for the Auxier Ridge Trailhead (or stop 1.7 mi in at the gated Double Arch Trailhead). Hike Auxier Ridge Trail #204 north along the exposed crest, drop into Auxier Branch past Courthouse Rock, and loop back via Double Arch Trail #201.",
+        "notes": "Arguably the Gorge's finest ridge walk: a bare sandstone crest facing Courthouse and Haystack rocks, looping to Double Arch where cut steps climb the roof. Backpacking below the ridge requires an overnight pass.",
+        "gearTips": "Overnight Red River Gorge Recreation Pass if camping (sold at Slade gas stations), offline topo, headlamp, 2–3 L water. Nothing to refill on the ridge.",
+        "secondaryCoords": "Auxier Ridge Trailhead lot: 37.8200, -83.6808 | Double Arch Gate: 37.8198, -83.6827",
+        "warning": "Unfenced 200-ft drops along the ridge and Double Arch top; Tunnel Ridge Rd closes in winter ice.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6266,
+          37.8166
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-02-hansons-point-overlook",
+        "order": 2,
+        "title": "Hanson's Point (Unmarked Cliff Fin)",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "Unmarked Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Open sandstone point looking over Chimney Top and Swift Camp Creek • Reached by an unmarked spur off the Rough Trail • Good sunrise spot",
+        "directions": "From Slade off Mountain Parkway Exit 33, take KY-15 south 0.4 mi, turn left onto Tunnel Ridge Rd, and drive ~1.5 mi to the Pinch-em Tight Trailhead pull-off. Hike Pinch-em Tight Trail #223 0.9 mi to its junction with Rough Trail #221, turn left (north) for ~0.4 mi, and watch for the worn, unmarked user trail at 37.8116, -83.6365 splitting north 1.2 mi out to the bare sandstone point.",
+        "notes": "Unmarked and unblazed off the Rough Trail, so it draws a fraction of Chimney Top's crowd across the hollow. Start by headlamp for sunrise when cool morning fog pools through the side canyons below.",
+        "gearTips": "Download the GPS track before you go (the Rough Trail turnoff is easy to miss), headlamp, wind shell.",
+        "secondaryCoords": "Unmarked Rough Trail turnoff: 37.8116, -83.6365",
+        "warning": "Unfenced cliff drops on three sides; no camping within 300 ft of trails/roads or in rock shelters.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6205,
+          37.837478
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-03-cloud-splitter-scramble",
+        "order": 3,
+        "title": "Cloud Splitter Cliff Scramble",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "Scramble Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Split sandstone cap above a bend of the Red River • Steep unmarked user trail ending in a tight chimney climb • Open views all around from the top",
+        "directions": "From Mountain Parkway Exit 33 at Slade, follow KY-15 north to KY-715 north through Nada Tunnel past the Gladie Visitor Center to the Bison Way Trailhead lot off KY-715. Hike Bison Way Trail #220 0.5 mi to Sheltowee Trace Trail #100, turn left (west) for ~1.2 mi, and watch closely at 37.83759, -83.62265 for the steep unmarked dirt user trail climbing right straight to the split cliff base.",
+        "notes": "Named for the split running through its sandstone cap above a Red River bend. Topping out means squeezing up a tight chimney—ignore weathered ropes left behind and use solid rock holds for sweeping 360-degree views.",
+        "gearTips": "Sticky-rubber approach shoes or grippy boots, a small pack that fits through the slot, offline GPS track.",
+        "secondaryCoords": "Unmarked Sheltowee turnoff: 37.837594, -83.622650",
+        "warning": "Exposed unmaintained climb with fatal fall risk—never trust abandoned ropes, skip wet/icy, don't go solo.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.61589,
+          37.846224
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-04-indian-staircase-council-chambers",
+        "order": 4,
+        "title": "Indian Staircase & Council Chambers Rockhouse",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Slab & Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep sandstone slab climbed on worn foot pockets • Council Chambers, a big dry rockhouse along the rim • Passes the Frog's Head rock fin",
+        "directions": "From Slade, take KY-15 to KY-715 north past Gladie Historic Site to the Bison Way Trailhead lot (37.83698, -83.60948). Hike Bison Way #220 0.5 mi to Sheltowee Trace #100, turn left (west), and soon catch the heavily worn unmarked user trail heading north up to the steep sandstone slab of Indian Staircase. Always ascend counter-clockwise up the staircase, go past Frog's Head into Council Chambers, and loop south back to the Sheltowee.",
+        "notes": "Worn foot pockets climb an open sandstone cliff onto a breezy rim traverse past Frog's Head fin to Council Chambers—a giant dry rockhouse overhang big enough to shelter dozens.",
+        "gearTips": "Sticky-soled shoes or approach boots, offline GPS (several rim paths cross), and all your water. No reliable springs on the ridge.",
+        "secondaryCoords": "Council Chambers: 37.847511, -83.619267 | Bison Way Lot: 37.836983, -83.609483",
+        "warning": "Exposed Class 3 slab with fatal fall risk—climb UP counter-clockwise, skip wet/icy; no shelter camping.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.57154,
+          37.841064
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-05-copperas-creek-falls",
+        "order": 5,
+        "title": "Copperas Creek Falls (Unmarked Bushwhack)",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "WATERFALL",
+        "categoryLabel": "Bushwhack Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft falls into a curved sandstone bowl up Copperas Creek • Unmarked path, about 3.5 mi round trip, with repeated creek crossings and boulder hops • Hemlock-lined canyon",
+        "directions": "From Slade, follow KY-15 to KY-715 (Sky Bridge Rd) into the northern Red River Gorge and park at the Osborne Bend East lot on KY-715. Walk slightly west along the north side of KY-715 to the unmarked Copperas Creek user trailhead (37.82112, -83.57571) and follow the faint creekside path upstream ~1.75 mi, crossing the stream multiple times past overhanging cliffs straight to the falls.",
+        "notes": "A true earn-it 3.5-mi bushwhack through rhododendron thickets, wet mossy boulders, and knee-deep creek hops to a 40-ft sandstone bowl waterfall. Hit it in spring or two days after heavy rain.",
+        "gearTips": "Shoes you don't mind soaking, trekking poles for slick cobbles, dry bag for phone and camera.",
+        "secondaryCoords": "Unofficial trailhead on KY-715: 37.821116, -83.575714",
+        "warning": "Unbridged creek crossings turn dangerous in high water; faint splitting footpaths require offline GPS.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.561583,
+          37.769461
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-06-creation-falls-rock-bridge",
+        "order": 6,
+        "title": "Creation Falls & Rock Bridge",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Stream Arch",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Rock Bridge, the only arch in the Gorge that spans running water • 12-ft Creation Falls into a sandy wading pool • Boulder-filled Swift Camp Creek",
+        "directions": "From Mountain Parkway Exit 40 (Pine Ridge / Campton), take KY-15 west 1.3 mi, turn right onto KY-715, then turn right onto gravel Rock Bridge Rd (FR-24) and drive 3 mi to the loop parking lot at the road's end (37.77027, -83.56718). Hike Rock Bridge Trail #207 counterclockwise ~1.5 mi down into the hemlock hollow directly to Creation Falls and Rock Bridge Arch.",
+        "notes": "Swift Camp Creek slips beneath the Gorge's only arch spanning running water right below 12-ft Creation Falls (stay off slick upper ledges). Winter gates on Rock Bridge Rd turn this easy loop into a quiet 7.5-mi walk.",
+        "gearTips": "Water shoes for the pool below the falls, tripod, and winter layers if the gate is shut and you're walking the road.",
+        "secondaryCoords": "Rock Bridge Arch: 37.770196, -83.561216 | Road-end lot: 37.770272, -83.567183",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.682229,
+          37.817122
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-07-nada-tunnel-logging-bore",
+        "order": 7,
+        "title": "Nada Tunnel (1911 Hand-Blasted Logging Tunnel)",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Rail Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "900-ft, one-lane tunnel hand-blasted for a logging railroad in 1911 • About 12 ft wide, raw rock walls that drip year-round • Western entrance to the Gorge",
+        "directions": "From Mountain Parkway Exit 33 at Slade, head north on KY-15 for 0.3 mi, then turn left onto KY-77 north toward Nada. Follow KY-77 ~2.5 mi straight to the single-lane timber-and-sandstone portal of Nada Tunnel; flash headlights and pause to verify zero oncoming traffic before driving through.",
+        "notes": "Blasted 900 ft through raw rock in 1910–11 by Dana Lumber Co. steam drills—local lore says crews had to widen it after a new locomotive wedged tight on its first run. Still a dripping, working highway gateway into the Gorge.",
+        "gearTips": "Watch your size: 12 ft wide by 13 ft high, so no big campers or box trailers. Park at the Martin's Fork lot just east if you want to look on foot.",
+        "secondaryCoords": "",
+        "warning": "Blind unlit one-lane vehicle tunnel—yield to oncoming cars inside, keep lights on, and never walk the bore.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.621111,
+          37.819722
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-08-half-moon-arch-fin",
+        "order": 8,
+        "title": "Half Moon Arch & Cliff Fin Overlook",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "Unmarked Arch Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow sandstone fin facing Chimney Top Rock • Short unmarked spur with a small arch underneath • Good sunset spot",
+        "directions": "From KY-15 south of Slade, turn onto KY-715 and then onto gravel Chimney Top Rd (FR-10). Drive roughly three-quarters of the way down Chimney Top Rd (~2.4 mi) and watch carefully on the right for a small unmarked gravel pull-off beside brown trash cans. Follow the worn user trail ~0.3 mi straight out along the narrow forested spine to the cliff fin.",
+        "notes": "Less than a mile from Chimney Top's fenced deck yet far quieter, staring straight back across at Chimney Top and Princess Arch. A narrow side ledge drops to view the crescent arch tucked beneath—great at sunset.",
+        "gearTips": "Grippy shoes, headlamp if staying for sunset, and a GPS pin for the unsigned pull-off.",
+        "secondaryCoords": "",
+        "warning": "Unfenced narrow sandstone fin with sheer 200-ft drops; Chimney Top Rd closes seasonally in winter.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.591089,
+          37.798873
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-09-swift-camp-creek-clifty-wilderness",
+        "order": 9,
+        "title": "Swift Camp Creek & Clifty Wilderness Camps",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Inside the 12,646-acre Clifty Wilderness • Creekside camps away from the Tunnel Ridge crowds • Connects to Wildcat Trail, Dog Fork, and Rock Bridge",
+        "directions": "From Mountain Parkway Exit 40 (Pine Ridge), drive KY-15 west 1.3 mi to KY-715 north and park at the Wildcat / Swift Camp Creek Trailhead near Angel Windows (37.79887, -83.59109; alternate northern drop-in near Sky Bridge Rd at 37.8123, -83.5796). Descend Wildcat Trail #228 into Clifty Wilderness along Swift Camp Creek Trail #219 to find flat backcountry camp pads well off the trail.",
+        "notes": "Seven hemlock-shaded miles inside 12,646-acre Clifty Wilderness past house-sized boulders and clear swimming holes, well away from Tunnel Ridge crowds. Backcountry camping is free (overnight parking needs a USFS pass).",
+        "gearTips": "Buy the overnight parking pass in Slade or Campton before dark. Water filter, bear-hang cord, waterproof boots.",
+        "secondaryCoords": "Northern Sky Bridge access: 37.8123, -83.5796",
+        "warning": "Black bear country—hang food; camp 300+ ft from roads/trails and 100+ ft from cliff bases and shelters.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.44768,
+          38.12286
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-10-lockegee-rock-overlook",
+        "order": 10,
+        "title": "Lockegee Rock & Alligator Rock Overlook",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Road & Crag Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Sandstone prow on top of Clack Mountain above Cave Run Lake • Short hands-on scramble across 'Alligator Rock' to the top • Morehead District, far quieter than the Gorge",
+        "directions": "From I-64 Exit 137 at Morehead in Rowan County, take KY-32 south through Clearfield toward Cave Run Lake, then climb southwest onto unpaved gravel/dirt Clack Mountain West Rd. Park at the small unmarked roadside pull-off at 38.12649, -83.44695 and hike 0.65 mi out the wooded ridge trail to the rock scramble onto the summit slab.",
+        "notes": "Most hikers pass straight by for Red River Gorge, leaving this Clack Mountain sandstone prow and Cave Run Lake panorama quiet. With nearby Tater Knob Fire Tower closed after arson, it's the district's best open lookout.",
+        "gearTips": "High-clearance or AWD for rutted Clack Mountain West Rd, grippy shoes for the scramble, offline maps.",
+        "secondaryCoords": "Clack Mtn trailhead pull-off: 38.12649, -83.44695",
+        "warning": "Unfenced slick cliff ledges; Clack Mountain West Rd ruts deeply into mud after heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5194,
+          36.7722
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-11-yahoo-falls-yahoo-arch",
+        "order": 11,
+        "title": "Yahoo Falls & Yahoo Arch (Kentucky's Tallest)",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "113-ft drop, Kentucky's tallest waterfall • Walk-behind rock shelter under the overhang • Optional 1.5-mi spur to 100-ft-wide Yahoo Arch",
+        "directions": "From US-27 in Whitley City (McCreary County), turn west onto KY-700 at the caution light and drive 4.0 mi to brown Big South Fork signs for Yahoo Falls Scenic Area. Turn right onto Yahoo Falls Rd for 1.5 mi to the trailhead lot (36.7736, -84.5242). Hike the 1-mi loop down metal stairs behind the 113-ft falls, then continue via the signed connector 1.5 mi to Yahoo Arch.",
+        "notes": "Kentucky's tallest waterfall plunges 113 ft over a huge walk-behind shelter (watch for falling winter icicles in freezes) with a side spur to 100-ft Yahoo Arch. Strongest in late winter and spring; local tradition marks an 1810 Cherokee tragedy here.",
+        "gearTips": "Rain shell for the spray, grippy boots for wet metal stairs, tripod if shooting from inside the shelter.",
+        "secondaryCoords": "Trailhead lot: 36.7736, -84.5242 | Yahoo Arch: 36.7566, -84.5120",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5232,
+          36.7274
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-12-princess-falls-lick-creek",
+        "order": 12,
+        "title": "Princess Falls & Lick Creek Swimming Hole",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Swimming Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Wide 20-ft falls into a boulder swimming hole • Reach it on the Sheltowee Trace along the river or by the longer Lick Creek route • No development",
+        "directions": "For the shorter 2.8-mi round trip, drive west from Whitley City on KY-700 all the way down into Big South Fork canyon to the Yamacraw Bridge day-use lot (36.7247, -84.5438) and hike north/upstream on the white-turtle-blazed Sheltowee Trace Trail along the river to Lick Creek and Princess Falls. For a 7-mi ridge-to-creek trek, start from Lick Creek Trailhead off KY-1651 and FR-622 (36.7150, -84.4810).",
+        "notes": "Wide 20-ft waterfall spilling into a cold boulder-rimmed swimming hole just above the Big South Fork confluence, lined with big flat sandstone slabs for drying off. Late-spring weekdays bring strong flow and solitude.",
+        "gearTips": "Swimsuit, water shoes for slick underwater ledges, water filter if continuing on the Sheltowee.",
+        "secondaryCoords": "Yamacraw Bridge lot: 36.7247, -84.5438 | Upper Lick Creek TH: 36.7150, -84.4810",
+        "warning": "Strong base undertow after heavy rain—swim only at normal flows and check pool depth first.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.547707,
+          36.671601
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-13-blue-heron-mining-camp-ghost-town",
+        "order": 13,
+        "title": "Blue Heron Mining Camp (Mine 18 Ghost Town)",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Coal Mining Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "1937 steel coal tipple and tram bridge still standing over the Big South Fork • Sealed mine portals and outline 'ghost' buildings • Free NPS site",
+        "directions": "From US-27 in Stearns (McCreary County), head west on KY-92, turn left onto KY-1651 south, then turn right onto KY-742 west (Mine 18 Rd). Wind ~9 mi steeply down off the Cumberland Plateau straight into the Big South Fork gorge to the free NPS Blue Heron Mining Camp parking lot.",
+        "notes": "Stearns Mine 18 ran 1937–1962 as a rail-only coal town of 300. NPS preserved the steel tipple and tram bridge (stay off metalwork and sealed portals; KY-742 is steep for trailers) with ghost-frame houses, oral histories, and the 6-mi rim loop.",
+        "gearTips": "Hiking boots if doing the 6-mi Blue Heron Loop up to the overlooks above the tipple. Camera.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.537075,
+          36.67409
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-14-devils-jump-gorge-overlook",
+        "order": 14,
+        "title": "Devil's Jump Gorge Overlook & Rapids",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Rim overlook about 400 ft above the Class IV Devil's Jump rapid • Long view across the Big South Fork gorge • Connects to the Blue Heron Loop rim trail",
+        "directions": "From Stearns, follow KY-1651 south to KY-742 west toward Blue Heron Mining Camp inside Big South Fork National River and Recreation Area. Watch for the brown NPS Devil's Jump Overlook parking pull-off along KY-742 before descending to the canyon bottom (36.67445, -84.53775); walk 0.15 mi to the cliffside overlook deck.",
+        "notes": "Stand behind the NPS overlook rails 400 ft above house-sized boulders churning the Big South Fork into Class IV Devil's Jump (expert boaters only). Continue out the Blue Heron Loop for quieter sandstone cliff views.",
+        "gearTips": "Binoculars to watch paddlers run it in spring high water, boots if continuing on the rim loop.",
+        "secondaryCoords": "Overlook parking pull-off: 36.67445, -84.53775",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.5233,
+          36.6286
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-15-split-bow-arch-bear-creek",
+        "order": 15,
+        "title": "Split Bow Arch (Bear Creek Backcountry)",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Natural Arch",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Large sandstone arch with a crack down the middle, in the southern Big South Fork • Gravel road access just north of the Tennessee line • Pair with Bear Creek Overlook",
+        "directions": "From Stearns, take KY-1651 south to KY-742 west, then turn left following Big South Fork signs toward Bear Creek Scenic Area / Deep Valley Rd. Follow the well-graded gravel forest road out to the Bear Creek Trailhead lot (36.6277, -84.5262) and hike the 0.7-mi loop descending through wooden stairs and sandstone overhangs under Split Bow Arch.",
+        "notes": "Most Big South Fork traffic stays near Blue Heron or Bandy Creek, keeping southern Bear Creek peaceful. Hike down through the vertical-cracked sandstone arch and pair it with Bear Creek Overlook just down the gravel spur.",
+        "gearTips": "Boots for wet stairs and mossy rock under the arch, offline maps for the gravel spur.",
+        "secondaryCoords": "Bear Creek Trailhead lot: 36.6277, -84.5262",
+        "warning": "No cell service in the Bear Creek backcountry; timber rattlesnakes bask on warm sandstone steps.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.344289,
+          36.843866
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-16-eagle-falls-cumberland-gorge",
+        "order": 16,
+        "title": "Eagle Falls (Rugged Cliff-Scramble Waterfall)",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Scramble Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "44-ft falls at the mouth of Eagle Creek on the Cumberland River • Rough 1.8-mi round trip with ledges, stairs, ladders, and roots • Much quieter than Cumberland Falls",
+        "directions": "From I-75 Exit 25 near Corbin, take US-25W south and KY-90 west into Cumberland Falls State Resort Park (McCreary/Whitley County). Cross the Cumberland River bridge on KY-90 and immediately turn into the small Eagle Falls Trailhead lot on the right just past the bridge. Follow Trail #9 west along the river cliff ledges, rock staircases, and boulder scrambles straight into Eagle Creek hollow.",
+        "notes": "Across from Cumberland Falls' paved decks, Trail #9 scrambles ledges, ladders, and roots 1.8 mi round trip to a 44-ft hollow plunge. On full-moon nights you can sometimes glimpse Cumberland Falls' famous moonbow from the cliffs.",
+        "gearTips": "Lugged boots, not flip-flops (wet stone steps and mud), trekking poles, something to keep a camera dry in the mist.",
+        "secondaryCoords": "",
+        "warning": "Unfenced bluff drops along rugged Trail #9 and swift Cumberland River currents—don't swim at the mouth.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.311847,
+          36.858386
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-17-dog-slaughter-falls-hollow",
+        "order": 17,
+        "title": "Dog Slaughter Falls (Rhododendron Gorge)",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "15-ft falls spilling between big boulders in Daniel Boone NF • Gravel forest road approach • Hemlock and rhododendron hollow",
+        "directions": "From I-75 Exit 25 at Corbin, drive south on US-25W ~8 mi to KY-90 west toward Cumberland Falls, then turn right (north) onto Dog Slaughter Rd (Forest Rd 195) just before entering the state park. Follow narrow gravel FR-195 ~1.5 mi to the small Dog Slaughter Trailhead pull-off (36.85922, -84.29983) and hike 1.2 mi down Trail #414 through creek-side boulders directly to the falls.",
+        "notes": "Named for old local hunting lore, this shady hemlock and rhododendron hollow tumbles 15 ft between mossy boulders (watch slick wet rocks and storm-rutted FR-195). The cool plunge pool feels great even on humid August afternoons.",
+        "gearTips": "Waterproof boots for muddy roots and boulder hops, tripod. Watch your clearance on rutted Forest Rd 195.",
+        "secondaryCoords": "FR-195 Trailhead lot: 36.85922, -84.29983",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.280846,
+          37.024398
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-18-van-hook-falls-cane-creek",
+        "order": 18,
+        "title": "Van Hook Falls (Cane Creek Sheltowee Gorge)",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft falls over a curved sandstone rim, about 2.5 mi in on the Sheltowee Trace • Several creek crossings in the Cane Creek WMA • Rarely crowded",
+        "directions": "From I-75 Exit 38 at London (Laurel County), drive west on KY-192 for ~16 mi deep into Daniel Boone National Forest toward Bald Rock and the Cane Creek WMA. Park at the Sheltowee Trace Trailhead pull-off off KY-192 near Cane Creek (just east of the Rockcastle River) and hike ~2.5 mi south along the white-blazed Sheltowee Trace through narrow creek-side hollows straight to the 40-ft waterfall.",
+        "notes": "A 5-mi round-trip hike along the Sheltowee Trace with wet-foot creek crossings keeps crowds away from this 40-ft sandstone lip dropping into a quiet hemlock cove.",
+        "gearTips": "Shoes for creek crossings (or trail runners and wool socks), trekking poles, water filter, offline topo for the London District.",
+        "secondaryCoords": "",
+        "warning": "Active WMA—wear blaze orange in fall/winter hunting seasons; unbridged crossings rise fast in storms.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3199,
+          37.0279
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-19-rockcastle-narrows-bee-rock",
+        "order": 19,
+        "title": "Rockcastle Narrows & Bee Rock Backcountry",
+        "region": "Big South Fork & Cumberland Plateau",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "River Gorge Camp & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Boulder-choked Class IV gorge on the Rockcastle River (state Wild River) • CCC-era Bee Rock overlook and Old Sublimity Bridge • Primitive riverside camping and rockhouses",
+        "directions": "From I-75 Exit 38 in London, head west on KY-192 for ~18 mi across the Rockcastle River (Pulaski/Laurel County line) and follow USFS signs left onto Bee Rock Rd down to historic Bee Rock Campground & Boat Ramp beside the 1930s Old Sublimity Bridge. Access both the steep 0.6-mi Bee Rock Overlook Trail #529 and Rockcastle Narrows Trail #503 directly from camp.",
+        "notes": "Massive fallen sandstone slabs squeeze this state Wild River into boulder rapids beneath cliff rockhouses. Camp beside the water at CCC-era Bee Rock Campground or backpack upstream along quiet Trail #503.",
+        "gearTips": "Camp stove, boots for the steep CCC stone steps up Bee Rock, fishing rod for smallmouth, offline DBNF maps.",
+        "secondaryCoords": "Bee Rock Campground pad: 37.0270, -84.3219",
+        "warning": "Class IV whitewater at high water (experts only); watch sunny sandstone river boulders for copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.15462,
+          37.14836
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-20-cedar-sink-karst-collapse",
+        "order": 20,
+        "title": "Cedar Sink (Subterranean River Collapse)",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Collapse & River",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "7-acre collapse sinkhole about 300 ft deep • An underground river comes out of one cave mouth and disappears into another • Quiet corner of Mammoth Cave NP",
+        "directions": "From the Mammoth Cave National Park Visitor Center, drive south on Mammoth Cave Pkwy, turn right onto Brownsville Rd (KY-70 west), then turn left onto Cedar Sink Rd following brown NPS signs directly to the dead-end Cedar Sink Trailhead parking lot. Hike the 1.5-mi round-trip trail descending steep steel staircases 300 ft down onto the flat sinkhole floor.",
+        "notes": "No tour ticket needed to watch Mammoth Cave's subterranean plumbing in action: down inside this 7-acre wooded collapse sink, an underground river emerges from one limestone arch and vanishes back into another.",
+        "gearTips": "Hiking shoes for damp steps, flashlight to look into the cave mouths (don't go in), bug spray in summer.",
+        "secondaryCoords": "Cedar Sink Trailhead lot: 37.15553, -86.16043",
+        "warning": "Stay out of cave mouths to protect endangered bats from WNS; the 300-ft sink floor floods in heavy storms.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.04775,
+          37.15256
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-21-sand-cave-floyd-collins-site",
+        "order": 21,
+        "title": "Sand Cave (1925 Floyd Collins Tragedy Site)",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Cave Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Sandstone overhang where Floyd Collins was trapped for 17 days in 1925 • The rescue became one of the first national live radio news stories • Short boardwalk on the east side of the park",
+        "directions": "From I-65 Exit 53 at Cave City, drive west on KY-70 / KY-255 toward Mammoth Cave National Park's eastern boundary along Cave City Rd / Old Mammoth Cave Rd. Pull into the small signed NPS Sand Cave Trail parking lot on the north side of the road and walk the 0.3-mi boardwalk directly to the recessed sandstone cliff shelter and gated talus crawlway.",
+        "notes": "A short railed boardwalk views the now-sealed overhang where explorer Floyd Collins got pinned 55 ft underground in Jan 1925—drawing thousands of onlookers and launching one of America's first live national radio dramas during the 17-day rescue.",
+        "gearTips": "Walking shoes. A flashlight helps to look into the shelter from the viewing deck.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.191111,
+          37.244167
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-22-first-creek-backcountry-loop",
+        "order": 22,
+        "title": "First Creek North-Side Backcountry Wilderness",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Wilderness Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 22",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "North of the Green River, the least-visited half of Mammoth Cave NP • Free NPS backcountry permit for First Creek Lake and ridge sites • Karst valleys and old homestead cemeteries",
+        "directions": "Cross the Green River via the free NPS Green River Ferry (verify ferry operational status—alternatively loop north via KY-259 through Brownsville and Temple Hill) onto northern park roads to the First Creek Trailhead lot (37.24417, -86.19111). Obtain a free mandatory NPS backcountry camping permit online via Recreation.gov or at the Visitor Center before backpacking out to First Creek Lake or McCoy Hollow sites.",
+        "notes": "North of the Green River sits Mammoth Cave's forgotten half: 25,000+ quiet karst acres dotted with pre-1941 stone homestead chimneys, dark skies, and backcountry sites around First Creek Lake.",
+        "gearTips": "Water filter and 3 L capacity (rain sinks fast here; surface water is scarce outside First Creek), tick and chigger spray, the free permit.",
+        "secondaryCoords": "Nearby Houchin Ferry river camp: 37.2020, -86.2376",
+        "warning": "Free NPS backcountry permit required; Green River Ferry closes unpredictably in high water—check alerts.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.158333,
+          37.162222
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-23-turnhole-bend-karst-springs",
+        "order": 23,
+        "title": "Turnhole Bend & Aquamarine Karst Springs",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Spring & Overlook",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Large blue-green karst spring rising into the Green River • Tight horseshoe bend where steamboats used to turn around • Pair with Echo River and River Styx springs",
+        "directions": "From Mammoth Cave Visitor Center, drive west/south along Mammoth Cave Pkwy and Brownsville Rd (KY-70) toward the Green River Ferry turnoff, watching for brown NPS signs for the Turnhole Bend Nature Trail parking lot (just north of KY-70). Hike the 0.5-mi bluff loop down to views of the oxbow bend and the karst spring outlet.",
+        "notes": "Drainage from miles of sinkholes wells up milky turquoise here into a steamboat turnaround bend of the Green River—look only (no wading; home to endangered cavefish and Kentucky cave shrimp). Easy pair with Echo River Spring.",
+        "gearTips": "Polarized sunglasses to see into the spring, hiking shoes, kayak if paddling past Echo River Spring.",
+        "secondaryCoords": "Green River Bluffs / Echo River Spring TH: 37.18716, -86.11057",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.8524,
+          37.7327
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-24-fitchburg-charcoal-iron-furnace",
+        "order": 24,
+        "title": "Fitchburg Furnace (1869 Twin-Stack Iron Monolith)",
+        "region": "Red River Gorge & Daniel Boone NF",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Iron Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Massive 1869 dry-laid double-stack charcoal furnace • Last double stack built in the US • Free year-round in Daniel Boone NF",
+        "directions": "From Irvine/Ravenna in Estill County, drive east on KY-52 roughly 9.0 mi, then turn left (north) onto paved Fitchburg Rd (KY-975) and wind 3.1 mi deep into Furnace Fork hollow inside Daniel Boone National Forest. A free USFS parking pull-off and interpretive clearing sit right beside the twin-stack sandstone furnace.",
+        "notes": "Built in 1869 from mortarless dressed sandstone (100 ft long, 40 ft high), this twin-stack giant devoured surrounding oak forests before folding in 1873. Stay off the dry-laid arches and hunt the creek bed below for blue-green slag.",
+        "gearTips": "Wide-angle lens to fit the whole front in, walking shoes for the creek (look at slag, don't dig), offline DBNF maps.",
+        "secondaryCoords": "KY-52 / KY-975 turnoff corridor: 37.70580, -83.88060",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.0381,
+          37.9247
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-25-otter-creek-blue-hole-morgans-cave",
+        "order": 25,
+        "title": "Otter Creek Blue Hole & Morgan's Cave",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Blue Hole & Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep blue limestone spring pool (Blue Hole) along Otter Creek • Morgan's Cave bluff shelter and Ohio River overlooks • 2,600-acre public recreation area",
+        "directions": "From US-31W near West Point or Brandenburg in Meade County, take KY-1638 west (or KY-448 to KY-1638 from Brandenburg) straight into Otter Creek Outdoor Recreation Area (KY Dept. of Fish & Wildlife). Pay the modest day-use gate fee at the entrance, follow Otter Creek Park Rd past Lickskillet Rd to trailheads for the Blue Hole Trail, Morgan's Cave, and Ohio River Overlook.",
+        "notes": "A former Louisville city park now run by KY Fish & Wildlife, mixing limestone bluff shelters like Morgan's Cave, stocked trout pools, the bright blue karst spring hole, and broad Ohio River bend overlooks.",
+        "gearTips": "Day-use fee (small KDFWR permit), flashlight to look into Morgan's Cave, bike or trail shoes, fly rod for the trout.",
+        "secondaryCoords": "",
+        "warning": "No swimming in the cold deep Blue Hole; stay out of bat caves and check seasonal hunting closures.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.386667,
+          37.149722
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-26-shanty-hollow-sandstone-canyon-falls",
+        "order": 26,
+        "title": "Shanty Hollow Sandstone Canyon & Waterfall",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Sandstone box canyon with a waterfall at the head, a Bowling Green local spot • Mossy boulders and rockhouses • Behind a small KDFWR fishing lake",
+        "directions": "From Bowling Green in Warren County, drive north on KY-185 ~14 mi past Richardsville, turn right onto KY-1037 (Lake Rd) for 2.5 mi, then turn left onto KY-1592 (Shanty Hollow Rd) straight to the Shanty Hollow Lake boat ramp parking lot. Follow the rugged, heavily worn user footpath along the right/east shore and up into the rock-walled tributary canyon straight to the waterfall.",
+        "notes": "While Bowling Green visitors pile into Mammoth Cave, locals sneak behind this quiet fishing lake for overhanging sandstone slabs and a box-canyon waterfall that feels like a mini Red River Gorge. Best in winter or spring.",
+        "gearTips": "Lugged shoes for mud and boulders, bug spray. In summer dry spells the falls slows to a trickle.",
+        "secondaryCoords": "",
+        "warning": "Unmaintained slick clay path, copperheads on warm rock, and private lake cabins—stay on public KDFWR land.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.427238,
+          37.355831
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-27-mantle-rock-natural-bridge-preserve",
+        "order": 27,
+        "title": "Mantle Rock Natural Bridge (Trail of Tears)",
+        "region": "Mammoth Cave & Western Karst & Springs",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & History",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "188-ft-long, 30-ft-high sandstone natural bridge in far western Kentucky • Cherokee groups sheltered here in the winter of 1838–39 on the Trail of Tears • Nature Conservancy glade preserve",
+        "directions": "From US-60 near Smithland or Marion in rural Livingston County (~45 min north of Paducah), follow KY-133 north toward Lola and turn onto Lola Rd to 1800 Lola Rd, Smithland. Park at the marked Nature Conservancy / Trail of Tears Preserve gravel lot and hike the 2.5-mi woodland and sandstone glade loop under the natural bridge.",
+        "notes": "Rising from flat Ohio River farmland, this 188-ft sandstone arch sheltered hundreds of Cherokee during the bitter Jan 1839 Trail of Tears ice halt. Quiet Nature Conservancy glade preserve (no dogs, stay off arch top, pack tick spray in summer).",
+        "gearTips": "Boots for rocky glade ledges, tick repellent for the grassy edges.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.8938,
+          36.9142
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-29-black-mountain-ky-highpoint",
+        "order": 29,
+        "title": "Black Mountain (Kentucky State Highpoint)",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,145 ft, Kentucky's highest point, above the old coal town of Lynch • Steep switchbacks on KY-160 then a rough spur up the crest • FAA radar dome on top; spruce and birch along the ridge",
+        "directions": "From Harlan, take US-421 north and KY-160 east through Cumberland, Benham, and the historic coal town of Lynch in Harlan County. Climb steep, twisting KY-160 up to the Kentucky–Virginia state-line gap (right between the Welcome signs), then turn northeast onto Black Mountain Ridge Rd (paved/rough gravel spur) climbing ~1.8 mi to the summit clearing and 4,145-ft marker.",
+        "notes": "Kentucky's 4,145-ft highpoint towers 2,300 ft above former U.S. Steel town Lynch. While the FAA dome crowds the exact benchmark, crest pullouts among spruce and birch deliver long winter views deep into Virginia.",
+        "gearTips": "High clearance helps if the spur is washed out, warm layers (often 12–15°F colder than Harlan), offline maps.",
+        "secondaryCoords": "",
+        "warning": "Unfenced KY-160 drop-offs, dense fog, and winter ice; stay outside fenced FAA summit radar towers.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.770199,
+          37.079081
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-30-bad-branch-falls-gorge",
+        "order": 30,
+        "title": "Bad Branch Falls State Nature Preserve",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "WATERFALL",
+        "categoryLabel": "Appalachian Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "60-ft falls in a hemlock gorge • Some of the highest concentration of rare species in Kentucky; ravens nest on the cliffs • Access to the Pine Mountain Trail",
+        "directions": "From the junction of KY-15 and US-119 southeast of Whitesburg in Letcher County, drive south on US-119 for 7.5 mi, then turn left onto KY-932 east for 1.8 mi to the signed gravel Bad Branch State Nature Preserve lot on the left (37.06752, -82.77196). Hike 1.0 mi upstream along Bad Branch through mossy boulder cascades straight to the 60-ft waterfall.",
+        "notes": "Over 2,600 acres on Pine Mountain's south flank holding one of Kentucky's richest pockets of rare plants, nesting ravens, and black bears. An easy 1-mi creekside walk climbs through hemlocks straight to the 60-ft cascade.",
+        "gearTips": "Waterproof lugged boots for wet rocks and muddy roots, trekking poles, rain jacket.",
+        "secondaryCoords": "KY-932 Trailhead lot: 37.06752, -82.77196",
+        "warning": "No dogs, camping, or climbing in the preserve; watch sunny gorge boulders for timber rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.75938,
+          37.10108
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-31-high-rock-pine-mountain-overlook",
+        "order": 31,
+        "title": "High Rock Overlook (Pine Mountain Trail)",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "OVERLOOK",
+        "categoryLabel": "Mountain Crest Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Tilted sandstone ledges at about 3,100 ft on the Pine Mountain crest • Hard 6–7 mi round trip past Bad Branch Falls • Open view over Letcher County",
+        "directions": "Start from the Bad Branch State Nature Preserve lot on KY-932 (1.8 mi east of US-119 south of Whitesburg; 37.06752, -82.77196). Hike past the Bad Branch Falls junction and keep climbing about 2.3 mi more on the Pine Mountain Trail switchbacks up the fault-scarp ridge to the tilted ledges of High Rock.",
+        "notes": "Pine Mountain is a 125-mile thrust-fault block where ancient sandstone beds tipped steeply skyward. Push 6–7 mi round trip past Bad Branch Falls to stand on the tilted crest watching ravens ride updrafts over Letcher County.",
+        "gearTips": "2–3 L water, trekking poles for 1,200+ ft of climbing, windbreaker, offline Pine Mountain Trail map.",
+        "secondaryCoords": "Bad Branch Trailhead: 37.06752, -82.77196",
+        "warning": "Unfenced exposed cliff ledges at 3,100 ft; mountain ridge weather shifts fast—pack extra warm layers.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.37139,
+          36.86875
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-32-blanton-forest-knobby-rock",
+        "order": 32,
+        "title": "Blanton Forest & Knobby Rock Overlook",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "OVERLOOK",
+        "categoryLabel": "Old-Growth & Cliff Fin",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Kentucky's largest old-growth forest (2,350+ never-logged acres) • 900-ft climb to tilted Knobby Rock • Giant hemlocks & white oaks",
+        "directions": "From Harlan, drive south on US-421, turn right onto KY-840 toward Baxter/Wallins Creek, then follow brown preserve signs onto Watts Creek Rd straight to the Blanton Forest State Nature Preserve parking lot on the south slope of Pine Mountain. Hike the 4.5-mi round-trip Knobby Rock Trail, climbing steeply through old-growth cove forest to the sandstone fin.",
+        "notes": "Grover Blanton refused to log these 2,350+ Pine Mountain acres, preserving towering hemlocks and white oaks (preserve rules: no dogs or camping). The steep climb tops out on 45-degree tilted Knobby Rock (skip in wet leaves) over Harlan County.",
+        "gearTips": "Sturdy boots and trekking poles for the 900+ ft climb, plenty of water, binoculars.",
+        "secondaryCoords": "Blanton Forest Trailhead (Camp Blanton): 36.85886, -83.38186",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.981758,
+          36.990663
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-33-kingdom-come-log-rock-raven-rock",
+        "order": 33,
+        "title": "Kingdom Come — Log Rock & Raven Rock",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "SCENIC",
+        "categoryLabel": "Tilted Arch & Monolith",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Log Rock (natural sandstone bridge) and Raven Rock (290-ft tilted slab) • At about 2,700 ft along the Little Shepherd Trail ridge road • Pine Mountain fault geology up close",
+        "directions": "From Cumberland in Harlan County (US-119), follow KY-160 / US-119 signs up the steep winding paved park road (Park Rd) straight onto the crest of Pine Mountain to Kingdom Come State Park (36.99667, -82.97889). Follow signed park trails to Log Rock (36.99066, -82.98176) and Raven Rock; with a high-clearance vehicle you can continue west along the rugged 38-mile Little Shepherd Trail ridge corridor.",
+        "notes": "Perched at 2,700 ft on Pine Mountain's fault crest: Log Rock spans a wooded gully while Raven Rock thrusts 290 ft of quartz-pebble sandstone at a 45-degree tilt. Continue west onto rough Little Shepherd Trail to lose park traffic.",
+        "gearTips": "Grippy boots for rocky overlooks, high-clearance vehicle if continuing west on the narrow Little Shepherd Trail.",
+        "secondaryCoords": "Park Center / Raven Rock access: 36.9947, -82.9900",
+        "warning": "Steep narrow switchbacks (no long trailers) and sudden unfenced drops around Log Rock and Raven Rock.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.6994,
+          36.7534
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-34-chained-rock-pine-mountain",
+        "order": 34,
+        "title": "Chained Rock (1933 Pine Mountain Oddity)",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Big sandstone boulder chained to Pine Mountain with a 101-ft, 4,200-lb chain • A town joke made real in 1933 • Overlook above Pineville",
+        "directions": "From US-25E in Pineville (Bell County), turn south into Pine Mountain State Resort Park (Kentucky's very first state park) and wind up the steep mountain road following signs to the Chained Rock parking turnaround high on the ridge. Hike the rocky 1-mi round-trip trail along the bluff to the chained boulder.",
+        "notes": "Locals long joked the cliff boulder above Pineville was chained so it wouldn't crush town; in 1933 civic boosters and CCC crews hauled up a 101-ft, 4,200-lb chain by mule to make the tall tale real inside Kentucky's first state park.",
+        "gearTips": "Sturdy shoes for uneven sandstone, binoculars to look down at Pineville and the Cumberland River gap.",
+        "secondaryCoords": "",
+        "warning": "Unfenced cliffs ring the overlook—never climb out onto the chained boulder or lean past the rim.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.528333,
+          36.669444
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-35-hensley-settlement-ghost-town",
+        "order": 35,
+        "title": "Hensley Settlement (Mountaintop Ghost Community)",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Mountaintop Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Mountaintop farm settlement, founded 1903 and abandoned in 1951 • Restored log cabins, blacksmith shop, springhouses, and a one-room schoolhouse • Hard 4-mi climb to reach it",
+        "directions": "From US-25E between Middlesboro and Pineville in Bell County, turn east onto KY-988 (Cumberland Gap NHP northern approach) toward Shillalah Creek Rd and follow NPS signs to the Shillalah Creek Trailhead. Hike the steep, strenuous 3.8-mi (each way, 1,700-ft climb) Shillalah Creek Trail—or connect via the 21-mi Ridge Trail from Cumberland Gap—up onto the 3,100-ft bench of Brush Mountain.",
+        "notes": "Founded in 1903 atop Brush Mountain without roads or power and lived in until 1951. Reach the restored chestnut-log cabins, blacksmith shop, and one-room school via a stiff 4-mi hike or seasonal NPS shuttle (watch for black bears in the orchards).",
+        "gearTips": "Hiking boots, trekking poles, 3 L water for the 1,700-ft Shillalah Creek climb, offline Cumberland Gap NHP topo.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.115413,
+          38.375487
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-36-horn-hollow-wild-cave-carter",
+        "order": 36,
+        "title": "Horn Hollow Wild Cave & Box Canyon (Carter Caves)",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Cave & Karst Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Legal self-guided wild cave where you wade a stream through the ridge • Free permit required from the park Welcome Center • Fern Bridge and Box Canyon nearby",
+        "directions": "From I-64 Exit 161 near Olive Hill (Carter County), follow KY-2 north and KY-182 south straight into Carter Caves State Resort Park (344 Caveland Dr). Stop FIRST at the park Welcome Center to pick up your mandatory free Self-Guided Wild Cave Permit and White-Nose Syndrome gear check, then hike the Horn Hollow Trail loop directly to Horn Hollow Cave Falls and the walkable limestone cave stream passage.",
+        "notes": "Skip the paved Cascade tour for rare legal self-guided wild caving: wade a dark subterranean stream right through the ridge with helmet and lights, then link surface trails to Fern Bridge and Box Canyon.",
+        "gearTips": "Helmet, three independent waterproof lights per person (park rule), wading boots, knee pads, and cave clothes that have been decontaminated.",
+        "secondaryCoords": "Fern Bridge arch: 38.37162, -83.11503 | Box Canyon TH: 38.35565, -83.11167",
+        "warning": "Free Welcome Center permit (min 2, 3 real lights each, WNS decon); closes fast during rain or flood alerts.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.189444,
+          38.128889
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-37-laurel-gorge-elliott-backcountry",
+        "order": 37,
+        "title": "Laurel Gorge Backcountry & Sandstone Arches",
+        "region": "Eastern Kentucky, Pine Mountain & Bad Branch",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Canyon & WMA",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Elliott County sandstone canyon with cliffs to 150 ft and small waterfalls • Ridge overlooks and primitive backcountry in the Ed Mabry-Laurel Gorge WMA • Very little outside traffic",
+        "directions": "From I-64 Exit 172 at Grayson, take KY-7 south ~18 mi to Sandy Hook (or from Morehead, take KY-32 east across the Elliott County line). Access the Laurel Gorge Cultural Heritage Center trailheads near Sandy Hook or turn off KY-32 onto Sand Gap Rd / Stegall-Cold Spring Rd directly into Ed Mabry-Laurel Gorge Wildlife Management Area.",
+        "notes": "Carving into the Little Sandy River watershed with overhanging cliffs, small arches, and swimming holes, Ed Mabry-Laurel Gorge sees a tiny fraction of Red River Gorge traffic—you can roam all day without spotting another truck.",
+        "gearTips": "Offline topo (signal is spotty), waterproof boots for the creek hollows, blaze orange in fall.",
+        "secondaryCoords": "",
+        "warning": "Active WMA—check hunting seasons and wear blaze orange; 150-ft sandstone cliff edges are unfenced.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.03865,
+          36.8998
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-38-center-iron-furnace-ruins",
+        "order": 38,
+        "title": "Center Iron Furnace Ruins (1852 LBL Stack)",
+        "region": "Land Between the Lakes",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Iron Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1852 cut-stone charcoal blast furnace in the LBL woods • Slag piles and the site of the old iron-company settlement • Part of the Between the Rivers iron belt",
+        "directions": "From US-68/80 west of Cadiz in Trigg County, turn north onto KY-453 (Woodlands Trace National Scenic Byway) inside Land Between the Lakes National Recreation Area. Turn east onto Forest Rd 133 (Silver Trail) toward the Woodlands Nature Station and follow Forest Rd 134 / FS-176 signs directly to the Center Furnace interpretive pull-off and short wooded walk to the stone stack.",
+        "notes": "Built in 1852 along the iron belt between the Cumberland and Tennessee rivers, this cut-stone charcoal stack smelted local ore until 1912 before the lakes flooded the valleys. Easy LBL woods stop—admire without climbing the old stonework.",
+        "gearTips": "Walking shoes, camera, tick repellent.",
+        "secondaryCoords": "Hematite Lake / Center area spur: 36.89815, -88.04269",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.04269,
+          36.89815
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-39-hematite-lake-iron-ore-pits",
+        "order": 39,
+        "title": "Hematite Lake & Flooded Iron Ore Pits",
+        "region": "Land Between the Lakes",
+        "category": "SCENIC",
+        "categoryLabel": "Swamp Boardwalk & Pits",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "2.2-mi trail and boardwalk around a lake over old iron-ore pits • Eagles, otters, beavers, and snapping turtles • Quiet part of northern LBL",
+        "directions": "From US-68/80 west of Cadiz, drive north on KY-453 (The Trace) inside Land Between the Lakes, turn right (east) onto Forest Rd 133 (Silver Trail) past the Elk & Bison Prairie, then turn right onto Forest Rd 134 straight to the Hematite Lake Trailhead gravel lot and boat launch (36.8976, -88.0435).",
+        "notes": "CCC crews impounded this quiet 90-acre bottomland lake in the 1930s over old iron-ore pits that fed Center Furnace. Walk the 2.2-mi cypress-lined boardwalk loop at dawn for river otters, beavers, and fishing osprey.",
+        "gearTips": "Binoculars, mosquito and tick repellent, canoe or kayak (paddle or electric trolling motor only on Hematite Lake).",
+        "secondaryCoords": "Hematite Lake launch: 36.8976, -88.0435",
+        "warning": "Cottonmouths and copperheads bask along marshy trail edges and bridge pilings—watch every step.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.07128,
+          36.75088
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-40-turkey-bay-ohv-backcountry",
+        "order": 40,
+        "title": "Turkey Bay OHV 4WD Backcountry & Camps",
+        "region": "Land Between the Lakes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD OHV & Primitive Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,500-acre designated OHV area with about 100 mi of clay and chert trails • Primitive vehicle camping inside the OHV area • Steep wooded hills down to Kentucky Lake",
+        "directions": "From the junction of US-68/80 and KY-453 (The Trace) near Golden Pond in Land Between the Lakes, drive south on KY-453 for ~2.0 mi, then turn west onto Forest Rd 167 (Turkey Creek Rd / Fryars Bluff Rd) directly to the Turkey Bay OHV Gatehouse (80 Turkey Creek Rd) to check in and buy the required riding/camping permit.",
+        "notes": "2,500 acres and ~100 miles of trails from mellow gravel ridges to steep red-clay climbs and mud holes rolling down to Kentucky Lake coves. Primitive camping right inside the OHV zone lets you roll straight from camp onto dirt.",
+        "gearTips": "Real 4WD with low range, recovery straps or traction boards, tire deflator and compressor, LBL OHV permit.",
+        "secondaryCoords": "",
+        "warning": "Paid LBL OHV permit required; wet red clay and chert grades turn slick fast—never wheel alone.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.16158,
+          36.9225
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-41-birmingham-ferry-redd-hollow-camps",
+        "order": 41,
+        "title": "Birmingham Ferry & Redd Hollow Shoreline Camps",
+        "region": "Land Between the Lakes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Shoreline Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Primitive camping on undeveloped Kentucky Lake bays • Dirt forest roads to Smith Bay (Birmingham Ferry) and Redd Hollow • Dark skies and quiet paddling",
+        "directions": "For Birmingham Ferry in northern LBL, take KY-453 (The Trace) south from Grand Rivers and turn west onto gravel Forest Rd 113 / Smith Bay Rd straight down to the Kentucky Lake shoreline camp area (36.9225, -88.16158). For southern Redd Hollow, drive south on KY-453 past US-68/80 and turn west onto Forest Rd 171 (Redd Hollow Rd) 1.5 mi to the secluded lakeside launch and primitive pads (36.71357, -88.07606).",
+        "notes": "Dirt forest spurs lead straight to undeveloped Kentucky Lake bays at Smith Bay and Redd Hollow with dark skies and calm dawn paddling. Pick up an inexpensive online or Golden Pond permit and watch bald eagles hunt the coves.",
+        "gearTips": "LBL Basic Camping Permit (required), your own water, kayak, strong tick spray.",
+        "secondaryCoords": "Redd Hollow shoreline ramp & camp: 36.71357, -88.07606",
+        "warning": "LBL Basic Camping Permit required; storms kick up rough lake chop—pitch tents above water-level swings.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.3945,
+          37.8894
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-42-raven-run-kentucky-river-palisades",
+        "order": 42,
+        "title": "Raven Run & Kentucky River Palisades Overlook",
+        "region": "Central Bluegrass Palisades",
+        "category": "OVERLOOK",
+        "categoryLabel": "Palisades Gorge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft limestone Palisades cliffs over a bend of the Kentucky River • 1800s mill foundations, springhouses, and dry-laid stone fences • About 10 mi of rocky creek and gorge trails",
+        "directions": "From Lexington in Fayette County, drive southeast on US-25 (Richmond Rd) ~10 mi past I-75 Exit 104, turn right onto Jacks Creek Pike (KY-1975) for 5.3 mi, and turn left onto Raven Run Park Rd (3885 Raven Run Way) to the sanctuary lot. Hike the 4-mi Red Trail loop down through rocky creek hollows and old 1800s stone cabin ruins out to the Kentucky River Overlook.",
+        "notes": "Just 15 miles from downtown Lexington, 10 miles of rocky trails drop past 1800s stone fences, cabin ruins, and creek cascades to 300-ft Ordovician limestone cliffs towering over a grand bend of the Kentucky River.",
+        "gearTips": "Sturdy boots for slick creek slabs, water. Get there early on fall weekends; the lot fills.",
+        "secondaryCoords": "Raven Run stream mouth / Kentucky River bend: 37.89286, -84.38382",
+        "warning": "No dogs, bikes, or off-trail scrambling along the unfenced 300-ft limestone Palisades cliffs.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.6836,
+          37.8062
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-43-sally-brown-jessamine-creek-gorge",
+        "order": 43,
+        "title": "Sally Brown & Crutcher Preserves (Palisades Gorge)",
+        "region": "Central Bluegrass Palisades",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Canyon & Springs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet Garrard County Palisades ravine • Spring cascades, bur oaks & protected bat caves • Dead-end TNC preserve",
+        "directions": "Located on the south (Garrard County) side of the Kentucky River—do NOT approach from Nicholasville/Wilmore in Jessamine County. From US-27 south of Nicholasville (crossing the Kentucky River into Garrard County), turn west onto rural county connectors toward High Bridge and follow Bowmans Bottom Rd north past 1596 Bowmans Bottom Rd (Lancaster, KY) straight to the dead-end Nature Conservancy gravel parking lot and trail kiosk (37.81491, -84.68640). Hike the steep 2.5-mi woodland loop dropping past limestone overhangs above the river gorge.",
+        "notes": "One of the least-disturbed corners of the Kentucky River Palisades—cold springs, old bur oaks, and gray bat caves off a quiet gravel dead-end. Add the dramatic 1877 High Bridge railroad span just 2 miles west.",
+        "gearTips": "Lugged boots for muddy, steep limestone switchbacks, trekking poles, binoculars.",
+        "secondaryCoords": "Bowmans Bottom Rd Trailhead: 37.81491, -84.68640 | High Bridge Overlook (across river): 37.82420, -84.71830",
+        "warning": "No dogs, camping, or cave entry; check TNC alerts for Feb–Apr and Oct–Nov prescribed-burn closures.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.273344,
+          37.918778
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-44-lower-howards-creek-mill-ruins",
+        "order": 44,
+        "title": "Lower Howard's Creek 1790s Mill Ruins & Gorge",
+        "region": "Central Bluegrass Palisades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Frontier Mill Ruins & Gorge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "1790s stone mill foundations, dry-laid limestone fences, and quarry cuts • Limestone gorge with cascades running down to the Kentucky River • Boone-era industrial hollow",
+        "directions": "From I-75 Exit 95, drive east on KY-627 (Boonesborough Rd) down to the Kentucky River; immediately after crossing the bridge, turn right onto Ford Rd (KY-1924), take the first right onto Athens-Boonesboro Rd (KY-418), and pull into the John Holder Trailhead public lot right beside Hall's on the River (1225 Athens-Boonesboro Rd) to hike into the ruin-lined hollow (the gated main preserve entrance sits 0.7 mi uphill at 1945 Athens-Boonesboro Rd).",
+        "notes": "Boone-era settlers built stone mills, hemp works, and quarries along this sheltered creek valley in the 1790s. Walk the public John Holder Trail (upper canyon is guided-only; don't climb walls) past mossy cut millraces and cascades under sycamores.",
+        "gearTips": "Waterproof boots for muddy creek paths and wet limestone, camera.",
+        "secondaryCoords": "Gated Upper Preserve Entrance (1945 Athens-Boonesboro Rd): 37.92650, -84.27820",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2329,
+          37.5635
+        ]
+      },
+      "properties": {
+        "id": "ky-ag-45-berea-pinnacles-indian-fort-mountain",
+        "order": 45,
+        "title": "Berea Pinnacles & Indian Fort Mountain",
+        "region": "Central Bluegrass Palisades",
+        "category": "OVERLOOK",
+        "categoryLabel": "Knobstone Overlook & Ruins",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Prehistoric stone walls on Indian Fort Mountain • Line of cliff overlooks: West Pinnacle, East Pinnacle, Buzzard's Roost, Eagle's Nest • Views where the Bluegrass meets the mountains",
+        "directions": "From I-75 Exit 76 at Berea (Madison County), turn east onto KY-21 through downtown Berea past Boone Tavern and continue 3.0 mi east on KY-21 (Big Hill Rd) to the Berea College Forestry Outreach Center large gravel trailhead lot on the left (37.55430, -84.24080). Hike the 3.5-to-7-mi interconnected loop climbing steep switchbacks across West Pinnacle, East Pinnacle, and Buzzard's Roost along the prehistoric hilltop perimeter.",
+        "notes": "Named for 1,000-year-old prehistoric stone walls laid across its cliff gaps where the Bluegrass hits the Knobs. Link West and East Pinnacles with Buzzard's Roost (note nearby Anglin Falls closed Aug 2025 for multi-year forest restoration).",
+        "gearTips": "Grippy boots for steep rooty climbs, 2 L water. Sunrise is good when mist sits in the Knobs.",
+        "secondaryCoords": "Forestry Outreach Center Trailhead (KY-21): 37.55430, -84.24080",
+        "warning": "Unfenced 200-ft cliff drops at West Pinnacle and Buzzard's Roost—stay back in wet leaves or ice.",
+        "sourceCredit": "Outland Adventure Guide (Kentucky)",
+        "stateCode": "ky"
+      }
+    }
+  ]
+}

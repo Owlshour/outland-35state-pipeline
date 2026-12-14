@@ -1,0 +1,1005 @@
+{
+  "type": "FeatureCollection",
+  "name": "ct_adventure_guide",
+  "metadata": {
+    "title": "Outland Connecticut Adventure Guide",
+    "stateCode": "ct",
+    "pinCount": 34,
+    "source": "Outland Backcountry Research — Connecticut",
+    "regions": [
+      "Litchfield Hills & Housatonic",
+      "Pachaug & Quiet Corner",
+      "Traprock Ridges & Central Uplands",
+      "Naugatuck & Meshomasic Mines & Caves",
+      "Coastal, Bluff Point & Thimble Islands"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.45441,
+          42.04486
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-01-bear-mountain-monument",
+        "order": 1,
+        "title": "Bear Mountain Summit & 1885 Stone Monument",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest summit entirely inside Connecticut (2,316 ft) • Tumbled-down 1885 stone pyramid built by Owen Travis Mason • Steep north-side AT rock scramble",
+        "directions": "From the junction of US-44 and CT-41 in Salisbury, drive north on CT-41 (Undermountain Rd) for 3.1 mi to the gravel Undermountain Trailhead parking lot on the left (west) side. Hike the blue-blazed Undermountain Trail 1.9 mi up to Riga Junction, turn right (north) onto the white-blazed Appalachian Trail, and scramble 0.8 mi up the steep ledges to the summit (5.4 mi round-trip).",
+        "notes": "Long thought to be CT's highpoint, this bare 2,316-ft schist summit holds a partly collapsed 1885 stone pyramid built to clear the pitch pines. Early spring and late fall give the clearest Taconic views into NY and MA.",
+        "gearTips": "Lugged boots for steep quartz-schist slabs, trekking poles for the north-face descent, wind shell, and microspikes from November through April.",
+        "secondaryCoords": "Undermountain Trailhead parking: 42.02821, -73.42815",
+        "warning": "North-side AT slabs hold black ice into spring; no reliable water above Riga Junction late summer.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.48306,
+          42.04962
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-02-mount-frissell-ct-highpoint",
+        "order": 2,
+        "title": "Mount Frissell South Slope (CT State Highpoint)",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Connecticut's actual 2,379-ft highpoint, marked by a survey stake • Sits on a rocky shoulder below the true summit in Massachusetts • Rough dirt-road approach on Mount Washington Rd",
+        "directions": "From Salisbury center, take US-44 west 0.4 mi, turn right onto Mount Riga Rd (becomes narrow gravel Washinee St / Mount Washington Rd), and climb 4.3 mi up the rugged forest road past Riga Lake to the small unpaved AMC state-line pullout on the left at the CT/MA border. Follow the red-blazed Mount Frissell Trail 1.1 mi west over Round Mountain (open bald views) and steep slabs to the MA summit, then descend south 0.2 mi along the ridge to the green CT highpoint marker.",
+        "notes": "Oddest state highpoint in New England: CT's 2,379-ft mark sits on the south shoulder of a peak whose true summit lies in MA. Sign the register by the bedrock disk—neighboring Round Mountain along the way actually steals the view.",
+        "gearTips": "High-clearance AWD/4WD recommended for rutted seasonal Mount Washington Rd; bring sturdy trail footwear, gloves for steep slab scrambles, and a pen for the summit register.",
+        "secondaryCoords": "Mount Washington Rd state-line pullout: 42.05004, -73.46694",
+        "warning": "Unplowed Mt. Washington Rd gets deeply rutted after rain or melt—low sedans bog down.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.45196,
+          42.01562
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-03-riga-shelter-at",
+        "order": 3,
+        "title": "Riga Shelter Cliffside Lean-To (Appalachian Trail)",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Shelter",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "AT lean-to on the escarpment edge facing east over Twin Lakes • One of the best sunrise spots on the Connecticut AT • Bear box, privy, and a slow seasonal spring",
+        "directions": "From US-44 in Salisbury, head north on CT-41 for 1.0 mi and turn left onto Bunker Hill Rd; drive 1.1 mi to the small dirt Appalachian Trail hiker lot on the left. Climb the blue-blazed Lion's Head Spur 0.8 mi steeply to the white-blazed AT, turn right (north) over the exposed rocky brow of Lion's Head, and continue 0.7 mi along the wooded ridge to the short blue side spur dropping east to Riga Shelter (AT Mile 1502.6).",
+        "notes": "This open-front AT lean-to perches right on the Taconic rim so you wake to dawn mist lifting off Washining and Washinee lakes 1,000 ft below. Sleeps six; go midweek in fall to skip summer thru-hiker crowds.",
+        "gearTips": "Backpacking sleep system rated for chilly ridge winds, water filter (spring down the blue spur trickles slow in August), and headlamp for sunrise scrambles back to Lion's Head.",
+        "secondaryCoords": "Bunker Hill Rd trailhead lot: 41.99891, -73.43772",
+        "warning": "Black bears patrol Riga Plateau—use the steel bear box and camp at designated pads only.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.35237,
+          41.92091
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-04-deans-ravine-falls",
+        "order": 4,
+        "title": "Dean's Ravine Falls (Housatonic State Forest)",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "~50-ft stepped falls in a hemlock ravine in Housatonic State Forest • On an old Appalachian Trail alignment (now the Mohawk Trail) • Short, steep walk with almost no crowd",
+        "directions": "From US-7 in Falls Village, turn east onto CT-126 (Sand Rd) for 0.8 mi, bear right onto Music Mountain Rd, and drive 2.4 mi uphill to the junction with Cream Hill Rd. Park in the tiny 5-car gravel pullout near the intersection. Follow the blue-blazed Mohawk Trail west for 0.6 mi—ignoring side logging cuts—as it plunges steeply down roots and stone steps into the hemlock hollow of Reed Brook right to the base of the falls.",
+        "notes": "Before the AT rerouted west of the Housatonic, thru-hikers passed right down this mossy 50-ft hemlock ravine—far quieter than Kent Falls. Go late April or after heavy rain (mind slick ledges and tight Cream Hill Rd parking).",
+        "gearTips": "Grippy trail runners or waterproof boots, trekking poles for the steep muddy return climb, and a tripod with ND filter for long-exposure hemlock gorge shots.",
+        "secondaryCoords": "Music Mountain Rd / Cream Hill Rd pullout: 41.91834, -73.34261",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.33703,
+          41.60273
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-05-steep-rock-tunnel",
+        "order": 5,
+        "title": "Steep Rock Railroad Tunnel (Shepaug Valley Line)",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Railroad Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "235-ft 1872 railroad tunnel blasted through solid rock • Tight horseshoe bend of the Shepaug River • Steep side climb to the Clamshell overlook above the bend",
+        "directions": "From CT-47 in Washington Depot, turn west onto River Rd, then left onto Tunnel Rd and drive 1.4 mi to 2 Tunnel Rd, crossing the Shepaug River bridge to the free Steep Rock Preserve parking area beside the riding ring. Walk south on the yellow-blazed unpaved Tunnel Rd along the river, then follow the blue-blazed Pinney Loop onto the abandoned Shepaug Valley Railroad grade—total hike is 1.8 mi each way to the dark stone portal.",
+        "notes": "Hand-blasted in 1872 so the Shepaug Valley Railroad could shortcut a tight river oxbow, this curved 235-ft rock bore gets dark and drippy (bring a light; winter ice freezes it). Climb past the far portal to the Clamshell overlook.",
+        "gearTips": "Powerful headlamp or flashlight for walking through the pitch-black curved tunnel, waterproof boots (standing seepage collects on the railbed), and microspikes in winter when icicles coat the floor.",
+        "secondaryCoords": "Steep Rock Preserve main lot (2 Tunnel Rd): 41.62076, -73.32315",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.33531,
+          41.56084
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-06-mine-hill-preserve",
+        "order": 6,
+        "title": "Mine Hill Preserve Blast Furnace & Siderite Adits",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Mine & Furnace Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Tall 19th-century stone iron blast furnace and roasting ovens • Gated siderite mine adits and air shafts • Old granite quarries along the ore road known as the Donkey Trail",
+        "directions": "From the junction of CT-67 and CT-317 in Roxbury, head west on CT-67 for 1.2 mi, turn right onto Mine Hill Rd, and drive 1.5 mi to the gravel Roxbury Land Trust parking lot near Hodge Rd. From the kiosk, hike 0.2 mi right for the massive stone blast furnace and roasting ovens, or take the blue-blazed 3.5-mi loop counter-clockwise up the old Donkey Trail ore road to inspect the hillside mine tunnels and quarry walls.",
+        "notes": "First dug in the 1750s for silver, Mine Hill yielded prime siderite iron ore in the 1860s. Glassy blue-green slag litters the intact 32-ft stone furnace by the river, while gated ridge adits blow 48°F air even in July.",
+        "gearTips": "Sturdy boots for rocky ore roads, flashlight for peering past the bat gates into the dark adits, and offline map (cell reception drops cleanly in the Shepaug hollow).",
+        "secondaryCoords": "Blast furnace & roasting ovens ruin: 41.56142, -73.33285",
+        "warning": "All mine adits and shafts stay permanently gated closed for hibernating bats and rockfall.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.873,
+          41.58882
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-08-mount-misery-overlook",
+        "order": 8,
+        "title": "Mount Misery Overlook & Pachaug Ridge",
+        "region": "Pachaug & Quiet Corner",
+        "category": "OVERLOOK",
+        "categoryLabel": "Forest Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Rocky high point in Pachaug, Connecticut's biggest state forest (~27,000 acres) • Granite ledge view out over Voluntown • Stone-wall backcountry on the Pachaug and Nehantic Trails",
+        "directions": "From I-395 Exit 22, take CT-138 east 9.1 mi into Voluntown, then turn left (north) onto CT-49 (Ekonk Hill Rd). Drive 1.2 mi north and turn left onto Headquarters Rd into the Chapman Area of Pachaug State Forest (avoid GPS routing down gated gravel Cutoff Rd). Park at the signed Mount Misery / Chapman trailhead lot and climb 0.8 mi north on the combined blue-blazed Pachaug and Nehantic Trails up the granite ridge to the summit ledge.",
+        "notes": "Loggers supposedly named this 441-ft Pachaug gneiss knob after brutal winter timber hauls—skip car GPS onto gated dirt lanes and note the alcohol ban. Mountain laurel blooms white in June; follow the Nehantic Trail to Hell Hollow Pond.",
+        "gearTips": "Trail boots, tick repellent (eastern CT deer ticks stay active year-round above freezing), offline trail map, and blaze orange during autumn hunting seasons.",
+        "secondaryCoords": "Chapman Area / Mount Misery trailhead off Route 49: 41.57615, -71.86240",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.85833,
+          41.5875
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-09-pachaug-rhododendron-sanctuary",
+        "order": 9,
+        "title": "Pachaug Rhododendron Sanctuary & White Cedar Swamp",
+        "region": "Pachaug & Quiet Corner",
+        "category": "SCENIC",
+        "categoryLabel": "Swamp Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Old Atlantic white cedar swamp under 15-ft wild rhododendron • Boardwalk through deep peat swamp • Pink-and-white bloom tunnel in late June/early July",
+        "directions": "From the junction of CT-138 and CT-49 in Voluntown, drive 1.2 mi north on CT-49 (Ekonk Hill Rd) and turn left onto Headquarters Rd at the Pachaug State Forest sign. Follow Headquarters Rd 0.9 mi—staying left at the fork toward Chapman Management Area—until the pavement opens onto the grassy Chapman Field parking lot on the left. The sanctuary trailhead and stone-dust spur start directly across the road.",
+        "notes": "Old white cedars and 15-ft wild rhododendrons make this cool peat hollow feel like the southern Appalachians—stay on the boardwalk (watch fall hunting nearby). Hit sunrise in late June or early July for peak blooms and barred owls.",
+        "gearTips": "Waterproof shoes (the wooden decking gets slick after rain), mosquito head net or strong repellent in early summer, and fast camera lens for dim understory light.",
+        "secondaryCoords": "Chapman Field parking area: 41.58720, -71.85910",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.94445,
+          41.46047
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-10-lantern-hill-quartz-cliffs",
+        "order": 10,
+        "title": "Lantern Hill White Quartz Cliffs",
+        "region": "Pachaug & Quiet Corner",
+        "category": "OVERLOOK",
+        "categoryLabel": "Quartz Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Verify Land Access",
+        "highlights": "~100-ft bright white quartz cliff above the woods • Old 19th-century silica (silex) mine • View south to Fishers Island and Long Island Sound",
+        "directions": "From CT-2 in Ledyard/North Stonington (near Foxwoods), turn south onto CT-214 or Wintechog Hill Rd and drive 1.3 mi to the small dirt trailhead pullout on the west side of Wintechog Hill Rd (southwestern terminus of the Narragansett Trail). Locate the blue blazes beside the large trailhead boulder and climb steeply 0.7 mi (400+ ft elevation gain) up white-quartz scree and ledges to the glaring sunlit summit cliffs.",
+        "notes": "Sailors once sighted off this glaring 100-ft white quartz cliff before glassmakers mined silica below. Bonus stop ~5 mi east near CT-49 & CT-184: the North Stonington roadside spring pipe (41.43170, -71.84790) locals fill jugs at (treat water).",
+        "gearTips": "Sticky-soled approach shoes or hiking boots (crushed quartz gravel acts like ball bearings on the descent), sunglasses against cliff glare, and water.",
+        "secondaryCoords": "Wintechog Hill Rd trailhead lot: 41.46687, -71.94547 | North Stonington Roadside Spring: 41.43170, -71.84790",
+        "warning": "Crosses Mashantucket Pequot Tribal land—stay on blazed trails, leave quartz, and mind sheer drops.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.43321,
+          41.72584
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-11-gay-city-ghost-village",
+        "order": 11,
+        "title": "Gay City Ghost Village Ruins",
+        "region": "Pachaug & Quiet Corner",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Village Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1796 religious/mill settlement, all on public land • Stone cellar holes, mill dam, and walled lanes • Small old burial ground along the Blackledge River",
+        "directions": "From I-384 East, continue onto US-6 East into Bolton, turn right onto CT-85 South for 3.8 mi, and turn left onto North St (CT-85 entrance at 435 North St, Hebron). Park at the main state park lot near the pond and pick up the blue-blazed Gay City Trail heading north along the Blackledge River. Follow the wide old town cart roads 1.5–3.0 mi to explore the stone mill foundations, dug cellar holes, and pocket cemetery.",
+        "notes": "Founded in 1796 as a small religious mill hamlet and emptied by the 1870s, Gay City is completely open state park (seasonal out-of-state fee; watch old well holes). Late fall or early spring makes the millraces and cellars easy to read.",
+        "gearTips": "Sturdy boots (riverbottom paths stay muddy in spring), camera, and a printed or downloaded CT DEEP park map to link the scattered cellar loops.",
+        "secondaryCoords": "Blackledge River mill dam ruins: 41.73215, -72.43680",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.10999,
+          42.02136
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-12-breakneck-pond-backcountry",
+        "order": 12,
+        "title": "Breakneck Pond Hike-In Backcountry",
+        "region": "Pachaug & Quiet Corner",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Roadless ~92-acre pond running up to the CT/MA line • Hike-in backpacking sites under hemlocks • As close to North Woods as Connecticut gets",
+        "directions": "From I-84 Exit 73 in Union, take CT-190 east 0.5 mi, turn right onto CT-171 east for 2.2 mi, and turn left into Bigelow Hollow State Park. Drive past Bigelow Pond to the north-end trailhead parking lot. Hike north on the blue-blazed Nipmuck Trail (or the rugged East Ridge Trail) for 2.3 mi over glacial boulders and hemlock ravines directly to the southern cove and backcountry camps of Breakneck Pond.",
+        "notes": "No cabins, no motors, no roads—just a skinny 92-acre North Woods-style pond tucked inside 9,000 acres of Nipmuck State Forest up to the MA line. Look for loons, ospreys, and beaver lodges on the north marsh during a fall overnight.",
+        "gearTips": "Full backpacking kit, water filter, bear hang or canister (black bears frequent Union), lightweight packraft or inflatable kayak if you want to paddle the roadless water.",
+        "secondaryCoords": "Bigelow Pond north trailhead parking: 41.99871, -72.12630",
+        "warning": "Backcountry camping requires advance ReserveAmerica permits; out-of-state day fees apply Apr–Oct.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9847,
+          41.8511
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-13-israel-putnam-wolf-den",
+        "order": 13,
+        "title": "Israel Putnam's Wolf Den Gneiss Cave",
+        "region": "Pachaug & Quiet Corner",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Cave & Woods",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow rock cleft from the famous 1742 wolf hunt • Hemlock and stone-wall woods along Mashamoquet Brook • 1900s DAR plaque on the rock",
+        "directions": "From US-44 in Pomfret, turn south onto Wolf Den Dr at Mashamoquet Brook State Park and drive 0.9 mi past the park office (147 Wolf Den Dr) to the unpaved woods road parking pullout near the campground loop. Follow the blue-blazed Wolf Den Trail 0.4 mi up through boulders and hemlock ledges straight to the rock crevice and historic plaque overlooking the quiet hollow.",
+        "notes": "In winter 1742–43, future Revolutionary general Israel Putnam supposedly crawled into this narrow gneiss cleft by torchlight with a rope on his ankles to shoot a sheep-killing wolf—skip the tight rear crack. Pair with Table Rock nearby.",
+        "gearTips": "Headlamp for peering deep into the low rock fissure, durable hiking boots for leaf-slick gneiss ledges, and tick spray in warmer months.",
+        "secondaryCoords": "Wolf Den Drive trailhead lot: 41.85080, -71.97900",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.146,
+          41.7814
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-14-dianas-pool-natchaug-gorge",
+        "order": 14,
+        "title": "Diana's Pool Cascades & Natchaug Gorge",
+        "region": "Pachaug & Quiet Corner",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Cascades",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Smooth bedrock chutes and potholes on the Natchaug River • Hemlock gorge with good trout water • Short river trail, well off the highways",
+        "directions": "From US-6 in Chaplin, turn north onto CT-198 (Phoenixville Rd) and drive 1.4 mi to Diana's Pool Rd on the left (west). Immediately after turning onto Diana's Pool Rd, pull into the small gravel parking lot on the left (holds roughly 12–15 cars). Walk 0.3 mi down the rooted dirt footpath paralleling the Natchaug River directly to the smooth sculpted rock ledges and terraced gorge cascades.",
+        "notes": "The Natchaug funnels through pale bedrock chutes, glacial potholes, and a dark green hemlock pool. Spring melt brings lively whitewater, October lights up the maples, and fly anglers work dawn riffles for stocked browns and brookies.",
+        "gearTips": "High-traction footwear for wet river slabs, polarized sunglasses for spotting trout in the gorge basin, and a tripod for silky water photography.",
+        "secondaryCoords": "Diana's Pool Rd gravel parking lot: 41.78010, -72.14380",
+        "warning": "Swimming is prohibited and actively ticketed by EnCon Police; illegal roadside parking is towed.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.82281,
+          41.61752
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-15-ragged-mountain-cliffs",
+        "order": 15,
+        "title": "Ragged Mountain Traprock Cliff Traverse",
+        "region": "Traprock Ridges & Central Uplands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Traprock Cliff Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "~5.5-mi basalt cliff-edge loop above Wassel Reservoir • Connecticut's classic old-school traprock climbing crag • Columnar basalt and fall hawk watching on the Metacomet Trail",
+        "directions": "From CT-9 Exit 33 (or CT-71A in Berlin), navigate to Kensington Rd, turn west onto Percival Ave, and then south onto West Lane. Drive to the sharp bend near 437 West Lane (at Wigwam Rd) and parallel-park carefully along the shoulder. Follow the blue-blazed Metacomet Trail south over the dam spillway of Wassel Reservoir, climbing steadily 1.4 mi to the sheer western cliff rim and Main Cliff rock overlooks.",
+        "notes": "Climbed since the 1930s by Fritz Wiessner, CT's steepest continuous traprock cliffline lets you trace rusty basalt columns along the blue Metacomet Trail past stunted pitch pines. West-facing ledges glow best an hour before sunset.",
+        "gearTips": "Sticky approach shoes or grippy trail runners for angular basalt talus, 2L water (zero water on ridge), and binoculars for September broad-winged hawk flights.",
+        "secondaryCoords": "West Lane roadside trailhead parking: 41.62831, -72.80382",
+        "warning": "Unfenced 80–120 ft cliffs with climbers below—never kick loose stone; respect tight West Lane lots.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.2298,
+          42.0448
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-16-campbell-falls-border-gorge",
+        "order": 16,
+        "title": "Campbell Falls Border Gorge (Norfolk Backcountry)",
+        "region": "Litchfield Hills & Housatonic",
+        "category": "WATERFALL",
+        "categoryLabel": "Border Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Small undeveloped state park reserve around a big Whiting River drop • Old stone CT/MA boundary marker right on the trail • Quiet northern Litchfield County alternative to Kent Falls",
+        "directions": "From US-44 in Norfolk, drive north on CT-272 (North St) roughly 4.3 mi toward the Massachusetts line, turn left onto Spaulding Rd / Campbell Falls Rd, and follow rural forest lanes to the small gravel Campbell Falls State Park Reserve parking pullout on the CT side (42.04480, -73.22980). Hike 0.7 mi northwest through old-growth white pine and hemlock past the stone state-line obelisk directly into the misty granite amphitheater of the falls (falls lip straddles the border at 42.04580, -73.23280).",
+        "notes": "Straddling the CT/MA line with zero kiosks or railings, the Whiting River pours down dark granite into a shady hemlock pool. Go late April or right after a storm when flow runs full, and spot the old granite border marker on trail.",
+        "gearTips": "Waterproof lugged hiking boots for mossy roots and spray-slick river ledges, trekking poles for the steep drop into the bowl, and offline maps (spotty reception on Norfolk backroads).",
+        "secondaryCoords": "Whiting River waterfall lip (CT/MA border): 42.04580, -73.23280",
+        "warning": "Slick boulders and cold plunge-pool hydraulics—no swimming or rim climbs; rural road ices in winter.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9429,
+          41.4832
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-17-roaring-brook-falls",
+        "order": 17,
+        "title": "Roaring Brook Falls Ravine",
+        "region": "Traprock Ridges & Central Uplands",
+        "category": "WATERFALL",
+        "categoryLabel": "Tallest Single-Drop Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Often called Connecticut's tallest single-drop waterfall (~80 ft) • Tucked-away ravine below the Quinnipiac Trail • Ice column in January, full flow in April",
+        "directions": "From I-84 Exit 26, drive east on CT-70 (Waterbury Rd) for 2.6 mi, turn right onto Mountain Rd for 2.4 mi, and turn right onto Roaring Brook Rd to the cul-de-sac dead end (near 899 Roaring Brook Rd, Cheshire). Park neatly at the small gravel turnaround without blocking driveways, then follow the marked woodland trail 0.5 mi upstream into the steep rocky gorge directly to the lower pool and upper overlook of the 80-foot falls.",
+        "notes": "CT's tallest single drop (~80 ft) pours down dark stepped traprock off Prospect Ridge—hit spring melt or within 24 hours of heavy rain before August shrinks it. Push higher on the Quinnipiac Trail for wide Cheshire valley views.",
+        "gearTips": "Waterproof boots for slick stream crossings, trekking poles for the steep ravine trail, and microspikes if visiting the frozen curtain in midwinter.",
+        "secondaryCoords": "Roaring Brook Rd cul-de-sac parking: 41.48230, -72.93380",
+        "warning": "Tiny cul-de-sac fills fast (never block driveways); loose cliff walls flanking the pool are unsafe.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.8858,
+          41.9592
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-18-enders-falls-granby",
+        "order": 18,
+        "title": "Enders Falls Five-Tier Gorge",
+        "region": "Traprock Ridges & Central Uplands",
+        "category": "WATERFALL",
+        "categoryLabel": "Tiered Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Five separate drops stacked down a tight hemlock ravine • Carved rock flumes and deep green pools • Easy add-on of quiet Enders and McLean forest roads",
+        "directions": "From the junction of CT-20 and CT-219 in Granby, drive south on CT-219 (Barkhamsted Rd) for 1.4 mi to the signed gravel Enders State Forest parking lot on the west side of the road (41.95960, -72.88370). Follow the yellow-blazed Enders Brook trail 0.4 mi gently downhill into the shaded hemlock canyon, continuing past the upper viewing deck down stone stairways to view all five successive cascades.",
+        "notes": "Many hikers stop at the top 15-ft drop and miss the best stretch: keep going downstream past four more carved mossy chutes ending in a 30-ft hemlock cascade. Go weekday mornings or late October and loop back on the upper forest road.",
+        "gearTips": "Sturdy hiking shoes with solid wet-rock traction, rain jacket in misty spring runoff, and camera tripod.",
+        "secondaryCoords": "Enders State Forest CT-219 gravel lot: 41.95960, -72.88370",
+        "warning": "Slick ledges and steep gorge drops—stay behind CT DEEP fences; cliff jumping is prohibited.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.83258,
+          41.69898
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-19-will-warrens-den",
+        "order": 19,
+        "title": "Will Warren's Den & Rattlesnake Mountain",
+        "region": "Traprock Ridges & Central Uplands",
+        "category": "SCENIC",
+        "categoryLabel": "Traprock Boulder Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Basalt talus cave tied to 17th-century Farmington folklore • Open Metacomet cliff ledges over the Farmington Valley • Big boulder jumble just above US-6",
+        "directions": "From I-84 Exit 39, take CT-4 west briefly to US-6 West (Colt Hwy) in Farmington and drive 2.1 mi to the gravel hiker's parking lot on the south (left) side just east of Pinnacle Ridge Rd (near 159 US-6). Hike south on the blue-blazed Metacomet Trail 1.25 mi uphill (490 ft gain) over wetland boardwalks and blocky basalt talus, passing the broadcast ridge to the sheer ledges and boulder jumble marked by a bronze plaque.",
+        "notes": "Folklore says colonial rebel Will Warren hid inside these huge fallen traprock slabs while Tunxis locals fed him. Pack a headlamp to poke under the cool boulders, then catch sunset from bare Metacomet ledges north over Farmington Valley.",
+        "gearTips": "Sturdy ankle-supporting boots for sharp ankle-twisting basalt scree, compact headlamp for exploring the boulder chambers, and trekking poles.",
+        "secondaryCoords": "US-6 Colt Highway trailhead lot: 41.71185, -72.82864",
+        "warning": "Unfenced summit cliff edges; check sunny basalt handholds carefully in summer for copperheads.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.56145,
+          41.63437
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-20-nike-missile-site-ha36-meshomasic",
+        "order": 20,
+        "title": "Nike Missile Site HA-36 Ruins (Meshomasic State Forest)",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Missile Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Abandoned 1950s–60s Nike missile launch site in Connecticut's oldest state forest • Cracked launch aprons, building pads, and berms grown over by oaks • Reached on rough unpaved forest roads",
+        "directions": "From CT-17 in Portland or CT-66 in East Hampton/Cobalt, work into the northern block of Meshomasic State Forest on unpaved North Mulford Rd and Del Reeves Rd (high-clearance AWD/4WD recommended; forestry roads are gated in winter). Park outside the yellow forestry gates off Del Reeves Rd / North Mulford Rd (41.63420, -72.56150) without blocking them, then walk or bike past the gate down the cracked old military asphalt to the launch area (41.63437, -72.56145).",
+        "notes": "Built in the 1950s to guard Hartford's jet-engine plants from Soviet bombers, HA-36 lowered Nike missiles into underground elevators before closing in the 1960s. Sealed doors, launch pads, and berms sit open to hikers and gravel bikes.",
+        "gearTips": "High-clearance vehicle for potholed, storm-washed Del Reeves Rd and North Mulford Rd; sturdy boots (broken concrete and overgrown rusted metal), offline forest map, and blaze orange during hunting seasons.",
+        "secondaryCoords": "Del Reeves Rd / North Mulford Rd forest gate: 41.63420, -72.56150",
+        "warning": "Protected archaeological preserve (no digging/detecting or opening doors); muddy 4WD roads and hunting.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.00672,
+          41.92583
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-21-barkhamsted-lighthouse-ruins",
+        "order": 21,
+        "title": "Barkhamsted Lighthouse Settlement Ruins",
+        "region": "Traprock Ridges & Central Uplands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Village Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "18th-century mixed-race settlement site in Peoples State Forest • Cellar depressions and burial ground above the Farmington River • Steep add-on climb to Chaugham Lookout",
+        "directions": "From US-44 in New Hartford/Barkhamsted, turn north onto CT-318, cross the West Branch of the Farmington River, and turn left (north) onto East River Rd into Peoples State Forest. Alternatively, drive 1.7 mi south on East River Rd from CT-20 in Riverton. Pull into the small roadside gravel turnout at the wooden Barkhamsted Lighthouse historical marker on the east side and walk 0.2 mi up the marked Lighthouse Trail onto the terraced hillside.",
+        "notes": "Founded around 1740 by Narragansett James Chaugham and Molly Barber, this hillside mixed-race hamlet's hearth fires guided stagecoaches—treat the protected burial ground respectfully. Finish with the steep climb to Chaugham Lookout.",
+        "gearTips": "Hiking boots if continuing up the steep rocky Jessie Gerard Trail to Chaugham Lookout, plus a camera and bug spray in summer.",
+        "secondaryCoords": "East River Rd trailhead turnout: 41.92710, -73.00812",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.54972,
+          41.57778
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-22-great-hill-cobalt-mines",
+        "order": 22,
+        "title": "Great Hill Cobalt Mines (Meshomasic State Forest)",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Cobalt Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Colonial-era cobalt/nickel diggings in Connecticut's first state forest • Steep Shenipsit Trail climb to the Great Hill ledges • Mining history going back to John Winthrop the Younger",
+        "directions": "From Main St in Portland, drive east on CT-66 for 5.0 mi to the junction with CT-151 in Cobalt, turn left (north) onto Depot Hill Rd for 0.8 mi, then turn right onto Gadpouch Rd. Drive 0.6 mi to the Meshomasic State Forest parking pullout on the left (north) side. Follow the blue-blazed Shenipsit Trail north up the steep schist flanks of Great Hill, keeping strictly to marked public forest corridors above the historic lower adit zone.",
+        "notes": "John Winthrop the Younger prospected Great Hill in the 1660s, and 1760s cobalt ore exported for blue pottery glaze gave nearby Cobalt its name. Hike past mossy mine cuts up the Shenipsit Trail to bare ledges above Great Hill Pond.",
+        "gearTips": "Lugged boots for rough schist trails, long pants against ticks and brambles, offline Outland parcel layer (private lots touch the southern mine veins), and blaze orange in hunting season.",
+        "secondaryCoords": "Gadpouch Rd Shenipsit Trailhead parking: 41.57421, -72.54615",
+        "warning": "Lower mine shafts touch private parcels—stay on marked forest trails; no mineral collecting without permit.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.45222,
+          41.56361
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-23-lyman-viaduct-airline-trail",
+        "order": 23,
+        "title": "Lyman Viaduct Buried 1873 Railroad Trestle",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Buried Iron Viaduct",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1,100-ft-long, 137-ft-high 1873 iron railroad trestle buried inside a sand fill • Walk right over it on the Air Line State Park Trail • Stone culvert arch down in the Dickinson Creek ravine",
+        "directions": "From CT-2 Exit 16 (Colchester/Marlborough), follow CT-149 south briefly toward CT-16 West and Comstock Bridge Rd, then turn north onto River Rd and east onto Bull Hill Rd. Park at the large gravel Air Line State Park Trail lot on Bull Hill Rd (0.3 mi north of River Rd). Walk or bike 0.4 mi west on the rail-trail onto the big earthen embankment with the buried 1873 trestle inside.",
+        "notes": "Too spindly for heavier 1913 trains, the Air Line Railroad buried this 1,100-ft, 137-ft-high iron trestle whole under sand fill—you walk right across it (watch bikes). Take the steep sandy path down to Dickinson Creek's stone culvert.",
+        "gearTips": "Gravel bike or hiking shoes, headlamp for inspecting the dark stone creek culvert far below the grade, and extra water if riding west to the sister Rapallo Viaduct (1.5 mi away).",
+        "secondaryCoords": "Bull Hill Rd Air Line Trail parking (Colchester): 41.56550, -72.44300",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.06448,
+          41.45731
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-24-spruce-brook-falls-high-rock",
+        "order": 24,
+        "title": "Spruce Brook Falls & High Rock Gorge",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Ravine Waterfall & Crag",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 24",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Stair-step falls in a ravine in Naugatuck State Forest's West Block • High Rock cliffs over the Naugatuck River gorge • Foundations of an 1880s train-excursion picnic grove",
+        "directions": "From CT-8 Exit 21 in Beacon Falls, turn onto S Main St and Depot St, cross the Naugatuck River, follow CT-42 west briefly, and turn right onto rough unpaved Spruce Brook Rd (alternatively approach via Cold Spring Rd trailhead if lower washouts persist). Follow the bumpy gravel forest track 0.9 mi to the trailhead gate and hike the blue-blazed Naugatuck Trail 0.5 mi upstream into the hemlock ravine to Spruce Brook Falls, then climb south toward High Rock ledges.",
+        "notes": "Once an 1880s train-excursion picnic grove, this ravine went wild again after the Aug. 2024 flash flood dumped a foot of rain, scouring trails to raw rock and taking out bridges. Skip pre-2024 maps and expect rugged boulder hopping.",
+        "gearTips": "High-clearance vehicle for rutted storm-washed Spruce Brook Rd, waterproof hiking boots, trekking poles, and blaze orange during fall hunting seasons.",
+        "secondaryCoords": "Cold Spring Rd alternate parking access: 41.44812, -73.06845",
+        "warning": "Aug 2024 flood damage: washed-out bridges, rutted 4WD road, and unfenced High Rock cliffs—check DEEP.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.09253,
+          41.64113
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-25-leathermans-cave-mattatuck",
+        "order": 25,
+        "title": "Leatherman's Cave (Mattatuck Trail)",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Historic Rock Shelter",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Rock shelter used by 'the Old Leatherman' in the 1880s • Steep scrambles on the blue-blazed Mattatuck Trail • ~4-mi loop tying into Black Rock State Park",
+        "directions": "From CT-8 Exit 38, head west on US-6 for 0.5 mi into Black Rock State Park (2065 Thomaston Rd, Watertown; or park free at the Bidwell Hill Rd Mattatuck Trail pullout). Cross the footbridge past the pond, turn left onto the blue-blazed Mattatuck Trail, carefully cross US-6, and climb steeply 1.4 mi up rocky ledges into Mattatuck State Forest—bearing left at the Jericho Trail junction—straight into the boulder recess of Leatherman's Cave.",
+        "notes": "In the 1880s a silent wanderer in stitched leather walked a 365-mi CT–NY loop every 34 days so reliably towns left food ready, sleeping in rock shelters like this. Close a great 4-mi loop south to Black Rock Pond via Branch Brook.",
+        "gearTips": "Grippy boots for steep leaf-covered rock scrambles, hiking poles, headlamp for inspecting the deep rear granite pockets, and downloaded CT DEEP Mattatuck forest map.",
+        "secondaryCoords": "Bidwell Hill Rd Mattatuck Trail pullout: 41.64578, -73.09665",
+        "warning": "Watch fast US-6 traffic on foot; ledges past the cave get slick wet or icy; no cave camping.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.58972,
+          41.36943
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-26-chatfield-hollow-indian-caves",
+        "order": 26,
+        "title": "Chatfield Hollow Indian Caves & Boulder Ridge",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Glacial Boulder Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Glacial boulder caves traditionally used as hunting shelters • Tight squeezes along the Chimney Trail • Ties into ~16,000-acre Cockaponset State Forest",
+        "directions": "From I-95 Exit 63 in Clinton, drive north on CT-81 for 6.5 mi to Killingworth traffic circle, then take CT-80 West for 1.5 mi to Chatfield Hollow State Park (381 Route 80, Killingworth). Park at the lower southern lot near the covered bridge and hop straight onto the green-blazed Chimney Trail—just 0.25 mi uphill through massive mossy boulders leads into the rock overhangs and caves, with blue-blazed Chatfield Trail loops climbing higher onto Paul's Ledge.",
+        "notes": "Glacier-stacked boulders form dry rock shelters traditionally used by Native autumn hunters (seasonal out-of-state fee; watch slick moss). Keep scrambling past the main cave through tight Chimney Trail slots and cedar-bog boardwalks.",
+        "gearTips": "Durable pants and gloves if scrambling tight boulder squeezes, headlamp for exploring deep schist overhangs, and traction boots.",
+        "secondaryCoords": "Chatfield Hollow main gate (381 CT-80): 41.36885, -72.58912",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.54678,
+          41.52194
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-27-hurd-split-rock-quarry",
+        "order": 27,
+        "title": "Hurd State Park Split Rock & Feldspar Quarry",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "River Cliff & Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Big split pegmatite outcrop high over the Connecticut River • Old feldspar quarry cuts and stone retaining walls • Quiet river bluffs with winter bald eagles",
+        "directions": "From CT-9 Exit 15 in Middletown, take CT-66 East 4.8 mi into Cobalt, turn right onto CT-151 South for 4.2 mi, and turn right onto Hurd Park Rd (74 Hurd Park Rd, East Hampton). Drive down to the wooded interior parking area and pick up the blue-blazed and yellow-blazed quarry loops—hiking 1.1 mi through old pegmatite cuts and hemlock ravines directly to the sheer Split Rock overlook perched high above the river channel.",
+        "notes": "River travelers used this split pegmatite bluff as a landmark for centuries, while 1800s crews cut feldspar and left sheets of mica glistening under the trees. Pack binoculars in January–February when wintering bald eagles work below.",
+        "gearTips": "Binoculars for winter eagle watching along the gorge, sturdy boots for rocky quarry trails, and UV/macro lens if photographing glittering mica-feldspar veins (leave all rock intact).",
+        "secondaryCoords": "Hurd Park Rd entrance lot: 41.52284, -72.53965",
+        "warning": "Unfenced sheer cliff drops straight toward the Connecticut River; mineral collecting is prohibited.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.22639,
+          41.28806
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-28-old-mine-park-tungsten-cut",
+        "order": 28,
+        "title": "Old Mine Park Tungsten & Topaz Cut",
+        "region": "Naugatuck & Meshomasic Mines & Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Tungsten Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Early US tungsten mine and a classic topaz locality • ~100-ft-long, ~60-ft-deep quarried vein called 'The Cut' • Scheelite and chlorophane fluorite in the old dumps",
+        "directions": "From CT-15 (Merritt Pkwy) Exit 49N, take CT-25 North to the CT-111 North exit (Main St / Monroe Turnpike) in Trumbull and drive 2.4 mi north into Long Hill. Turn right into Old Mine Park beside the Pequonnock River (just north of Old Mine Rd). Park in the lot beside the river pavilion and follow the wooded hillside trail 0.3 mi south past stone mill foundations straight to the fenced brink of 'The Cut' and old waste dumps.",
+        "notes": "This quiet Pequonnock River park produced early US tungsten (scheelite), topaz crystals, and green fluorite beside the 100-ft-long 'Cut.' Bring a shortwave UV light at dusk to spot glowing blue-white scheelite along trail edges.",
+        "gearTips": "Sturdy boots, shortwave UV flashlight (365nm/254nm) for visual fluorescence inspection, and magnifying loupe—leave hammers and chisels at home.",
+        "secondaryCoords": "Old Mine Park riverfront lot off CT-111: 41.29015, -73.22695",
+        "warning": "Protected archaeological site: digging, hammering rock, or crossing fences into the 60-ft Cut is barred.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.03542,
+          41.31421
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-29-bluff-point-bushy-spit",
+        "order": 29,
+        "title": "Bluff Point Headland & Bushy Point Spit",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Coastal Reserve Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Last big undeveloped stretch of Connecticut coastline, jutting into Fishers Island Sound • Wave-cut glacial bluffs and a mile-long sand spit to Bushy Point • Ruins of an old Winthrop farmstead in the woods",
+        "directions": "From I-95 Exit 88 in Groton, drive south on CT-117 for 1.1 mi to US-1, turn right (south) on US-1 for 0.2 mi to the traffic light, and turn left onto Depot Rd. Follow Depot Rd 0.3 mi under the Amtrak railroad trestle into the main Bluff Point State Park parking lot (55 Depot Rd). Hike or gravel-bike south 1.5 mi along the coastal gravel loop straight out to the southern headland bluffs, then swing west onto the mile-long Bushy Point sandspit.",
+        "notes": "Saved from 1970s resort plans, these 800 undeveloped acres show raw CT shoreline—skip the main track for Mumford Cove marsh paths out to Fishers Island Sound bluffs. Note May–Aug plover beach closures along the Bushy Point spit.",
+        "gearTips": "Gravel/mountain bike or trail shoes, windbreaker (ocean breeze drops temps 10°F on the spit), binoculars, and tick repellent for the interior scrub woods.",
+        "secondaryCoords": "Depot Rd trailhead parking: 41.33561, -72.03332",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.76051,
+          41.24204
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-30-outer-island-thimble-islands",
+        "order": 30,
+        "title": "Outer Island & Thimble Islands Sea Kayak Route",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Sea Kayak Archipelago",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Paddle through 100+ pink-granite islands and ledges • Public landing on Outer Island (McKinney National Wildlife Refuge) • Granite tidepools and wintering sea ducks",
+        "directions": "From I-95 Exit 56 in Branford, drive south on Leetes Island Rd 1.8 mi, turn right onto CT-146 (Thimble Island Rd) 0.9 mi into Stony Creek village, and unload kayaks at the town public dock/launch beside 2 Indian Point Rd (park legally in marked village lots after drop-off). Paddle 1.7 nautical miles south-southwest weaving between Pot, Cut-in-Two, and High Islands straight to the designated small sandy beach on the north flank of Outer Island.",
+        "notes": "Every house-topped Thimble Island is strictly private, but 5-acre Outer Island at the outer tip is federal refuge land open to paddlers in season. Launch early from Stony Creek before tour boats stir up these Maine-like granite channels.",
+        "gearTips": "14-to-17-ft sea kayak with bulkheads and spray skirt, PFD, marine VHF radio, tide chart, bilge pump, and dry bag (skip flat-water rec boats in open Sound swell).",
+        "secondaryCoords": "Stony Creek town kayak launch: 41.25861, -72.75306",
+        "warning": "Exposed Sound paddle with chop and wakes; land only on Outer Island (late May–Sept)—others are private.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.74041,
+          41.28222
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-31-stony-creek-granite-quarry",
+        "order": 31,
+        "title": "Stony Creek Pink Granite Quarry Trails",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Granite Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Pink granite quarry walls from the stone used in Statue of Liberty's base and Grand Central • Flooded quarry pits and old 1800s stone rail grades • Trails link into Guilford's Westwoods",
+        "directions": "From I-95 Exit 56 in Branford, drive south on Leetes Island Rd 1.8 mi, turn left (east) onto CT-146 for 0.6 mi, and turn left onto Quarry Rd. Follow Quarry Rd 0.7 mi straight to where pavement ends at the gravel trailhead parking lot (near 100 Quarry Rd). Walk north on the wide crushed-stone trolley/quarry bed past the active fence edge into the 450-acre Branford Land Trust Stony Creek Quarry Preserve and adjoining Westwoods cliffs.",
+        "notes": "Stony Creek pink granite built Grand Central Terminal and the Statue of Liberty's base. Hundreds of acres of flooded pits, derrick pads, and old stone rail grades sit open to hikers, linking east into Guilford's Westwoods and Lost Lake.",
+        "gearTips": "Trail boots or a mountain bike (Westwoods is known for technical granite slab riding), downloaded trail map (lots of intersecting colored blazes), and water.",
+        "secondaryCoords": "Quarry Rd trailhead lot: 41.28185, -72.74095",
+        "warning": "Active commercial quarry borders trails—never cross quarry fences or enter posted blasting zones.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.41553,
+          41.39418
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-32-selden-neck-island-camps",
+        "order": 32,
+        "title": "Selden Neck Kayak-In Island Camps & Quarry",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Connecticut's largest river island (~600 acres), boat access only • Four primitive water-access camp areas including Quarry Knob • Old 1800s quarry cliffs and stone loading works",
+        "directions": "From CT-9 Exit 5 in Deep River, take CT-154 south briefly to River St and drive 0.8 mi east straight to the Deep River Town Landing boat launch on the west bank of the Connecticut River (alternatively use the CT-148 Chester-Hadlyme car-top launch). Paddle 0.7 mi across the main tidal river channel—skirting around Eustasia Island—to land at Quarry Knob on Selden Island's western shore, where the trail climbs straight to the old granite quarry.",
+        "notes": "Cut loose from the Lyme shore by an 1854 flood, this 600-acre roadless island is CT's premier paddle-camping trip. Walk the 1800s stone quarry works behind Quarry Knob sites, pack all water, and paddle calm Selden Creek at sunset.",
+        "gearTips": "Touring kayak or canoe with waterproof dry bags, PFD, 2+ gallons of drinking water per person (zero potable water on island), camp stove, and tick repellent.",
+        "secondaryCoords": "Deep River Landing launch: 41.39112, -72.42645",
+        "warning": "Strong tidal currents and powerboat wakes—cross early; advance ReserveAmerica booking required (no pets).",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.8684,
+          41.32954
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-33-barn-island-salt-marshes",
+        "order": 33,
+        "title": "Barn Island Salt Marshes & Headlands",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Coastal Marsh Wilderness",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Connecticut's largest coastal wildlife management area (~1,000 acres) • Wooded peninsulas sticking out into tidal marsh • Free boat ramp with a paddle out to Sandy Point",
+        "directions": "From I-95 Exit 91 in Stonington, follow CT-234 (Pequot Trail) east 1.4 mi, turn left onto N Main St to US-1 South (eastbound toward Pawcatuck), turn right onto Greenhaven Rd, and take an immediate right onto Palmer Neck Rd. Drive 1.5 mi straight to the dead-end CT DEEP concrete boat launch and large free parking lot overlooking Little Narragansett Bay. Follow unpaved dike trails east across the tidal impoundments onto the wooded headlands.",
+        "notes": "Over 1,000 acres of cordgrass marsh, wooded boulder headlands, and stone walls right on the RI border. Paddle Wequetequock Cove on a rising tide or cross calm morning water to Sandy Point; late fall brings harriers and short-eared owls.",
+        "gearTips": "Waterproof boots for high-tide dike trails, binoculars/spotting scope, kayak gear for exploring tidal creeks, and blaze orange during autumn waterfowl/upland hunting seasons.",
+        "secondaryCoords": "Palmer Neck Rd CT DEEP Boat Launch lot: 41.33741, -71.87572",
+        "warning": "Active hunting WMA—wear blaze orange outside summer; mosquitoes and greenhead flies swarm in July.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.05501,
+          41.19122
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-34-charles-island-tombolo",
+        "order": 34,
+        "title": "Charles Island Low-Tide Tombolo Sandbar",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Tidal Sandbar Island",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Half-mile sandbar that only shows at low tide • Ruins of a 1930s retreat house and Captain Kidd treasure lore • Protected egret and heron rookery",
+        "directions": "From I-95 Exit 35 in Milford, drive south on Schoolhouse Rd, turn left onto US-1, right onto Meadowside Rd, and left onto Silver Sands Park Way to Silver Sands State Park (1 Silver Sands Park Way, Milford). Walk the wooden boardwalk south across the salt marsh to the beach, then—strictly within 90 minutes before dead low tide—follow the exposed 0.5-mile curving gravel-and-sand tombolo directly out to the rocky shoreline of Charles Island.",
+        "notes": "Linked to Milford by a half-mile low-tide sandbar, 14-acre Charles Island pairs Captain Kidd lore with vine-draped 1930s Dominican retreat ruins. Outside the summer rookery closure, walk the rocky shoreline strictly at dead low tide.",
+        "gearTips": "Water shoes or quick-dry trail sneakers (oyster shells and sharp cobbles line the bar), waterproof watch/NOAA Milford Harbor tide chart, and binoculars.",
+        "secondaryCoords": "Silver Sands State Park parking lot: 41.20121, -73.06922",
+        "warning": "Deadly incoming tides flood the bar with rip currents—return 45 min before rise; closed May 1–Sept 9.",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.47778,
+          41.49583
+        ]
+      },
+      "properties": {
+        "id": "ct-ag-35-machimoodus-mount-tom",
+        "order": 35,
+        "title": "Machimoodus Mount Tom & Moodus Noises",
+        "region": "Coastal, Bluff Point & Thimble Islands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Seismic Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Center of the 'Moodus Noises' — underground booms reported for centuries • Southern ledges looking over the Salmon and Connecticut Rivers • Quiet ~300-acre former estate",
+        "directions": "From CT-9 Exit 10 (or Exit 7 via East Haddam Swing Bridge), take CT-82 east across the Connecticut River, turn left (north) onto CT-151 (Town St / Leesville Rd), and drive 3.4 mi north to the signed entrance of Machimoodus State Park at 128 Leesville Rd, Moodus. Park at the main grassy lot near the barn kiosk and hike the orange/red ridge loop 1.1 mi south through meadows and hardwood ledges up to the 314-ft Mount Tom summit overlook.",
+        "notes": "Named 'place of noises' by the Wangunk for underground booms later traced to shallow micro-earthquakes, this quiet 300-acre estate shines at sunset from river-cove ledges (check meadow ticks). Pair with nearby Sunrise State Park.",
+        "gearTips": "Trail boots, binoculars for spotting ospreys and eagles patrolling Salmon River Cove, and insect repellent along the lower river marsh spur.",
+        "secondaryCoords": "Machimoodus State Park lot (128 Leesville Rd): 41.49885, -72.47412",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Connecticut)",
+        "stateCode": "ct"
+      }
+    }
+  ]
+}

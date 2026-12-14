@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "pa_adventure_guide",
+  "metadata": {
+    "title": "Outland Pennsylvania Adventure Guide",
+    "stateCode": "pa",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Pennsylvania",
+    "regions": [
+      "PA Wilds & Allegheny NF",
+      "Laurel Highlands & Ohiopyle",
+      "Endless Mountains & Loyalsock",
+      "Anthracite Coal & Lehigh Gorge",
+      "Michaux & Susquehanna Riverlands"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.19612,
+          41.23691
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-01-quehanna-nuclear-jet-test-cells",
+        "order": 1,
+        "title": "Quehanna Nuclear Jet Engine Test Cells",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1950s Curtiss-Wright Cold War nuclear jet engine test bunkers • Thick concrete blast walls and steel observation slits in remote elk country • Zero-service Quehanna Wild Area backroad setting",
+        "directions": "From Karthaus on PA-879, drive north on Quehanna Highway ~9.0 mi past the Wykoff Run Rd junction to the carved stone DCNR mile marker 5. Pull onto the shoulder at Gate 252 (41.23472, -78.19974), walk past the gate northeast up the cracked old asphalt service road 0.25 mi to the southern blast bunker (41.23691, -78.19612), then follow the linked gated forestry grade ~0.5 mi to the larger northern test cell.",
+        "notes": "Curtiss-Wright built these thick concrete test bunkers in 1956 for an aborted nuclear-jet project inside 50,000-acre Quehanna Wild Area. Steel doors stand ajar on the south cell; go in late October as bracken dies back and bull elk bugle.",
+        "gearTips": "Download offline topo maps (zero cellular coverage across Quehanna); bring a bright headlamp for dark interior concrete chambers and thick-soled boots around rusted rebar.",
+        "secondaryCoords": "Gate 252 / Quehanna Hwy parking: 41.23472, -78.19974",
+        "warning": "Unmaintained concrete ruins with rebar and glass; wear blaze orange in hunting season.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.08556,
+          41.65306
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-02-austin-dam-ruins",
+        "order": 2,
+        "title": "Austin Dam Memorial Ruins",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Dam Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "50-foot shattered concrete blocks from the catastrophic 1911 dam collapse • Valley-floor footpaths winding between tilted masonry slabs • Primitive camping in the memorial hollow",
+        "directions": "From Coudersport on US-6, head south on PA-872 for 13.5 mi through Costello into the borough of Austin. On the north edge of Austin, turn right onto Freeman Run Road and drive 1.4 mi up the hollow directly into Austin Dam Memorial Park (entrance pullout at 41.65187, -78.08564). Footpaths wind directly around the massive tilted dam slabs spanning Freeman Run.",
+        "notes": "Weak shale gave way under this 544-ft pulp-mill dam on Sept. 30, 1911, sending a 40-ft wall of water through Austin. Shattered masonry slabs still lie wedged across Freeman Run; morning valley fog through the cracked spillways is magic.",
+        "gearTips": "Sturdy hiking shoes for wet gravel bars around Freeman Run; wide-angle lens if shooting the 40-foot concrete walls from the lower streambed.",
+        "secondaryCoords": "Park entrance parking: 41.65187, -78.08564",
+        "warning": "Stay off weathered concrete slabs and undermined spillway overhangs.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.97507,
+          41.6853
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-03-hector-falls",
+        "order": 3,
+        "title": "Hector Falls (Allegheny Backcountry)",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin-split waterfall pouring down opposite faces of a large rectangular boulder • Unmarked footpath off an old Allegheny pipeline grade • Secluded sandstone boulder grotto",
+        "directions": "From Ludlow on US-6, drive 3.0 mi west, turn south onto South Hillside Rd, go left at the T-junction, and quickly turn right onto Scenic Dr (FR 133). Turn right onto Forest Rd 258 and go 2.4 mi to gated FR 258H on the left (gravel pullout: 41.69585, -78.98074). Walk past the gate down FR 258H for 0.65 mi, bear left at the grassy pipeline clearing fork, then turn right along the unnamed feeder creek to the crest and scramble down the boulders.",
+        "notes": "Hector Falls drops 15–20 ft straight onto the sharp corner of a blocky boulder, splitting cleanly down both faces. Flow peaks in April melt and after summer storms; late August drops it to a mossy trickle.",
+        "gearTips": "Waterproof grippy boots for the muddy pipeline track and slick sandstone boulder scramble; download offline maps as FR 258 has zero cell reception.",
+        "secondaryCoords": "FR 258H gated trailhead parking: 41.69585, -78.98074",
+        "warning": "Steep, slick mud banks on the unmarked final path; watch for gas trucks on FR 258.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.00594,
+          41.27181
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-04-round-island-run-falls",
+        "order": 4,
+        "title": "Round Island Run Falls (Three Falls)",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 20-foot multi-tiered hemlock canyon waterfall and deep plunge pool • Long Sproul State Forest gravel-road approach miles off pavement • Primitive backcountry camp benches nearby",
+        "directions": "From Karthaus, drive north on Quehanna Highway 2.7 mi, turn right onto Pottersdale Road for 5.5 mi, then left onto Keating Mountain Road for 2.25 mi. Turn left onto Dutchman Road for 1.7 mi and right onto Round Island Ridge Road for 2.2 mi to a prominent power line clearing on the northwest side (41.26861, -77.99812). Hike 1.0 mi down the rutted power-line ATV track into the rhododendron hollow along Round Island Run and descend the steep rocky bank to the pool.",
+        "notes": "Locals call this remote Sproul State Forest drop Three Falls for its stepped sandstone ledges above a cold hemlock swimming hole. The long dirt drive keeps July crowds thin; test the knotted handline anchor before trusting it.",
+        "gearTips": "High-clearance SUV or truck for rocky state forest gravel roads; trekking poles, wading shoes for the plunge pool, and downloaded offline GPS tracks.",
+        "secondaryCoords": "Round Island Ridge power-line pullout: 41.26844, -77.99812",
+        "warning": "Rough, unplowed gravel roads with zero cell service; slick descent to the base.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.18318,
+          41.36286
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-05-fred-woods-trail-boulder-labyrinth",
+        "order": 5,
+        "title": "Fred Woods Trail & Mason Hill Boulder Labyrinth",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rock City & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "30-foot-deep sandstone slot crevices and fractured boulder maze • Huckleberry & Water Plug gorge overlooks above Sinnemahoning Creek • Short side spur to Bucktail Overlook",
+        "directions": "From the PA-120 / PA-555 junction in Driftwood, drive west on PA-555 for 1.0 mi and turn right uphill onto Mason Hill Road. Climb this narrow, rocky state forest road 1.75 mi to a Y-fork (right leads briefly to Bucktail Overlook), bear left, and continue roughly 1.5–2.0 mi further to the small trailhead lot on the right. Hike the 4.5-mile orange-blazed plateau loop through the vistas and Rock Loop boulder maze.",
+        "notes": "This mostly flat 4.5-mi Elk State Forest loop weaves between 30-ft Pottsville sandstone corridors and rock shelters. Watch warm summer ledges for timber rattlesnakes, and scan Sinnemahoning Creek below for bald eagles.",
+        "gearTips": "High-clearance vehicle strongly advised for washboarded, rocky Mason Hill Road; pack a compact headlamp for poking into tight boulder crevices and sturdy lugged boots.",
+        "secondaryCoords": "Bucktail Overlook side spur fork: 41.34920, -78.16360",
+        "warning": "Steep, unplowed dirt forest road needs clearance; watch rock crevices for rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.15592,
+          41.62169
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-06-minister-creek-backcountry-loop",
+        "order": 6,
+        "title": "Minister Creek Valley Overlook & Backcountry Camps",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Loop & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Dispersed tent pads set under house-sized sandstone boulders • Cliffside Minister Valley Overlook above clear backcountry trout water • Direct link to the North Country Trail",
+        "directions": "From Sheffield on US-6, drive southwest on PA-666 for 14.7 mi (or 20 mi northeast from West Hickory on PA-666) to the Minister Creek Campground and trailhead lot on the right. Follow the gray-diamond blazed 6.6-mile loop north along the creek, climbing through massive conglomerate rock cities to the North Country Trail junction and signed spur to Minister Valley Overlook; dispersed sites line the upper creek bench and ridge.",
+        "notes": "The 6.6-mi Minister Creek loop is the Allegheny's go-to overnight, linking boulder corridors, hemlock ravines, and a west-facing sunset ledge. Free dispersed tent pads sit near the Triple Fork creek crossing.",
+        "gearTips": "Water filter for creek sources, bear hang kit or canister, and grippy boots for damp sandstone boulder corridors.",
+        "secondaryCoords": "",
+        "warning": "Hang food for active black bears; watch unfenced overlook ledges and zero cell service.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.93722,
+          41.64389
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-07-tionesta-old-growth-scenic-area",
+        "order": 7,
+        "title": "Tionesta Old-Growth Scenic & Research Area",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest tract of uncut old-growth hemlock-beech forest between the Adirondacks and Smokies • 300-to-400-year-old four-foot-wide trunks and rotting nurse logs • Quiet North Country Trail corridor",
+        "directions": "From Kane, drive south on PA-66 for 2.0 mi, turn right (west) onto JoJo Road / Forest Road 133, and follow the gravel forest road roughly 6.5 mi west to Forest Road 133E. Turn southwest onto FR 133E to the signed Tionesta Scenic Area trailhead pullouts (approach corridor around 41.64881, -79.00611), where short interpretive loops and the blue-diamond North Country Trail wind into the ancient timber.",
+        "notes": "Over 4,000 uncut acres shelter four-foot-wide hemlocks, old beeches, and 1985 F4 tornado blowdowns (skip windy days; no camping or fires). Go after a light rain or in early June when hermit thrushes fill the canopy.",
+        "gearTips": "Carry a physical Trails Illustrated Allegheny NF map or offline GPS; bug net or repellent in June for deer flies and midges.",
+        "secondaryCoords": "FR 133E western approach corridor: 41.64881, -79.00611",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.84795,
+          41.57268
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-08-hammersley-wild-area-twin-sisters",
+        "order": 8,
+        "title": "Hammersley Wild Area & Twin Sisters Meadows",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Roadless Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Pennsylvania's largest roadless tract at 30,253 acres • High-elevation Twin Sisters Meadows above deep undeveloped valleys • Native brook trout streams and dispersed backcountry camps",
+        "directions": "From Cherry Springs State Park on PA-44, head south on PA-44 roughly 14 mi toward Oleona/Cross Fork, then turn onto Susquehannock State Forest gravel roads following signs to Windfall Road and Red Ridge Road. Park at the signed Twin Sisters Trailhead pullout along Red Ridge Road (41.57268, -77.84795) and hike 2.7 mi south along the Twin Sisters Trail to the open high meadows and down into Hammersley Fork.",
+        "notes": "With 30,253 roadless acres and zero power lines, Hammersley offers real solitude along the old logging grade by Hammersley Fork. Drive in via Red Ridge or Windfall Rd; skip McConnell Rd without true 4WD.",
+        "gearTips": "Backcountry water filter, offline Avenza/topographic Susquehannock State Forest map, compass, and tick/insect protection for tall meadow grass.",
+        "secondaryCoords": "Hammersley Wild Area remote valley core: 41.51306, -77.88000",
+        "warning": "Zero cell service across this wild area; bear and rattlesnake country—hang all food.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.45574,
+          41.72334
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-09-barbour-rock-pine-creek-gorge",
+        "order": 9,
+        "title": "Barbour Rock — Pine Creek Gorge West Rim",
+        "region": "PA Wilds & Allegheny NF",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Unobstructed 180-degree north-south view straight down the 1,000-foot Pine Creek Gorge • Much quieter than the main Colton Point and Leonard Harrison overlooks • Direct tie-in to the 30-mile West Rim Trail",
+        "directions": "From Wellsboro, drive west on US-6 for 10 mi through Ansonia, then turn south onto Colton Road just west of the Ansonia bridge. Follow Colton Road 3.0 mi uphill to the signed Tioga State Forest Barbour Rock gravel lot on your right (before reaching Colton Point State Park gates). Cross Colton Road to the trailhead (41.72323, -77.45591) and hike 0.7 mi via the crushed-stone path or steeper yellow-blazed dirt shortcut to the cliff rim.",
+        "notes": "Across from busy Leonard Harrison, Barbour Rock gives a clean long-axis sightline up Pine Creek Gorge's S-curves. Mid-October mornings pack the 1,000-ft canyon with fog under red maples; push south on the West Rim Trail to camp.",
+        "gearTips": "Windproof layer for exposed rim gusts, headlamp if hiking out after sunset or sunrise photography, and binoculars for soaring osprey and bald eagles.",
+        "secondaryCoords": "Trailhead across Colton Road: 41.72323, -77.45591",
+        "warning": "Unfenced sheer canyon rim past the railing deck; leash dogs and stay off wet edges.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.12917,
+          40.04806
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-10-abandoned-pa-turnpike-tunnels",
+        "order": 10,
+        "title": "Abandoned PA Turnpike — Sideling Hill & Rays Hill Tunnels",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Highway & Tunnels",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Bypassed 1968 Turnpike alignment (8.5 miles open as the TOPP Trail) • Pitch-black 1.3-mile Sideling Hill Tunnel and 0.7-mile Rays Hill Tunnel • Empty concrete ventilation fan rooms and cracked four-lane asphalt",
+        "directions": "West end (Rays Hill): from US-30 just east of Breezewood, turn onto Tannery Rd to the triangular TOPP Trail lot (39.99998, -78.22803); Rays Hill Tunnel (0.7 mi long) is 1.5 mi east, and Sideling Hill Tunnel (1.3 mi long) is 4.5 mi farther east. East end: use the formal PTC Sideling Hill Trailhead behind the active I-76 Sideling Hill Service Plaza (lit pedestrian connector, pavilion, bike racks) or Pump Station Rd off US-30 east of Breezewood.",
+        "notes": "Bypassed in 1968, this decaying 8.5-mi Turnpike stretch runs through pitch-black, 50°F Sideling Hill (1.3 mi) and Rays Hill (0.7 mi) bores. A gravel bike links both in half a day; Breezewood hikers face miles to Sideling Hill.",
+        "gearTips": "High-lumen 500+ lumen headlamp or bike light (phone flashlights are dangerously inadequate), backup batteries, light jacket for cold tunnel drafts, and puncture-resistant tires around broken glass.",
+        "secondaryCoords": "Rays Hill Tunnel: 40.01806, -78.20389 | Breezewood / Tannery Rd Trailhead: 39.99998, -78.22803",
+        "warning": "Pitch-black unmonitored tunnels with falling ceiling tiles, glass, and open fan shafts.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49194,
+          39.90222
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-11-jonathan-run-falls",
+        "order": 11,
+        "title": "Jonathan Run & Fechter Run Waterfalls",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Gorge Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Three rhododendron-lined cascades away from Ohiopyle's downtown crowds • Quiet rocky gorge with clear mountain pools • Easy 3-mile out-and-back linking Upper, Lower, and Fechter Run falls",
+        "directions": "From Ohiopyle State Park Visitor Center on PA-381, drive south past Meadow Run, turn right onto Ohiopyle Rd (becomes Holland Hill Rd), and go ~1.5 mi to the small brown park sign and 10-car gravel lot on the right (39.89185, -79.50787). Hike downstream 1.3 mi on the blazed Jonathan Run Trail, hitting the short Fechter Run Falls spur along the way before dropping into the Upper and Lower Jonathan Run Falls amphitheater.",
+        "notes": "Skip Ohiopyle's downtown crowds for this 3-mi trail linking three mossy sandstone drops under rosebay rhododendrons blooming pink in late June. Watch muddy spurs to Lower Jonathan Run, or push 0.25 mi to riverside boulders.",
+        "gearTips": "Waterproof lugged trail shoes for muddy roots and slick rock slabs; arrive before 9:00 AM on summer weekends because the tiny gravel lot fills fast.",
+        "secondaryCoords": "Holland Hill Rd trailhead parking: 39.89185, -79.50787",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.49429,
+          39.86202
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-12-meadow-run-natural-waterslides",
+        "order": 12,
+        "title": "Meadow Run Natural Sandstone Waterslides",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Rock Waterslide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "100-foot curving natural sandstone flume worn smooth by mountain water • Fast plunge pools and stepped creek ledges • Direct trail link to the quieter Cascades waterfall downstream",
+        "directions": "From the village of Ohiopyle, drive south on PA-381 for 0.6 mi past the main river bridge toward Dinner Bell Road and pull into the signed Meadow Run Natural Waterslides paved parking lot on the left (39.86211, -79.49487). Descend the wooden staircase at the rear of the lot directly down to the sculpted bedrock channel of Meadow Run.",
+        "notes": "Tilted Pottsville sandstone funnels Meadow Run into a smooth S-curve chute locals slide feet-first on warm, moderate-flow days. Hit it early to skip crowds, or stroll 0.7 mi downstream to quieter ledges at the Cascades.",
+        "gearTips": "Thick nylon boardshorts or old jeans (sandstone shreds thin swimsuits), closed-toe water shoes with sticky rubber soles, and dry bag for keys.",
+        "secondaryCoords": "Meadow Run parking lot: 39.86211, -79.49487",
+        "warning": "Never slide during high post-storm water; scout plunge-pool depth and hidden rocks first.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1569,
+          40.13258
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-13-beam-rocks-overlook",
+        "order": 13,
+        "title": "Beam Rocks Sandstone Cliff Overlook",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff Overlook & Crag",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer 90-foot sandstone cliff face above Forbes State Forest • 180-degree eastern sunrise view across Somerset County • Trad climbing crag and cool boulder overhangs below",
+        "directions": "From US-30 at the Westmoreland–Somerset County line near Laughlintown, turn south onto Laurel Summit Road by the Laurel Mountain Ski Area sign. Drive 4.0 mi south (2 miles paved, then 2 miles well-graded forest dirt) to the signed Beam Rocks gravel pullout on the left (40.13467, -79.16372). Hike 0.5 mi east along the flat fern-carpeted trail straight onto the upper sandstone cliff deck.",
+        "notes": "At 2,900 ft on Laurel Ridge, Beam Rocks juts straight past the treetops with wide sunrise views and local trad routes. Scramble down the narrow side gully to the cliff base, where cold air seeps from deep overhangs in July.",
+        "gearTips": "Grippy hiking boots for smooth sandstone ledges, headlamp if catching sunrise over the Somerset valley fog, and a windbreaker for ridge gusts.",
+        "secondaryCoords": "Laurel Summit Road trailhead parking: 40.13467, -79.16372",
+        "warning": "Unfenced 90-ft sandstone cliffs—leash pets and avoid icy edges; dirt road isn't plowed.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.17625,
+          40.11842
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-14-spruce-flats-bog",
+        "order": 14,
+        "title": "Spruce Flats High-Altitude Bog",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "SCENIC",
+        "categoryLabel": "Alpine-Style Bog",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "2,720-foot mountaintop sphagnum peat bog resembling Canadian boreal muskeg • Wild carnivorous round-leaved sundews, pitcher plants, and wild cranberries • Wind-stunted pitch pines along a flat boardwalk",
+        "directions": "From Ligonier on US-30, head south on PA-381 for 3.2 mi to Rector, turn left onto Linn Run Road, and climb 6.2 mi past Linn Run State Park all the way to the crest of Laurel Ridge at Laurel Summit State Park. Park at the main picnic area lot (40.11842, -79.17625) and follow the flat 0.25-mile crushed-stone Bog Trail to the wooden boardwalk overlooking the 28-acre peat wetland.",
+        "notes": "Early-1900s logging and fires turned Laurel Ridge bedrock into a 28-acre boreal peat bog—stay on the boardwalk to protect the sphagnum mat. Late May brings bog laurel and cotton grass; September turns bog blueberries red.",
+        "gearTips": "Macro lens or binoculars for spotting tiny red carnivorous sundews and pitcher plants from the boardwalk; warm layer since the 2,700-foot summit runs 10°F cooler than the valley.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28401,
+          39.97298
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-15-cole-run-falls",
+        "order": 15,
+        "title": "Cole Run Falls (Forbes Backcountry)",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "WATERFALL",
+        "categoryLabel": "Secluded Forest Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "15-foot two-tiered sandstone waterfall in an old hemlock hollow • Less than 100 yards off an unpaved Forbes State Forest road • Quiet mountain cascade well off tourist routes",
+        "directions": "From Somerset or PA-31 near Bakersville, follow rural state forest roads south toward Barronvale and King Bridge, turning onto Gary Road inside Forbes State Forest. Turn onto unpaved Cole Run Road and drive 0.3 mi to a small gravel parking pullout on the left immediately beside the stone-and-timber bridge over Cole Run (39.97298, -79.28401). Walk under 100 yards from the back of the lot downstream to the top tier and follow the short footpath on the right bank down to the base.",
+        "notes": "Less than 100 yards off an unpaved Forbes State Forest road (unplowed in heavy snow), Cole Run steps over dark mossy shelves into a quiet hemlock basin. Flow peaks in April melt, and late October fills the eddy with yellow birch leaves.",
+        "gearTips": "Waterproof boots for slick creekside boulders and tripod if shooting long-exposure cascades under the dense hemlock canopy.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.39674,
+          39.75541
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-16-great-crossings-bridge-somerfield",
+        "order": 16,
+        "title": "Great Crossings Bridge & Submerged Somerfield Ghost Town",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Submerged Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1818 three-arch sandstone National Road bridge submerged 50 feet under Youghiogheny Lake • Re-emerges during severe autumn reservoir drawdowns and droughts • Stone foundations of the drowned village of Somerfield on the mudflats",
+        "directions": "From Confluence on PA-281, drive south to Addison and turn west on US-40 (National Pike) roughly 2.2 mi to the eastern side of the Youghiogheny River Lake bridge. Turn into the U.S. Army Corps of Engineers Somerfield North Recreation Area parking lot right off US-40 (39.75505, -79.39415). During late-autumn/winter low water, walk 250 yards across the exposed mudflat lakebed directly onto the 375-foot historic stone bridge.",
+        "notes": "Built in 1818 for the National Road and drowned by Youghiogheny Dam in 1943, this three-arch stone bridge and Somerfield's cellars emerge in dry falls. Check the USGS lake gauge: arches show below ~1,405 ft and walk dry under ~1,390 ft.",
+        "gearTips": "Muck boots or waterproof hiking boots for sticky silt and mussel shells on the exposed reservoir floor; check USACE lake elevation online before visiting.",
+        "secondaryCoords": "Somerfield North Recreation Area parking: 39.75505, -79.39415",
+        "warning": "Submerged most of spring/summer; watch slick mudflats and loose stone when exposed.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2314,
+          40.16751
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-17-adam-falls-flat-rock-linn-run",
+        "order": 17,
+        "title": "Adam Falls & Flat Rock Swimming Ledge (Linn Run)",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "15-foot hemlock-shaded waterfall with a shallow walk-behind sandstone recess • Smooth natural bedrock ledge and swimming hole upstream at Flat Rock • Pre-WWII stone hunting lodge ruins along the creek",
+        "directions": "From Ligonier on US-30, drive 3.0 mi east to PA-381 south, turn right onto PA-381 for 2.8 mi to Rector, then turn left onto Linn Run Road and drive 2.5 mi into Linn Run State Park to the Adam Falls Picnic Area parking lot (40.16890, -79.23369). Hike 210 yards up the rocky Adam Falls Trail to the cascade, then follow the 0.5-mile Flat Rock Trail upstream past mossy stone club ruins to the massive smooth streambed slab.",
+        "notes": "Two Laurel Highlands classics in one shaded hollow: duck behind Adam Falls' sandstone overhang at moderate flow, then walk upstream to Flat Rock's warm slab and cold swimming hole. Winter snow closes the upper lot.",
+        "gearTips": "Grippy river sandals or trail shoes for slippery wet sandstone around the recess and Flat Rock ledge; towel if swimming on hot August days.",
+        "secondaryCoords": "Adam Falls Picnic Area parking: 40.16890, -79.23369",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.17586,
+          39.78619
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-18-mount-davis-high-point",
+        "order": 18,
+        "title": "Mount Davis High Point & Shelter Rock Boulder Field",
+        "region": "Laurel Highlands & Ohiopyle",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Pennsylvania's highest point at 3,213 feet atop Negro Mountain • Climbable steel observation tower with 360-degree Appalachian ridge views • Ice Age Shelter Rock boulder field along the loop trail",
+        "directions": "From Meyersdale on US-219, head south toward Salisbury, turn west onto PA-669, and follow brown Forbes State Forest signs onto Mount Davis Road into Elk Lick Township. Turn onto South Wolf Rock Road and drive 1.0 mi to the gravel summit parking lot (39.78587, -79.17672). Walk 0.1 mi to High Point Rock and the steel observation tower, or extend into the 5.3-mile Tub Mill Run / Shelter Rock boulder loop.",
+        "notes": "PA's 3,213-ft high point catches stiff winds and frost into June—skip the steel tower in storms or winter ice. Go past the summit plaque down the Shelter Rock Trail through Ice Age frost-split sandstone boulders.",
+        "gearTips": "Windproof jacket year-round for the exposed observation tower deck, binoculars for tri-state views into Maryland and West Virginia, and sturdy boots for the rocky Shelter Rock loop.",
+        "secondaryCoords": "Summit tower parking lot: 39.78587, -79.17672",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.45085,
+          41.45014
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-19-dutchman-falls-haystacks-loyalsock",
+        "order": 19,
+        "title": "Dutchman Falls & Loyalsock Creek Haystacks",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Boulder Rapids",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "27-foot two-tiered woodland waterfall just off an old railroad grade • Dome-shaped quartz-conglomerate 'Haystacks' boulders right inside Loyalsock Creek rapids • Popular late-summer swimming holes",
+        "directions": "On US-220 roughly 0.86 mi north of the Loyalsock State Forest Headquarters (between Laporte and Dushore), turn onto Mead Road (41.44523, -76.45217) and climb briefly to the state forest parking lot with restrooms on the right (41.44751, -76.45352). Follow the Loyalsock Trail downhill 0.2 mi behind the restrooms to the old Williamsport & North Branch railbed, turn right 50 yards on the blue Dutchman Falls Spur, then return to follow the Haystacks Trail down to the boulder rapids.",
+        "notes": "Beehive-shaped quartz-conglomerate 'Haystacks' sit polished inside Loyalsock Creek's rapids, with 27-ft Dutchman Falls tucked upstream under hemlocks. Late-summer low water turns the boulder domes into prime rock-hopping and swimming.",
+        "gearTips": "Sticky-soled water shoes for slick conglomerate domes, dry bag, and sturdy hiking boots for the rocky Loyalsock Trail descent.",
+        "secondaryCoords": "Mead Road trailhead parking: 41.44751, -76.45352",
+        "warning": "Strong cold currents and boulder siphons surround the Haystacks at high water—never swim in flood.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.67704,
+          41.39389
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-20-angel-falls-loyalsock-trail",
+        "order": 20,
+        "title": "Angel Falls & Gipson Falls (Loyalsock Trail)",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Tallest waterfall in Loyalsock State Forest at ~70 feet down a remote canyon wall • Mossy Gipson Falls sits 0.1 mi downstream on the same creek • Unbridged creek-crossing hike along the Loyalsock Trail",
+        "directions": "From Hillsgrove on PA-87, head southeast toward Brunnerdale Road in Sullivan County and park at the small dirt Loyalsock Trail pullout along Brunnerdale Road (41.38518, -76.66822). Cross Brunnerdale Run onto the yellow-and-red blazed Loyalsock Trail, hike roughly 0.9 mi along Ogdonia Creek, ford shallow Falls Run to view Gipson Falls (41.39287, -76.67723), and climb 0.1 mi up the steep left-bank path to the base of Angel Falls.",
+        "notes": "Falls Run drains a small plateau, so timing matters: catch this 70-ft stepped canyon wall during April melt or right after soaking rain before August shrinks it to a seep. Far quieter than Worlds End, with Gipson Falls just below.",
+        "gearTips": "Waterproof boots or creek-crossing sandals for wet Falls Run fords, trekking poles for muddy steep sidehills, and offline topo map.",
+        "secondaryCoords": "Brunnerdale Road trailhead parking: 41.38518, -76.66822",
+        "warning": "Unbridged Falls Run crossing floods easily; steep, loose bank scramble down to the base.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.67802,
+          41.44421
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-21-high-knob-overlook-loyalsock",
+        "order": 21,
+        "title": "High Knob Overlook (Loyalsock Ridge)",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "OVERLOOK",
+        "categoryLabel": "High Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Wide 180-to-360-degree Endless Mountains overlook from 2,011 feet • Clear-day views across seven counties of unbroken timberland • Dark-sky stargazing and autumn foliage pullout",
+        "directions": "From Hillsgrove on PA-87, head north on PA-87 toward Forksville, turn right onto Worlds End Road, and continue uphill to High Knob Road. Follow signed state forest High Knob Road roughly 2.0 mi straight to the summit gravel parking lot and rock-walled overlook deck atop High Knob.",
+        "notes": "Perched 1,200 ft above the Endless Mountains near Worlds End, High Knob sweeps across seven timbered counties on crisp October mornings. Great Bortle-3 stargazing pullout too—just skip the narrow unplowed gravel road when icy.",
+        "gearTips": "Warm windproof jacket (summit winds whip fiercely across the exposed knob), headlamp with red-light mode for night sky viewing, and binoculars.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.28362,
+          41.32371
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-22-ganoga-falls-ricketts-glen",
+        "order": 22,
+        "title": "Ganoga Falls & Old-Growth Glens Gorge",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "WATERFALL",
+        "categoryLabel": "Old-Growth Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "94-foot waterfall dropping through an uncut old-growth hemlock gorge • 400-year-old eastern hemlocks and yellow birches spared from logging • Centerpiece of a steep 21-waterfall canyon loop",
+        "directions": "From the PA-487 / PA-118 junction near Red Rock, drive north on PA-487 into Ricketts Glen State Park and turn onto the Lake Jean / Park Office road to the Lake Rose Trailhead parking lot (41.33021, -76.29232). Hike 1.0 mi down the steep stone staircases of the Falls Trail into Ganoga Glen to reach 94-foot Ganoga Falls, continuing the 3.2-mile core Glens loop past Waters Meet.",
+        "notes": "Start from Lake Rose at 6:30 AM midweek or right after rain to catch 94-ft Ganoga Falls and 400-year-old hemlocks before crowds build. Want empty woods nearby afterward? Drive 15 minutes west to Sullivan Falls on SGL 13.",
+        "gearTips": "High-traction lugged hiking boots (stone steps stay perpetually wet from mist), trekking poles, and microspikes/crampons if attempting winter ice-hiking (requires state park permit/gear rules).",
+        "secondaryCoords": "Lake Rose Trailhead parking: 41.33021, -76.29232",
+        "warning": "Falls Trail closes in winter except for fully equipped ice hikers; wet stone stairs are slick.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.27778,
+          41.39111
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-23-ricketts-ghost-town-sgl57",
+        "order": 23,
+        "title": "Ricketts Ghost Town & State Game Lands 57",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Lumber Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s lumber and ice-harvesting railroad ghost town reclaimed by spruce woods • Mossy sawmill foundations, stone ice-house walls, and abandoned rail grades • Remote backcountry border of State Game Lands 57",
+        "directions": "From Ricketts Glen State Park on PA-487, drive north toward Lopez and turn east onto unpaved Mountain Springs Road / State Game Lands 57 access corridors (reference SGL 57 area around 41.39731, -76.25692). Park at designated PGC gravel pullouts outside gated service roads and hike west along the old Lehigh Valley Railroad Bowman Creek branch grade roughly 2.0 mi into the clearing and foundations of old Ricketts.",
+        "notes": "Timber baron Col. R. Bruce Ricketts built a mountaintop town of 800 lumberjacks, a stave mill, and Lake Ganoga ice works here in 1890 before timber ran out in 1913. Quiet spruce flats still hold stone cellars, iron scraps, and brick kilns.",
+        "gearTips": "Offline GPS topo map (trails here are unblazed old rail grades), waterproof boots for boggy spruce flats, and blaze orange vest/hat during hunting seasons.",
+        "secondaryCoords": "State Game Lands 57 eastern approach: 41.39731, -76.25692",
+        "warning": "Active State Game Lands 57—wear blaze orange in hunting season; no motor vehicles past gates.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.95924,
+          41.13618
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-24-alvira-wwii-concrete-bunkers",
+        "order": 24,
+        "title": "Alvira WWII Concrete Ammunition Bunkers (SGL 252)",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Ordnance Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "149 earth-covered WWII reinforced-concrete TNT storage igloos scattered through the woods • Remaining road grid of the evacuated farm village of Alvira • Open concrete vaults along public State Game Lands tracks",
+        "directions": "From US-15 near Allenwood, drive west on PA-44 for 4.3 mi, turn north onto Mill Road, and turn right onto Alvira Road into State Game Lands 252. Park at the PGC gravel lot along Alvira Road (41.13618, -76.95924) or continue along Ridge Road to additional pullouts; walk the grid of decaying concrete ordnance roads right into rows of arched earth-mounded WWII igloos.",
+        "notes": "In 1942 the War Department evacuated Alvira in weeks to build a WWII TNT plant that ran barely a year. Today 149 earth-covered concrete storage igloos line decaying backroads through oak woods—an eerie, easy walk or gravel ride.",
+        "gearTips": "Powerful flashlight for peering into dark vaulted interiors, mud-friendly boots, and mandatory blaze orange during hunting seasons.",
+        "secondaryCoords": "",
+        "warning": "Active SGL 252—wear blaze orange in hunting season, watch bunker rubble, and stay off prison fences.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5749,
+          41.46241
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-25-canyon-vista-worlds-end-rock-garden",
+        "order": 25,
+        "title": "Canyon Vista & Worlds End Rock Garden",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Vista & Rock Maze",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone ledge overlook straight above the tight S-bend of Loyalsock Canyon • Narrow boulder slots and 25-foot sandstone fissures directly behind the lot • Direct access to the rugged Loyalsock Canyon Trail",
+        "directions": "From Forksville, take PA-154 south 2.5 mi into Worlds End State Park, turn onto Mineral Spring Road near the campground, then climb Cold Run Road (or approach from the south via Worlds End Road onto Shanersburg Road for 3.1 mi) directly to the Canyon Vista gravel parking area (41.46241, -76.57490). Walk 50 yards to the stone rim overlook, then dive into the signed Rock Garden trail directly behind the lot.",
+        "notes": "The Loyalsock Canyon view draws cars, but the Rock Garden behind the lot steals the trip—tight Pottsville conglomerate fissures cold enough to hold snow into May. Drop down the steep link trail to creek swimming holes for a full loop.",
+        "gearTips": "Grippy approach shoes or hiking boots for boulder hopping, offline maps (zero cell service in the gorge), and light jacket for cold stone crevices.",
+        "secondaryCoords": "",
+        "warning": "Unfenced cliff edges at Canyon Vista and slick rock slots; gravel roads aren't winter plowed.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.86553,
+          41.91192
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-26-salt-springs-old-growth-cascades",
+        "order": 26,
+        "title": "Salt Springs Old-Growth Hemlocks & Fall Brook Cascades",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Gorge & Falls",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "300-to-500-year-old uncut eastern hemlocks reaching 120+ feet • Three terraced Devonian shale waterfalls cutting through Fall Brook Gorge • Historic saline mineral seep that drew early settlers and wildlife",
+        "directions": "From Montrose on US-11/PA-29, drive north on PA-29 for 6.0 mi to Franklin Forks, turn left onto Silver Creek Road, and continue 1.0 mi directly into Salt Springs State Park parking near the historic Wheaton House office (41.91192, -75.86553). Cross the footbridge onto the Fall Brook Trail to climb past all three gorge waterfalls and loop back through the ancient old-growth hemlock grove.",
+        "notes": "Spared from logging since the 1840s near the NY line, this 400-acre park protects 120-ft hemlocks and three stepped shale cascades in Fall Brook Gorge (watch wet edges). Look near the lower meadow for the namesake salty seep.",
+        "gearTips": "Sturdy hiking boots for steep rooty gorge trails, tripod for low-light hemlock waterfall photography, and tick check after walking edge meadows.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3386,
+          41.33598
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-27-sullivan-falls-pigeon-run-sgl13",
+        "order": 27,
+        "title": "Sullivan Falls & Pigeon Run Falls (SGL 13)",
+        "region": "Endless Mountains & Loyalsock",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Game Lands Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Unmarked State Game Lands 13 alternative to crowded Ricketts Glen • Engraved 'Sullivan Falls' boulder pullout on a rough no-winter-maintenance dirt road • 375-ft gorge path plus a short creek bushwhack to Pigeon Run Falls",
+        "directions": "From PA-487 just north of Ricketts Glen State Park in Sullivan County, turn west onto unpaved Sullivan Falls Rd (WARNING: Google Maps and phone GPS often mislabel this dirt road as 'Jamison City Road'). Drive 2.1 mi down the rocky forest road to a small gravel pullout marked by a boulder engraved 'Sullivan Falls' (41.33509, -76.33912). Follow the worn 375-ft path from the upper edge of the pullout down to the brink and scramble the steep bank to stream level; Pigeon Run Falls sits a short woods trek away.",
+        "notes": "Four miles west of crowded Ricketts Glen, Sullivan Falls hides a wide mossy sandstone drop under hemlocks with zero railings or tour buses. Hit April snowmelt or right after a storm when both Sullivan and Pigeon Run Falls roar.",
+        "gearTips": "Grippy lugged boots for the steep rooty bank scramble to the base, offline maps (zero cell service on Sullivan Falls Rd), and mandatory blaze orange during hunting seasons.",
+        "secondaryCoords": "Sullivan Falls engraved-boulder pullout: 41.33509, -76.33912",
+        "warning": "Active SGL 13 (wear orange in hunting season); dirt approach road isn't plowed and ices fast.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.97611,
+          41.18917
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-30-concrete-city-nanticoke",
+        "order": 30,
+        "title": "Concrete City Ghost Village",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Concrete Village",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Twenty 1911 poured-concrete coal company duplexes abandoned in 1924 • Overgrown courtyard lined with birch trees and spray-painted walls • Built by the DL&W Railroad as a 'fireproof' mining compound",
+        "directions": "From I-81 Exit 164 near Nanticoke, follow PA-29 / Middle Road toward the Hanover section of Nanticoke to the corner of Front Street and Hanover Street. Park at the unpaved dirt turnout branching north off Front Street (41.18694, -75.97400) and follow the worn footpath northwest roughly 800 feet through scrub woods directly into the twin rows of concrete ruins.",
+        "notes": "Poured in 1911 as 'fireproof' coal-boss duplexes and abandoned by 1924 over dampness and missing sewers, these rebar-heavy walls even shrugged off dynamite. Stick to exteriors Nov–April before tall weeds, ticks, and poison ivy hide the glass.",
+        "gearTips": "Heavy leather boots (broken glass and rusted nails litter the courtyard), long pants, and wide-angle camera lens; avoid summer undergrowth.",
+        "secondaryCoords": "Front Street dirt turnout parking: 41.18694, -75.97400",
+        "warning": "Verify municipal access notices; stay off crumbling upper floors and watch for cisterns and glass.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.75058,
+          40.96553
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-31-lukes-falls-lehigh-gorge",
+        "order": 31,
+        "title": "Luke's Falls (Lehigh Gorge Backcountry)",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Cascade",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Secluded cascading shale waterfall tumbling right beside the remote Rockport section of Lehigh Gorge • Historic stone canal-era masonry walls along the river corridor • Virtually empty compared to Jim Thorpe",
+        "directions": "From Weatherly, head east on Buck Mountain Road / Rockport Road descending steep switchbacks down into the Lehigh Gorge State Park Rockport Access lot (40.96650, -75.75529). Walk or bike south along the crushed-stone Lehigh Gorge Rail Trail roughly 0.25 mi until you hear the roar of Luke's Run plunging down the mossy canyon wall on your right.",
+        "notes": "Along quiet middle Lehigh Gorge near Rockport, Luke's Falls spills over stacked dark shale steps beside the old rail grade (watch icy switchbacks in winter). Pair with an easy bike ride upstream to stone canal locks and Lehigh Tannery.",
+        "gearTips": "Gravel bike or hiking shoes for the crushed-stone rail trail, waterproof footwear if climbing into the damp creek cove, and windbreaker for cool canyon shade.",
+        "secondaryCoords": "Rockport Access parking lot: 40.96650, -75.75529",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.69161,
+          40.94572
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-32-tank-hollow-overlook-sgl141",
+        "order": 32,
+        "title": "Tank Hollow Overlook (Lehigh River Horseshoe)",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Gorge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Cliffside overlook 600 feet above a tight U-bend of the Lehigh River • Wild State Game Lands 141 dirt-road approach away from resort traffic • Clear sightline down to whitewater rafts and freight trains in the gorge",
+        "directions": "From PA-903 north of Jim Thorpe near Christmans/Albrightsville, turn west onto Behrens Road in Carbon County and park at the State Game Lands 141 gravel lot (40.94148, -75.67255). If the seasonal PGC gate is open, drive 1.0 mi northwest on the rough dirt access road to the trailhead (40.94572, -75.69161); if locked, hike the flat road 1.0 mi and follow the well-worn footpath to the cliff rim.",
+        "notes": "Tank Hollow stares straight down at a tight 180-degree horseshoe bend of the Lehigh River far from resort crowds. Mid-October lights both canyon walls in oak and hickory, and spring dam releases float strings of rafts below.",
+        "gearTips": "Fluorescent blaze orange vest or hat during hunting seasons, sturdy trail shoes for rocky rim ledges, and binoculars to watch trains and rafters far below.",
+        "secondaryCoords": "Behrens Road year-round gate parking: 40.94148, -75.67255",
+        "warning": "Active SGL 141 (blaze orange required in hunting season) with unfenced 600-ft cliff drop-offs.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.64412,
+          41.04981
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-33-hickory-run-boulder-field",
+        "order": 33,
+        "title": "Hickory Run Pleistocene Boulder Field",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Periglacial Boulder Sea",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Flat 16.5-acre Ice Age sandstone boulder sea completely bare of soil or trees • National Natural Landmark largely unchanged for over 20,000 years • Subterranean water audible deep underneath the rocks after rain",
+        "directions": "From I-80 Exit 274 or I-476 Exit 95, take PA-534 into Hickory Run State Park and turn north onto unpaved Boulder Field Road (following brown park signs). Follow this 3.5-mile gravel forest road through birch and hemlock woods directly to the turnaround parking lot bordering the immense rock field (41.04981, -75.64412).",
+        "notes": "This flat 16.5-acre Ice Age sea of Catskill sandstone blocks sits just past the glacial edge—wear sturdy boots for rocking slabs (road closes in winter snow). Walk to the far east end after rain to hear streams rushing underfoot.",
+        "gearTips": "Ankle-supporting hiking boots with grippy rubber soles (avoid flip-flops—sprained ankles happen daily on shifting slabs) and water on hot sunny afternoons when rock radiates fierce heat.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.47878,
+          40.52204
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-34-swatara-devonian-fossil-pit",
+        "order": 34,
+        "title": "Swatara State Park Devonian Fossil Pit (Suedberg)",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Public Fossil Digging Pit",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Legal free public fossil-collecting borrow pit in 375-million-year-old Devonian marine shale • Keep real brachiopods, crinoids, bryozoans, corals, and occasional trilobite fragments • Pairs cleanly with nearby Boxcar Rocks and Rausch Gap",
+        "directions": "From I-81 Exit 100 (PA-443 toward Pine Grove / Suedberg), follow PA-443 into Swatara State Park and turn onto Swopes Valley Rd. Cross Swatara Creek and pull into the Swopes Valley Trailhead parking lot on your right (40.52234, -76.46933). Walk or bike ~0.5 mi southwest along the Bear Hole / Rail Trail corridor following park signage to the open weathered shale cut of the Suedberg Fossil Site (40.52204, -76.47878).",
+        "notes": "One of PA's rare legal dig-and-keep state park fossil pits, exposing a 375-million-year-old seafloor packed with brachiopods, crinoids, and lucky trilobite tails. Bring a hammer and chisel to split fresh shale, best after spring freeze-thaw.",
+        "gearTips": "Estwing rock hammer, flat chisel, ANSI safety goggles (shale chips fly sharp), gardening gloves, newspaper/bags for wrapping specimens, and tick spray.",
+        "secondaryCoords": "Swopes Valley Trailhead lot: 40.52234, -76.46933",
+        "warning": "Wear eye protection for sharp shale splinters, avoid undercut walls, and collect for personal use only.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.59778,
+          40.49944
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-35-rausch-gap-ghost-town-st-anthonys",
+        "order": 35,
+        "title": "Rausch Gap Ghost Town & St. Anthony's Wilderness",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Wilderness Coal Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "1850s anthracite coal and railroad ghost town inside a 44,000-acre roadless valley • Mossy stone foundations, iron furnace traces, and a hilltop pioneer cemetery • Connects to the Appalachian Trail's Rausch Gap Shelter",
+        "directions": "From Dauphin on US-22/322, drive east on PA-443 to Ellendale Forge Road / Stony Creek Road and park at the western State Game Lands 211 Stony Valley Rail Trail lot (or approach from the east via Gold Mine Road). Bike or hike roughly 8.5 mi east along the flat gravel Stony Valley Rail Trail, then climb the signed north spur trail 0.4 mi up Rausch Creek to the foundations, cemetery, and AT shelter (40.49865, -76.60012).",
+        "notes": "Deep in 44,000-acre roadless St. Anthony's Wilderness, Rausch Gap once housed 1,000 miners and roundhouses before flooded mines and the 1945 rail pullout left cellars and 1850s graves. A gravel bike down the flat railbed makes an easy half-day.",
+        "gearTips": "Gravel/mountain bike or backpacking rig, water filter (creek water needs filtration), offline maps, and blaze orange during hunting seasons.",
+        "secondaryCoords": "Appalachian Trail Rausch Gap Shelter: 40.49865, -76.60012",
+        "warning": "Active SGL 211 (wear orange in hunting season), zero cell service, and rattlesnakes on warm stone ruins.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.53006,
+          40.54465
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-36-boxcar-rocks-sgl211",
+        "order": 36,
+        "title": "Boxcar Rocks (High Rocks Quartz Monoliths)",
+        "region": "Anthracite Coal & Lehigh Gorge",
+        "category": "SCENIC",
+        "categoryLabel": "Quartz Rock Labyrinth",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Freestanding Pottsville quartz-conglomerate monoliths lined up like derailed boxcars • Cool narrow cleft alleys and rock overhangs on Sharp Mountain crest • Remote State Game Lands 211 ridge trail",
+        "directions": "From I-78/I-81 near Lickdale, take PA-72 north to PA-443 north past Swatara State Park; 2.1 mi past the PA-443 junction, turn left onto Gold Mine Road and drive 4.4 mi over the mountain to an unmarked gravel pullout on the right beside a gated forest road (40.54454, -76.53569). Walk past the gate 350 yards to the junction (40.54608, -76.53203), turn right onto the narrow pine-needle foot trail, and climb 0.2 mi straight to the rock walls.",
+        "notes": "Locals also call this row of 25-to-40-ft quartz-conglomerate monoliths the Chinese Wall. Standing in parallel alleys atop Sharp Mountain, the slabs offer cool corridors and wide county views—quiet midweek scrambling and bouldering.",
+        "gearTips": "Sturdy grippy boots for scrambling around coarse quartz conglomerate, blaze orange during hunting seasons, and crash pad/chalk only if bouldering responsibly.",
+        "secondaryCoords": "Gold Mine Road gravel parking: 40.54454, -76.53569",
+        "warning": "Active SGL 211 (wear orange in hunting season); 30-ft drops and rattlesnake crevices at the rock bases.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.33923,
+          40.03715
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-37-camp-michaux-wwii-pow-ruins",
+        "order": 37,
+        "title": "Camp Michaux WWII POW Interrogation Camp",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII POW Camp Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Moss-covered concrete foundations of a classified WWII German & Japanese POW interrogation camp • Intact star-shaped fountain, swimming pool, and barracks stairs in oak woods • Originally built as a 1933 CCC forestry camp",
+        "directions": "From the Pine Grove Furnace State Park office on PA-233, drive south on PA-233 for 1.5 mi, then turn right onto Michaux Road (gravel forest road) and climb 1.5 mi to the intersection with Bunker Hill Road. Park at the off-road pullout on the right just past the junction; walk across into the upper gate loop trail winding through concrete foundations, cisterns, and interpretive markers.",
+        "notes": "Tucked in Michaux State Forest, this former 1933 CCC camp quietly interrogated German U-boat crews and Japanese officers from 1943 to 1946. Look along the star-shaped concrete fountain rim for dates carved by POWs beneath the leaves.",
+        "gearTips": "Download the self-guided Cumberland Valley / Michaux historical map offline, wear tick-repellent long pants in summer, and bring a flashlight to inspect cellar walls.",
+        "secondaryCoords": "Michaux Rd / Bunker Hill Rd parking: 40.03729, -77.33845",
+        "warning": "Watch for open foundation pits, sunken cisterns, and rusted metal off the loop; heavy ticks May–Oct.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.2674,
+          40.0322
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-38-pole-steeple-overlook-michaux",
+        "order": 38,
+        "title": "Pole Steeple Quartzite Crag Overlook",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Quartzite Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Sheer white quartzite spire jutting straight out above Laurel Lake • Wide ridge views over Pine Grove Furnace and South Mountain • Steep rocky ridge climb off the Appalachian Trail",
+        "directions": "From I-81 Exit 37 (Newville), follow PA-233 south ~9 mi into Pine Grove Furnace State Park, turn left past Laurel Lake onto Old Railroad Bed Rd, and park in the gravel Pole Steeple Trailhead lot (40.03830, -77.27010). Hike 0.85 mi steeply up the blue-blazed Pole Steeple Trail to the AT junction and scramble onto the white quartzite prow (40.03220, -77.26740). Bonus local stop: drive 0.3 mi past the lot on Old Railroad Bed Rd for a cold roadside spring pipe on the left where locals fill water jugs.",
+        "notes": "Climb this white quartzite crag above Laurel Lake at sunrise before weekend crowds arrive and while fog hugs the hollow. Loop back on the AT for a 4-mi circuit, and spot the cold spring pipe 0.3 mi past the lot (treat before drinking).",
+        "gearTips": "Grippy hiking boots for steep loose quartzite scree on the ascent and descent, plus plenty of water on humid summer mornings.",
+        "secondaryCoords": "Old Railroad Bed Rd Trailhead lot: 40.03830, -77.27010",
+        "warning": "Exposed 50-ft sheer quartzite ledges with no railings; rock turns dangerously slick in rain or frost.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.33054,
+          40.03315
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-39-sunset-rocks-quartzite-ridge",
+        "order": 39,
+        "title": "Sunset Rocks Quartzite Fin & Ridge Scramble",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rocky Ridge Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Knife-edge quartzite fin scramble overlooking the South Mountain highlands • Far quieter than nearby Pole Steeple • Loops cleanly with the Appalachian Trail and Camp Michaux",
+        "directions": "From Pine Grove Furnace State Park on PA-233 near the Appalachian Trail Museum, head west onto gravel Old Shippensburg Road roughly 0.8 mi to the small turnaround parking pullout (40.03872, -77.32441; alternate ridge access off Michaux Road at 40.03172, -77.33661). Cross the road onto the blue-blazed Sunset Rocks Trail, cross the Appalachian Trail, and climb steeply onto the jagged rocky spine of Little Rocky Ridge.",
+        "notes": "Quieter than Pole Steeple, the blue trail climbs a tilted spine of fractured white quartzite fins looking west over Cumberland Valley. Catch the last hour before dusk for golden light on the rock, and carry a headlamp for the hike down.",
+        "gearTips": "Sturdy ankle-supporting boots, headlamp for post-sunset hike out, and offline trail map since intersections with the AT and forest roads can confuse newcomers.",
+        "secondaryCoords": "Old Shippensburg Rd trailhead: 40.03872, -77.32441 | Michaux Rd upper lot: 40.03172, -77.33661",
+        "warning": "Exposed Class 2–3 quartzite scramble—skip when wet or icy and check warm ledges for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.24922,
+          40.06861
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-40-hammonds-rocks-michaux",
+        "order": 40,
+        "title": "Hammonds Rocks Ancient Quartzite Castle",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "SCENIC",
+        "categoryLabel": "Boulder Outcrop & Shelter",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "600-million-year-old stack of 20-foot Cambrian quartzite boulders atop South Mountain • Overhanging rock rooms and shaded climbing faces • Quiet dirt-road ridge stop north of Laurel Lake",
+        "directions": "From Laurel Lake in Pine Grove Furnace State Park, head north on Pine Grove Road / Mountain Creek connectors to climb unpaved Ridge Road into northern Michaux State Forest roughly 3.0 mi north of the lake. Pull into the gravel parking clearing directly adjacent to the massive quartzite monoliths of Hammonds Rocks (40.06861, -77.24922).",
+        "notes": "Six-hundred-million-year-old Cambrian quartzite stacks into 20-ft blocks and narrow overhangs atop South Mountain—check crevices in snake season and skip icy Ridge Rd in winter. Clean faces draw midweek top-ropers and curious scramblers.",
+        "gearTips": "Grippy approach shoes for scrambling smooth top-out ledges, offline Michaux State Forest map, and a light layer for ridge breeze.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.48638,
+          39.93198
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-41-quarry-gap-twin-shelters",
+        "order": 41,
+        "title": "Quarry Gap Twin Shelters (Appalachian Trail)",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry AT Shelters",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Hand-built twin timber shelters widely considered the best-kept camp on the PA Appalachian Trail • Stone courtyard, mountain laurel beds, and cold piped spring • Quiet hemlock hollow north of Caledonia",
+        "directions": "From Caledonia State Park on US-30 between Gettysburg and Chambersburg, drive north on PA-233 for 1.8 mi, turn right onto Greenwood Road, and park near the Quarry Gap Road / Greenwood Road forest gate or the Hosack Run trailhead lot. Hike roughly 2.0 mi north via Hosack Run / Locust Gap connector paths onto the white-blazed Appalachian Trail to reach the hidden double-shelter clearing (39.93198, -77.48638).",
+        "notes": "Kept spotless by PATC volunteers, twin facing timber AT shelters share a stone breezeway, wooden swing, springbox, and tent pads—leave bunks for May–July thru-hikers and use the bear pole. Mid-June brings peak mountain laurel bloom.",
+        "gearTips": "Water filter for the cold piped spring, bear hang line for the provided bear pole, sleeping pad, and lightweight stove.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.36403,
+          39.87479
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-42-wind-cave-pequea-tectonic",
+        "order": 42,
+        "title": "Wind Cave (Cold Cave) Tectonic Fissure",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Tectonic Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest tectonic fault-fissure cave in the eastern United States • Natural refrigeration blowing chilly 40°F–50°F drafts straight out of bedrock cracks • Rugged Clark Nature Preserve ravine overlooking Susquehanna Gorge",
+        "directions": "From Lancaster, take PA-324 south toward Pequea near the Susquehanna River, then follow local roads south to the end of House Rock Road in Pequea to the Lancaster Conservancy Clark Nature Preserve parking lot (39.87479, -76.36403). Follow the blazed preserve trails roughly 0.6 mi down toward the steep river bluffs to the wide dark mouth of Wind Cave cut into the schist cliff face.",
+        "notes": "Formed when metamorphic slabs fractured and slumped toward the Susquehanna Gorge, the East's largest tectonic cave blows chilly 40°F–50°F drafts on hot August days. Locals once called it Cold Cave because ice lasted inside into July.",
+        "gearTips": "Helmet, two independent headlamps per person, rugged knee-protecting long pants, sticky-soled boots, and light fleece layer for the chilly interior.",
+        "secondaryCoords": "Clark Nature Preserve / House Rock Rd lot: 39.87570, -76.36650",
+        "warning": "Wild unlit cave with tight jagged squeezes and loose rock—never cave alone and leave winter bats alone.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.33862,
+          39.86363
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-43-tucquan-glen-rhododendron-gorge",
+        "order": 43,
+        "title": "Tucquan Glen Rhododendron Gorge & Cascades",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "WATERFALL",
+        "categoryLabel": "Dark Gorge & Cascades",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep schist gorge lined with 20-foot rosebay rhododendrons • Series of mossy boulder cascades dropping toward the Susquehanna River • Rugged Conestoga Trail creek-hopping loop",
+        "directions": "From PA-372 east of the Norman Wood Bridge near Holtwood, turn north onto River Road and drive roughly 2.8 mi along the Susquehanna bluff to the small signed Lancaster Conservancy gravel lots for Tucquan Glen on the right (39.86363, -76.33862). Follow the orange-blazed Conestoga Trail / yellow loop trail straight up the dark hemlock ravine hopping creek boulders past multiple stepped waterfalls.",
+        "notes": "One of southeastern PA's wildest ravines, funneling Tucquan Creek under 20-ft rosebay rhododendrons. Arrive early on weekends before the tiny River Rd slots fill up; late April carpets the lower cove in wild trillium.",
+        "gearTips": "Grippy waterproof trail shoes for slick schist roots and stream crossings, trekking poles for steep switchbacks, and early arrival for tight River Road parking.",
+        "secondaryCoords": "",
+        "warning": "Steep, slick creek crossings flash-flood rapidly in heavy rain; stay sharp crossing active river rail tracks.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.34468,
+          39.84566
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-44-kellys-run-pinnacle-overlook",
+        "order": 44,
+        "title": "Kelly's Run Gorge & Pinnacle Overlook",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Loop & Cliff Vista",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "350-foot rocky cliff overlook above the narrowest gorge stretch of the Susquehanna • Technical creek-hopping loop up Kelly's Run ravine • Exposed schist outcrops and frequent bald eagle updrafts",
+        "directions": "From PA-372 near Holtwood, turn north onto Street Road / Old Holtwood Road and park at the Kelly's Run Nature Preserve trailhead lot near 101 Street Road (39.84066, -76.31640). Hike the strenuous 3.6-mile loop climbing out of the rocky Kelly's Run stream gorge via the orange-blazed Conestoga Trail straight onto the cliff ledges of Pinnacle Overlook (39.84566, -76.34468).",
+        "notes": "Skip driving straight to the Pinnacle lot and hike up fern-lined Kelly's Run ravine instead, hopping riffles before topping out 350 ft above the Holtwood Dam narrows. Bald eagles and hawks glide right past the cliff edge.",
+        "gearTips": "Waterproof lugged boots for repeated rocky creek crossings, trekking poles for steep descent into the ravine, and binoculars for eagle spotting.",
+        "secondaryCoords": "Kelly's Run trailhead parking: 39.84066, -76.31640",
+        "warning": "Slick rocky creek crossings swell fast in rain; stay back from unfenced cliffs below the Pinnacle deck.",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3291,
+          39.8135
+        ]
+      },
+      "properties": {
+        "id": "pa-ag-45-lock-12-canal-holtwood-kilns",
+        "order": 45,
+        "title": "Lock 12 Historic Canal & Holtwood Stone Lime Kilns",
+        "region": "Michaux & Susquehanna Riverlands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Canal Lock & Stone Kilns",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "1839 cut-stone lock chamber of the Susquehanna & Tidewater Canal • Mossy twin stone lime kilns back up Anderson Run • Direct trailhead for the rocky Mason-Dixon Trail river gorge",
+        "directions": "Cross the Susquehanna River westbound on PA-372 over the Norman Wood Bridge into York County, then immediately turn right onto River Rd. Drive 0.25 mi north to the Lock 12 Historic Area parking lot on the right (39.81350, -76.32910). Inspect the massive cut-stone 1839 canal lock prism right off the lot, then follow the blue-blazed Mason-Dixon Trail a few hundred yards up Anderson Run to the tall twin masonry lime kilns and mill ruins.",
+        "notes": "Built in 1839 to float anthracite barges toward the Chesapeake, Lock 12 retains crisp hand-cut stone walls—keep off the dry masonry. Walk a few hundred yards up Anderson Run to see twin stone lime kilns tucked in rhododendrons.",
+        "gearTips": "Sturdy hiking shoes if continuing north along the rocky Mason-Dixon Trail toward Urey Overlook and Otter Creek; bring a flashlight to inspect the brick kiln firing arches.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Pennsylvania)",
+        "stateCode": "pa"
+      }
+    }
+  ]
+}

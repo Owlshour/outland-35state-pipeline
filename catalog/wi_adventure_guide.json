@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "wi_adventure_guide",
+  "metadata": {
+    "title": "Outland Wisconsin Adventure Guide",
+    "stateCode": "wi",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Wisconsin",
+    "regions": [
+      "Apostle Islands, Bayfield & Penokee",
+      "Driftless Area, Baraboo & Kickapoo",
+      "Northwoods & Chequamegon-Nicolet",
+      "Door Peninsula & Niagara Escarpment",
+      "Central Sands & Black River"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.03632,
+          46.90931
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-01-meyers-beach-sea-caves",
+        "order": 1,
+        "title": "Meyers Beach Mainland Sea Caves",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Sea & Ice Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 1",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Wave-cut red sandstone arches & sea caves by kayak • 4.5-mi cliff-top Lakeshore Trail • Rare frozen winter ice caves",
+        "directions": "From Cornucopia on the Bayfield Peninsula, drive 4.0 mi east on WI-13 and turn left (north) onto Meyers Beach Rd. Follow Meyers Beach Rd 0.5 mi to the National Park Service parking lot and kayak launch ($5 daily NPS fee). Paddle 1.2 mi northeast along the sheer sandstone shoreline (calm weather only) or hike the 4.5-mi round-trip Lakeshore Trail perched directly above the arches.",
+        "notes": "Mainland sea caves carved into Devils Island sandstone along the Apostle Islands. Paddle at dawn or late afternoon on glass-calm water, or check NPS in deep winters — on rare cold years the shelf ice locks up solid enough to walk right inside.",
+        "gearTips": "Sea kayak (14+ ft with bulkheads and spray skirt) plus wetsuit/drysuit for summer paddling, or microspikes and wind shell for cliffside hiking; check NPS sea-cave/ice-cave advisories daily.",
+        "secondaryCoords": "Meyers Beach NPS lot: 46.88442, -91.04871",
+        "warning": "Cold water and cave waves turn deadly fast; skip paddling in >1-ft swells or unapproved lake ice.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.85782,
+          46.69321
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-02-houghton-falls-gorge",
+        "order": 2,
+        "title": "Houghton Falls Sandstone Gorge SNA",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "WATERFALL",
+        "categoryLabel": "Sandstone Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Short red-sandstone gorge that opens onto the Lake Superior bluff • Seasonal falls dropping into a mossy pool • Old quarry chisel marks and small wave-cut caves along the shore",
+        "directions": "From WI-13 in Washburn, drive 3.4 mi north toward Bayfield, then turn right (east) onto Houghton Falls Rd and continue 0.4 mi to the gravel State Natural Area parking lot on the left. Walk 0.6 mi east through white birch and hemlock down into the mossy brownstone gorge all the way to the Lake Superior bluff rim.",
+        "notes": "Quiet State Natural Area north of Washburn that most Bayfield traffic zooms past. The falls run best in April melt or after hard rain; by midsummer it's a cool, fern-lined slot opening onto a wave-cut ledge ideal for lunch and freighter watching.",
+        "gearTips": "Grippy trail shoes for damp mossy sandstone steps, camera tripod for gorge light rays, and binoculars for scanning freighters and waterfowl on Chequamegon Bay.",
+        "secondaryCoords": "Lake Superior gorge mouth: 46.69285, -90.84892",
+        "warning": "Unfenced cliffs drop straight into cold water at trail's end; keep kids and dogs back from edges.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.12062,
+          46.83421
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-03-lost-creek-falls",
+        "order": 3,
+        "title": "Lost Creek Walk-Behind Waterfall",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "8-ft falls you can step behind without getting soaked • Cedar boardwalk through hemlock wetland • Freezes into a small ice cave in February",
+        "directions": "From Cornucopia, drive 1.5 mi west on WI-13 and turn left (south) onto Klemik Rd (well-graded gravel) for 0.8 mi until you spot the yellow-gated ATV/hiking trail crossing on the left (alternatively approach from Trail Drive south of town off County Rd C). Park neatly on the gravel shoulder without blocking the gate and hike 1.5 mi east across two creek bridges to the signed side path dropping into the falls alcove.",
+        "notes": "Lost Creek drops 8 ft over an undercut red sandstone ledge with room to duck behind the water and stay mostly dry. Best flow and lush green hit in early June, and deep winter freezes it into a quiet snowshoe ice cave locals love.",
+        "gearTips": "Waterproof boots (side trail gets slick clay mud after rain), bug repellent in early summer, and microspikes if visiting during winter freeze-up.",
+        "secondaryCoords": "Klemik Rd gated trailhead: 46.83885, -91.14192",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.46361,
+          46.73302
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-04-orienta-falls-dam-gorge",
+        "order": 4,
+        "title": "Orienta Falls & Failed Hydro Dam Gorge",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Dam Ruins & Gorge Falls",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Remains of a 1924 hydro dam knocked out by the 1985 flood • Red-sandstone Iron River gorge with stepped cascades • Steep, slick clay path down that keeps most people up top",
+        "directions": "From Port Wing on WI-13, drive 4.5 mi west toward Herbster/Superior and turn left (south) onto Orienta Falls Rd. Drive 1.1 mi south until the gravel road swings sharply left and dead-ends at a small unmarked Wisconsin DNR pullout. Take the steep, unmaintained clay footpath down the ravine wall to the Iron River.",
+        "notes": "A 1924 hydro dam stood here until 1985 floods blew out the spillway. Today rusted gates, broken concrete piers, and a low sea-lamprey barrier sit inside the red-sandstone Iron River gorge, with spring steelhead running right through the ruins.",
+        "gearTips": "Aggressive lugged boots or trekking poles (wet red Superior clay turns instantly into grease), dry bag, and fly rod during spring/fall Lake Superior tributary salmonid runs.",
+        "secondaryCoords": "Orienta Falls Rd DNR pullout: 46.73415, -91.46582",
+        "warning": "Slick red-clay descent with protruding rebar and jagged concrete below; stay off the wet spillway apron.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.89804,
+          46.35162
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-05-morgan-falls-st-peters-dome",
+        "order": 5,
+        "title": "Morgan Falls & St. Peter's Dome",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Dome & Falls",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Tall, thin falls sliding down a granite face (usually listed around 70–80 ft) • Bare granite dome with a long view north to Lake Superior • Two good stops on one Chequamegon NF hike",
+        "directions": "From Mellen, drive 9.6 mi north on WI-13, turn left (west) onto Ashland County Hwy C for 5.8 mi to the T-intersection with Ashland-Bayfield Rd (Forest Rd 199), then turn left (south) for 3.8 mi to the USFS Morgan Falls parking lot on the left (or approach 4.2 mi south on FR 199 from County Hwy E). Hike 0.6 mi to Morgan Falls, then climb another 1.2 mi steeply up the North Country Trail spur to St. Peter's Dome.",
+        "notes": "Two-for-one in the Penokee hills: Morgan Falls slides 70–80 ft down a granite wall into a hemlock bowl, then the trail climbs to bald St. Peter's Dome. On clear mornings you can spot Chequamegon Bay and the Apostles 30 miles north.",
+        "gearTips": "USFS day-use fee ($5 cash or America the Beautiful pass), sturdy boots for slick roots and steep timber staircases, and binoculars for scanning Lake Superior.",
+        "secondaryCoords": "Morgan Falls lower veil (USGS): 46.34717, -90.91630",
+        "warning": "Unfenced granite ledges on St. Peter's Dome turn slick in rain or frost; FR 199 isn't plowed in winter.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.61738,
+          46.30078
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-06-mount-whittlesey-berkshire-mine",
+        "order": 6,
+        "title": "Mount Whittlesey & Berkshire Mine Ridge",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Ridge & Mine Ruins",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,873-ft Penokee Range high point with old lookout tower footings • Moss-covered iron-exploration pits along the ridge • Rough forest tracks — hike the last stretch if your rig isn't built for it",
+        "directions": "From Mellen, drive east on WI-77 into the Town of Morse along the iron-rich spine of the Penokee Range and watch for marked forest/ATV access tracks branching south toward Mount Whittlesey and the historic Berkshire Tower site (roughly 2.5 mi southeast of Mellen). Low-clearance vehicles should park near the lower gravel staging spur and hike 1.4 mi up the rocky grade to the summit ledges.",
+        "notes": "Steep Penokee iron-range ridge above the Bad River valley dotted with vanished lookout tower footings and early-1900s iron test trenches. Open ironstone outcrops serve up wide ridge views you'll usually have all to yourself.",
+        "gearTips": "High-clearance 4WD with skid plates if driving upper rocky grades (otherwise hike in), offline Iron/Ashland County forest parcel maps, and sturdy hiking boots around loose ironstone rubble.",
+        "secondaryCoords": "WI-77 Mellen east access corridor: 46.32285, -90.64814",
+        "warning": "Rough 4WD tracks shared with OHVs; watch for hidden prospect pits and verify private parcel lines.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.50755,
+          46.39781
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-07-wren-falls-backcountry",
+        "order": 7,
+        "title": "Wren Falls Backcountry Gorge",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote 4WD Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "15-ft chute on the Tyler Forks River in dark Precambrian rock • Rough 1.4-mi root-and-mud two-track off Casey Sag Rd • Free primitive campsite right above the falls",
+        "directions": "From US-2 west of Hurley, turn south onto WI-169 for 5.5 mi, then turn left (east) onto Vogues Rd (graded gravel) and drive 3.6 mi to the sharp hairpin junction with Casey Sag Rd. Look for the narrow dirt two-track heading south marked with a small Wren Falls sign; drive 1.4 mi in a high-clearance 4WD (taking the right fork near the end) or park at the junction and hike in to the canyon rim.",
+        "notes": "Wren Falls stays uncrowded because the rough last mile eats low cars. Down in dark Precambrian bedrock, the Tyler Forks squeezes through a 15-ft chute right beside a free primitive campsite and the North Country Trail.",
+        "gearTips": "High-clearance 4WD/AWD with recovery gear if you drive the two-track, serious bug spray in June, and a stove and hammock if you're staying the night by the river.",
+        "secondaryCoords": "Vogues Rd / Casey Sag hairpin pullout: 46.41284, -90.51492",
+        "warning": "Final 1.4-mi two-track has deep mud holes, roots, and tight turnaround room; hike in if it's wet.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.52912,
+          46.46112
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-08-potato-river-falls",
+        "order": 8,
+        "title": "Potato River Two-Tier Gorge Falls",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "WATERFALL",
+        "categoryLabel": "Two-Tier Canyon Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Two-tier falls, about 90 ft total, in a deep hemlock canyon • 200-plus wooden steps down to the lower falls • Cheap rustic county campsites at the top",
+        "directions": "From Hurley, drive 15.0 mi west on US-2 to Gurney, turn left (south) onto WI-169 for 2.8 mi, then turn right (west) onto Potato River Falls Rd. Follow this quiet blacktop/gravel spur 1.5 mi to its dead-end turnaround loop inside Potato River County Park. Take both the short Upper Falls trail and the steep 200-step Lower Falls staircase into the gorge.",
+        "notes": "Locals call this northern Wisconsin's best waterfall outside Copper Falls, with a fraction of the crowd. Upper Falls drops 40 ft and Lower Falls tumbles another 50 down volcanic steps; grab a cheap top-loop campsite to hear the river all night.",
+        "gearTips": "Camera tripod and neutral-density filter for silky dual-cascade exposures, grippy boots for damp timber stairs, and cash for the honor-box county camping fee.",
+        "secondaryCoords": "Park loop & rustic campground: 46.46015, -90.52784",
+        "warning": "Steep wooden stairs ice over October–April; stay off wet mossy bedrock along the 90-ft gorge rim.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.57861,
+          46.93806
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-09-stockton-island-quarry-bay",
+        "order": 9,
+        "title": "Stockton Island Quarry Bay & Singing Sands",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Island Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Boat-only island with 1890s brownstone quarry remains • 'Singing sands' at Julian Bay that squeak underfoot • Backcountry campsites on an island with a lot of black bears",
+        "directions": "Accessible exclusively by water taxi, private seaworthy vessel, or multi-day sea-kayak expedition from Bayfield (Little Sand Bay or Bayfield City Dock off WI-13). Run roughly 10 to 12 nautical miles northeast across Lake Superior to the protected NPS Quarry Bay dock or Presque Isle dock on Stockton Island. Hike the 1.2-mi Quarry Trail and Tombolo Trail connecting the ruined quarry pits to Julian Bay.",
+        "notes": "Largest of the commonly camped Apostles. Behind Quarry Bay sit 1890s iron rails and hand-cut brownstone blocks; walk the tombolo to Julian Bay where dry quartz sand squeaks underfoot. Bears are bold here, so lock up every crumb.",
+        "gearTips": "Reserved NPS Apostle Islands backcountry camping permit (Recreation.gov), bear-proof storage (use NPS island bear lockers religiously), water filter, and marine VHF radio.",
+        "secondaryCoords": "Bayfield City Dock water taxi launch: 46.81082, -90.81345",
+        "warning": "Dense black bear population—use lockers; open Lake Superior crossings need seaworthy craft.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.93742,
+          47.00331
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-10-sand-island-lighthouse",
+        "order": 10,
+        "title": "Sand Island 1881 Brownstone Lighthouse",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Island Lighthouse",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "1881 sandstone lighthouse on an outer island • Shortest Apostle crossing — 2.5 mi from Little Sand Bay • Old Norwegian fishing-camp remains at East Bay",
+        "directions": "From Bayfield, drive 13.0 mi northwest via WI-13 and County Hwy K / Little Sand Bay Rd to the Little Sand Bay NPS Visitor Center and boat ramp. Launch a sea kayak or seaworthy boat for the 2.5-mi open-water crossing to East Bay dock on Sand Island, then hike the 2.0-mi boardwalk-and-forest Lighthouse Trail north to the wave-battered red brownstone tower at Lighthouse Point.",
+        "notes": "Built in 1881 from island-quarried sandstone and automated in 1921. East Bay still holds weathered Norwegian fishing cabins and old crib docks, and if you paddle around to the west shore you'll find quiet sea caves of your own.",
+        "gearTips": "Sea kayak with drysuit/wetsuit (Lake Superior stays near 50°F even in July), VHF marine radio, dry bags, and sturdy hiking boots for damp boardwalk planks.",
+        "secondaryCoords": "Little Sand Bay NPS boat ramp: 46.94452, -90.88514",
+        "warning": "Exposed 2.5-mi open Lake Superior crossing; check NOAA wind forecasts and skip recreational kayaks.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.64139,
+          43.41806
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-11-parfreys-glen-gorge",
+        "order": 11,
+        "title": "Parfrey's Glen Quartzite Gorge SNA",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "WATERFALL",
+        "categoryLabel": "Quartzite Slot Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Wisconsin's first State Natural Area (1952) • 100-ft gorge with purple quartzite boulders stuck in the sandstone walls • Creek walk that ends at a small falls",
+        "directions": "From Baraboo, drive 4.5 mi south on WI-113 (passing Devil's Lake South Shore), turn left (east) onto Sauk County Hwy DL for 2.2 mi, and turn left (north) into the signed Parfrey's Glen State Natural Area parking lot. Hike 0.8 mi upstream along the wooden boardwalk and rocky streambed directly into the narrow, cool sandstone-and-quartzite chasm.",
+        "notes": "Wisconsin's first State Natural Area cuts a cool slot through the Baraboo Hills, its sandstone walls studded with ancient purple quartzite beach cobbles. Rare northern plants cling to the damp rock; arrive early on weekends to beat the lot fill-up.",
+        "gearTips": "WI State Park vehicle admission sticker (required at SNA lot), grippy waterproof hiking sandals or trail shoes for shallow creek crossings, and arrive before 8 AM on weekends.",
+        "secondaryCoords": "County Hwy DL SNA parking lot: 43.41382, -89.63915",
+        "warning": "Stay in the creek bed off fragile mossy walls, and skip the narrow gorge in heavy storms.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.79111,
+          43.45278
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-12-pewits-nest-slot-canyon",
+        "order": 12,
+        "title": "Pewit's Nest Sandstone Slot Canyon",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "WATERFALL",
+        "categoryLabel": "Sandstone Slot Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "30–40 ft sandstone slot gorge cut by glacial meltwater • Named for an 1840s machinist's cliff-side workshop • Rim overlooks only — gorge floor is closed and patrolled",
+        "directions": "From West Baraboo, take WI-136 west 1.2 mi, turn left (south) onto Sauk County Hwy W for 1.5 mi, then turn left onto Pewits Nest Rd for 0.6 mi to the dedicated SNA parking lot on the left (WI State Park vehicle sticker required; zero parking allowed on County Hwy W—vehicles are ticketed/towed). Walk 0.3 mi along the designated upland rim path to the fenced overlooks.",
+        "notes": "Skillet Creek carves a tight sandstone slot named for an 1840s machinist's cliff-crack workshop. Hit it early on a weekday after rain or snowmelt when water churns through the potholes and the small lot still has space.",
+        "gearTips": "WI State Park vehicle admission sticker (mandatory), grippy shoes for damp rim paths, camera with polarizing filter, and leave food/beverages in the car (prohibited inside the SNA).",
+        "secondaryCoords": "Pewits Nest Rd SNA lot: 43.45085, -89.79242",
+        "warning": "Gorge floor, wading, and Hwy W parking are strictly fined after fatalities; stay behind rim fences.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.81417,
+          43.40361
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-13-baxters-hollow-canyon",
+        "order": 13,
+        "title": "Baxter's Hollow Coldwater Canyon SNA",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "SCENIC",
+        "categoryLabel": "Pristine Quartzite Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest unbroken forest block in southern Wisconsin • Cold, clear Otter Creek over purple quartzite boulders • Quiet alternative to Devil's Lake",
+        "directions": "From the Wisconsin River bridge in Sauk City, drive 7.5 mi northwest on US-12 past the former Badger Army Ammunition Plant grounds to Sauk County Hwy C. Turn left (west) onto County Hwy C for 1.8 mi, then turn right (north) onto Stones Pocket Rd (narrow winding forest road) and drive 1.6 mi directly into Baxter's Hollow to small signed roadside TNC/SNA pullouts.",
+        "notes": "The quiet counterpart to Devil's Lake ten miles east, protecting southern Wisconsin's largest unbroken forest. Cold Otter Creek tumbles over purple quartzite beneath hemlock and yellow birch; there's no formal trail, so just wander the creek banks.",
+        "gearTips": "Wading sandals or creek-ready trail runners, binoculars for rare forest songbirds in May/June, and tick repellent.",
+        "secondaryCoords": "Stones Pocket Rd south pullout: 43.39530, -89.79880 | Forest Dr north lot: 43.40990, -89.81840",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.93111,
+          43.34806
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-14-leland-natural-bridge",
+        "order": 14,
+        "title": "Leland Natural Bridge & Paleo Rockshelter",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Shelter",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Wisconsin's largest natural sandstone arch (about 25 ft high, 35 ft span) • Rock shelter used by people 11,000+ years ago • Small, quiet day-use park",
+        "directions": "From Sauk City, drive 10.5 mi west on US-12 / WI-60 to Sauk County Hwy C, then continue 12 mi northwest through Denzer and Leland (or approach 15 mi southwest of Baraboo via County Hwy PF and County Hwy C) directly to the Natural Bridge State Park entrance on County Hwy C. Park at the quiet wooded lot and hike the 1.1-mi loop past the sandstone arch and rockshelter.",
+        "notes": "Wisconsin's largest natural sandstone arch spans 35 ft above an overhang where people camped 11,000+ years ago, just 12 miles from the glacier's edge. It's a short, peaceful walk from the lot; stay behind the rockshelter fence and off the arch.",
+        "gearTips": "WI State Park vehicle admission sticker (self-pay kiosk), hiking boots for the rocky 2.5-mi Whitetail Ridge extension loop, and flashlight to examine sandstone bedding layers from the walkway.",
+        "secondaryCoords": "County Hwy C park lot: 43.34712, -89.93345",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.60056,
+          43.34889
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-15-gibraltar-rock-overlook",
+        "order": 15,
+        "title": "Gibraltar Rock Sheer Cliff Overlook SNA",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "OVERLOOK",
+        "categoryLabel": "200-Foot Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft sandstone cliff above Lake Wisconsin • On the Ice Age Trail • South-facing ledge, good at sunset",
+        "directions": "From Lodi, drive 3.5 mi northwest on WI-113 toward the Merrimac Ferry, turn left (west) onto Columbia County Hwy V for 2.2 mi, then turn right (north) onto County Hwy V / Gibraltar Rock Rd for 0.8 mi to the Ice Age Trail / Gibraltar Rock County Park parking lot on the east side. Hike 0.7 mi uphill along the yellow-blazed Ice Age Trail to the flat sandstone summit rim.",
+        "notes": "Rising to 1,240 ft along the Ice Age Trail, this south-facing sandstone bluff looks wide across Lake Wisconsin, the Baraboo Hills, and Driftless farms. Turkey vultures ride the updrafts right off the ledge—pack a headlamp for sunset.",
+        "gearTips": "Sturdy shoes for steep gravel switchbacks, headlamp for walking out after sunset, and wind jacket for the exposed cliff crest.",
+        "secondaryCoords": "Gibraltar Rock Rd trailhead lot: 43.34425, -89.60342",
+        "warning": "Sheer 200-ft sandstone drop-offs; stay behind the stone overlook barrier and skip the cliff rim in ice.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.81431,
+          43.23972
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-16-ferry-bluff-overlook",
+        "order": 16,
+        "title": "Ferry Bluff & Cactus Bluff SNA",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "OVERLOOK",
+        "categoryLabel": "Riverway Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "300-ft bluff straight over the Wisconsin River sandbars • Prickly pear cactus on neighboring Cactus Bluff • Closed Dec 1–Mar 31 for wintering bald eagles",
+        "directions": "From Sauk City, drive 5.0 mi west along WI-60 parallel to the Wisconsin River and turn left (south) onto Ferry Bluff Rd (single-lane gravel track). Follow Ferry Bluff Rd 1.1 mi south to the small gravel parking turnaround near Honey Creek. Cross the small footbridge and climb the steep 0.6-mi path up to Ferry Bluff's riverside summit.",
+        "notes": "Named for an 1840s river crossing, this 300-ft bluff looks straight down onto Lower Wisconsin River sandbars. Follow the back ridge 0.3 mi to Cactus Bluff, where native prickly pear blooms yellow in late June.",
+        "gearTips": "Trekking poles for the steep eroded gravel ascent, binoculars for spotting eagles and river paddlers below, and bug spray in low Honey Creek wetlands.",
+        "secondaryCoords": "Ferry Bluff Rd gravel lot: 43.24215, -89.81682",
+        "warning": "Closed Dec 1–Mar 31 for wintering bald eagles; watch sheer bluff drops and poison ivy.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.06004,
+          43.19502
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-17-spring-green-wisconsin-desert",
+        "order": 17,
+        "title": "Spring Green Preserve ('Wisconsin Desert')",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "SCENIC",
+        "categoryLabel": "Cactus Sand Dunes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Sand blowouts and prickly pear cactus in southern Wisconsin • Six-lined racerunner lizards, antlions, and rare prairie species • Steep dry-prairie bluff with a valley view",
+        "directions": "From the junction of US-14 and WI-23 just north of Spring Green, drive 0.5 mi north on WI-23, turn right (east) onto Jones Rd for 0.75 mi, then turn left (north) onto Angelo Lane directly to the Nature Conservancy / DNR trailhead parking lot. Hike north across the sandy blowout dunes and up the steep dry goat-prairie bluff.",
+        "notes": "Locals call this sun-baked sand prairie under south-facing bluffs the 'Wisconsin Desert,' with summer sand topping 110°F. Stick to the sandy paths to spot antlion pits, prickly pear, and darting racerunner lizards, then climb the bluff for valley views.",
+        "gearTips": "Closed-toe boots or gaiters (prickly pear spines pierce soft sandals effortlessly), sun hat, extra water, and binoculars for soaring hawks along the upper ridge.",
+        "secondaryCoords": "Angelo Lane TNC trailhead: 43.19124, -90.05618",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.62751,
+          43.59567
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-18-kickapoo-valley-la-farge-dam",
+        "order": 18,
+        "title": "Kickapoo Valley Reserve & La Farge Dam Tower",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Dam & Backcountry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Unfinished 1970s Army Corps dam tower standing dry in the valley • Old highway bridges and farm sites from the buyout • 8,600 acres with walk-in and paddle-in campsites",
+        "directions": "From Viroqua, drive 16.0 mi east on WI-82 to La Farge, then head 1.5 mi north on WI-131 directly to the Kickapoo Valley Reserve Visitor Center (S3661 WI-131) to pick up a trail map and $5 daily pass (or backcountry camping permit). Walk or bike 1.0 mi down Corps Rd / Old 131 to the unfinished La Farge Dam control tower rising beside the meandering Kickapoo River.",
+        "notes": "The Army Corps bought out 140 farms in the 1960s before halting this reservoir in 1975, leaving a dry concrete outlet tower stranded in the woods. Now co-managed with the Ho-Chunk Nation, it's 8,600 acres of quiet sandstone river bluffs.",
+        "gearTips": "KVR annual/daily recreation pass, canoe or kayak to float past sheer hemlock-draped sandstone cliffs and abandoned Old 131 bridges, and headlamp for hiking out.",
+        "secondaryCoords": "Bridge 12 Kickapoo canoe launch: 43.62845, -90.60122",
+        "warning": "Don't climb the fenced dam tower; the Kickapoo floods fast, and camping needs a KVR permit.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.30625,
+          44.02121
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-19-van-loon-seven-bridges",
+        "order": 19,
+        "title": "Van Loon Wildlife Area — McGilvray Seven Bridges",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Swamp Bridges",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "p. 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Five surviving 1905–08 bowstring truss bridges out in the Black River bottoms • Old wagon causeway across flooded silver-maple sloughs • No cars past the lot",
+        "directions": "From Holmen on US-53, drive north ~3.5 mi until the 4-lane narrows to 2 lanes, turn left onto Old Highway 93 to its end, then turn right onto Amsterdam Prairie Rd for 0.5 mi to the Van Loon Wildlife Area / McGilvray Rd lot on the left (N8327 Amsterdam Prairie Rd; 44.02121, -91.30625). Hike west directly down the raised 1890s earthen wagon causeway across the bottomland sloughs and historic iron bridges.",
+        "notes": "Built 1905–1908 across the Black River bottoms and abandoned in the 1950s, five steel bowstring truss bridges still link this quiet wagon causeway through silver-maple sloughs. Most folks turn back at bridge two—keep walking.",
+        "gearTips": "Waterproof muck boots during spring high water, heavy mosquito spray June–August, binoculars for wood ducks and prothonotary warblers, and orange vest during fall hunting seasons.",
+        "secondaryCoords": "Amsterdam Prairie Rd / US-53 turnoff (0.5 mi E): 44.02180, -91.29620",
+        "warning": "Causeway floods in storms; wear blaze orange in hunting season and watch sunny abutments for rattlers.",
+        "sourceCredit": "Outland Backcountry Research — Wisconsin",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.67408,
+          43.86365
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-20-elroy-sparta-tunnel-3",
+        "order": 20,
+        "title": "Elroy-Sparta 1873 Tunnel #3 (3/4-Mile Rock Bore)",
+        "region": "Driftless Area, Baraboo & Kickapoo",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1873 Pitch-Black Rail Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "p. 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "3,810-ft (0.72-mi) 1873 railroad tunnel, pitch black in the middle • Original timber doors and springs dripping off the ceiling • Stays around 50°F even in July",
+        "directions": "Park at the Norwalk Trailhead off WI-71 (101 Railroad St, Norwalk; 43.89880, -90.62850) or Sparta Trailhead (111 Milwaukee St, Sparta; 43.94420, -90.81250); WI State Trail Pass required for cyclists (walking is free). Hike or bike roughly 3.5 mi southwest from Norwalk on the old Chicago & North Western grade to the stone portal of Tunnel #3.",
+        "notes": "Blasted through sandstone in 1873, this 3,810-ft tunnel stays ~50°F with spring water dripping overhead. Steam-era watchmen swung massive timber doors shut after every winter train so it wouldn't freeze—pack a real light and light jacket.",
+        "gearTips": "Bright headlamp or handlebar light (mandatory—the center is pitch black), waterproof rain shell for dripping ceiling springs, light fleece even in August, and WI State Trail Pass if biking ($5 daily / $25 annual).",
+        "secondaryCoords": "Norwalk Rail Trailhead lot: 43.89880, -90.62850 | Sparta HQ Trailhead: 43.94420, -90.81250",
+        "warning": "Closed Nov 1–Apr 30 for heavy icicles; walk bikes through the slick, pitch-black 3/4-mi bore.",
+        "sourceCredit": "Outland Backcountry Research — Wisconsin",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.19541,
+          45.45088
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-21-timms-hill-highpoint",
+        "order": 21,
+        "title": "Timm's Hill (Wisconsin State Highpoint)",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Wisconsin's high point at 1,951 ft • Climbable observation tower above the treetops • Connects to the 10-mi Timm's Hill Trail and the Ice Age Trail",
+        "directions": "From WI-13 in Ogema (Price County), drive 6.0 mi east on WI-86, then turn right (south) onto Price County Hwy C for 1.2 mi to Rustic Rd 62 / Timm's Hill Rd. Follow the winding woodland park road 0.8 mi (gates open May–Oct, 7:30 AM–9:30 PM) to the park lot and hike 0.25 mi uphill to the summit tower. In winter (Nov–Apr), the park road is unplowed—park legally at the Ring School Rd & County Hwy RR junction and snowshoe/hike in.",
+        "notes": "Wisconsin's 1,951-ft highpoint tops a wooded glacial moraine above Bass Lake, with 30-mile fall-color views from the observation tower (the gate closes to cars in winter, open on snowshoes). Hike south on the Timm's Hill Trail to beat the quick-photo crowd.",
+        "gearTips": "Binoculars, windbreaker for the open top platform of the wooden tower, and trail map if tackling the connecting ridge loop down to Bass Lake.",
+        "secondaryCoords": "Bass Lake lower trailhead lot: 45.44812, -90.19945",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.56441,
+          45.29057
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-22-cathedral-pines-sna",
+        "order": 22,
+        "title": "Cathedral Pines Old-Growth Sanctuary",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "SCENIC",
+        "categoryLabel": "Virgin White Pine Grove",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Old-growth white pine and hemlock over 140 ft tall • Great blue heron rookery way up in the canopy • Saved from the 1900s logging by one family",
+        "directions": "From WI-32 in Lakewood (Oconto County), drive 2.5 mi north on WI-32, turn left (west) onto Archibald Lake Rd for 0.8 mi, then turn right (north) onto Cathedral Dr (Forest Rd 2121) and continue 0.4 mi to the small Chequamegon-Nicolet National Forest parking pullout on the right. Walk 0.5 mi into the quiet hushed grove.",
+        "notes": "One of Wisconsin's last uncut white pine and hemlock stands, spared because lumberman John Holt's wife Lucy refused to let crews log her favorite picnic grove. Visit in May–June when great blue herons nest 120 ft overhead sounding like dinosaurs.",
+        "gearTips": "Binoculars for viewing the canopy heron rookery, wide-angle lens, and mosquito repellent under the deep damp hemlock shade.",
+        "secondaryCoords": "Cathedral Dr trailhead pullout: 45.29101, -88.56665",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.46444,
+          45.21361
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-23-mountain-ccc-fire-tower",
+        "order": 23,
+        "title": "Mountain 1935 CCC Fire Lookout Tower",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "OVERLOOK",
+        "categoryLabel": "Climbable 100-Ft Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1935 CCC fire tower, the last climbable one in the Chequamegon-Nicolet • 100 ft of steel stairs up to the cab • 360° view of Nicolet forest and lakes",
+        "directions": "From WI-32 in Mountain (Oconto County), drive 2.5 mi north on WI-32 / Old 32 Rd toward Lakewood, then turn east onto Mountain Tower Rd (Forest Rd 2106) and climb the steep winding 0.4-mi gravel hill directly to the USFS parking lot at the tower base. Open seasonally May 1 through November 1 daily from 8:00 AM to sunset.",
+        "notes": "Built by the CCC in 1935 and cared for by local volunteers, this is the last Forest Service fire tower you can legally climb in the entire Chequamegon-Nicolet. Pair it with Hagar Mountain's granite outcrop 3 miles east.",
+        "gearTips": "Closed-toe shoes with strong tread, windbreaker for the open cab breeze, and binoculars (best light arrives in the final hour before sunset in early October).",
+        "secondaryCoords": "Hagar Mountain granite spur (3 mi east): 45.20083, -88.41028",
+        "warning": "Gated closed Nov 1–Apr 30; climb the 100-ft steel stairs at your own risk and vacate in wind or lightning.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.29004,
+          45.83121
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-24-lasalle-falls-pine-river",
+        "order": 24,
+        "title": "LaSalle Falls & Pine River Granite Canyon",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "WATERFALL",
+        "categoryLabel": "Wild River Gorge Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "20-ft drop into a narrow granite gorge on the Pine River • State-designated Wild River • 1-mi hike through hemlock and white pine",
+        "directions": "From US-2 in Florence, drive 9.0 mi south on Florence County Hwy N, turn right (west) onto County Hwy C for 1.9 mi, then turn right (north) onto LaSalle Falls Rd (gravel forest track) and follow it 2.5 mi to the designated gravel trailhead lot on the north side. Hike 1.0 mi north through quiet hemlock woods down to the Pine River gorge ledges.",
+        "notes": "Protected since 1965 as a state Wild River, the Pine squeezes through dark granite and drops 20 ft into a churning bowl. Big tilted rock slabs downstream make an ideal lunch perch while whitewater boaters portage around the drop.",
+        "gearTips": "High-traction boots for steep roots and smooth wet river granite, bug spray, and canoe/kayak gear if launching an overnight Wild River float.",
+        "secondaryCoords": "LaSalle Falls Rd trailhead lot: 45.82074, -88.28718",
+        "warning": "Unfenced wet granite gorge ledges and deadly plunge-pool hydraulics—never swim directly beneath the falls.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.93333,
+          45.68333
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-25-long-slide-falls-pembine",
+        "order": 25,
+        "title": "Long Slide Falls & Pike River Gorge",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "WATERFALL",
+        "categoryLabel": "50-Foot Bedrock Slide Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft slide down dark fractured rock — tallest falls in northeastern Wisconsin • Smalley Falls just down the path • Combine with Twelve Foot Falls for a Marinette County loop",
+        "directions": "From Pembine in northern Marinette County, drive 5.5 mi north on US-141, turn right (east) onto Morgan Park Rd following brown Waterfall Tour signs for 1.6 mi, then turn right onto Long Slide Rd to the dead-end county park parking area ($5 Marinette County day fee). Walk 0.25 mi down the rocky pine-needle path to the roaring gorge.",
+        "notes": "Instead of a clean ledge drop, the South Branch Pemebonwon tears down a 50-ft fractured dark-rock slide. Smalley Falls sits a short stroll downstream, and Twelve Foot Falls County Park is close enough to hit all three in one afternoon.",
+        "gearTips": "Marinette County park day pass ($5 honor box), lugged hiking boots for slick wet granite, and tripod for high-water spring snowmelt photography.",
+        "secondaryCoords": "Twelve Foot Falls wild river combo: 45.58121, -88.13401",
+        "warning": "Unfenced cliffs and lethal high-water currents—drownings have occurred here; never wade near the chute.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.07917,
+          45.92583
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-26-round-lake-logging-dam",
+        "order": 26,
+        "title": "Round Lake 1878 Timber Logging Dam",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1878 Timber Logging Dam",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Restored 1878 log-crib logging dam in the Chequamegon NF • Big timber sluice gates used for spring log drives • Smith Rapids covered bridge 5 mi away",
+        "directions": "From Fifield on WI-13, drive 20.0 mi east along WI-70 through Chequamegon-Nicolet National Forest, turn left (north) onto Forest Rd 144 for 2.0 mi, then turn right (east) onto Forest Rd 535 directly to the Round Lake Logging Dam parking area. Walk the 0.5-mi timber interpretive loop across the massive cribbed sluiceways spanning the South Fork Flambeau River.",
+        "notes": "Restored 1878 timber-crib dam where lumber crews impounded spring snowmelt to flush logs down the South Fork Flambeau. Walk the short loop across the sluice gates, then drive 5 miles west on FR 148 to cross the rare Smith Rapids Covered Bridge.",
+        "gearTips": "Offline Chequamegon National Forest map (minimal cell reception), bug spray, and canoe/kayak to paddle the remote South Fork Flambeau below the dam.",
+        "secondaryCoords": "Smith Rapids Covered Bridge (FR 148): 45.91111, -90.17194",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.9177,
+          46.0849
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-27-project-elf-clam-lake",
+        "order": 27,
+        "title": "Project ELF Submarine Transmitter Corridor",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Navy ELF Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Former U.S. Navy submarine radio site, dismantled 2004 • Two dead-straight 14-mi antenna cuts crossing in the forest • Elk country around Clam Lake",
+        "directions": "From the WI-77 and Ashland County Hwy GG junction in Clam Lake (46.16185, -90.90142), drive SOUTH on County Hwy GG for roughly 5.5 mi through Chequamegon-Nicolet National Forest to the former Navy transmitter site and the Forest Rd 162/164 intersections (near the Ashland/Sawyer County line). Look at the straight antenna corridors from the open public National Forest gravel roads.",
+        "notes": "The Navy ran 76 Hz submarine signals through Wisconsin bedrock here from the 1980s until 2004. Hardware is gone and any small utility yards are fenced, but two dead-straight 14-mi antenna cuts still cross the forest—watch for Clam Lake elk at dusk.",
+        "gearTips": "Offline satellite imagery to spot the giant cross-shaped forest corridors, binoculars for spotting reintroduced wild elk at dusk along County Hwy GG, and full fuel tank.",
+        "secondaryCoords": "Clam Lake WI-77 / County Hwy GG junction: 46.16185, -90.90142",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.30139,
+          46.41778
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-28-rainbow-lake-wilderness",
+        "order": 28,
+        "title": "Rainbow Lake Roadless Wilderness",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Roadless Wilderness Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "6,583-acre federal wilderness with 15 small glacial lakes • Free dispersed camping, no quota permit • North Country Trail runs through it",
+        "directions": "From US-63 in Drummond (Bayfield County), head north on Lake Owen Dr / County Hwy N and follow Chequamegon National Forest gravel roads (such as Forest Rd 223 and Forest Rd 392) 4.0 mi north directly to the Rainbow Lake Wilderness boundary and North Country Trail access pullouts near Tower and Bufo Lakes. Hike in on foot—all motorized and mechanized vehicles are prohibited.",
+        "notes": "Fifteen clear glacial kettle lakes linked by forested ridges and old overgrown logging grades along the North Country Trail. Free dispersed camping anywhere 100 ft off lakes and trails—feels like a mini Boundary Waters with zero permit lottery.",
+        "gearTips": "Lightweight backpack or carry-in solo pack canoe, water filter, bear-hang cord, topographic map/compass, and heavy bug spray in June/July.",
+        "secondaryCoords": "FR 392 / North Country Trail west entry: 46.42015, -91.33482",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.45501,
+          45.95111
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-29-whisker-lake-wilderness",
+        "order": 29,
+        "title": "Whisker Lake Roadless Wilderness",
+        "region": "Northwoods & Chequamegon-Nicolet",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "7,500-acre wilderness on the Brule River (Michigan line) • Carry-in lakes: Riley, Whisker, and the Shallows • Foot traffic only, and very little of it",
+        "directions": "From WI-70 (10 mi west of Florence near Tipler), turn north onto Forest Rd 2150 or continue west to County Hwy A and Forest Rd 2450 along the southern edge of Whisker Lake Wilderness. Park at the small unmarked trailhead pullout off WI-70 (roughly 12 mi west of Florence) and hike 1.2 mi north along narrow primitive trails to Riley and Whisker Lakes.",
+        "notes": "Tucked against the U.P. line on the Brule River, this may be Wisconsin's least-visited federal wilderness. Faint trails, no bridges over boggy outlets, and free dispersed camping—carry a compass, expect wet boots in spring, and enjoy total quiet.",
+        "gearTips": "Compass and USGS topo quad (trails are lightly blazed and easily overgrown), waterproof boots for cedar swamp crossings, bear-proof food canister, and water filter.",
+        "secondaryCoords": "WI-70 south trailhead pullout: 45.93245, -88.46182",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.98611,
+          45.26528
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-31-newport-europe-bay-dark-sky",
+        "order": 31,
+        "title": "Newport State Park — Europe Bay Dark-Sky Camps",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Dark-Sky Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Wisconsin's only wilderness state park and a certified Dark Sky Park • 16 hike-in campsites along Lake Michigan • 11 mi of cobble shoreline",
+        "directions": "From Ellison Bay near the tip of Door County, drive 2.5 mi north on WI-42, turn right (east) onto County Hwy NP (Newport Rd) for 1.8 mi directly into Newport State Park (475 County Rd NP). Park at Lot 3 or the Hotz Trailhead (north unit near Europe Bay Rd) and backpack 1.0 to 3.5 mi to reserved primitive shoreline campsites.",
+        "notes": "Five miles from Sister Bay's ice cream lines yet zero drive-in camping—just cedar woods, old dunes, and 11 miles of Lake Michigan cobble shore. On clear autumn nights at Europe Bay, the Milky Way blazes and auroras sometimes appear.",
+        "gearTips": "WI State Park sticker + reserved backpack campsite permit, red-light headlamp to preserve dark-sky night vision, sturdy backpacking gear, and tripod for astrophotography.",
+        "secondaryCoords": "Newport Park office & main lot: 45.23501, -86.99417",
+        "warning": "All 16 sites are hike-in (1–3.5 mi) with no water or power, and Lake Michigan winds chill nights fast.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.81944,
+          45.41778
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-32-rock-island-wilderness-outpost",
+        "order": 32,
+        "title": "Rock Island Car-Free Wilderness Outpost",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Car-Free Island Outpost",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 32",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "No cars, no bikes, two ferries to get there • 1920s stone boathouse and 1836 Pottawatomie Lighthouse • 5-mi loop around dolomite cliffs and cobble beaches",
+        "directions": "Drive to the very tip of Door County on WI-42 to Northport Pier, board the 30-minute Washington Island car ferry across Death's Door passage, drive 9.0 mi north across Washington Island to Jackson Harbor, and catch the small passenger-only Karfi ferry (May–October) 10 minutes across the channel directly to Rock Island's stone Viking Boathouse dock.",
+        "notes": "Two ferries and a ban on cars and bikes keep Chester Thordarson's former estate wonderfully quiet. Peek at his Viking-carved furniture in the stone boathouse, hike to 1836 Pottawatomie Lighthouse—Wisconsin's oldest—and camp steps from the lake.",
+        "gearTips": "Pack everything on your back (no cars, bicycles, or stores on the island), cash/card for both ferries, reserved WI State Park campsite permit, and sturdy boots for rocky shoreline trails.",
+        "secondaryCoords": "Jackson Harbor Karfi ferry dock: 45.40215, -86.85182",
+        "warning": "No groceries, fuel, or medical help on the island; seasonal Karfi ferry cancels in gales.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.06351,
+          45.29272
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-33-door-bluff-headlands",
+        "order": 33,
+        "title": "Door Bluff Headlands Raw Escarpment",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "OVERLOOK",
+        "categoryLabel": "Unmarked Cliff Headland",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "250 acres of undeveloped escarpment forest • No visitor center, no restrooms, unmarked trails • 150-ft dolomite cliffs over Death's Door",
+        "directions": "From WI-42 in Ellison Bay, turn north onto Garrett Bay Rd and drive 3.0 mi toward the rugged northwestern tip of the Door Peninsula. Turn left onto Door Bluff Park Rd (12900 Door Bluff Park Rd) and follow it to its gravel dead-end turnaround. Follow faint unmarked woodland footpaths west toward the dolomite bluff rim and pebble shore below.",
+        "notes": "While Cave Point and Peninsula draw the crowds, this raw 250-acre county park runs wild out toward Death's Door strait. Twisted white cedars centuries old cling sideways out of the boulder-strewn escarpment cliffs.",
+        "gearTips": "Offline GPS topo map (trails are unmarked and fork through dense cedar woods), rugged boots for talus boulders, and wind shell for brisk Green Bay gusts.",
+        "secondaryCoords": "Door Bluff Park Rd gravel dead-end: 45.29112, -87.05845",
+        "warning": "Undeveloped 150-ft dolomite cliffs with no railings and hidden rock fissures; watch your footing near the rim.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.08722,
+          45.06944
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-34-toft-point-boreal-sna",
+        "order": 34,
+        "title": "Toft Point Boreal Old-Growth Peninsula SNA",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "SCENIC",
+        "categoryLabel": "Unlogged Boreal Point",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Never-logged white pine, hemlock, and spruce • Bare limestone shelves at the lake edge • 2.5-mi round trip, much quieter than the Ridges",
+        "directions": "From WI-57 in Baileys Harbor, turn east onto Ridges Rd (just north of town) and drive 1.1 mi east to Point Dr; continue straight onto the narrow gravel Toft Point lane for 0.8 mi to the small public parking lot at the closed wooden gate. Walk 1.2 mi east down the grassy two-track past mossy stone foundation ruins all the way to the wave-washed limestone point.",
+        "notes": "Danish immigrant Thomas Toft and his daughter Emma turned away resort developers into her 90s to save this peninsula. An easy 2.5-mi walk (foot traffic only, no pets) winds past old stone foundations and never-logged pines to bare limestone lake shelves.",
+        "gearTips": "Mosquito spray for damp inland cedar stretches, binoculars for migrating warblers and diving ducks off the point, and sturdy shoes for uneven cobblestone beach walking.",
+        "secondaryCoords": "Gated Toft Point Rd parking lot: 45.07045, -87.10112",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.28944,
+          44.15917
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-35-high-cliff-lime-kilns",
+        "order": 35,
+        "title": "High Cliff 1856 Stone Lime Kiln Ruins",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1856 Lime Kiln Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone lime kilns from the 1850s–1950s quarry days • 200-ft escarpment cliffs over Lake Winnebago • Effigy mounds on the bluff top",
+        "directions": "From US-10 / WI-114 east of Menasha on the northeastern corner of Lake Winnebago, turn south onto WI-55 for 1.8 mi, then turn right (west) onto High Cliff Rd (N7630 State Park Rd, Sherwood) directly into High Cliff State Park. Park at the lower marina / Lime Kiln Trailhead lot and walk the 1.2-mi Lime Kiln Trail looping past the fenced stone kilns and up the cliff face.",
+        "notes": "Workers quarried escarpment dolomite here from the 1850s to 1950s and shipped burned lime across Lake Winnebago by boat. Ferns sprout from the weathered stone kilns today, quarry drill marks line the cliffs, and panther effigy mounds top the bluff.",
+        "gearTips": "WI State Park vehicle admission sticker, sturdy hiking boots for the rocky Red Bird / Escarpment cliff loop, and camera for golden-hour light across Lake Winnebago.",
+        "secondaryCoords": "Upper Cliff Effigy Mounds lot: 44.16412, -88.28815",
+        "warning": "Stay outside the chain-link fences around crumbling kiln masonry and watch footing on loose escarpment talus.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.93945,
+          44.42486
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-36-fonfereks-glen-falls",
+        "order": 36,
+        "title": "Fonferek's Glen Dolomite Arch & Falls",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "WATERFALL",
+        "categoryLabel": "Escarpment Falls & Arch",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft falls off the Niagara Escarpment • Natural dolomite arch in the gorge wall • Silurian fossils in the rock",
+        "directions": "From I-43 Exit 178 southeast of Green Bay (Town of Ledgeview), drive south on Elm View Rd as it curves naturally into Dutchman Rd (Brown County Hwy MM) to 2825 Dutchman Rd. Turn onto Memory Lane to reach the small county conservancy trailhead lot. Walk 0.25 mi down the designated gravel overlook path to the waterfall and dolomite gorge rim.",
+        "notes": "Tucked unexpectedly among farm fields southeast of Green Bay, Bower Creek plunges 30 ft off the Niagara Escarpment right beside a natural dolomite arch. Hit it in April or after a big rain—by late summer it shrinks to a trickle.",
+        "gearTips": "Free admission (no sticker required), grippy closed-toe shoes, telephoto/wide lenses for photographing the natural arch from the built overlook, and plan exit before dusk (automatic gates lock at sunset).",
+        "secondaryCoords": "Memory Lane trailhead parking: 44.42645, -87.93982",
+        "warning": "Gates lock automatically at dusk with zero street parking allowed; stay on overlooks above fractured cliffs.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -87.77511,
+          44.28668
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-37-cherney-maribel-karst-caves",
+        "order": 37,
+        "title": "Cherney Maribel Karst Caves",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "SCENIC",
+        "categoryLabel": "Dolomite Karst Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Escarpment cliff line full of small caves and rock shelters • Springs, sinkholes, and Staircase Cave • Volunteer-led tours into the gated caves",
+        "directions": "From I-43 Exit 164 (Maribel / Two Rivers), drive 0.4 mi east on WI-147, then turn right (south) onto Manitowoc County Hwy R for 1.8 mi directly to Cherney Maribel Caves County Park (15401 County Rd R, Maribel). Park at the shaded blufftop lot and take the stone staircase straight down the Niagara Escarpment cliff line along the West Twin River.",
+        "notes": "Quiet Manitowoc County park packed with Silurian reef-dolomite crevices, rock shelters, and cold springs. The deeper caves (Cooperstown, Tartarus, New Hope) are bat-gated, with Wisconsin Speleological Society volunteers leading periodic tours.",
+        "gearTips": "Bright headlamp for peering into public surface rock shelters (plus helmet/knee pads if joining scheduled speleological society guided cave tours), and muddy-trail boots.",
+        "secondaryCoords": "Lower West Twin River cliff trail: 44.28512, -87.77645",
+        "warning": "Deep caves are tour-only; burned 'Hotel Hell' ruins next door are private—do not trespass.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.58213,
+          43.64666
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-38-oakfield-ledge-sna",
+        "order": 38,
+        "title": "Oakfield Ledge Niagara Escarpment SNA",
+        "region": "Door Peninsula & Niagara Escarpment",
+        "category": "SCENIC",
+        "categoryLabel": "Escarpment Crevices & Crags",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft dolomite cliff split by deep crevices • Northern ferns in cool cracks in the rock • Escarpment outcrop most people don't know about",
+        "directions": "From US-151 south of Fond du Lac, head west on Fond du Lac County Hwy B into Oakfield. From the junction of County Hwys B and Y south of Oakfield, drive south on County Hwy B for 3.2 mi, then turn east (left) onto Breakneck Rd for 0.6 mi to the small DNR State Natural Area gravel lot at the top of the hill near W8471 Breakneck Rd (just west of Center Line Rd). Follow the rugged footpath straight into the fractured 40-ft dolomite ledges.",
+        "notes": "Proof the Niagara Escarpment isn't just a Door County feature: a 40-ft dolomite wall above the Horicon basin where massive split-off blocks form narrow, cool shaded corridors filled with delicate walking ferns.",
+        "gearTips": "Sturdy ankle-supporting boots for jagged mossy talus boulders, headlamp for inspecting deep rock fissures, and bug repellent in the humid shaded lower woods.",
+        "secondaryCoords": "County Hwy B & Breakneck Rd turnoff: 43.64580, -88.59410",
+        "warning": "Deep vertical rock crevices hide under autumn leaves—watch every step along the upper ledge and keep kids close.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.82131,
+          44.28002
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-39-castle-mound-butte",
+        "order": 39,
+        "title": "Castle Mound Cambrian Sandstone Butte",
+        "region": "Central Sands & Black River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sandstone Mesa Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "180-ft sandstone mound rising out of the jack-pine flats • Was an island in Glacial Lake Wisconsin • Rocky trail to a lookout",
+        "directions": "From I-94 Exit 116 at Black River Falls, drive 1.5 mi southeast on US-12 / WI-27 to the signed Castle Mound Recreation Area entrance inside Black River State Forest (W10325 US-12). Park at the day-use lot near the campground contact station and hike the steep 1.1-mi Castle Mound Trail climbing rock steps straight up the western sandstone prow.",
+        "notes": "A 180-ft Cambrian sandstone butte rising out of jack-pine flats—once an island in Glacial Lake Wisconsin. A rocky forest trail climbs past weathered stone towers and red pines to a wide lookout across Black River State Forest.",
+        "gearTips": "WI State Park vehicle admission sticker, lugged boots for loose sandy rock ledges, and stop at the contact station if picking up a free Black River State Forest backcountry camping permit.",
+        "secondaryCoords": "Castle Mound Campground trailhead: 44.28412, -90.82784",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.72301,
+          44.29002
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-40-wazee-lake-mine-pit",
+        "order": 40,
+        "title": "Wazee Lake 355-Foot Flooded Iron Mine Pit",
+        "region": "Central Sands & Black River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "355-Ft Flooded Mine Pit",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "355 ft deep — Wisconsin's deepest inland lake, in an old taconite pit • Very clear water, popular with divers • Red rock benches and a non-motorized loop trail",
+        "directions": "From Black River Falls, drive 5.8 mi east on WI-54, turn right (south) onto Brockway Rd for 0.8 mi, then turn left onto E. Wazee Lake Rd directly into Wazee Lake Recreation Area (N6302 Brockway Rd). Pay the small Jackson County day fee and walk the 3.4-mi shoreline loop trail or Sherwood Point scuba access stairs.",
+        "notes": "Groundwater flooded this Jackson County taconite pit after mining ended in 1982, creating Wisconsin's deepest inland lake. Scuba divers explore the submerged benches and gear; everyone else enjoys the quiet rim trail or motor-free paddling.",
+        "gearTips": "Jackson County Recreation Area day pass, scuba/snorkel gear or kayak (gas motors strictly prohibited), and binoculars for loons and ospreys.",
+        "secondaryCoords": "Sherwood Point diver entry lot: 44.29315, -90.72884",
+        "warning": "Benches drop sharply into cold 355-ft water near shore; wear PFDs paddling and dive only if trained.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.61679,
+          44.21458
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-41-black-river-pigeon-creek-backcountry",
+        "order": 41,
+        "title": "Black River State Forest & Pigeon Creek Backcountry",
+        "region": "Central Sands & Black River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Permitted Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "68,000 acres of jack-pine barrens, sandstone mounds, and cranberry bogs • Free dispersed backpack camping with a permit • Elk, wolves, and Karner blue butterflies",
+        "directions": "From I-94 Exit 128 at Millston, drive 2.0 mi northeast via Jackson County Hwy O and N. Settlement Rd directly to Pigeon Creek Campground and Trailhead (N3998 N. Settlement Rd). For true dispersed interior backpack camping, obtain a free WI DNR special backpack camp permit online or at the Castle Mound station, park overnight in a trail lot, and hike at least 1 mile in.",
+        "notes": "Few folks realize you can camp free off-trail across 68,000 acres of jack-pine barrens, cranberry bogs, and sandstone mounds with a DNR permit. Visit in September to hear the reintroduced elk herd bugling across the flowages.",
+        "gearTips": "Free WI DNR Black River backpack camping permit + park vehicle sticker for overnight lot parking, water filter (high iron/tannin flowage water), compass/offline map, and tick spray.",
+        "secondaryCoords": "East Fork remote river camp access: 44.33185, -90.61492",
+        "warning": "Free backpack camping needs a DNR permit (camp 1+ mi from cars, outside SNAs); wear orange in fall.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.8804,
+          43.87386
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-42-quincy-bluff-mesa-sna",
+        "order": 42,
+        "title": "Quincy Bluff & Wetlands Remote Mesa SNA",
+        "region": "Central Sands & Black River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Sand-Plain Mesa",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft sandstone bluff above 10,000 acres of wetland • Another old Glacial Lake Wisconsin island • Sandhill cranes, sedge meadows, wolf tracks",
+        "directions": "From WI-13 south of Friendship (at White Creek), turn west onto Adams County Hwy H for 2.5 mi through White Creek, turn right (north) onto 16th Ave for 0.4 mi, turn left (west) onto Evergreen Ave for 0.5 mi, then turn right (north) onto 16th Dr and follow the sandy backroad 2.4 mi to the gravel SNA/TNC parking lot on the east side. Hike east 1.2 mi up onto the narrow rocky mesa.",
+        "notes": "Another ancient Glacial Lake Wisconsin island, rising 200 ft above 10,000 acres of tamarack swamp and sedge meadow. No visitor center or nearby pavement means you can often walk the whole 2-mile crest hearing only sandhill cranes.",
+        "gearTips": "Waterproof boots (approach trails cross wet sandy wetland margins), bug spray, binoculars for sandhill cranes and harriers, and tick repellent.",
+        "secondaryCoords": "16th Drive gravel trailhead lot: 43.86742, -89.88804 | Lone Rock pillar (1 mi NE): 43.88552, -89.86671",
+        "warning": "Unfenced crumbly sandstone cliff edges, no cell signal on sandy backroads, and seasonal wetland hunting.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.81778,
+          44.00167
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-43-roche-a-cri-petroglyphs",
+        "order": 43,
+        "title": "Roche-A-Cri Ancient Petroglyphs & Butte",
+        "region": "Central Sands & Black River",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Butte & Rock Art",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft sandstone butte rising out of the sand plain • Indigenous petroglyphs and pictographs at the base • Summit stairway CLOSED since an Oct 2024 fire",
+        "directions": "From Friendship (Adams County), drive 2.0 mi north on WI-13 directly to the Roche-A-Cri State Park entrance on the east side (1767 WI-13). Park at the Chickadee Rock / Mound lot (open May–October; in winter park at the Czech Ave winter lot and walk 1.0 mi) and follow the boardwalk to the rock-art alcove and surrounding pine-barren base trails (note: Mound Trail and 303-step summit stairway remain closed after the Oct 2024 wildfire).",
+        "notes": "Voyageurs used this 300-ft sandstone fin as a plains landmark. A boardwalk at the base views ancient thunderbird and canoe petroglyphs beside 1800s settler names; while the burned stairs stay closed, pair it with roadside Ship Rock on WI-21.",
+        "gearTips": "WI State Park vehicle admission sticker, binoculars to inspect detailed upper pictographs from the boardwalk, and pair with roadside Ship Rock pillar on WI-21.",
+        "secondaryCoords": "Ship Rock sandstone pillar (WI-21 east): 44.02525, -89.67512",
+        "warning": "Summit stairs and Mound Trail remain closed after the Oct 2024 fire—obey barriers; don't touch art.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.73264,
+          44.47357
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-44-levis-trow-mound-ridge",
+        "order": 44,
+        "title": "Levis-Trow Mound Sandstone Ridge & Shelters",
+        "region": "Central Sands & Black River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ridge & Crags",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Two 300-ft sandstone mounds in the Clark County Forest • Rock shelters, overhangs, and slickrock ridges • Hikes on weekdays, mountain bikers on weekends",
+        "directions": "From Black River Falls, drive 18.0 mi northeast via US-12/WI-27 and WI-95 toward Neillsville (or from I-94 via County Hwys E, K, and J), turning south onto Fisher Ave directly to the Levis-Trow Mound Trailhead (N1589 Fisher Ave, Neillsville). Pay the $5 Clark County trail fee at the trailhead chalet and hike or bike the rugged Goat Dance / Cliffs trails climbing up onto the sandstone crown.",
+        "notes": "Twin 300-ft sandstone mounds in Clark County Forest lined with rock shelters, slickrock ridges, and pines. Mountain bikers flock here on weekends, but weekdays let hikers explore the quiet overhangs and back ridges nearly alone.",
+        "gearTips": "Mountain bike or aggressive trail shoes (sandstone slabs get sandy and steep), $5 Clark County day trail pass, plenty of water, and pair with rustic camping 5 miles south on County Rd J.",
+        "secondaryCoords": "N1589 Fisher Ave trailhead chalet: 44.47612, -90.73585",
+        "warning": "Shared technical mountain-bike trails—yield on blind climbs and watch unfenced cliff drops on Trow Mound.",
+        "sourceCredit": "Outland Adventure Guide (Wisconsin)",
+        "stateCode": "wi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.90605,
+          46.66682
+        ]
+      },
+      "properties": {
+        "id": "wi-ag-45-sprague-1903-artesian-well",
+        "order": 45,
+        "title": "The Sprague 1903 Flowing Artesian Well & Bay Springs",
+        "region": "Apostle Islands, Bayfield & Penokee",
+        "category": "SCENIC",
+        "categoryLabel": "Artesian Coffee-Water Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "p. 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Free-flowing artesian well running nonstop since 1903 • Local stop for filling water jugs • More artesian wells across the bay in Ashland",
+        "directions": "From WI-13 (W Bayfield St) on the west side of Washburn, turn south/east toward Chequamegon Bay onto 8th Ave W and follow it to Lakeview Dr right at the entrance to Thompson's West End Park (46.66682, -90.90605). Pull up beside the flowing pipe to fill jugs. For more, Maslowski Beach Well is off US-2 W in Ashland (46.58340, -90.92061).",
+        "notes": "Cold sandstone-aquifer water has poured nonstop from this Washburn pipe since 1903—even in subzero January (watch for winter ice glaze around the apron). Locals fill jugs here before heading to the Chequamegon or Meyers Beach.",
+        "gearTips": "Clean 1-to-5-gallon water jugs (wide mouths fill fast under the steady pipe stream) and filter/treat untreated groundwater if desired; pair with a quiet sunset walk along West End Park's red-rock shoreline.",
+        "secondaryCoords": "Maslowski Beach US-2 Artesian Well (Ashland): 46.58340, -90.92061 | Prentice Park Wells: 46.57972, -90.92656",
+        "warning": "",
+        "sourceCredit": "Outland Backcountry Research — Wisconsin",
+        "stateCode": "wi"
+      }
+    }
+  ]
+}

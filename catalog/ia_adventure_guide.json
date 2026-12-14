@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "ia_adventure_guide",
+  "metadata": {
+    "title": "Outland Iowa Adventure Guide",
+    "stateCode": "ia",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — Iowa",
+    "regions": [
+      "Driftless / Northeast Bluffs & Ice Caves",
+      "Maquoketa / Eastern Caves & Mines",
+      "Loess Hills / West",
+      "Central Des Moines River / Ledges",
+      "Southern / Shimek / Stephens Forest"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.78417,
+          43.31056
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-01-decorah-ice-cave",
+        "order": 1,
+        "title": "Decorah Ice Cave State Preserve",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Ice Cave & Karst",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Largest known ice cave in eastern North America • Coats its limestone walls in solid ice from March into August • Reversed seasonal airflow traps winter cold inside the bluff",
+        "directions": "From US-52 on the northwest side of Decorah, take IA-9 east into town, turn north on College Dr, and follow Quarry St / Ice Cave Rd toward Dunning's Spring Park (43.31247, -91.79043). NOTE: Ice Cave Rd is closed indefinitely to vehicle through-traffic—park in the designated gravel lots near Dunning's Spring / Ice Cave Rd closure barricade and walk ~0.4 mi east along the closed river road before climbing the steep stone steps 0.2 mi up to the limestone crevice.",
+        "notes": "Trapped winter air freezes spring seep water across these dolomite walls even on 90°F summer days—peak ice runs May–July before thawing dry in fall. Stop 0.4 mi west on Ice Cave Rd for Dunning's Spring, a quick 200-ft cliffside cascade.",
+        "gearTips": "Bright headlamp, lug-soled boots for slick wet limestone and icy floor ledges, and a light fleece even in July.",
+        "secondaryCoords": "Dunning's Spring Park & gravel lot: 43.31247, -91.79043 | Ice Cave Rd pullout: 43.31330, -91.78349",
+        "warning": "Slick rock and ice coat the low floor; duck as the ceiling drops and skip tight rear cracks.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.83488,
+          43.35525
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-02-malanaphy-springs-falls",
+        "order": 2,
+        "title": "Malanaphy Springs State Preserve",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Spring Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold karst spring pouring straight out of a mossy dolomite bluff • Multi-tier travertine waterfall dropping into the Upper Iowa River • Quiet 1-mi wooded river-bottom footpath",
+        "directions": "From Decorah, take College Dr north onto Pole Line Rd (County Rd W20) for 2.3 mi, then turn north (right) onto Bluffton Rd and continue 1.1 mi to the small gravel pullout on the east side of the road just south of the Upper Iowa River bridge (43.34492, -91.84260). Hike east along the narrow singletrack hugging the river corridor for 0.9 mi, climbing a short muddy switchback up to the limestone springhead and falls.",
+        "notes": "Cold 47°F karst spring water pours straight out of a mossy bluff over travertine ledges into the Upper Iowa River. An easy 1-mi river-bottom walk (skip right after big floods) brings late-April wildflowers and a frozen ice column in midwinter.",
+        "gearTips": "Waterproof hiking boots for slick riverbank mud, trekking poles for the steep final scramble to the upper spring mouth, and bug spray in summer.",
+        "secondaryCoords": "Bluffton Rd gravel trailhead lot: 43.34492, -91.84260",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.94786,
+          43.43432
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-03-coldwater-spring-resurgence",
+        "order": 3,
+        "title": "Coldwater Spring & Cave Resurgence",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Artesian Cave Spring",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Submerged resurgence of Iowa's longest cave (17+ miles mapped) • Cold turquoise spring boil below a 60-ft dolomite bluff • Wild brook and brown trout in Cold Water Creek",
+        "directions": "From the US-52 and IA-9 junction west of Decorah, drive north on US-52 for 12.0 mi to Burr Oak and turn west (left) onto County Rd A18 for 5.0 mi. Turn south (left) on 288th Ave for 1.5 mi, then east (left) onto Cold Water Creek Rd for 0.5 mi to the Cold Water Creek Wildlife Area entrance. Turn north down the steep, rocky gravel lane to the creekside lot and hike the short footpath upstream to the bluff.",
+        "notes": "Divers discovered Iowa's longest cave (17+ miles) by swimming this turquoise spring siphon in 1967. The cave stays gated for permitted science teams, but the 60-acre preserve is open, with wild trout holding in clear pools below the bluff.",
+        "gearTips": "High-clearance vehicle recommended for the steep rocky DNR access lane when wet; wading boots and polarized sunglasses if fishing or scouting the spring boil.",
+        "secondaryCoords": "Cold Water Creek WMA upper access: 43.44146, -91.95489",
+        "warning": "Never enter or dive the gated cave siphon—strictly closed; stay inside public preserve lines.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.93467,
+          43.42156
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-04-chimney-rock-upper-iowa",
+        "order": 4,
+        "title": "Chimney Rock & Upper Iowa Palisades",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "SCENIC",
+        "categoryLabel": "River Bluffs & Spires",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft eroded Galena limestone spires along the Upper Iowa • Classic Driftless canoe/kayak stretch under sheer bluffs • Primitive county river access and launch",
+        "directions": "From Decorah, head northwest on Pole Line Rd (County Rd W20) for 2.3 mi, turn right onto Bluffton Rd (continuing on W20) for 9.5 mi to the tiny hamlet of Bluffton. Just north of Bluffton, turn west onto Chimney Rock Rd and follow the winding gravel valley road 1.4 mi along the Upper Iowa River to the public county park access and launch beneath the limestone palisades.",
+        "notes": "Named for 100-ft limestone spires weathered free from the palisade wall. The Kendallville-to-Malanaphy float is Iowa's premier canyon paddle—go in early October when sugar maples glow and the summer tubing crowds vanish.",
+        "gearTips": "Canoe or river kayak with dry bag for viewing the spires from water level; climbing gear only on approved public sections after verifying private cliff parcels.",
+        "secondaryCoords": "Bluffton Upper Iowa bridge access: 43.40302, -91.91182",
+        "warning": "River floods fast with log strainers after storms; stay on public banks off private farmland.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.24111,
+          43.16194
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-05-yellow-river-fire-tower-paint-creek",
+        "order": 5,
+        "title": "Yellow River Forest — Fire Tower & Paint Creek",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Tower & Backcountry",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Iowa's only standing historic steel fire lookout tower • 25+ miles of steep Driftless ridge-and-hollow trails • Hike-in primitive backpack camps along Big Paint Creek",
+        "directions": "From Marquette on the Mississippi River, take IA-76 north for 8.6 mi to County Rd B25 (State Forest Rd) and turn east (right) following brown forest signs for 3.2 mi past Forest Headquarters (729 State Forest Rd) into the Paint Creek Unit. Turn north onto gravel Fire Tower Rd and climb the ridge 0.9 mi to the small clearing and trailhead beneath the lookout.",
+        "notes": "Iowa's only standing steel fire tower (1962) marks an 8,900-acre Driftless forest packed with real vertical. Self-register at the kiosk for free backpack camps along Big Paint Creek and hike Brown's Hollow past trout streams and limestone overhangs.",
+        "gearTips": "Water filter for Big Paint Creek, topographic offline map (trails fork frequently on logging grades), and orange vest during fall deer and turkey seasons.",
+        "secondaryCoords": "Paint Creek Headquarters: 43.15500, -91.24333",
+        "warning": "Climbing the locked fire tower is prohibited; active hunting area, and roads rut in thaw.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.16414,
+          42.99629
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-06-pikes-peak-bridal-veil-point-ann",
+        "order": 6,
+        "title": "Pikes Peak — Bridal Veil Falls & Point Ann Ridge",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "WATERFALL",
+        "categoryLabel": "Bluff Hollow Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Spring-fed falls dropping over limestone ledges in a fern ravine • 500-ft bluffs above the Mississippi-Wisconsin confluence • Rugged 4.5-mi ridge hike out to Point Ann",
+        "directions": "From US-18 at the Marquette-McGregor Mississippi bridge, head south through downtown McGregor on Main St, turn left onto Walton St, and bear right onto Clayton County Rd X56 (Pikes Peak Rd) for 3.2 mi to the park lot (32264 Pikes Peak Rd). Skip the main crowd deck and descend the south ravine boardwalk 0.5 mi to Bridal Veil Falls, then pick up the rugged dirt Point Ann Trail north along the cliff rim.",
+        "notes": "Most visitors snap a photo at the main Mississippi-Wisconsin overlook and leave. Walk past Bridal Veil Falls onto the rugged 4.5-mi Point Ann Trail for ancient bear mounds and quiet hollows—the falls run strongest in April melt or after June storms.",
+        "gearTips": "Sturdy boots with ankle support for the steep root-laced Point Ann return climb, plus binoculars for spotting bald eagles riding Mississippi updrafts.",
+        "secondaryCoords": "Main bluff overlook lot: 42.99776, -91.16346 | Point Ann ridge terminus: 43.02110, -91.17152",
+        "warning": "Unfenced 500-ft dolomite drops along Point Ann ridges; stay off ancient effigy mounds.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.35139,
+          42.80694
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-07-motor-mill-limestone-gorge",
+        "order": 7,
+        "title": "Motor Mill Historic Site & Limestone Gorge",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1869 Limestone Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Six-story 1869 hand-quarried limestone flour mill • Surviving stone inn, cooperage, icehouse, and livery in a dead-end hollow • Quiet Turkey River access and limestone cliffs",
+        "directions": "From IA-13 just south of Elkader, turn east onto County Rd X3C (Grandview Rd) for 3.5 mi, turn left onto Hazel Rd, and immediately take a sharp left onto Galaxy Rd. Drop 1.5 mi down the winding gravel canyon road into the Turkey River bottom directly to the Motor Mill Historic Site parking area and steel truss bridge.",
+        "notes": "Built in 1869 from hand-quarried hillside dolomite, this six-story mill and four stone outbuildings still stand in a dead-end Turkey River hollow after an 1883 flood ended the town. Quiet ridge trails and paddle access wait by the steel truss bridge.",
+        "gearTips": "Camera with wide-angle lens for the 6-story facade, sturdy shoes for the steep limestone quarry trail behind the inn, and dry bag if launching on the Turkey River.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.04833,
+          42.71972
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-08-turkey-river-mounds-preserve",
+        "order": 8,
+        "title": "Turkey River Mounds State Preserve",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "OVERLOOK",
+        "categoryLabel": "Confluence Bluff Mounds",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "38 Woodland conical, linear, and effigy burial mounds on a narrow bluff • 200-ft view over the Turkey-Mississippi river junction • Quiet dead-end gravel-road preserve",
+        "directions": "From Guttenberg, drive south on US-52 (Great River Road) for 5.0 mi toward Millville. Turn east (left) onto Estes Point Rd and follow the narrow gravel bluff road 2.0 mi to its dead-end gravel lot and Iowa DNR preserve kiosk. Walk the quiet 0.6-mi ridgeline footpath east along the narrow promontory above the river junction.",
+        "notes": "A razor-thin limestone ridge above the Turkey-Mississippi junction holding 38 conical, linear, and effigy mounds 1,000–2,000 years old plus dry goat prairies. Two miles of dead-end gravel keep it peaceful—often just you and migrating hawks.",
+        "gearTips": "Binoculars for waterfowl and eagle migrations on the confluence sloughs, tick repellent in brushy summer grass, and respectful foot travel on marked paths only.",
+        "secondaryCoords": "",
+        "warning": "Sacred burial mounds—never walk on earthworks, and watch steep unguarded drops on both sides.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.39991,
+          42.67502
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-09-bixby-ice-cave-algific-slope",
+        "order": 9,
+        "title": "Bixby State Preserve — Ice Cave & Algific Slope",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "SCENIC",
+        "categoryLabel": "Ice Cave & Algific Slope",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Pleistocene algific talus slope blowing 40°F air in August • Gated hillside ice cave above Bear Creek • Glacial-relict boreal ferns and endangered Pleistocene snails",
+        "directions": "From IA-3 in Edgewood, drive north on N Franklin St as it becomes Fortune Ave (County Rd X41) for 2.3 mi down into the wooded Bear Creek valley. Turn east (right) into the signed Bixby State Preserve gravel lot. Hike east across Bear Creek and follow the rustic stone steps and dirt hillside trail roughly 0.3 mi up to the gated ice cave mouth.",
+        "notes": "Buried ice lenses inside shattered dolomite blow natural 40°F air-conditioning out of mossy vents all summer. Walk the creek path in August and hold your hand over the rock cracks—ice-cold air pours right out of the hillside.",
+        "gearTips": "Light jacket for lingering at the cave vents, waterproof boots for damp Bear Creek crossings, and a fly rod if chasing stocked trout in Bear Creek.",
+        "secondaryCoords": "",
+        "warning": "Stay strictly on trail off fragile talus sheltering endangered snails; ice cave is gated.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.11194,
+          42.62972
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-10-white-pine-hollow-preserve",
+        "order": 10,
+        "title": "White Pine Hollow State Preserve",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Forest Hollow",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Iowa's largest remaining old-growth eastern white pine stand (200+ years old) • Deep, unsigned Driftless limestone canyon with cold spring creeks • Backcountry woods with no cell service",
+        "directions": "From the US-52 / IA-3 junction in Luxemburg, drive west on IA-3 for 2.0 mi and turn north (right) onto gravel White Pine Hollow Rd for 1.25 mi to the dead-end dirt trailhead lot (42.61630, -91.11350). Alternatively approach from the east off Heim Rd (0.5 mi NW to the small preserve sign). Hike north down the unmaintained old forest grade into the steep canyon bottom.",
+        "notes": "712-acre National Natural Landmark protecting Iowa's largest unlogged eastern white pine stand (200+ years old), Canada yew on north cliffs, and cold spring creeks. Blowdowns and faint paths make it feel like genuine northwoods backcountry.",
+        "gearTips": "Downloaded offline topographic map, waterproof boots for frequent shallow creek hops, gaiters for stinging nettles in summer, and blaze orange during autumn hunting seasons.",
+        "secondaryCoords": "South White Pine Hollow Rd trailhead: 42.61630, -91.11350",
+        "warning": "Unsigned rough trails, no cell signal, steep scree, and seasonal hunting—carry offline topo.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.56167,
+          42.63306
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-11-backbone-devils-backbone-ridge",
+        "order": 11,
+        "title": "Backbone — Devil's Backbone & Richmond Springs",
+        "region": "Driftless / Northeast Bluffs & Ice Caves",
+        "category": "OVERLOOK",
+        "categoryLabel": "Dolomite Ridge & Spring",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Narrow 140-ft Silurian dolomite knife-edge ridge with drops on both sides • Cold Richmond Springs boiling out of the north bluff • 1930s CCC hand-cut stone stairs and rock climbs",
+        "directions": "From IA-3 east of Strawberry Point, turn south onto County Rd W68 for 3.2 mi to the north Richmond Springs entrance (or approach north from Dundee on County Rd W69 to 1347 129th St). Drive inside the park loop to the Devil's Backbone trailhead parking area along the Maquoketa River bend and climb the steep CCC stone staircases onto the narrow crest.",
+        "notes": "Iowa's first state park (1920), named for the tight Maquoketa River bend carving a rock spine just feet wide in spots. After crossing the 1930s CCC stone steps, head north to Richmond Springs where cold water boils straight out of the bluff.",
+        "gearTips": "Sticky-soled approach shoes or hiking boots for slick dolomite slabs, rock climbing rack if tackling the legal bolted/trad limestone walls, and water.",
+        "secondaryCoords": "Richmond Spring bluff boil (USGS): 42.63832, -91.55765",
+        "warning": "Sheer 80–140 ft unfenced drops flank the narrow spine; dolomite gets slick in rain or frost.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.76778,
+          42.12028
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-12-maquoketa-wild-caves-natural-bridge",
+        "order": 12,
+        "title": "Maquoketa Caves — Wye, Rainy Day & Dancehall Caves",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "SCENIC",
+        "categoryLabel": "Wild Karst Caves & Arch",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "13 wild Silurian dolomite caves, including headlamp belly-crawls • 50-ft Natural Bridge and Balanced Rock • 1,100-ft walk-through Dancehall Cave with an underground stream",
+        "directions": "From US-61 on the northwest edge of Maquoketa, turn west onto IA-428 / Caves Rd (County Rd Y31) and follow it 6.4 mi directly to the park entrance (9688 Caves Rd). Park at the main cave trailhead lot, drop down past the 50-ft Natural Bridge into Dancehall Cave, then follow the northern rim loop out to wild crawl caves like Wye, Shinbone, Dugout, and Hernando's Hideaway.",
+        "notes": "Skip the midday main walk and hit side caves early: Wye, Shinbone, and Rainy Day demand knee pads, two headlamps, and muddy belly-crawling. Follow White-Nose gear rules and don't bring boots or packs worn in other caves.",
+        "gearTips": "Two independent headlamps with spare batteries, helmet or bump cap, knee pads, old clothes you don't mind caking in orange cave clay, and a change of shoes in the trunk.",
+        "secondaryCoords": "Maquoketa Caves Natural Bridge (USGS): 42.11724, -90.78097",
+        "warning": "All caves close Nov 15–Apr 1 for bats (surface trails stay open); crawlways flood fast in rain.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.68194,
+          42.09389
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-13-hurstville-lime-kilns",
+        "order": 13,
+        "title": "Hurstville Lime Kilns",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1871 Stone Lime Kilns",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Four 38-ft 1871 stone vertical lime kilns built against a dolomite bluff • Site of a 400-person 19th-century company town • Brick-lined furnace arches you can view up close",
+        "directions": "From downtown Maquoketa, drive north on US-61 for 2.0 mi to Hurstville Rd on the west side of the highway (just south of the North Fork Maquoketa River). Pull directly into the small county interpretive gravel lot at the US-61 and Hurstville Rd junction right beneath the four massive stone towers.",
+        "notes": "Alfred Hurst kept these four 38-ft stone kilns burning 1871–1930, producing 1,000 barrels of quicklime daily via hilltop ore carts. Stroll right up to the brick furnace arches, then walk behind the loading rim (stay off the old masonry) to see how rock dropped in.",
+        "gearTips": "Flashlight for peeking into the arched draw-pit portals, sturdy boots on uneven rubble, and wide-angle camera lens at golden hour.",
+        "secondaryCoords": "Hurstville historic village crossing: 42.09752, -90.68319",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.92708,
+          42.28195
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-14-whitewater-canyon-lost-canyon",
+        "order": 14,
+        "title": "Whitewater Canyon & Lost Canyon Wildlife Area",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dolomite Canyon & Caves",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft dolomite canyon walls hiding the 'Valley of 13 Caves' • Unmaintained 144-acre Lost Canyon parcel with collapsed boulder rooms • Low-traffic ravine and creek hiking",
+        "directions": "From Dubuque, take US-151 south toward Cascade. About 5 mi northeast of Cascade, turn south onto Curoe Rd (watch for brown county conservation arrowhead signs—do not follow the highway curve) as pavement turns to gravel. Follow gravel signs south and west to the main parking lot at 29912 9th Ave near Bernard (42.29220, -90.90330), then hike west down into the canyon and take the Lost Canyon Cutoff south.",
+        "notes": "Whitewater Creek slices 200 ft through Silurian dolomite across three counties beneath towering overhangs. Explore the rough 144-acre Lost Canyon corner for collapsed mossy boulder rooms and thirteen small wild cave openings.",
+        "gearTips": "Offline GPS map (zero cell coverage down in the canyon), headlamp for peeking into shallow Lost Canyon shelters, sturdy boots, and tick spray.",
+        "secondaryCoords": "9th Ave main gravel trailhead lot: 42.29220, -90.90330",
+        "warning": "Public hunting area (wear orange); slick talus and flash-flooding creek crossings in the gorge.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.85681,
+          42.04557
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-15-eden-valley-bear-creek-caves",
+        "order": 15,
+        "title": "Eden Valley Refuge — Bear Creek Caves & Swinging Bridge",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Caves & Suspension Bridge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "140-ft cable suspension footbridge over Bear Creek • Shallow limestone bluff caves and CCC stonework • 200-acre wooded valley with quiet primitive camping",
+        "directions": "From IA-64 in Baldwin, turn south onto 50th Ave and follow the rolling rural road 2.0 mi directly to the refuge entrance at 1415 50th Ave (or from IA-136 west of Lost Nation, head 2 mi west then north on 120th Ave for 5 mi). Park near the lower Bear Creek picnic area and cross the swaying suspension bridge to climb the limestone bluff cave loop.",
+        "notes": "Tucked off major highways on the Clinton-Jackson line, this quiet refuge feels like a crowd-free mini Maquoketa Caves. Cross the 140-ft swaying cable footbridge (one or two folks at a time), wander past shallow cliff caves, and climb the valley overlook tower.",
+        "gearTips": "Headlamp for checking the dark limestone crevices along the bluff face, grippy trail shoes for damp rock steps, and tent gear if staying in the creekside primitive sites.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.63513,
+          42.46278
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-16-mines-of-spain-horseshoe-bluff",
+        "order": 16,
+        "title": "Mines of Spain — Horseshoe Bluff & Historic Lead Pits",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Lead Mines & Quarry",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-level 19th-century Horseshoe Bluff limestone quarry canyon • Hand-dug 1788 Julien Dubuque & Meskwaki galena lead pits in the timber • Mississippi River bluff overlooks",
+        "directions": "From downtown Dubuque, drive south on US-52 / US-61 for 2.5 mi, turn east onto Bellevue Heights Rd, then follow Mines of Spain Rd south past the E.B. Lyons Center to the Horseshoe Bluff trailhead lot (approx. 11346 Mines of Spain Rd). Hike the Horseshoe Bluff loop down through the tiered quarry canyon and connect onto the Catfish Creek and Pine Chapel woods trails to spot historic lead-prospecting depressions.",
+        "notes": "Site of the 1788 lead rush when Julien Dubuque leased mining rights from the Meskwaki Nation. Beyond Horseshoe Bluff's multi-level limestone quarry walls, hundreds of grassed-over 'badger-hole' lead pits and old smelter sites speckle the woods.",
+        "gearTips": "Hiking boots for loose limestone scree in the quarry floor, trekking poles for steep ravine climbs, and binoculars for Mississippi River barge views from Julien Dubuque Monument.",
+        "secondaryCoords": "Catfish Creek & E.B. Lyons approach: 42.46806, -90.64485",
+        "warning": "Stay on trails—hidden 1800s vertical lead shafts and unstable quarry drops dot the woods.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.28644,
+          42.08851
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-17-wapsipinicon-horse-thief-cave",
+        "order": 17,
+        "title": "Wapsipinicon — Horse Thief Cave & Ice Cave",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "SCENIC",
+        "categoryLabel": "Limestone Bluff Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep 19th-century Horse Thief Cave shelter cut into a limestone bluff • Cold-air Ice Cave along the Wapsipinicon River • 1920s stone arch bridges built by Anamosa prison crews",
+        "directions": "From US-151 at Anamosa, take Exit 49 and head north on County Rd E34 (Lead Mine Rd / S Military Rd) for 3.0 mi toward the southwest edge of town, following brown park signs across the Wapsipinicon River corridor into the park. Park near the lower stone-arch lodge lot and hike the steep stone steps up the wooded limestone bluff to Horse Thief Cave and Ice Cave.",
+        "notes": "Local lore says 1840s outlaws stashed stolen horses inside this wide limestone shelter (archaeologists also found Woodland artifacts), with a chilly Ice Cave nearby. Admire the park's hand-chiseled stone arch bridges built by Anamosa prison crews in the 1920s.",
+        "gearTips": "Flashlight or headlamp for checking the rear alcove of Horse Thief Cave and looking for spring ice in Ice Cave, plus sturdy shoes for damp stone stairs.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.53221,
+          41.72181
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-18-devonian-fossil-gorge",
+        "order": 18,
+        "title": "Devonian Fossil Gorge",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "SCENIC",
+        "categoryLabel": "Devonian Fossil Sea Floor",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "375-million-year-old Devonian seafloor scoured bare by floods • Honeycomb corals, crinoid stems, and brachiopods embedded across acres of bedrock • Walk-on stepped limestone canyon floor",
+        "directions": "From I-80 at Iowa City, take Exit 244 (Dubuque St) north for 3.6 mi toward Coralville Lake. Turn right (east) onto West Overlook Rd NE and follow it 1.1 mi past the dam overlook straight to the Devonian Fossil Gorge trailhead lot below the emergency spillway.",
+        "notes": "The 1993 and 2008 Coralville Dam spillway floods stripped 15 ft of earth off a 375-million-year-old ocean floor. Stroll the terraced bedrock—strictly look-only, no hammers or collecting—to see huge honeycomb corals and crinoids weathered right out of the rock.",
+        "gearTips": "Grippy shoes for stepped limestone slabs, magnifying loupe for examining tiny bryozoans and trilobite fragments, and sun hat—zero shade inside the exposed rock gorge.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.88111,
+          41.46778
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-19-wildcat-den-devils-punchbowl",
+        "order": 19,
+        "title": "Wildcat Den — Devil's Punchbowl & Pine Creek Mill",
+        "region": "Maquoketa / Eastern Caves & Mines",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Gorge & Mill",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "75-ft Pennsylvanian sandstone canyons and Steamboat Rock • Tight vertical slot 'Fat Man's Squeeze' and Devil's Punchbowl waterfall alcove • Restored 1848 water-powered Pine Creek Grist Mill",
+        "directions": "From Muscatine, drive east on IA-22 for 10.5 mi (or 17 mi west from Davenport on IA-22). Turn north (left) onto Wildcat Den Rd and drive 1.0 mi down into the wooded Pine Creek valley to the 1848 grist mill and upper picnic parking area (1884 Wildcat Den Rd). Hike the 3.5-mi sandstone bluff loop connecting Steamboat Rock, Fat Man's Squeeze, and Devil's Punchbowl.",
+        "notes": "Soft 75-ft Pennsylvanian sandstone canyons, tight 'Fat Man's Squeeze,' and Steamboat Rock look more like southern Illinois than eastern Iowa. Visit right after rain to watch water spill into mossy Devil's Punchbowl, then stop by the restored 1848 Pine Creek Mill.",
+        "gearTips": "Trail runners or boots with solid wet-rock grip, slim daypack if squeezing sideways through Fat Man's Squeeze, and tripod for long-exposure creek shots.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.90561,
+          41.89281
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-20-preparation-canyon-ghost-town",
+        "order": 20,
+        "title": "Preparation Canyon — Backcountry Camps & Ghost Town",
+        "region": "Loess Hills / West",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Ghost Town",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "10 hike-in backcountry tent sites along sharp Loess Hills ridges • Site of the vanished 1853 Mormon splinter town of Preparation • High prairie ridgeline trails",
+        "directions": "From Pisgah in the Loess Hills, drive north on IA-183 for 4.3 mi and turn west (left) onto gravel Peach Ave (just past the creek bridge past 334th St) to reach the southeast hike-in backpacker trailhead and self-registration kiosk. Alternatively head 2 mi west of Pisgah on County Rd E54 (160th St) and north into the main canyon overlook road.",
+        "notes": "In 1853 breakaway Mormon preacher Charles Thompson led 50+ families here before settlers drove him out in 1858, leaving a hilltop graveyard and vanished foundations. Today the 10 hike-in ridge sites offer western Iowa's finest backcountry camping.",
+        "gearTips": "Pack ALL drinking water (no potable water at hike-in sites), sturdy wind-worthy tent stakes for exposed loess ridge gusts, and trekking poles for steep silt climbs.",
+        "secondaryCoords": "",
+        "warning": "Loess dirt roads turn to grease when wet; watch sunny prairie slopes for rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.00041,
+          41.83811
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-21-murray-hill-loess-overlook",
+        "order": 21,
+        "title": "Murray Hill Scenic Overlook (Loess Hills Forest)",
+        "region": "Loess Hills / West",
+        "category": "OVERLOOK",
+        "categoryLabel": "Loess Ridge Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft windblown silt 'cat-step' bluffs above the Missouri River valley • 30-mi western sunset views into Nebraska • Yucca and prickly-pear cactus on dry loess ridges",
+        "directions": "From I-29 Exit 95 at Little Sioux, head east into Little Sioux and take County Rd F20 (Easton Trail / Larpenteur Memorial Rd) northeast for 2.0 mi as the road climbs sharply up out of the Missouri floodplain. Pull into the signed Murray Hill Scenic Overlook gravel lot on the north side of County Rd F20 and hike the steep 0.25-mi prairie spur up to the ridge crest.",
+        "notes": "Outside China's Shaanxi province, the Loess Hills hold Earth's deepest windblown glacial silt dunes—up to 200 ft thick and etched with natural stair-like 'cat-steps.' Murray Hill perches on the sheer western drop with 30-mile Nebraska sunsets.",
+        "gearTips": "Windbreaker for steady ridge gusts, binoculars for migrating raptors riding the thermals, and decent tires if running adjacent Loess Hills State Forest gravel roads.",
+        "secondaryCoords": "",
+        "warning": "Steep silt trails turn slick wet; stay off fragile cat-steps and watch warm slopes for rattlers.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.52166,
+          43.3862
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-22-klondike-dam-quartzite-rapids",
+        "order": 22,
+        "title": "Klondike 1883 Mill Dam Ruins & Sioux Quartzite Rapids",
+        "region": "Loess Hills / West",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Quartzite Rapids & Mill Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "p. 22",
+        "accessLevel": "Open / Public",
+        "highlights": "1883 mill dam rebuilt as pink Sioux Quartzite rapids • Rare exposed Precambrian bedrock • Quiet far-NW river stop near Gitchie Manitou",
+        "directions": "From Larchwood in far northwestern Lyon County (near IA-9), drive 4.0 mi south and 5.0 mi west on rural gravel county roads to 1841 Ashley Ave, Larchwood (43.38620, -96.52166) at Lyon County's Klondike Area on the east bank of the Big Sioux River. Park by the rustic river ramp to walk out to the stone mill abutments and quartzite rapids.",
+        "notes": "Pioneers dammed this steep bedrock drop in 1883 at now-vanished Klondike; crews later replaced the unsafe low-head dam with cascading pink Sioux Quartzite rock-arch rapids. Solid walleye tailwater and an easy pair with Gitchie Manitou 8 miles north.",
+        "gearTips": "Grippy river shoes for wet pink quartzite boulders, canoe or river kayak with PFD if paddling down from Gitchie Manitou, and fishing rod for Big Sioux walleye and channel catfish.",
+        "secondaryCoords": "Gitchie Manitou Jasper Pool (8 mi N): 43.49914, -96.59755",
+        "warning": "Big Sioux surges swiftly after storms—skip wading chutes in high flow; respect private land.",
+        "sourceCredit": "Outland Backcountry Research — Iowa",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.59755,
+          43.49914
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-23-gitchie-manitou-jasper-pool",
+        "order": 23,
+        "title": "Gitchie Manitou Preserve — Jasper Pool & Quartzite",
+        "region": "Loess Hills / West",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Quartzite & Quarry",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1.6-billion-year-old pink Sioux Quartzite — oldest exposed rock in Iowa • Flooded green Jasper Pool stone quarry • Prickly-pear cactus prairie and ancient burial mounds",
+        "directions": "From Rock Rapids, take IA-9 west through Lester and Larchwood all the way to 100th St right on the Iowa-South Dakota state line. Turn west (left) on 100th St for 4.0 mi to County Rd K10 (Adams Ave), then turn south (left) for 0.5 mi to the signed gravel preserve pullout on the west side. Walk the gated grass lane 0.5 mi northwest to Jasper Pool and the Big Sioux River outcrops.",
+        "notes": "Tucked in Iowa's far northwest corner yards from South Dakota: 1.6-billion-year-old pink Sioux Quartzite—the state's oldest exposed rock—dotted with prickly pear cactus around the green flooded quarry and 1930s CCC stone shelter ruins.",
+        "gearTips": "Closed-toe hiking shoes (sharp prickly-pear spines hide in the short grass), sunglasses for bright pink rock glare, and insect repellent near the Big Sioux River woods.",
+        "secondaryCoords": "",
+        "warning": "No swimming or cliff jumping in cold deep Jasper Pool; stay off Native burial mounds.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.68833,
+          40.67222
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-24-waubonsie-sunset-ridge",
+        "order": 24,
+        "title": "Waubonsie State Park — Sunset Ridge Overlook",
+        "region": "Loess Hills / West",
+        "category": "OVERLOOK",
+        "categoryLabel": "Loess Bluffs & Ridge Trail",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "4-state lookout over the Missouri River valley into NE, KS, and MO • Steep 250-ft southern Loess Hills timber ridges • Quiet equestrian and hiking loops",
+        "directions": "From I-29 Exit 10 east of Nebraska City, take IA-2 east for 6.5 mi to IA-239 and turn south (right) directly into Waubonsie State Park (2585 Waubonsie Park Rd, Hamburg). Follow the paved ridge road to the Sunset Ridge trailhead and hike the 2.0-mi rolling ridgeline loop out to the Missouri Valley overlooks.",
+        "notes": "Named for Potawatomi Chief Waubonsie, this far-southwest corner trades flat cornfields for 250-ft bur-oak and pawpaw loess ridges. Sunset Ridge looks across four states; on crisp winter mornings you can spot steam plumes 40 miles out in Nebraska.",
+        "gearTips": "Trekking poles for steep silt staircases, tick spray (heavy tick country in spring/summer), and binoculars for scanning the Missouri River flyway.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.86139,
+          41.41667
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-25-hitchcock-badger-ridge-camp",
+        "order": 25,
+        "title": "Hitchcock Nature Center — Badger Ridge Backcountry",
+        "region": "Loess Hills / West",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ridge Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Hike-in backcountry tent pads 1 to 2.5 miles deep in the Loess Hills • Major fall hawk-migration ridge overlook • 10+ miles of steep loess singletrack",
+        "directions": "From I-29 north of Council Bluffs, take Exit 61A (Honey Creek / Crescent) and follow Old Lincoln Hwy north for 5.0 mi to Page Ln. Turn east onto Page Ln and climb Ski Hill Loop into Hitchcock Nature Center (27792 Ski Hill Loop). Check in at Loess Hills Lodge (day fee or backcountry permit required) and hike east via Badger Ridge Trail into the remote backcountry camps.",
+        "notes": "1,268 acres of rugged Pottawattamie County bluffs packing Iowa's punchiest vertical per mile along Chute and Fox Run ridges. Reserve walk-in Site 9 or 10 in October when broad-winged hawks and golden eagles ride thermals right down the ridge.",
+        "gearTips": "Backpacking pack with 3+ liters of water (no water at backcountry sites), county park fee/reservation confirmation, and trekking poles for steep dust/silt descents.",
+        "secondaryCoords": "",
+        "warning": "County fee and online booking required for backcountry pads; no fires in dry prairie windows.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.52111,
+          43.40271
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-26-ocheyedan-mound-kame",
+        "order": 26,
+        "title": "Ocheyedan Mound State Preserve",
+        "region": "Loess Hills / West",
+        "category": "OVERLOOK",
+        "categoryLabel": "Glacial Kame Summit",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "150-ft glacial gravel kame sticking up out of flat NW Iowa plains • Thought to be Iowa's highpoint until 1971 • Open 360-degree prairie view and historic Dakota lookout",
+        "directions": "From Spirit Lake, drive west on IA-9 for 18.5 mi to County Rd L58 (Truman Ave) at Ocheyedan. Turn south (left) on L58 through town for 2.0 mi to 170th St (County Rd A22), then turn east (left) for 1.0 mi. Pull into the small unmarked gravel parking shoulder on the north side of 170th St directly below the steep grassy cone and hike the mowed path up the summit.",
+        "notes": "Flat farmland at Hawkeye Point beats it by 57 ft, but this 150-ft glacial gravel kame actually feels like a real summit. Dakota Sioux called it 'The Spot Where They Cry' and used its open 360-degree prairie crest to scout bison herds.",
+        "gearTips": "Windproof layer (the bald hilltop catches unbroken 30-mph plains gusts), binoculars, and good boots for the steep grassy climb.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.89301,
+          41.99304
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-27-ledges-canyon-fords-table-rock",
+        "order": 27,
+        "title": "Ledges — Canyon Drive Fords & Table Rock",
+        "region": "Central Des Moines River / Ledges",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Canyon & Fords",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft Pennsylvanian sandstone cliffs lining Pea's Creek Canyon • Splash-through concrete low-water creek fords on one-way Canyon Drive • CCC stone bridges, Crow's Nest, and quieter Lost Lake trail",
+        "directions": "From US-30 south of Boone, take County Rd R22 (P Ave) south for 4.0 mi straight into Ledges State Park (1515 P Ave, Madrid). Drop down the winding one-way Canyon Drive across the three low-water stone creek fords in Pea's Creek, park near the 1930s CCC stone arch bridge, and climb the steep sandstone trail up to Table Rock and Crow's Nest.",
+        "notes": "Pea's Creek carved a 100-ft sandstone canyon straight through central Iowa after glaciers retreated 13,000 years ago. Most visitors only splash through the Canyon Drive fords—head to the western Lost Lake trailhead for a quiet glacial pond behind the bluffs.",
+        "gearTips": "Water shoes for wading Pea's Creek canyon bottom in summer, sturdy boots for slick sandstone steps up to Inspiration Point, and dry towel.",
+        "secondaryCoords": "Lost Lake quiet glacial trailhead: 41.97984, -93.89456",
+        "warning": "Never drive flooded concrete fords when Canyon Drive backs up; watch cliff drops at Table Rock.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.10241,
+          42.42142
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-28-woodman-hollow-canyon",
+        "order": 28,
+        "title": "Woodman Hollow State Preserve",
+        "region": "Central Des Moines River / Ledges",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Canyon & Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Unmarked 80-ft sandstone box canyon off the Des Moines River • 12-ft tiered wet-weather sandstone falls and mossy grotto • Glacial-relict fern preserve with no facilities",
+        "directions": "From the US-20 and US-169 junction southwest of Fort Dodge, drive east on US-20 for 3.0 mi to County Rd P59 (Nelson Ave) and turn south (right) for 2.0 mi through Coalville and Kalo to 250th St. Turn east (left) onto gravel 250th St as it bends into Woodman's Hollow Rd and continue 1.5 mi to the tiny unsigned gravel pullout by the preserve sign on the south side. Walk the old farm lane south into the trees and drop carefully down the faint footpath into the ravine.",
+        "notes": "No visitor center, no boardwalks, and barely a footpath past 1800s stone foundation blocks into a cool, fern-walled 80-ft sandstone box canyon. Glacial-relict northern plants still thrive around the 12-ft wet-weather cascade.",
+        "gearTips": "Offline GPS track (unmarked primitive paths), waterproof hiking boots for slick creek shale and mud, and trekking poles for the steep unmaintained canyon descent.",
+        "secondaryCoords": "",
+        "warning": "Unmaintained steep canyon walls and slick shale around the falls; stay off fragile mossy ledges and fern banks.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.08361,
+          42.38694
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-29-dolliver-copperas-beds",
+        "order": 29,
+        "title": "Dolliver Memorial — Copperas Beds & Boneyard Hollow",
+        "region": "Central Des Moines River / Ledges",
+        "category": "SCENIC",
+        "categoryLabel": "Mineral Cliff & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft overhanging Pennsylvanian sandstone cliff coated in yellow-white iron sulfate • Boneyard Hollow ancient bison kill-site ravine • Creekside CCC stone lodges and Native mounds",
+        "directions": "From US-20 south of Fort Dodge, head south on IA-4 for 2.5 mi, then follow brown park signs east onto County Rd D33 (Lehigh Rd) and Dolliver Park Ave southeast into the wooded Des Moines River valley northwest of Lehigh. Park at the Prairie Creek trailhead lot and hike the 0.8-mi creek-bottom trail upstream to the massive overhanging Copperas Beds.",
+        "notes": "Iron pyrite veins in this 100-ft sandstone overhang react with groundwater to coat the rock in chalky yellow-white 'copperas' crystals (look, don't chip). Upstream, narrow Boneyard Hollow got its name from pioneer finds of prehistoric bison skeletons.",
+        "gearTips": "Waterproof boots (Prairie Creek crossings run ankle-deep after rain), camera for the streaked sandstone overhangs, and bug spray.",
+        "secondaryCoords": "Prairie Creek gorge entrance: 42.38886, -94.07718",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.07444,
+          41.29611
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-30-pammel-harmon-tunnel-ford",
+        "order": 30,
+        "title": "Pammel Park — Harmon Stone Tunnel & Middle River Ford",
+        "region": "Central Des Moines River / Ledges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Tunnel & Ford",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Iowa's only highway rock tunnel (1858 millrace) • CLOSED to vehicles mid-2026 for bluff scaling — enter South Carver Rd • Middle River concrete ford",
+        "directions": "CRITICAL 2026 ACCESS DETOUR: Harmon Tunnel and the north entrance road off County Rd P68 have been CLOSED INDEFINITELY to vehicle traffic since mid-2026 for highwall bluff scaling and safety inspections. Instead, approach Pammel Park from the south via Carver Rd and Pammel Park Trail to enter through the open south park gates, then hike the Backbone Ridge trails and visit the Middle River concrete ford (check Madison County Conservation alerts before attempting tunnel viewing).",
+        "notes": "William Harmon blasted this passage through a narrow limestone peninsula in 1858 for a grist mill; widened in 1925, it became Iowa's lone drivable rock tunnel. Just beyond sits a shallow splash-through concrete ford across the Middle River.",
+        "gearTips": "Check Madison County Conservation alerts before heading in (enter via the south Carver Rd gate while the tunnel is closed; if/when reopened, tunnel clearance is 11 ft max — RVs always use the south gate). Bring wading sandals for Middle River gravel bars.",
+        "secondaryCoords": "Main park south-valley access & Middle River ford: 41.29167, -94.07583",
+        "warning": "Harmon Tunnel and north road are closed for rockfall—enter via South Carver Rd; skip high fords.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.6618,
+          41.8557
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-31-whiterock-conservancy-dark-sky",
+        "order": 31,
+        "title": "Whiterock Conservancy — Middle Raccoon Dark-Sky Camp",
+        "region": "Central Des Moines River / Ledges",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dark-Sky Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "5,500 acres of oak savannas, prairie fens, and Middle Raccoon River trails • Dark-Sky Star Field with low light pollution • Walk-in and bike-in primitive campsites",
+        "directions": "From IA-141 at Coon Rapids in Guthrie County, follow Whiterock Conservancy signs east on IA-141 for 1.5 mi to the Bur Oak Visitors Center entrance off Fig Ave / 140th St. Stop at the self-registration kiosk to pick up a trail map and camping pass, then follow internal gravel roads out to the River Campground or the hilltop Star Field backcountry overlook.",
+        "notes": "Donated by the Garst family (who hosted Nikita Khrushchev here in 1959), this 5,500-acre trust packs 40+ miles of singletrack and gravel roads plus strict dark-sky rules at Star Field—a top weekend pick for bikepacking or stargazing.",
+        "gearTips": "Red-light headlamp for night-vision stargazing at Star Field, mountain bike or gravel bike for covering the 40-mile trail network, and kayak for floating the Middle Raccoon.",
+        "secondaryCoords": "Southern Raccoon River backcountry corridor: 41.81761, -94.64481",
+        "warning": "Camping needs reservation/fee; check fall hunt trail notices and expect slick rain-wet lanes.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.97061,
+          42.05961
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-32-kate-shelley-high-bridge-viaduct",
+        "order": 32,
+        "title": "Kate Shelley High Bridge & 1901 Steel Viaduct",
+        "region": "Central Des Moines River / Ledges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Railroad Viaduct",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Retired 1901 Boone Viaduct standing 185 ft above the Des Moines River • Active 2009 twin freight bridge right beside it • Gravel valley road running straight under the steel piers",
+        "directions": "From US-30 just west of Boone, turn north onto J Ave for 2.2 mi, then turn east (right) onto gravel 208th St for 0.8 mi. Turn south (right) onto narrow gravel Juneberry Rd, which drops straight into the wooded Des Moines River valley and passes directly beneath both the abandoned 1901 steel viaduct and the active modern Union Pacific span.",
+        "notes": "Honors 15-year-old Kate Shelley, who crawled a storm-wrecked trestle in 1881 to flag down an express train. Built in 1901 as the world's tallest double-track steel viaduct (185 ft high), its retired lattice still towers beside the 2009 freight span.",
+        "gearTips": "Wide-angle camera lens for looking straight up through the 1901 steel bents from Juneberry Rd, plus a canoe/kayak if paddling the Des Moines River underneath.",
+        "secondaryCoords": "",
+        "warning": "Stay on public Juneberry Rd off active Union Pacific tracks; never climb piers or abutments.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.55722,
+          43.24889
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-33-pilot-knob-ccc-tower-bog",
+        "order": 33,
+        "title": "Pilot Knob — 1934 CCC Stone Tower & Floating Bog",
+        "region": "Central Des Moines River / Ledges",
+        "category": "OVERLOOK",
+        "categoryLabel": "CCC Stone Tower & Bog",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "35-ft 1934 CCC glacial-boulder tower atop a 1,450-ft moraine • Dead Man's Lake — Iowa's ONLY floating sphagnum bog, with carnivorous sundews • 30-mi view across north-central moraine hills",
+        "directions": "From Forest City, drive east on IA-9 for 3.0 mi to 205th Ave, turn south (right) for 1.0 mi to 340th St (2148 340th St), and enter Pilot Knob State Park. Drive the winding wooded ridge road up to the hilltop picnic lot for the 1934 stone tower, then hike 0.6 mi east down the moraine kettle trail to Dead Man's Lake floating bog.",
+        "notes": "Pioneers steered wagons by this 300-ft wooded moraine knob. Climb the hand-laid 1934 CCC boulder tower for 30-mile views, then visit Dead Man's Lake—Iowa's only floating sphagnum bog, home to tiny carnivorous sundews.",
+        "gearTips": "Binoculars for tower views, camera with macro lens for bog plants along the wooden Dead Man's Lake viewing platform, and bug spray in summer.",
+        "secondaryCoords": "Dead Man's Lake floating sphagnum bog (USGS): 43.24936, -93.56474",
+        "warning": "Never step off the dock onto Dead Man's Lake bog mat—it tears easily over deep cold water.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.68631,
+          40.60141
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-34-shimek-forest-lick-creek-camp",
+        "order": 34,
+        "title": "Shimek State Forest — Lick Creek Backcountry",
+        "region": "Southern / Shimek / Stephens Forest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Forest Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "9,100+ acres of southern Iowa hardwood hollows and pine stands • Primitive walk-in and horse-camp sites along Lick Creek • 25-mi trail network with hidden ponds and dark skies",
+        "directions": "From Farmington on the Des Moines River, drive east on IA-2 for 4.0 mi (or 6.0 mi west from Donnellson on IA-2) to the signed Lick Creek Unit gravel road. Turn south and follow the forest road 1.0 mi to the Lower Lick Creek trailhead and primitive camping area, where dirt footpaths branch deep into the Donnellson and Farmington hollows.",
+        "notes": "Southeastern Iowa's largest state forest (9,100+ acres across five units). The Lick Creek Unit mixes tall red-pine blocks with white-oak draws and quiet fishing ponds—prime spring morel country and peaceful fall backpacking.",
+        "gearTips": "Water filter for backcountry hikes, permethrin-treated pants for dense southern Iowa chiggers and ticks, and blaze orange during fall hunting seasons.",
+        "secondaryCoords": "",
+        "warning": "Active public hunting forest (wear orange in spring/fall); trails shared with horses turn muddy after rain.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.5026,
+          40.98738
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-35-stephens-forest-whitebreast-backcountry",
+        "order": 35,
+        "title": "Stephens State Forest — Whitebreast Unit Backcountry",
+        "region": "Southern / Shimek / Stephens Forest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Ridge Trails",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Iowa's largest state forest (15,000+ acres across 7 units) • Designated hike-in backpack sites deep in Whitebreast hollows • Rolling oak-hickory ridges and wildlife ponds",
+        "directions": "From the US-34 and US-65 junction at Lucas, drive south on US-65 for 2.0 mi, then turn west (right) onto gravel 467th St and continue 2.0 mi straight into the Whitebreast Unit of Stephens State Forest. Park at the campground/trailhead kiosk, self-register for one of the remote hike-in backpack sites, and follow the white-blazed trails south into the wooded ridges.",
+        "notes": "15,000+ acres of rolling southern Iowa timberland offering genuine multi-day backpacking loops. The 3,600-acre Whitebreast Unit links to the Lucas Unit via quiet gravel lanes and dirt paths where turkeys and whip-poor-wills outnumber hikers.",
+        "gearTips": "Full backpacking kit with water purification (pond water only in the interior), tick/chigger defense, and downloaded offline map for unsigned forestry service tracks.",
+        "secondaryCoords": "",
+        "warning": "Heavily hunted in deer and turkey seasons—wear orange; gravel roads rut in spring thaw.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.85361,
+          40.72556
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-37-bentonsport-1848-lock-dam-ruins",
+        "order": 37,
+        "title": "Bentonsport 1848 Limestone Lock & Dam Ruins",
+        "region": "Southern / Shimek / Stephens Forest",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1840s River Lock Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Hand-quarried 1848 Des Moines River Navigation Project limestone lock ruins • 1882 bowstring/Pratt iron footbridge across the river • Quiet 19th-century steamboat-era riverfront",
+        "directions": "From IA-1 in Keosauqua, drive east on County Rd J40 (215th St / Hawk Dr) for 6.5 mi following Villages of Van Buren signs down into the Des Moines River bend at Bentonsport (21964 Hawk Dr). Park beside the historic 1882 iron pedestrian bridge and walk both the north riverbank park and across the span to inspect the massive submerged and shoreline limestone lock abutments.",
+        "notes": "In the 1840s Iowa poured a fortune into 28 limestone locks to open the Des Moines River to steamboats before railroads killed the dream in 1858. At low late-summer water here (and 4 miles downriver at Bonaparte), the massive cut-stone lock walls emerge clear.",
+        "gearTips": "Polarized sunglasses to spot submerged limestone lock courses from the iron footbridge, plus sturdy river sandals if scanning gravel bars for Keokuk geodes downstream.",
+        "secondaryCoords": "",
+        "warning": "Strong undertows and submerged iron pins ring the broken dam—never wade or swim near the crest.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.98801,
+          40.7184
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-38-lacey-keosauqua-elys-ford",
+        "order": 38,
+        "title": "Lacey-Keosauqua — Ely's Ford & Great Bend Bluffs",
+        "region": "Southern / Shimek / Stephens Forest",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Bluffs & Historic Ford",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Historic 1846 Mormon Trail crossing at Ely's Ford • 1,653 acres of wooded limestone bluffs inside the Great Bend of the Des Moines River • 1930s CCC stone bridges and 19 Native burial mounds",
+        "directions": "From downtown Keosauqua, drive south on IA-1 across the Des Moines River bridge and immediately turn west (right) into Lacey-Keosauqua State Park. Follow the main park drive past the historic stone lodge, turn right onto Iris Trail, and follow signs down to the Ely's Ford trailhead on the wooded river bluff.",
+        "notes": "Tucked inside the Des Moines River's Great Bend, this 1920s park pairs 19 Native burial mounds (stay off the earthworks) with Ely's Ford, where thousands of 1846 Mormon wagons crossed west. Walk the 8-mi bluff loop for quiet limestone overhangs.",
+        "gearTips": "Hiking boots for steep creek ravines, insect repellent in summer timber, and kayak if floating the scenic 7-mile river loop around the Great Bend.",
+        "secondaryCoords": "Bentonsport 1848 lock ruins (7 mi E): 40.72556, -91.85361",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96194,
+          43.04861
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-39-rockford-beehive-kilns-fossil-quarry",
+        "order": 39,
+        "title": "Rockford 1910 Beehive Kilns & Devonian Fossil Quarry",
+        "region": "Central Des Moines River / Ledges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Brick Kiln Ruins & Fossil Dig",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "p. 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Walk inside 1910 domed brick beehive kilns • FREE legal hand-collecting of 375-million-year-old Devonian sea fossils • Loose shale slopes",
+        "directions": "From Rockford in Floyd County (south of US-18 between Mason City and Charles City), drive 1.2 mi west on County Rd B47 (215th St) and turn right (north) into the signed Fossil & Prairie Park Preserve entrance at 1227 215th St, Rockford (43.04861, -92.96194). Park near the visitor center lot, hike east across the old clay haul road into the Devonian shale quarry slopes, and walk over to the brick beehive kilns.",
+        "notes": "Unlike Iowa's no-touch fossil sites, Floyd County invites free personal hand-collecting (no power tools) of Devonian brachiopods, horn corals, and crinoids weathering loose after rain. Beside the pit stand the intact brick 'beehive' domes of the 1910 tile works.",
+        "gearTips": "Small plastic collection tubs or Ziploc bags, soft toothbrush for dusting clay off brachiopods (no rock hammers needed!), knee pads, and water—zero shade out on the sun-baked quarry slopes.",
+        "secondaryCoords": "West quarry & prairie trailhead loop: 43.04810, -92.97600",
+        "warning": "",
+        "sourceCredit": "Outland Backcountry Research — Iowa",
+        "stateCode": "ia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.7627,
+          40.66669
+        ]
+      },
+      "properties": {
+        "id": "ia-ag-40-sedan-bottoms-ghost-town-wma",
+        "order": 40,
+        "title": "Sedan Bottoms Wildlife Area & Ghost Town",
+        "region": "Southern / Shimek / Stephens Forest",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Bottomland WMA & Rail Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "5,700+ acres of Chariton River oxbows, timber swamps, and wet prairie • Abandoned rail grades running through the vanished coal town of Sedan • Dark skies and wetland wildlife near the Missouri line",
+        "directions": "From IA-2 in Centerville, drive south on IA-5 to Exline, then turn east onto County Rd J51 (570th St) for 4.5 mi into the Chariton River floodplain. Turn south onto gravel 285th Ave (or use access pullouts near 570th St & 250th Ave) to enter the Sedan Bottoms Wildlife Management Area and hike the old elevated railroad right-of-way north and south through the marshes.",
+        "notes": "Repeated Chariton River floods erased the old coal-rail town of Sedan, leaving one of Iowa's grandest bottomland wildlife areas. Walk the raised abandoned rail grade at dawn across pin-oak sloughs alive with otters, beavers, and short-eared owls.",
+        "gearTips": "Rubber muck boots or waders for wet bottomland tracks, binoculars for wetland raptors and marsh birds, and blaze orange during duck, pheasant, and deer hunting seasons.",
+        "secondaryCoords": "Vanished Sedan coal townsite (USGS, 4 mi W): 40.65696, -92.83353",
+        "warning": "Major hunting WMA—wear blaze orange in season; low gravel roads flood when the Chariton crests.",
+        "sourceCredit": "Outland Adventure Guide (Iowa)",
+        "stateCode": "ia"
+      }
+    }
+  ]
+}

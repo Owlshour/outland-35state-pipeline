@@ -75,11 +75,13 @@ from pipeline.trails_rec.common_trails import (
     clip_out_wilderness_line,
     compile_trails_pmtiles,
     ensure_free_disk,
+    is_excluded_admin_office_poi,
     is_excluded_mtb_trail,
     is_excluded_ohv_staging_poi,
     is_excluded_ohv_trail,
     is_generic_unnamed_poi,
     is_horse_only_trailhead,
+    is_in_hi_closed_nw_islands,
     load_nwps_wilderness_geoms,
     load_state_polygons_50,
     load_strict_bike_ban_geoms,
@@ -998,6 +1000,47 @@ def normalize_blm_open_area_feature(
 # Layer 4: `riding_destinations` Normalizers (Curated + USFS + RIDB + BLM)
 # ---------------------------------------------------------------------------
 
+_RAW_FEDERAL_TOKENS: frozenset[str] = frozenset({
+    "FEDERAL", "FED", "FEDERAL AGENCY", "FEDERAL GOVERNMENT", "GOVERNMENT", "GOV",
+})
+
+
+def normalize_gov_agency_operator(
+    agency: str,
+    operator: str,
+    *,
+    name: str = "",
+    hint_text: str = "",
+) -> tuple[str, str]:
+    """Eliminate raw `"FEDERAL"` agency/operator strings by mapping cleanly to USFS/BLM/NPS/USACE/USFWS/USBR or Federal Public Land."""
+    ag = strip_clean_text(agency, max_len=40)
+    op = strip_clean_text(operator, max_len=80)
+    ag_up = ag.upper()
+    op_up = op.upper()
+    if ag_up not in _RAW_FEDERAL_TOKENS and op_up not in _RAW_FEDERAL_TOKENS and ag:
+        return ag, (op or ag)
+
+    hint = f"{ag} {op} {name} {hint_text}".upper()
+    if any(k in hint for k in ("FOREST SERVICE", "USFS", "NATIONAL FOREST", "NATIONAL GRASSLAND", "RANGER DISTRICT")):
+        return "USFS", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "USDA Forest Service")
+    if "LAND MANAGEMENT" in hint or re.search(r"\bBLM\b", hint) or "FIELD OFFICE" in hint:
+        return "BLM", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "Bureau of Land Management")
+    if any(k in hint for k in ("NATIONAL PARK", "NATIONAL MONUMENT", "NATIONAL SEASHORE", "NATIONAL LAKESHORE", "NATIONAL PRESERVE", "NATIONAL RECREATION AREA")) or re.search(r"\bNPS\b", hint):
+        return "NPS", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "National Park Service")
+    if any(k in hint for k in ("CORPS OF ENGINEERS", "ARMY CORPS", "USACE")):
+        return "USACE", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "US Army Corps of Engineers")
+    if any(k in hint for k in ("FISH AND WILDLIFE", "WILDLIFE REFUGE", "USFWS")):
+        return "USFWS", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "US Fish & Wildlife Service")
+    if any(k in hint for k in ("RECLAMATION", "USBR")):
+        return "USBR", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "Bureau of Reclamation")
+    if any(k in hint for k in ("TENNESSEE VALLEY", "TVA")):
+        return "TVA", (op if (op and op_up not in _RAW_FEDERAL_TOKENS) else "Tennessee Valley Authority")
+
+    clean_ag = "Federal Public Land" if (not ag or ag_up in _RAW_FEDERAL_TOKENS) else ag
+    clean_op = "Federal Public Land" if (not op or op_up in _RAW_FEDERAL_TOKENS) else op
+    return clean_ag, clean_op
+
+
 def _make_destination_feature(
     *,
     lon: float,
@@ -1015,18 +1058,28 @@ def _make_destination_feature(
     source_license: str,
     state_code: str,
     score: int,
+    allowed_vehicles: str = "",
 ) -> dict[str, Any] | None:
     clean_name = strip_clean_text(name, max_len=110)
     if not clean_name or len(clean_name) < 2:
         return None
     if not (-90.0 <= lat <= 90.0 and -180.0 <= lon <= 180.0) or (lat == 0.0 and lon == 0.0):
         return None
+    if state_code.strip().lower() == "hi" and is_in_hi_closed_nw_islands(lat, lon):
+        return None
     cat = category if category in CANONICAL_DESTINATION_CATEGORIES else "trailhead"
     acc = access_type if access_type in ("public_free", "public_fee", "private_commercial") else "public_free"
     clamped_score = max(10, min(100, int(score)))
     tier = 1 if clamped_score >= 75 else (2 if clamped_score >= 55 else (3 if clamped_score >= 35 else 4))
 
-    props = {
+    clean_agency, clean_operator = normalize_gov_agency_operator(
+        agency or "PUBLIC",
+        operator or agency or "PUBLIC",
+        name=clean_name,
+        hint_text=description,
+    )
+
+    props: dict[str, Any] = {
         "name": clean_name,
         "category": cat,
         "categoryLabel": CANONICAL_DESTINATION_CATEGORIES[cat],
@@ -1034,8 +1087,8 @@ def _make_destination_feature(
         "feeNote": strip_clean_text(fee_note, max_len=140) or ("Private / Commercial Park — Admission Fee & Rules Apply" if acc == "private_commercial" else ("Public Fee / Permit Required" if acc == "public_fee" else "Public Free")),
         "trailerParking": bool(trailer_parking),
         "camping": bool(camping),
-        "operator": strip_clean_text(operator, max_len=80) or agency,
-        "agency": strip_clean_text(agency, max_len=40) or "PUBLIC",
+        "operator": clean_operator,
+        "agency": clean_agency,
         "description": strip_clean_text(description, max_len=200),
         "source": source,
         "sourceLicense": source_license,
@@ -1043,6 +1096,9 @@ def _make_destination_feature(
         "score": clamped_score,
         "tier": tier,
     }
+    clean_av = strip_clean_text(allowed_vehicles, max_len=140)
+    if clean_av:
+        props["allowedVehicles"] = clean_av
     if is_banned_gov_feature("riding_destinations", props):
         return None
     return {
@@ -1058,22 +1114,20 @@ def load_curated_ohv_destinations(
     """Load curated 50-state `ohv_parks_directory.json` into per-state `riding_destinations` features."""
     raw = json.loads(Path(directory_path).read_text(encoding="utf-8"))
     by_state: dict[str, list[dict[str, Any]]] = {st: [] for st in ALL_50_STATES}
+    cls_labels = {
+        "highway_4x4": "4x4",
+        "all_vehicles": "Full-Size 4x4",
+        "utv_sxs": "SxS/UTV",
+        "atv_50": '50" ATV',
+        "moto_singletrack": "Moto",
+    }
     for e in raw.get("entries") or []:
         st = str(e.get("state") or "").strip().lower()
         if st not in by_state:
             continue
         classes = e.get("allowedClasses") or []
         desc = str(e.get("description") or "").strip()
-        if classes:
-            cls_labels = {
-                "highway_4x4": "4x4",
-                "all_vehicles": "Full-Size 4x4",
-                "utv_sxs": "SxS/UTV",
-                "atv_50": '50" ATV',
-                "moto_singletrack": "Moto",
-            }
-            cls_str = ", ".join(cls_labels.get(c, c) for c in classes)
-            desc = f"{desc} Allowed: {cls_str}." if desc else f"Allowed: {cls_str}."
+        allowed_vehicles = ", ".join(cls_labels.get(c, c) for c in classes) if classes else ""
         acc = str(e.get("accessType") or "public_free")
         agency = "PRIVATE" if acc == "private_commercial" else (str(e.get("operator") or "PUBLIC")[:32])
         feat = _make_destination_feature(
@@ -1092,6 +1146,7 @@ def load_curated_ohv_destinations(
             source_license="Curated Public Directory",
             state_code=st,
             score=88 if e.get("category") in ("ohv_park", "ohv_staging") else 84,
+            allowed_vehicles=allowed_vehicles,
         )
         if feat is not None:
             by_state[st].append(feat)
@@ -1121,9 +1176,9 @@ def normalize_usfs_rec_site(feat: dict[str, Any], *, state_code: str) -> dict[st
     acts = (clean_str(get_prop_ci(p, "ACTIVITY_TYPE_LIST", "MARKERACTIVITY", "MARKERACTIVITYGROUP")) or "").upper()
     combined = f"{site_type} {acts} {name.upper()}"
 
-    if any(k in site_type for k in ("ADMINISTRATIVE", "OFFICE", "VISITOR CENTER", "INTERPRETIVE")):
+    if is_excluded_admin_office_poi(name, site_type):
         return None
-    if re.search(r"\b(?:ranger\s+district(?:\s+office)?|district\s+(?:office|ranger)|supervisor'?s?\s+office|visitor\s+center|headquarters|administrative\s+site)\b|\bdistrict\s*$|\bnational\s+forest\s*$", name, re.IGNORECASE):
+    if re.search(r"\bdistrict\s*$|\bnational\s+forest\s*$", name, re.IGNORECASE):
         return None
     # W4L2-10: Reject mislocated MS Rattle Snake Bay downtown Beaumont town-hall coordinate
     if state_code.lower() == "ms" and "rattle" in name.lower() and "bay" in name.lower() and (31.160 <= lat <= 31.175 and -88.932 <= lon <= -88.918):
@@ -1135,10 +1190,10 @@ def normalize_usfs_rec_site(feat: dict[str, Any], *, state_code: str) -> dict[st
     elif "TRAILHEAD" in site_type and any(k in acts for k in ("BICYCL", "MOUNTAIN BIK", "BIKE")) and not is_horse_only_trailhead(name):
         cat = "mtb_trailhead"
         score = 68
-    elif "CAMPGROUND" in site_type or "CAMPING" in site_type or "GROUP CAMP" in site_type or "RV" in site_type:
+    elif "CAMPGROUND" in site_type or "CAMPING" in site_type or "GROUP CAMP" in site_type or "RV" in site_type or "CABIN" in site_type:
         cat = "campground"
         score = 64 if "CAMPGROUND" in site_type else 50
-    elif "OBSERVATION" in site_type or "OVERLOOK" in combined or "LOOKOUT" in site_type:
+    elif "OBSERVATION" in site_type or "OVERLOOK" in combined or ("LOOKOUT" in site_type and "CABIN" not in site_type):
         cat = "overlook"
         score = 58
     elif "TRAILHEAD" in site_type:
@@ -1211,7 +1266,7 @@ def normalize_blm_rec_site(feat: dict[str, Any], *, layer_kind: str, state_code:
     name = clean_str(get_prop_ci(p, "RecAreaName", "RecSiteName", "MBT_NAME", "Label"))
     if not name or is_generic_unnamed_poi(name):
         return None
-    if re.search(r"\b(?:field\s+office|district\s+office|visitor\s+center|headquarters|administrative\s+site)\b", name, re.IGNORECASE):
+    if is_excluded_admin_office_poi(name):
         return None
     desc = strip_clean_text(get_prop_ci(p, "RecAreaDescription", "Description", "Descriptio"), max_len=180)
     kw = (clean_str(get_prop_ci(p, "Keywords", "FeaturedActivity", "FeatureType")) or "").upper()
@@ -1281,11 +1336,10 @@ def parse_ridb_zip_to_destinations(ridb_zip: Path, state_polys: dict[str, dict[s
     if not ridb_zip.exists():
         return by_state
 
-    # Build 50-state spatial lookup — ALWAYS verify coordinates fall inside the target state!
+    # Build 50-state EXACT spatial lookup — ALWAYS verify coordinates fall strictly inside the target state!
     st_list = list(state_polys.keys())
     st_geoms = [state_polys[s]["geom"] for s in st_list]
     st_exact_prep = {s: prep(state_polys[s]["geom"]) for s in st_list}
-    st_buf_prep = {s: prep(state_polys[s]["buffered"]) for s in st_list}
     st_tree = STRtree(st_geoms) if st_geoms else None
 
     def _resolve_state(raw_st: str, lon: float, lat: float) -> str | None:
@@ -1298,18 +1352,17 @@ def parse_ridb_zip_to_destinations(ridb_zip: Path, state_polys: dict[str, dict[s
             hint = STATE_NAME_TO_CODE[s.upper()]
         # 1. Exact polygon check on hinted state first
         if hint and hint in st_exact_prep and st_exact_prep[hint].intersects(pt):
+            if hint == "hi" and is_in_hi_closed_nw_islands(lat, lon):
+                return None
             return hint
-        # 2. Exact polygon check across all 50 states
+        # 2. Exact polygon check across all 50 states (zero buffered cross-border spillover!)
         if st_tree is not None:
             for idx in st_tree.query(pt):
-                if st_geoms[int(idx)].contains(pt):
-                    return st_list[int(idx)]
-        # 3. Tiny coastal tolerance fallback to buffered polygon
-        if hint and hint in st_buf_prep and st_buf_prep[hint].intersects(pt):
-            return hint
-        for s_code, sprep in st_buf_prep.items():
-            if sprep.intersects(pt):
-                return s_code
+                cand = st_list[int(idx)]
+                if st_exact_prep[cand].intersects(pt):
+                    if cand == "hi" and is_in_hi_closed_nw_islands(lat, lon):
+                        return None
+                    return cand
         return None
 
     with zipfile.ZipFile(ridb_zip, "r") as zf:
@@ -1367,15 +1420,16 @@ def parse_ridb_zip_to_destinations(ridb_zip: Path, state_polys: dict[str, dict[s
             )
             abbr, full = org_map.get(oid, ("", ""))
             email = (r.get("FacilityEmail") or "").strip().lower()
-            hint = f"{abbr} {full} {rec_nm} {name}".upper()
+            desc_hint = strip_clean_text(r.get("FacilityDescription"), max_len=160)
+            hint = f"{abbr} {full} {rec_nm} {name} {desc_hint}".upper()
 
-            if abbr.upper() in ("FS", "USFS") or "FOREST SERVICE" in hint or "@fs.fed.us" in email or "@usda.gov" in email or "NATIONAL FOREST" in hint or "NATIONAL GRASSLAND" in hint:
+            if abbr.upper() in ("FS", "USFS") or "FOREST SERVICE" in hint or "@fs.fed.us" in email or "@usda.gov" in email or "NATIONAL FOREST" in hint or "NATIONAL GRASSLAND" in hint or "RANGER DISTRICT" in hint:
                 return "USFS", "USDA Forest Service"
             if abbr.upper() == "BLM" or "LAND MANAGEMENT" in hint or "@blm.gov" in email or re.search(r"\bBLM\b", hint):
                 return "BLM", "Bureau of Land Management"
-            if abbr.upper() == "NPS" or "NATIONAL PARK" in hint or "@nps.gov" in email or "NATIONAL MONUMENT" in hint or "NATIONAL SEASHORE" in hint or "NATIONAL LAKESHORE" in hint:
+            if abbr.upper() == "NPS" or "NATIONAL PARK" in hint or "@nps.gov" in email or "NATIONAL MONUMENT" in hint or "NATIONAL SEASHORE" in hint or "NATIONAL LAKESHORE" in hint or "NATIONAL PRESERVE" in hint or "NATIONAL RECREATION AREA" in hint:
                 return "NPS", "National Park Service"
-            if abbr.upper() in ("USACE", "COE") or "CORPS OF ENGINEERS" in hint or "@usace.army.mil" in email:
+            if abbr.upper() in ("USACE", "COE") or "CORPS OF ENGINEERS" in hint or "ARMY CORPS" in hint or "@usace.army.mil" in email:
                 return "USACE", "US Army Corps of Engineers"
             if abbr.upper() in ("FWS", "USFWS") or "FISH AND WILDLIFE" in hint or "@fws.gov" in email or "WILDLIFE REFUGE" in hint:
                 return "USFWS", "US Fish & Wildlife Service"
@@ -1383,11 +1437,13 @@ def parse_ridb_zip_to_destinations(ridb_zip: Path, state_polys: dict[str, dict[s
                 return "USBR", "Bureau of Reclamation"
             if abbr.upper() == "TVA" or "TENNESSEE VALLEY" in hint:
                 return "TVA", "Tennessee Valley Authority"
-            if full and full.upper() != "FEDERAL":
-                return (abbr[:20] or full[:20]), full[:80]
-            if abbr and abbr.upper() != "FEDERAL":
-                return abbr[:20], abbr[:80]
-            return "PUBLIC", "Public Recreation Site"
+            clean_abbr = "" if abbr.upper() in _RAW_FEDERAL_TOKENS else abbr[:20]
+            clean_full = "" if full.upper() in _RAW_FEDERAL_TOKENS else full[:80]
+            if clean_full:
+                return (clean_abbr or clean_full[:20]), clean_full
+            if clean_abbr:
+                return clean_abbr, clean_abbr
+            return "Federal Public Land", "Federal Public Land"
 
         # 2. Facility -> State from FacilityAddresses
         fac_state: dict[str, str] = {}
@@ -1479,7 +1535,9 @@ def parse_ridb_zip_to_destinations(ridb_zip: Path, state_polys: dict[str, dict[s
                     nm_up = name.upper()
                     if any(sk in nm_up for sk in ("CHRISTMAS TREE", "FIREWOOD PERMIT", "TIMED ENTRY", "MUSEUM TOUR", "CAVE TOUR", "VISITOR CENTER PASS")):
                         continue
-                    # Drop administrative Ranger District offices, Visitor Centers & generic multi-city area wrappers
+                    # Drop administrative Ranger District offices, Ranger Stations, Visitor Centers, HQ & generic wrappers
+                    if is_excluded_admin_office_poi(name, ftype):
+                        continue
                     if is_excluded_ohv_staging_poi(name, ftype) and not any(k in nm_up for k in ("CAMPGROUND", "TRAILHEAD", "OVERLOOK", "LOOKOUT", "WATERFALL")):
                         continue
                     # W4L2-10: Reject mislocated MS Rattle Snake Bay downtown Beaumont coordinate
@@ -1642,6 +1700,8 @@ def deduplicate_destinations(dests: list[dict[str, Any]], radius_deg: float = 0.
                 kp["camping"] = True
             if not kp.get("description") and p.get("description"):
                 kp["description"] = p["description"]
+            if not kp.get("allowedVehicles") and p.get("allowedVehicles"):
+                kp["allowedVehicles"] = p["allowedVehicles"]
             if (
                 kp.get("source") != "curated_ohv_dir"
                 and kp.get("accessType") == "public_free"
@@ -1723,15 +1783,20 @@ def prepare_national_gov_cache(
     *,
     force_repartition: bool = False,
     cleanup_raw_after: bool = True,
+    target_states: set[str] | None = None,
 ) -> Path:
-    """Download/harvest all federal public-domain datasets once and partition into 50 per-state shards."""
+    """Download/harvest all federal public-domain datasets once and partition into per-state shards."""
     cache_dir = Path(cache_dir)
     raw_dir = cache_dir / "raw"
     by_state_dir = cache_dir / "by_state"
     done_flag = by_state_dir / "_partition_complete.json"
+    active_states = tuple(sorted(s.lower() for s in target_states if s.lower() in STATE_NAMES)) if target_states else ALL_50_STATES
+    active_set = frozenset(active_states)
     if not force_repartition and done_flag.exists():
-        print(f"[gov_cache] reusing existing 50-state partitioned cache at {by_state_dir}", flush=True)
-        return by_state_dir
+        all_present = all((by_state_dir / st / "riding_destinations.geojsonl").exists() for st in active_states)
+        if all_present:
+            print(f"[gov_cache] reusing existing partitioned cache at {by_state_dir}", flush=True)
+            return by_state_dir
 
     raw_dir.mkdir(parents=True, exist_ok=True)
     ensure_free_disk(cache_dir, min_free_gb=MIN_SAFE_FREE_GB, context="prepare_national_gov_cache")
@@ -1767,19 +1832,17 @@ def prepare_national_gov_cache(
     ban_geoms, ban_tree = load_strict_bike_ban_geoms(padus_pq)
     print(f"[gov_cache] loaded {len(state_polys)} state polygons, {len(w_geoms)} NWPS Wilderness & {len(ban_geoms)} strict bike-ban park polygons", flush=True)
 
-    # Spatial index for fast 50-state assignment (prepared GEOS polygons = ~100x faster!)
+    # Spatial index for fast 50-state EXACT assignment (prepared GEOS polygons = ~100x faster, ZERO border spillover!)
     st_codes = sorted(state_polys.keys())
-    st_geoms = [state_polys[s]["buffered"] for s in st_codes]
     st_exact_geoms = [state_polys[s]["geom"] for s in st_codes]
-    st_prep_geoms = [prep(g) for g in st_geoms]
     st_prep_exact = [prep(g) for g in st_exact_geoms]
-    st_tree = STRtree(st_geoms)
+    st_tree = STRtree(st_exact_geoms)
 
     # Per-state Wilderness (+ strict park bike-ban for MTB) slices for ultra-fast local clipping
     st_wilderness: dict[str, tuple[list[Any], STRtree | None]] = {}
     st_wilderness_mtb: dict[str, tuple[list[Any], STRtree | None]] = {}
-    for st in st_codes:
-        sg = state_polys[st]["buffered"]
+    for st in active_states:
+        sg = state_polys[st]["geom"]
         w_hits = [w_geoms[int(i)] for i in w_tree.query(sg) if w_geoms[int(i)].intersects(sg)] if w_tree is not None else []
         b_hits = [ban_geoms[int(i)] for i in ban_tree.query(sg) if ban_geoms[int(i)].intersects(sg)] if ban_tree is not None else []
         st_wilderness[st] = (w_hits, STRtree(w_hits) if w_hits else None)
@@ -1789,31 +1852,42 @@ def prepare_national_gov_cache(
     st_code_to_idx = {s: idx for idx, s in enumerate(st_codes)}
 
     def _matching_states_for_geom(shp: Any, hint_state: str | None = None, exact_point: bool = False) -> list[str]:
-        if hint_state:
+        if exact_point and hint_state:
             hs = hint_state.strip().lower()
-            if hs in st_code_to_idx:
-                hi = st_code_to_idx[hs]
-                # Prefer exact state polygon first so border-buffer spillover doesn't misassign states
-                if st_prep_exact[hi].intersects(shp):
-                    return [hs]
+            if hs in st_code_to_idx and st_prep_exact[st_code_to_idx[hs]].intersects(shp):
+                return [hs] if hs in active_set else []
         idxs = st_tree.query(shp)
         hits: list[str] = []
         for idx in idxs:
             i = int(idx)
             if st_prep_exact[i].intersects(shp):
-                hits.append(st_codes[i])
-        if not hits:
-            # Tiny coastal tolerance fallback to buffered polygon only if outside all exact state polygons
-            if hint_state:
-                hs = hint_state.strip().lower()
-                if hs in st_code_to_idx and st_prep_geoms[st_code_to_idx[hs]].intersects(shp):
-                    return [hs]
-            for idx in idxs:
-                i = int(idx)
-                if st_prep_geoms[i].intersects(shp):
-                    hits.append(st_codes[i])
-                    break
+                cand = st_codes[i]
+                if exact_point:
+                    return [cand] if cand in active_set else []
+                if cand in active_set:
+                    hits.append(cand)
         return hits
+
+    def _clip_poly_to_state(shp: Any, st: str) -> Any | None:
+        i = st_code_to_idx.get(st)
+        if i is None:
+            return shp
+        if st_prep_exact[i].covers(shp):
+            return shp
+        try:
+            inter = shp.intersection(st_exact_geoms[i])
+            if inter.is_empty:
+                return None
+            if inter.geom_type in ("Polygon", "MultiPolygon"):
+                return inter
+            if inter.geom_type == "GeometryCollection":
+                polys = [g for g in inter.geoms if g.geom_type in ("Polygon", "MultiPolygon") and not g.is_empty]
+                if not polys:
+                    return None
+                return polys[0] if len(polys) == 1 else unary_union(polys)
+            return None
+        except Exception:
+            return shp
 
     def _clip_line_to_state(shp: Any, st: str) -> Any | None:
         i = st_code_to_idx.get(st)
@@ -1839,7 +1913,7 @@ def prepare_national_gov_cache(
     # Prepare per-state output directories & open GeoJSONL writers cleanly per stage
     if by_state_dir.exists():
         shutil.rmtree(by_state_dir, ignore_errors=True)
-    for st in ALL_50_STATES:
+    for st in active_states:
         (by_state_dir / st).mkdir(parents=True, exist_ok=True)
 
     # Save 50-state bboxes for worker compilation
@@ -1849,7 +1923,7 @@ def prepare_national_gov_cache(
     )
 
     def _open_layer_handles(layer_name: str, mode: str = "a") -> dict[str, Any]:
-        return {st: (by_state_dir / st / f"{layer_name}.geojsonl").open(mode, encoding="utf-8") for st in ALL_50_STATES}
+        return {st: (by_state_dir / st / f"{layer_name}.geojsonl").open(mode, encoding="utf-8") for st in active_states}
 
     def _close_handles(handles: dict[str, Any]) -> None:
         for fh in handles.values():
@@ -1973,9 +2047,9 @@ def prepare_national_gov_cache(
             "080105": ("Tuskegee National Forest", "Tuskegee Ranger District"),
             "080106": ("Talladega National Forest", "Shoal Creek Ranger District"),
         }
-        al_wg, al_wt = st_wilderness["al"]
+        al_wg, al_wt = st_wilderness.get("al", ([], None))
         al_injected_roads = 0
-        if al_roadbasic_path.exists():
+        if "al" in active_set and al_roadbasic_path.exists():
             with al_roadbasic_path.open("r", encoding="utf-8") as rfh:
                 for line in rfh:
                     s = line.strip()
@@ -2014,7 +2088,7 @@ def prepare_national_gov_cache(
                         al_injected_roads += 1
         al_injected_trails = 0
         trails_zip_al = raw_dir / "Trans_Trail_NFS_Publish.gdb.zip"
-        if trails_zip_al.exists():
+        if "al" in active_set and trails_zip_al.exists():
             for shp, tp in _iter_gdb_shapely_fast(trails_zip_al, scratch_dir=cache_dir):
                 ao = str(get_prop_ci(tp, "ADMIN_ORG", "MANAGING_ORG") or "")
                 if not ao.startswith("0801"):
@@ -2091,9 +2165,13 @@ def prepare_national_gov_cache(
                         continue
                     hint = clean_str((feat.get("properties") or {}).get("ADMIN_ST"))
                     for st in _matching_states_for_geom(shp, hint_state=hint):
+                        st_shp = _clip_line_to_state(shp, st)
+                        if st_shp is None:
+                            continue
                         wg, wt = st_wilderness[st]
+                        clipped_feat = {"type": "Feature", "geometry": mapping(st_shp), "properties": feat.get("properties") or {}}
                         nf = normalize_blm_ohv_feature(
-                            feat,
+                            clipped_feat,
                             default_route_type=def_rt,
                             is_limited=is_lim,
                             state_code=st,
@@ -2128,8 +2206,12 @@ def prepare_national_gov_cache(
                         continue
                     hint = clean_str((feat.get("properties") or {}).get("ADMIN_ST"))
                     for st in _matching_states_for_geom(shp, hint_state=hint):
+                        st_shp = _clip_line_to_state(shp, st)
+                        if st_shp is None:
+                            continue
                         wg, wt = st_wilderness_mtb[st]
-                        nf = normalize_blm_mtb_feature(feat, state_code=st, wilderness_geoms=wg, wilderness_tree=wt)
+                        clipped_feat = {"type": "Feature", "geometry": mapping(st_shp), "properties": feat.get("properties") or {}}
+                        nf = normalize_blm_mtb_feature(clipped_feat, state_code=st, wilderness_geoms=wg, wilderness_tree=wt)
                         if nf is not None:
                             mtb_handles[st].write(json.dumps(nf, separators=(",", ":")) + "\n")
                             blm_mtb_count += 1
@@ -2146,8 +2228,12 @@ def prepare_national_gov_cache(
                     except Exception:
                         continue
                     for st in _matching_states_for_geom(shp):
+                        st_shp = _clip_line_to_state(shp, st)
+                        if st_shp is None:
+                            continue
                         wg, wt = st_wilderness_mtb[st]
-                        nf = normalize_nps_mtb_feature(feat, state_code=st, wilderness_geoms=wg, wilderness_tree=wt)
+                        clipped_feat = {"type": "Feature", "geometry": mapping(st_shp), "properties": feat.get("properties") or {}}
+                        nf = normalize_nps_mtb_feature(clipped_feat, state_code=st, wilderness_geoms=wg, wilderness_tree=wt)
                         if nf is not None:
                             mtb_handles[st].write(json.dumps(nf, separators=(",", ":")) + "\n")
                             nps_mtb_count += 1
@@ -2173,8 +2259,12 @@ def prepare_national_gov_cache(
                         continue
                     hint = clean_str((feat.get("properties") or {}).get("ADMIN_ST"))
                     for st in _matching_states_for_geom(shp, hint_state=hint):
+                        st_shp = _clip_poly_to_state(shp, st)
+                        if st_shp is None:
+                            continue
                         wg, wt = st_wilderness[st]
-                        nf = normalize_blm_open_area_feature(feat, state_code=st, wilderness_geoms=wg, wilderness_tree=wt)
+                        clipped_feat = {"type": "Feature", "geometry": mapping(st_shp), "properties": feat.get("properties") or {}}
+                        nf = normalize_blm_open_area_feature(clipped_feat, state_code=st, wilderness_geoms=wg, wilderness_tree=wt)
                         if nf is not None:
                             oa_handles[st].write(json.dumps(nf, separators=(",", ":")) + "\n")
                             oa_count += 1
@@ -2184,9 +2274,23 @@ def prepare_national_gov_cache(
 
     # Step G: Riding Destinations (Curated OHV Directory + USFS Rec Sites + BLM Rec Sites + RIDB)
     print("[gov_cache] compiling riding_destinations (Curated + USFS + BLM + RIDB)...", flush=True)
-    dests_by_state = load_curated_ohv_destinations()
+    raw_curated = load_curated_ohv_destinations()
+    dests_by_state: dict[str, list[dict[str, Any]]] = {st: [] for st in active_states}
+    for st in active_states:
+        st_i = st_code_to_idx[st]
+        for cf in raw_curated.get(st) or []:
+            c = cf["geometry"]["coordinates"]
+            pt = Point(float(c[0]), float(c[1]))
+            # Never emit a curated destination that sits inside ANOTHER state's exact polygon!
+            in_other = any(
+                st_codes[int(idx)] != st and st_prep_exact[int(idx)].intersects(pt)
+                for idx in st_tree.query(pt)
+            )
+            if in_other:
+                continue
+            dests_by_state[st].append(cf)
     ridb_by_state = parse_ridb_zip_to_destinations(raw_dir / "RIDBFullExport_V1_CSV.zip", state_polys)
-    for st in ALL_50_STATES:
+    for st in active_states:
         dests_by_state[st].extend(ridb_by_state.get(st) or [])
 
     # USFS Rec Sites (Rec_Infra_RecSite + Rec_RecOpportunities)
@@ -2237,13 +2341,13 @@ def prepare_national_gov_cache(
                     dests_by_state[st].append(nf)
 
     total_dests = 0
-    for st in ALL_50_STATES:
+    for st in active_states:
         deduped = deduplicate_destinations(dests_by_state[st])
         with (by_state_dir / st / "riding_destinations.geojsonl").open("w", encoding="utf-8") as fh:
             for f in deduped:
                 fh.write(json.dumps(f, separators=(",", ":")) + "\n")
         total_dests += len(deduped)
-    print(f"[gov_cache] Riding Destinations deduped & partitioned across 50 states: {total_dests:,}", flush=True)
+    print(f"[gov_cache] Riding Destinations deduped & partitioned across {len(active_states)} states: {total_dests:,}", flush=True)
 
     summary = {
         "usfsMtbSegments": usfs_mtb_count,
@@ -2407,6 +2511,23 @@ def compile_single_state_gov(
         "riding_destinations": _read_geojsonl_list(st_in / "riding_destinations.geojsonl"),
     }
 
+    # Enforce strict state polygon containment on destinations (MVT + search DB parity)
+    if state_geom is not None:
+        st_prep = prep(state_geom)
+        layers["riding_destinations"] = [
+            f for f in layers["riding_destinations"]
+            if (f.get("properties") or {}).get("source") == "curated_ohv_dir"
+            or st_prep.intersects(Point(float(f["geometry"]["coordinates"][0]), float(f["geometry"]["coordinates"][1])))
+        ]
+    if st == "hi":
+        layers["riding_destinations"] = [
+            f for f in layers["riding_destinations"]
+            if not is_in_hi_closed_nw_islands(
+                float(f["geometry"]["coordinates"][1]),
+                float(f["geometry"]["coordinates"][0]),
+            )
+        ]
+
     # Final defensive hygiene assertion before compilation
     for lname, feats in layers.items():
         for ft in feats:
@@ -2464,14 +2585,15 @@ def run_gov_pipeline(
     max_workers: int = 6,
 ) -> list[dict[str, Any]]:
     """Run rolling-batch build, validate, R2 upload, stats emit, and cleanup for target states."""
-    by_state_dir = prepare_national_gov_cache(cache_dir=cache_dir, nat_out_dir=nat_out_dir)
+    target_set = {s.lower() for s in states} if len(states) < len(ALL_50_STATES) else None
+    by_state_dir = prepare_national_gov_cache(cache_dir=cache_dir, nat_out_dir=nat_out_dir, target_states=target_set)
     bboxes_path = by_state_dir / "_state_bboxes.json"
     state_bboxes: dict[str, list[float]] = json.loads(bboxes_path.read_text(encoding="utf-8")) if bboxes_path.exists() else {}
     cb_zip = Path(nat_out_dir) / "tiger" / "cb_2025_us_state_500k.zip"
     state_geoms: dict[str, Any] = {}
     if cb_zip.exists():
         sp50 = load_state_polygons_50(cb_zip, scratch_dir=cache_dir)
-        state_geoms = {s: info["geom"].buffer(0.004) for s, info in sp50.items()}
+        state_geoms = {s: info["geom"] for s, info in sp50.items()}
 
     out_dir = cache_dir / "out"
     out_dir.mkdir(parents=True, exist_ok=True)

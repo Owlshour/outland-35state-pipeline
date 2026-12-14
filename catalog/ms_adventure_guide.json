@@ -1,0 +1,1121 @@
+{
+  "type": "FeatureCollection",
+  "name": "ms_adventure_guide",
+  "metadata": {
+    "title": "Outland Mississippi Adventure Guide",
+    "stateCode": "ms",
+    "pinCount": 38,
+    "source": "Outland Backcountry Research — Mississippi",
+    "regions": [
+      "Tishomingo & Northeast Foothills",
+      "De Soto NF & Black Creek Wilderness",
+      "Natchez Trace & Loess Bluffs",
+      "Mississippi Delta & Cypress Brakes",
+      "Gulf Coast & Barrier Islands"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.24164,
+          34.78775
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-01-woodall-mountain",
+        "order": 1,
+        "title": "Woodall Mountain (Mississippi Highpoint)",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Highpoint & 4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Mississippi's 807-foot highpoint on the western edge of the Cumberland Plateau • Steep, rutted rocky county-road climb • Sept 1862 Battle of Iuka Union artillery ridge",
+        "directions": "From downtown Iuka, take MS-25 South for approximately 4.1 miles, then turn right (west) onto County Road 187. Follow CR 187 for 0.8 miles and turn left onto County Road 176 (Woodall Mountain Rd). Climb roughly 1.0 mile up the steep, washboarded, rocky unpaved ascent to the small summit clearing with the highpoint register box and concrete USGS triangulation marker.",
+        "notes": "Mississippi's 807-ft highpoint isn't a groomed park—just an ironstone knob ringed by radio towers and a weathered wooden register where Union artillery set up during the Sept 1862 Battle of Iuka. Leaf-off winter opens filtered hollow views.",
+        "gearTips": "High-clearance vehicle for washed-out gravel ruts on CR 176 (especially after heavy rain), pen for the summit register, and offline topo maps.",
+        "secondaryCoords": "CR 176 gravel turnoff: 34.79750, -88.23420",
+        "warning": "Narrow one-lane cobble climb with blind curves; storm-deepened ruts scrape low-clearance oil pans.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.19032,
+          34.60509
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-02-tishomingo-sandstone-crags",
+        "order": 2,
+        "title": "Bear Creek Swinging Bridge & Sandstone Crags",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Sandstone Crags & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Only natural sandstone bouldering and trad climbing in Mississippi • 200-foot 1938 CCC swinging bridge over Bear Creek • Pottsville sandstone overhangs and boulder alleys",
+        "directions": "From Natchez Trace Parkway Milepost 304.4, exit into Tishomingo State Park (or take MS-25 to CR 90 east from Tishomingo). Follow the main park road 1.2 miles past the stone gatehouse to the Swinging Bridge parking lot on the east side of Bear Creek. Cross the 200-foot CCC suspension bridge directly onto the Outcrops Trail loop and Bear Creek boulder field.",
+        "notes": "Mississippi's only natural bouldering and trad crack climbing sits across Bear Creek's 1938 CCC swinging bridge on Carboniferous Pottsville sandstone. Hit Outcrops Trail early before lots fill, or roam quieter Saddleback Ridge.",
+        "gearTips": "Sticky-rubber approach shoes, crash pad and chalk for bouldering, headlamp for rock shelters, and dry bag if running the 6.2-mile Bear Creek float.",
+        "secondaryCoords": "Natchez Trace Parkway access: 34.60790, -88.19720",
+        "warning": "Free office check-in required before climbing; wet sandstone turns slick and copperheads bask in rock cracks.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.18634,
+          34.96792
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-03-cooper-falls-pickwick",
+        "order": 3,
+        "title": "Cooper Falls (Pickwick Lake Cove)",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "WATERFALL",
+        "categoryLabel": "Boat-In Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "40-to-50-foot tiered limestone waterfall dropping straight into Pickwick Lake • Boat or kayak access only (no road or trail) • Quiet TVA shoreline cove",
+        "directions": "From Iuka, head north on MS-25 for 3.0 miles, turn right onto CR 989 (Indian Creek Rd) for 6.3 miles, then turn right onto CR 321 into J.P. Coleman State Park (613 CR 321) to reach the public boat ramp (34.94420, -88.17170). Launch your kayak or boat and paddle ~1.8 miles north-northwest out of the Indian Creek marina cove into Pickwick Lake, following the sheer limestone bluffs into Cooper Hollow cove just north of the park line.",
+        "notes": "Private and TVA blufflands block land trails, keeping this cove strictly for paddlers and boaters. After winter and spring rains, Cooper Creek tumbles 40–50 ft down limestone tiers straight into deep Pickwick Lake right at your bow.",
+        "gearTips": "Sea kayak or stable touring boat, PFD, bilge pump, dry bag, and an early launch to avoid Pickwick wake-boat chop.",
+        "secondaryCoords": "J.P. Coleman State Park boat ramp: 34.94420, -88.17170",
+        "warning": "Water access ONLY—upland bluffs are private/TVA (no overland trespass); watch channel wakes.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.1407,
+          34.6429
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-04-cave-spring-karst",
+        "order": 4,
+        "title": "Cave Spring Karst Collapse",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Spring & Cavern",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Collapsed Mississippian limestone cave mouth and year-round cold spring • Quick 0.15-mile walk off Natchez Trace MP 308.4 • Shaded karst sinkhole ravine",
+        "directions": "From Tishomingo State Park (Natchez Trace Parkway MP 304.4), drive 4.0 miles north on the Natchez Trace Parkway to Milepost 308.4. Pull into the small signed Cave Spring turnout on the east side of the parkway and follow the short 0.15-mile footpath down into the wooded sinkhole hollow to the collapsed cave mouth and spring run.",
+        "notes": "Easy to breeze past at Natchez Trace MP 308.4: a quick 0.15-mi stroll into a cool collapsed-cave sinkhole where cold spring water still flows in August heat. Stay outside the fragile limestone undercut to protect roosting bats and salamanders.",
+        "gearTips": "Grippy shoes for damp mossy stone, flashlight to look into the spring alcove from the viewing path, and a water filter if drawing water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.30583,
+          34.72972
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-05-holcut-divide-cut",
+        "order": 5,
+        "title": "Holcut Ghost Town & Divide Cut Gorge",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Erased Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Former railroad town cleared to dig the 175-foot-deep Tenn-Tom Divide Cut • Granite memorial obelisk overlooking the barge canal • Quiet dead-end county backroad",
+        "directions": "From Iuka, drive south on MS-25 for 6.0 miles to the intersection of MS-364 (County Road 364). Turn west onto MS-364 and follow it 4.2 miles through timbered hills until the road dead-ends directly at the Holcut Memorial parking area overlooking the excavated cut of the Tennessee-Tombigbee Waterway.",
+        "notes": "In the late 1970s the Army Corps leveled the railroad town of Holcut to dig the 175-ft-deep Tenn-Tom Divide Cut—moving more earth than the Panama Canal. MS-364 dead-ends at a fenced obelisk (stay behind rails off riprap) above 600-ft barges.",
+        "gearTips": "Binoculars for watching towboats in the cut, wide-angle lens, and time to check the old Holcut church cemetery on nearby backroads.",
+        "secondaryCoords": "Jamie Whitten Lock & Dam south overlook: 34.52290, -88.32550",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.6326,
+          34.5854
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-06-twenty-mile-creek-fossils",
+        "order": 6,
+        "title": "Twenty Mile Creek Cretaceous Fossil Beds",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Rockhounding Creek",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "75-million-year-old shark teeth, ray plates, and occasional mosasaur bones • Free public creek-gravel sifting at W.M. Browning Fossil Park • Exposed Late Cretaceous Coon Creek and Demopolis beds",
+        "directions": "From Baldwyn, drive north on US-45 for approximately 4.0 miles toward Frankstown until crossing the Twenty Mile Creek bridge. Immediately after the bridge, pull off onto the eastern service approach road and park in the flat grassy lot beside the overpass. Scramble down the steep sandy footpath beneath the east side of the bridge into the shallow gravel creekbed.",
+        "notes": "Locals call this Late Cretaceous creek cut Frankstown: spring floods wash 75-million-year-old goblin shark teeth, sawfish spines, and occasional mosasaur bones onto gravel bars. Walk 200–400 yards downstream from the bridge for fresher riffles.",
+        "gearTips": "1/4-inch hardware-cloth floating sifter screen, garden trowel, wading boots or old sneakers, walking stick for slick clay banks, and small vials for teeth.",
+        "secondaryCoords": "",
+        "warning": "Never dig into vertical creek banks or bridge abutments (collapse hazard); stay out during flash rises.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.4275,
+          34.76222
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-07-old-jacinto-courthouse",
+        "order": 7,
+        "title": "Old Jacinto Courthouse & Ghost County Seat",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Courthouse",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "1854 hand-molded brick courthouse alone in the Alcorn County woods • Former county seat of Old Tishomingo County • Town emptied after the Memphis & Charleston Railroad bypassed it",
+        "directions": "From Corinth, drive southeast on US-45 South for 10.5 miles to Rienzi, then turn east onto MS-356. Follow winding MS-356 east for 9.2 miles across rolling timber ridges into the tiny crossroad hollow of Jacinto; the two-story red-brick 1854 courthouse stands on the north side of the road beside an old log schoolhouse and spring hollow.",
+        "notes": "Old Tishomingo County's lively seat until the railroad bypassed it for Corinth and Iuka in 1870, letting oak woods swallow the town. Grounds stay open daylight hours (interior by appointment) with the 1854 hand-molded brick courthouse and spring hollow.",
+        "gearTips": "Camera for late-afternoon light on the brickwork and offline maps for winding Alcorn and Tishomingo county roads; pairs cleanly with Holcut and Woodall Mountain.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.3384,
+          34.7352
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-08-chewalla-lake-holly-springs",
+        "order": 8,
+        "title": "Chewalla Lake & Holly Springs NF Backcountry",
+        "region": "Tishomingo & Northeast Foothills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "National Forest Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet 260-acre reservoir in North Central Hills pine ravines • Woodland-era earthen mound along the lakeside loop • Unpaved Forest Service roads (FR 611, 605, 609) for free dispersed camping",
+        "directions": "From Holly Springs at the junction of MS-4 and MS-7, take MS-4 East for 1.4 miles to the brown National Forest sign. Bear right onto Forest Road 611 (Chewalla Lake Rd) and follow it 5.7 miles through red-clay pine ridges, then turn left onto the spur road into Chewalla Lake Recreation Area and the lakeside hiking loop.",
+        "notes": "A quiet 260-acre reservoir in Holly Springs NF pine ravines with a Woodland earthen mound shaded by white oaks along the lakeside loop. Surrounding gravel tracks (FR 611, 605, 609) open up free dispersed camps and empty creek hollows.",
+        "gearTips": "Topo map or USFS Motor Vehicle Use Map (MVUM) for dispersed roads, kayak or canoe for calm morning water, and tick spray in warm months.",
+        "secondaryCoords": "Puskus Lake southern Holly Springs NF trailhead: 34.43920, -89.35260",
+        "warning": "Wear blaze orange in fall/winter deer and turkey seasons; red-clay Forest Service spurs get slick after rain.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.11715,
+          31.05086
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-09-moodys-landing-black-creek",
+        "order": 9,
+        "title": "Black Creek Wilderness — Moody's Landing",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wild River & Sandbar Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Primary put-in for Mississippi's only National Wild & Scenic River • Free no-reservation primitive camping on white quartz sandbars • Tea-colored blackwater cypress bends",
+        "directions": "From US-49 in Brooklyn (20 miles south of Hattiesburg), turn east onto County Road 301 (Brooklyn-Janice Rd / Old Hwy 49 connector) and drive 5.2 miles through longleaf pine woods to the signed gravel turnoff for Moody's Landing on the right. Descend 0.3 miles to the primitive boat ramp, sandy turnaround, and Black Creek float put-in.",
+        "notes": "Main launch for Mississippi's lone National Wild & Scenic River through 5,052-acre Black Creek Wilderness. Float 11 mi to Janice Landing or 21 to Fairley Bridge, pitching camp free on white quartz sandbars while river otters patrol dusk banks.",
+        "gearTips": "Canoe or touring kayak, dry bags, freestanding tent for loose sandbars, water filter (water is tannic, not muddy), and shuttle vehicle or local livery.",
+        "secondaryCoords": "Big Creek upper trailhead: 31.07040, -89.25390",
+        "warning": "Check the USGS Brooklyn gauge before paddling—above 6 ft sandbars submerge and log strainers turn nasty.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9663,
+          30.9183
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-10-fairley-bridge-black-creek",
+        "order": 10,
+        "title": "Fairley Bridge & Black Creek National Trail",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Thru-Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Eastern terminus of the 41-mile Black Creek National Recreation Trail • Longleaf pine-wiregrass bluffs and cypress-tupelo oxbows • Free primitive trailhead and float takeout",
+        "directions": "From Wiggins, take MS-29 North for 10.2 miles, then turn right (east) onto County Road 318 (Fairley Bridge Rd). Drive 6.0 miles east across rolling pine hills and turn right (south) onto Forest Service Road 374 (FR 374) for 0.8 miles to the Fairley Bridge Landing parking area, creek crossing, and eastern Black Creek Trailhead.",
+        "notes": "Most hikers crowd Highway 29, leaving the western 10 miles from Fairley Bridge on the 41-mi Black Creek Trail wonderfully quiet. Singletrack swings between dry longleaf-wiregrass bluffs and cypress-knee bayous with free creekside camps.",
+        "gearTips": "Light gaiters for palmetto brush and mud, permethrin-treated pants for ticks and chiggers, water filter, and offline GPX tracks since storm blowdowns occasionally hide blazes.",
+        "secondaryCoords": "Hwy 29 central Black Creek Trailhead: 30.98670, -89.05420",
+        "warning": "Heavy ticks, chiggers, and cottonmouths Apr–Oct (winter is prime); wear blaze orange during deer season.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.0611,
+          30.6892
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-11-tuxachanie-airey-lookout",
+        "order": 11,
+        "title": "Tuxachanie Trail, Airey Lake & 1934 Fire Tower",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Rail-Grade Trail & Fire Tower",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "12-mile trail following a 1920s Dantzler Lumber logging tramway • Wet pine-savanna bogs with pale pitcher plants and sundews • Intact 100-foot 1934 CCC steel Airey Lookout Tower",
+        "directions": "From US-49 roughly 5.0 miles south of Saucier, turn east onto Airey Tower Road (County Road 412 / Forest Service access) and drive 3.1 miles through pine flatwoods. Bear left into the Airey Lake Recreation Area and Work Center; the Tuxachanie Trail passes directly through camp and the 1934 Aermotor steel fire lookout stands just northwest of the lake.",
+        "notes": "Ride a 1920s logging tramway across boardwalks over wet pine-savanna bogs glowing with pale pitcher plants and sundews. Beside Airey Lake stands an intact 100-ft 1934 CCC steel fire tower, with WWII-named P.O.W. Lake farther east.",
+        "gearTips": "Waterproof trail runners for wet tramway stretches, close-up lens for spring pitcher plants, and day-use gear (overnight camping at Airey Lake requires a special De Soto District permit).",
+        "secondaryCoords": "Airey Lookout Tower: 30.68940, -89.06390; US-49 West Trailhead: 30.66670, -89.13330",
+        "warning": "Don't climb locked Airey Lookout (active radio relay); Airey Lake is day-use without permit.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.78083,
+          31.01611
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-12-leaf-wilderness-swamp",
+        "order": 12,
+        "title": "Leaf Wilderness Roadless Bottomlands",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "SCENIC",
+        "categoryLabel": "Roadless Swamp Wilderness",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "940-acre roadless old-growth hardwood bottomland wilderness • Unmaintained hurricane-damaged route requiring compass navigation • Bald cypress oxbow sloughs along the Leaf River",
+        "directions": "From McLain in Greene County, drive south on MS-57 for approximately 6.5 miles (or 10.5 miles north from Benndale). Watch closely on the east side of MS-57 for the small unmarked gravel pullout and weathered Leaf Wilderness wooden boundary sign set against the treeline at the edge of the Leaf River floodplain.",
+        "notes": "Hurricane Katrina erased the old bridges across this 940-acre old-growth bottomland tract and the Forest Service left it wild. Expect genuine compass navigation through towering overcup oaks, giant cypress knees, and silent oxbow sloughs.",
+        "gearTips": "Compass and offline GPS (no maintained blazes or markers), knee-high rubber muck boots, heavy brush pants, and extra water.",
+        "secondaryCoords": "",
+        "warning": "Zero maintained trails or bridges—compass/GPS bushwhack only; check Leaf River flood stages and WMA hunts.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.50424,
+          31.56258
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-14-okatoma-creek-falls",
+        "order": 14,
+        "title": "Okatoma Creek Sandstone Ledges & Falls",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Creek Rapids & Ledges",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Class I–II Catahoula sandstone waterfall ledges and chutes • Clear spring-fed gravel creek in southern Mississippi • 6.5-mile paddle run with white sandbar swimming holes",
+        "directions": "From US-49 in Seminary (25 miles north of Hattiesburg), turn east onto MS-590 (East Main St) and drive 0.5 miles to the Okatoma Creek concrete bridge. Pull into the signed public boat ramp and sandbar parking lot right beside the bridge deck to launch for the 6.5-mile downstream run through the natural rock ledges toward Sanford (MS-598).",
+        "notes": "Two miles below MS-590, clear spring-fed Okatoma Creek drops over 2-to-4-ft Catahoula sandstone waterfall chutes before winding 6.5 miles to Sanford. Launch on a weekday morning to beat rental-livery fleets and claim white sandbars.",
+        "gearTips": "Durable plastic kayak or whitewater canoe (skip fiberglass on sandstone ledges), secured dry bags, strapped river sandals, and a shuttle vehicle at Sanford bridge.",
+        "secondaryCoords": "Sanford MS-598 downstream takeout: 31.48920, -89.43330",
+        "warning": "Scout 'The Falls' from shore first—hydraulics below the sandstone ledge swamp canoes in high water.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.82144,
+          32.22875
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-15-dunns-falls-chunky-river",
+        "order": 15,
+        "title": "Dunn's Falls & 1850s Gristmill Gorge",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "WATERFALL",
+        "categoryLabel": "Historic Millrace Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Mississippi's tallest waterfall (65 ft) into Chunky River gorge • 1854 spring-fed millrace & waterwheel • Quiet river gravel bars",
+        "directions": "From I-59 Exit 134 (Savoy, roughly 10 miles south of Meridian), drive south on US-11 for 3.8 miles, then turn right (west) onto Dunn's Falls Road. Follow Dunn's Falls Rd 2.4 miles down into the wooded Chunky River valley to 6890 Dunn's Falls Rd and the Pat Harrison Waterway District parking area above the gorge.",
+        "notes": "In 1854 John Dunn dug a spring canal and blasted a 65-ft drop into Chunky River gorge to power a gristmill and wool mill supplying Stetson hats (check Mon–Tue closures; no cliff diving). Stroll past the mill down to quiet gravel bars.",
+        "gearTips": "Water shoes for rocky plunge-pool edges, tripod for long exposures, and small cash day-use fee for the Pat Harrison Waterway District gate.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.7166,
+          30.7793
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-16-pascagoula-river-dead-lake",
+        "order": 16,
+        "title": "Pascagoula River WMA & Dead River Oxbows",
+        "region": "De Soto NF & Black Creek Wilderness",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Swamp & Oxbow Camps",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Largest undammed river system in the lower 48 • 37,000 acres of cypress-tupelo oxbows ('Dead Rivers') and 4WD limestone tracks • Primitive river sandbar camping and late-summer 'Singing River' hum",
+        "directions": "For upper WMA access from the junction of MS-57 and MS-26 near Benndale, drive east on MS-26 for 7.0 miles, turn right onto River Road for 2.0 miles, then turn right onto Wilkerson Ferry Road and follow it 4.5 miles to its terminus at the WMA check station and unpaved swamp roads. (Lower access: from MS-63 at Wade, turn west onto Wade-Vancleave Rd for 2.0 miles to the southern permit kiosk.)",
+        "notes": "The lower 48's largest undammed river system feeds 37,000 acres of shifting cypress-tupelo oxbows ('Dead Rivers') and swallow-tailed kites. Camp on quiet sandbars to hear late summer's eerie low 'Singing River' hum after dusk.",
+        "gearTips": "4WD high-clearance rig, tow strap, valid Mississippi WMA User Permit, kayak for oxbow lakes, Thermacell or heavy bug spray, and MDWFP river-stage check.",
+        "secondaryCoords": "Wilkerson Ferry upper river access: 30.89420, -88.74810",
+        "warning": "MS WMA User Permit & self-check card mandatory for all visitors; swamp roads flood deeply.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.51134,
+          31.07182
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-17-clark-creek-waterfalls",
+        "order": 17,
+        "title": "Clark Creek Natural Area — Primitive Waterfall Loop",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "50+ waterfalls (10 to 30+ ft) cut into steep Pleistocene loess ravines • 4.3-mile Primitive Trail loop with 1,000+ ft of climbing • Beech-magnolia hollows along the Louisiana border",
+        "directions": "From Woodville in Wilkinson County, drive west on MS-24 for 10.8 miles to the tiny community of Pond (home to the 1881 Pond Store), then turn left (south) onto Fort Adams Pond Road. Follow Fort Adams Pond Rd for 1.6 miles directly into the Clark Creek Natural Area trailhead parking lot (366 Fort Adams Pond Rd).",
+        "notes": "Skip the busy 1.8-mi paved loop for the 4.3-mi Primitive Trail packing 1,000+ ft of climbing past 50+ waterfalls in steep beech-magnolia loess hollows. Hit it right after winter or spring rain before summer trickles and thick heat set in.",
+        "gearTips": "Lugged hiking boots (wet loess clay turns slick as soap), trekking poles, extra water for humid climbs, and exact cash ($4 self-pay iron ranger).",
+        "secondaryCoords": "",
+        "warning": "Stagnant summer ravine heat causes real exhaustion; watch slick vertical loess banks and snakes along rocks.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.1998,
+          31.8612
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-18-rodney-ghost-town",
+        "order": 18,
+        "title": "Rodney Ghost Town & Presbyterian Church",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Riverport Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1800s river port stranded 2 mi inland in the 1870s • 1832 brick church with cannonball facade • Hilltop cemetery & ruins",
+        "directions": "From US-61 at Lorman (just north of the Old Country Store), turn northwest onto MS-552 West past Alcorn State University. Turn onto Fellowship Road, then left onto Firetower Road, and right onto Rodney Road (or take Rodney Road directly behind the Lorman Old Country Store for ~12 miles of winding paved-to-dirt loess road) down into the deserted floodplain hollow of Rodney.",
+        "notes": "Missed becoming Mississippi's capital by three votes in 1817 before a sandbar shifted the river two miles west in the 1870s. Spot the replica 1863 Union gunboat cannonball above the 1832 Presbyterian church window, then hike up to the old graveyard.",
+        "gearTips": "High-clearance vehicle for rutted dirt stretches of Rodney Road, offline maps (no cell signal), and rubber boots after river rises.",
+        "secondaryCoords": "Lorman Old Country Store turnoff: 31.81650, -91.05580",
+        "warning": "Rodney Rd floods in high river stages and turns to gumbo clay in rain; view private ruins from road.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.12928,
+          31.94071
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-19-windsor-ruins",
+        "order": 19,
+        "title": "Windsor Ruins",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mansion Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "23 remaining 45-foot stucco-over-brick Corinthian columns in the woods • Site of Mississippi's largest antebellum Greek Revival mansion • Cast-iron capitals and twisted iron stair fragments",
+        "directions": "From Port Gibson on US-61 (or Natchez Trace Parkway Milepost 37), head west on MS-552 West for 10.2 miles along narrow sunken-bank loess roads past Bethel Presbyterian Church and Canemount. The signed Windsor Ruins gravel pullout and fenced column grove sit directly on the right side of MS-552.",
+        "notes": "Completed in 1861 with five stories and a cupola Mark Twain steered steamboats by, Mississippi's grandest mansion survived the Civil War before a stray 1890 party cigar burned it down. Come at dawn for golden light on 23 fenced 45-ft columns.",
+        "gearTips": "Wide-angle lens and tripod; easy to link with Rodney Ghost Town and Grand Gulf Military Park on one Claiborne County backroad loop.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.815,
+          32.08889
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-20-rocky-springs-ghost-town",
+        "order": 20,
+        "title": "Rocky Springs Ghost Town & Primitive Camp",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Free Camp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Former 2,600-person town reclaimed by forest • Two rusted merchant safes, cisterns & 1837 church • Free NPS Trace camp",
+        "directions": "Travel along the Natchez Trace Parkway to Milepost 54.8 in Claiborne County (roughly 14 miles northeast of Port Gibson). Turn into the signed Rocky Springs park entrance; the free primitive campground sits 0.3 miles in on the right, while the short Old Townsite Trail branches east past the 1837 Methodist church toward the rusted iron safes, brick water cisterns, and dry spring bed.",
+        "notes": "Yellow fever, Grant's foraging troops, boll weevils, and eroding loess emptied Rocky Springs by 1930. Stick to marked NPS paths (mind off-trail cisterns) past two heavy rusted store safes in the woods, then camp free at the quiet midweek Trace loop.",
+        "gearTips": "Headlamp for dusk walks around the cemetery and Trace path, freestanding camp kit, and your own drinking water (seasonal pump availability varies).",
+        "secondaryCoords": "Rocky Springs free primitive NPS campground: 32.08743, -90.79884",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.9555,
+          31.9701
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-21-sunken-trace-loess-gorge",
+        "order": 21,
+        "title": "Sunken Trace Eroded Loess Canyon",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Eroded Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "15-foot-deep slot trench worn by decades of foot and horse traffic • Steep vertical Pleistocene loess walls lined with ferns and beech roots • Short 100-yard walk off Natchez Trace MP 41.5",
+        "directions": "From Port Gibson, head north on US-61 for 1.5 miles, exit east onto MS-18, and merge north onto the Natchez Trace Parkway. Drive 0.4 miles north of MS-18 to Milepost 41.5 and pull into the small signed Sunken Trace parking turnout on the west side of the road; walk 100 yards directly down into the sunken trench.",
+        "notes": "Vertical-cleaving loess silt let decades of Choctaw travelers, Kaintuck flatboatmen walking home from New Orleans, and Jackson's militia wear the Old Trace 15 ft deep into the hill—just 100 yards off MP 41.5 (never climb or carve the fragile walls).",
+        "gearTips": "Trail shoes for damp leaf litter, wide-angle lens, and bug spray on humid summer afternoons.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.5481,
+          31.0865
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-22-fort-adams-bluff",
+        "order": 22,
+        "title": "Fort Adams Frontier Bluff & Ghost Port",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Bluff & Ghost Port",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "1798 U.S. Army frontier post atop 200-foot Loftus Heights bluffs • Dead-end MS-24 river hamlet in Mississippi's far southwest corner • Open Mississippi River views and quiet gravel backroads",
+        "directions": "From Woodville, drive west on MS-24 for 16.5 miles straight to its dead-end terminus at the tiny crossroad community of Fort Adams in far southwest Wilkinson County (just 3 miles north of the Louisiana border and 3.5 miles northwest of Clark Creek). Continue down the narrow paved-to-gravel bluff road toward the old landing and river levee.",
+        "notes": "Before the 1803 Louisiana Purchase, Gen. James Wilkinson fortified these 200-ft Loftus Heights bluffs as America's southwesternmost Army post watching Spanish territory. Today MS-24 dead-ends in a sleepy river hamlet 3.5 mi from Clark Creek.",
+        "gearTips": "Fill your fuel tank in Woodville (no gas out here), offline topo maps, binoculars for river barges and bald eagles; pairs naturally with Clark Creek.",
+        "secondaryCoords": "Pond Store historic crossroad (1881): 31.09320, -91.48760",
+        "warning": "Hilltop 1798 fort earthworks are on private land—stay strictly on public roads and river landings.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.9834,
+          31.4292
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-23-clear-springs-homochitto",
+        "order": 23,
+        "title": "Clear Springs & Richardson Creek Backcountry",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "11.7-mile beech-and-pine singletrack over steep Homochitto loess hollows • Clear spring-fed stream crossings and free off-trail dispersed camping • Popular backcountry MTB and backpacking loop",
+        "directions": "From Meadville, drive west on US-84 for 4.2 miles, then turn left (south) onto Clear Springs Road (Forest Service Road 106). Follow paved-to-gravel Clear Springs Rd 3.3 miles through deep pine ravines directly into the Clear Springs Recreation Area; park near the upper trailhead for direct access to the 11.7-mile Richardson Creek Trail loop.",
+        "notes": "Homochitto NF packs surprisingly steep sawtooth loess ridges. Leave summer swimmers at the small CCC lake for the outer 11.7-mi Richardson Creek singletrack through quiet beech hollows and sandy springs—free dispersed camping off-trail.",
+        "gearTips": "Mountain bike or light backpacking kit, extra water (creeks shrink in late summer), tick spray, and $5 cash day-use fee.",
+        "secondaryCoords": "Homochitto NF Sandy Creek ATV/4x4 staging nearby: 31.44280, -90.94140",
+        "warning": "Shared with fast mountain bikers on blind ravine curves; wear blaze orange during deer and turkey seasons.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9399,
+          33.9138
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-24-witch-dance-tombigbee-backcountry",
+        "order": 24,
+        "title": "Witch Dance Backcountry & Tombigbee NF Trails",
+        "region": "Natchez Trace & Loess Bluffs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Folklore",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Chickasaw & pioneer folklore ridge on the Old Trace • 19-mi Tombigbee NF foot/horse trail • Free dispersed forest camping",
+        "directions": "Travel the open northern Natchez Trace Parkway to Milepost 233.2 in Chickasaw County (~20 miles south of Tupelo and well north of the 2025–2026 MP 181–204 Jeff Busby reconstruction closure), or approach off MS-8 via Witch Dance Hill Rd. Pull into the signed Witch Dance Trailhead & Picnic Area loop (33.91160, -88.93900) and step straight north onto the rugged multi-loop Witch Dance Trail entering Tombigbee National Forest.",
+        "notes": "Folklore says witches danced here leaving bare grassless rings. Past the Trace pullout, the 19-mi Witch Dance Trail heads north over red-clay pine ridges and hollow creeks into Tombigbee NF where free dispersed camping is legal.",
+        "gearTips": "Waterproof boots (red Tombigbee clay turns greasy and rutted after horses and rain), water filter, offline USFS Tombigbee NF topo map, and permethrin for ticks.",
+        "secondaryCoords": "Natchez Trace MP 233.2 Trailhead lot: 33.91160, -88.93900 | Witch Dance Hill: 33.96333, -88.92360",
+        "warning": "Shared horse trail—yield calmly on narrow climbs; wear blaze orange in fall/winter hunting seasons.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.4985,
+          33.2888
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-25-sky-lake-giant-cypress",
+        "order": 25,
+        "title": "Sky Lake Ancient Bald Cypress Slough",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Cypress Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1,000-to-2,000-year-old old-growth bald cypresses up to 47 feet around • Color-coded 1.7-mile and 3.5-mile flooded cypress paddle trails • Rare unlogged Delta oxbow brake",
+        "directions": "From Belzoni in Humphreys County, drive north on MS-7 North for 6.8 miles following brown Sky Lake Boardwalk signs. Turn left (west) onto Four Mile Road for 0.8 miles, then follow the signed gravel spur onto Simmons Road (1090 Simmons Rd) to the Sky Lake WMA boardwalk parking lot, pavilion, and kayak launch.",
+        "notes": "Spared when the surrounding Delta became cotton fields, this rare old-growth oxbow shelters 1,000-to-2,000-year-old bald cypress up to 47 ft around—big enough to hide a pickup. Stroll the boardwalk or paddle marked trails in high water (Nov–Jun; check WMA dates).",
+        "gearTips": "Kayak or canoe for the flooded water trails, bug net in warm months, polarized sunglasses for spotting cottonmouths and bowfin, and wide-angle lens.",
+        "secondaryCoords": "Old US-49W / Sky Lake Rd anti-detour turnoff: 33.24019, -90.51997 | WMA Permit Station: 33.29300, -90.51500",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.70889,
+          32.90611
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-26-delta-nf-red-gum-rna",
+        "order": 26,
+        "title": "Delta NF — Red Gum Old-Growth RNA",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Bottomland Forest",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Only bottomland hardwood National Forest in the United States • Unlogged 40-acre Red Gum (Sweetgum) and Green Ash Research Natural Areas • 130-foot sweetgums, Nuttall oaks, and cane thickets",
+        "directions": "From Rolling Fork in Sharkey County, head east on MS-16 East for 7.5 miles toward Holly Bluff, then turn south onto gravel Forest Road 715 (FR 715) or head north/east via FR 703/FR 707 toward the interior Research Natural Area tracts managed by the Delta Ranger District. Download the official USFS Delta National Forest MVUM before leaving Rolling Fork, as gravel logging roads split into an unsigned maze.",
+        "notes": "America's only bottomland hardwood National Forest—60,000 flat flooded acres with zero hills. Step off the gravel levee into the unlogged 40-acre Red Gum RNA to wander wild cane thickets under 130-ft sweetgums and Nuttall oaks.",
+        "gearTips": "4WD with mud tires, offline USFS Delta MVUM, knee-high rubber snake boots, compass/GPS, and heavy bug spray.",
+        "secondaryCoords": "Delta NF central Sunflower WMA corridor: 32.76700, -90.78300",
+        "warning": "No maintained trails in RNAs (GPS bushwhack); winter/spring floods—call Delta District first.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.81111,
+          32.82111
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-27-blue-lake-sunflower-backroads",
+        "order": 27,
+        "title": "Blue Lake & Sunflower Bottoms Primitive Camp",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Swamp Camp & 4WD Tracks",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Gravel Forest Service roads through flooded Delta timber • Primitive lakeside camp loop and tupelo-brake boat ramp • 2-mile Blue Lake Nature Trail along quiet sloughs",
+        "directions": "From Rolling Fork, drive east on MS-16 East for 7.5 miles, then turn right (south) onto Forest Service Road 715 (FR 715). Follow the graded gravel road south for 3.5 miles deep into the Delta National Forest canopy and turn left at the weathered wooden sign into the Blue Lake Recreation Area, primitive camp loop, and water launch.",
+        "notes": "Outside fall deer and duck seasons you may have the whole primitive pecan-shaded loop to yourself. Stroll the 2-mi Blue Lake Nature Trail along quiet sloughs or launch at dawn into cypress oxbows alive with wood ducks and barred owls.",
+        "gearTips": "High-clearance 4WD for wet gravel and buckshot mud on side spurs, canoe or kayak, freestanding tent with full mesh fly, and your own drinking water (no potable water on site).",
+        "secondaryCoords": "",
+        "warning": "'Buckshot' clay traps 2WD cars off graveled FR 715; verify floodgates and WMA hunting rules.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.56259,
+          32.81263
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-28-panther-swamp-backwaters",
+        "order": 28,
+        "title": "Panther Swamp NWR — Lower Twist Backwaters",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backwater Refuge & 4WD Roads",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "40,000+ acres of Yazoo Basin cypress brakes & sloughs • 30 mi of unpaved levee tracks • Eagles, bears, gators & ducks",
+        "directions": "From Yazoo City, head west on US-49W/MS-149 across the Yazoo River, then follow MS-149 South/West to 12595 MS-149 (Theodore Roosevelt NWR Complex headquarters). Pick up a current refuge road map at the kiosk, then drive the gravel interior tracks including Lower Twist Road and levee trails stretching west into the Panther Swamp floodplain.",
+        "notes": "Over 40,000 acres of Yazoo Basin flooded timber threaded by 30 miles of quiet unpaved levee roads like Lower Twist. Late-winter mornings bring swirling mallards and bald eagles, while open seasons invite peaceful backwater paddling.",
+        "gearTips": "High-clearance 4WD vehicle, binoculars or spotting scope, mud boots, offline topo maps (cell signal drops fast), and a full fuel tank out of Yazoo City.",
+        "secondaryCoords": "Panther Swamp Refuge HQ (MS-149): 32.83850, -90.54820",
+        "warning": "Day-use only (no camping); rough levee roads and gates close Nov–Feb for waterfowl sanctuary and high water.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.25425,
+          33.05012
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-29-hillside-nwr-loess-edge",
+        "order": 29,
+        "title": "Hillside NWR — Loess Bluff & Delta Margin",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "OVERLOOK",
+        "categoryLabel": "Bluff-to-Delta Scenic Edge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "Sharp geologic seam where steep loess hills drop onto the flat Delta floor • Quiet gravel cutoff levee road along the bluff foot • Spring-fed upland creeks draining into cypress alligator sloughs",
+        "directions": "From Tchula on US-49E in Holmes County, drive south on US-49E roughly 6.0 miles toward Thornton, then turn east onto the signed Hillside National Wildlife Refuge county road (or approach southwest from Lexington via MS-12 and local bluff roads toward Carter). Follow refuge signs onto the gravel perimeter levee road along the base of the eastern bluffs.",
+        "notes": "Sits right on the dramatic geologic seam where steep loess hills drop flat onto the Yazoo Delta, feeding clear upland creeks into alligator cypress sloughs. Roll or walk the quiet cutoff levee (daylight only; mind soft rain shoulders and winter sanctuary gates).",
+        "gearTips": "High-clearance vehicle for wet gravel levee roads, binoculars, walking shoes, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2668,
+          33.3765
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-30-mathews-brake-cypress-oxbow",
+        "order": 30,
+        "title": "Mathews Brake NWR — Cypress Oxbow & Lotus Marsh",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "SCENIC",
+        "categoryLabel": "Delta Cypress Oxbow",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "2,400-acre Delta cypress-tupelo oxbow off rural cotton and soybean lanes • Dense June–July yellow American lotus beds • Calm blackwater kayak and birding ramp",
+        "directions": "From Greenwood, drive south on US-49E for 8.5 miles to the crossroads community of Sidon. Turn west off US-49E following local signs toward County Road 249 (9922 Co Rd 249, Sidon) and proceed roughly 5.0 miles along narrow paved-to-gravel Delta farm roads straight to the Mathews Brake NWR kiosk and boat ramp.",
+        "notes": "Tucked at the end of flat cotton lanes off US-49E, this 2,400-acre cypress-tupelo oxbow erupts with shoulder-high yellow American lotus every June and July. Launch at first light for prothonotary warblers, ospreys, and cruising alligators.",
+        "gearTips": "Kayak or small jon boat, telephoto lens, wide-brim sun hat, mosquito net, and check open-water season dates before driving out.",
+        "secondaryCoords": "",
+        "warning": "Portions close completely late Nov–Feb for waterfowl sanctuary—obey refuge buoys and daylight-only hours.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.9239,
+          33.7178
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-31-dahomey-nwr-bottomlands",
+        "order": 31,
+        "title": "Dahomey NWR — North Delta Hardwood Sanctuary",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Bottomland Forest & Trails",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "North Delta's largest bottomland hardwood tract (9,691 acres) • Flooded willow oaks & sloughs • Quiet Cypress Bayou loops",
+        "directions": "From Cleveland on US-61, drive south 2.5 miles to Boyle and turn west onto MS-446 West. Follow straight flat MS-446 for 15.0 miles through open Delta farmland until tall hardwood timber begins on both sides of the highway (or approach 2.5 miles east on MS-446 from MS-1 south of Rosedale). Turn onto the signed refuge headquarters and trailhead gravel lanes.",
+        "notes": "A 9,691-acre hardwood island amid flat Bolivar County row crops, honoring the West African Dahomey heritage of early local laborers. Walk flat Cypress Bayou trails or cruise winter gravel lanes as snow geese and mallards fill the flooded oaks.",
+        "gearTips": "Waterproof boots for boggy winter trails, binoculars, bug spray, offline maps, and grab a refuge hunting brochure at the kiosk.",
+        "secondaryCoords": "",
+        "warning": "Day-use only; unpaved interior roads turn to gumbo mud after rain, and fall/winter hunts overlap.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.0611,
+          33.4858
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-32-winterville-ceremonial-mounds",
+        "order": 32,
+        "title": "Winterville Prehistoric Mounds Complex",
+        "region": "Mississippi Delta & Cypress Brakes",
+        "category": "SCENIC",
+        "categoryLabel": "Prehistoric Earthworks",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "55-foot-tall Plaquemine earthen temple mound (Mound A) over flat Delta plains • 12 surviving ceremonial mounds framing an old central plaza • Open horizon views across Washington County",
+        "directions": "From Greenville, drive north on MS-1 North for approximately 4.8 miles (just past the US-82 junction). Watch on the left (west) side of MS-1 for the Winterville Mounds entrance road and parking area directly across from the large grassy earthen mounds rising above the levee flats.",
+        "notes": "Plaquemine-Mississippian builders hauled millions of baskets of river silt (1000–1450 CE) to raise twelve plaza mounds (site closed Mon–Tue). Climb the wooden stairs—never the turf slopes—up 55-ft Mound A late afternoon when low light traces the plaza.",
+        "gearTips": "Binoculars for Delta horizon views, camera for late-afternoon shadows, and sun protection (zero shade on top of Mound A).",
+        "secondaryCoords": "Winterville Mounds Visitor Center & Trailhead: 33.48650, -91.06220",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.66667,
+          30.23333
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-33-horn-island-wilderness",
+        "order": 33,
+        "title": "Horn Island Wilderness (Gulf Islands NS)",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Offshore Wilderness Island",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "12-mile roadless federally designated barrier island wilderness • Free permit-free primitive beach camping • Slash-pine hammocks, alligator ponds, and Walter Anderson rowing history",
+        "directions": "Horn Island lies 9.0 miles south of Ocean Springs and Pascagoula across Mississippi Sound with zero ferry service — access is exclusively by private boat, charter drop-off, or experienced open-water sea kayak crossing from Ocean Springs Harbor or Pascagoula Point Park ramp. Anchor on the sheltered north Sound beach away from marked bird-nesting closures.",
+        "notes": "Roadless 12-mile wilderness barrier island with no ferry and no fresh water where artist Walter Anderson rowed out for solitary painting weeks. Free permit-free beach camping below the dunes backed by slash-pine hammocks and alligator ponds.",
+        "gearTips": "Pack ALL fresh water (1+ gallon/person/day), long sand stakes for wind, fine mesh netting for no-see-ums at dusk, VHF marine radio, and current NOAA marine forecast.",
+        "secondaryCoords": "Ocean Springs inner harbor launch: 30.40240, -88.82860",
+        "warning": "Exposed 9-mi Sound crossing builds 4–6 ft chop fast; watch pond gators and closed nesting zones.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.44169,
+          30.20331
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-34-petit-bois-island-wilderness",
+        "order": 34,
+        "title": "Petit Bois Island Wilderness",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Barrier Island",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Easternmost wild Mississippi barrier island near the Alabama line • Westward-migrating sandspits and open Gulf surf • Boat-access-only primitive beach camping and shelling",
+        "directions": "Located roughly 10.5 miles south of Pascagoula across Mississippi Sound and directly east of Horn Island Pass, Petit Bois has no public docks or ferries. Launch from Pascagoula Point Park boat ramp or Bayou Heron (for capable powerboats) and navigate south-southeast past Horn Island Pass, anchoring carefully on the calm north-shore sandbar.",
+        "notes": "Named 'Little Woods' by French explorers in 1699 and even quieter than Horn Island. Gulf currents steadily march the whole island west, leaving rich surf shelling for lightning whelks and sea beans plus free primitive beach camping.",
+        "gearTips": "Seaworthy boat with GPS chartplotter (shoals shift constantly), VHF radio, full drinking-water supply, sun tarp, and solid sand anchor.",
+        "secondaryCoords": "Pascagoula Point Park public launch: 30.34350, -88.56320",
+        "warning": "Horn Island Pass has deep-draft ships and fierce tidal rips—skip small craft in wind; obey nesting closures.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.9723,
+          30.21209
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-35-fort-massachusetts-ship-island",
+        "order": 35,
+        "title": "West Ship Island & Fort Massachusetts",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Offshore Brick Fortress",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "1859 brick Civil War coastal fort 11 miles off Gulfport • D-shaped brick casemates and 15-inch Rodman cannon mount • Rejoined West and East Ship Island sandbar after Camille Cut restoration",
+        "directions": "Reach West Ship Island via private boat (11 miles south of Gulfport Harbor across Mississippi Sound — anchor off the north beach west of the NPS pier) or board the seasonal Ship Island Excursions passenger ferry departing Gulfport Small Craft Harbor (US-90 & US-49). From the north sound pier, walk 200 yards west directly to the brick sally port of Fort Massachusetts.",
+        "notes": "Begun in 1859 from millions of hand-laid bricks and later garrisoned by the all-Black 2nd Louisiana Native Guard. Day-use only (shuffle feet for stingrays and watch surf flags)—tour the vaulted casemates, then walk east across restored Camille Cut.",
+        "gearTips": "Strong sunblock and hat (bright white sand glare), plenty of drinking water, headlamp for dark brick casemates, and snorkel gear for clear south-beach sandbars.",
+        "secondaryCoords": "Gulfport Harbor ferry & boat launch: 30.36350, -89.09280",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.58667,
+          30.29194
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-36-round-island-lighthouse-ruins",
+        "order": 36,
+        "title": "Round Island Lighthouse Foundation Ruins",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Island Lighthouse Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Uninhabited inshore island holding the original 1859 lighthouse masonry footprint • Driftwood beaches and old quarantine-island history • 3.8-mile sea kayak or shallow-skiff run from Pascagoula",
+        "directions": "Launch by kayak or shallow-draft boat from Pascagoula Beach Park or Point Park boat ramp at the south end of Market Street in Pascagoula. Paddle or motor 3.8 miles south-southwest across shallow Mississippi Sound directly toward Round Island; approach cautiously on the calmer northern sandbar near the old southern brick foundation ruins.",
+        "notes": "Hurricanes Georges and Katrina shattered the 1859 lighthouse here before crews barged the base to mainland Pascagoula in 2010. Paddle 3.8 miles out to brick rubble, bleached live oaks, dolphins, and pelicans on an uninhabited sandspit.",
+        "gearTips": "Touring sea kayak or shallow-draft skiff, marine VHF radio, closed-toe water shoes for submerged oyster shells and bricks, and a tide chart.",
+        "secondaryCoords": "Relocated restored tower on Pascagoula mainland: 30.37083, -88.55583",
+        "warning": "Shallow oyster reefs and brick debris ring shore; skip rough south winds and nesting zones.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.62111,
+          30.28306
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-37-logtown-ghost-town-possum-walk",
+        "order": 37,
+        "title": "Logtown Ghost Town & Possum Walk Trail",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Space-Age Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "19th-century sawmill town cleared by NASA in 1961 for Saturn V testing • 3.1-mile Possum Walk trail on the old 'Dummyline' logging railbed • Bayou Bogue Homa kayak launch and 1800s Logtown Cemetery",
+        "directions": "From I-10 Exit 2 (the last Mississippi exit before the Louisiana line), head north toward the INFINITY Science Center welcome parking lot to hike/bike the 3.1-mile gravel-and-boardwalk Possum Walk Heritage Trail directly to Logtown. Alternatively, drive north off US-90 via MS-604 near Pearlington and follow signed rural buffer-zone access roads roughly 1.5 miles west to the Logtown Cemetery and Bayou Bogue Homa kayak launch.",
+        "notes": "NASA bought out 700 families here in 1961 to clear a 125,000-acre acoustic buffer for Saturn V tests. Bike or walk the flat 3.1-mi logging railbed to 1800s Logtown Cemetery—if an SLS rocket fires nearby, you'll feel the earth rumble underfoot.",
+        "gearTips": "Gravel bike or walking shoes, kayak for the Bayou Bogue Homa blueway launch, mosquito spray, and camera.",
+        "secondaryCoords": "INFINITY Science Center / Possum Walk Trailhead: 30.37970, -89.60500",
+        "warning": "Inside NASA Stennis acoustic buffer—stay strictly on public trail, cemetery, and kayak launch.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.40296,
+          30.41284
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-39-grand-bay-bayou-heron",
+        "order": 39,
+        "title": "Grand Bay NERR — Bayou Heron & Wet Pine Savanna",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Savanna & Bayou",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "18,000 acres of Gulf wet pine savanna and tidal salt marsh • Pitcher-plant and wild-orchid meadows along the raised Savanna Trail boardwalk • Bayou Heron kayak launch right against the Alabama line",
+        "directions": "From I-10 Exit 75 (Franklin Creek Rd) near the Mississippi-Alabama line, head south to US-90, turn right (west) on US-90 for 1.2 miles, then turn left onto Pecan Road. Go 0.5 miles, take the first right across the railroad tracks, and bear right onto Bayou Heron Road (6005 Bayou Heron Rd, Moss Point) following it straight to the end at the Grand Bay NERR boardwalk and public boat launch.",
+        "notes": "Right by the Alabama line sits one of the Gulf Coast's last vast wet pine savannas. Stroll the raised boardwalk in April–May as crimson pitcher plants and wild orchids bloom, or kayak Bayou Heron's tidal shell-midden channels (pack GPS and watch storms).",
+        "gearTips": "Kayak plus tide chart (low winter tides ground boats in side bayous), binoculars, spray for salt-marsh biting flies, and close-up lens for bog plants.",
+        "secondaryCoords": "Grand Bay NERR Reserve Headquarters: 30.42000, -88.38700",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -89.1083,
+          30.2227
+        ]
+      },
+      "properties": {
+        "id": "ms-ag-40-cat-island-ghost-oaks",
+        "order": 40,
+        "title": "Cat Island Wilderness & Ghost Oaks",
+        "region": "Gulf Coast & Barrier Islands",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Barrier Island & Dunes",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Verify Land Access",
+        "highlights": "T-shaped barrier island with 40-foot sand dunes and live-oak woods • Public Gulf Islands National Seashore beaches on west and south arms • Interior WWII U.S. Army war-dog training camp history",
+        "directions": "Cat Island sits 12 miles south of Gulfport and Long Beach across Mississippi Sound with no ferry service. Launch a seaworthy boat from Gulfport Small Craft Harbor, Long Beach Marina, or Pass Christian Harbor and navigate south-southwest to the calm public anchorage along the western bayou or southern sandspit inside the Gulf Islands National Seashore boundary.",
+        "notes": "Sheltered into a T-shape that builds 40-ft sand dunes crowned by gnarled live oaks and alligator bayous where the Army trained WWII war dogs. Land and camp free below the vegetation line on the public NPS western beaches and south spit.",
+        "gearTips": "Seaworthy boat or charter captain, marine GPS, all drinking water, shade tarp, and serious mosquito and biting-fly protection in warm weather.",
+        "secondaryCoords": "Long Beach public harbor launch: 30.34220, -89.15250",
+        "warning": "Mixed public/private island—west half & south tip are public NPS; respect private east parcels.",
+        "sourceCredit": "Outland Adventure Guide (Mississippi)",
+        "stateCode": "ms"
+      }
+    }
+  ]
+}

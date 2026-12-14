@@ -1,0 +1,1411 @@
+{
+  "type": "FeatureCollection",
+  "name": "ca_adventure_guide",
+  "metadata": {
+    "title": "Outland California Adventure Guide",
+    "stateCode": "ca",
+    "pinCount": 48,
+    "source": "Outland Backcountry Research — California",
+    "regions": [
+      "Sierra & Eastern Sierra",
+      "Shasta, Trinity & Klamath",
+      "Mojave, Death Valley & Anza-Borrego",
+      "Lost Coast & Redwoods",
+      "Central Coast & Los Padres"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.32609,
+          38.24135
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-01-buckeye-hot-springs",
+        "order": 1,
+        "title": "Buckeye Hot Springs",
+        "region": "Sierra & Eastern Sierra",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Hot mineral water spilling off travertine into creek tubs • Cold Buckeye Creek plunge • Free USFS soak",
+        "directions": "From Bridgeport, drive north on US-395 for 0.3 mi, turn left on Twin Lakes Rd for 7.0 mi, then turn right onto Buckeye Rd (FS 041) for 3.2 mi (or take Buckeye Rd directly off US-395 3.5 mi north of Bridgeport and follow washboard dirt west ~3.0 mi past Buckeye Campground). Park at the wide dirt pullout on the canyon rim and hike the steep, loose 150-ft switchback path down to the pools beside Buckeye Creek.",
+        "notes": "Hot mineral water spills off a mossy travertine overhang into three stone creekside pools—shift rocks to mix cold creek flow. Hit weekday mornings late spring or October (snow closes Buckeye Rd in winter); skip glass and keep heads above water.",
+        "gearTips": "Grippy trail shoes for the loose hillside drop, river sandals for slick mossy stone, headlamp for dusk soaks, and a pack-out trash bag.",
+        "secondaryCoords": "Canyon rim parking pullout: 38.24015, -119.32512",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.14969,
+          38.34933
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-02-chemung-mine-ghost-camp",
+        "order": 2,
+        "title": "Chemung Mine Ghost Camp (Masonic)",
+        "region": "Sierra & Eastern Sierra",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1909 timber mill, cyanide tanks & bunkhouses at 8,140 ft • Unfenced Bodie Hills alternative • Sage ridge views",
+        "directions": "From Bridgeport, drive 0.5 mi north on US-395 and turn right (east) onto dirt Masonic Rd (FS 051) across from the north edge of town. Climb 5.2 mi up the rocky, rutted sagebrush road into the Masonic Mining District; the leaning timber mill, rusted ore bins, and bunkhouses sit directly on the right side of the road.",
+        "notes": "Last active gold mine in the Masonic District (1909–1930s), Chemung still holds wooden cyanide vats, milling iron, and stone footings on open National Forest land—none of Bodie State Park's fences or entry fees.",
+        "gearTips": "High-clearance 4WD with sturdy sidewalls for sharp volcanic rock, dust mask near old timber interiors, and closed-toe boots.",
+        "secondaryCoords": "US-395 Masonic Rd turnoff: 38.26724, -119.22481",
+        "warning": "4WD access; stay outside collapsing shacks (hantavirus), watch open pits, leave relics.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.64705,
+          39.59354
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-04-sierra-buttes-fire-lookout",
+        "order": 4,
+        "title": "Sierra Buttes Fire Lookout",
+        "region": "Sierra & Eastern Sierra",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Steel catwalk stairs bolted to an 8,591-ft crag • Lassen-to-Desolation views • Lakes Basin cirques below",
+        "directions": "From Sierra City, drive 5.0 mi northeast on CA-49 to Bassetts and turn left onto Gold Lake Hwy for 1.3 mi. Turn left onto Packer Lake Rd, climb past Packer Lake to Packer Saddle (4.8 mi), then drive 0.25 mi down dirt FR 93-2 to the green gate and Pacific Crest Trail lot. Hike 2.5 mi one-way (1,600 ft gain) up the rocky jeep track and PCT spur to the bolted stairs.",
+        "notes": "Perched above a sheer 1,000-ft drop over Upper Sardine Lake, this rebuilt 1915 lookout rewards hikers with huge Northern Sierra sweeps. Snow lingers across the PCT traverse into early July—start early to beat afternoon storms.",
+        "gearTips": "Trekking poles for loose granite scree, wind shell even in August, 2L water, and stay off the steel stairs if lightning is anywhere within 15 miles.",
+        "secondaryCoords": "Packer Saddle / PCT trailhead parking: 39.61160, -120.66530",
+        "warning": "Exposed narrow open-grate steel stairs; winter snow closes Packer Lake Rd Nov–June.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.51119,
+          37.19992
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-05-coyote-flat-funnel-lake",
+        "order": 5,
+        "title": "Coyote Flat & Funnel Lake 4WD Plateau",
+        "region": "Sierra & Eastern Sierra",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "10,400-ft alpine 4WD plateau facing Palisade glaciers • Above-timberline camping • Technical Funnel Lake spur",
+        "directions": "From downtown Bishop, head west on CA-168 (Line St) for 4.2 mi, turn left onto Reata Rd, and continue onto dirt Coyote Valley Rd (FS 7S10) past the power station. Climb 11 mi of steep, loose shelf switchbacks from 4,500 ft onto the 10,000-ft Coyote Flat plateau; at the signed Coyote Flat junction, take rough spur 32S304 west ~2.5 mi (south fork is smoother than the boulder-choked north fork) to Funnel Lake.",
+        "notes": "One of the Eastern Sierra's highest drivable plateaus puts 4x4s in front of the Palisades with zero wilderness permit. Skip the washed-out Big Pine exit and return to Bishop; snowdrifts hold up top until mid-July.",
+        "gearTips": "High-clearance 4WD with low-range, 10-ply A/T tires aired down to ~20 psi, tire plug kit, warm sleeping bag for sub-freezing nights, and a full tank in Bishop.",
+        "secondaryCoords": "Coyote Flat / Funnel Lake spur junction: 37.21733, -118.48467",
+        "warning": "Steep 4WD rock switchbacks and fast alpine lightning; check snow status before July.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.91322,
+          37.57641
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-06-laurel-lakes-alpine-basin",
+        "order": 6,
+        "title": "Laurel Lakes 4WD Cirque Basin",
+        "region": "Sierra & Eastern Sierra",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Twin 10,040-ft glacial cirque lakes under Bloody Mtn • Narrow talus 4-Low climb • Brook & golden trout",
+        "directions": "From US-395 just south of the CA-203 Mammoth Lakes exit, turn west onto Sherwin Creek Rd (FS 4S08) and drive 2.7 mi past Sherwin Creek Campground to the signed left turn onto Laurel Lakes Rd (FS 4S86 / 28E201) just beyond Laurel Creek. Crawl 5.0 mi uphill in 4-Low over loose shale switchbacks, rock steps, and narrow cliff shelves to the rocky shoreline turnaround at Lower Laurel Lake.",
+        "notes": "Cut into Bloody Mountain's dark metamorphic wall, this old mining track puts 4x4s straight into a backpacker-grade cirque. Full-size pickups need multi-point turns up top, and snowdrifts cling to the shelf into July.",
+        "gearTips": "Short-to-mid wheelbase 4WD with good clearance and skid plates, recovery strap, California campfire permit, bear-proof food storage, and an ultralight rod for brook and golden trout.",
+        "secondaryCoords": "Sherwin Creek / Laurel Lakes turnoff: 37.63659, -118.89365",
+        "warning": "Narrow 4WD talus shelf with scarce turnouts—uphill has right-of-way, loose shale shifts.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.90889,
+          35.96994
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-07-fossil-falls-volcanic-gorge",
+        "order": 7,
+        "title": "Fossil Falls Polished Basalt Gorge",
+        "region": "Sierra & Eastern Sierra",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Gorge & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "20,000-year-old black basalt worn glass-smooth • 40-ft dry waterfall gorge & cinder cone • Free BLM flats",
+        "directions": "From Lone Pine, drive south on US-395 for 39.5 mi (just north of Little Lake beside the Red Hill cinder cone) and turn left (east) onto signed Cinder Rd. Follow the graded washboard dirt road 1.0 mi to the BLM Fossil Falls Day Use parking lot and hike 0.25 mi south over volcanic gravel to the rim of the dry basalt gorge.",
+        "notes": "Ice Age Owens River snowmelt poured over fresh lava here, scouring 40-ft fluted chutes and black potholes before the valley dried out. Coso people camped on this rim for millennia—leave every obsidian flake untouched.",
+        "gearTips": "Sticky-soled approach shoes for slick curved basalt, headlamp for dusk, extra desert water, and offline maps for adjacent BLM dispersed camping.",
+        "secondaryCoords": "BLM Fossil Falls primitive campground: 35.97112, -117.90912",
+        "warning": "Unfenced 40-ft basalt pothole drops; summer tops 105°F and taking obsidian is illegal.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.052,
+          37.9955
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-08-gods-bath-clavey-river",
+        "order": 8,
+        "title": "God's Bath (Clavey River Granite Pools)",
+        "region": "Sierra & Eastern Sierra",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Swimming Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Water-carved granite bowl & underwater arches • Unmaintained 0.7-mi boulder scramble • Undammed Clavey River",
+        "directions": "From Tuolumne City east of Sonora, follow Buchanan Rd onto Cottonwood Rd (FS 1N04) east into Stanislaus National Forest for 12.5 mi to the concrete bridge over the Clavey River (navigate by bridge coordinates rather than text search). Park clear of the road, climb down the steep rope-assisted west bank upstream of the bridge, and boulder-hop 0.7 mi upstream along the east bank.",
+        "notes": "On one of California's longest undammed rivers, a cascade drops into a deep granite swimming bowl ringed by smooth ledges and submerged tunnels. Visit strictly late July–September once runoff drops low and clear.",
+        "gearTips": "High-clearance rig for potholed Cottonwood Rd, grippy amphibious river shoes (no flip-flops), dry bag, and offline map cache before leaving Tuolumne.",
+        "secondaryCoords": "Clavey River Bridge Pullout (FR 1N04): 37.98580, -120.05331",
+        "warning": "Deadly spring runoff—swim late July–Sept low water only; check Stanislaus NF road status.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.55312,
+          35.57791
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-09-remington-hot-springs",
+        "order": 9,
+        "title": "Remington Hot Springs (Kern River)",
+        "region": "Sierra & Eastern Sierra",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Three hand-mortared stone tubs over Kern rapids • 100°F–106°F mineral flow • Free Sequoia NF canyon soak",
+        "directions": "From Bakersfield, drive 30.2 mi northeast on CA-178 through Kern River Canyon (or 6.0 mi southwest from Lake Isabella) toward Bodfish, turning onto the old Kern Canyon Rd spur roughly 2.0 mi west of Hobo Campground. Park in the unmarked riverside dirt lot (~15 vehicles) and walk steep switchback Trail 32E66 0.25 mi down to the tubs.",
+        "notes": "Volunteers maintain three tiered stone tubs perched right above Lower Kern River rapids. Midweek spring or fall mornings are your best bet for quiet soaking—weekends fill up fast and there are no restrooms.",
+        "gearTips": "Trail shoes for the steep rocky quarter-mile climb back out, headlamp for after-dark soaks, trash pack-out bag, and a dry towel.",
+        "secondaryCoords": "Old Kern Canyon Rd unmarked pullout: 35.57982, -118.55241",
+        "warning": "Stay out of Kern River—strong currents and dam releases cause drownings; no glass.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.47714,
+          38.05464
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-10-natural-bridges-limestone-cavern",
+        "order": 10,
+        "title": "Natural Bridges Limestone Cavern",
+        "region": "Sierra & Eastern Sierra",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Swimming Hole",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "250-ft marble river cavern hung with stalactites • Float through cold dark cave water • New Melones trail",
+        "directions": "From CA-4 between Angels Camp and Murphys, turn south on Parrotts Ferry Rd (County Route E18) and drive 3.7 mi (or 6.2 mi north from Columbia) to the brown Natural Bridges Day Use Area sign on the east side. Park inside the small Bureau of Reclamation lot (never on the highway shoulder) and hike the 1.0-mi singletrack dropping 300 ft through oak canyon to Coyote Creek.",
+        "notes": "Coyote Creek tunnels straight through a marble ridge to form the West's largest natural limestone bridge. Even on 100°F days, cave air stays near 55°F—bring an inflatable tube and waterproof headlamp to float through.",
+        "gearTips": "Compact inflatable inner tube, waterproof headlamp, neoprene water shoes for sharp submerged limestone, and a dry bag for keys and phone.",
+        "secondaryCoords": "Parrotts Ferry Rd Day-Use Lot: 38.05261, -120.47152",
+        "warning": "No dogs or bikes; CHP tows shoulder-parked cars, and icy 55°F cave water shocks fast.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.28821,
+          38.00662
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-11-lundy-canyon-waterfalls",
+        "order": 11,
+        "title": "Lundy Canyon Cascades & Beaver Ponds",
+        "region": "Sierra & Eastern Sierra",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft granite canyon cascades over beaver ponds • Glowing October aspens • 1880s May Lundy mining canyon",
+        "directions": "From Lee Vining, drive 7.2 mi north on US-395 and turn left (west) onto signed Lundy Lake Rd. Drive 5.5 mi past Lundy Lake and the resort, then continue 1.1 mi on the narrow bumpy dirt extension to the dead-end parking loop and vault toilet. Hike 2.3 mi up the rocky Lundy Canyon Trail past beaver dams and aspen groves to the main waterfall overlook.",
+        "notes": "Mill Creek stair-steps through active beaver ponds beneath banded cliffs on the Hoover Wilderness edge. Push past the first pond up talus switchbacks to Mile 2.5 for Upper Lundy Falls—watch June melt crossings (closed Nov–May).",
+        "gearTips": "Waterproof boots for boggy beaver-pond overflow, trekking poles, warm layers for shaded canyon air, and binoculars for pikas and beavers at dusk.",
+        "secondaryCoords": "Lundy Canyon trailhead parking loop: 38.00751, -119.28052",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.16925,
+          36.20801
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-12-monache-meadows-4wd-basin",
+        "order": 12,
+        "title": "Monache Meadows 4WD Backcountry Basin",
+        "region": "Sierra & Eastern Sierra",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,000-ft subalpine meadow in Golden Trout Wilderness • Technical 4WD rock steps & river ford • Dark-sky camps",
+        "directions": "From US-395 near Pearsonville, turn west onto Nine Mile Canyon Rd and climb ~26 mi onto the Kern Plateau past Kennedy Meadows. Turn north onto Sherman Pass Rd (FS 22S05), continue past Blackrock Ranger Station to Fish Creek Rd / FS 21S36, and run the rough Monache Jeep Trail ~8 mi north over sandy climbs, granite steps, and the South Fork Kern River crossing into the meadow.",
+        "notes": "California's largest high-Sierra meadow still legally drivable by 4x4 winds past lodgepole pines and lazy bends of the South Fork Kern. Keep tires strictly on designated tracks—wet alpine peat buries axles and draws steep fines.",
+        "gearTips": "High-clearance 4WD with low-range and full-size spare, recovery boards and strap, fly rod for wild trout, bear canister or hang kit, and wade-check the ford before crossing.",
+        "secondaryCoords": "Blackrock Station / FS 21S36 turnoff area: 36.09412, -118.25781",
+        "warning": "Wheeled 4WD closes Dec 3–June 30 for meadows; zero cell, probe July Kern River depth.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.28211,
+          41.56817
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-13-plutos-cave-lava-tube",
+        "order": 13,
+        "title": "Pluto's Cave Undeveloped Lava Tube",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "1,200-ft raw basalt lava tube north of Shasta • Twin sunbeam skylights • Free Klamath NF wild caving",
+        "directions": "From I-5 in Weed, take US-97 north for 11.7 mi and turn left onto County Rd A-12 (99-97 Cutoff) for 3.2 mi. Watch closely on the left just past the Juniper Valley OHV turnoff for unmarked dirt Forest Road 43N30 (small weathered letters on a utility pole); drive 0.2 mi slowly over protruding lava rock to the parking area and walk 0.75 mi south to the sinkhole entrance.",
+        "notes": "Carved 190,000 years ago by Shasta-area lava, Pluto's drops into a 50-ft breakdown hall before pinching into pitch-black dusty passages past the second skylight. Pack real headlamps—phone lights won't cut it here.",
+        "gearTips": "Two independent 500+ lumen headlamps per person plus spare batteries, climbing helmet, lugged boots, and a light fleece (cave stays 45°F–50°F even in 100°F summer).",
+        "secondaryCoords": "FR 43N30 trailhead parking: 41.57077, -122.27910",
+        "warning": "Rattlesnakes warm on entry rocks; loose rock, no cell, and no pets/food/camping for bats.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.32439,
+          41.26595
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-14-faery-falls-ney-springs",
+        "order": 14,
+        "title": "Faery Falls & Ney Springs Resort Ruins",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft mossy granite veil in a cedar ravine • 1880s stone mineral-resort ruins • Cold sulfur creek walk",
+        "directions": "From I-5 Exit 738 (Central Mount Shasta), drive west on W. Lake St toward Lake Siskiyou, bear onto Hatchery Ln, turn left onto S. Old Stage Rd for 2.3 mi, then bear right onto W. A. Barr Rd. Turn left onto Ney Springs Rd and keep left where pavement turns to bumpy dirt FS 40N49; park at the wide pullout before the washouts and hike ~0.8 mi up the old road past stone ruins to the signed left spur down to the falls.",
+        "notes": "Victorian bathhouse foundations and mossy bridge abutments from burned Ney Springs Resort line the creek before a final spur opens onto a 50-ft basalt veil. Watch slick wet rock, creekside poison oak, and stay off old masonry.",
+        "gearTips": "High clearance helps to reach the upper dirt turnaround (2WD can park 0.3 mi earlier), waterproof hiking shoes, and offline maps.",
+        "secondaryCoords": "Upper Ney Springs dirt pullout: 41.26712, -122.32104",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.02682,
+          40.83891
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-15-potem-falls-shasta-trinity",
+        "order": 15,
+        "title": "Potem Falls Backcountry Plunge",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "70-ft year-round plunge into a deep swimming lagoon • Remote Pit River backroad • Shaded rock ledges",
+        "directions": "From I-5 in Redding, drive 30.5 mi east on CA-299 past Round Mountain and turn left (north) onto Fenders Ferry Rd (FS 27 / 34N17). Pavement ends at 3.5 mi; continue down rough, dusty gravel 5.4 mi across the narrow Pit River arm bridge near the PG&E dam, then go 0.6 mi further to an unmarked wide pullout on the left (before FS 35N46) and hike the steep 0.3-mi switchback path down to the pool.",
+        "notes": "Deep in the Pit River drainage off the Burney Falls circuit, Potem Creek drops 70 feet into a wide cool basin you hear right from the road turnout. Late June through September brings the calmest swimming flows.",
+        "gearTips": "High-clearance vehicle for washboarded Fenders Ferry Rd, river sandals, towel, and plenty of water (no facilities or cell reception).",
+        "secondaryCoords": "Fenders Ferry Rd unmarked pullout: 40.83961, -122.02792",
+        "warning": "Rough 4WD gravel in 2025 burn scar—check USFS snag/slide alerts, yield to trucks, no diving.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.50444,
+          41.60153
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-16-glass-mountain-obsidian-flow",
+        "order": 16,
+        "title": "Glass Mountain Obsidian Flow",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Flow & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "100-ft walls of jet-black obsidian & pale pumice • ~900-year-old flow on Medicine Lake • Quiet Modoc drive",
+        "directions": "From CA-139 between Tulelake and Adin (near Tionesta), turn west onto Medicine Lake Rd / Forest Road 97 and follow USFS signs roughly 18 mi southwest into the Modoc National Forest highlands toward Medicine Lake. Turn left onto graded-then-rough pumice forest road FS 43N99 (signed Glass Mountain) and climb ~4 mi to the fractured black obsidian walls flanking the track.",
+        "notes": "One of California's youngest volcanic domes piles house-sized blocks of banded mahogany and black glass across Medicine Lake's eastern rim. Look only here—get a Modoc NF permit for nearby Davis Creek if you want to collect.",
+        "gearTips": "High-clearance vehicle with tough tires (obsidian shards slice thin sidewalls fast), thick leather gloves and stiff boots on glass scree, and a full fuel tank before leaving Tulelake or Adin.",
+        "secondaryCoords": "Medicine Lake Highlands approach junction: 41.58421, -121.59102",
+        "warning": "Sharp obsidian slices tires and skin on 4WD spurs; collecting banned, snowbound Nov–June.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.5107,
+          41.7314
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-17-skull-cave-ice-lava-tube",
+        "order": 17,
+        "title": "Skull Cave Perpetual Ice Tube",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Three-level lava tube holding a year-round ice floor • 60-ft cold-trap throat • Historic bone chamber",
+        "directions": "From Tulelake near the Oregon line, drive south on CA-139 for 4.5 mi and turn right onto County Rd 111 / Hill Rd following brown signs 15 mi into Lava Beds National Monument. From the Visitor Center, drive 2.4 mi north on the main park road to the signed Skull Cave gravel lot, walk 25 ft to the basalt sinkhole, and descend the metal stairs to the bottom ice level.",
+        "notes": "Cold winter air plunges down Skull Cave's 60-ft mouth and keeps a solid ice sheet frozen even in 95°F Lava Beds summers—named for bighorn and pronghorn skulls found inside. Watch slick wet stairs; southern gravel roads close in snow.",
+        "gearTips": "Bright headlamp plus backup light, warm jacket for the ~30°F lower level, non-slip boots for wet icy steps, and clean cave gear for White-Nose Syndrome screening at the Visitor Center.",
+        "secondaryCoords": "Lava Beds Visitor Center WNS Screening: 41.71361, -121.50806",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.47902,
+          41.31961
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-18-mount-eddy-deadfall-lakes",
+        "order": 18,
+        "title": "Mount Eddy & Deadfall Lakes Highpoint",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "9,037-ft highpoint west of I-5 • Straight-on view of Mount Shasta's glaciers • Subalpine Deadfall Lakes",
+        "directions": "From I-5 just north of Weed, take the Stewart Springs exit west and follow Stewart Springs Rd 4.0 mi to Forest Road 17 (Parks Creek Rd / FR 42N17). Turn right and climb 9.4 mi to the Parks Creek Summit gravel trailhead (6,800 ft) where the Pacific Crest Trail crosses the pass; hike 4.5 mi one-way south past Upper Deadfall Lake and up the switchbacking serpentine ridge to the summit.",
+        "notes": "Brick-red peridotite ridges sit directly across the Sacramento headwaters from Mount Shasta, delivering eye-level glacier views with zero technical gear. Camp at Upper Deadfall Lake—Parks Creek Rd opens roughly July–Oct; watch storms.",
+        "gearTips": "Windproof shell, trekking poles, water filter for Deadfall Lakes (dry final 1,400 ft to the top), and sun protection on open serpentine talus.",
+        "secondaryCoords": "Parks Creek Summit PCT trailhead: 41.34181, -122.53782",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.02256,
+          40.97126
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-19-canyon-creek-lakes-trinity-alps",
+        "order": 19,
+        "title": "Canyon Creek Falls & Alpine Lakes",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Granite cirques under 9,000-ft Thompson Peak • Multi-tier Canyon Creek Falls at Mile 3.7 • Free permits",
+        "directions": "From Redding, drive 50 mi west on CA-299 to Junction City and turn right (north) onto Canyon Creek Rd just past Mile Marker 38. Follow the narrow paved canyon road 14.0 mi to its dead-end at Canyon Creek Trailhead and pit toilet. Hike USFS Trail 10W08 3.7 mi to Canyon Creek Falls, or push 7.5 mi (2,600 ft gain) to Lower and Upper Canyon Creek Lakes.",
+        "notes": "High granite lakes without Sierra lottery stress—just grab a free self-issued permit at the kiosk. Drop down left use-trails at Mile 3.7 for polished granite shelves beside Canyon Creek Falls before climbing to the upper basin.",
+        "gearTips": "Hard-sided bear canister (mandatory in the Canyon Creek corridor), backpacking stove (campfires banned at the lakes), water filter, and bug head-net in July.",
+        "secondaryCoords": "Canyon Creek Falls (Mile 3.7): 40.93431, -123.02059 | Canyon Creek Trailhead: 40.88682, -123.02427",
+        "warning": "Bear canisters required and campfires banned at lakes; spring snow lingers into June.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.32001,
+          40.54752
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-20-cinder-cone-painted-dunes",
+        "order": 20,
+        "title": "Cinder Cone & Painted Dunes (Butte Lake)",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "OVERLOOK",
+        "categoryLabel": "Volcanic Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "700-ft volcanic scoria cone erupted in 1666 • Ochre Painted Dunes & Lava Beds • Quiet Lassen backdoor",
+        "directions": "From CA-44 between Old Station and Susanville, turn south onto signed Butte Lake Rd (FR 32N21) and drive 6.0 mi down graded dirt to the Butte Lake Ranger Station and trailhead lot. Hike 1.5 mi south along the edge of the jagged basalt Fantastic Lava Beds, then climb 0.5 mi straight up the loose black cinder slope to the crater rim.",
+        "notes": "Miles off Lassen's main highway, Butte Lake stays far calmer than Bumpass Hell. The sandy scoria climb is two steps up, one step back, rewarding you with crater-rim views over Painted Dunes—open roughly June–Oct; zero shade.",
+        "gearTips": "Ankle gaiters (saves pouring sharp lava gravel out of your boots), trekking poles, sun hat, and 2L water.",
+        "secondaryCoords": "Butte Lake trailhead parking: 40.57502, -121.30901",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.48198,
+          41.61031
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-21-ukonom-falls-klamath",
+        "order": 21,
+        "title": "Ukonom Twin Falls (Klamath Backcountry)",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Twin granite cascades in a roadless Klamath gorge • Green rock swimming bowl • Ancestral Karuk canyon",
+        "directions": "From I-5 Exit 776 near Yreka, drive ~65 mi west on winding Klamath River Hwy (CA-96) past Happy Camp toward Somes Bar and Independence Rest Area. There is no paved trailhead—either float the Lower Klamath River to the mouth of Ukonom Creek and scramble 1.0 mi upstream on rough canyon paths, or check with the Orleans/Ukonom USFS district for current rough FS 15N17 access conditions.",
+        "notes": "Ukonom Creek splits around mossy boulders into twin cascades pouring into a deep green pool off the Lower Klamath. Since burn scars and winter slides reshape roads off CA-96, check with Happy Camp rangers or drop in by raft.",
+        "gearTips": "Amphibious river or canyoneering shoes, dry bag, satellite messenger, offline USFS MVUM maps, and high-clearance 4WD if running CA-96 spur roads.",
+        "secondaryCoords": "Ukonom Creek / Klamath River confluence area: 41.61842, -123.49511",
+        "warning": "Verify USFS road access first—zero cell, recurring fire/slide closures, snakes, tribal land.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.19421,
+          41.97112
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-22-high-grade-mining-district",
+        "order": 22,
+        "title": "High Grade Ghost Mining District (Warners)",
+        "region": "Shasta, Trinity & Klamath",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,500-ft 1912 gold-boom ruins by Oregon border • 5.5-mi trail past shafts & cabins • Goose Lake views",
+        "directions": "From US-395 north of Alturas, drive ~44 mi north to New Pine Creek at the Oregon line, turn east onto County Rd 2 / Highgrade Rd climbing into the northern Warner Mountains of Modoc National Forest, and connect to rough dirt FR 48N03 toward Mount Vida and Yellow Mountain (~9 mi of steep unpaved roads) to the trailhead and scattered mine camps.",
+        "notes": "During a brief 1912 northeast California rush, camps named High Grade, Sunshine, and Klondike sprang up in pine ridges above 7,100 ft. Collapsed headframes, rusted ore carts, and old cabins line the 5.5-mi recreation trail.",
+        "gearTips": "High-clearance 4WD, full fuel tank in Alturas or Lakeview OR, offline Modoc NF MVUM map, full-size spare, and sturdy boots for rusty mining debris.",
+        "secondaryCoords": "New Pine Creek / US-395 turnoff: 41.99681, -120.29642",
+        "warning": "4WD road blocks under mud/snow late Oct–June; watch unfenced mine shafts and collars.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.56681,
+          36.69312
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-23-racetrack-playa-grandstand",
+        "order": 23,
+        "title": "Racetrack Playa & The Grandstand",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "SCENIC",
+        "categoryLabel": "Playa & Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Sailing boulders carving 1,000-ft dry-lake tracks • 73-ft dark monzonite island • 26-mi washboard 4WD road",
+        "directions": "From CA-190 in Death Valley National Park, drive north on paved Ubehebe Crater Rd to the crater rim, then continue onto unpaved Racetrack Rd. Grind 20.0 mi south over heavy washboard and sharp limestone rock to Teakettle Junction, stay straight 6.0 mi more, and park at the signed Grandstand pullout on the west rim of the playa.",
+        "notes": "Thin winter rain freezes into ice sheets that wind pushes against 700-lb boulders, etching geometric tracks across flat clay. Scramble up The Grandstand, then drive 2 miles south where the densest sailing-stone tracks sit.",
+        "gearTips": "High-clearance 4WD with 10-ply LT all-terrain tires (rental street tires blow out constantly here), full-size spare plus plug kit, air compressor, and 2+ gallons water per person.",
+        "secondaryCoords": "Grandstand trailhead parking: 36.69402, -117.57201",
+        "warning": "Check Death Valley NPS 4WD status ($1,500+ tows, no cell); never step or drive wet playa.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.52194,
+          36.72444
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-24-lost-burro-mine-death-valley",
+        "order": 24,
+        "title": "Lost Burro Gold Mine & Stamp Mill",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Intact 1907 gold mill, chutes & hillside cabin • Unfenced Death Valley relics • Limestone adits over Hidden Valley",
+        "directions": "From Ubehebe Crater, drive 20.0 mi south down rough Racetrack Rd to Teakettle Junction and turn left (southeast) onto Hidden Valley Rd toward Hunter Mountain. Go 3.1 mi to the signed Lost Burro Mine spur on the right (west) and crawl 1.1 mi up the rocky, washed-out alluvial fan into the canyon (or park at the junction and walk the final rocky mile).",
+        "notes": "Staked in 1907 after a prospector chased a stray burro up this wash, Lost Burro preserves a full gravity-fed hard-rock mill—trace ore from upper limestone adits down wooden chutes to the crusher deck and bunkhouse.",
+        "gearTips": "High-clearance 4WD with LT tires, headlamp for peering into portal mouths from outside, heavy boots, and a Death Valley backcountry road map.",
+        "secondaryCoords": "Hidden Valley Rd turnoff spur: 36.73152, -117.50481",
+        "warning": "Check NPS 4WD road closures; stay out of shafts and rotted mill decks—relics protected.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.09528,
+          36.11833
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-25-panamint-city-surprise-canyon",
+        "order": 25,
+        "title": "Panamint City via Surprise Canyon",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "6,300-ft 1870s silver ghost town & brick chimney • 6-mi climb up wet falls past jeep wrecks • Hiker cabins",
+        "directions": "From CA-190 near Panamint Springs, head south on Panamint Valley Rd for 21 mi, turn left onto graded Indian Ranch Rd toward Ballarat ghost town (3.5 mi), then continue east up rough Surprise Canyon Rd ~4.5 mi to the vehicle barricade at Chris Wicht Camp. Hike 6.0 mi one-way (3,800 ft climb) up stream-filled Surprise Canyon to the brick smelter stack.",
+        "notes": "A 1984 flood tore out the jeep road, leaving rusted 4x4s in the travertine cascades and turning this silver camp hike-only. Miners once cast bullion into 400-lb cannonballs too heavy to rob; the brick smelter stack still stands.",
+        "gearTips": "High-clearance rig to reach Chris Wicht Camp, quick-dry trail runners (feet get soaked climbing the wet falls), long pants for thick wild rose and willow brush, water filter, and overnight bivy gear.",
+        "secondaryCoords": "Chris Wicht Camp trailhead: 36.11260, -117.17570",
+        "warning": "Strenuous 12-mi Class 3 waterfall scramble with flash floods; respect private town claims.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.77341,
+          36.80562
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-26-saline-valley-warm-springs",
+        "order": 26,
+        "title": "Saline Valley Warm Springs",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Palm-shaded soaking tubs 50+ mi from pavement • Clear 105°F pools under Inyo peaks • Off-grid desert camp",
+        "directions": "From US-395 at Big Pine, drive east on CA-168 for 2.5 mi, turn right onto Death Valley Rd, and grind ~58 mi south over 7,300-ft North Pass into Saline Valley; turn east on Warm Springs Rd for 8.0 mi to Palm Spring and Wizard Pool. (Southern route: leave CA-190 east of Olancha onto Saline Valley Rd and cross 50 mi of rough dirt over South Pass.)",
+        "notes": "In Death Valley's loneliest basin, volunteer hosts keep Lower, Palm, and Upper Warm Springs spotless among palms and wandering burros. Clothing is optional at the pools—carry fuel for 130+ miles of rough desert dirt.",
+        "gearTips": "High-clearance 4WD with 10-ply tires, extra 5–10 gal fuel jerry can, tire repair kit, full self-sufficient drinking water, and pack-out gear.",
+        "secondaryCoords": "Warm Springs Rd turnoff off Saline Valley Rd: 36.78412, -117.87251",
+        "warning": "Check NPS 4WD alerts—storms sever roads and snow shuts passes; 50+ mi from pavement.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.52451,
+          36.32077
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-27-darwin-falls-oasis",
+        "order": 27,
+        "title": "Darwin Falls (Death Valley Canyon)",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Year-round 18-ft waterfall in a Death Valley gorge • Maidenhair ferns & willows • Desert canyon walk-in",
+        "directions": "From Panamint Springs Resort on CA-190, drive 3.2 mi west to the signed Old Toll Rd / Darwin Falls junction (36.33721, -117.48212). 2026 road closure: storm flooding washed out Old Toll Rd and NPS closed it to motor vehicles through Summer 2027—park safely clear of traffic on the CA-190 shoulder and walk ~2.5 mi one-way west up the washed-out roadbed and rocky canyon to the falls.",
+        "notes": "Spring-fed water cuts right through creosote hills to drop 18 feet over mossy basalt into a fern-draped pool. Because it supplies Panamint Springs' drinking water, skip wading and enjoy the cool canyon air from the boulders.",
+        "gearTips": "Grippy trail shoes for slick creek boulders, 3+ liters water (longer ~5-mi RT exposed walk from CA-190 while road stays closed through 2027), sun hat, and current NPS Death Valley alerts.",
+        "secondaryCoords": "CA-190 Old Toll Rd junction: 36.33721, -117.48212",
+        "warning": "Road closed to cars through Summer 2027 (5-mi walk); no swimming, fatal loose cliffs.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.04791,
+          36.35795
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-28-aguereberry-point-eureka-mine",
+        "order": 28,
+        "title": "Aguereberry Point & Eureka Mine",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,433-ft Panamint rim without tour buses • Pete's 1905 Eureka gold cabin en route • 6,700-ft Badwater drop",
+        "directions": "From CA-190 between Stovepipe Wells and Furnace Creek, turn south onto paved Emigrant Canyon Rd near Emigrant Campground and drive 11.8 mi uphill. Turn left (east) onto signed dirt Aguereberry Point Rd and climb 5.8 mi past the Harrisburg townsite ruins and Pete Aguereberry's Eureka Mine cabin up the steep, rocky final spur to the narrow point.",
+        "notes": "Basque prospector Pete Aguereberry hand-built this ridge road in the 1930s to frame views across Death Valley to Mount Charleston 70 miles east. Pause 1.5 miles below the rim at Pete's intact stone-and-timber Eureka camp.",
+        "gearTips": "High-clearance vehicle (4WD preferred for the final rocky ridge shelf), windproof jacket (blustery at 6,400 ft), binoculars, and a full-size spare.",
+        "secondaryCoords": "Emigrant Canyon / Aguereberry Rd turnoff: 36.36412, -117.13904",
+        "warning": "Narrow 4WD shelf on final 0.5 mi with tight turn, unfenced cliffs, and winter snow.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.75133,
+          35.21638
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-29-mojave-lava-tube-aiken-mine",
+        "order": 29,
+        "title": "Mojave Lava Tube Skylight Cavern",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Bolted steel ladder into a sunbeam lava tunnel • Cima cinder cones overhead • Rough Mojave Preserve 4WD",
+        "directions": "Approach from the north off I-15 at Baker (NPS rehabilitation starting Nov 2026 closes South Kelbaker Rd from I-40/Kelso Dunes for 12–18 months). Drive 19.0 mi south from Baker on paved Kelbaker Rd and turn left (east) onto unsigned dirt Aiken Mine Rd. Go 4.6 mi northeast over sand, washboard, and sharp basalt cobbles, bear left 0.25 mi to the turnaround loop (35.21378, -115.75321), and walk 0.3 mi south across black lava flats to the sinkhole ladder.",
+        "notes": "Duck under a 4-ft rock arch and climb down the fixed ladder into a 130-ft lava chamber pierced by twin skylight shafts. Aim for 11:00 AM–1:30 PM spring through fall when overhead sun shoots straight onto the red dust.",
+        "gearTips": "High-clearance 4WD (air down slightly in sand), headlamp plus backup light, camera tripod, and sturdy shoes for jagged basalt.",
+        "secondaryCoords": "Lava Tube Parking Loop: 35.21378, -115.75321 | Kelbaker / Aiken Turnoff: 35.16182, -115.78341",
+        "warning": "South Kelbaker Rd closed Nov 2026+ (enter via Baker/I-15); 4WD road, no cell, severe heat.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.37032,
+          35.61681
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-30-trona-pinnacles-tufa-spires",
+        "order": 30,
+        "title": "Trona Pinnacles Tufa Spires & Dark-Sky Camp",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "500+ calcium tufa towers up to 140 ft tall • Free BLM dispersed camping • Bortle-2 dark desert skies",
+        "directions": "From Ridgecrest, drive east on CA-178 ~20 mi (7.7 mi east of the CA-178 / Trona-Red Mountain Rd junction) and turn right (south) onto signed Pinnacle Rd (BLM Route RM143). Follow the 5.0-mi graded gravel road south straight into the three spire groups, sticking to established dirt loops to pick a flat camp.",
+        "notes": "Built underwater 10,000+ years ago in ancient Searles Lake, these alien spires starred in Star Trek and Planet of the Apes. Loop past the tallest towers late afternoon—skip RM143 after rain when alkali clay turns to grease.",
+        "gearTips": "Sturdy stakes and guylines for hard desert wind, warm layers for cold winter nights, 2+ gallons water per person, and high clearance for rougher outer loops.",
+        "secondaryCoords": "CA-178 / Pinnacle Rd turnoff: 35.66751, -117.34222",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.38421,
+          35.03792
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-31-afton-canyon-mojave-road",
+        "order": 31,
+        "title": "Afton Canyon & Mojave River Crossing",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Red badlands cut by surface Mojave River flow • Historic Mojave Road 4x4 ford • Eroded siltstone side slots",
+        "directions": "From I-15 roughly 37 mi east of Barstow (between Dunn and Basin Rd), take the Afton Rd exit south and drive 3.1 mi on graded BLM dirt into the canyon floor to Afton Canyon Campground. To continue east along the Mojave Road under the Union Pacific trestle, enter the river wash past camp (high-clearance 4WD required for deep water crossings).",
+        "notes": "One of the rare spots where the Mojave River surfaces, carving banded badland cliffs and green cottonwood bottoms across empty desert. Even if you skip the eastern river ford, hike straight north up the eroded side slot canyons.",
+        "gearTips": "4WD with recovery gear and snorkel/diff breathers if attempting the eastern river ford, hiking boots for side slot canyons, and full desert camp supplies.",
+        "secondaryCoords": "I-15 Afton Rd exit: 35.07512, -116.38941",
+        "warning": "4WD river ford hides soft sand and deepens past 30 in—walk-probe first; stay off rail.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.23315,
+          33.25677
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-32-fonts-point-badlands-overlook",
+        "order": 32,
+        "title": "Fonts Point Badlands Rim Overlook",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,280-ft rim above eroded Borrego Badlands • 4-mi deep-sand wash drive • Sharp dawn light over Salton Trough",
+        "directions": "From Borrego Springs, drive 10.5 mi east on County Rd S-22 (Borrego-Salton Seaway) to the brown Fonts Point sign near Mile Marker 29 on the south (right) side. Turn south straight into unpaved Fonts Point Wash and follow the deeply rutted sandy 4.0-mi track to the cliff-edge turnaround above the badlands.",
+        "notes": "Millions of years of folded lakebed mudstone erode into knife-edge clay fins sweeping toward the Salton Sea. Arrive 45 minutes before sunrise or sunset when low light carves deep shadows through every gully below.",
+        "gearTips": "High-clearance AWD/4WD aired down to ~20 psi in loose sand, traction boards and folding shovel, headlamp for the drive out after dusk, and a windbreaker.",
+        "secondaryCoords": "County Rd S-22 Fonts Point Wash turnoff: 33.30348, -116.23899",
+        "warning": "Unfenced crumbling mudstone rims—keep back; deep wash sand traps 2WD cars (4WD only).",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -116.19123,
+          32.92547
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-33-arroyo-tapiado-mud-caves",
+        "order": 33,
+        "title": "Arroyo Tapiado Desert Mud Caves",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 33",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "20+ walk-through desert mud caves • 80-ft skylight domes & dark passages • Remote Anza-Borrego 4WD wash",
+        "directions": "From I-8 Exit 89 at Ocotillo, drive northwest on County Rd S-2 (Imperial Hwy) ~20 mi to Mile Marker 43 and turn northeast onto sandy Vallecito Creek Wash (signs for Carrizo Badlands / Mud Caves). Drive 4.5 mi through soft wash sand, turn sharp left onto signed Arroyo Tapiado Wash, and go ~2.5 mi between steep clay walls to signed pullouts for Carey's Big Mud Cave and Chasm Cave.",
+        "notes": "Flash floods hollowed more than 20 sprawling pseudokarst mud caves through ancient silt beds—some stretching 1,000+ feet underground with high skylights and crawl chimneys. Explore Big Mud and Hidden Caves on cool dry mornings.",
+        "gearTips": "High-clearance 4WD with recovery boards, two headlamps per person, hard hat or helmet for low mud arches, gloves, and offline GPS tracks (no cell reception).",
+        "secondaryCoords": "S-2 / Vallecito Creek Wash turnoff: 32.89351, -116.23142",
+        "warning": "Check Anza-Borrego 4WD alerts for rockfalls; skip caves/washes in rain and stay off ridges.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.98972,
+          33.37612
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-34-hauser-geode-beds-blm",
+        "order": 34,
+        "title": "Hauser Geode Beds (Wiley's Well District)",
+        "region": "Mojave, Death Valley & Anza-Borrego",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "BLM volcanic ash beds full of quartz & agate geodes • Remote Bradshaw Trail 4WD • Free desert dispersed camping",
+        "directions": "From I-10 roughly 16 mi west of Blythe, take the Wiley's Well Rd exit south; pavement ends at 2.9 mi past the prisons. Follow graded dirt Wiley's Well Rd 11.5 mi south past Wiley's Well and Coon Hollow campgrounds to the signed Bradshaw Trail / Hauser Geode Beds junction, then take rough rocky desert tracks southwest ~4.5 mi to the shallow perlite digging trenches of the Southern Hauser Beds.",
+        "notes": "Volcanic ash beds around the Black Hills kick out baseball-to-cantaloupe geodes lined with druzy quartz, pale amethyst, and banded agate. Work white perlite seams in hillside cuts (BLM limit 25 lbs/day, 250 lbs/year).",
+        "gearTips": "High-clearance 4WD, rock pick, 3-lb crack hammer, chisel, safety glasses, leather gloves, sturdy buckets, and 3+ gallons water per person.",
+        "secondaryCoords": "Wiley's Well Campground BLM staging area: 33.47912, -114.90241",
+        "warning": "4WD Bradshaw access; visit Oct–April (115°F summers), wear goggles, watch for sidewinders.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.35022,
+          40.24943
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-35-punta-gorda-lighthouse",
+        "order": 35,
+        "title": "Punta Gorda Lighthouse (Lost Coast)",
+        "region": "Lost Coast & Redwoods",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1912 concrete Lost Coast lighthouse • 3.8-mi black-sand hike past elephant seals • Walk-in fog house",
+        "directions": "From US-101 at Ferndale or Honeydew, wind 35+ mi along narrow, twisty Mattole Rd to Petrolia and follow Lighthouse Rd 5.0 mi west to its end at BLM Mattole Beach Campground. Hike 3.8 mi south along the black-sand Lost Coast Trail (using the bluff bypass when surf runs high) to the concrete tower and oil house on the headland.",
+        "notes": "Built after the 1907 SS Columbia wreck, Punta Gorda was so remote keepers packed supplies in by mule until 1951. Step inside the empty tower and fog-signal house while elephant seals lounge on the rocks just north.",
+        "gearTips": "Printed NOAA tide table, waterproof wind shell, trekking poles for deep black sand, and a bear canister if camping overnight (permit required for overnight Lost Coast Trail).",
+        "secondaryCoords": "Mattole Beach BLM trailhead parking: 40.29682, -124.35411",
+        "warning": "High tide blocks Sea Lion Gulch—check tide tables; fierce wind, sneaker waves, no cell.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.9647,
+          39.9428
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-36-needle-rock-sinkyone",
+        "title": "Needle Rock & Bear Harbor (Sinkyone Lost Coast)",
+        "region": "Lost Coast & Redwoods",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Lost Coast Headland & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1880s blufftop ranch house on Sinkyone Lost Coast • Coastal Roosevelt elk & Bear Harbor • Open northern entry",
+        "directions": "From US-101 at Redway/Garberville, drive west 14 mi on Briceland-Thorn Rd past Whitethorn, then turn left (south) at Four Corners onto steep, narrow unpaved Briceland / Needle Rock Rd (do not attempt southern Usal Rd off CA-1, closed indefinitely by Mendocino County). Crawl 3.8 mi down rutted dirt switchbacks to Sinkyone Wilderness State Park's Needle Rock Visitor Center and primitive bluff camps; hike 3.0 mi south on the Lost Coast Trail to Bear Harbor.",
+        "notes": "With southern Usal Road closed indefinitely, this steep northern Sinkyone entry lands you on grassy bluffs where Roosevelt elk graze beside an 1880s ranch house. Hike 3 miles south past sea arches to camp above black-sand Bear Harbor.",
+        "gearTips": "High-clearance AWD/4WD for steep rutted Needle Rock Rd (impassable in winter storms), bear-safe food storage, potable water, fog layers, and offline maps.",
+        "secondaryCoords": "Needle Rock Sea Arch: 39.94454, -123.96866 | Bear Harbor Backpack Cove: 39.91293, -123.93808",
+        "warning": "Steep muddy 4WD road slides and drops trees in rain—check State Parks alerts; sneaker waves.",
+        "order": 36,
+        "guidePage": "Spot 36",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.12421,
+          40.15682
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-37-king-peak-lost-coast-highpoint",
+        "order": 37,
+        "title": "King Peak (Lost Coast Highpoint)",
+        "region": "Lost Coast & Redwoods",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 37",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,091-ft coastal crest 3 mi off the Pacific • Above-the-fog Shelter Cove views • Remote BLM King Range road",
+        "directions": "From US-101 at Redway/Garberville, drive west on Briceland-Thorn Rd ~14 mi, turn right onto Shelter Cove Rd, then turn right onto unpaved King Peak Rd climbing steeply into the King Range NCA. Follow rough, narrow BLM gravel ~11 mi along the forested crest to the Lightning Trailhead turnout (40.17499, -124.11056) and hike 2.4 mi south (1,200 ft gain) along the rocky ridge to the summit.",
+        "notes": "Capping Northern California's steepest coastal massif, King Peak drops 4,000+ feet straight into the surf. Crisp autumn mornings often blanket the beaches in marine fog while this upper ridge basks in bright sunshine.",
+        "gearTips": "High-clearance AWD/4WD for rutted King Peak Rd, 2L water (dry ridge), wind shell, and an offline BLM King Range trail map.",
+        "secondaryCoords": "Lightning Trailhead parking: 40.17499, -124.11056",
+        "warning": "Steep narrow 4WD King Peak Rd gets winter slides and downed firs—check BLM/county alerts.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.12396,
+          41.65416
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-38-damnation-creek-secret-cove",
+        "order": 38,
+        "title": "Damnation Creek Trail & Sea-Stack Cove",
+        "region": "Lost Coast & Redwoods",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "1,100-ft redwood drop to a rocky tidepool cove • Sea stacks & ferns with fewer crowds • Del Norte Redwoods",
+        "directions": "From Crescent City, drive 8.0 mi south on US-101 into Del Norte Coast Redwoods State Park and watch for Milepost 16.0 on the west (ocean) side. Pull into the small unsigned gravel turnout right beside the Damnation Creek Trailhead sign and hike 2.0 mi down steep switchbacks (1,100 ft drop) through 300-ft redwoods and Sitka spruce to the rocky cove.",
+        "notes": "Few trails drop this fast from towering old-growth redwoods straight onto sea-star tidepools and pocket arches. Hit low tide (arrive early for the tiny US-101 pullout, watch Pacific surge, and save legs for the 1,100-ft climb out).",
+        "gearTips": "Grippy waterproof boots for slick redwood roots and muddy switchbacks, trekking poles, tide chart, and a rain shell.",
+        "secondaryCoords": "Hidden boulder cove terminus: 41.65122, -124.13281",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.08002,
+          41.52145
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-39-wwii-radar-station-b71",
+        "order": 39,
+        "title": "WWII Disguised Farmhouse Radar Station B-71",
+        "region": "Lost Coast & Redwoods",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "1943 Army radar bunker disguised as a farmhouse • Concrete ports facing Pacific cliffs • Coastal Drive loop",
+        "directions": "From US-101 just south of the Klamath River bridge, turn west onto Klamath Beach Rd for 2.3 mi, then turn left onto Alder Camp Rd climbing into Redwood National Park's Coastal Drive loop. Follow the narrow coastal bluff road 2.0 mi south to the signed Radar Station B-71 pullout and walk the short grassy path out to the concrete bunker.",
+        "notes": "Built fast after Japanese subs shelled the coast in 1943, B-71 hid thick concrete blast walls inside faux wood farmhouse and barn shells to fool aerial recon. Drive slow on narrow one-way Coastal Drive and stay off overhangs.",
+        "gearTips": "Headlamp for looking into dark concrete interior rooms, windbreaker, binoculars for coastal whales, and standard passenger vehicle (no trailers or RVs on narrow Coastal Drive).",
+        "secondaryCoords": "Alder Camp Rd / Coastal Drive north entry: 41.54012, -124.08161",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.14891,
+          41.13992
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-40-agate-beach-sue-meg",
+        "order": 40,
+        "title": "Agate Beach Rockhounding Shore (Sue-meg)",
+        "region": "Lost Coast & Redwoods",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Wave-tumbled agates, red jasper & black jade • 200-ft spruce bluffs & tidepools • Prime post-storm combing",
+        "directions": "From US-101 roughly 6.0 mi north of Trinidad (30 mi north of Eureka), take the Sue-meg State Park exit onto Patrick's Point Dr and enter the park (day-use fee). Follow the signed park loop 1.0 mi north to the Agate Beach parking lot and hike the steep timber-and-dirt bluff trail 0.3 mi down through Sitka spruce to the pebble beach.",
+        "notes": "Big winter swells churn fresh honey agates, red jasper, and occasional black jade into Sue-meg's cobble bars. Walk the wet gravel on an outgoing tide right after a storm when translucent stones glow against dark basalt.",
+        "gearTips": "Waterproof boots, small pouch for a legal handful of beach pebbles (check current CA State Parks collection signage—no tools or digging), windbreaker, and tide chart.",
+        "secondaryCoords": "Sue-meg State Park entrance gate: 41.13581, -124.16142",
+        "warning": "Extreme Pacific sneaker waves and cold undertow—never turn your back on surf hunting agates.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.05421,
+          41.80222
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-41-myrtle-creek-mining-trail",
+        "order": 41,
+        "title": "Myrtle Creek Hydraulic Mining Trail & River Pools",
+        "region": "Lost Coast & Redwoods",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Mine & Swimming",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "1850s hand-cut hydraulic gold ditches in old-growth • Clear green Smith River pools • Quiet Six Rivers walk",
+        "directions": "From the US-101 / US-199 junction north of Crescent City, drive 7.1 mi east along Redwood Hwy (US-199) through Jedediah Smith Redwoods to the South Fork Rd junction (7.3 mi west of Gasquet). Park in the large gravel river-access lot right by the intersection and hike the marked Six Rivers NF Myrtle Creek Trail 1.5 mi one-way along the mossy canyon wall above the pools.",
+        "notes": "Tracing an 1850s gold-mining water ditch above California's last major undammed river, this mossy path passes stacked cobble tailings and old pipe before dropping to clear July swimming pools (skip high spring currents).",
+        "gearTips": "Sturdy hiking shoes, swimsuit and snorkel mask (late-summer clarity tops 25 ft), water shoes, and a dry bag.",
+        "secondaryCoords": "Myrtle Beach / Smith River confluence: 41.80092, -124.05581",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.7406,
+          38.9546
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-42-point-arena-stornetta-sea-caves",
+        "order": 42,
+        "title": "Point Arena–Stornetta Sea Caves & Blowholes",
+        "region": "Lost Coast & Redwoods",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Caves & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Booming coastal sinkholes, arches & kelp sea caves • Free BLM Coastal Monument headland • Gray whale bluffs",
+        "directions": "From CA-1 just north of downtown Point Arena in Mendocino County, turn west onto Lighthouse Rd and drive 1.75 mi toward Point Arena Lighthouse. Just before the lighthouse gate, park in the free BLM Point Arena–Stornetta Public Lands gravel lot on the right and walk the bluff trails south toward Sea Lion Rocks and the coastal sinkholes.",
+        "notes": "Wind-cut marine terraces hold collapsed sea-cave sinkholes that hurl white spray right beside the grassy path. Walk north to the Garcia River estuary for river otters, harbor seals, and passing gray whales with zero entry fee.",
+        "gearTips": "Heavy windbreaker, binoculars, sturdy hiking boots for muddy winter bluff paths, and a telephoto lens for sea-stack arches.",
+        "secondaryCoords": "BLM Lighthouse Rd Bend Parking: 38.94782, -123.73321",
+        "warning": "Unfenced coastal sinkholes and crumbling overhangs—leash dogs and stay back from rims.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.99802,
+          34.59601
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-43-sespe-hot-springs-wilderness",
+        "order": 43,
+        "title": "Sespe Hot Springs (Sespe Wilderness)",
+        "region": "Central Coast & Los Padres",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "194°F thermal source cooling down canyon pools • 15.8-mi Sespe Wilderness trek • Remote Los Padres soak",
+        "directions": "From Ojai, drive 15.0 mi north on CA-33, turn right into Rose Valley Recreation Area onto paved FR 6N31 (Rose Valley Rd), and follow it 5.5 mi to the dead-end Piedra Blanca Trailhead lot (Adventure Pass required). Backpack 15.8 mi east on the Sespe River Trail (#20W13) across repeated creek crossings past Bear Canyon and Willett Hot Springs (Mile 9.5) to the signed spur up Hot Springs Canyon.",
+        "notes": "A 32-mile round-trip backpack keeps day-trippers far away. Scalding 194°F vents cool as they spill down boulder terraces, letting you pick anything from steamy 108°F upper pools to warm sycamore-shaded canyon basins.",
+        "gearTips": "Full overnight backpacking kit, quick-dry trail runners for 10+ wet creek crossings, 3L water capacity, California campfire permit, and careful hand-test before stepping into any pool.",
+        "secondaryCoords": "Piedra Blanca Trailhead parking: 34.56061, -119.16702",
+        "warning": "Scalding 194°F source—test pools; winter storms flood crossings, summer brings snakes/heat.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.64484,
+          35.34708
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-44-west-cuesta-ridge",
+        "title": "West Cuesta Ridge & Sargent Cypress Forest",
+        "region": "Central Coast & Los Padres",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cloud-Layer Ridge & 4WD",
+        "guideSection": "Overlooks & Peaks",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,500-ft Santa Lucia crest above marine fog • Rare serpentine Sargent cypress grove • Morro Rock sunset",
+        "directions": "From San Luis Obispo, drive north 7.5 mi up US-101 to the top of Cuesta Pass Grade and take the signed TV Tower Rd / West Cuesta Ridge exit right off the crest (northbound right-hand exit; southbound must exit Santa Margarita and loop back north). Follow paved-turning-rough rocky dirt West Cuesta Ridge Rd (FR 29S11) west 2.2 mi along the windy spine into the Cuesta Ridge Botanical Special Interest Area.",
+        "notes": "While Big Sur's Prewitt Ridge stays fire-closed into 2027, West Cuesta delivers the same above-the-fog coastal sunset right over San Luis Obispo. Roll past the towers into gnarled Sargent cypress gazing down on Morro Rock.",
+        "gearTips": "High-clearance vehicle for rocky ruts past the paved first mile (good gravel-bike or hike too), heavy windbreaker for ridge gusts, binoculars, and plenty of water (dry ridge).",
+        "secondaryCoords": "US-101 Cuesta Pass Trailhead: 35.34713, -120.63045",
+        "warning": "4WD ruts shared with bikers; wood/charcoal fires banned year-round—check red-flag alerts.",
+        "order": 44,
+        "guidePage": "Spot 44",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.24098,
+          34.48108
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-45-gaviota-wind-caves",
+        "title": "Gaviota Wind Caves (Santa Ynez Coast)",
+        "region": "Central Coast & Los Padres",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Sandstone Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "accessLevel": "Open / Public",
+        "highlights": "Honeycombed sandstone caves above Gaviota Coast • Channel Islands & kelp-bed views • 2.6-mi chaparral climb",
+        "directions": "From Santa Barbara, drive west 31 mi on US-101 just past Gaviota Tunnel, take Exit 132 (Gaviota Beach / State Park), and bear right past the state park kiosk onto Hollister Ranch Rd. Pull into the free unpaved gravel turnouts on the right near the signed Gaviota Wind Caves Trailhead (34.47172, -120.22970) next to the mountain-lion sign and climb 1.3 mi (600 ft gain) up the fire road and left singletrack spur to the caves.",
+        "notes": "Salty sea wind hollowed multi-room alcoves into Miocene sandstone facing Santa Cruz and Santa Rosa Islands. Go late afternoon for golden glow in the windows (Gaviota Pier below stays storm-closed, so stick to the ridge).",
+        "gearTips": "Grippy trail shoes for loose sandy fire-road grades, windbreaker (Gaviota Pass funnels hard gusts), 2L water, and long pants for ticks and poison oak.",
+        "secondaryCoords": "Hollister Ranch Rd Trailhead Turnout: 34.47172, -120.22970",
+        "warning": "Rattlesnakes, poison oak, and Sundowner fire closures; stay off private Hollister Ranch.",
+        "order": 45,
+        "guidePage": "Spot 45",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.4618,
+          35.90365
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-46-jade-cove-big-sur-rockhounding",
+        "order": 46,
+        "title": "Jade Cove Nephrite Rockhounding Beach",
+        "region": "Central Coast & Los Padres",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 46",
+        "accessLevel": "Open / Public",
+        "highlights": "Only Monterey Bay Sanctuary shore open to jade picking • Serpentine sea cliffs • Post-storm low-tide hunting",
+        "directions": "Drive southern Big Sur's CA-1 roughly 2.0 mi south of Sand Dollar Beach and 3.0 mi north of Gorda (just south of Plaskett Creek Campground). Pull into the signed dirt turnouts on the ocean side opposite Plaskett Rock, walk through the coastal cypress bluff path, and scramble down the steep, eroded cliff trail (often aided by weathered handlines) to the cobble beach.",
+        "notes": "Serpentine cliffs feed dark-green nephrite jade straight into Big Sur's cobble coves. Carry out loose stones only below high-tide line (no tools)—test finds with a pocketknife since real nephrite resists steel scratches.",
+        "gearTips": "Printed minus-tide chart, pocketknife for the scratch test, sturdy boots for the loose cliff descent, wetsuit and snorkel if free-diving, and a headlamp.",
+        "secondaryCoords": "Jade Cove Offshore Reef / Bay: 35.90357, -121.46382",
+        "warning": "Crumbling cliff paths and heavy Big Sur sneaker waves; loose tide-line jade only, no tools.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.18251,
+          36.49062
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-47-balconies-talus-cave-pinnacles",
+        "order": 47,
+        "title": "Balconies Talus Cave (Pinnacles West Side)",
+        "region": "Central Coast & Los Padres",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 47",
+        "accessLevel": "Open / Public",
+        "highlights": "Pitch-black boulder talus cave under volcanic cliffs • Quieter West Entrance • Circling California condors",
+        "directions": "From US-101 at Soledad, exit east onto narrow, winding CA-146 for 13.0 mi to Pinnacles National Park's West Entrance (no road connects the East and West sides). Continue past the West Contact Station to the dead-end Chaparral Parking Area; hike 0.7 mi east on the Balconies Trail to the cave mouth, scramble through the dark boulder tunnel, and loop back over Balconies Cliffs.",
+        "notes": "House-sized volcanic boulders wedged across a tight canyon to create this dark boulder tunnel. Stem through with a bright headlamp and pop back into sunshine beneath soaring California condors on a classic half-day loop.",
+        "gearTips": "Reliable headlamp (not just a phone screen), grippy shoes for damp boulder stems, 2L water, and arrive early before the small West lot fills on spring weekends.",
+        "secondaryCoords": "Chaparral Trailhead parking (West Side): 36.49169, -121.20946",
+        "warning": "NPS closes cave for winter floods or bat maternity season—check park status before driving.",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.18076,
+          34.52725
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-48-rose-valley-falls-ojai",
+        "order": 48,
+        "title": "Rose Valley Falls Two-Tier Grotto",
+        "region": "Central Coast & Los Padres",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 48",
+        "accessLevel": "Open / Public",
+        "highlights": "Two-tier 300-ft sandstone falls into a mossy grotto • Shaded Los Padres oak canyon • Prime Feb–May flow",
+        "directions": "From Ojai, drive 14.7 mi north on CA-33 to Mile Marker 25.84 and turn right onto paved Rose Valley Rd (FR 6N31). Drive 3.2 mi past Rose Valley Lakes to Rose Valley Campground (Adventure Pass required), park in day-use spaces, and hike the shaded 0.5-mi footpath starting between campsites #4 and #5 directly to the fern-draped base of the lower 100-ft plunge.",
+        "notes": "Most spring hikers stop at the cool lower oak grotto and miss the 200-ft upper tier above the sandstone lip. Go Feb–May after winter rain—watch creekside poison oak and skip the loose, dangerous scramble up to the top tier.",
+        "gearTips": "National Forest Adventure Pass or America the Beautiful pass, lugged shoes for wet canyon mud, poison-oak wipes, and a wide-angle lens.",
+        "secondaryCoords": "CA-33 / Rose Valley Rd junction: 34.55212, -119.22541",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.90251,
+          35.24162
+        ]
+      },
+      "properties": {
+        "id": "ca-ag-49-carrizo-plain-soda-lake-selby",
+        "order": 49,
+        "title": "Carrizo Plain Soda Lake & Caliente Backcountry",
+        "region": "Central Coast & Los Padres",
+        "category": "OVERLOOK",
+        "categoryLabel": "Badlands & Alkali Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 49",
+        "accessLevel": "Open / Public",
+        "highlights": "3,000-acre alkali lake straddling the San Andreas • Wild tule elk & pronghorn • Free Selby BLM camping",
+        "directions": "From CA-58 between Santa Margarita and McKittrick, turn south onto Soda Lake Rd (paved for the first 18 mi) into Carrizo Plain National Monument. Drive past Goodwin Education Center to the signed Soda Lake Overlook pullout and walk the short hill track above the salt crust; continue south and turn west onto dirt Selby Rd 4.5 mi for quiet BLM camping under 5,106-ft Caliente Mountain.",
+        "notes": "Pinched between quiet ranges where the 1857 San Andreas scar slices across Wallace Creek, Carrizo shines in crisp fall and winter when cranes and pronghorn roam crowd-free. Stay off wet dirt tracks (greasy clay) with no cell.",
+        "gearTips": "Full fuel tank before leaving Santa Margarita or Taft (no gas or potable water inside the monument), high clearance for dirt side roads, binoculars, and offline maps.",
+        "secondaryCoords": "Selby BLM primitive campground: 35.12811, -119.84092",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (California)",
+        "stateCode": "ca"
+      }
+    }
+  ]
+}

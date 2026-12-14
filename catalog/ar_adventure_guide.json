@@ -1,0 +1,1237 @@
+{
+  "type": "FeatureCollection",
+  "name": "ar_adventure_guide",
+  "metadata": {
+    "title": "Outland Arkansas Adventure Guide",
+    "stateCode": "ar",
+    "pinCount": 42,
+    "source": "Outland Backcountry Research — Arkansas",
+    "regions": [
+      "Buffalo National River & Upper Ozarks",
+      "Ozark NF — Richland Creek & Haw Creek",
+      "Ouachita National Forest & Winding Stair",
+      "Crater & Southwest Mine & Spring Country",
+      "Crowley's Ridge, Delta & Cache Swamps"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.30753,
+          36.07213
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-01-hemmed-in-hollow-falls",
+        "order": 1,
+        "title": "Hemmed-In Hollow Falls",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "209-ft sheer plunge — tallest waterfall between the Rockies and Appalachians • Box canyon reached by steep ridge descent or Buffalo River gravel-bar walk • Big mossy boulder amphitheater",
+        "directions": "From Ponca, drive north on AR-43 for 5.3 mi into Compton and turn right onto the signed gravel access road just across from the Compton Post Office. Follow the gravel lane 1.1 mi to the Compton Trailhead parking lot. Hike the Hemmed-In Hollow Trail steeply down 2.8 mi (dropping 1,400 vertical ft through sandstone switchbacks) into the hollow, or approach via a 0.6-mi flat bushwhack up the dry creek bed from the Buffalo River gravel bar below.",
+        "notes": "At 209 ft—the tallest waterfall between the Rockies and Appalachians—spring rains fill this box canyon with mist. Start before 7:30 a.m. in March–April, or float Ponca to Kyle's Landing and hike 0.6 mi up from the gravel bar to skip the climb.",
+        "gearTips": "Trekking poles for the 1,400-ft descent, at least 3 L of water, lug-sole boots, and a rain shell for canyon spray.",
+        "secondaryCoords": "Compton Trailhead parking: 36.08102, -93.30332",
+        "warning": "Brutal 1,400-ft climb out causes summer heat rescues; slick base boulders and zero cell signal.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.31972,
+          36.04917
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-02-big-bluff-goat-trail",
+        "order": 2,
+        "title": "Big Bluff & The Goat Trail",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff Ledge & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural limestone ledge 350 ft up a 550-ft cliff face • Tallest sheer bluff between the Rockies and Appalachians • Wide river-bend views over Ponca Wilderness",
+        "directions": "From Ponca, head north on AR-43 for 3.0 mi to the gravel Centerpoint Trailhead pullout on the right (east) side of the highway. Follow the broad old-roadbed Centerpoint Trail downhill for 2.6 mi until you reach an unmarked, heavily worn right-hand spur just past a small cairn and slight ridge dip. Turn right onto the Goat Trail and follow it 0.4 mi out onto the exposed limestone shelf along the face of Big Bluff.",
+        "notes": "Watch mileage closely past mile 2.5 or you'll walk right past the unmarked Goat Trail spur. This narrow limestone shelf hugs a 550-ft cliff above a sweeping Buffalo River bend—magical at sunrise as valley fog lifts.",
+        "gearTips": "Grippy trail shoes, headlamp for sunrise starts, and a wind layer; keep pack straps snug through the narrow pinch points.",
+        "secondaryCoords": "Centerpoint Trailhead: 36.06381, -93.36056",
+        "warning": "Unprotected 350-ft cliff drop along a 3–4 ft gravelly ledge—skip wet, icy, or windy; no dogs/kids.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2862,
+          36.02918
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-03-eye-of-the-needle-indian-creek",
+        "order": 3,
+        "title": "Eye of the Needle (Indian Creek)",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "SCENIC",
+        "categoryLabel": "Slot Canyon & Natural Arch",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Unmaintained Ozark slot canyon with boulder scrambles and cascades • Fixed-rope climb or Arkansas Cave crawl bypass • Tall sandstone monolith pierced by a natural keyhole window",
+        "directions": "From Ponca, drive east on AR-74 for 9.0 mi (or 9.5 mi west from Jasper) and turn north onto steep, rutted gravel Newton CR 351 (Kyle's Landing Rd). Follow CR 351 for 1.0 mi, keep left at the Camp Orr fork, and descend 1.8 mi of tight switchbacks to Kyle's Landing Campground. Park at the far western hiker lot, cross the Old River Trail, and turn upstream into Indian Creek for a rugged 2.5-mi one-way boulder-hop past the hanging-rope bluff and cave bypass to the Eye.",
+        "notes": "Off-trail up Indian Creek, a massive undercut bluff forces you either up weathered fixed ropes or through a dark Arkansas Cave crawl bypass to reach the towering sandstone keyhole and side cascade. Go in late spring at moderate flow.",
+        "gearTips": "High-clearance AWD/4WD for Kyle's Landing switchbacks; wet-grip shoes, headlamp for the cave bypass, gloves for slick rock, and offline topo.",
+        "secondaryCoords": "Kyle's Landing Trailhead: 36.05519, -93.28162",
+        "warning": "Unmaintained slot canyon with flash floods and aging fixed ropes—test holds and stay out in heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.57111,
+          36.1325
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-04-rush-ghost-town-morning-star-mine",
+        "order": 4,
+        "title": "Rush Ghost Town & Morning Star Mine",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Zinc Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "1880s–1920s Ozark zinc-mining ghost town on the lower Buffalo • 1886 stone smelter, rusted ore crushers, and mule-cart rail grades • Gated hillside adits along the Mine Level Trail",
+        "directions": "From Yellville, take AR-14 south for 10.0 mi to the brown NPS sign for Rush and turn left (east) onto Marion CR 6035 (Rush Rd). Wind 3.5 mi down the steep paved-then-gravel road into the Rush Creek valley. Pass the cluster of weathered wooden ghost-town buildings—general store, blacksmith shop, and livery stable—on the right and park immediately on the left at the Morning Star Interpretive Trailhead.",
+        "notes": "WWI zinc demand swelled this narrow hollow to 5,000+ residents before prices crashed in the 1920s. Past the 1886 smelter and Hicks Hotel ruins, climb the 1.5-mi Mine Level Trail past gated adits, dry-stone walls, and rusted ore chutes.",
+        "gearTips": "Sturdy boots, flashlight for looking past bat grates into adits, and bug spray in warm months.",
+        "secondaryCoords": "Morning Star Historic Marker: 36.13138, -92.56862",
+        "warning": "Stay out of gated mine adits (collapse, drops, endangered bats); copperheads sun on stone walls.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.31341,
+          36.0571
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-05-granny-henderson-cabin-sneeds-creek",
+        "order": 5,
+        "title": "Granny Henderson Cabin (Sneeds Creek)",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Homestead",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "1920s hand-hewn log cabin in the Ponca Wilderness • Quiet meadow near the Sneeds Creek–Buffalo River confluence • Pairs with Big Bluff for an 8-mi loop",
+        "directions": "Start from the Centerpoint Trailhead off AR-43 (3.0 mi north of Ponca). Follow the Centerpoint Trail down 2.6 mi past the Goat Trail turnoff, continuing another 0.9 mi down switchbacks to the Sneeds Creek Trail junction. Stay right on the creek-bottom footpath for 0.3 mi through open river cane and sycamores to the weathered log homestead sitting in a quiet grassy clearing near the river.",
+        "notes": "Eva 'Granny' Henderson lived solo in this 1920s dovetailed log cabin without power or running water until 1978 (no camping by the cabin, and save water for the 1,200-ft climb back to Centerpoint). Pairs smoothly with Big Bluff or Hemmed-In Hollow.",
+        "gearTips": "Water filter (Sneeds Creek runs reliably in winter and spring), sturdy boots for multiple creek crossings, and offline topo maps.",
+        "secondaryCoords": "Centerpoint Trailhead: 36.06402, -93.36023",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.26953,
+          36.08067
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-06-hideout-hollow-falls",
+        "order": 6,
+        "title": "Hideout Hollow Walk-Behind Falls",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft sandstone overhang you can walk behind • Quiet Compton hollow with much less foot traffic than Lost Valley • Extra cascades downstream after spring rain",
+        "directions": "From Ponca, drive north on AR-43 for 5.3 mi to Compton and turn east onto Newton CR 19 (Compton-Erbie Rd) directly across from the Compton Post Office. Follow the winding gravel road 3.0 mi to the small Schermerhorn Trailhead pullout on the left (north) side. Walk the unsigned forest footpath roughly 1.0 mi down through hardwood ridges and along the curving bluffline straight into the curved rock amphitheater.",
+        "notes": "Tucked down an unsigned spur off CR 19 (rough after heavy storms), Hideout Hollow stays empty while Lost Valley jams up. Walk behind the 40-ft sandstone curtain (watch slick rock) within 48 hours of spring rain—great rainy-day hike.",
+        "gearTips": "Grippy boots for wet leaves and muddy banks, plus a wide-angle lens if shooting from behind the falls.",
+        "secondaryCoords": "Schermerhorn Trailhead: 36.07303, -93.26493",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.3873,
+          36.01752
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-07-eden-falls-underground-cave",
+        "order": 7,
+        "title": "Eden Falls & Underground Cave Waterfall",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "WATERFALL",
+        "categoryLabel": "Cave Waterfall & Arch",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft waterfall dropping inside a dark limestone cave dome • Natural stone bridge, disappearing creek, and big Cobb Cave bluff shelter • 53-ft exterior Eden Falls cascade below",
+        "directions": "From Ponca, drive southwest on AR-43 for 2.3 mi and turn right onto the signed gravel access road for Lost Valley (just north of Boxley Valley). Follow the gravel road 0.5 mi to the Lost Valley Trailhead parking lot. Hike 1.1 mi up Clark Creek past the Natural Bridge and massive overhanging Cobb Cave to the 53-ft main drop of Eden Falls, then scramble up the steep boulder spur on the right to the dark cave entrance above.",
+        "notes": "Most Lost Valley hikers stop at the 53-ft outdoor drop and miss the hidden waterfall 200 ft inside Eden Falls Cave. Duck 30 ft through a wet waist-high crawl with a bright light into a dark dome with a 25-ft roof plunge—go at weekday dawn.",
+        "gearTips": "Bright waterproof headlamp plus backup light, tough pants or knee pads for the damp crawlway, and grippy wet-rock shoes.",
+        "secondaryCoords": "Lost Valley Trailhead: 36.01017, -93.37457",
+        "warning": "Never enter the low cave crawlway in heavy rain or high runoff (flash-flood trap); don't disturb bats.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.05245,
+          35.87069
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-08-sams-throne-judea-rim-camp",
+        "order": 8,
+        "title": "Sam's Throne & Judea Rim Camp",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp & Crag",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Free primitive camping on an isolated Ozark sandstone mesa • 80-ft overhanging sandstone trad climbing cliffs • East-facing bluff views over Big Creek valley",
+        "directions": "From Jasper, take AR-74 east for 12.0 mi to Mount Judea, then turn south onto AR-123 and drive 5.0 mi up the winding mountain grade. Turn right (west) at the wooden Sam's Throne Recreation Area sign onto gravel FR 1202 and continue 0.9 mi to the primitive loop campground. Hike the 1.2-mi Sam's Throne Trail west from the campground loop out along the narrow sandstone spine to the freestanding Throne rock pinnacle.",
+        "notes": "An isolated Ozark NF sandstone mesa famous for 80-ft trad climbs, free primitive rim camp pads, and deep dark skies. Even non-climbers love the perimeter bluff walk over Big Creek valley—blazing red in late October.",
+        "gearTips": "Haul all drinking water (none on-site), pack-in/pack-out trash bags, camp stove, and approach shoes for the cliff-base climbers' trail.",
+        "secondaryCoords": "Sam's Throne Campground loop: 35.87561, -93.04642",
+        "warning": "Unfenced 70–100 ft mesa cliff drops; vault toilets only, no potable water, and zero cell signal.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.22167,
+          36.07111
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-09-parker-hickman-homestead-erbie-ford",
+        "order": 9,
+        "title": "Parker-Hickman Homestead & Erbie Ford",
+        "region": "Buffalo National River & Upper Ozarks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Frontier Farmstead & Ford",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1848 hand-hewn red-cedar frontier farmstead on the Buffalo bottomlands • Original smokehouse, double-crib log barn, and springhouse • Concrete low-water ford across the Upper Buffalo",
+        "directions": "From Jasper, head north on AR-7 for 3.5 mi and turn left (west) onto signed Erbie Campground Rd (Newton CR 36). Follow the steep, twisting gravel forest road 6.0 mi down past Erbie Campground to the river bottomlands; the Parker-Hickman Farmstead sits on the left with a roadside gravel pullout just before the low-water concrete slab crossing over the Buffalo River.",
+        "notes": "Built in 1848 of rot-resistant red-cedar logs, this is the Buffalo's best-preserved pioneer farmstead—stroll the double-crib barn, smokehouse, and orchard. At low water, high-clearance rigs can splash across Erbie ford to Cherry Grove Cemetery.",
+        "gearTips": "High-clearance AWD/4WD for steep gravel washboards and the low-water ford; wading sandals for the river gravel bars.",
+        "secondaryCoords": "Homestead roadside parking: 36.07142, -93.22242",
+        "warning": "Never drive the Erbie ford when muddy or rushing—check the Pruitt gauge; vehicles get swept every spring.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.39353,
+          35.82204
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-11-glory-hole-falls",
+        "order": 11,
+        "title": "Glory Hole Falls (Dismal Creek)",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "Cave-Ceiling Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Dismal Creek dropping 31 ft through a natural hole in a cave roof • Direct midday sunbeam inside the grotto after spring rain • 1.0-mi steep old jeep-road hike off AR-16",
+        "directions": "From Fallsville, drive east on AR-16 for 5.7 mi (0.5 mi past a large red barn with a white 'E' on the roof), or drive west 2.3 mi from Edwards Junction (AR-16/AR-21). Pull into the rough gravel shoulder pullout on the south side of AR-16 across from a hilltop house. Hike south down the eroded old jeep road for 1.0 mi (mostly downhill) until you bear right into Dismal Creek and scramble beneath the massive stone overhang.",
+        "notes": "Dismal Creek bored straight through a shelter-cave ceiling, dropping a 31-ft water column into the dark grotto—freezing into a towering ice pillar in hard winters. Midday spring sun beams right through the hole; arrive early on weekends.",
+        "gearTips": "Waterproof lug-sole boots, tripod for dim cave light, and microspikes if going for the winter ice pillar.",
+        "secondaryCoords": "AR-16 roadside pullout: 35.82837, -93.39041",
+        "warning": "Unfenced slick rim around the upper hole, tight blind AR-16 pullout, and steep climb back out.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.96386,
+          35.80568
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-12-twin-falls-of-richland-creek",
+        "order": 12,
+        "title": "Twin Falls of Richland Creek",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Double Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Two separate creeks dropping over 20-ft ledges into one clear plunge pool • Roadless Richland Creek Wilderness confluence • Remote creek-crossing or Trace Road ridge approach off FR 1205",
+        "directions": "From Pelsor (AR-7/AR-16), take AR-16 east 10.5 mi to Ben Hur, then turn left (north) onto rough gravel FR 1205 (look for the Falling Water Horse Camp sign). Drive 9.5 mi down rugged FR 1205 to Richland Creek Campground. Cross Richland Creek on foot near the campground and follow the unblazed wilderness path 1.8 mi upstream along the north bank (or take the Trace Road ridge bushwhack off upper FR 1205) to the confluence amphitheater.",
+        "notes": "Two separate creeks plunge side by side over 20-ft curved sandstone ledges into one clear turquoise pool. When high spring water blocks the campground ford, take the dry FR 1205 Trace Road ridge bushwhack and add Hamilton Falls nearby.",
+        "gearTips": "High-clearance 4WD/AWD for rutted FR 1205; creek-crossing shoes, trekking poles, and offline topo for the unblazed wilderness route.",
+        "secondaryCoords": "Richland Creek Campground: 35.79713, -92.93252",
+        "warning": "Richland Creek surges fast after storms—never ford swift deep water; zero cell service on FR 1205.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.93839,
+          35.76368
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-13-fuzzybutt-falls-falling-water",
+        "order": 13,
+        "title": "Fuzzybutt Falls & Six Finger Ledges",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Grotto Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "16-ft canyon grotto drop along Falling Water Creek • Six Finger Falls braided rock-ledge swimming hole 0.2 mi downstream • Dirt-road FR 1205 waterfall string in Ozark NF",
+        "directions": "From Ben Hur on AR-16, turn north onto gravel FR 1205 (Falling Water Rd) by the Falling Water Horse Camp wooden sign. Drive 4.4 mi past Falling Water Falls to the concrete Falling Water Creek bridge pullout (35.74915, -92.93875), or continue 0.9 mi further to the small pullout beside Six Finger Falls (35.76193, -92.93753). From Six Finger Falls, cross the creek carefully and follow the faint upstream side-hollow footpath 0.3 mi into the tucked-away Fuzzybutt grotto.",
+        "notes": "Named for a scruffy local trail dog, this quiet fern grotto caps a killer wet-spring FR 1205 trifecta: start at roadside Falling Water Falls, wade the six-spout ledges at Six Finger Falls, then slip up the faint bank path into Fuzzybutt.",
+        "gearTips": "High-clearance vehicle for potholes and creek gravel on FR 1205; wet-wading sandals or trail runners and a dry bag for cameras.",
+        "secondaryCoords": "Falling Water Bridge parking: 35.74915, -92.93875",
+        "warning": "Unmarked turnoff, swift slick spring creek crossings, rough dirt FR 1205, and zero cell coverage.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.25539,
+          35.6833
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-14-pams-grotto-haw-creek",
+        "order": 14,
+        "title": "Pam's Grotto (Haw Creek Canyon)",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Grotto Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "37-ft waterfall over a mossy sandstone alcove off AR-123 • Walk-behind rock amphitheater framed by large boulders • Easy combo with 60-ft Pack Rat Falls across Haw Creek",
+        "directions": "From Pelsor (AR-7), take AR-123 southwest for 15.8 mi (or drive north 12.2 mi from Hagarville on AR-123) to a small unsigned gravel pullout on the east side of AR-123 roughly 0.5 mi east/uphill from Haw Creek Falls Campground. Cross AR-123 on foot, climb the steep bank immediately right of the roadside drainage culvert, and follow the well-worn bluffline footpath 0.4 mi upstream straight into the mossy grotto.",
+        "notes": "Just below AR-123, highway noise vanishes inside a fern-draped amphitheater where you can walk behind the 37-ft curtain at moderate spring flow. Pair it with 60-ft Pack Rat Falls 0.5 mi behind Haw Creek Campground Site #6.",
+        "gearTips": "Sticky-rubber boots for wet mossy boulders and steep muddy slopes; polarizer filter helps on wet black sandstone.",
+        "secondaryCoords": "AR-123 roadside pullout: 35.67971, -93.25214",
+        "warning": "Blind AR-123 highway crossing (listen for log trucks) and unmarked muddy drops above the creek.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.15447,
+          35.86318
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-15-big-creek-cave-falls",
+        "order": 15,
+        "title": "Big Creek Cave Falls",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "WATERFALL",
+        "categoryLabel": "Subterranean Cave Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "30-ft stream pouring straight out of a dark limestone cave mouth • Off-trail bushwhack near the Big Creek headwaters • Wolf Creek Cave Falls and Rock Peninsula Falls in the same hollow",
+        "directions": "From Jasper, drive south on AR-7 for 10.2 mi to Deer, turn east on AR-16 for 4.8 mi to Cowell, then follow rough Newton County dirt roads north toward the Left Fork of Big Creek ridge to the unsigned backcountry pullout at 35.87684, -93.16071. Drop steeply off-trail down the forested hollow roughly 1.1 mi south-southeast to the creek junction where the stream exits directly from the limestone cave mouth.",
+        "notes": "A 30-ft stream bursts straight out of a dark limestone cave mouth over jumbled breakdown boulders, with Wolf Creek Cave Falls 0.2 mi upstream. Strictly a Nov–Apr adventure before greenbriar, ticks, and rattlers take over.",
+        "gearTips": "High-clearance 4WD for rough Newton County dirt roads; compass, offline topo map, gaiters for briars, and headlamp to look into the cave mouth.",
+        "secondaryCoords": "Backcountry ridge pullout: 35.87684, -93.16071",
+        "warning": "Unmarked off-trail bushwhack with loose talus, zero cell service, and private edges—stay out of cave conduit.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.23379,
+          35.86202
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-16-alum-cove-natural-bridge",
+        "order": 16,
+        "title": "Alum Cove Natural Bridge",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & Bluff Loop",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "130-ft-long, 20-ft-wide sandstone arch over a wooded Ozark hollow • Deep overhanging shelter caves along the 1.1-mi lower loop • Quiet spring-fed ravine in Ozark NF",
+        "directions": "From Jasper, drive south on AR-7 for 15.0 mi to the signed turnoff for AR-16 west toward Deer (or go 1.0 mi north of Deer on AR-16). Turn east onto paved-then-gravel FR 1207 (Alum Cove Rd) and follow it 3.8 mi to its dead-end loop parking area. Hike 0.25 mi down the stone steps to cross right over the 130-ft arch, then drop beneath it to walk the full 1.1-mi hollow loop beneath giant bluff shelters.",
+        "notes": "Remnant roof of a collapsed cavern spanning 130 ft across a shady Ozark NF hollow. Don't stop at the top view—take the wooden stairs down (watch slick wet steps) into the fern ravine to explore deep prehistoric bluff shelters on the 1.1-mi loop.",
+        "gearTips": "Trail shoes with solid wet-rock grip and a flashlight for inspecting the deep rock overhangs along the lower loop.",
+        "secondaryCoords": "Alum Cove Trailhead parking: 35.86002, -93.23295",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.02511,
+          35.72493
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-17-pedestal-rocks-kings-bluff",
+        "order": 17,
+        "title": "Pedestal Rocks & Kings Bluff",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "SCENIC",
+        "categoryLabel": "Rock Spires & 114-ft Bluff",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Mushroom-shaped sandstone hoodoos and cliffside rock alcoves • 114-ft Kings Bluff Falls off a flat sandstone promontory • Wide ridge views across the Illinois Bayou valley",
+        "directions": "From Pelsor (intersection of Scenic AR-7 and AR-16), head east on AR-16 for 6.0 mi to the signed Pedestal Rocks Scenic Area parking lot on the right (south) side of the highway. Take the 2.2-mi Pedestal Rocks Loop first to scramble among the giant freestanding sandstone columns, then cross to the 1.7-mi Kings Bluff Loop to walk right out onto the sheer rim above 114-ft Kings Bluff Falls.",
+        "notes": "Erosion carved mushroom hoodoos and walk-through rock alcoves above the Illinois Bayou valley. After soaking spring rain, a steep unofficial path drops into the mist beneath 114-ft Kings Bluff Falls—gorgeous in late-afternoon west sun.",
+        "gearTips": "Sturdy hiking boots, headlamp if staying past sunset for the walk back to AR-16, and water (vault toilet only, no potable water).",
+        "secondaryCoords": "AR-16 Scenic Area Trailhead: 35.72356, -93.01536",
+        "warning": "Unfenced 100+ ft bluff drops; slick sandstone slabs above 114-ft Kings Bluff Falls are fatal if you slip.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.7669,
+          35.70074
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-18-spy-rock-redding-oht",
+        "order": 18,
+        "title": "Spy Rock & Redding Backcountry (OHT)",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Sandstone Pinnacle",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Freestanding sandstone monolith over the Mulberry River valley • 360-degree sunrise overlook off the Ozark Highlands Trail • Free dispersed ridgetop camping along rough FR 1504",
+        "directions": "From Ozark, head north on Scenic AR-23 (the Pig Trail) for 18.0 mi to Cass, then turn right (east) onto gravel FR 1003 and follow it 3.0 mi to Redding Campground. Hike north on the Ozark Highlands Trail (white blazes) for 2.8 mi climbing steadily up the ridge to the signed Spy Rock spur, or drive high-clearance gravel FR 1504 (Morgan Mountain Rd) around the ridge to dispersed camp clearings at 35.69308, -93.76761.",
+        "notes": "Ozark Highlands Trail thru-hikers rank this freestanding sandstone monolith among the route's top sunrise camps. Scramble onto the flat caprock to watch fog lift off the Mulberry River and blazing late-October ridges.",
+        "gearTips": "High-clearance vehicle if taking FR 1504; filter for seasonal creeks on the OHT, windbreaker, and headlamp.",
+        "secondaryCoords": "Redding Campground TH: 35.68282, -93.78651",
+        "warning": "Exposed scramble onto the caprock with sheer drops on three sides; FR 1504 ruts badly when wet.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.95686,
+          35.69093
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-19-white-rock-mountain-ccc-rim",
+        "order": 19,
+        "title": "White Rock Mountain Rim & CCC Cabins",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Rim Trail & CCC Cabins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "2,320-ft cliff mesa rising 1,400 ft above Shores Lake • 1936 hand-cut sandstone CCC cabins and Sunset Shelter • Free 2-mi perimeter rim loop with dark skies",
+        "directions": "From Mulberry (I-40 Exit 24), head north on AR-215 for 14.5 mi past Shores Lake, then turn left onto winding gravel FR 1505 (White Rock Mountain Rd). Climb 8.0 mi of narrow, steep forest switchbacks (following FR 1505 onto FR 1535) all the way to the flat rocky summit parking lot, historic stone lodge, and rim-edge CCC cabins.",
+        "notes": "CCC masons quarried mountaintop sandstone in 1936 for the lodge and rustic cabins atop this 2,320-ft mesa. Even when cabins book out months ahead, the free 2-mi Rim Trail and stone Sunset Shelter stay open for epic stargazing.",
+        "gearTips": "Extra layers (summit winds run 10–15°F colder than the valley), headlamp, camp stove, and a full tank of gas before leaving I-40.",
+        "secondaryCoords": "Shores Lake / FR 1505 turnoff area: 35.63520, -93.96310",
+        "warning": "Steep rough FR 1505 is tough on low cars and icy in winter; unfenced cliffs ring the 2-mi rim loop.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.17094,
+          35.96349
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-20-mirror-lake-ccc-mill-dam",
+        "order": 20,
+        "title": "Mirror Lake CCC Stone Mill Dam",
+        "region": "Ozark NF — Richland Creek & Haw Creek",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Dam & Spring",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "58°F spring-fed 3-acre trout lake spilling over a 1939 CCC stone dam • Old Blanchard Grist Mill ruins below the spillway • Direct access to the North Sylamore Creek Trail",
+        "directions": "From Mountain View, drive north on AR-5 for 8.5 mi to AR-14, turn left (west) on AR-14 for 4.8 mi to the signed Blanchard Springs Caverns entrance road (FR 1110), and turn right. Drive 2.6 mi past the caverns turnoff down into the canyon to the Mirror Lake parking area beside the waterfall dam and trout pool.",
+        "notes": "Fed by 58°F water straight out of Blanchard Springs, this glassy 3-acre trout pond steams on chilly mornings (trout fishing only; swim downstream at Gunner Pool). Peek at old mill ruins below the 1939 CCC stone dam or hike North Sylamore Trail.",
+        "gearTips": "Polarized sunglasses for spotting stocked trout in the pool, wading sandals for North Sylamore Creek, and a tripod for the dam cascade.",
+        "secondaryCoords": "Blanchard Caverns / Mirror Lake junction: 35.95889, -92.17539",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.87916,
+          34.38856
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-21-winding-stair-gorge-eagle-rock-loop",
+        "order": 21,
+        "title": "Winding Stair Gorge & Eagle Rock Loop",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Gorge & Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Tilted novaculite river gorge with Class IV rapids and deep pools • Core stretch of the 26.8-mi Eagle Rock Loop • Pine-needle backcountry campsites on high river benches",
+        "directions": "From Langley (AR-84), turn north onto AR-369 for 6.5 mi past Albert Pike Recreation Area, then turn left (west) onto gravel FR 106 (Winding Stair Rd) for 2.1 mi to the signed Winding Stair Trailhead pullout on the right (34.37363, -93.88858). Hike north 1.4 mi down the Little Missouri Trail to the tilted rock strata and stepped pools of Winding Stair Gorge.",
+        "notes": "With overnight parking banned at Albert Pike since 2010, FR 106 Winding Stair is the go-to launch for the 26.8-mi Eagle Rock Loop. Clear blue-green pools cut through tilted novaculite right before the lung-busting Athens-Big Fork climbs.",
+        "gearTips": "Water-crossing shoes (Eagle Rock Loop has 15+ wet crossings), bear hang/Ursack, water filter, and offline topo map.",
+        "secondaryCoords": "Winding Stair Trailhead (FR 106): 34.37363, -93.88858",
+        "warning": "Severe flash-flood zone—always camp high above the Little Missouri and never cross creeks in heavy rain.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.91964,
+          34.4226
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-22-little-missouri-falls",
+        "order": 22,
+        "title": "Little Missouri Falls",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "WATERFALL",
+        "categoryLabel": "Cascading River Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-tiered quartzite stair-step falls in a pine gorge • Clear rock ledges and eddy pools below the footbridge • Northern trailhead into the Eagle Rock Loop",
+        "directions": "From Norman on AR-8, drive west on AR-8 for 5.0 mi, turn south onto gravel FR 43 for 4.8 mi, then turn right onto gravel FR 73 for 5.6 mi to FR 25. Turn left on FR 25 and continue 3.1 mi to the signed Little Missouri Falls Recreation Area parking lot. Walk 0.2 mi down the rock-stepped footpath to the upper observation ledges and wooden suspension bridge spanning the cascades.",
+        "notes": "Most visitors turn back at the upper overlook decks and miss the peaceful swimming ledges and mossy pools 0.4 mi downstream on the Eagle Rock Loop. Roaring spring whitewater mellows into calm pine-framed pools by October.",
+        "gearTips": "Grippy river sandals, dry bag, and offline maps—phone GPS often routes drivers onto dead-end logging spurs off FR 43/73.",
+        "secondaryCoords": "",
+        "warning": "Slick mossy quartzite ledges around lethal high-water hydraulic boils (drownings occur); no cell signal.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.04232,
+          34.38648
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-23-tall-peak-fire-lookout-tower",
+        "order": 23,
+        "title": "Tall Peak CCC Fire Lookout Tower",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1938 CCC fieldstone-and-wood fire lookout at 2,292 ft • Wide ridge views over 14,460-acre Caney Creek Wilderness • 6.4-mi round-trip hike from Shady Lake or ~2-mi walk past gated FR 38C",
+        "directions": "From Athens (AR-84), drive northwest on AR-246 for 2.2 mi and turn north onto gravel FR 38 (Shady Lake Rd) for 3.6 mi to Shady Lake Recreation Area. Park near the Tall Peak Trailhead (#14C) and hike 3.2 mi (climbing 1,100 ft steadily through hardwood hollows) to the summit, or drive north on FR 38 past Bard Springs to the closed USFS gate on rocky FR 38C / CR 64 and hike the final ~2 mi uphill on foot.",
+        "notes": "Built in 1938 by CCC masons from native sandstone at 2,292 ft overlooking 14,460-acre Caney Creek Wilderness. Hike 6.4 mi round trip from Shady Lake or 2 mi past the FR 38C gate for clear November views stretching into Oklahoma.",
+        "gearTips": "High-clearance 4WD if checking FR 38C; sturdy boots, 2 L water, wind layer, and binoculars for ridge-riding hawks.",
+        "secondaryCoords": "Shady Lake Tall Peak Trailhead (#14C): 34.36520, -94.02940",
+        "warning": "Unmaintained 1938 wood tower—don't climb into the aging cab; FR 38C is gated ~2 mi below the summit.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.25965,
+          34.48983
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-24-bee-mountain-ccc-fire-tower",
+        "order": 24,
+        "title": "Bee Mountain CCC Fire Lookout Tower",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Stone Fire Tower",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1938 CCC native-fieldstone base and wooden lookout cab • National Register relic in the Mena Ranger District • Quiet pine-ridge forest road with almost no traffic",
+        "directions": "From Mena, drive south on US-71 for 10.5 mi to Hatfield, then turn east onto Polk CR 51 (Hatfield-Bee Mountain Rd) and follow winding county and Ouachita NF gravel forest roads roughly 7.5 mi east-northeast toward Bee Mountain summit (verify active USFS MVUM spurs off FR 514/CR 51 as timber tracks fork frequently). Park at the small summit clearing where the historic stone-and-timber lookout rises through the pines.",
+        "notes": "Grown-up pines hide the lower views, keeping Bee Mountain off mainstream lists. Its stout 1938 CCC native-fieldstone base and weathered wooden lookout cab still stand in a silent Polk County summit clearing.",
+        "gearTips": "High-clearance 4WD/AWD, downloaded Ouachita NF MVUM map, full-size spare tire, and tick spray.",
+        "secondaryCoords": "",
+        "warning": "Unmaintained 1938 tower—do not climb rotting stairs/cab; rocky FR 514/CR 51 needs 4WD; no cell service.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -92.90962,
+          34.87315
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-25-flatside-pinnacle",
+        "order": 25,
+        "title": "Flatside Pinnacle (Ouachita Trail)",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "OVERLOOK",
+        "categoryLabel": "Quartzite Summit Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1,550-ft knife-edge sandstone pinnacle over Flatside Wilderness • Direct line of sight to Forked Mountain across the valley • 0.9-mi round-trip rocky spur off the 223-mi Ouachita Trail",
+        "directions": "From Jessieville on Scenic AR-7, drive north on AR-7 for 13.0 mi past South Fourche Campground and turn right (east) onto gravel FR 86 (CR 39). Travel 9.4 mi to the 5-way forest junction, bear right onto gravel FR 94 (CR 53), and continue 2.8 mi (12.2 mi total from AR-7) to the signed Flatside Pinnacle parking pullout on the right. Follow the blue-blazed Ouachita Trail spur 0.45 mi steeply up rocky switchbacks to the exposed summit slabs.",
+        "notes": "Twelve miles of washboard gravel keep crowds off one of the Ouachitas' finest sunrise perches. From the exposed 1,550-ft slabs, stare across Flatside Wilderness straight at shark-fin Forked Mountain as valley fog clears.",
+        "gearTips": "Headlamp for sunrise/sunset walks, trail shoes with solid tread on loose quartzite scree, and offline maps (no cell service on FR 86/94).",
+        "secondaryCoords": "Flatside Pinnacle Trailhead (FR 94): 34.87463, -92.91372",
+        "warning": "Unfenced sheer sandstone cliffs on the south/west summit slabs; washboarded gravel on FR 86 and FR 94.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.04219,
+          34.86392
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-26-forked-mountain-scramble",
+        "order": 26,
+        "title": "Forked Mountain Summit Scramble",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "OVERLOOK",
+        "categoryLabel": "Backcountry Peak Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Twin-spired shark-fin quartzite peak over Perry County • Hands-on Class 3 non-technical ridge scramble • Nearby Forked Mountain Falls off FR 793",
+        "directions": "From Scenic AR-7 roughly 13.0 mi north of Jessieville, turn east onto gravel FR 86 (CR 39) for 3.2 mi, then turn south/right onto rough gravel FR 793 (or approach from the south via FR 132/FR 793) to the faint unsigned climbers' pullout below the west flank of Forked Mountain. Follow the steep, rocky, unmaintained user path straight up the west ridge—expect hands-on quartzite scrambling along exposed narrow ledges to reach the twin summits.",
+        "notes": "Sticking up like a quartzite shark fin from Flatside Pinnacle eight miles east, Forked Mountain has no official trail—just faint cairns and lichened slabs to a 360-degree twin crest. Add Forked Mountain Falls off FR 793 in wet months.",
+        "gearTips": "Sticky-rubber approach shoes, leather gloves for sharp quartz rock, high-clearance vehicle for FR 793, and offline GPS track.",
+        "secondaryCoords": "Forked Mountain Falls area: 34.85497, -93.03075",
+        "warning": "Unmaintained Class 2–3 scramble with loose talus, sheer drops, rough access, and snakes on warm rock.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.3684,
+          34.7125
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-27-black-fork-mountain-wilderness",
+        "order": 27,
+        "title": "Black Fork Mountain Dwarf-Oak Ridge",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Old-Growth Wilderness Ridge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "2,671-ft Ouachita wilderness ridge covered in old-growth dwarf oaks • Open boulder talus slides and quiet ridgetop camping • Strenuous 11-mi out-and-back straddling the AR/OK line",
+        "directions": "From Mena, drive northwest on US-270 for 9.5 mi to Rich Mountain, then turn north onto Polk CR 82 / gravel FR 76 toward the eastern edge of Black Fork Mountain Wilderness (check Ouachita NF trailhead signage along US-270/FR 76 for the Black Fork Mountain Trail). Follow the lightly maintained wilderness trail 5.5 mi one-way climbing steadily onto the rocky Jackfork sandstone spine and stunted old-growth oak forest.",
+        "notes": "Too steep and rocky for old loggers, this 2,671-ft AR/OK border ridge protects twisted 250-year-old dwarf white oaks barely 15 ft tall across open boulder talus. Quiet 11-mi out-and-back with black bear sign and dry ridge camps.",
+        "gearTips": "Carry all water (dry ridge with unreliable seasonal seeps), gaiters, compass and offline GPS (faint tread on rock slides), and a bear hang.",
+        "secondaryCoords": "",
+        "warning": "Remote wilderness with minimal upkeep, loose talus, rattlesnakes on sunny slides, and zero ridge water.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.01139,
+          34.39083
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-28-bard-springs-ccc-stone-dams",
+        "order": 28,
+        "title": "Bard Springs CCC Stone Dams & Bathhouse",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic CCC Dams & Pool",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "1936 CCC fieldstone Dams No. 1 and No. 2 on Blaylock Creek • NRHP-listed stone CCC bathhouse and picnic pavilion • Walk-in day-use access (campground closed for storm recovery)",
+        "directions": "From Glenwood, take AR-84 west to Athens, turn northwest on AR-246 for 2.2 mi, and turn right (north) onto gravel FR 38 (Shady Lake Rd). Follow FR 38 for 7.0 mi past Shady Lake, then turn right (east) onto FR 106 for 0.5 mi to the Bard Springs gate. As of 2026 the vehicle gate and overnight campground remain closed from storm damage—park neatly outside the gate without blocking access and walk in on foot to see the 1936 stone dams and bathhouse.",
+        "notes": "CCC crews quarried sandstone in 1936 to build two masonry dams, a stone bathhouse, and pavilion along Blaylock Creek. Overnight camping stays closed after storm damage, but walk-in hikers can still explore the stonework toward Caney Creek.",
+        "gearTips": "Water shoes for slick stone spillways, camp stove, and offline maps (no cell signal on FR 38/106).",
+        "secondaryCoords": "CCC Stone Bathhouse: 34.39056, -94.01056",
+        "warning": "Campground/vehicle gate CLOSED for storm recovery (walk-in day-use only, no water); severe flash-flood zone.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.9002,
+          34.4342
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-29-slatington-ghost-town-slate-prospects",
+        "order": 29,
+        "title": "Slatington Ghost Town & Slate Prospects",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Slate Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Vanished 1902–13 Ouachita slate-mining town • Hillside quarry cuts & colored slate outcrops • Remote 4WD forest loop",
+        "directions": "From Mena, take AR-8 east 22.0 mi to Big Fork (or from Mount Ida take AR-88/AR-8 west toward Oden). Turn south onto gravel Montgomery County/Ouachita NF forest roads heading roughly 6 mi east-southeast of Big Fork toward historic Slatington (34.46390, -93.87320) and climb onto the Slatington Mountain prospect ridge using Ouachita NF MVUM tracks around Township 3S/4S, Range 27W.",
+        "notes": "Promoters built a 500-person boomtown here in 1902 betting red and green Ouachita slate could rival Vermont, before haulage costs killed it by 1913. Shortleaf pines now hide stone foundations, shallow cuts, and mountain prospect trenches.",
+        "gearTips": "High-clearance 4WD with sturdy tires (sharp slate cuts highway tread), offline MVUM/topo maps, gloves, and tick spray.",
+        "secondaryCoords": "Historic Slatington townsite valley: 34.46390, -93.87320",
+        "warning": "Stay out of collapsed test adits and unstable cuts; verify USFS vs. private inholdings along forest roads.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.4238,
+          34.5612
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-30-hickory-nut-mountain-rim-camp",
+        "order": 30,
+        "title": "Hickory Nut Mountain Vista & Rim Camp",
+        "region": "Ouachita National Forest & Winding Stair",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Lake Overlook & Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "1,253-ft ridge overlook above island-dotted Lake Ouachita • Quiet forest-road dispersed camp pads near the summit clearing • Trailhead access to the 45-mi Lake Ouachita Vista Trail (LOViT)",
+        "directions": "From Mount Ida, drive east on US-270 for 13.5 mi (or 21.5 mi west from Hot Springs on US-270) to the signed turnoff for Hickory Nut Mountain Rd (FR 47A) on the north side of the highway. Follow the winding paved-then-gravel ridge road 3.8 mi steadily uphill to the stone overlook clearing and primitive forest camping spots perched above Lake Ouachita.",
+        "notes": "While Lake Ouachita resorts pack full, this 1,253-ft ridge clearing stays peaceful after dark with free dispersed forest-road pads (pack water, check summer fire rules). Watch bald eagles over uninhabited islands or drop onto the 45-mi LOViT trail.",
+        "gearTips": "Haul all water and firewood (primitive USFS dispersed site), wind-resistant tent stakes, and binoculars for eagles.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.67028,
+          34.03222
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-31-crater-of-diamonds-volcanic-pipe",
+        "order": 31,
+        "title": "Crater of Diamonds Volcanic Pipe",
+        "region": "Crater & Southwest Mine & Spring Country",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Pipe Rockhounding",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Only public diamond-bearing volcanic pipe where finders keep gems • Best surface hunting after plowing & heavy rain • Diamonds, jasper & amethyst",
+        "directions": "From Murfreesboro (AR-26/AR-27), drive 2.0 mi southeast on AR-301 directly to the Crater of Diamonds State Park entrance and walk out onto the plowed 37.5-acre Prairie Creek volcanic search field (day admission fee applies; check park hours and plowing schedule).",
+        "notes": "Skip blind summer digging in the shadeless 37.5-acre gumbo field (hand tools only, hydrate in heat)—regulars wait for 2+ inches of rain after plowing, then hit East Drain and Pig Pen at opening bell to spot washed-clean diamonds.",
+        "gearTips": "Mud boots (wet lamproite clay clings like cement), dual-mesh saruca sifting screens, 5-gallon bucket, kneeling pad, wide-brim hat, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.60805,
+          34.50406
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-32-crystal-vista-public-quartz-dig",
+        "order": 32,
+        "title": "Crystal Vista Public Quartz Dig",
+        "region": "Crater & Southwest Mine & Spring Country",
+        "category": "SCENIC",
+        "categoryLabel": "Public Quartz Rockhounding",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Free public Ouachita NF quartz crystal dig atop Gardner Mountain • Crystal Mountain sandstone veins exposed across the hilltop • DIY hand-tool alternative to paid commercial mines",
+        "directions": "From Mount Ida, drive south on AR-27 for 6.2 mi (or 2.1 mi north of Norman on AR-27) and turn east onto gravel FR 177 (Crystal Park Rd). Follow FR 177 for 3.6 mi past the Collier Springs turnoff to the signed Crystal Vista parking area. Hike 0.5 mi uphill along the old mine haul road to the exposed hilltop quartz dig area on Gardner Mountain.",
+        "notes": "Skip paid Mount Ida buckets at this free Ouachita NF hilltop dig (personal hand-tools only; never undercut clay banks). Work red clay pockets with a screwdriver and cultivator right after heavy rain washes clear quartz points and clusters loose.",
+        "gearTips": "Hand trowel, small rock hammer, safety glasses, thick gloves, bucket, newspaper for wrapping clusters, and water to rinse red clay.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.5925,
+          34.48361
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-33-collier-springs-ccc-artesian-spring",
+        "order": 33,
+        "title": "Collier Springs CCC Artesian Springhouse",
+        "region": "Crater & Southwest Mine & Spring Country",
+        "category": "SCENIC",
+        "categoryLabel": "Artesian Spring & CCC Shelter",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold mountain spring inside a 1939 CCC native-stone springhouse • Quiet forest hollow 2 mi down FR 177 from Crystal Vista • Depression-era stone picnic tables and hearth",
+        "directions": "From Norman, take AR-27 north for 2.1 mi (or 6.2 mi south from Mount Ida on AR-27) and turn east onto gravel FR 177. Continue 3.4 mi along FR 177 past pine ridges and turn right at the wooden Collier Springs Picnic Area sign into the shady hollow parking loop.",
+        "notes": "Built by the CCC in 1939 over a cold mountain spring long used by Caddo travelers and settlers (filter untreated spring water per your comfort). Locals haul glass jugs down dusty FR 177 and rinse off red clay after digging quartz at Crystal Vista.",
+        "gearTips": "Clean water jugs (filter or treat untreated natural spring water per your preference), lunch gear, and bug spray in summer.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.2276,
+          34.3214
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-34-cossatot-falls-novaculite-gorge",
+        "order": 34,
+        "title": "Cossatot Falls & Novaculite Gorge",
+        "region": "Crater & Southwest Mine & Spring Country",
+        "category": "WATERFALL",
+        "categoryLabel": "Whitewater Gorge & Rapids",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Cossatot River dropping 40 ft over sharp tilted novaculite ledges • Most technical Class IV–V whitewater gorge in the Mid-South • 12.4-mi Cossatot River Corridor backcountry trail",
+        "directions": "From Wickes (US-71), drive east on AR-246 for 10.0 mi to the Brushy Creek bridge (northern trailhead: 34.37940, -94.23710), or from Umpire (US-278) drive west on US-278 for 7.0 mi and follow signed gravel park roads north 5.5 mi past the Visitor Center to the Cossatot Falls parking overlook and riverside scrambling trails.",
+        "notes": "Loosely meaning 'skull crusher' in Caddo, this upturned novaculite canyon roars with expert boaters running Washing Machine and Shoulder Snapper after spring storms, then mellows into sunlit clear canyon swimming holes by early fall.",
+        "gearTips": "Sticky-sole water shoes for sharp tilted novaculite slabs, dry bag, trekking poles for the 12.4-mi Corridor Trail, and offline topo maps.",
+        "secondaryCoords": "AR-246 Brushy Creek Corridor TH: 34.37940, -94.23710",
+        "warning": "Lethal Class IV–V hydraulics and undercut ledges—never wade or swim near the falls above 3.0 ft gauge.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.0495,
+          34.5186
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-37-happy-hollow-cold-artesian-spring",
+        "order": 37,
+        "title": "Happy Hollow Cold Artesian Jug Spring",
+        "region": "Crater & Southwest Mine & Spring Country",
+        "category": "SCENIC",
+        "categoryLabel": "Roadside Artesian Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Free-flowing 62°F cold artesian spring inside Hot Springs National Park • Historic 'Magnesia Spring' multi-spout jug fountain • Trailhead link to North Mountain and Goat Rock trails",
+        "directions": "From Central Avenue (AR-7) in Hot Springs, turn east onto Fountain Street right beside the park corridor and drive 0.3 mi up the shaded hollow to the Happy Hollow Cold Spring jug fountain and pull-in parking lane on the southeast flank of North Mountain.",
+        "notes": "Skip Bathhouse Row gift shops and join locals filling 5-gallon jugs at this NPS-tested 62°F fracture-aquifer fountain (step aside between jugs on narrow Fountain St). Crisp camp-coffee water right by North Mountain and Goat Rock trails.",
+        "gearTips": "Clean wide-mouth jugs or carboys, plus trail shoes if climbing Goat Rock Trail to see ancient Native American novaculite quarry pits.",
+        "secondaryCoords": "Goat Rock & Novaculite Quarry TH: 34.52741, -93.04034",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.05889,
+          33.76611
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-38-white-cliffs-chalk-bluffs",
+        "order": 38,
+        "title": "White Cliffs Chalk Bluffs Natural Area",
+        "region": "Crater & Southwest Mine & Spring Country",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cretaceous Chalk Bluffs",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft bright-white Annona Chalk cliffs above the Little River • Cretaceous marine fossil beds and 1890s lime-cement town ruins • Quiet USACE riverside camp beside Millwood Lake backwaters",
+        "directions": "From Ashdown (US-71), drive north on US-71 for 8.5 mi to Wilton, turn east onto AR-234 for 3.5 mi, then head east/south to Brownstown and turn south onto AR-317. Drive 4.0 mi south on AR-317 directly to the White Cliffs Natural Area parking lot and adjacent USACE White Cliffs Campground overlooking the Little River.",
+        "notes": "Bright-white Cretaceous sea-floor cliffs drop straight to the Little River, packed with 80-million-year-old Exogyra fossil oysters and rare glade plants. Stroll the blufftop past 1890s Portland cement town ruins beside a quiet USACE camp.",
+        "gearTips": "Binoculars for osprey and alligators along the Little River, sturdy boots for chalky trails, and bug spray for Millwood mosquitoes.",
+        "secondaryCoords": "",
+        "warning": "Crumbly 100-ft chalk bluff edges shear off suddenly—stay well back; zero fossil or plant collecting.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.29826,
+          34.89039
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-39-bayou-deview-cypress-water-trail",
+        "order": 39,
+        "title": "Bayou DeView Old-Growth Cypress Water Trail",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Ancient Cypress Paddle Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "15.2-mi flooded-timber canoe route through 1,000-year-old cypress and tupelo • Site of the 2004 Ivory-billed Woodpecker search area • Primitive swamp-edge camping at Hickson Lake in Dagmar WMA",
+        "directions": "From Brinkley (I-40 Exit 216), drive west on US-70 for 5.0 mi across the Cache River, turn north onto gravel Dagmar WMA refuge roads following signs to Hickson Lake Access and Primitive Campground (or launch further north at Benson Creek Access: 34.93569, -91.24092). Follow the blue AGFC trail markers nailed to cypress trunks southward through flooded bottomlands toward Robe Bayou and Apple Lake.",
+        "notes": "Thousand-year-old bald cypress and fluted tupelos tower 100 ft over blackwater in the Delta 'Big Woods' where barred owls call at noon. Launch when the Morton gauge sits 14–18 ft (below 13 means logjams; above 20 gets pushy).",
+        "gearTips": "12–14 ft kayak or canoe for tight cypress turns, offline GPS/Avenza map, compass, dry bag, spare paddle, and high-DEET bug spray.",
+        "secondaryCoords": "Benson Creek Northern Launch: 34.93569, -91.24092",
+        "warning": "Flooded timber hides the channel—follow blue AGFC markers with GPS; heavy Nov–Jan hunting (wear orange).",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.16984,
+          34.09927
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-40-white-river-nwr-jacks-bay",
+        "order": 40,
+        "title": "White River NWR — Jack's Bay Primitive Camp",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Swamp Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Largest bottomland hardwood tract in the Mississippi Flyway • Dense native black bears & cypress oxbows • Levee camp at moderate river stages",
+        "directions": "From DeWitt, drive southeast on AR-152 for 15.0 mi through Tichnor to the southern entrance of Dale Bumpers White River National Wildlife Refuge. Follow refuge gravel roads east roughly 5.5 mi past bottomland sloughs to the primitive Jack's Bay Campground and oxbow boat ramp (annual refuge Public Use Permit required for camping and fishing).",
+        "notes": "Spanning 160,000 acres along 90 miles of lower White River, this refuge saved Arkansas's last native black bears. Launch from Jack's Bay into glassy cypress oxbows where barred owls and coyotes chorus all night.",
+        "gearTips": "Annual White River NWR Public Use Permit ($20 via USFWS), bear-proof food storage/locked cooler, high-clearance vehicle for muddy levee roads, and tick/mosquito gear.",
+        "secondaryCoords": "",
+        "warning": "Refuge roads flood and close in high river stages—check St. Charles gauge/USFWS alerts; hunting Oct–Jan.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.05325,
+          34.64568
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-41-louisiana-purchase-swamp-initial-point",
+        "order": 41,
+        "title": "Louisiana Purchase 1815 Swamp Benchmark",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Survey Monument",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "1815 initial survey point for the entire Louisiana Purchase • Granite monument inside a 37.5-acre remnant headwater cypress swamp • 950-ft elevated boardwalk over blackwater",
+        "directions": "From Brinkley (I-40 Exit 216), drive south on US-49 for 20.5 mi through Fargo and Blackton, then turn east onto paved AR-362 for 2.0 mi directly to the small dead-end gravel lot at Louisiana Purchase Historic State Park (junction of Monroe, Lee, and Phillips counties). Walk the 950-ft elevated wooden boardwalk straight into the dense cypress-tupelo swamp to the granite monument.",
+        "notes": "In Oct 1815 federal surveyors waded waist-deep cane swamp with iron chains to mark this baseline corner—every land deed from Arkansas to North Dakota ties back here. A 950-ft boardwalk preserves a pocket of old-growth swamp amid soybean fields.",
+        "gearTips": "Bug spray (heavy Delta mosquitoes May–October) and binoculars for prothonotary warblers and water moccasins basking on cypress logs.",
+        "secondaryCoords": "Boardwalk trailhead parking: 34.64557, -91.05357",
+        "warning": "Cottonmouths regularly bask beside and occasionally on the elevated boardwalk—watch your step and stay on deck.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.16368,
+          36.47852
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-42-chalk-bluff-crowleys-ridge-overlook",
+        "order": 42,
+        "title": "Chalk Bluff Overlook (Crowley's Ridge)",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "OVERLOOK",
+        "categoryLabel": "Loess Bluff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Northernmost overlook of Crowley's Ridge above the St. Francis River • Pale Pleistocene clay-and-silt bluffs on the AR–MO border valley • 1863 Civil War skirmish ridge with quiet ravine trails",
+        "directions": "From Piggott, take US-62 east 6.5 mi to the small town of St. Francis, turn north/west onto Clay CR 341 for 1.5 mi, then turn right (north) onto gravel/paved CR 347 for 1.5 mi straight to the Chalk Bluff Natural Area trailhead and Civil War battlefield overlook.",
+        "notes": "Crowley's Ridge rises 200 ft of windblown loess out of the flat Delta. At its north tip where an 1863 Civil War skirmish unfolded, wooden steps drop past pale clay walls and creek-worn petrified wood (look only, watch eroded bluff edges).",
+        "gearTips": "Hiking shoes for steep wooden steps on the loess bluff, binoculars, and bug spray.",
+        "secondaryCoords": "Chalk Bluff Natural Area southern ridge: 36.47200, -90.16149",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.71884,
+          35.16336
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-43-old-military-road-trail-of-tears",
+        "order": 43,
+        "title": "Old Military Road Sunken Ruts (Trail of Tears)",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Sunken Road",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "10–15 ft sunken wagon trench worn into Crowley's Ridge loess • Longest intact 1820s Military Road stretch • 1830s Trail of Tears corridor",
+        "directions": "From Wynne, drive south on AR-1 for 6.5 mi, then turn east onto AR-284 for 4.5 mi into Village Creek State Park. Continue past the visitor center to the signed Military Road Trailhead along the wooded crest of Crowley's Ridge and walk the quiet 2.2-mi corridor straight inside the sunken roadbed.",
+        "notes": "Iron-rimmed supply wagons and thousands of displaced Choctaw, Creek, and Cherokee travelers wore this narrow trench 10–15 ft deep into soft glacial loess. Strolling between mossy earthen walls under tall beeches (slick clay after rain) is sobering.",
+        "gearTips": "Hiking boots (wet loess clay gets slick as grease), tick spray, and water.",
+        "secondaryCoords": "Trail of Tears historic marker: 35.15272, -90.71937",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.70167,
+          35.21889
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-44-wittsburg-steamboat-ghost-town",
+        "order": 44,
+        "title": "Wittsburg Antebellum Steamboat Ghost Town",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Delta River Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 44",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1848–1880s steamboat port ghost town at the foot of Crowley's Ridge • Original Cross County seat bypassed by the railroad in 1882 • Hilltop pioneer cemetery and quiet St. Francis River bottomlands",
+        "directions": "From Wynne, take US-64 east for 4.5 mi toward Crowley's Ridge, then turn south/east onto AR-163 following it to its quiet dead-end terminus along the St. Francis River valley at Wittsburg. Park strictly along public road shoulders near the historic cemetery and public river access corridors without entering fenced private pasture.",
+        "notes": "Before the Iron Mountain Railroad skipped it in 1882, Wittsburg thrived as a 1,000-person cotton steamboat port and original Cross County seat. Kudzu swallowed the docks within 20 years, leaving weathered 1800s hilltop graves above the St. Francis.",
+        "gearTips": "Offline parcel boundaries, sturdy boots, and bug spray.",
+        "secondaryCoords": "",
+        "warning": "Mixed public roads and private farmland—stay strictly on public corridors, open cemetery, and river access.",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.61288,
+          34.59955
+        ]
+      },
+      "properties": {
+        "id": "ar-ag-45-st-francis-nf-storm-creek-bluffs",
+        "order": 45,
+        "title": "St. Francis NF — Storm Creek & Loess Bluffs",
+        "region": "Crowley's Ridge, Delta & Cache Swamps",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "National Forest Bluffs & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Only National Forest bordering the Mississippi River • Old-growth beech loess ravines along FR 1900 • Storm Creek Lake camping & cypress paddling",
+        "directions": "From Marianna, drive southeast on AR-44 for 11.5 mi past Mississippi River State Park Headquarters to gravel FR 1900 (St. Francis Scenic Byway / Ridge Rd). Turn south onto winding FR 1900 along the crest of Crowley's Ridge for 9.5 mi past Bear Creek Lake (34.71275, -90.70158) and high river-valley overlooks to Storm Creek Lake Campground and trailhead.",
+        "notes": "At 22,600 acres, this quirky miniature National Forest drops steep loess beech and magnolia ridges straight into the Mississippi floodplain. Cruise gravel FR 1900 south toward Helena (slick when wet) for quiet bluff pullouts and lakeside camping.",
+        "gearTips": "Kayak or canoe for Storm Creek Lake cypress coves, offline MVUM map for FR 1900/1901 spurs, and heavy tick/mosquito spray.",
+        "secondaryCoords": "Bear Creek Lake Beech Point: 34.71275, -90.70158",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arkansas)",
+        "stateCode": "ar"
+      }
+    }
+  ]
+}

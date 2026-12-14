@@ -1,0 +1,1440 @@
+{
+  "type": "FeatureCollection",
+  "name": "ut_adventure_guide",
+  "metadata": {
+    "title": "Outland Utah Adventure Guide",
+    "stateCode": "ut",
+    "pinCount": 49,
+    "source": "Outland Backcountry Research — Utah",
+    "regions": [
+      "San Rafael Swell",
+      "Grand Staircase / Escalante / Henry Mtns",
+      "Moab / La Sal / Bears Ears",
+      "West Desert / Deep Creek / Dugway",
+      "Uinta Mountains / Wasatch Back"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.77016,
+          39.13497
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-01-wedge-overlook",
+        "order": 1,
+        "title": "Wedge Overlook (Little Grand Canyon)",
+        "region": "San Rafael Swell",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Rim Overlook & Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "1,200-ft sandstone drop over San Rafael River • Free rim-edge BLM juniper camps • Utah's Little Grand Canyon",
+        "directions": "From Castle Dale on UT-10, head east on Emery County Road 401 (Green River Cutoff / Buckhorn Draw Rd) for 13.5 mi, then turn right (south) onto signed Wedge Road (BLM 405). Follow graded dirt BLM 405 south for 10.2 mi across sagebrush benchland to the canyon rim, where signed dispersed camp spurs trace the cliff edge.",
+        "notes": "Carved through glowing sandstone layers with a fraction of national-park traffic, the Wedge packs serious big-wall drama. Camp along western rim spurs for clear Window Blind Peak sightlines and deep dark skies.",
+        "gearTips": "Any 2WD vehicle handles dry graded dirt (4WD needed in wet clay); bring heavy tent stakes for rim winds, extra drinking water, and a camp shovel.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 1,200-ft drops border camp loops—watch kids and dogs, skip clay spurs in storms.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.69361,
+          39.12361
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-02-buckhorn-wash-swinging-bridge",
+        "order": 2,
+        "title": "Buckhorn Wash Pictographs & Swinging Bridge",
+        "region": "San Rafael Swell",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Rock Art & CCC Bridge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "130-ft Barrier Canyon pictograph wall (2,000+ yr) • 1937 CCC timber Swinging Bridge • Matt Warner outlaw rock",
+        "directions": "From Castle Dale on UT-10, drive east on Buckhorn Draw Road (Emery County Road 332) for 28.5 mi as the road drops into the red-walled gorge; the signed BLM Buckhorn Wash Pictograph Panel pullout sits directly on the left cliff wall. Continue 3.8 mi south down Buckhorn Draw to the San Rafael River, the preserved 1937 CCC Swinging Bridge, and the free riverside camp.",
+        "notes": "Tall, armless Archaic figures and bighorn sheep span a restored Wingate wall 3.8 miles north of the creaking 1937 Swinging Bridge (the sole auto bridge until 1990). Stay behind the rail off rock art and skip Buckhorn Draw in monsoons.",
+        "gearTips": "Standard passenger vehicle works on dry graded gravel; pack binoculars for high cliff details, polarizing sunglasses, and extra fuel from Huntington or Green River.",
+        "secondaryCoords": "Historic 1937 Swinging Bridge: 39.08111, -110.66738",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.42417,
+          38.94139
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-03-black-dragon-canyon",
+        "order": 3,
+        "title": "Black Dragon Canyon Pictographs",
+        "region": "San Rafael Swell",
+        "category": "SCENIC",
+        "categoryLabel": "4WD Gorge & Barrier Canyon Art",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Dark-ochre Barrier Canyon panel in a reef gorge • Rough 4WD wash right off I-70 • Shaded limestone alcoves",
+        "directions": "From I-70 Exit 149 (10 mi west of Green River), turn north off the exit ramp onto the dirt road paralleling the westbound lanes for 1.8 mi to the signed Black Dragon Canyon wash entrance on the right. Drive 1.2 mi west up the sandy, rocky wash—crossing boulder ledges that require high-clearance 4WD—to the walk-in trailhead kiosk, then hike 0.2 mi up the left canyon wall to the pictograph alcove.",
+        "notes": "Nicknamed a 'winged dragon,' pigment analysis revealed five tall Barrier Canyon figures and bighorn sheep standing shoulder to shoulder. High-clearance 4x4s can push past the art up Black Dragon Wash toward Jackass Benches.",
+        "gearTips": "High-clearance 4WD to drive the wash (2WD rigs can park near the highway entrance and hike 2.8 mi RT), sturdy boots, binoculars, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "4WD wash flash-floods in storms; stay on designated BLM Swell TMP tracks, don't touch art.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8225,
+          38.5766
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-04-ding-and-dang-canyons",
+        "order": 4,
+        "title": "Ding & Dang Slot Canyons",
+        "region": "San Rafael Swell",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Squeeze Slot Canyon Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Scrappier 5.5-mi double-slot loop by Little Wild Horse • Chockstone scrambles • Open San Rafael Reef ridge",
+        "directions": "From UT-24 (24 mi south of I-70), turn west onto Temple Mountain Road (signed for Goblin Valley) for 5.2 mi, turn left toward Goblin Valley State Park for 5.6 mi, then turn right onto unpaved Wild Horse Road past the Little Wild Horse lot. Continue 1.2 mi west on bumpy gravel to the unsigned Ding & Dang dirt pullout on the right; hike north up the sandy wash 0.8 mi to the fork (up Ding on the right, down Dang on the left).",
+        "notes": "While crowds pack Little Wild Horse next door, Dang's 8-to-12-ft dryfalls keep this loop delightfully quiet. Hike counter-clockwise (up Ding, down Dang) and bring 30 feet of webbing to hand-line packs down the biggest drop.",
+        "gearTips": "Sticky-rubber approach shoes, 30 ft of 1-inch webbing or lightweight handline, slim daypack that survives sandstone scraping, 3 liters of water, and headlamp.",
+        "secondaryCoords": "Ding & Dang wash fork: 38.58000, -110.83556",
+        "warning": "Deadly flash-flood slot with no escape—skip if rain threatens Swell; cold post-storm pools.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.6818,
+          38.6886
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-05-temple-mountain-uranium-mines",
+        "order": 5,
+        "title": "Temple Mountain Uranium Mines & Camp",
+        "region": "San Rafael Swell",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Uranium Mining Camp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "1914–1950s radium & uranium cliffs • Supplied Marie Curie's ore & Cold War yellowcake • Free BLM camp loops",
+        "directions": "From UT-24 (24 mi south of I-70), turn west onto paved Temple Mountain Road for 5.2 mi, continuing straight past the Goblin Valley turnoff as pavement turns to graded gravel heading into the sandstone spires of Temple Mountain. Follow the main dirt loop 3.5 mi into the south flank mining bench, passing stone dugout ruins, gated adits, and free BLM campsites.",
+        "notes": "Miners hauled yellow carnotite ore from petrified-log channels here in 1914 for radium research before driving hundreds of Cold War tunnels. Camp quietly beneath red fins and view stone dugouts and ore chutes from outside.",
+        "gearTips": "High-clearance 2WD/AWD for gravel loops, sturdy boots, binoculars for cliffside workings, and offline BLM maps (good jump-off for Behind the Reef Road).",
+        "secondaryCoords": "",
+        "warning": "Never enter uranium tunnels or climb bins—radon, rotten timber, shafts, and radiation remain.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.1354,
+          38.9383
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-06-crystal-geyser-green-river",
+        "order": 6,
+        "title": "Crystal Geyser (Green River)",
+        "region": "San Rafael Swell",
+        "category": "SCENIC",
+        "categoryLabel": "Cold-Water CO2 Geyser",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Bright orange travertine from a cold CO2 geyser • 1935 oil-test bore along Green River • Free riverside BLM camps",
+        "directions": "From I-70 Exit 164 (east side of Green River, UT), drive south on Airport Road / County Road 175 for 1.1 mi and turn right onto signed Crystal Geyser Road (BLM 1043). Follow the rough, washboard dirt-and-rock road south and west along the Green River benches for 4.8 mi to the orange mineral mound and riverside parking flats right beside the bubbling pipe.",
+        "notes": "Wildcatters drilling for oil in 1935 tapped pressurized CO2 instead. Vandals clogged the bore so big bursts run 8–24 hours apart, yet the bubbling terraces still shine—never toss rocks in, watch slick river edges, skip wet clay.",
+        "gearTips": "High-clearance vehicle for rocky dips near the end of BLM 1043, camera, camp chair to wait for a surge, and extra water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.95732,
+          38.56861
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-07-hidden-splendor-muddy-creek",
+        "order": 7,
+        "title": "Hidden Splendor Airstrip & Muddy Creek Chute",
+        "region": "San Rafael Swell",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Airstrip & Slot Gorge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1950s uranium dirt airstrip over Muddy Creek • Trailhead to 8-mi wadeable Chute slot • 25 mi into the Swell",
+        "directions": "From UT-24 (24 mi south of I-70), drive west on Temple Mountain Rd 5.2 mi, turn left toward Goblin Valley 5.6 mi, then turn right onto Wild Horse Rd past Little Wild Horse. Continue 2.5 mi west past Ding & Dang, bear right onto Behind the Reef / Hidden Splendor Road (BLM 1014), and follow rugged dirt-and-slickrock track 16.5 mi west past Tomsich Butte to the cleared mesa airstrip and Muddy Creek rim camps.",
+        "notes": "Graded in 1954 to fly out Delta Mine uranium ore, Hidden Splendor remains an active bush-plane strip (keep vehicles and tents off the runway). Drop behind the strip to wade Muddy Creek's quiet, water-carved Chute.",
+        "gearTips": "High-clearance 4WD with good spare tire and full fuel tank from Hanksville or Green River, neoprene socks and wading shoes for Muddy Creek, drybag, and offline topo maps.",
+        "secondaryCoords": "Hidden Splendor Trailhead parking: 38.56658, -110.95943",
+        "warning": "Active 4WD backcountry airstrip—stay off runway; Muddy Creek flash-floods violently in rain.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.80694,
+          38.83611
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-08-swaseys-cabin-eagle-canyon",
+        "order": 8,
+        "title": "Swasey's Cabin & Eagle Canyon Arch",
+        "region": "San Rafael Swell",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Outlaw Cabin & 4WD Canyon Arch",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Intact 1921 cowboy juniper cabin • 150-ft freestanding arch down 4WD wash • Passes under I-70 canyon bridges",
+        "directions": "From I-70 Exit 116 (Moore Cutoff, 44 mi west of Green River), turn south onto paved/gravel Emery County Road 803 (Head of Sinbad Rd) for 5.2 mi, then turn left onto signed Swasey's Cabin Road (BLM 7011) for 2.1 mi to the log cabin and icebox cave. From the cabin, capable 4WD rigs drop 1.8 mi west into Eagle Canyon wash (BLM 7015) to Eagle Canyon Arch.",
+        "notes": "Cowboy Joe Swasey ran Swell cattle—and reportedly traded horses with Butch Cassidy—storing food in cool 'Joe's Icebox' behind this one-room cabin. Two miles west down Eagle Canyon wash, a huge 150-ft sandstone arch spans the bench.",
+        "gearTips": "High-clearance 2WD reaches Swasey's Cabin on dry gravel; true 4WD with solid clearance and sidewalls required to drive Eagle Canyon wash (or hike 3.5 mi RT from the cabin).",
+        "secondaryCoords": "Eagle Canyon Arch (USGS GNIS): 38.84858, -110.83350",
+        "warning": "4WD BLM wash—stay strictly on marked route (side spurs closed), skip in rain, respect cabin.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.19806,
+          38.90306
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-09-rochester-rock-art-panel",
+        "order": 9,
+        "title": "Rochester Rock Art Panel",
+        "region": "San Rafael Swell",
+        "category": "SCENIC",
+        "categoryLabel": "Fremont Rainbow Petroglyph Panel",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "100+ Fremont carvings under a rainbow arc • Juniper mesa over Muddy Creek gorge • Toothed beasts & bighorns",
+        "directions": "From Ferron on UT-10, drive south 7.4 mi to Moore Road (just north of Emery) and turn left (east) toward Moore for 2.4 mi; keep straight/right onto signed Rochester Panel dirt road (Emery County Road 804) for 3.2 mi across rolling flats to the BLM trailhead lot. Hike 0.5 mi south along the rocky sandstone ridge to the large cliff boulder covered in petroglyphs.",
+        "notes": "One of Utah's wildest rock-art panels packs horned serpents, bighorn sheep, and a toothed beast beneath a carved rainbow. Hit morning sun on the southeast face for crisp views across the Swell—stay strictly behind protective rails.",
+        "gearTips": "Standard vehicle handles dry gravel (clay gets slick after rain); pack a telephoto lens or binoculars, sun hat, and sturdy shoes for rocky trail steps.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.91324,
+          38.80387
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-10-copper-globe-mine",
+        "order": 10,
+        "title": "Copper Globe Mine & Smelter Ruins",
+        "region": "San Rafael Swell",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Copper Smelter",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Stabilized 1902 stone copper smelter & ore chute • Green malachite veins in sandstone • Remote southern Swell 4WD",
+        "directions": "From I-70 Exit 116 (Moore Cutoff), drive south on Emery County Road 803 (Head of Sinbad Rd) for 8.6 mi, then turn right (west) onto signed Copper Globe Road (BLM 7012 / Cat Canyon approach). Follow rough, sandy, ledge-studded 4WD track 9.2 mi southwest through red-rock mesas and juniper draws to the fenced smelter furnace, log cabin ruins, and copper-stained tailings.",
+        "notes": "Prospectors hauled brick-and-iron smelting gear into this dry corner around 1900 to cook malachite-stained sandstone until water shortages ended it. BLM stabilized the timber hoist frame and stone furnace right in the open desert.",
+        "gearTips": "High-clearance 4WD with solid tires, full spare, plenty of water, camera, and offline BLM MVUM maps (links into Justensen Flats and Devil's Racetrack).",
+        "secondaryCoords": "",
+        "warning": "Stay outside fenced shafts/adits, keep 4WD on BLM Swell TMP corridors, and leave relics.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.45194,
+          37.855
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-11-upper-calf-creek-falls",
+        "order": 11,
+        "title": "Upper Calf Creek Falls",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "WATERFALL",
+        "categoryLabel": "Slickrock Canyon Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "88-ft desert waterfall & clear swim bowl • Sun-warmed slickrock pools right above drop • Fraction of Lower crowds",
+        "directions": "From Escalante, drive east on UT-12 for 20.5 mi (crossing the Hogback ridge toward Boulder) and watch sharply right between mileposts 80 and 81 for an unmarked dirt spur pulling west onto the mesa rim. Drive 0.1 mi to the small boulder-lined trailhead lot, then follow rock cairns 1.0 mi steeply down Navajo slickrock slabs (550 ft drop) to the shaded plunge pool and upper wading shelf.",
+        "notes": "While buses pack Lower Calf Creek down-canyon, most drivers miss this unmarked Highway 12 pullout. Take the faint left slickrock spur before the final drop to lounge in warm upper wading pools just above the 88-ft cliff lip.",
+        "gearTips": "Sticky-rubber hiking shoes for the steep slickrock descent, swimsuit, quick-dry towel, 2+ liters of water for the hot climb back up, and sun hat.",
+        "secondaryCoords": "Unmarked UT-12 trailhead lot: 37.85920, -111.43780",
+        "warning": "Wet sandstone by upper pools turns ice-slick right beside an 88-ft drop; watch flash floods.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.41722,
+          37.66083
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-12-zebra-slot-canyon",
+        "order": 12,
+        "title": "Zebra Slot Canyon",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "SCENIC",
+        "categoryLabel": "Striped Sandstone Slot",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Pink & magenta striped shoulder-wide sandstone slot • Often holds cold waist-deep water • Pairs with Tunnel Slot",
+        "directions": "From Escalante, drive east on UT-12 for 5.0 mi and turn right (south) onto Hole-in-the-Rock Road (BLM 200). Drive 7.8 mi down the washboard gravel road to the signed Zebra Slot Trailhead lot on the left (east). Cross the fence stile and hike 2.6 mi east down Halfway Hollow sandy wash, turning left up Harris Wash and immediately left again into the narrow striped mouth of Zebra Slot.",
+        "notes": "Groundwater iron banding painted wavy pink-and-cream stripes down this tight Navajo crack that dead-ends at a jammed boulder after a quarter-mile. Midday sun (11 AM–1 PM) drops bright light straight down onto the bands.",
+        "gearTips": "Neoprene socks and drainable wading shoes (slot often holds cold thigh-to-waist-deep water), trekking poles, drybag for camera, and 3 liters of water.",
+        "secondaryCoords": "Zebra Slot Trailhead (Hole-in-the-Rock Rd): 37.63950, -111.44560",
+        "warning": "Zero high ground inside 18-in flash-flood crack—skip under Escalante storm threat; check depth.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.31583,
+          37.683
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-13-cosmic-ashtray",
+        "order": 13,
+        "title": "Cosmic Ashtray (The Volcano)",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "SCENIC",
+        "categoryLabel": "Off-Trail Slickrock Caldera",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "200-ft sunken slickrock bowl with orange sand cone • Off-trail Escalante dome navigation • Off Old Sheffield Rd",
+        "directions": "From Escalante, drive east on UT-12 for 11.2 mi (past the Escalante River bridge) and turn right (south) onto Old Sheffield Road (BLM 250 / Spencer Flat Rd). Follow rough, sandy 4WD track 7.1 mi southeast to the informal Harris Wash bench parking pullout (requires high-clearance 4WD for deep sand). Hike ~4.2 mi cross-country southeast using GPS across white Navajo sandstone domes to the crater rim.",
+        "notes": "Locally called 'The Volcano,' wind and rain hollowed a pale Navajo sandstone pit leaving a sharp cone of burnt-orange sand dead-center. With zero signs or trail, pack an offline GPS track and spot sparse cairns across white domes.",
+        "gearTips": "High-clearance 4WD for deep sand on Old Sheffield Rd, offline GPS track plus backup battery, 4+ liters of water (zero shade), grippy approach shoes, and sun protection.",
+        "secondaryCoords": "Old Sheffield Rd informal parking: 37.71028, -111.35750",
+        "warning": "4WD approach, no trail or cell—easy to get lost (skip summer heat); don't slide into bowl.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.8882,
+          37.25138
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-14-hole-in-the-rock-notch",
+        "order": 14,
+        "title": "Hole-in-the-Rock Pioneer Crevasse",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic 1879 Pioneer Notch",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,200-ft cleft blasted in winter 1879 • 250 pioneers lowered 83 wagons down 45° rock • 57-mi desert dead-end",
+        "directions": "From Escalante, drive east on UT-12 for 5.0 mi and turn right (south) onto Hole-in-the-Rock Road (BLM 200). Grind south for 57.0 miles along Fiftymile Mountain—washboard gravel for 48 miles transitioning into rough, tilted Navajo slickrock ledges requiring high-clearance 4WD for the final 7 miles—to the turnaround at the rim above the Glen Canyon cleft.",
+        "notes": "In winter 1879–80, pioneer crews blasted this narrow sandstone crack wide enough to lower 83 heavy wagons toward the Colorado—iron peg holes and powder scars still mark the walls along the steep 0.75-mi hike to Lake Powell.",
+        "gearTips": "High-clearance 4WD with heavy-duty tires (full spare mandatory—tow bills top $1,500), full gas tank in Escalante (114 mi round-trip), sturdy boots, and plenty of water.",
+        "secondaryCoords": "End-of-Road Turnaround Lot: 37.25639, -110.90028",
+        "warning": "Zero water or cell for 57 mi; final 7 miles cross rough 4WD slickrock, wet clay locks tires.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.3646,
+          37.0589
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-15-alstrom-point",
+        "order": 15,
+        "title": "Alstrom Point (Lake Powell Rim)",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote 4WD Lake Powell Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1,000-ft rim hanging over Gunsight & Padre Bays • Free Glen Canyon slickrock camps • 25-mi sand & rock 4WD",
+        "directions": "From Big Water on US-89 (17 mi northwest of Page, AZ), turn north onto Ethan Allen Rd / Smoky Mountain Road (BLM 300) for 1.5 mi, then bear right onto Romana Mesa Road (BLM 340). Follow BLM 340 east for 16.5 mi across sandy washes and bentonite hills to the signed Alstrom Point spur on the right, then crawl 6.5 mi south over steep sandstone ledges (high-clearance 4WD required) to the cliff tip.",
+        "notes": "Flat sandstone benches at Alstrom Point drop 1,000 feet above Lake Powell's flooded bays facing Navajo Mountain. Tilted rock ledges on the final two miles filter out soft-roaders, leaving peaceful cliffside camps well spaced apart.",
+        "gearTips": "High-clearance 4WD with sturdy sidewalls and full spare, extra water (zero water on mesa), wind-resistant tent or roof-top setup, leveling blocks, and offline GPS maps.",
+        "secondaryCoords": "",
+        "warning": "4WD Romana clay locks tires in rain; unfenced 1,000-ft drops, Glen Canyon requires wag bags.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.94917,
+          37.24833
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-16-paria-ghost-town-badlands",
+        "order": 16,
+        "title": "Paria Ghost Town & Chinle Badlands",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Painted Badlands Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Striped purple & silver Chinle badlands • 1870 ghost town & hilltop pioneer graveyard • Classic Western film locale",
+        "directions": "From Kanab, drive east on US-89 for 31.5 mi (just east of milepost 31) and turn left (north) onto signed Paria Movie Set Road (BLM 585). Follow the graded dirt-and-clay track north for 5.0 mi down into the multicolored badlands of the Paria River valley to the BLM day-use area, pioneer cemetery, and eroded riverbanks of the 1870 Pahreah settlement.",
+        "notes": "Floods emptied this 1870 river camp by 1929 before Hollywood built Western sets here (burned in 2006), leaving glowing bentonite cliffs and the old cemetery. Skip the clay road after even light rain and leave graves and fossils untouched.",
+        "gearTips": "Any 2WD vehicle handles dry dirt (do NOT drive after rain); pack a tripod for late-afternoon badlands light, sturdy shoes for river terraces, and water.",
+        "secondaryCoords": "Paria BLM Day-Use & Movie Set lot: 37.23720, -111.95830",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.81367,
+          38.10883
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-17-mount-ellen-bull-creek-pass",
+        "order": 17,
+        "title": "Mount Ellen & Bull Creek Pass (Henry Mtns)",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "OVERLOOK",
+        "categoryLabel": "11,522-ft Desert Sky-Island Pass",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Last range mapped in the Lower 48 (1869) • Genetically pure free-roaming wild bison • 10,485-ft 4WD desert pass",
+        "directions": "From Hanksville on UT-24, drive south on UT-95 for 7.2 mi and turn right (west) onto signed Sawtooth / Bull Creek Pass Back Country Byway (BLM 1000). Follow dirt BLM roads climbing steadily southwest through pinyon, pine, and aspen for 28.0 mi up to the rocky saddle of Bull Creek Pass (10,485 ft); hike 1.7 mi north up the windswept talus ridge to Mount Ellen's 11,522-ft summit.",
+        "notes": "Cool 11,522-ft alpine air looks straight down over Capitol Reef, Waterpocket Fold, and Canyonlands' Maze. Glass grassy bowls below Bull Creek Pass—roughly 350 wild plains bison roam freely across these unfenced ridges.",
+        "gearTips": "High-clearance 4WD/AWD with solid spare tire, full fuel tank from Hanksville, binoculars for wild bison, warm jacket even in August, and offline BLM maps.",
+        "secondaryCoords": "Bull Creek Pass (10,485 ft): 38.08610, -110.80265 | Sandy Creek West Junction: 38.10500, -111.05611",
+        "warning": "4WD pass snows shut Nov–mid-June; give unpredictable wild bison at least 100 yards of room.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.84816,
+          38.07203
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-18-mcmillan-spring-henry-mtns",
+        "order": 18,
+        "title": "McMillan Spring Alpine Camp (Henry Mtns)",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Sky-Island Pine Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Free shaded pine-and-aspen BLM camp at 8,300 ft • Cool escape above 105°F desert • Base for Mt. Ellen & bison",
+        "directions": "From Hanksville, drive south on UT-95 for 7.2 mi to the signed Bull Creek Pass / Henry Mountains Back Country Byway turnoff on the right, climb ~31 mi over Bull Creek Pass and drop down the western bench—OR approach from UT-24 east of Capitol Reef via Notom-Bullfrog Road south to Sandy Ranch Rd (BLM 1040) and climb 18 mi east up into the timbered slopes of Mount Ellen to signed McMillan Spring Campground.",
+        "notes": "When Moab and Hanksville bake at 105°F, Utah locals climb to McMillan Spring for 75°F pine air, wild turkeys, and bugling fall elk. Ten free BLM sites sit minutes below 1890s gold tracks climbing into Bromide Basin.",
+        "gearTips": "High-clearance AWD/4WD for steep gravel switchbacks, cold-night sleeping bag, extra fuel (no gas within 45+ miles), and water filter if pulling from mountain springs.",
+        "secondaryCoords": "",
+        "warning": "4WD access snow-closes roughly Nov–late May; carry recovery gear and water—virtually no cell.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.83794,
+          38.45161
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-19-moonscape-overlook-skyline-rim",
+        "order": 19,
+        "title": "Moonscape Overlook (Skyline Rim)",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "OVERLOOK",
+        "categoryLabel": "Shale Badlands Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Razor-sharp Mancos Shale badlands 500 ft below • Sunrise view of Factory Butte • Free established rim camps",
+        "directions": "From Hanksville, drive west on UT-24 toward Capitol Reef for 12.2 mi (just west of Factory Butte's main turnout near milepost 104) and turn right (north) onto signed Coal Mine Road / Skyline Rim dirt road. Follow the gravel-and-shale track north for 4.3 mi, bearing right at signed forks across flat gray mesa to the sheer canyon brink overlooking Blue Valley.",
+        "notes": "Dawn rakes blue-gray Cretaceous marine shale ridges with Factory Butte looming straight ahead. Keep every tire strictly on established tracks—off-trail ruts scar the fragile gypsum desert crust here for decades.",
+        "gearTips": "High-clearance 2WD/AWD handles dry dirt easily (avoid wet clay); bring a tripod for sunrise or night skies, windproof tent stakes, and plenty of water.",
+        "secondaryCoords": "Factory Butte Landmark (UT-24): 38.43761, -110.91408",
+        "warning": "Undercut crumbling Mancos Shale cliffs—never park close or walk fins; clay locks up wet.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.20709,
+          37.80386
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-20-wolverine-petrified-wood",
+        "order": 20,
+        "title": "Wolverine Petrified Wood Forest",
+        "region": "Grand Staircase / Escalante / Henry Mtns",
+        "category": "SCENIC",
+        "categoryLabel": "Fossilized Triassic Forest",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "210-million-year-old agate logs up to 100 ft long • Unguided purple Chinle badlands • Off the Burr Trail loop",
+        "directions": "From Boulder on UT-12, drive east on the paved Burr Trail Road for 19.2 mi through Long Canyon into the Circle Cliffs basin, then turn right (south) onto unpaved Wolverine Loop Road (BLM 260). Follow graded dirt Wolverine Loop 10.6 mi southeast to the signed Wolverine Petrified Wood Natural Area trailhead lot, then hike a cairned 1.5-mi loop out across the badlands to the fossilized logs.",
+        "notes": "Walk freely among intact Triassic trunks turned red, amber, and violet quartz without national-park fences, and pair with Little Death Hollow nearby. Skip wet Chinle clay roads, and look only—taking any wood is a federal offense.",
+        "gearTips": "High-clearance 2WD/AWD for gravel and shallow wash dips (impassable when muddy), sun hat, 3 liters of water, and offline Grand Staircase-Escalante maps.",
+        "secondaryCoords": "Giant intact fossil log cluster: 37.79796, -111.22009",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.79412,
+          37.43616
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-21-moon-house-ruins",
+        "order": 21,
+        "title": "Moon House Cliff Fortress (Cedar Mesa)",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Intact Ancestral Cliff Dwelling",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Intact 1250 AD Puebloan cliff fortress • Original whitewashed plaster & red full moon • 20-person daily cap",
+        "directions": "From Blanding, drive south on US-191 for 4.2 mi, turn west onto UT-95 for 29.0 mi, then turn south onto UT-261 for 10.2 mi and turn left (east) onto unpaved Snow Flat Road (BLM 237). Drive 5.0 mi east on dirt, turn right onto rough 4WD Moon House Road (BLM 237A) for 2.1 mi to the trailhead lot; hike 1.2 mi down into McLoyd Canyon and climb the steep north slickrock wall up to the alcove.",
+        "notes": "Named for a white full-moon pictograph guarding its defensive entry hallway, Moon House preserves original handprints in mud mortar and wooden lintels on Cedar Mesa. Spring and fall permits cap entry at 20 people/day.",
+        "gearTips": "High-clearance AWD/4WD for final 2 miles of BLM 237A, printed Recreation.gov permit, grippy trail shoes for the steep slickrock climb, headlamp, and 3 liters of water.",
+        "secondaryCoords": "McLoyd Canyon Rim Trailhead (BLM 237A): 37.41700, -109.79940",
+        "warning": "Mandatory Recreation.gov permit (20/day cap); never touch plaster, enter rooms, or move sherds.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.80762,
+          37.38854
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-22-citadel-ruins-road-canyon",
+        "order": 22,
+        "title": "The Citadel Ruins (Road Canyon)",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Fortified Peninsula Pueblo",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "800-year-old Puebloan stronghold on a rock peninsula • Narrow 20-ft stone land bridge • Quiet 3.2-mi slickrock",
+        "directions": "From UT-95 west of Blanding, turn south onto UT-261 for 14.3 mi and turn left (east) onto unmarked dirt BLM Road 242 (just north of milepost 18). Follow rough dirt 0.8 mi east, keep right at the fork for 0.6 mi to the small cairned Citadel Trailhead clearing; hike 1.6 mi east across pinyon-juniper mesa and drop down slickrock benches onto the narrow rock isthmus leading to the peninsula.",
+        "notes": "Ancestral Puebloans walled off a 20-foot-wide sandstone neck to protect dozens of masonry rooms perched atop an isolated island inside Road Canyon. Scan shaded canyon alcoves below for tucked-away stone granaries.",
+        "gearTips": "High-clearance 2WD/AWD for rocky BLM 242, Cedar Mesa day-use fee ($5/person self-pay via Recreation.gov or Kane Gulch Ranger Station), grippy boots, and 3 liters of water.",
+        "secondaryCoords": "Road Canyon Rim Trailhead (BLM 242): 37.39124, -109.83606",
+        "warning": "Exposed drops flank both sides of the narrow rock bridge; never climb walls or camp by ruins.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.7444,
+          37.5437
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-23-house-on-fire-mule-canyon",
+        "order": 23,
+        "title": "House on Fire (Mule Canyon)",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "SCENIC",
+        "categoryLabel": "Flaming-Roof Cliff Granaries",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "800-yr granaries under flame-striped overhang • Glowing 9:30–11 AM reflected light • Five quieter ruins up-canyon",
+        "directions": "From Blanding, drive south on US-191 for 4.2 mi and turn west onto UT-95 for 19.5 mi to milepost 102, then turn right (north) onto signed Texas Flat Road (BLM 263). Drive 0.3 mi north to the South Fork Mule Canyon BLM Trailhead lot and self-pay kiosk. Hike 1.0 mi west up the sandy, cottonwood-shaded wash; watch the right (north) canyon ledge for the five stacked masonry granaries.",
+        "notes": "Between 9:30 and 11:00 AM on clear mornings, sunlight bounces off canyon sand onto the iron-streaked ceiling so it glows like fire over the roofs. Push 2.5 miles farther up South Fork Mule Canyon for five quiet extra ruins.",
+        "gearTips": "Standard car reaches trailhead on dry dirt; bring Cedar Mesa day-use permit fee ($5/person at kiosk or online), tripod for 10 AM reflected light, and sturdy trail shoes.",
+        "secondaryCoords": "South Fork Mule Canyon Trailhead (Texas Flat Rd): 37.53690, -109.73550",
+        "warning": "Self-issue trailhead BLM permit required; never enter granaries, watch seeps for poison ivy.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.9943,
+          37.2325
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-24-muley-point-overlook",
+        "order": 24,
+        "title": "Muley Point Rim Camp & Overlook",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "OVERLOOK",
+        "categoryLabel": "1,200-ft Mesa Edge Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "1,200-ft sandstone rim atop Moki Dugway • Monument Valley & Goosenecks views • Free BLM dispersed rim camps",
+        "directions": "From Mexican Hat on US-163, drive north 4.0 mi and turn left (west) onto UT-261 toward Natural Bridges; climb the unpaved hairpin switchbacks of Moki Dugway 1,200 ft up Cedar Mesa's cliff face. Immediately upon cresting the mesa top (milepost 11), turn left (west) onto signed Muley Point Road (BLM 240) and drive 5.0 mi on washboard dirt out to the southern rim flats.",
+        "notes": "Directly below, the San Juan loops through Goosenecks while Valley of the Gods and Monument Valley line up south. Drive a mile west past East Point to tuck camp behind pinyons out of the stiffest mesa winds.",
+        "gearTips": "Any 2WD vehicle handles dry gravel (high-clearance helps on rocky camp spurs); bring storm-grade tent stakes for hard evening wind, extra water, and camp shovel.",
+        "secondaryCoords": "Moki Dugway Switchbacks (UT-261): 37.27361, -109.93818",
+        "warning": "Zero railings on 1,200-ft overhanging ledges; Moki Dugway isn't suited for rigs over 28 ft.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.64906,
+          38.47084
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-25-hurrah-pass-chicken-corners",
+        "order": 25,
+        "title": "Hurrah Pass & Chicken Corners Trail",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Cliff Shelf Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 25",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Red-rock 4WD shelf 400 ft above Colorado River • Catacomb Rock & Hurrah Pass • Faces Dead Horse Point across gorge",
+        "directions": "From downtown Moab on US-191, turn west onto Kane Creek Blvd and drive 4.8 mi along the Colorado River past Moonflower Canyon to where pavement ends at Kane Creek dirt road. Climb 11.2 mi up Kane Creek Canyon and steep rocky switchbacks to the 4,800-ft saddle of Hurrah Pass; continue 8.8 mi across red sandstone ledges to the narrow cliffside turnaround at Chicken Corners.",
+        "notes": "Named for the off-camber ledge where passengers routinely hop out and walk rather than peer 400 ft straight into the river, this classic Moab run stays far calmer than Hell's Revenge. Pause at Hurrah Pass late day for La Sal views.",
+        "gearTips": "High-clearance 4WD with low range and sturdy tires, full spare, plenty of water, camera, and offline trail map (links south into rough Lockhart Basin for built rigs).",
+        "secondaryCoords": "Hurrah Pass Summit: 38.48248, -109.62512 | Kane Creek Dirt Transition: 38.53450, -109.60040",
+        "warning": "Exposed 4WD off-camber sandstone drops with zero rails—walk the last 300 yards if uneasy.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.34511,
+          38.72497
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-26-onion-creek-narrows",
+        "order": 26,
+        "title": "Onion Creek Narrows & Fisher Valley",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "20-Crossing Red-Rock 4WD Gorge",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "20+ shallow sulfur-scented creek fords • Maroon Cutler cliffs into Fisher Valley • Links to Rose Garden Hill",
+        "directions": "From US-191 just north of Moab, turn east onto UT-128 (Upper Colorado River Rd) and drive 21.0 mi past Castle Valley and Fisher Towers to the signed Onion Creek turnoff on the right (south, across from Lower Onion Creek Campground). Drive 7.5 mi southeast up the sandy red-rock gorge—crossing more than 20 shallow stream fords—into open Fisher Valley.",
+        "notes": "Winding between tall red Cutler mudstone fins with a faint sulfur-seep whiff, Onion Creek runs straight up a live desert stream. Stock high-clearance SUVs handle the 12-mi out-and-back easily; built rigs climb Rose Garden Hill.",
+        "gearTips": "High-clearance 4WD/AWD (rinse salty sulfurous creek mud off your undercarriage afterward), camera, extra water, and offline BLM Moab trails map.",
+        "secondaryCoords": "UT-128 Onion Creek turnoff: 38.73710, -109.35890",
+        "warning": "Deadly flash-flood 4WD road in the creekbed (skip if La Sals storm); respect private gates.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.25989,
+          38.53882
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-27-miners-basin-la-sal",
+        "order": 27,
+        "title": "Miners Basin Ghost Camp (La Sal Mtns)",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "10,000-ft Alpine Ghost Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1890s gold-mining cabins at 10,000 ft in La Sals • 30°F cooler than Moab • Free NF camps & Mt. Waas trailhead",
+        "directions": "From Moab, drive north on US-191 2.0 mi, east on UT-128 15.0 mi, and turn right onto Castle Valley / La Sal Mountain Loop Road (Grand County Road 169) climbing 18.5 mi into aspen forest. Turn left (east) onto signed Miners Basin Road (Forest Road 134) and grind 3.6 mi up steep, rocky, narrow 4WD switchbacks into the subalpine glacial bowl lined with old timber cabins and adits.",
+        "notes": "When Moab hits 106°F in July, locals escape up the La Sal Loop to 1898 gold-and-copper camp ruins beneath Mount Waas. Weathered log bunkhouses, old iron stamp parts, and spruce-shaded dispersed sites stay breezy and cool.",
+        "gearTips": "High-clearance 4WD with low range for rocky ledges on FR 134, warm camp jacket and 20°F sleeping bag even in midsummer, hiking boots for Mt. Waas, and rain shell.",
+        "secondaryCoords": "",
+        "warning": "Rocky 4WD climb snows in into late June; stay out of cabins/adits, watch bears and lightning.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.71025,
+          39.01819
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-28-sego-canyon-ghost-town",
+        "order": 28,
+        "title": "Sego Canyon Ghost Town & Rock Art",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Rock Art & Coal Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Barrier Canyon, Fremont & Ute rock-art panels • 1911 coal-camp stone store & cemetery • Quiet 4-mi gravel spur",
+        "directions": "From I-70 Exit 187 (Thompson Springs, 35 mi north of Moab), turn north onto UT-94 for 0.4 mi, cross the railroad tracks, and turn left then immediately right onto signed Sego Canyon Road (Grand County Road 156). Drive north 3.6 mi up the red sandstone canyon to the BLM Sego Canyon Rock Art lot on the left; continue 1.1 mi up-canyon past stone ruins, wooden shacks, and the hilltop pioneer graveyard of Sego Ghost Town.",
+        "notes": "Few drives pair 4,000-year-old bug-eyed Archaic pictographs five minutes from a 1920s coal camp where 500 miners spent company scrip at the standing stone store. Respect private signs up-canyon, leave glyphs, skip gated mine portals.",
+        "gearTips": "Any 2WD vehicle reaches both the rock art and ghost town on dry dirt; bring binoculars for high Ute shield figures, sturdy boots, and sun protection.",
+        "secondaryCoords": "Sego Ghost Town ruins & stone store: 39.03306, -109.70306",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.31972,
+          38.65806
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-29-mary-jane-canyon-falls",
+        "title": "Mary Jane Canyon Waterfall (Professor Creek)",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "WATERFALL",
+        "categoryLabel": "Slot Creek Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "accessLevel": "Open / Public",
+        "highlights": "4-mi red-rock creek wade to a 20-ft waterfall • 600-ft Wingate walls off Moab crowds • Mossy stone grotto",
+        "directions": "From US-191 just north of Moab, drive east 19.8 mi up UT-128 along the Colorado River (just past Red Cliffs Lodge and milepost 19). Turn right (south) onto graded dirt Professor Valley / Mary Jane Canyon Road, follow BLM signs 1.8 mi across sandy flats to the dead-end Sylvester / Professor Creek Trailhead (38.68361, -109.35583), and hike 4.0 mi up-canyon straight in the creek bed to the waterfall.",
+        "notes": "Skip crowded downtown Mill Creek and head 20 miles upriver for an 8-mi round-trip water hike under 600-ft red cliffs. Plan on wet ankles crossing spring-fed Professor Creek dozens of times to reach a cool mossy boulder falls.",
+        "gearTips": "Drainable trail runners or amphibious canyoneering shoes (skip flip-flops—silty creek sand shreds bare straps), trekking pole for slippery stones, 3L drinking water, and high-clearance 2WD/AWD for the sandy trailhead spur.",
+        "secondaryCoords": "Professor Valley / Sylvester Trailhead: 38.68361, -109.35583",
+        "warning": "Deadly flash-flood slot where creek IS trail—skip under La Sal storm threat; frigid Nov–Apr.",
+        "order": 29,
+        "guidePage": "Spot 29",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.74118,
+          37.56824
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-30-arch-canyon-comb-ridge",
+        "order": 30,
+        "title": "Arch Canyon (Comb Ridge)",
+        "region": "Moab / La Sal / Bears Ears",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Arch & Cliff-Ruins Canyon",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Red sandstone gorge slicing Comb Ridge • High-wall Cathedral & Angel Arches • Creek crossings & Puebloan ruins",
+        "directions": "From Blanding, drive south on US-191 for 4.2 mi, turn west onto UT-95 for 14.5 mi to the bottom of Comb Wash, and turn right (north) onto signed Comb Wash Road (BLM 235). Drive 2.6 mi north on graded gravel to the signed Arch Canyon turnoff on the left (west); air down and follow the sandy, water-crossing 4WD trail 8.4 mi west up-canyon to the Manti-La Sal National Forest boundary and upper ruins overlook.",
+        "notes": "Named for massive stone spans like 140-ft Cathedral Arch etched high into Cedar Mesa walls, this rough Bears Ears 4x4 corridor passes preserved Arch Canyon Ruin half a mile in before splashing through shady cottonwood groves.",
+        "gearTips": "High-clearance 4WD with low range and decent tires (countless sandy creek crossings and rocky ledges), recovery strap, binoculars for high cliff arches, and offline USFS/BLM maps.",
+        "secondaryCoords": "Arch Canyon Mouth (Comb Wash): 37.54358, -109.66167 | Upper Forest Boundary TH: 37.60672, -109.76200",
+        "warning": "Free Bears Ears permit required (check Monticello BLM); stay on main wash, avoid flash floods.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.13624,
+          39.89444
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-31-dugway-geode-beds",
+        "order": 31,
+        "title": "Dugway Geode Beds",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "SCENIC",
+        "categoryLabel": "BLM Public Geode Digging",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "Open BLM basin loaded with 6-million-yr geodes • Quartz, amethyst & chalcedony • Wide West Desert camping",
+        "directions": "From Vernon on UT-36 (south of Tooele), drive south 6.0 mi and turn right (west) onto the Pony Express Trail (gravel Tooele/Juab County Rd). Follow Pony Express Trail west for 47.0 mi past Simpson Springs and Black Rock to the signed Dugway Geode Beds turnoff on the right (north, ~4.5 mi past the Juab County line). Drive 5.2 mi north on sandy dirt straight into the open BLM digging pits.",
+        "notes": "Lake Bonneville waves washed hollow volcanic geodes out of Thomas Range rhyolite into soft sand here. Pack a sturdy shovel and pry bar to work fresh undisturbed ash seams 2–4 feet under old tailings for unbroken geodes.",
+        "gearTips": "High-clearance 2WD/AWD with full-size spare (sharp rhyolite slices street tires), rock hammer, sturdy shovel, safety goggles, buckets, 5 gallons of water, and full fuel tank from Delta or Tooele.",
+        "secondaryCoords": "West BLM digging pits: 39.89660, -113.15232",
+        "warning": "Zero water/cell for 50+ mi; don't undercut pit walls, wear goggles, obey Dugway military signs.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.1033,
+          39.7094
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-32-topaz-mountain",
+        "order": 32,
+        "title": "Topaz Mountain (Thomas Range)",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "SCENIC",
+        "categoryLabel": "Public Gemstone Mountain",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "BLM rhyolite amphitheater with sherry topaz crystals • Surface-pick washes after rain • Rare red beryl locality",
+        "directions": "From Delta, drive northwest on US-6/50 for 4.5 mi, turn right (north) onto UT-174 (Brush Wellman Road) for 28.5 mi toward the beryllium mine, then turn right (north) onto signed Topaz Mountain Road (BLM gravel) just past milepost 29. Follow graded dirt north 8.5 mi into Topaz Valley, then bear left up rocky amphitheater spurs into the public BLM collecting basin below the gray rhyolite cliffs.",
+        "notes": "After desert rain rinses pale scree in Topaz Amphitheater, clear crystals glint right in the washes—while shaded gray rhyolite gas vugs still hide rich amber stones. Collect strictly on unmarked BLM slopes off private northern claims.",
+        "gearTips": "High-clearance vehicle for rocky amphitheater spurs, rock hammer, cold chisel, safety goggles, gloves, pill bottles for tiny crystals, full fuel tank from Delta, and 4+ liters of water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.78774,
+          40.03939
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-33-simpson-springs-pony-express",
+        "order": 33,
+        "title": "Simpson Springs Pony Express Station",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Historic Trail & Desert Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Reconstructed 1860 Pony Express stone station • Cold desert spring & wild Onaqui mustangs • Quiet hillside camp",
+        "directions": "From Faust Junction on UT-36 (south of Tooele), drive south 5.5 mi past Vernon to the signed Pony Express National Back Country Byway turnoff on the right (west). Follow graded gravel Pony Express Trail 26.5 mi west over Lookout Pass (passing the 1860 lookout graveyard) down to the stone walls of Simpson Springs Station and the BLM campground on the hillside above.",
+        "notes": "Riders like 'Pony Bob' Haslam stopped here for the last sweet water before Dugway's alkali flats. Watch east sage ridges at dawn for wild Onaqui mustangs—give them wide space, check spring flow, and carry gas for 90+ miles west.",
+        "gearTips": "Any 2WD vehicle handles dry graded Pony Express gravel (4WD in snow or mud); bring binoculars for wild mustangs, extra water, wind-ready tent, and full fuel tank from Tooele or Eureka.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.86417,
+          41.30349
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-34-sun-tunnels-lucin",
+        "order": 34,
+        "title": "Sun Tunnels (Great Basin Desert)",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "SCENIC",
+        "categoryLabel": "Desert Solstice Land Art",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Four 18-ft concrete tubes aligned to solstices • Overhead constellation cutouts • 40-mi off-grid gravel haul",
+        "directions": "From I-80 Exit 4 (Bonneville / Wendover, just east of the Nevada line), head north on Leppy Pass / Silver Island / Montello route—OR take NV-233 north from Oasis, NV to Montello, turn east onto UT-30 for 17.5 mi to the signed gravel Lucin cutoff on the right (south). Drive 4.0 mi south past the railroad ghost town of Lucin, cross the Union Pacific tracks, and follow signed dirt road 4.2 mi southeast across alkali flats to the four concrete pipes.",
+        "notes": "Built by Nancy Holt in 1976 in one of Utah's flattest basins, four 22-ton concrete pipes frame solstice sunrises and cast shifting constellation circles inside. Camp free under dark skies—skip wet alkali flats, bring fuel, watch trains.",
+        "gearTips": "High-clearance 2WD/AWD (dry gravel turns into tire-clogging alkali gumbo in rain), full-size spare tire, full tank of gas from Wendover or Snowville, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.7304,
+          39.6106
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-35-baker-hot-springs",
+        "order": 35,
+        "title": "Baker Hot Springs (Abraham Crater)",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "SCENIC",
+        "categoryLabel": "Primitive Desert Hot Springs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Three concrete tubs fed by hot & cold ditches • Free BLM soak facing black Fumarole Butte • Starry Sevier flats",
+        "directions": "From Delta, drive northwest on US-6/50 for 4.5 mi and turn right (north) onto UT-174 (Brush Wellman Rd) for 11.2 mi past the dark volcanic mesa of Fumarole Butte on your right. Turn right (east) onto unsigned gravel Crater Bench Road (look for the BLM wooden post and cattle guard just north of milepost 11) and follow bumpy dirt east 3.4 mi to the steaming mineral mounds and concrete soaking basins.",
+        "notes": "Plumbed decades ago by West Desert locals, these three tubs let you shift stones between a scalding 160°F ditch and cool overflow to dial in temperature. Empty horizon and Pleistocene basalt make midnight soaks unforgettable.",
+        "gearTips": "High-clearance 2WD/AWD for rutted alkali gravel, water shoes for slimy concrete bottoms, headlamp, drinking water (avoid dehydration), and warm robe for chilly desert air.",
+        "secondaryCoords": "",
+        "warning": "Source springs exceed 160°F and scald instantly—always hand-test pools first; zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.4094,
+          39.1432
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-36-notch-peak-house-range",
+        "order": 36,
+        "title": "Notch Peak (House Range Cliff)",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "OVERLOOK",
+        "categoryLabel": "2,200-ft Sheer Desert Wall",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Second-tallest sheer vertical drop in the US (2,200 ft) • 9,654-ft bristlecone crest • Empty Tule Valley flats",
+        "directions": "From Delta, drive west on US-6/50 for 43.2 mi across Sevier Lake's dry salt bed to Skull Rock Pass and turn right (north) onto signed Sawtooth Canyon / Notch Peak dirt road (BLM 2224). Follow rough gravel north-northwest for 4.8 mi into Sawtooth Canyon to the small BLM trailhead clearing; hike 4.3 mi (2,700 ft gain) up the dry rocky wash and bristlecone-dotted east ridge to the cliff lip.",
+        "notes": "Only Yosemite's El Capitan beats Notch Peak's pure 2,200-foot limestone drop above Tule Valley, with zero rails and almost zero hikers. Ancient gnarled bristlecone pines line the upper ridge while golden eagles soar below.",
+        "gearTips": "High-clearance 2WD/AWD for rocky Sawtooth Canyon wash road, sturdy hiking boots, 4+ liters of water (zero water on route), windproof layer, and full fuel tank from Delta.",
+        "secondaryCoords": "",
+        "warning": "Unguarded crumbly 2,200-ft sheer drop; skip midsummer midday heat, leave Delta with full fuel.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.26278,
+          38.46083
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-37-frisco-ghost-town-kilns",
+        "order": 37,
+        "title": "Frisco Ghost Town & Beehive Kilns",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Wild-West Kilns & Silver Camp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Five intact 1877 stone beehive charcoal kilns • Rowdy $60M Horn Silver camp • Boot Hill graveyard & smelter",
+        "directions": "From Milford on UT-257, drive west on UT-21 toward Garrison for 15.5 mi over the San Francisco Mountains pass. Just past milepost 62 (near the collapsed Horn Silver Mine headframe ruins visible north of the highway), turn right (north) onto signed Frisco Canyon dirt road and follow graded gravel 0.4 mi up to the five stone beehive kilns and historic cemetery.",
+        "notes": "The huge 1875 Horn Silver strike made Frisco so lawless leaders hired Marshal Pearson to shoot outlaws instead of jailing them. An 1885 cave-in killed the boom, leaving five solid 25-foot stone beehive ovens on the sage slopes.",
+        "gearTips": "Any 2WD car reaches the kilns cleanly off UT-21; bring sturdy boots for cactus and broken mine glass, camera, and check Outland parcel lines around private patented claims.",
+        "secondaryCoords": "",
+        "warning": "Parts of townsite and mine crater are private with open shafts/tailings—stay on public BLM.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.83056,
+          40.16639
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-38-gold-hill-ghost-town",
+        "order": 38,
+        "title": "Gold Hill Ghost Town",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Remote Desert Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1917 mercantile, adobe ruins & old rail grade • WWI/WWII tungsten & arsenic boom • Deep Creek gravel staging",
+        "directions": "From I-80 Exit 4 (Wendover), drive east 2.5 mi to the signed Ibapah / Gold Hill turnoff (Tooele County Road 191 / Mormon Trail) heading south across the southern arm of the Bonneville Salt Flats. Drive 31.5 mi south on washboard gravel past Dutch Mountain, then turn left (east) onto signed Gold Hill Road for 5.0 mi into the wooden shacks, rock store, and tailings dumps of Gold Hill.",
+        "notes": "Prospected by forty-niners and booming to 3,000 in WWI via its own Wendover rail line, Gold Hill still houses a handful of residents beside rusted 1920s trucks, a wooden jail, and the old mercantile.",
+        "gearTips": "High-clearance 2WD/AWD with full-size spare tire, full fuel tank from Wendover (zero gas for 100+ mi), extra water, and courtesy if the old mercantile porch is open.",
+        "secondaryCoords": "",
+        "warning": "Occupied private homes sit among ruins—verify parcels, stick to county roads, avoid mine dumps.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.91972,
+          39.82833
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-39-ibapah-peak-deep-creek",
+        "order": 39,
+        "title": "Ibapah Peak & Deep Creek Sky Island",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "OVERLOOK",
+        "categoryLabel": "12,087-ft Sky-Island Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "12,087-ft granite spine 7,500 ft over salt desert • Bonneville cutthroat & bristlecones • Isolated mountain island",
+        "directions": "From Delta via Callao (or south from Wendover via Gold Hill and Pony Express Trail), drive west on the Pony Express Trail to the small ranch settlement of Callao on the east flank of the Deep Creek Mountains. Turn west onto signed Granite Creek Canyon Road (BLM gravel transitioning to steep rocky 4WD track) and climb 5.5 mi to Granite Creek Trailhead; hike ~6.0 mi up rocky alpine canyon and tundra ridge to Ibapah Peak's summit.",
+        "notes": "Rising straight out of Utah's emptiest salt flats, the Deep Creeks hold cold trout creeks, spruce forest, and mountain goats 90 miles from a stoplight. Summit views stretch from Nevada's Wheeler Peak north to Bonneville Salt Flats.",
+        "gearTips": "High-clearance 4WD for rocky Granite Creek Canyon approach, full fuel tank plus extra jerrycan (over 100 miles between gas stations), offline topo maps, water filter, and cold alpine layers.",
+        "secondaryCoords": "",
+        "warning": "West flanks sit on Goshute Reservation—enter strictly via public east 4WD BLM canyons.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.60031,
+          38.79088
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-40-crystal-peak-west-desert",
+        "title": "Crystal Peak White-Tuff Quartz Mountain",
+        "region": "West Desert / Deep Creek / Dugway",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Badlands",
+        "guideSection": "Hidden Gems & Oddities",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "800-ft blinding-white tuff cone in Wah Wahs • Free BLM doubly-terminated quartz • Very dark desert camping",
+        "directions": "From Delta, drive west 46 mi on US-6/50 past Sevier Lake and Skull Rock Pass, then turn left (south) onto signed Garrison / Wah Wah Valley graded dirt road (Millard County Rd / Crystal Peak Rd) roughly 18 mi east of the Nevada line. Follow remote dirt tracks south-southeast ~24 mi across empty sagebrush flats toward the white cone on the horizon to Crystal Peak Pass.",
+        "notes": "Visible 30 miles across Wah Wah Valley, this 33-million-year-old chalk-white vent erodes into pale hoodoos and wind caves. Scan white gullies after rain for hexagonal quartz crystals weathering out, then camp free in juniper flats.",
+        "gearTips": "High-clearance 4WD with full-size spare tire (zero tow service for 60+ mi), full fuel tank leaving Delta or Baker NV, 4+ gallons water, small rock pick and safety glasses, and offline BLM parcel maps.",
+        "secondaryCoords": "Crystal Peak Pass BLM Access Saddle: 38.79690, -113.59775",
+        "warning": "50+ mi from fuel, water, or cell; skip Millard 4WD clay in rain/melt, hand tools only.",
+        "order": 40,
+        "guidePage": "Spot 40",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.17556,
+          40.90083
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-41-john-jarvie-historic-ranch",
+        "order": 41,
+        "title": "John Jarvie Historic Ranch (Browns Park)",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Outlaw-Era River Ranch",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Preserved 1880s stone trading post & blacksmith shop • Butch Cassidy Wild Bunch stop • Quiet Green River bend",
+        "directions": "From Dutch John on US-191 (near Flaming Gorge Dam), drive northeast on Daggett County Road 1812 (Browns Park Rd) for 28.0 mi descending along the Green River through red canyons. Just past the Indian Crossing Bridge over the Green River, follow signed BLM Jarvie Ranch Road 1.2 mi to the historic riverside homestead, orchard, and shaded BLM picnic grounds.",
+        "notes": "Scottish immigrant John Jarvie ran this Browns Park stone store and ferry from 1880, outfitting Wild Bunch outlaws until his 1909 murder. BLM keeps the buildings and tiny riverfront graveyard intact (caretakers May–Oct; zero gas/cell).",
+        "gearTips": "Any 2WD vehicle handles paved/graded Browns Park Rd cleanly; pack a fly rod for Green River brown trout nearby, full gas tank from Dutch John or Vernal, and bug spray in early summer.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.3778,
+          40.7756
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-42-kings-peak-henrys-fork",
+        "order": 42,
+        "title": "Kings Peak & Henrys Fork Basin",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "OVERLOOK",
+        "categoryLabel": "13,528-ft State Highpoint",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Utah's 13,528-ft highpoint in High Uintas • 28.8-mi trek past glacial trout lakes • Tri-state quartzite crest",
+        "directions": "From Mountain View, WY (off I-80), drive south on WY-410/414 through Lonetree into Utah's Ashley National Forest via Forest Road 077 (Henrys Fork Rd) for 10.5 mi of graded gravel to Henrys Fork Trailhead (9,450 ft). Backpack 7.5 mi south up Henrys Fork Trail (#117) to basecamp near Dollar Lake, then tackle the 7-mile ridge scramble over 11,888-ft Gunsight Pass and Anderson Pass up the red talus north ridge to Kings Peak.",
+        "notes": "No drive-up highpoint here—Kings Peak rewards a multi-day backpack past trout-filled Dollar and Henrys Fork lakes. Camp near timberline at Dollar Lake (10,700 ft) and depart by 4:30 AM to summit before midday monsoon thunder.",
+        "gearTips": "Full backpacking kit, 20°F bag, sturdy ankle-support boots for sharp talus scrambling, trekking poles, water filter, bear-safe food hang, and warm windproof shell.",
+        "secondaryCoords": "Henrys Fork Trailhead (FR 077): 40.90963, -110.33040",
+        "warning": "Miles of exposed boulder ridge above 12,000 ft—summit before noon; snow lingers into July.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.31899,
+          40.08303
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-43-fifth-water-hot-springs",
+        "order": 43,
+        "title": "Fifth Water (Diamond Fork) Hot Springs",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "WATERFALL",
+        "categoryLabel": "Turquoise Geothermal Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Milky turquoise pools terraced by steaming falls • 2.5-mi red-walled Wasatch hike • Best dawn or snowy mornings",
+        "directions": "From Spanish Fork, drive east on US-6 up Spanish Fork Canyon for 11.2 mi and turn left (north) onto Diamond Fork Road (Forest Road 029). Follow paved Diamond Fork Road 9.8 mi to the signed Three Forks Trailhead lot on the right. Hike 2.5 mi east up Sixth Water / Fifth Water Trail (#015) along the red-rock creek canyon—following the faint sulfur smell—to the lower waterfall and terraced pools.",
+        "notes": "Fault vents mix with snowmelt to cascade through milky blue pools stepping from 95°F up to 108°F beneath the main falls. Dodge packed summer weekends—Three Forks charges $10 (or Interagency pass) and gates for winter late Nov.",
+        "gearTips": "$10 USFS trailhead fee or America the Beautiful pass, water shoes for slick mineralized ledges, microspikes in winter snow, swimsuit, towel, and headlamp for dusk exits.",
+        "secondaryCoords": "Three Forks Trailhead (FR 029): 40.08491, -111.35462",
+        "warning": "Three Forks closes late Nov–spring (use Rays Valley Rd); keep heads above thermal water.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.057,
+          40.5874
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-44-jones-hole-ely-creek-falls",
+        "order": 44,
+        "title": "Jones Hole Creek & Ely Creek Falls",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "WATERFALL",
+        "categoryLabel": "Spring-Fed Canyon & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold 50°F karst trout creek in red cliffs • Mossy Ely Creek Falls alcove • Fremont art on a 4-mi Green River walk",
+        "directions": "From Vernal on US-40, head east 0.5 mi and turn left (north) onto Brush Creek Road (500 East / Diamond Mountain Rd), climbing paved/graded Jones Hole Road northeast for 42.0 mi across the high sage plateau of Diamond Mountain down into the gorge to the Jones Hole National Fish Hatchery parking lot. Hike south along Jones Hole Creek trail 1.2 mi to Deluge Shelter pictographs and 1.9 mi to the signed Ely Creek Falls side canyon.",
+        "notes": "Far from Dinosaur's busy quarry, Uinta aquifers burst straight from sheer limestone to feed a shady boxelder trout creek and cool waterfall alcove. Keep out of hatchery intakes, stay behind Deluge Shelter lines, check winter snow.",
+        "gearTips": "Any 2WD passenger car reaches the hatchery on paved/good gravel (check winter snow over Diamond Mountain); bring a fly rod and Utah license, binoculars for Deluge Shelter rock art, and water.",
+        "secondaryCoords": "Ely Creek Falls junction (near UT-CO line): 40.56950, -109.03850",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.58389,
+          40.69722
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-45-big-brush-creek-cave",
+        "order": 45,
+        "title": "Big Brush Creek Cave",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "SCENIC",
+        "categoryLabel": "Giant Karst Sinkhole Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "80-ft-wide cavern swallowing a mountain creek • Permanent blue entrance ice • 4+ mi mapped karst off US-191",
+        "directions": "From Vernal, drive north on US-191 (Flaming Gorge Scenic Byway) for 20.5 mi up the south slope of the Uinta Mountains to the signed Red Cloud Loop / Big Brush Creek turnoff (Forest Road 018) on the left (west). Follow gravel FR 018 west for 3.2 mi to the signed Big Brush Creek Cave Trailhead pullout; hike 0.5 mi down the rocky forested canyon straight into the limestone amphitheater where the stream vanishes.",
+        "notes": "Spring snowmelt sends Big Brush Creek straight into this giant limestone mouth before re-emerging miles away. By midsummer, dry rock lets you feel 38°F air blowing off permanent blue ice inside the twilight room—stop there unless geared.",
+        "gearTips": "Sturdy waterproof boots for wet mossy boulders, bright headlamp plus two backups, warm fleece jacket (freezing air inside even in July), and helmet if exploring past twilight.",
+        "secondaryCoords": "",
+        "warning": "Passage floods to ceiling in snowmelt or storms; check Ashley NF bat closures and cold risk.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.62542,
+          40.89663
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-46-dowd-mountain-overlook",
+        "order": 46,
+        "title": "Dowd Mountain Overlook (Flaming Gorge)",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "OVERLOOK",
+        "categoryLabel": "1,500-ft Gorge Rim Perch",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 46",
+        "accessLevel": "Open / Public",
+        "highlights": "1,700-ft red-quartzite drop over Flaming Gorge • Fraction of Red Canyon crowds • Free ponderosa rim camps",
+        "directions": "From Dutch John on US-191, drive south 7.5 mi to the UT-44 junction and turn right (west) on UT-44 for 11.2 mi, passing the Red Canyon turnoff to signed Dowd Mountain Road (Forest Road 094) on the right (north). Follow graded gravel FR 094 north through ponderosa pine and aspen for 3.8 mi to the parking loop and short 0.1-mi walk out to the red-rock rim overlook.",
+        "notes": "Turn 3.8 miles up gravel FR 094 past busy Red Canyon to stand on a 7,651-ft quartzite prow hovering over Sheep Creek Bay's horseshoe bend. Quiet Ashley National Forest dispersed sites tuck into pine flats just south of the loop.",
+        "gearTips": "Any 2WD vehicle handles dry FR 094 cleanly (high-clearance helps on side dispersed camp tracks); bring binoculars for bighorn sheep and osprey, plus a windbreaker.",
+        "secondaryCoords": "Dowd Mountain Summit (USGS GNIS): 40.88846, -109.67263",
+        "warning": "Sheer unfenced 1,500-ft drops past the small rail pad; FR 094 snow-closes Nov–mid-May.",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.00085,
+          40.83755
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-47-spirit-lake-carter-trail",
+        "order": 47,
+        "title": "Spirit Lake & Carter Military Trail",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "10,150-ft Subalpine Lake & Historic Road",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 47",
+        "accessLevel": "Open / Public",
+        "highlights": "10,150-ft glacial tarn on Uintas' north slope • 1881 Carter Military Supply Road • Dawn brook-trout float tubing",
+        "directions": "From Manila on UT-43 (near the Wyoming line), drive south on UT-44 for 5.2 mi and turn right (west) onto signed Sheep Creek Canyon Geological Loop / Spirit Lake Road (Forest Road 221). Follow gravel FR 221 climbing 17.5 mi west through tilted red fault strata and spruce forest along the Carter Military Trail corridor to Spirit Lake Campground and the Highline trailhead.",
+        "notes": "Cut by 1880s cavalry hauling freight over the Uintas, this quiet north-slope gravel corridor beats Mirror Lake traffic hands-down. Launch a float tube at dawn for brook trout—snow blocks FR 221 until late June; watch midday lightning.",
+        "gearTips": "Any 2WD vehicle reaches Spirit Lake on graded gravel (4WD for rough side spurs); bring a fly rod or packraft, warm 20°F sleeping bag, bug spray in July, and bear-safe food storage.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.39472,
+          40.05556
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-48-fantasy-canyon",
+        "order": 48,
+        "title": "Fantasy Canyon (Uinta Basin)",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "SCENIC",
+        "categoryLabel": "Delicate Mudstone Gargoyle Badlands",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 48",
+        "accessLevel": "Open / Public",
+        "highlights": "Ten acres of wafer-thin 40-million-yr mudstone fins • Hollow lattices & Flying Witch • Remote Uinta badlands",
+        "directions": "From Vernal, drive east on US-40 for 10.5 mi to the Naples/Jensen cutoff, turn right (south) onto UT-45 for 20.5 mi crossing the Green River, then turn right (west) onto paved Glen Bench Road (Uintah County Road 2620) for 11.5 mi. Turn left (south) onto signed Fantasy Canyon gravel road (watch BLM wooden arrows carefully across oilfield junctions) and follow dusty dirt 3.8 mi south to the small trailhead kiosk and 0.6-mi loop.",
+        "notes": "Unlike chunky Goblin Valley, Fantasy Canyon's claystone eroded into razor-thin silhouettes barely inches thick—glowing best 45 minutes before sunset. Day-use only, never touch fragile fins, avoid wet clay, and yield to oilfield trucks.",
+        "gearTips": "Standard car handles dry oilfield gravel (yield to heavy water and oil trucks); pack a camera with wide lens, headlamp for twilight walk-out, and offline map (oilfield road web is confusing).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.13507,
+          39.78042
+        ]
+      },
+      "properties": {
+        "id": "ut-ag-49-nine-mile-canyon-great-hunt",
+        "order": 49,
+        "title": "Nine Mile Canyon (Great Hunt Panel)",
+        "region": "Uinta Mountains / Wasatch Back",
+        "category": "SCENIC",
+        "categoryLabel": "46-Mile Rock-Art Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 49",
+        "accessLevel": "Open / Public",
+        "highlights": "10,000+ Fremont & Ute carvings over 46 mi • Famous Great Hunt bighorn panel • High cliff granaries & stage stops",
+        "directions": "From Wellington on US-6/191 (6 mi east of Price), turn north onto signed Nine Mile Canyon Road (Carbon County Road 53 / Soldier Creek Rd). Drive 46.5 mi northeast through Soldier Creek and down winding sandstone canyon corridors—stopping at signed BLM panels along the way—then turn right into Cottonwood Canyon at mile 46.5 and drive 1.5 mi to the signed Great Hunt Panel pullout and viewing boardwalk.",
+        "notes": "Once a major 1,000-year-old Fremont farming valley and Buffalo Soldier supply route, Nine Mile rewards binoculars to spot tiny stone granaries high in cliff cracks. Stick to BLM pullouts off private ranches, leave rock art, watch gas trucks.",
+        "gearTips": "Any 2WD vehicle reaches the Great Hunt Panel cleanly (main canyon is mostly paved, side canyons rough dirt); pack binoculars, full fuel tank from Price or Wellington, and offline BLM guidebook.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Utah)",
+        "stateCode": "ut"
+      }
+    }
+  ]
+}

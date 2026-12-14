@@ -1,0 +1,1382 @@
+{
+  "type": "FeatureCollection",
+  "name": "mt_adventure_guide",
+  "metadata": {
+    "title": "Outland Montana Adventure Guide",
+    "stateCode": "mt",
+    "pinCount": 47,
+    "source": "Outland Backcountry Research — Montana",
+    "regions": [
+      "Northwest / Cabinet / Yaak",
+      "Southwest / Beaverhead / Bitterroot",
+      "Central / Big Belts / Little Belts / Bears Paw",
+      "Beartooth / Absaroka / Gallatin",
+      "Eastern Badlands / Missouri Breaks"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.96796,
+          48.96296
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-01-northwest-peak-lookout",
+        "order": 1,
+        "title": "Northwest Peak Fire Lookout",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,606-ft Yaak summit peering into BC & ID • Historic L-4 fire lookout cab • Near-zero foot traffic",
+        "directions": "From Troy, take US-2 west 9.5 mi and turn north onto MT-508 (Yaak Highway) for roughly 30 mi to the community of Yaak. Continue 3 mi west past Yaak on MT-508, then turn north onto Pete Creek Road (FS-338) and drive 20 mi up rough logging gravel to the Northwest Peak Trailhead (Trail #169). Hike 2.4 mi uphill along rocky switchbacks to the summit cab.",
+        "notes": "In Montana's far northwest corner, this 1930s lookout sits where wet cedar forest meets Selkirk granite. Snow hangs on the upper track into July; August–September opens sweeping views into British Columbia and Idaho.",
+        "gearTips": "High-clearance 4WD for Pete Creek Rd (FS-338), full spare tire, bear spray on your hip, offline topo maps, and warm wind layers for the exposed ridge.",
+        "secondaryCoords": "",
+        "warning": "Loaded log trucks run FS-338 weekdays (no cell); active grizzly country—carry bear spray.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.88491,
+          48.64853
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-02-yaak-falls",
+        "order": 2,
+        "title": "Yaak Falls Bedrock Cascades",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Stepped dark-slate ledges across Yaak River • Deep plunge pools under hemlocks • Kootenai NF riverside camp",
+        "directions": "From Troy on US-2, drive 3 mi west to the junction with MT-508 (Yaak River Road) and turn north. Follow winding MT-508 upriver for 7 mi directly to the signed Yaak Falls pullout and adjacent primitive Kootenai National Forest campground on the right. Walk 150 yards down the bedrock footpath to the lower cascade ledges.",
+        "notes": "Yaak Falls spills across broad dark-slate shelves framed by western hemlock and devil's club. Late May–June brings roaring snowmelt mist, while late August uncovers dry sculpted bedrock for careful scrambling near lower pools.",
+        "gearTips": "Grippy lug-soled footwear for wet mossy bedrock, bug spray in early summer, and a rain shell during spring runoff.",
+        "secondaryCoords": "Yaak Falls Campground (MT-508): 48.64478, -115.88613",
+        "warning": "Algae-slick slanted bedrock sits right above swift cold chutes—stay well back from wet edges.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.91481,
+          48.20853
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-03-ross-creek-cedars",
+        "order": 3,
+        "title": "Ross Creek Cedars Old-Growth Sanctuary",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "SCENIC",
+        "categoryLabel": "Old-Growth Grove",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "100-acre grove of 1,000-year-old red cedars • Inland rainforest in the Cabinets • Shady creek-bottom loop",
+        "directions": "From Troy, drive west on US-2 and turn south onto MT-56 (Bull Lake Highway) for 24 mi, passing the length of Bull Lake. Just 0.5 mi south of Bull Lake, turn west onto Ross Creek Road (FS-398) and follow the narrow gravel forest road 4 mi into the canyon to the trailhead parking loop.",
+        "notes": "Spared by loggers and fires thanks to a wet canyon floor, these cedars tower 175 feet tall and 12 feet wide along clear Ross Creek. Arrive early before Sandpoint day-trippers, check spring FS-398 road alerts, and carry bear spray.",
+        "gearTips": "Waterproof boots for spring mud, bear spray, and offline maps; trailers over 22 ft should skip narrow FR-398.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.6497,
+          47.389
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-04-taft-st-paul-pass-rail-tunnel",
+        "order": 4,
+        "title": "Taft Ghost Town & St. Paul Pass Rail Tunnel",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Rail Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Pitch-black 1.66-mi 1909 rail tunnel under divide • 1907 Taft ghost camp site • Links to 7 high steel trestles",
+        "directions": "From St. Regis on I-90, drive west 28 mi to Exit 5 (Taft) near Lookout Pass (watch for ongoing 2026 I-90 concrete reconstruction zones around the Taft interchange). Follow rough gravel Rainy Creek Road (FS-506) south ~2.0 mi from Exit 5 to the East Portal Trailhead parking lot right at the concrete mouth of the 8,771-ft St. Paul Pass Tunnel (Route of the Hiawatha). Buy your required seasonal trail pass at Lookout Pass Ski Area (Exit 0) or online before riding or walking through the tunnel.",
+        "notes": "Built between 1907 and 1909 above the wild saloon camp of Taft (burned in 1910), this cool 45°F dripping tunnel lets you bike straight underground into Idaho onto 15 miles of old rail grade and towering 230-ft steel trestles.",
+        "gearTips": "Bright handlebar headlight (300+ lumens) plus backup headlamp, helmet, waterproof shell (tunnel ceiling drips cold groundwater even in August), gravel or mountain bike, and Route of the Hiawatha pass.",
+        "secondaryCoords": "Lookout Pass Trail Pass Office (I-90 Exit 0): 47.45368, -115.69606",
+        "warning": "Hiawatha trail pass required late May–mid-Sept; real bike lights mandatory in dark tunnel.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.66667,
+          48.22144
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-05-leigh-lake-falls",
+        "order": 5,
+        "title": "Leigh Lake & Leigh Creek Falls",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Cirque & Falls",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-tier Leigh Creek Falls en route to a cirque tarn • 3,000-ft Snowshoe Peak wall • Mountain goats on talus",
+        "directions": "From Libby, travel south on US-2 for 7.5 mi near milepost 40 and turn right onto Bear Creek Road (FS-278). Follow FS-278 west for 3 mi, turn right onto Cherry Creek Road (FS-867) for 4.2 mi, then turn right onto steep single-lane Leigh Creek Road (FS-4786) for 1.5 mi to the Trail #132 loop. Hike 1.6 mi steeply up 1,150 vertical ft to the lake.",
+        "notes": "Ignore GPS routing up closed timber spurs—follow FS-278, FS-867, and FS-4786. The trail climbs beside mossy waterfalls into a dramatic rocky cirque right beneath 8,738-ft Snowshoe Peak; best hiked mid-July through October.",
+        "gearTips": "Trekking poles for the steep descent, water filter, bear spray, and a warm puffy for cold katabatic winds pouring off Snowshoe's snowfields.",
+        "secondaryCoords": "Blackwell Glacier Headwall: 48.22968, -115.68518 | Snowshoe Lakes Basin: 48.20268, -115.66132",
+        "warning": "Sensitive Cabinet grizzly habitat—hang food, pack bear spray, and watch scree for rockfall.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.35528,
+          47.87944
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-06-vermilion-falls",
+        "order": 6,
+        "title": "Vermilion Falls Bedrock Gorge",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Vermilion River pinched through a bedrock chute • Deep trout pool below • Quiet 14-mi Cabinet gravel drive",
+        "directions": "From Trout Creek on MT-200, drive 1.5 mi northwest across the Noxon Reservoir bridge and immediately turn east onto Blue Slide Road. Continue 5 mi on Blue Slide Road, then turn right onto Vermilion River Road (FS-154) and follow winding gravel upriver for 13.5 mi past Willow Creek Campground to the signed pullout and 100-yard footpath.",
+        "notes": "Fourteen miles of gravel off MT-200 keep this bedrock gorge remarkably peaceful. A 100-yard walk from FS-154 reaches slate slabs above a deep trout pool—watch undercut banks and remember bull trout are strictly catch-and-release.",
+        "gearTips": "Sturdy hiking shoes for slick riverside rock, offline maps (zero cell past Blue Slide Rd), and fly rod for catch-and-release cutthroat.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.29974,
+          48.79306
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-07-stone-hill-crags",
+        "order": 7,
+        "title": "Stone Hill Quartzite Crags Overlook",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff & Crag Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft Belt-quartzite cliffs above Lake Koocanusa • 400+ rock climbing routes • Bighorn sheep on rim ledges",
+        "directions": "From Eureka, take MT-37 southwest along the eastern shore of Lake Koocanusa for 16 mi to Milepost 51 (or drive 51 mi north from Libby on MT-37). Pull into the wide gravel turnouts on either side of the highway directly beneath the quartzite walls; climber footpaths scramble uphill to rim overlooks.",
+        "notes": "Tucked in a dry rain-shadow pocket near Canada, Stone Hill dries out earlier in spring and climbs later into fall than surrounding peaks. Non-climbers can scramble the northern gully for 20-mile views down Lake Koocanusa.",
+        "gearTips": "Sticky-soled approach shoes, helmet if walking beneath active climbing walls, binoculars for bighorn sheep, and plenty of water in summer heat.",
+        "secondaryCoords": "",
+        "warning": "Watch rockfall under active crags, warm-ledge rattlesnakes, and fast log trucks on MT-37.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.86711,
+          48.91969
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-08-therriault-pass-ten-lakes",
+        "order": 8,
+        "title": "Therriault Pass & Ten Lakes Basin",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Pass",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Glacier-carved limestone cirques by Canada • Big Therriault lakeside camping • Golden October subalpine larches",
+        "directions": "From US-93 just south of Eureka (near Fortine), turn east onto Grave Creek Road (FS-114) and follow gravel 9 mi into the Whitefish Range. Turn left onto Therriault Lakes Road (FS-319) and climb 11.4 mi up rough rocky switchbacks to Big Therriault Lake Campground and the Trail #87 trailhead leading over 6,417-ft Therriault Pass.",
+        "notes": "Ten Lakes delivers Glacier-caliber limestone high country with zero timed-entry passes. Hike south from 6,417-ft Therriault Pass toward Wolverine Basin and Bluebird Lake, especially in early October when larches glow gold.",
+        "gearTips": "High-clearance vehicle for rocky FS-319, bear canister or hang kit, water filter, and cold-weather sleeping pad for frosty subalpine nights.",
+        "secondaryCoords": "Big Therriault Lake Camp: 48.93675, -114.87783; Trailhead #87: 48.90114, -114.88781",
+        "warning": "4WD FS-319 stays snowbound into late June/July; dense grizzly country—keep a spotless camp.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.51267,
+          48.87973
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-09-hornet-lookout",
+        "order": 9,
+        "title": "Hornet Lookout (North Fork Flathead)",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,737-ft Whitefish lookout facing Glacier NP • Rentable USFS cab on a rocky crest • August huckleberry slopes",
+        "directions": "From Columbia Falls, drive 45 mi north on County Road 486 (North Fork Road), passing Polebridge along rough washboard gravel. Turn west (left) onto Whale Creek Road (FS-318) for 4 mi, then turn north (right) onto steep Hornet Road (FS-9805) for 5.2 mi to the gated trailhead parking area; hike the final 1 mi steeply to the lookout.",
+        "notes": "Rebuilt in the 1960s on a 1922 site, Hornet gazes straight across the North Fork Flathead at Kintla Peak without needing a Glacier park pass. Even without an overnight booking, day hikers are welcome up on the summit platform.",
+        "gearTips": "High-clearance 4WD for washboard North Fork Rd and rocky FS-9805, full-size spare tire and plug kit, bear spray, huckleberry bucket in August, and headlamp.",
+        "secondaryCoords": "",
+        "warning": "North Fork gravel shreds street tires (pack a spare) and grizzlies forage Aug berry slopes.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.42012,
+          47.83236
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-10-meadow-creek-gorge",
+        "order": 10,
+        "title": "Meadow Creek Gorge (South Fork Flathead)",
+        "region": "Northwest / Cabinet / Yaak",
+        "category": "SCENIC",
+        "categoryLabel": "Wilderness Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "South Fork Flathead slicing a white-limestone slot • Bob Marshall portal 60+ mi in • Deep cutthroat swim holes",
+        "directions": "From Hungry Horse on US-2, drive 55 mi south along Hungry Horse Reservoir via either West Side Reservoir Road (FS-895) or East Side Reservoir Road (FS-38) to the Spotted Bear area. At the West Side / Meadow Creek junction, continue south on Meadow Creek Road (FS-2826) for 10.1 mi to the dirt gorge pullout and Meadow Creek Trailhead.",
+        "notes": "A 2.5-hour gravel haul past Hungry Horse Reservoir keeps crowds away. Below the bridge and along the wilderness trail, clear snowmelt funnels through water-polished white limestone narrows packed with native westslope cutthroat.",
+        "gearTips": "High-clearance SUV or truck with full fuel tank (no gas past Hungry Horse/Martin City), full spare tire, bear spray, and offline maps.",
+        "secondaryCoords": "",
+        "warning": "FS-38 closes Dec 1–May 14; zero services or cell for 60+ miles in heavy grizzly country.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.24361,
+          46.51194
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-11-st-mary-peak-lookout",
+        "order": 11,
+        "title": "St. Mary Peak Fire Lookout",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1953 stone-base lookout at 9,351 ft • Views over Selway-Bitterroot & St. Mary Lake • Summit mountain goats",
+        "directions": "From Stevensville, take MT-269 west to US-93 and head south 2.3 mi. Turn right (west) onto St. Mary's Road for 1.8 mi, turn right onto Lookout Road for 7.1 mi, then bear left onto rough, rocky St. Mary's Peak Road (FS-739) for 3.2 mi to the trailhead lot. Climb 3.7 mi (2,450 ft gain) via Trail #116 to the summit cab.",
+        "notes": "Anchored to a 10-foot stone base after wind tore away the 1931 original, this classic timber cab caps a narrow granite ridge where mountain goats often lounge right beside the stairs among windswept whitebark pines.",
+        "gearTips": "High-clearance vehicle for rocky FS-739, trekking poles, 3 liters of water (none on ridge), windbreaker, and microspikes in June.",
+        "secondaryCoords": "St. Mary Trailhead: 46.50031, -114.20352",
+        "warning": "Final 3 miles of FS-739 are rocky 4WD; leave the bare summit fast if afternoon thunder builds.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.07702,
+          45.71834
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-12-overwhich-falls",
+        "order": 12,
+        "title": "Overwhich Falls",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "60-ft granite waterfall in West Fork Bitterroot • Shaded 3.5-mi spruce canyon walk • Peak flow late June–July",
+        "directions": "From Hamilton, drive south on US-93 for 30 mi toward Sula and turn west onto West Fork Road (MT-473) past Painted Rocks Reservoir. Continue up the West Fork drainage and turn onto Forest Road 5703 (Overwhich Creek Road) to the Trail #674 trailhead area, then hike roughly 3.5 mi along rocky Overwhich Creek to the falls.",
+        "notes": "Tucked at the southern tip of Bitterroot National Forest near the Idaho divide, Overwhich rarely sees more than a handful of hikers a week. Late June–July brings peak spray; autumn turns creekside alder and larch gold.",
+        "gearTips": "High-clearance vehicle for FR-5703, sturdy ankle-supporting boots, bear spray, and Bitterroot NF motor vehicle use map.",
+        "secondaryCoords": "Trailhead #674 approach: 45.70949, -114.04372",
+        "warning": "Remote 4WD drainage with zero cell; check West Fork Ranger District for deadfall and rules.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.33945,
+          46.82559
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-13-garnet-ghost-town",
+        "order": 13,
+        "title": "Garnet Ghost Town",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Preserved 1890s gold camp at 6,000 ft • Kelley's Saloon, Wells Hotel & miners' cabins • Ski-in winter access",
+        "directions": "From Missoula, drive east on MT-200 between mileposts 22 and 23 (about 30 mi east of town) and turn south onto Garnet Range Road (BLM Back Country Byway). Drive 4 mi paved and 9.5 mi gravel uphill to the BLM Garnet Ghost Town parking area; walk 0.2 mi down into the townsite.",
+        "notes": "Once housing 1,000 prospectors, Garnet emptied in the 1910s leaving original wallpaper, iron beds, and mine offices intact. Take the smoother MT-200 route rather than steep Bear Gulch—or ski in once snow closes the road.",
+        "gearTips": "BLM day-use fee ($3/person cash/envelope), sturdy boots for dusty mine trails, headlamp for peeking into dim sheds, and water.",
+        "secondaryCoords": "",
+        "warning": "Wheeled access closes mid-Dec–April (oversnow only); never enter or climb old mine shafts.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.24644,
+          46.31689
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-14-granite-ghost-town",
+        "order": 14,
+        "title": "Granite Ghost Town",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1890 brick Miners Union Hall 1,280 ft above town • Superintendent's House & tram ruins • Steep clay switchbacks",
+        "directions": "From the main flashing intersection in Philipsburg, head south past the old railroad trestle and immediately turn left onto steep, winding Granite Road. Climb 4.2 mi up narrow dirt switchbacks gaining 1,280 vertical ft directly to the Granite Ghost Town State Park ruins and pullout.",
+        "notes": "One of Montana's richest silver lodes once backed 3,000 residents here before the 1893 Silver Panic emptied the ridge overnight. Today the roofless brick Union Hall looks across Flint Creek Valley to the Pintler Range.",
+        "gearTips": "High-clearance 4WD (road turns to slick clay grease when wet), sturdy boots for broken glass and rusty nails, and daylight timing.",
+        "secondaryCoords": "",
+        "warning": "Steep 4WD dirt turns treacherous wet—dry daylight only; stay outside roped unstable walls.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.86921,
+          45.68048
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-15-canyon-creek-charcoal-kilns",
+        "order": 15,
+        "title": "Canyon Creek Charcoal Kilns",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Industrial Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "A dozen 1880s brick beehive ovens in a pine meadow • Fueled Glendale silver smelter • Pioneer 4x4 gateway",
+        "directions": "From I-15 take Exit 93 (Melrose) and head west through town across the railroad tracks onto Trapper Creek Road (Canyon Creek Road). Cross the Big Hole River channels and follow well-graded gravel 11 mi west into the East Pioneer Mountains foothills past the Glendale smelter ruins directly to the signed USFS kiln clearing.",
+        "notes": "Twenty-eight brick domes once slow-burned lodgepole pine into pure smelter charcoal here; a dozen still dot the clearing. Don't climb the fragile 140-year-old brick, and note winter snow closes upper Trapper Creek Rd.",
+        "gearTips": "Standard car works in dry summer (4WD if continuing up Quartz Hill), flashlight for checking masonry arches, and lunch gear.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.03641,
+          45.48942
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-16-coolidge-ghost-town",
+        "order": 16,
+        "title": "Coolidge Ghost Town & Elkhorn Mill",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "1914–32 Pioneer Mtns boomtown at 7,400 ft • Collapsed Boston-Montana silver mill • Log cabins & boiler drums",
+        "directions": "From Wise River on MT-43, head south 17 mi on the Pioneer Mountains Scenic Byway (FS-73), then turn east onto signed Coolidge Road (FS-2465) for roughly 2 mi on dirt gravel to the gated trailhead parking lot at 7,400 ft. Walk 0.7 mi level along the gated creekside track straight into the ghost town.",
+        "notes": "Named for Calvin Coolidge, this remote camp ran an electric narrow-gauge railroad until the Depression and a washout killed it in 1932. A flat 0.7-mile trail passes weathered cabins, rusted boilers, and views of the huge mill shell.",
+        "gearTips": "Sturdy hiking boots, bear spray, zoom lens for photographing the mill across Elkhorn Creek, and extra layers at 7,400 ft.",
+        "secondaryCoords": "Coolidge Trailhead Parking: 45.50072, -113.04321",
+        "warning": "Obey USFS closures around collapsing Elkhorn Mill and mine adits; stay out of sagging huts.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.09421,
+          45.48832
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-17-crystal-park",
+        "order": 17,
+        "title": "Crystal Park Quartz Digging Basin",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 17",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "220-acre USFS quartz & amethyst digging meadow • 7,800-ft Pioneer Mtns clearing • Legal $5 hand-tool digging",
+        "directions": "From I-15 just south of Dillon, take MT-278 west for 22 mi toward Polaris, then turn right (north) onto the Pioneer Mountains Scenic Byway (FS-73). Climb 17 mi north along paved mountain grades directly to the clearly signed Crystal Park entrance on the left.",
+        "notes": "Weathered granite pegmatite here drops doubly terminated quartz points, smoky crystals, and purple amethyst scepters. Skip the picked-over pits near the lot and walk 10 minutes up the northeast slope where runoff exposes fresh gravel.",
+        "gearTips": "Garden trowel, hand cultivator rake, 1/4-inch mesh sifting screen, water jug for rinsing clay off crystals, leather gloves, and $5 USFS day-use cash.",
+        "secondaryCoords": "Main Digging Meadow / Picnic Core: 45.48742, -113.10088",
+        "warning": "Open roughly June–mid-Oct; hand tools only, no digging within 5 ft of trees, refill holes.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.72639,
+          45.32944
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-18-ajax-lake-cirque",
+        "order": 18,
+        "title": "Ajax Lake Alpine Cirque",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Alpine Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,530-ft glacial cirque under Ajax Peak • Technical 4-mi 4x4 crawl keeps traffic thin • Wild brook & cutthroat",
+        "directions": "From Wisdom in the Big Hole Valley, drive south on MT-278 for 6.6 mi to the Twin Lakes Campground turnoff. Follow FS-945 west to the forest boundary, then turn right onto Big Swamp Creek Road (FS-625) for 4.6 mi to the 'Ajax Lake 4 Miles' dispersed camping pullout. Continue 4 mi up steep rocky ledges in a true 4x4 or hike in on foot.",
+        "notes": "Carved into the Continental Divide under 10,084-ft Ajax Peak, Ajax Lake holds wild trout framed by talus chutes and late snow. Stock SUVs can park at the lower dispersed flat and hike 4 miles; built 4x4s with skid plates can crawl up.",
+        "gearTips": "True high-clearance 4WD with low range and skid plates (or hiking boots from the lower flat), bear spray, warm sleeping bag, and fly rod.",
+        "secondaryCoords": "",
+        "warning": "Final 4 miles of FS-625 have boulder ledges (built 4WD only); usually snowbound into July.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.63668,
+          45.77757
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-19-humbug-spires",
+        "order": 19,
+        "title": "Humbug Spires Wilderness Study Area",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Spires & Canyon",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "70+ white granite spires up to 600 ft tall off I-15 • 3-mi Moose Creek pine hike • Trad crags & quiet BLM trails",
+        "directions": "From I-15 roughly 26 mi south of Butte (or 36 mi north of Dillon), take Exit 99 (Moose Creek) and turn east onto graded gravel Moose Creek Road. Drive 3.3 mi straight to the end of the road at the BLM trailhead kiosk and vault toilet, then hike 3 mi up the creekside footpath to The Wedge spire overlook.",
+        "notes": "Just three miles east of I-15 between Butte and Dillon, over 70 pale granite towers erupt straight out of timbered ridges. Hike 3 miles along Moose Creek to the base of The Wedge to watch falcons and trad climbers overhead.",
+        "gearTips": "Sturdy hiking shoes, binoculars for cliffside raptors, plenty of water, and bear spray; standard cars handle Moose Creek Rd easily.",
+        "secondaryCoords": "Moose Creek BLM Trailhead: 45.75380, -112.63220",
+        "warning": "Moose Creek Road closes to motor vehicles Dec 2–May 15 for wintering elk and bighorn sheep.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.23893,
+          45.94327
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-20-ringing-rocks",
+        "order": 20,
+        "title": "Ringing Rocks Phonolith Field",
+        "region": "Southwest / Beaverhead / Bitterroot",
+        "category": "SCENIC",
+        "categoryLabel": "Geologic Oddity",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "BLM boulder pile ringing like bronze bells when tapped • Chime vanishes if moved • 3.2-mi rocky dirt climb",
+        "directions": "From I-90 roughly 18 mi east of Butte, take Exit 241 (Pipestone) and drive east 0.75 mi along the gravel frontage road on the north side of the interstate. Turn north onto the signed unpaved BLM road, cross the railroad tracks, and crawl 3.2 mi up rough rocky dirt to the rail-fenced parking pullout; walk 100 yards to the boulders.",
+        "notes": "Internal stress inside this weathered Boulder Batholith pile makes the rocks chime like tuned bells—haul one off the pile and it goes dead dull. Tap gently with a small wrench across neighboring boulders to hear different notes.",
+        "gearTips": "High-clearance SUV or truck (deep ruts and rocks damage sedans), small steel hammer or crescent wrench, and sturdy boots for scrambling.",
+        "secondaryCoords": "",
+        "warning": "Rough 4WD access; tap lightly without sledges, never chip or take rocks, watch for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.73718,
+          46.84926
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-21-refrigerator-canyon",
+        "order": 21,
+        "title": "Refrigerator Canyon",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "SCENIC",
+        "categoryLabel": "Slot Canyon & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "White-limestone slot 20–30°F cooler than outside • 100-ft walls 10 ft apart • Gates of the Mountains portal",
+        "directions": "From Helena, head north via I-15 to the Gates of the Mountains / Lincoln Road corridor (or east via York and Nelson), connecting onto gravel Beaver Creek Road (FS-138) deep into the Big Belt Mountains. Follow FS-138 to the signed Refrigerator Canyon Trail #259 pullout and hike 1.2 mi uphill straight into the cool limestone narrows.",
+        "notes": "On 95-degree Helena afternoons, stepping into this sunless limestone cleft feels like walking into a giant cooler with damp moss and pocket springs. Full public access reopened after 2024 Horse Gulch Fire closures lifted.",
+        "gearTips": "High-clearance vehicle for gravel FS-138, light fleece layer even in mid-summer, bear spray, and sturdy boots for loose canyon scree.",
+        "secondaryCoords": "Upper Canyon Backcountry Camp: 46.86712, -111.74718",
+        "warning": "High-clearance 4WD access; skip the narrow slot during thunderstorms and check fire alerts.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.18602,
+          46.43187
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-22-mount-edith",
+        "order": 22,
+        "title": "Mount Edith — Big Belts Highpoint",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,504-ft Big Belts highpoint over Canyon Ferry • Cirque tarn at Edith Lake • Views across five Montana ranges",
+        "directions": "From Townsend, drive east on US-12 toward Deep Creek Canyon, then turn north onto signed Forest Service mountain roads climbing toward the Edith Lake / Duck Creek Pass network (approaching from either the west Canyon Ferry side or east Meagher County side). High-clearance rigs climb to upper trailhead turnouts for the rugged ridge ascent.",
+        "notes": "Rising 5,700 feet above the Missouri Valley, Mount Edith sweeps from the Bob Marshall massif across to the Absarokas and Crazies. Deep snowpack shuts upper roads into July, keeping late-summer wildflower basins quiet.",
+        "gearTips": "High-clearance 4WD, offline Helena NF MVUM map, 3 liters water, wind shell, and bear spray.",
+        "secondaryCoords": "Edith Lake Cirque: 46.43778, -111.21028",
+        "warning": "Rough 4WD roads snow in into early July; watch fast afternoon lightning on the bare crest.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.18247,
+          46.80348
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-23-camp-baker-smith-river",
+        "order": 23,
+        "title": "Camp Baker — Smith River Canyon Launch",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness River Portal",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 23",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Sole public launch for 59-mi permit canyon float • 1,000-ft limestone walls & pictographs • Multi-day trout trip",
+        "directions": "From White Sulphur Springs, travel west 17 mi on MT-360 (Fort Logan Road) across open ranchland. Turn north onto gravel Smith River Road and follow it 9.6 mi along rolling foothills directly to the Camp Baker State Park launch site and ranger check-in station.",
+        "notes": "Camp Baker is the only public put-in for a roadless 59-mile limestone float flanked by private ranches and black bears fishing trout water. Overnight trips require winning FWP's February lottery, while shoreline day-use stays open.",
+        "gearTips": "Lottery float permit (required for overnight floats), durable raft or canoe, dry bags, bear-resistant food containers, and portable groover toilet.",
+        "secondaryCoords": "",
+        "warning": "FWP lottery permit required overnight with zero public takeouts for 59 mi; respect ranches.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.93478,
+          47.21231
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-24-sluice-boxes-canyon",
+        "order": 24,
+        "title": "Sluice Boxes Canyon & Railway Ruins",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Canyon & Rail Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Canyon hike wading Belt Creek on an 1891 rail grade • Collapsing trestles & stone tunnel • 400-ft limestone walls",
+        "directions": "From the town of Belt (30 mi southeast of Great Falls), head south on US-89 for 15 mi and turn west onto Evans-Riceville Road following Montana State Parks signage. Continue 0.5 mi on county gravel to the Riceville Bridge parking area, vault toilet, and trailhead descending into Belt Creek Canyon.",
+        "notes": "1945 floods wiped out Great Northern's silver-branch tracks here, leaving steel abutments and a blasted rock tunnel wedged between 400-ft cliffs. Expect multiple chilly creek crossings—late July to September brings the safest water.",
+        "gearTips": "Quick-dry wading shoes or old trail runners (no bare feet on slick cobbles), trekking poles for current balance, headlamp for the rail tunnel, and dry bag.",
+        "secondaryCoords": "Riceville Bridge Trailhead Parking: 47.21241, -110.93504",
+        "warning": "Skip swift cold fords in May–June runoff; watch warm limestone for poison ivy and snakes.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.69306,
+          46.91528
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-25-memorial-falls",
+        "order": 25,
+        "title": "Memorial Falls Twin Cascades",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Twin cascades in a mossy Little Belts gully • Easy 0.4-mi spruce walk off US-89 • Tall frozen winter ice pillars",
+        "directions": "From the tiny historic silver town of Neihart on US-89, drive south 2 mi along Kings Hill National Scenic Byway toward Showdown Ski Area. Pull into the signed Memorial Falls Trailhead (#738) on the east (left) side of US-89 and hike 0.4 mi up the cool forested creek gully to both the lower and upper cascades.",
+        "notes": "Two miles south of Neihart off US-89, Memorial Falls splits into twin drops inside a cool shaded side canyon. Scramble carefully up wet rocks to the upper bowl in June, or pack microspikes in January for ice pillars (carry bear spray).",
+        "gearTips": "Waterproof boots with solid tread (microspikes in winter/spring) and a light jacket for the chilly ravine.",
+        "secondaryCoords": "Trailhead parking on US-89: 46.91312, -110.69771",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.71817,
+          46.83821
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-26-porphyry-peak-lookout",
+        "order": 26,
+        "title": "Porphyry Peak Fire Lookout",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Lookout & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8,194-ft Little Belt active fire lookout • 360° views of Crazies & Big Snowies • 3.5-mi rocky forest road",
+        "directions": "From Neihart, drive south on US-89 roughly 8 mi to Kings Hill Pass near Showdown Montana Ski Area. Turn west onto the signed Kings Hill / Porphyry Peak Forest Service road network and climb rough, rocky gravel switchbacks ~3.5 mi to the exposed 8,194-ft summit lookout clearing.",
+        "notes": "Perched above timberline on the pale porphyry rock that gave it its name, this lookout still watches over central Montana timber during lightning summers. Bring binoculars on crisp mornings to spot the Crazy Mountains and Absarokas.",
+        "gearTips": "High-clearance vehicle for rocky summit switchbacks, windproof jacket, binoculars, and offline Helena-Lewis & Clark NF maps.",
+        "secondaryCoords": "Kings Hill Pass (US-89 Turnoff): 46.84111, -110.69528",
+        "warning": "Rocky 4WD climb snows in Nov–June; drop off the bare summit fast if afternoon thunder builds.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.50293,
+          46.77187
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-28-big-snowy-ice-caves",
+        "order": 28,
+        "title": "Big Snowy Mountains Ice Caves",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "SCENIC",
+        "categoryLabel": "Ice Cave & Alpine Plateau",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Subterranean limestone ice cave on an 8,000-ft plateau • 5-mi climb from Crystal Lake • Frozen floor in August",
+        "directions": "From Lewistown, head north on US-87 for 8.7 mi and turn left onto signed Crystal Lake Road. Drive gravel 5.3 mi to a Y-junction, bear left 3.9 mi to the Recreation Area sign, then turn left and drive 12.7 mi up narrow forest road to Crystal Lake Campground. Hike 5 mi one-way (2,200 ft gain) up Ice Caves Trail #455 onto Snowy Crest Trail #490.",
+        "notes": "Rising like an 8,600-ft island plateau out of prairie, the Big Snowies trap winter air inside karst fissures so thick ice stays frozen through 90°F summers. Follow Trails #493/#455 carefully from Crystal Lake (cave mouth isn't pinned).",
+        "gearTips": "High-clearance vehicle for Crystal Lake Rd, 3+ liters water (zero water along the climb), headlamp plus backup, microspikes for the icy entrance, and warm jacket.",
+        "secondaryCoords": "Crystal Lake Campground Trailhead: 46.79990, -109.51412 | Crystal Cascades Spring: 46.78719, -109.48102",
+        "warning": "4WD access, zero water on the 8,000-ft crest, fast storms; use traction and lights on ice.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.22272,
+          47.21778
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-29-judith-peak-radar-ruins",
+        "order": 29,
+        "title": "Judith Peak Cold War Radar Ruins",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cold War Ruins & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,428-ft summit with Cold War SAGE radar pads • Views across seven island ranges • Pair with Maiden gold camp",
+        "directions": "From Lewistown, drive northeast on US-191 for 10 mi and turn right (east) onto Maiden Road following signs toward historic Maiden. Continue 15 mi as pavement transitions to steep, winding BLM gravel climbing through the old Maiden mining gulch all the way to the open summit parking area atop Judith Peak.",
+        "notes": "Cold War airmen once scanned polar bomber routes from domes atop this windy crest. Today public BLM concrete pads open 100-mile prairie views—pair the descent with Maiden Canyon's collapsed stamp mills below.",
+        "gearTips": "High-clearance AWD/4WD for rough upper gravel switchbacks, heavy windbreaker, and binoculars for spotting surrounding island ranges and the Moccasin Mountains.",
+        "secondaryCoords": "",
+        "warning": "Steep 4WD switchbacks turn impassable in snow or wet clay; stay clear of fenced active radio towers.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.65803,
+          48.32361
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-30-bearpaw-lake-beaver-creek",
+        "order": 30,
+        "title": "Bearpaw Lake & Beaver Creek Park Backcountry",
+        "region": "Central / Big Belts / Little Belts / Bears Paw",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Island Range Backcountry",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "10,000-acre county park in the volcanic Bears Paws • Pine-rimmed Bearpaw Lake • Dark northern-lights skies",
+        "directions": "From Havre on US-2, drive south on 5th Avenue, which becomes MT-234 (Beaver Creek Road). Continue 9 mi south to enter the 17-mile-long Beaver Creek Park corridor and drive another 8 mi deeper into the wooded canyon to Bearpaw Lake Fishing Access and primitive creekside campgrounds.",
+        "notes": "Rising straight out of Hi-Line wheat fields 45 miles from Saskatchewan, Beaver Creek Park offers quiet creek camps and hikes toward Baldy. Watch map lines along the south edge where public ground meets Rocky Boy's Reservation.",
+        "gearTips": "Standard vehicle reaches Bearpaw Lake easily (high-clearance needed for primitive side spurs), bug spray, and binoculars.",
+        "secondaryCoords": "Beaver Creek Park HQ: 48.29464, -109.66513",
+        "warning": "Stay on public park land (tribal permit needed for Rocky Boy's); wet clay turns to gumbo.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.22333,
+          45.45028
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-31-storm-castle-peak",
+        "order": 31,
+        "title": "Storm Castle Peak Pinnacle",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliff & Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "7,165-ft limestone prow 1,800 ft over Gallatin Canyon • Steep 5-mi RT switchbacks • Spanish Peaks views",
+        "directions": "From Bozeman, take US-191 south 22 mi into Gallatin Canyon (about 14 mi south of Gallatin Gateway). Just past milepost 62, turn left (east) across the green bridge onto Storm Castle Creek Road (FS-132) and drive 1.5 mi gravel to the trailhead parking turnout; climb 2.5 mi via 18 switchbacks to the narrow summit rock.",
+        "notes": "Skipping busy Hyalite Canyon, Storm Castle packs 1,800 feet of climb into five round-trip miles. Its narrow limestone summit prow drops sharply on three sides above Gallatin Gorge—rewarding on calm, clear mornings.",
+        "gearTips": "Grippy trail shoes, trekking poles for steep gravel switchbacks, bear spray, and headlamp for sunrise or sunset hikes.",
+        "secondaryCoords": "Storm Castle Trailhead: 45.44117, -111.22324",
+        "warning": "Sheer unguarded cliffs on the summit nose, loose scree going down, and creekside grizzlies.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.51972,
+          45.50004
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-32-pine-creek-falls",
+        "order": 32,
+        "title": "Pine Creek Falls & Alpine Gorge",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "WATERFALL",
+        "categoryLabel": "Alpine Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft Absaroka falls in a narrow granite notch • Mist-soaked June footbridge • Gateway to Pine Creek Lake",
+        "directions": "From Livingston, drive south 10.5 mi on US-89 into Paradise Valley, turn left (east) onto MT-540 / East River Road across the Yellowstone River, then turn right onto signed Pine Creek Road. Follow paved-to-gravel Pine Creek Road 3 mi uphill straight to the Custer Gallatin NF picnic area and Trail #47 lot; hike 1.2 mi up to the falls.",
+        "notes": "Fed by snowfields under Black Mountain, Pine Creek thunders through a gneiss notch in June, drenching the timber footbridge. Carry bear spray in Absaroka country, and push 4 more miles up Trail #47 if you want glacial Pine Creek Lake.",
+        "gearTips": "Waterproof shell during June runoff, sturdy boots, bear spray, and trekking poles if continuing up to Pine Creek Lake.",
+        "secondaryCoords": "Pine Creek Campground Trailhead (#47): 45.49843, -110.52360",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.49725,
+          45.24165
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-33-passage-falls",
+        "order": 33,
+        "title": "Passage Falls (Mill Creek)",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Double-tier falls 13.5 mi up Mill Creek • Dark volcanic ledges & spruce draw • Quieter than valley trails",
+        "directions": "From Pray in Paradise Valley (25 mi south of Livingston on US-89), turn east onto Mill Creek Road (FS-486) and cross the Yellowstone River. Follow paved-to-gravel FS-486 roughly 13.5 mi up the narrowing canyon past Snowbank Campground to the Passage Creek Trailhead (#70), then hike 2.4 mi uphill along Passage Creek to the falls.",
+        "notes": "Thirteen miles past Chico hot-springs traffic, Passage Creek spills over dark volcanic rock inside a cool spruce canyon where dippers dive into cold mist. Make plenty of noise along the roaring water and pack bear spray in grizzly habitat.",
+        "gearTips": "Sturdy hiking shoes, bear spray (prime grizzly corridor), bug spray in July, and warm fleece for the shaded canyon.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.20612,
+          45.54962
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-34-natural-bridge-falls",
+        "order": 34,
+        "title": "Natural Bridge Falls (Boulder River)",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "WATERFALL",
+        "categoryLabel": "Subterranean Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Boulder River plunges into a limestone sinkhole • Blasts out a cliff wall 100 ft below • Two wild seasonal flows",
+        "directions": "From Big Timber on I-90, drive south 25 mi up Main Boulder Road (MT-298) alongside cottonwood bends and ranch meadows directly to the signed Custer Gallatin National Forest Natural Bridge Falls Picnic Area on the left. Short rim paths lead to both upper sinkhole and lower cliffside viewing decks.",
+        "notes": "In low late-summer water, the whole river vanishes underground and blasts straight out halfway down the cliff; June snowmelt also sends roaring overflow 100 feet over the top lip. Stay behind rim railings above the vertical limestone gorge.",
+        "gearTips": "Standard passenger car easily reaches the paved lot; bring a rain jacket during June high water.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.21806,
+          45.22083
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-35-independence-ghost-town",
+        "order": 35,
+        "title": "Independence Ghost Town & Mining District",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4WD Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,249-ft 1890s gold camp at Boulder headwaters • Hand-notched cabins & rusted boilers • Rocky 4WD creek fords",
+        "directions": "From Big Timber, drive south 25 mi on MT-298 past Natural Bridge Falls, continuing roughly 28 mi further south up Main Boulder Road (FS-6632) past Box Canyon Ranger Station. Beyond the graded gravel end, crawl slowly uphill along steep, boulder-strewn 4WD mining tracks and shallow creek fords into Basin Creek and the Independence townsite.",
+        "notes": "Founded in 1888 beneath Haystack Peak, Independence peaked near 300 residents before 20-foot snowpacks killed it by 1900. Collapsing log cabins, square nails, and rusted ore carts sit quiet in a high meadow ringed by wilderness.",
+        "gearTips": "True high-clearance 4WD with low-range gearing and tough sidewalls, recovery strap, full fuel tank from Big Timber, bear spray, and offline maps.",
+        "secondaryCoords": "Box Canyon Guard Station (Main Boulder Rd): 45.54120, -110.35420",
+        "warning": "Technical 4WD with rock steps, creek fords, zero cell, late-July snow, and active grizzlies.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.95935,
+          45.06966
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-36-lulu-pass-mining-loop",
+        "order": 36,
+        "title": "Lulu Pass & Daisy Pass 4WD Mining Loop",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Alpine Pass",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 36",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "9,872-ft 4WD mining pass above Cooke City • Iron-stained McLaren Mine benches • Loops back over Daisy Pass",
+        "directions": "From Cooke City on US-212, turn north at the east end of town onto Lulu Pass Road (FS-207) and drive 5.5 mi steeply up rocky switchbacks past iron-red tailings piles to 9,872-ft Lulu Pass. Capable high-clearance 4x4 rigs can connect across Daisy Pass (FS-3240) to loop back down to Cooke City.",
+        "notes": "Cut by 1880s prospectors in the New World district, the Lulu–Daisy loop climbs nearly to 10,000-ft alpine tundra above Cooke City. Spot mountain goats on red-stained Fisher Mountain and stay off reclaimed mine ground.",
+        "gearTips": "High-clearance 4WD with tough tires (sharp mine tailings rock), warm layers even in August, bear spray, and recovery gear.",
+        "secondaryCoords": "",
+        "warning": "Sharp rock and deep drifts block this 4WD pass into mid-July; stay strictly on USFS roads.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.91315,
+          45.11735
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-37-goose-lake-4wd-basin",
+        "order": 37,
+        "title": "Goose Lake 4WD Trail & Alpine Basin",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Alpine Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 37",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Technical 7.5-mi Jeep climb to a 9,865-ft basin • Off-trail hike to Grasshopper Glacier • Dispersed lake camps",
+        "directions": "Drive 1.5 mi east of Cooke City on US-212 toward Colter Pass and turn north onto the signed Goose Lake Jeep Trail (FS-3230). Crawl 7.5 mi north over rough rock ledges, granite stair-steps, and waterbars up to the dispersed lakeside camps at Goose Lake.",
+        "notes": "Cut in the 1930s for copper claims, FS-3230 takes 1.5–2 slow hours of low-range crawling to cover 7.5 miles. Strong hikers can trek 3.5 miles off-trail to Grasshopper Glacier, where extinct locusts sit frozen in old blue ice.",
+        "gearTips": "High-clearance 4WD with low range, skid plates, and rock sliders (expect 1.5–2 hours each way), 20°F camp gear, and bear canisters.",
+        "secondaryCoords": "",
+        "warning": "Technical 4WD only during short Aug–Sept snow window; sharp rocks shred SUV sidewalls/pans.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.88552,
+          45.35351
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-38-woodbine-falls",
+        "order": 38,
+        "title": "Woodbine Falls (Stillwater Canyon)",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "280-ft sheer-cliff falls down Beartooth granite • Reopened Trail #93 footbridge • Bighorn sheep by Stillwater",
+        "directions": "From Absarokee on MT-78, turn west onto County Road 419 (Nye Road) and drive 28 mi up the Stillwater River valley past the tiny hamlet of Nye and the Stillwater platinum mine. Just before the road ends at the wilderness boundary, turn left into Woodbine Campground and hike 0.8 mi up the rocky creekside footpath to the falls overlook.",
+        "notes": "Between 3,000-ft canyon walls above the Stillwater River, Woodbine roars heaviest in June snowmelt on a rebuilt footbridge after 2022 floods. Watch mine traffic on CR-419, carry bear spray, and glass the Stillwater bridge for bighorns.",
+        "gearTips": "Sturdy hiking shoes for the rocky creek trail, bear spray, and waterproof shell in spring.",
+        "secondaryCoords": "Woodbine Campground Trailhead: 45.35221, -109.89642",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.40162,
+          45.16164
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-40-pryor-big-ice-cave",
+        "order": 40,
+        "title": "Pryor Mountains Big Ice Cave",
+        "region": "Beartooth / Absaroka / Gallatin",
+        "category": "SCENIC",
+        "categoryLabel": "Ice Cave & Wild Horse Range",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Limestone ice cave at 7,513 ft frozen year-round • Pryor Wild Horse Range corridor • Spur to Dry Head Overlook",
+        "directions": "From US-310 about 3 mi south of Bridger (or north of Warren), turn east onto signed Pryor Mountain Road (FS-2308). Drive 22 mi southeast across red-bed sage flats to the Custer Gallatin National Forest boundary, then climb rough rocky limestone gravel 12 mi further up-mountain directly to the Big Ice Cave picnic turnout.",
+        "notes": "High inside the Pryors, Big Ice Cave stays near freezing even when the basin below bakes at 100°F. Roll 4.5 miles further south in dry 4x4 past Spanish mustangs to peer 2,500 feet straight down into Bighorn Canyon from Dry Head.",
+        "gearTips": "High-clearance 4WD, heavy-duty tires (sharp limestone shale), warm fleece for the cave deck, headlamp, and plenty of extra water and fuel.",
+        "secondaryCoords": "Dry Head Overlook (Bighorn Canyon Rim): 45.11910, -108.31220",
+        "warning": "4WD clay turns to grease in rain and snow-closes Oct–May; carry a full spare, zero cell.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.04353,
+          47.81526
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-41-hole-in-the-wall-white-cliffs",
+        "order": 41,
+        "title": "Hole-in-the-Wall (White Cliffs of the Missouri)",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Arch & River Breaks",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 41",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "40-ft sandstone window atop White Cliffs (RM 78.3) • Sketched by Lewis & Clark in 1805 • 37-mi river float",
+        "directions": "Accessible only by watercraft on the Upper Missouri River Breaks National Monument. Launch canoe or kayak at Coal Banks Landing (off US-87 north of Fort Benton via Coal Banks Rd) and paddle 37 mi downstream through white Eagle Sandstone cliffs to River Mile 78.3; scramble 0.5 mi uphill from camp to the arch.",
+        "notes": "Paddling past white sandstone fins and dark basalt dikes looks much as Meriwether Lewis drew it in May 1805. Climb the 0.5-mile path behind boat camp near dusk to catch glowing river bends through the 40-ft sandstone window.",
+        "gearTips": "Canoe or kayak, BLM river boater registration, 1 gallon water per person/day (Missouri silt clogs filters fast), sun shade, and wind-proof tent.",
+        "secondaryCoords": "Coal Banks Landing Boat Launch: 48.03386, -110.22799",
+        "warning": "Afternoon prairie gusts whip whitecaps fast; pack all water and BLM-required portable toilet.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.94767,
+          47.77221
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-42-cow-island-crossing",
+        "order": 42,
+        "title": "Cow Island Crossing & Nez Perce Trail",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic River Crossing",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 42",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1870s Missouri steamboat landing (RM 126.5) • Sept 1877 Nez Perce ford & skirmish • Remote cottonwood bend",
+        "directions": "Accessible either by river (River Mile 126.5 between Judith Landing and James Kipp) or via rugged BLM dirt Cow Island Trail Road branching north from the Winifred / Bullwhacker backcountry network or south off the Chinook–Hays corridor. Strictly dry-weather high-clearance 4WD required for the final gumbo-clay coulee descent.",
+        "notes": "When low autumn water stalled sternwheelers, crews unloaded tons of freight here for overland haul up Cow Creek. Chief Joseph's Nez Perce forded here in September 1877—faint rifle pits and freight ruts still mark the bluffs.",
+        "gearTips": "High-clearance 4WD with recovery boards and shovel (dry weather only), extra fuel, 5 gallons water, offline BLM map, and binoculars for bighorn sheep.",
+        "secondaryCoords": "",
+        "warning": "Bentonite gumbo clay—never drive Breaks 4WD tracks in rain; short showers trap rigs for days.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.50889,
+          47.91667
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-43-zortman-little-rockies",
+        "order": 43,
+        "title": "Zortman & Little Rocky Mountains Mining Camp",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Camp & Island Range",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Remote gold enclave in the volcanic Little Rockies • Ruby Gulch limestone canyons • Free Camp Creek BLM camps",
+        "directions": "From Malta on US-2, drive south 44 mi on US-191 toward the Missouri Breaks (or head 23 mi north from Fred Robinson Bridge), then turn west onto paved Bear Gulch / Zortman Road for 6 mi straight into the foothills village and surrounding BLM Camp Creek Campground.",
+        "notes": "Rising 5,700 feet out of empty sage plains, the Little Rockies hide trout creeks, 1890s cyanide gold ruins, and nearby Wild Bunch outlaw lore at Landusky. Camp free on BLM forest spurs and wander old stone assay foundations.",
+        "gearTips": "Standard car handles paved Bear Gulch Rd (4WD for Landusky–Zortman dirt mountain loop), bear/rattlesnake awareness, and offline BLM parcel map.",
+        "secondaryCoords": "",
+        "warning": "North slopes border Fort Belknap Reservation (permit required); skip fenced cleanup pits.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -108.56256,
+          47.61753
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-44-slippery-ann-cmr-breaks",
+        "order": 44,
+        "title": "Slippery Ann & CMR Breaks Auto Tour",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wildlife Breaks & Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "20-mi gumbo-ridge loop in CMR Refuge • September bull elk rut on river flats • Dark-sky Breaks camping",
+        "directions": "From US-191 just 1 mi north of the Fred Robinson Bridge (James Kipp Recreation Area), turn east onto the signed gravel CMR Auto Tour Route. Drive 5.5 mi east along timbered coulees to the Slippery Ann Elk Viewing Flats, then continue 15 mi further east across dry Breaks ridges in dry weather.",
+        "notes": "Every September at dusk, dozens of bull elk drop from dry pine ridges onto Slippery Ann meadows to bugle and spar while coyotes howl overhead. Continue out the 20-mile Auto Tour for roadless badlands and dispersed camping.",
+        "gearTips": "High-clearance vehicle (dry weather only), spotting scope or 10x42 binoculars, extra fuel (closest gas is Lewistown or Malta 65+ mi away), and full spare.",
+        "secondaryCoords": "James Kipp River Camp (US-191): 47.62412, -108.68521",
+        "warning": "Wet gumbo traps 4WD rigs and no fuel for 65 mi—skip in rain; stay in cars for elk viewing.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.88692,
+          47.6164
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-45-hell-creek-badlands",
+        "order": 45,
+        "title": "Hell Creek Fossil Badlands & Fort Peck Arm",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Badlands & Shoreline",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "Cretaceous T-rex badlands dipping into Fort Peck Lake • Striped hoodoos & petrified stumps • Dark skies by Jordan",
+        "directions": "From Jordan on MT-200 (the geographic epicenter of Montana's Big Open), turn north onto County Road 543 (Hell Creek Road). Drive 25.5 mi north along rough washboard gravel cutting through open sagebrush prairie and banded badlands directly to Hell Creek State Park and the surrounding CMR Wildlife Refuge bluffs.",
+        "notes": "Barnum Brown dug the first T. rex skeleton right out of these striped coulees in 1902. Camp above the Fort Peck bays, fish for walleye, and hike public ridges (avoid wet clay tracks, and look only—taking vertebrate fossils is illegal).",
+        "gearTips": "Good all-terrain tires for 26 mi of washboard CR-543, sun protection, kayak or fishing gear for walleye/pike, and red-light headlamp for stargazing.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -106.36552,
+          45.32482
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-47-poker-jim-butte-lookout",
+        "order": 47,
+        "title": "Poker Jim Butte Fire Lookout",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "OVERLOOK",
+        "categoryLabel": "Badlands Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 47",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,325-ft Custer NF lookout on a red scoria mesa • 80-mi Tongue River & Bighorn views • Quiet ponderosa breaks",
+        "directions": "From Ashland on US-212, drive east 5 mi, turn south on MT-484 (Otter Creek Road) for 19 mi, then turn west onto gravel Cow Creek Road (FS-4773) for 11 mi climbing through ponderosa pine ridges. Follow signed Forest Service spur roads steeply up to the Poker Jim Butte lookout tower.",
+        "notes": "Custer National Forest's Ashland District packs rugged ponderosa canyons and brick-red clinker buttes across eastern Montana. Hit Poker Jim Butte at sunrise for mule deer ridges, red cliffs, and distant Bighorn snowfields.",
+        "gearTips": "High-clearance 4WD (scoria-clay roads turn slick fast in rain), full spare tire, offline Custer Gallatin NF map, and extra water.",
+        "secondaryCoords": "",
+        "warning": "Remote 4WD red-clay roads turn impassable after storms (no cell); watch rocks for snakes.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.38867,
+          46.82575
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-48-terry-badlands-calypso",
+        "order": 48,
+        "title": "Terry Badlands WSA — Calypso Trail",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Badlands Rim",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 48",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "8.5-mi clay rim track past red scoria spires & arch • 1907 single-lane iron rail bridge • Zero-crowd BLM badlands",
+        "directions": "From Terry on I-94, head west 1 mi on Old Highway 10 frontage road and turn north onto Milwaukee Road across the historic iron-truss Milwaukee Road bridge spanning the Yellowstone River. Continue past the BLM kiosk onto the primitive 8.5-mi Calypso Trail two-track climbing sharply onto the rimrock overlooks.",
+        "notes": "Terry Badlands delivers sculpted hoodoos, striped clay basins, and red spires with zero pavement and virtually no traffic. Park at Scenic Overlook to hike cross-country down to the Natural Bridge and wind-carved sandstone.",
+        "gearTips": "High-clearance 4WD strictly in bone-dry weather, recovery gear, full spare tire, hiking boots, and 2 gallons of water per person.",
+        "secondaryCoords": "Calypso Trailhead / Bridge Access Sign: 46.77310, -105.42280",
+        "warning": "Severe bentonite clay—even light drizzle turns 4WD Calypso Trail into axle-deep grease.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.5253,
+          47.2821
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-49-intake-yellowstone-agate-bars",
+        "order": 49,
+        "title": "Intake Diversion — Yellowstone Moss Agate Bars",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & River Bars",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 49",
+        "accessLevel": "Open / Public",
+        "highlights": "Public Yellowstone cobble bars rich in moss agates • Petrified wood & spring paddlefish • Below high-water only",
+        "directions": "From Glendive on I-94, drive northeast 17 mi along MT-16 toward Sidney and turn right onto signed Intake Road (County Road 552). Continue 1 mi east to the public Intake Fishing Access Site and walk up or downstream strictly below the high-water mark along exposed cobble bars.",
+        "notes": "Washed hundreds of miles from Absaroka volcanics, waxy amber-and-black Montana moss agates pile onto cobble bars every spring after ice-out. Walk into low sun with a squirt bottle so translucent stones glow against wet cobbles.",
+        "gearTips": "Canvas rockhounding pouch, wading sandals or mud boots, spray bottle of water, sunglasses, and Montana public stream-access map.",
+        "secondaryCoords": "Glendive Lower Yellowstone Bar access: 47.11491, -104.66504",
+        "warning": "Stay strictly below ordinary high-water mark (private uplands border banks); watch current.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -104.47139,
+          46.04444
+        ]
+      },
+      "properties": {
+        "id": "mt-ag-50-medicine-rocks-labyrinth",
+        "order": 50,
+        "title": "Medicine Rocks Sandstone Labyrinth",
+        "region": "Eastern Badlands / Missouri Breaks",
+        "category": "SCENIC",
+        "categoryLabel": "Sandstone Labyrinth & Dark Skies",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 50",
+        "accessLevel": "Open / Public",
+        "highlights": "Swiss-cheese sandstone pillars & arches • Bortle Class 1 Dark Sky Sanctuary • Frontier carvings & rock camps",
+        "directions": "From Ekalaka in far southeastern Montana, drive north 11 mi on MT-7 (or 25 mi south from Baker on MT-7) to Milepost 10 and turn west onto the signed county gravel connector straight into Medicine Rocks State Park. Primitive tent sites sit right beneath the weathered sandstone pillars.",
+        "notes": "Teddy Roosevelt camped here in 1883 and called it 'as fantastically beautiful a place as I have ever seen.' Scramble porous 60-million-year-old sandstone mazes by day and sleep under pure Bortle-1 stars 75 miles from city glow.",
+        "gearTips": "Red headlamp for dark-sky viewing, sturdy approach shoes for sandy scrambling, wind-anchored tent, and all drinking water (none on site).",
+        "secondaryCoords": "Nearby Chalk Buttes Overlook: 45.73389, -104.68639",
+        "warning": "Never carve or scratch soft sandstone walls; watch shaded rock overhangs for rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (Montana)",
+        "stateCode": "mt"
+      }
+    }
+  ]
+}

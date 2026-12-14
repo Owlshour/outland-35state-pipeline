@@ -1,0 +1,1411 @@
+{
+  "type": "FeatureCollection",
+  "name": "ak_adventure_guide",
+  "metadata": {
+    "title": "Outland Alaska Adventure Guide",
+    "stateCode": "ak",
+    "pinCount": 48,
+    "source": "Outland Backcountry Research — Alaska",
+    "regions": [
+      "Southcentral & Kenai",
+      "Interior, Fairbanks & Dalton",
+      "Wrangell-St. Elias & Copper River",
+      "Southeast & Inside Passage",
+      "Southwest, Kodiak & Aleutians"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.33006,
+          61.78932
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-01-gold-bullion-mine-craigie-creek",
+        "order": 1,
+        "title": "Gold Bullion Mine & Craigie Creek",
+        "region": "Southcentral & Kenai",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4WD Mine & Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1908 alpine gold mine ruins on Bullion Mtn • Rough 4WD Craigie Creek corridor • Quiet backside of Hatcher Pass",
+        "directions": "From Palmer, drive north on Palmer-Fishhook Rd into Hatcher Pass, pass Independence Mine, and continue over the gravel summit onto Willow-Fishhook Rd. Descend the west side of the pass for 5.0–6.2 mi until the road bends hard left; turn right onto the unmarked rough Craigie Creek mining road and park at the lower pullout. Stay right at the immediate fork to bypass private claims, then follow the rutted 4WD track ~4.2 mi up-valley toward Dogsled Pass and the Gold Bullion workings.",
+        "notes": "Way quieter than tourist-heavy Independence Mine, this alpine divide still holds rusted tram iron, stone foundations, and quartz tailings on open tundra. Snow usually locks the summit road until early July and returns by late September.",
+        "gearTips": "High-clearance 4WD or ATV/UTV if driving past the pullout, sturdy lugs for loose scree, windproof shell, and offline topo maps.",
+        "secondaryCoords": "Craigie Creek valley turnoff area: 61.7900, -149.3800",
+        "warning": "Summit road stays snow-closed through June; stick to the public trail and stay out of old adits.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.1209,
+          61.8581
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-02-bomber-glacier-b29-wreckage",
+        "order": 2,
+        "title": "Bomber Glacier B-29 Wreckage",
+        "region": "Southcentral & Kenai",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Glacier Crash Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "1957 USAF TB-29 Superfortress aluminum wreckage • Steep scramble over Bomber Pass • High Talkeetna glacier basin",
+        "directions": "From Palmer, drive north up Palmer-Fishhook Rd to Milepost 14.5 and turn right onto Archangel Rd, following the rough gravel track ~2.3 mi to the Reed Lakes Trailhead at road's end. Hike ~4.5 mi past the old Snowbird Mine camp, Lower Reed Lake, and the boulder-choked ascent to Upper Reed Lake. From the upper lake, climb the unmarked steep talus and snow chute northeast to Bomber Pass (5,328 ft), then traverse east onto Bomber Glacier to reach the wreckage (~11–12 mi round-trip, 3,600+ ft gain).",
+        "notes": "Six crew perished when a TB-29 clipped this ridge in a 1957 whiteout, and twisted props, wings, and fuselage ribs surface and re-bury themselves each summer. Late July to early September brings the clearest pass conditions.",
+        "gearTips": "Microspikes or crampons, trekking poles or ice axe for Bomber Pass snowfields, gaiters, warm alpine layers, and satellite communicator.",
+        "secondaryCoords": "Bomber Pass: 61.85457, -149.13325",
+        "warning": "Exposed talus, hidden crevasses, fast whiteouts, and bears; treat the crash as a memorial.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.39246,
+          59.98654
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-03-fort-mcgilvray-caines-head",
+        "order": 3,
+        "title": "Fort McGilvray (Caines Head)",
+        "region": "Southcentral & Kenai",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "WWII concrete gun bunkers 650 ft over Resurrection Bay • Tide-gated coastal trail • Dark ammo tunnels",
+        "directions": "From Seward, drive south 2.5 mi along narrow Lowell Point Rd to the Lowell Point State Recreation Site parking lot. Hike south 2.0 mi on the forested coastal trail to Tonsina Point, then cross the 2.5-mi boulder-strewn intertidal beach zone to North Beach strictly during a low tide window. From North Beach, follow the old military supply road uphill 2.0 mi (650 ft climb) straight into the concrete casemates and observation bunkers of Fort McGilvray.",
+        "notes": "Built in 1941–44 to guard Seward's rail terminal, Fort McGilvray's empty 6-inch gun emplacements sit high above the bay. Leave Lowell Point 1.5–2 hours before a low tide under +2.5 ft, or camp at North Beach and exit on the next low.",
+        "gearTips": "Printed NOAA Seward tide table, bright headlamp for pitch-black bunker corridors, waterproof hiking boots, rain gear, and bear spray.",
+        "secondaryCoords": "Lowell Point Trailhead: 59.9960, -149.4350",
+        "warning": "Tides above +3 ft flood the beach against sheer cliffs; never start the crossing on an incoming tide.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.53167,
+          60.7925
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-04-hirshey-mine-palmer-creek",
+        "order": 4,
+        "title": "Hirshey & Swetman Mines (Palmer Creek)",
+        "region": "Southcentral & Kenai",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Alpine Road & Mine",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Shelf-road 4WD climb to 3,000-ft Kenai tundra • 1911 Lucky Strike gold & mill relics • Turnagain Arm views",
+        "directions": "From the Seward Highway at Milepost 56.7, turn onto the Hope Highway and drive 16.0 mi toward Hope. Just before entering town, turn right (south) onto Resurrection Creek Rd, go 0.9 mi, and turn left onto Palmer Creek Rd (USFS Rd 914). Climb narrow forested switchbacks past Coeur d'Alene Campground (~6.5 mi) into wide alpine cirques; high-clearance 4WD is needed above the campground to reach the Swetman mill site (~9.5–12 mi) and hike east up to the Hirshey Mine workings.",
+        "notes": "One of the rare spots in Chugach National Forest where you can drive straight into open alpine tundra. Expect whistling hoary marmots, rusted cyanide mill tanks at road's end, and thick alpine blueberries every August.",
+        "gearTips": "High-clearance 4WD with sturdy tires (8+ inches clearance), spare tire, tow strap, rain layers, and bear spray.",
+        "secondaryCoords": "Swetman Mill Site: 60.78469, -149.55020",
+        "warning": "Narrow shelf road with drop-offs and snow into mid-July; stay out of old shafts and claims.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.90531,
+          61.78433
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-05-eska-falls-jonesville-mine",
+        "order": 5,
+        "title": "Eska Falls & Jonesville Coal Trail",
+        "region": "Southcentral & Kenai",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 5",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Hidden waterfalls in Eska Creek canyon • 1917 Matanuska coal grades • Exposed coal seams in the canyon walls",
+        "directions": "From Palmer, drive northeast on the Glenn Highway (AK-1) ~13 mi to Sutton (Milepost 61.5) and turn left (north) onto Jonesville Rd. Drive past Coyote Lake onto rough, rutted Eska Mine Rd, staying left at each Y-intersection following small brown hiker markers to the primitive parking cul-de-sac (61.74915, -148.90942). Past the non-motorized gate, hike north ~3.5–4 mi up the old coal-haul grade and rugged Eska Creek canyon footpath straight to the falls.",
+        "notes": "Black bituminous coal seams still stripe Eska Creek from its 1917–1960s railroad mining days. Push past the noisy gravel pits and non-motorized gate—the canyon quickly narrows into quiet alder benches and alpine cascades.",
+        "gearTips": "High-clearance vehicle for rutted Eska Mine Rd, waterproof boots for muddy coal-clay stretches, bear spray, and offline GPS track.",
+        "secondaryCoords": "Eska Mine Rd Trailhead Cul-de-Sac: 61.74915, -148.90942 | East Pullout: 61.74915, -148.89801",
+        "warning": "Informal shooting near the lower gravel pits; stay on the main road past the gate and watch loose shale.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.11645,
+          61.06076
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-07-crow-pass-monarch-mine",
+        "order": 7,
+        "title": "Crow Pass & Monarch Mine Ruins",
+        "region": "Southcentral & Kenai",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Historic Pass & Mine",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Old Iditarod alpine pass by Raven & Jewel Glaciers • 1909 Monarch Mine tramway debris • Crystal Lake USFS cabin",
+        "directions": "From Anchorage, drive south 37 mi on the Seward Highway to Milepost 90 and turn east onto the Alyeska Highway toward Girdwood. Go 2.3 mi, turn left onto Crow Creek Rd, and follow the narrow winding gravel road 5.5 mi to the large Chugach NF trailhead parking lot at road's end. Hike uphill ~1.25 mi and take the left/lower fork through the rusted Monarch Mine ruins before climbing steep switchbacks another 2.5 mi past Crystal Lake to Crow Pass (3,400 ft).",
+        "notes": "This 3.7-mile climb kicks off the 1910 Iditarod mail route past hanging glaciers, mountain goats, and tangled Monarch Mine cables to Crystal Lake. Go July–September once avalanche chutes clear; skip the wild Eagle River ford unless geared up.",
+        "gearTips": "Sturdy waterproof boots, trekking poles, microspikes in early summer (snow lingers into July), wind shell, and bear spray.",
+        "secondaryCoords": "Crow Pass Trailhead: 61.02825, -149.11602",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.55423,
+          61.41657
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-08-knik-glacier-jim-creek-trail",
+        "order": 8,
+        "title": "Knik Glacier Terminus (Jim Creek 4WD)",
+        "region": "Southcentral & Kenai",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Glacier Flats",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "15–20 mi braided river-bar 4WD track • Close-up views of blue Knik Glacier ice • Wide glacial outwash valley",
+        "directions": "From Palmer, drive south on the Old Glenn Highway ~8.5 mi toward Butte, turn left onto Knik River Rd, and follow it ~11 mi to the Jim Creek / Sullivan Ave staging area inside the Knik River Public Use Area (61.52652, -149.00351). Air down and follow the braided gravel-bar tracks east along the north side of the Knik River for 15–20 mi, negotiating shifting glacial channels and silt bogs to the turnaround bluffs facing Knik Glacier.",
+        "notes": "Shifting Knik River channels hide soft glacial silt that buries unprepared rigs to the frame all summer. Locals love running it in Feb–March on fatbikes, sleds, or built 4x4s once the river freezes solid to the iceberg lake.",
+        "gearTips": "Built high-clearance 4WD with winch, recovery boards, snorkel/diff breathers, tire deflator/compressor, buddy rig, and satellite messenger.",
+        "secondaryCoords": "Jim Creek Staging Area: 61.52652, -149.00351 | 4WD Overlook Turnaround: 61.40400, -148.58500",
+        "warning": "Silt traps and rising braided channels strand trucks weekly; bring recovery gear or verify solid ice.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.97562,
+          61.29407
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-09-serenity-falls-hut-eklutna",
+        "order": 9,
+        "title": "Serenity Falls Hut & Eklutna Glacier",
+        "region": "Southcentral & Kenai",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Alpine Hut",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Reservable state park hut 12 mi up Eklutna Lake • Sits beside Serenity Falls • Easy summer bike or winter ski",
+        "directions": "From Anchorage, drive north 26 mi on the Glenn Highway to the Eklutna exit, turn right onto Eklutna Lake Rd, and follow it 10 mi to the Chugach State Park campground parking lot ($5 day fee). Ride or hike the Eklutna Lakeside Trail along the lake and on up the East Fork valley past glacial moraine and creek crossings to Serenity Falls Hut at about Mile 12.",
+        "notes": "Book individual bunks up to 6 months ahead through Alaska State Parks (pack your own firewood, treat creek water, no dogs). Biking the flat lakeside trail makes a breezy day trip—just carry bear spray and check ATV schedule days.",
+        "gearTips": "Mountain bike or fatbike for the 8-mi lakeside approach, creek-crossing shoes, bear-resistant food canister, stove/fuel, and warm sleeping bag.",
+        "secondaryCoords": "Eklutna Lake Trailhead: 61.41630, -149.14620",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -151.1959,
+          59.6215
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-10-grewingk-glacier-lake-saddle",
+        "order": 10,
+        "title": "Grewingk Glacier Lake & Saddle Trail",
+        "region": "Southcentral & Kenai",
+        "category": "SCENIC",
+        "categoryLabel": "Glacier Lake & Bay",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Boat-only glacial lagoon in Kachemak Bay State Park • Forested Saddle Trail to Halibut Cove • Grounded icebergs",
+        "directions": "Drive to the end of the Sterling Highway onto the Homer Spit and book a round-trip water taxi out of Homer Small Boat Harbor requesting drop-off at Glacier Spit and pickup at the Saddle Trailhead in Halibut Cove. From Glacier Spit beach, hike 3.2 mi flat through spruce woods and braided gravel outwash to Grewingk Glacier Lake. Return via the Saddle Trail junction, climbing 500 ft over a mossy ridge and descending wooden stairs 1.2 mi to Halibut Cove (~5.5 mi point-to-point).",
+        "notes": "Zero road access keeps Grewingk wild right across from Homer. Book pickup at sheltered Halibut Cove Saddle to dodge afternoon bay chop that cancels Glacier Spit boats, and give the calving ice face plenty of room if packrafting.",
+        "gearTips": "Waterproof boots, warm windproof layer for the open water taxi crossing, bear spray, and confirmed VHF/satellite check-in plan with your boat captain.",
+        "secondaryCoords": "Saddle Trailhead (Halibut Cove): 59.60138, -151.16505",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.84978,
+          65.27336
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-11-tolovana-hot-springs",
+        "order": 11,
+        "title": "Tolovana Hot Springs",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "SCENIC",
+        "categoryLabel": "Hike-In Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "11-mi hike- or ski-in soak above Minto Flats • Outdoor cedar tubs & wood-heated cabins • Aurora soaking in winter",
+        "directions": "From Fairbanks, drive north on the Steese Highway to Fox, turn left onto the Elliott Highway (AK-2), and continue west/northwest to Milepost 93 (about 100 road miles from Fairbanks). Park in the signed pullout on the south side of the highway. Follow the undulating, 11-mi backcountry ridge trail south across open spruce forest, burn scars, and subarctic dome ridges down into the Tolovana Hot Springs valley (also accessible by ski/snowmachine in winter).",
+        "notes": "Zero power, cell bars, or road noise—just 130°F mineral water piped into hillside cedar tubs and cozy cabins staked by 1910 prospectors. Reserve overnight cabins or day-soak passes online well ahead, especially for winter aurora trips.",
+        "gearTips": "Broken-in backcountry boots or touring skis/pulks in winter, dry socks for boggy summer sections, headlamp, swimsuit, and full food/stove kit.",
+        "secondaryCoords": "",
+        "warning": "Private lease requiring advance online reservations—no drop-ins; expect -30°F cold and overflow in winter.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.9925,
+          65.20917
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-12-hutlinana-hot-springs",
+        "order": 12,
+        "title": "Hutlinana Hot Springs",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "SCENIC",
+        "categoryLabel": "Primitive Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Undeveloped 108°F wild thermal creek pool • Deep Interior spruce woods • Prime winter ski or snowmachine trek",
+        "directions": "From Fairbanks, follow the Elliott Highway (AK-2) northwest past Livengood toward Manley Hot Springs to roughly Milepost 128, just before the highway bridge crossing Hutlinana Creek. Park carefully in the informal pullouts on the east/right side of the road. Follow the unmaintained, lightly brushed trail northeast ~6.5–7 mi along the Hutlinana Creek drainage (staying on higher benches when summer permafrost bogs flood) until steam and sulfur odor pinpoint the gravel soaking pool.",
+        "notes": "No tubs, cabins, or signs—just a raw gravel-and-mud soak bubbling along Hutlinana Creek. Skip summer's waist-deep muskeg and blackflies and ski or snowmachine in February–April when the creek corridor packs out fast.",
+        "gearTips": "GPS unit with offline topo (trail vanishes in summer brush), waterproof bog boots or backcountry skis, mosquito headnet in summer, fire starter, and spare dry base layers.",
+        "secondaryCoords": "",
+        "warning": "No cell signal and risky winter creek overflow in sub-zero cold; keep your head above pool water.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.699103,
+          63.403563
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-13-castner-glacier-ice-cave",
+        "order": 13,
+        "title": "Castner Glacier Ice Cave",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "SCENIC",
+        "categoryLabel": "Glacier Ice Cave",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Blue-ice tunnel carved by Castner Creek • Flat 1.3-mi frozen creek walk off Richardson Hwy • Frozen ceiling boulders",
+        "directions": "From Delta Junction, drive south ~50 mi on the Richardson Highway (AK-4) into the eastern Alaska Range to Milepost 217.3–218, just southwest of the Castner Creek Bridge. Park cleanly in the highway right-of-way pullouts without blocking snowplows. Walk east ~1.3 mi up the braided gravel bar (or frozen winter snowpack) of Castner Creek straight into the moraine-covered terminus of Castner Glacier, where the creek emerges from the cave mouth.",
+        "notes": "Dark rock debris hides the glacier until the sculpted blue ice arch suddenly opens ahead. Go Nov–March when Castner Creek freezes solid—summer turns the bore into a roaring, impassable meltwater torrent.",
+        "gearTips": "Heavy-duty microspikes or crampons, bright headlamp, climbing helmet if stepping near the portal, insulated winter boots, and sub-zero shell layers.",
+        "secondaryCoords": "Richardson Hwy MP 217.5 Parking / Trailhead: 63.40395, -145.73540",
+        "warning": "Unpredictable ice and boulder falls inside; view from outside April–Oct and never enter during thaws.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -148.35694,
+          64.9525
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-14-murphy-dome-radar-overlook",
+        "order": 14,
+        "title": "Murphy Dome Radar Summit",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "OVERLOOK",
+        "categoryLabel": "Radar Peak & Dark Sky",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "2,930-ft Cold War radar summit above Fairbanks • 360° dark-sky aurora horizon • Clear-day Denali views",
+        "directions": "From Fairbanks, take Geist Rd west onto Chena Pump Rd, turn north on Sheep Creek Rd (or follow Goldstream Rd), and turn west onto Murphy Dome Rd. Follow Murphy Dome Rd ~12 mi as pavement transitions to packed, frost-heaved gravel climbing steadily to the broad summit turnaround at 2,930 ft. Park outside the fenced active USAF Long Range Radar perimeter and walk the open tundra shoulders around the dome.",
+        "notes": "This old 1951 Air Force hilltop sits above Fairbanks' winter ice fog, making it the local go-to for northern lights and midnight sun. Stay outside the fenced USAF radome and watch for blowing snow on the summit road in winter.",
+        "gearTips": "AWD/4WD with studded or snow tires October–April, extreme cold-weather parka (windchill is brutal on the exposed ridge), tripod, and red-light headlamp.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.50568,
+          65.11433
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-15-chatanika-gold-dredge-3",
+        "order": 15,
+        "title": "Chatanika Gold Dredge No. 3 & Davidson Ditch",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Gold Dredge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1928 bucket-line gold dredge in its tailings pond • Fed by 90-mi Davidson Ditch • Old Steese Hwy pullout view",
+        "directions": "From Fairbanks, drive north on the Steese Highway (AK-6) past Fox and Cleary Summit to Milepost 28.6 (near the historic Chatanika Lodge and Old Steese Highway). Look across the valley floor amid the sinuous serpentine dredge tailings on the west side of the road where the rusted multi-story hull and stacker boom of Gold Dredge No. 3 rest. Continue up the Steese Hwy to Milepost 57.3 (U.S. Creek Rd) to inspect massive rusted steel siphon sections of the historic Davidson Ditch.",
+        "notes": "Dredge No. 3 chewed frozen Chatanika gravel until 1962 using water piped 90 miles through the Davidson Ditch. Past fires stripped it to a dramatic rusted steel skeleton best photographed right from the Old Steese Highway pullout.",
+        "gearTips": "Binoculars or telephoto lens for safe roadside photography, sturdy boots along pullouts, and bug repellent in June–July.",
+        "secondaryCoords": "Davidson Ditch Siphon (Steese MP 57.3): 65.22639, -146.95250",
+        "warning": "Hull sits on private patented ground with rusted steel and deep ponds; check parcel lines and don't climb.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -146.3607,
+          64.9046
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-16-granite-tors-alpine-loop",
+        "order": 16,
+        "title": "Granite Tors Alpine Loop",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "OVERLOOK",
+        "categoryLabel": "Granite Monoliths & Loop",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "100-ft granite monoliths rising from tundra • 15-mi wilderness loop & Mile 7.5 shelter • Classic Fairbanks trad crag",
+        "directions": "From Fairbanks, take the Steese Highway north 5 mi and turn right onto Chena Hot Springs Rd. Drive 39.5 mi into Chena River State Recreation Area and turn left into the Granite Tors Campground and Day-Use parking lot (64.9046, -146.3607; $5 parking fee). Cross the footbridge over the Chena River and hike the 15-mi Granite Tors Loop clockwise (steeper climb straight up to the main tors around Mile 5.5) or counterclockwise via the gradual 7.5-mi west ridge to the shelter.",
+        "notes": "Pin marks the MP 39.5 trailhead; the 100-ft frost-sculpted granite fins crown the ridge 5.5 miles up. Pack 3+ liters of water—there is zero surface water from Mile 3 to Mile 12—and keep bear spray handy on August berry slopes.",
+        "gearTips": "3+ liters water capacity (dry upper ridge), sturdy trail runners or boots for boggy lower spruce flats, bear spray, and mosquito headnet in July.",
+        "secondaryCoords": "Alternate main parking lot: 64.90348, -146.36400",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.0764,
+          63.8731
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-17-stampede-trail-teklanika",
+        "order": 17,
+        "title": "Stampede Trail & Teklanika Corridor",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Backcountry Track",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1930s mining freight track along Denali's north edge • Boggy boreal 4WD/OHV corridor • Unbridged Teklanika crossing",
+        "directions": "From Healy, drive north 2.0 mi on the George Parks Highway (AK-3) to Milepost 251.1 and turn west onto Stampede Rd. Follow the paved and graded gravel road ~4.5–5.0 mi past homesteads toward Eight Mile Lake (63.8731, -149.0764), where state maintenance ends and the infamous deeply rutted mud-and-tussock track begins. Standard cars must stop near Mile 5; high-clearance 4WD, ATVs, or hikers continue west across the unbridged Savage River (~Mile 6) and toward the Teklanika River.",
+        "notes": "Cut in the 1930s to haul antimony ore—and famous for Bus 142, airlifted out in 2020—this raw Interior track still draws self-reliant overlanders, packrafters, and winter mushers looking for wide-open taiga solitude.",
+        "gearTips": "Built 4WD/ATV with mud tires and winch (or fatbike/packraft), knee-high bog boots, bear spray, satellite communicator, and offline topo maps.",
+        "secondaryCoords": "Parks Hwy / Stampede Rd Junction: 63.8667, -149.0200",
+        "warning": "Savage and Teklanika Rivers have no bridges; glacial surges turn crossings deadly fast—never cross high water.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -147.5008,
+          63.1578
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-18-valdez-creek-mine-ghost-town",
+        "order": 18,
+        "title": "Valdez Creek Mine & Ghost Camp",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "RUINS_MINE",
+        "categoryLabel": "4WD Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 1903 gold district off Denali Hwy • Vast hydraulic tailings benches • Alaska Range views & August caribou",
+        "directions": "From Cantwell on the George Parks Highway, drive east ~55 mi along the unpaved Denali Highway (AK-8) to roughly Milepost 79 (or ~79 mi west from Paxson on the Richardson Hwy) and turn north onto primitive Valdez Creek Rd. High-clearance 4WD is required to navigate washed-out ruts, cobbles, and creek braids northeast ~6–8 mi toward the historic Valdez Creek camp. For 2WD vehicles, stop at the signed Valdez Creek Mine Overlook at Denali Hwy Milepost 85 (63.14419, -147.53200).",
+        "notes": "First struck in 1903 and worked heavily through the 1990s, Valdez Creek's Clearwater tundra now delivers wide dispersed camping, late-August caribou sightings, and rusted heavy iron left over from the final gold push.",
+        "gearTips": "High-clearance 4WD with 10-ply tires (Denali Hwy shreds passenger tires), full-size spare, extra fuel jerrycan (no services for 135 mi), and bear spray.",
+        "secondaryCoords": "Denali Hwy MP 85 Overlook: 63.14419, -147.53200",
+        "warning": "Denali Hwy closes Oct–mid-May; verify parcel lines and stay out of active claims and gravel pits.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.7418,
+          67.6034
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-19-sukakpak-mountain-dalton",
+        "order": 19,
+        "title": "Sukakpak Mountain (Dalton Highway)",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "OVERLOOK",
+        "categoryLabel": "Brooks Range Spire",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "4,459-ft Brooks Range marble spire over Dalton Hwy • Permafrost aufeis & pingo mounds • Arctic gravel-bar camps",
+        "directions": "From Fairbanks, drive north on the Elliott Highway to Livengood (MP 73), then turn onto the Dalton Highway (AK-11) and continue north past the Yukon River Bridge and Coldfoot (MP 175) to Milepost 203.1–207. Pull safely off the highway at the wide gravel pullout near Milepost 203.1 on the west side of the Dietrich River, or scout the steep scree gullies rising directly east of the highway around Milepost 205–207 for off-trail ridge scrambles.",
+        "notes": "Named for the Iñupiaq 'marten deadfall trap,' Sukakpak's gleaming tilted marble face guards the central Brooks Range. Top off fuel at Coldfoot (MP 175) and scramble the north or south flanks rather than the crumbling west wall.",
+        "gearTips": "Full-size spare tire (two spares recommended for Dalton Hwy), CB radio for haul-road semi-trucks, windproof layers, helmet for loose rock, and bear spray.",
+        "secondaryCoords": "Dalton Hwy MP 203.1 Pullout: 67.5960, -149.7840",
+        "warning": "No cell signal or towing for hundreds of miles; yield fast to semis and watch loose rock and grizzlies.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.4147,
+          65.4848
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-20-pinnell-mountain-eagle-summit",
+        "order": 20,
+        "title": "Pinnell Mountain Trail (Eagle Summit)",
+        "region": "Interior, Fairbanks & Dalton",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Alpine Tundra Traverse",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "27-mi high-alpine ridge above treeline • Two free BLM shelter cabins • Solstice sun from 3,624-ft Eagle Summit",
+        "directions": "From Fairbanks, drive northeast 107.3 mi on the Steese Highway (AK-6)—mostly paved then graded gravel beyond Milepost 81—to the Eagle Summit Trailhead parking lot on the north side of the pass (65.4848, -145.4147). For the full 27-mi point-to-point traverse, stage a shuttle vehicle at Twelvemile Summit (Steese Hwy MP 85.5), or hike out-and-back 6–9 mi west along the rock-cairn-marked tundra crest toward the first BLM shelter cabin.",
+        "notes": "Almost the entire White Mountains ridge stays above 3,500 ft among Dall sheep, golden plovers, and Fortymile caribou. Pack a stove, map your saddle water refills, and use the two log cabins if June sleet or ridge winds howl.",
+        "gearTips": "4-season wind-resistant tent, heavy rain/wind shell, trekking poles, water filter (carry 2–3L between saddle springs), and bear canister.",
+        "secondaryCoords": "Twelvemile Summit South Trailhead: 65.3947, -145.9756",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -142.85282,
+          61.52236
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-21-jumbo-mine-bonanza-ridge",
+        "order": 21,
+        "title": "Jumbo & Bonanza Upper Mine Tramways",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "High-Alpine Copper Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Cliff-bolted timber tram stations at 5,800 ft • 3,800-ft climb above Kennecott mill • Kennicott Glacier views",
+        "directions": "From Chitina, drive 59 mi east along the rough, spike-strewn gravel McCarthy Road to the Kennicott River footbridge parking lot; walk across and shuttle 5 mi north to Kennecott Mill Town. From the upper mill road, take the signed Bonanza/Jumbo Mine Trail east, climbing relentless forested switchbacks ~2.5 mi to the Jumbo/Bonanza split. Bear left for Jumbo Mine (4.9 mi one-way, 3,500+ ft gain) or right for Bonanza Mine (4.5 mi one-way, 3,800 ft gain).",
+        "notes": "Most visitors stay at the red mill below, leaving these 1911–1938 copper workings remarkably quiet. Blue-green azurite and malachite color the scree while leaning timber tram towers hang directly above Kennicott Glacier.",
+        "gearTips": "Sturdy ankle-supporting boots, trekking poles for the quad-crushing descent, 3L water, windproof layer, bear spray, and two spare tires for McCarthy Rd.",
+        "secondaryCoords": "Bonanza Mine Upper Adit: 61.52056, -142.83500",
+        "warning": "Steep scree and rotten timbers—stay out of mine portals; old rail spikes on McCarthy Rd puncture tires.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -144.01549,
+          61.48878
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-22-kuskulana-river-gorge-bridge",
+        "order": 22,
+        "title": "Kuskulana River Gorge Rail Bridge",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Gorge Bridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "1910 steel rail bridge 238 ft over Kuskulana River • Single-lane wooden deck • Rim paths & Gilahina trestle ahead",
+        "directions": "From Glennallen, take the Richardson Highway south 33 mi to Milepost 82.5, turn east onto the Edgerton Highway for 33 mi to Chitina, and continue east onto the unpaved McCarthy Road. Drive 17.3 mi past the Copper River bridge and Strelna to the dirt pullouts immediately west or east of the narrow one-lane Kuskulana River Bridge. Park completely off the travel lane and walk out along the pedestrian edge or down the steep dirt rim paths for full canyon views.",
+        "notes": "Built in -40°F cold in 1910 for Kennecott copper trains, this 525-ft span still rattles under tires on timber planks. Walk across for peak vertigo, then roll to MP 29 to see the sagging 90-ft wooden Gilahina River trestle.",
+        "gearTips": "High-clearance vehicle with full-size spare for McCarthy Rd washboard and spikes, wide-angle lens, and sturdy shoes for dusty gorge rim viewpoints.",
+        "secondaryCoords": "Gilahina Wooden Trestle (MP 29): 61.44860, -143.73360",
+        "warning": "Single-lane deck—check oncoming traffic before driving or walking, and stay back from loose gorge rims.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.713382,
+          61.626122
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-23-nugget-creek-public-cabin",
+        "order": 23,
+        "title": "Nugget Creek Backcountry Cabin",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Cabin & Track",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Free first-come NPS log cabin under Mt. Blackburn • 14.5-mi Kotsina mining corridor • Kuskulana Glacier views",
+        "directions": "From Chitina, drive 14.5 mi east on the McCarthy Road and turn left (north) onto the unmarked, rough gravel Kotsina Road. Standard vehicles must park near the junction; follow Kotsina Rd ~2.5 mi north to the state/NPS trailhead boundary (crossing Strelna Creek), then hike, fatbike, or ride permitted ATVs ~12 mi east-northeast along the historic mining track and creek terraces directly to the Nugget Creek Cabin.",
+        "notes": "This no-reservation Wrangell-St. Elias shelter offers wooden bunks, a wood stove, and front-row views of 16,390-ft Mount Blackburn. Expect braided creek crossings and alder mudholes in summer—pack a tent in case bunks are full.",
+        "gearTips": "Backcountry tent backup, creek-fording sandals, saw/matches for deadfall firewood, bear-resistant food canister, and bear spray.",
+        "secondaryCoords": "McCarthy Rd MP 14.5 Kotsina Turnoff: 61.50920, -144.08450",
+        "warning": "Non-subsistence ATVs are banned past the Park boundary—check NPS rules; high grizzly country.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.97468,
+          62.11276
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-24-tolsona-mud-volcanoes",
+        "order": 24,
+        "title": "Tolsona Mud Volcanoes (Copper Basin)",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "SCENIC",
+        "categoryLabel": "Mud Volcanoes & Muskeg",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Bubbling cold-mud cones in boreal muskeg • Legal alternative to closed Klawasi • 2-mi rubber-boot walk off Glenn Hwy",
+        "directions": "From Glennallen, drive west 13 mi on the Glenn Highway (AK-1) to Milepost 173 and turn north into Tolsona Wilderness Campground (pay the nominal ~$5 non-camper parking/trailhead fee at the office). Follow the unimproved, boggy footpath ~1.0 mi north through black spruce forest and spongy muskeg out onto the bare gray clay dome of the active Tolsona No. 1 Mud Volcano (~2 mi round-trip).",
+        "notes": "While giant Klawasi sits on closed private land, Tolsona lets you walk right up to bare gray clay mounds burping cool salty mud and gas bubbles. Go after a dry spell or wear tall Xtratufs—the muskeg eats trail shoes fast.",
+        "gearTips": "Knee-high rubber boots (Xtratufs or muck boots), mosquito headnet in June–July, $5 cash for campground parking fee, and bear spray.",
+        "secondaryCoords": "Glenn Hwy MP 173 Trailhead (Tolsona Wilderness Campground): 62.09920, -145.98380",
+        "warning": "Soft clay crusts hide deep cold mud traps and flammable gas—keep off wet craters and no flames nearby.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.040619,
+          62.372225
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-25-rambler-mine-white-mountain",
+        "order": 25,
+        "title": "Rambler Mine & White Mountain Adits",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Gold Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1930s gold adits at 4,000 ft on White Mtn • Very end of 42.5-mi Nabesna Rd • Nabesna Glacier & Mentasta views",
+        "directions": "From Glennallen, take the Glenn Highway / Tok Cutoff (AK-1) northeast 60 mi to Slana (Milepost 60), then turn south onto the rugged gravel Nabesna Road. Drive all 42.5 mi—crossing multiple unbridged glacial creek fords beyond Milepost 29 (high-clearance 4WD required)—passing Devil's Mountain Lodge to the public gravel turnaround just beyond the private airstrip. Walk up the unmaintained mining road ~0.3 mi, then turn uphill onto the steep wooded trail 0.8 mi straight to the Rambler Mine.",
+        "notes": "Few drivers run all 42.5 miles of Nabesna Road, keeping northern Wrangell-St. Elias peaceful. Skip the private Nabesna Mine below and hike the public trail up to Rambler's rusted ore-cart tracks, limestone cliffs, and Dall sheep trails.",
+        "gearTips": "High-clearance 4WD for Trail Creek and Lost Creek fords (MP 29–31), full-size spare tire, extra gas from Glennallen/Slana, trekking poles, and bear spray.",
+        "secondaryCoords": "Nabesna Road MP 42.5 Public Parking: 62.3715, -143.0050",
+        "warning": "Stay off private Nabesna Mine and orange tailings below; unbridged MP 29–31 creeks surge after rain.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -143.38508,
+          62.42354
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-26-tanada-lake-nabesna-trail",
+        "order": 26,
+        "title": "Tanada Lake Tundra Trail (Nabesna)",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Remote Wilderness Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "15-mi backcountry track in northern Wrangells • Cold lake trout & burbot waters • Mount Sanford reflection camps",
+        "directions": "From Slana on the Tok Cutoff (AK-1 MP 60), drive south 24.0 mi along the gravel Nabesna Road to the signed Tanada Lake Trailhead pullout at Milepost 24. From the trailhead, hike, bikepack, or travel via permitted trail corridor ~15–17 mi southwest across rolling black spruce forest, wet permafrost tussocks, and glacial eskers to the northern outlet shore of Tanada Lake.",
+        "notes": "Set beneath 16,237-ft Mount Sanford, Tanada Lake mixes stabilized geo-block stretches with classic knee-deep muskeg in summer. Late August through September is the sweet spot—crimson tundra, crisp nights, and zero mosquitoes.",
+        "gearTips": "Waterproof knee-high bog boots or quick-dry trail runners, bear-resistant food containers (required by NPS), ultralight spinning rod, mosquito headnet, and satellite messenger.",
+        "secondaryCoords": "Nabesna Road MP 24 Trailhead: 62.5594, -143.3105",
+        "warning": "OHVs need a free NPS permit with seasonal rules—check Slana Ranger Station; active grizzly country.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -145.89917,
+          61.07806
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-27-keystone-canyon-rail-tunnel",
+        "order": 27,
+        "title": "Keystone Canyon Abandoned Rail Tunnel",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Hand-Cut Rock Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Unfinished 1906 hand-drilled railroad bore • Site of the 1907 Valdez rail-war gunfight • Links to 1899 Goat Trail",
+        "directions": "From Valdez, drive east ~14–15 mi up the Richardson Highway (AK-4) into the towering sheer walls of Keystone Canyon (roughly MP 14.8–18.9 depending on milepost resets, just past Bridal Veil Falls). Pull carefully into the gravel turnout on the south/west side of the highway near the Lowe River bridge and walk 150 yards along the old rail grade straight into the dark, unlined rock-cut tunnel portal.",
+        "notes": "In 1907, syndicate guards opened fire outside this half-cut tunnel in a deadly fight over the Kennecott rail route. Bring a headlamp to spot hand-drill scars in the bedrock, then wander the mossy Goat Trail ledge above the gorge.",
+        "gearTips": "Headlamp, sturdy boots for damp rubble inside the tunnel, rain shell (canyon walls weep constantly), and caution when pulling onto Richardson Hwy.",
+        "secondaryCoords": "",
+        "warning": "Loose overhead shale inside the unlined bore—watch for spring rockfall and narrow highway traffic.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -146.31694,
+          61.20333
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-28-mineral-creek-stamp-mill-falls",
+        "order": 28,
+        "title": "Mineral Creek Canyon Falls & Stamp Mill",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Falls & Stamp Mill",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 28",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Snowmelt falls lining a glacial amphitheater • Collapsed 1913 five-stamp gold mill • Rough 4WD track near Valdez",
+        "directions": "From downtown Valdez, drive west on Hazelet Ave / Egan Dr, turn right (north) onto Hanagita St, and follow it straight onto unpaved Mineral Creek Dr. Drive ~5.0 mi up the washboarded, rock-strewn canyon road (high-clearance recommended; creek washouts frequently terminate driving earlier) to the non-motorized trailhead gate. Hike ~0.6–1.0 mi farther up the boulder-choked valley past crashing side waterfalls to the rusted iron wheels and timber beams of the W.L. Smith Stamp Mill.",
+        "notes": "Over a dozen hard-rock gold mines clung to these sheer walls during Valdez's 1910–1915 boom. Winter avalanches scour the valley and bury the road into June, making late July through September prime time for the upper bowl.",
+        "gearTips": "High-clearance vehicle for rocky canyon road and shallow water bars, waterproof hiking boots, rain gear, and bear spray.",
+        "secondaryCoords": "Mineral Creek Rd Start (Valdez): 61.13981, -146.36641",
+        "warning": "Avalanche chutes cross the road through June and heavy rain washes out grades; watch for black bears.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -146.56278,
+          61.1225
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-29-shoup-bay-cliff-mine-trail",
+        "order": 29,
+        "title": "Shoup Bay & Cliff Mine Spit",
+        "region": "Wrangell-St. Elias & Copper River",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Tidewater Glacier & Mine",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "1910s Cliff Gold Mine pilings on a rocky spit • 11-mi cliff trail or kayak to Shoup Glacier • Kittiwake rookery",
+        "directions": "From Valdez, launch a sea kayak or charter a water taxi from Valdez Small Boat Harbor and travel ~10–11 mi west along the rugged north shore of Port Valdez to Cliff Mine Spit (61.12250, -146.56278) and the entrance to Shoup Bay. Alternatively, hike the rugged 11.4-mi one-way Shoup Bay Trail starting from the end of West Egan Dr near the old Gold Creek trailhead, climbing high coastal bluffs before dropping to the Shoup Bay lagoon cabins.",
+        "notes": "Valdez's richest mine pulled $1M in gold from tunnels running right under Port Valdez before saltwater flooded them in 1942. Paddling past the rusted pilings into Shoup Bay drops you among icebergs, waterfalls, and 3,000-ft granite.",
+        "gearTips": "Drysuit and marine VHF radio if kayaking Port Valdez, sturdy boots and trekking poles for the muddy root-laced cliff trail, bear spray, and Shoup Bay public cabin reservation if desired.",
+        "secondaryCoords": "Shoup Glacier Terminus: 61.20639, -146.55750",
+        "warning": "Fierce katabatic winds and 40°F water—wear immersion gear and stay 0.5 mi off calving glacier ice.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -133.3191,
+          56.1718
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-31-el-capitan-cave-karst-pit",
+        "order": 31,
+        "title": "El Capitan Cave & Vertical Karst Pit",
+        "region": "Southeast & Inside Passage",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Cave & Pit",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Alaska's longest cave & deepest US vertical pit (598 ft) • 370-step Tongass boardwalk • 40,000-year-old bear fossils",
+        "directions": "Take the Inter-Island Ferry from Ketchikan to Hollis on Prince of Wales Island. Drive west on AK-929 to Control Lake Junction (~26 mi), turn north onto Forest Highway 20 (NF-20 / Coffman Cove–Whale Pass corridor) for ~46 mi, then turn west onto Forest Highway 15 (NF-15) to the signed El Capitan Cave parking lot (~2.5–3 hrs from Hollis). Walk the 370-step wooden staircase uphill through dense Sitka spruce karst terrain to the cave portal.",
+        "notes": "Prince of Wales Island hides swiss-cheese limestone karst under giant spruce. The cave mouth stays gated to protect ancient fossils, so book a free summer USFS guided tour at least 2 days ahead—helmets and headlamps are supplied.",
+        "gearTips": "Warm fleece (cave stays 40°F year-round), waterproof rain jacket, grippy boots for slick wet boardwalks, and full fuel tank before leaving Craig/Klawock or Thorne Bay.",
+        "secondaryCoords": "",
+        "warning": "Cave entry past the platform requires a reserved USFS tour; run headlights on active logging roads.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -134.37667,
+          58.26806
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-32-treadwell-mine-glory-hole",
+        "order": 32,
+        "title": "Treadwell Mine Ruins & Glory Hole",
+        "region": "Southeast & Inside Passage",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Rainforest Gold Mine Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Moss-covered 1880s gold mine concrete walls • 1917 saltwater-flooded Glory Hole • Easy rainforest & beach loop",
+        "directions": "From downtown Juneau, cross the Juneau-Douglas Bridge onto Douglas Island and turn left (south) onto Douglas Highway for ~2.5 mi into the town of Douglas. Turn left onto Savikko Rd and park near Savikko Park / Sandy Beach (formed entirely from crushed mine tailings). Pick up the Treadwell Historic Trail heading south from the beach boardwalk, winding 1.5 mi through towering spruce over concrete office foundations, hoist pads, and fenced overlooks into the massive flooded Glory Hole.",
+        "notes": "From 1881 to 1917, 960 ore stamps crushed gold from shafts 2,400 ft under Gastineau Channel until seawater flooded the mine—remarkably with zero lives lost. Today ferns grow off rusted flywheels along an easy Juneau loop; stay outside the fenced Glory Hole.",
+        "gearTips": "Waterproof rain shell, rubber boots or grippy trail shoes for wet boardwalks and roots, and headlamp if photographing shaded concrete archways from outside barriers.",
+        "secondaryCoords": "Main Glory Hole Rim Overlook: 58.26630, -134.37940",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -134.378141,
+          58.313008
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-33-ebner-falls-perseverance-trail",
+        "order": 33,
+        "title": "Ebner Falls & Silverbow Basin",
+        "region": "Southeast & Inside Passage",
+        "category": "WATERFALL",
+        "categoryLabel": "Mining Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "Roaring falls in Gold Creek mining gorge • 1880s wagon-road canyon ledge • Stamp-mill relics & Silverbow Basin",
+        "directions": "From downtown Juneau, drive east up Gold St and turn onto narrow, steep Basin Rd for ~1.0 mi (pass the historic Last Chance Mining Museum) to the end-of-road Perseverance Trailhead parking area (58.3045, -134.3980). Hike ~1.25 mi up the wide, cliff-carved gravel trail through a short rock cut to the viewing bridge beside Ebner Falls, then continue another 2.2 mi past rusted ore rails and collapsed Alaska-Juneau mine ruins into alpine Silverbow Basin.",
+        "notes": "Cut in the 1880s as Alaska's first wagon road along Mount Juneau's granite flank, Perseverance feels wild minutes from downtown. Watch for mountain goats above Ebner Falls, skip winter avalanche periods, and hike past Mile 2 for quiet ridges.",
+        "gearTips": "Waterproof boots and rain shell (Juneau averages 60+ inches of rain), trekking poles, and bear spray.",
+        "secondaryCoords": "Perseverance Trailhead: 58.3045, -134.3980",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -134.83306,
+          57.08944
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-34-baranof-warm-springs-falls",
+        "order": 34,
+        "title": "Baranof Warm Springs & Waterfall",
+        "region": "Southeast & Inside Passage",
+        "category": "WATERFALL",
+        "categoryLabel": "Tidewater Hot Spring & Falls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural 108°F rock soak pools beside a 100-ft waterfall • Boat- or floatplane-only fjord village • Alpine lake path",
+        "directions": "No road access exists on eastern Baranof Island. Reach Warm Springs Bay by private vessel, charter boat across Chatham Strait (approx. 55 nm from Juneau or 25 nm flight from Sitka), or scheduled floatplane charter from Sitka or Juneau. Tie up at the public state float dock right beneath the roaring Baranof River waterfall, walk the wooden boardwalk past the three-stall public bathhouse, and hike 0.3 mi uphill along the roaring gorge to three natural rock soaking pools overlooking the falls.",
+        "notes": "A longtime refuge for Tlingit mariners and fishing boats ducking Chatham Strait weather, Baranof pairs natural riverside hot pools with a 100-ft falls plunging into saltwater. Carry bear spray if hiking the 0.7-mi mossy trail to Baranof Lake.",
+        "gearTips": "Waterproof rain gear, grippy river sandals for slick mossy granite pools, swimsuit, and bear spray (Baranof Island has one of the highest brown bear densities on Earth).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.37977,
+          56.84653
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-35-goddard-hot-springs-sitka",
+        "order": 35,
+        "title": "Goddard Hot Springs (Sitka Sound)",
+        "region": "Southeast & Inside Passage",
+        "category": "SCENIC",
+        "categoryLabel": "Oceanfront Hot Springs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Two free cedar bathhouses facing Sitka Sound • Boat- or kayak-only 16 mi south of Sitka • 1830s Russian soak site",
+        "directions": "From Sitka, arrange a private skiff, local water taxi out of Crescent/Eliason Harbor, or multi-day sea kayak voyage ~16 mi south down protected Sitka Sound channels past Biorka Island to Hot Springs Bay on the southwest coast of Baranof Island. Anchor off the sheltered gravel beach (watch low-tide reefs) and land directly below the City of Sitka's two open-air cedar bathhouses and shoreline tent pads.",
+        "notes": "Used by Tlingit locals for centuries and kept free with zero commercial fuss, Goddard's rustic beach bathhouses pipe 150°F spring water (temper carefully with cold creek flow!) while sea otters bob off the kelp. Keep camp spotless in bear country.",
+        "gearTips": "Marine chart/GPS for reef-strewn approach, drysuit if kayaking, thermometer or careful hand-test before stepping into tubs, bear-resistant food locker/canister, and rain gear.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.3896,
+          57.0395
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-36-fort-rousseau-causeway-bunkers",
+        "order": 36,
+        "title": "Fort Rousseau Causeway WWII Bunkers",
+        "region": "Southeast & Inside Passage",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Island WWII Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "WWII coastal bunkers linking Sitka Sound islets • Hand-blasted rock causeways • Boat- or kayak-only ruins",
+        "directions": "From Sitka, launch a sea kayak or hire a quick local water taxi from Sealing Cove Boat Harbor (just across O'Connell Bridge on Japonski Island) and paddle ~1.5–2.0 mi west past the runway spit to the sheltered eastern landing beaches of Charcoal, Alice, or Makhnati Island (57.03950, -135.38960). Land above the kelp line and explore the 1-mi overgrown rock causeway linking mossy concrete bunkers, twin 6-inch gun emplacements, and plotting rooms.",
+        "notes": "Built in 1941–43 to guard Sitka Naval Air Station, Fort Rousseau bridges tiny volcanic islands across Pacific surge. With no ferry or road, Makhnati Island's concrete tunnels, blast doors, and Mount Edgecumbe views stay blissfully quiet.",
+        "gearTips": "Sea kayak with spray skirt and immersion gear, bright headlamp for flooded dark bunker interiors, waterproof lugged boots, and tide table for sheltered landing.",
+        "secondaryCoords": "",
+        "warning": "Watch for glass, rebar, and concrete pits inside dark bunkers, plus heavy Pacific swell on the west side.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.33062,
+          59.61421
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-37-canyon-city-chilkoot-ruins",
+        "order": 37,
+        "title": "Dyea & Canyon City Chilkoot Ruins",
+        "region": "Southeast & Inside Passage",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Gold Rush Ghost Camp",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "1898 Klondike ghost townsite & giant steam boiler • 7.7-mi rainforest Chilkoot Trail hike • Wharf pilings & Taiya gorge",
+        "directions": "From Skagway, drive north 2.5 mi on the Klondike Highway, turn left onto narrow gravel Dyea Rd, and follow it 6.5 mi past coastal overlook bluffs to the Dyea Ghost Town and Chilkoot Trailhead (59.50444, -135.36000). Day-hikers need no permit to hike 7.7 mi north up the historic Chilkoot Trail (past Finnegan's Point) to the Canyon City campground, cross the footbridge east across the Taiya River, and follow the spur trail 0.2 mi into the rusted iron ruins and intact 1898 steam boiler.",
+        "notes": "Canyon City boomed with saloons and tramways during the 1898 stampede before emptying overnight when Skagway's railroad opened. Day-hiking needs no permit (overnights require NPS booking); leave every historic 1898 stove and bottle where it lies.",
+        "gearTips": "Sturdy hiking boots for muddy roots and granite stairsteps, rain gear, trekking poles, water filter, and bear spray.",
+        "secondaryCoords": "Dyea / Chilkoot Trailhead: 59.50444, -135.36000",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -132.04002,
+          56.72362
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-38-chief-shakes-hot-springs",
+        "order": 38,
+        "title": "Chief Shakes Hot Springs (Stikine River)",
+        "region": "Southeast & Inside Passage",
+        "category": "SCENIC",
+        "categoryLabel": "Boat-In River Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Two USFS cedar soaking tubs on a Stikine slough • Jetboat, packraft, or floatplane access • 122°F mineral water",
+        "directions": "From Wrangell, travel ~28 mi northeast up the fast, silt-laden Stikine River by licensed jetboat charter, skilled private shallow-draft riverboat, or floatplane (or float downriver from Telegraph Creek, BC). Turn off the main river into Ketili Slough and follow Hot Springs Slough to the USFS day-use landing (access varies wildly with river stage). Walk the 0.3-mi gravel and boardwalk path through cottonwoods to the two USFS soaking tubs.",
+        "notes": "Named for Wrangell's hereditary Tlingit chiefs, Chief Shakes delivers a wild river-delta soak with open-air and enclosed tubs. Expect big glacial flow swings—June floods the lower banks, while late summer can mean dragging skiffs over gravel.",
+        "gearTips": "Experienced Stikine jetboat operator (avoid prop outboards on shifting silt bars), waterproof boots, rain gear, swimsuit, insect repellent, and bear spray.",
+        "secondaryCoords": "",
+        "warning": "Fast Stikine currents hide sweepers and shifting bars—needs an experienced boater; day-use only at the tubs.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -135.51806,
+          59.26528
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-39-mount-ripinsky-ridge-haines",
+        "order": 39,
+        "title": "Mount Ripinsky & 7-Mile Saddle",
+        "region": "Southeast & Inside Passage",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Fjord Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 3,600-ft rainforest-to-alpine climb over Haines • 360° Chilkat & Lynn Canal views • Wild blueberry ridges",
+        "directions": "From downtown Haines, drive west on the Haines Highway ~7.0 mi, turn right onto the unmarked dirt spur near Milepost 7 (just past the golf course / Moose Lane corridor) and climb carefully to the 7-Mile Saddle Trailhead (59.26630, -135.60523; high-clearance helpful). Alternatively, hike straight up from town via the steep Young Rd / Piedad Rd trailhead (~4.0 mi, 3,600 ft gain) through mossy old-growth hemlock onto the knife-edge tundra ridge to the 3,610-ft summit.",
+        "notes": "Locals simply call it 'Ripinsky'—a thigh-burning climb straight off saltwater onto tundra benches overlooking fjords and glaciers. August–September brings peak blueberries, crimson slopes, and mountain goats; carry bear spray and offline GPS for ridge fog.",
+        "gearTips": "Trekking poles (essential for the steep muddy root descent), waterproof boots, wind shell, 2–3L water (sparse upper ridge water), and bear spray.",
+        "secondaryCoords": "7-Mile Saddle Trailhead: 59.26630, -135.60523",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -131.5636,
+          55.5979
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-40-naha-river-jordan-lake-cabin",
+        "order": 40,
+        "title": "Naha River Trail & Jordan Lake Cabin",
+        "region": "Southeast & Inside Passage",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boat-In Rainforest Cabin",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 40",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Boat-only old-growth Tongass boardwalk trail • Salmon ladder & Orton Ranch clearing • USFS cedar cabin on Jordan Lake",
+        "directions": "From Ketchikan on Revillagigedo Island, charter a floatplane (15 min) or run a private boat/water taxi ~18 mi north up Clover Passage and Behm Canal into sheltered Naha Bay (55.5896, -131.6203). Anchor off the mooring buoy or beach-land at the public dock (watch low-tide flats) and hike the 5.4-mi boardwalk-and-gravel Naha River National Recreation Trail east past Roosevelt Lagoon, the Naha River Shelter, and roaring cascades to Jordan Lake Cabin (reserve on Recreation.gov).",
+        "notes": "Zero roads from Ketchikan preserve giant red cedars and a salmon river jammed with pink, chum, and coho from July to September. The reservable cabin includes a rowboat (bring your own PFDs), and anglers can push a mile upstream to Heckman Lake.",
+        "gearTips": "Rubber Xtratuf boots or waterproof hikers for slick cedar plank boardwalks, heavy rain gear, bear spray, Recreation.gov cabin confirmation, and salmon/cutthroat tackle.",
+        "secondaryCoords": "Naha Bay Trailhead & Dock: 55.5896, -131.6203",
+        "warning": "Heavy black bears along Naha Falls and boardwalks July–Sept; secure all food and check bay tides.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.35583,
+          57.83111
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-41-fort-abercrombie-miller-point",
+        "order": 41,
+        "title": "Fort Abercrombie & Miller Point Cliffs",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Cliffside Battery",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Moss-draped 1941 coastal bunkers on sheer sea cliffs • Miller Point whale-watching ledges • Quiet coastal campsites",
+        "directions": "From downtown Kodiak, drive northeast 3.5 mi along Rezanof Dr East, turn right onto Monashka Bay Rd, and continue ~1.0 mi to the Fort Abercrombie State Historical Park entrance. Park at the far Miller Point day-use lot and follow the root-laced spruce cliff trails out to the two giant 8-inch coastal gun emplacements, the concrete Ready Magazine bunker, and the wave-lashed northern headland jutting into Marmot Bay.",
+        "notes": "Hastily built after the 1942 Dutch Harbor bombing, Fort Abercrombie hides camouflaged gun rings and dark ammo bunkers under Kodiak spruce. Slip out to Miller Point at dusk to spot gray and humpback whales breaching right off the basalt.",
+        "gearTips": "Bright headlamp for exploring unlit concrete bunkers, windproof rain shell, binoculars for whales and puffins, and bear spray.",
+        "secondaryCoords": "",
+        "warning": "Unfenced 100-ft mossy sea cliffs with sudden wind gusts; Kodiak brown bears occasionally pass through.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.35306,
+          57.42694
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-42-fossil-beach-pasagshak-kodiak",
+        "order": 42,
+        "title": "Fossil Beach & Narrow Cape Cliffs",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Cliffs & Coast",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Shale cliffs eroding Miocene marine fossils onto black cobbles • Wild Narrow Cape surf coast • Free-roaming ranch bison",
+        "directions": "From downtown Kodiak, drive southwest/south on Rezanof Dr onto Chiniak Highway for ~30 mi to the junction with Pasagshak Bay Rd; turn right. Follow Pasagshak Rd ~16–17 mi past Lake Rose Tead, Pasagshak State Recreation Site (MP 20), and the Pacific Spaceport Complex turnoff as pavement turns to rough washboarded gravel ending near Narrow Cape. Park above the sandy bluff access track (4WD/high-clearance advised on soft gravel) and walk down onto Fossil Beach.",
+        "notes": "Winter storms constantly cleave fresh sandstone slabs off Narrow Cape, scattering fossilized clams and scallops across the beach. Treeless grassy headlands hold heavy North Pacific surf, bald eagles, and grazing ranch cattle and bison.",
+        "gearTips": "High-clearance 4WD for rough lower Pasagshak Rd and soft sand pullouts, sturdy boots, windproof rain shell, camera, and bear spray (personal-use non-commercial fossil viewing; leave fragile rock formations intact).",
+        "secondaryCoords": "",
+        "warning": "No cell signal or tow for 45+ miles; watch sneaker surf, crumbling shale, and rocket launch closures.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.17778,
+          57.59861
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-43-cape-chiniak-radar-ruins",
+        "order": 43,
+        "title": "Cape Chiniak Tracking Station Ruins",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Coastal Radar Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "WWII & Cold War radar footings at Kodiak road's end • Crashing Pacific surf & sea-lion stacks • Kelp tidepools",
+        "directions": "From downtown Kodiak, take Rezanof Dr south directly onto Chiniak Highway and follow the winding coastal road southeast for all 42.6 miles past Womens Bay, Kalsin Bay, and Eagle Harbor (stay left at the Pasagshak Rd junction around MP 30). Continue past the tiny community of Chiniak to the end of the road near Milepost 42.6 at Cape Chiniak / Chiniak Point, where weathered military concrete pads and bluff trails overlook the Gulf of Alaska.",
+        "notes": "Once Kodiak's easternmost Cold War tracking outpost, Cape Chiniak's grassy headlands sit empty today except for migrating gray whales in April–May and ferocious winter swells that hurl salt spray 100 feet up the bluffs.",
+        "gearTips": "Full tank of gas leaving Kodiak (no reliable public fuel at Chiniak), spare tire for gravel potholes, windproof shell, binoculars, and bear spray.",
+        "secondaryCoords": "",
+        "warning": "Verify public corridors vs. private Leisnoi parcels on Outland Maps; brown bears frequent salmon streams.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.54833,
+          57.75444
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-44-barometer-mountain-kodiak",
+        "order": 44,
+        "title": "Barometer Mountain Ridge",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "OVERLOOK",
+        "categoryLabel": "Steep Island Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Steep 2,488-ft ridge climb right off Kodiak's road system • Knife-edge green spine over coastal bays • Local weather gauge",
+        "directions": "From downtown Kodiak, drive southwest ~5.5 mi on Rezanof Dr West toward Kodiak Airport and the Coast Guard Base, turn right onto Buskin River Rd / Anton Larsen Bay Rd, and drive ~1.5 mi to the informal gravel pullout near the Buskin Lake bridge / Barometer trail access. Cross the valley brush and grind relentlessly straight uphill 2.5 mi (~2,400 ft vertical gain) up muddy switchbacks and grassy ridge spines to the 2,488-ft summit.",
+        "notes": "Locals joke you never need a forecast—if Barometer's peak sits in clouds, rain is coming. The trail rockets out of cow parsnip and Sitka spruce onto windswept tundra ridges shared with mountain goats and red foxes.",
+        "gearTips": "Trekking poles (mandatory for slick mud on the descent), waterproof boots with aggressive lugs, full wind/rain shell, and bear spray worn on the chest.",
+        "secondaryCoords": "",
+        "warning": "Dense Kodiak brown bears patrol Buskin salmon creeks July–Oct; hike in groups with bear spray ready.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -153.82084,
+          60.64259
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-45-proenneke-cabin-twin-lakes",
+        "order": 45,
+        "title": "Dick Proenneke's Cabin (Upper Twin Lake)",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Historic Wilderness Cabin",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "1968 hand-built spruce log cabin • Floatplane-only turquoise Lake Clark basin • Teetering Rock ridge views",
+        "directions": "Zero roads connect to Lake Clark National Park. Charter a floatplane out of Port Alsworth (~35 min flight), Homer, or Anchorage directly to the southeast shoreline of Upper Twin Lake (60.64259, -153.82084), landing near Hope Creek. Walk a few hundred yards along the gravel beach to Dick Proenneke's meticulously preserved cabin, food cache, and woodshed; backcountry tent camping is open on nearby NPS gravel bars away from the historic zone.",
+        "notes": "Richard Proenneke built this tight-joined log cabin solo with hand tools at age 51 and lived here 30 years. An NPS volunteer usually unlocks it mid-June to mid-September—pack spare rations in case weather holds your floatplane, and hike Teetering Rock.",
+        "gearTips": "NPS-approved bear-resistant food canister (mandatory), waterproof rain gear, mosquito headnet (ferocious in July), warm layers, and emergency satellite communicator for floatplane weather delays.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -154.26916,
+          60.18395
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-46-tanalian-falls-lake-clark",
+        "order": 46,
+        "title": "Tanalian Falls & Kontrashibuna Gorge",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "WATERFALL",
+        "categoryLabel": "Volcanic Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 46",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft falls over dark volcanic ledges • Trail continues to 14-mi Kontrashibuna Lake • Port Alsworth trailhead",
+        "directions": "Fly by small bush charter from Anchorage (1 hr) or Homer to the gravel airstrip at Port Alsworth on Lake Clark. From the NPS Visitor Center in Port Alsworth, walk south past the airstrip ~0.5 mi to the signed Tanalian Trails trailhead. Follow the rolling spruce-and-birch forest path ~2.0 mi east along the Tanalian River canyon rim, dropping down the short signed spur to the volcanic rock ledges directly facing Tanalian Falls (continue 1.5 mi farther to Kontrashibuna Lake).",
+        "notes": "Minutes from Port Alsworth, the Tanalian River squeezes over dark volcanic shelves with Chigmit snowfields behind it. Keep your footing back from wet mossy ledges, carry bear spray, and continue to Kontrashibuna's gravel beach for lake trout.",
+        "gearTips": "Waterproof boots, rain shell, mosquito headnet in mid-summer, bear spray, and packraft/spinning gear if pushing on to Kontrashibuna Lake.",
+        "secondaryCoords": "Port Alsworth Tanalian Trailhead: 60.19712, -154.31260",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -155.38306,
+          58.36889
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-47-baked-mountain-ten-thousand-smokes",
+        "order": 47,
+        "title": "Baked Mountain & Valley of Ten Thousand Smokes",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Ash Canyons",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 47",
+        "accessLevel": "Open / Public",
+        "highlights": "Ash valley buried 700 ft deep by 1912 Novarupta blast • Deep volcanic canyons • Research huts facing Novarupta dome",
+        "directions": "Fly to King Salmon, take a floatplane to Brooks Camp in Katmai National Park, and ride the rugged 23-mi NPS concession bus (or hike) out the gravel road to Three Forks Overlook. From Three Forks, descend 1.5 mi down the Ukak Falls trail, cross the footbridge over Margot Creek, and navigate off-trail ~11–13 mi southeast across bare pumice flats and braided ash washes (fording the icy River Lethe) up onto the wind-scoured volcanic ridge of Baked Mountain Huts (58.36889, -155.38306).",
+        "notes": "Ten times larger than Mount St. Helens, the 1912 Novarupta blast filled a green valley with steaming ash. Pitch a stormproof tent near Baked Mountain's tiny emergency research huts for sunrise over Katmai's collapsed caldera rim.",
+        "gearTips": "4-season expedition tent (catastrophic 60+ mph volcanic dust storms rip standard tents apart), ski goggles for airborne pumice grit, neoprene socks for frigid braided river fords, water filter (carry alum/settling bag for silt), and bear canister.",
+        "secondaryCoords": "Valley Floor Central / River Lethe: 58.39390, -155.38530",
+        "warning": "No trails past Ukak Falls, blinding ash storms, and surging rivers; register with Brooks Camp rangers.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.10593,
+          56.92186
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-48-aniakchak-caldera-surprise-lake",
+        "order": 48,
+        "title": "Aniakchak Caldera & Surprise Lake",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "OVERLOOK",
+        "categoryLabel": "Remote Volcanic Caldera",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 48",
+        "accessLevel": "Open / Public",
+        "highlights": "Six-mile volcanic caldera in America's quietest Monument • Turquoise Surprise Lake & The Gates • Cinder cones & soda springs",
+        "directions": "Reachable solely by chartered floatplane out of King Salmon (~1.5 hrs south down the Alaska Peninsula) weather permitting—often requiring waiting days for calm caldera winds. Floatplanes land directly on Surprise Lake (56.92186, -158.10593) inside the eastern floor of Aniakchak Caldera. From the gravel shoreline camp benches, hike off-trail west across black ash flats to Vent Mountain cinder cone, or packraft the ferocious Class III–IV Aniakchak Wild River straight out through The Gates to Aniakchak Bay on the Pacific.",
+        "notes": "Last erupting in 1931, Aniakchak sees fewer than 100 visitors a year. Black cinder floors frame bright Surprise Lake and orange soda springs—pack bombproof shelter and extra rations since the bowl brews its own foul weather.",
+        "gearTips": "Bombproof 4-season tent with extra sand/ash stakes, drysuit and helmet if running Aniakchak River, bear-resistant canisters, satellite beacon, and 4+ extra days of food for flight holds.",
+        "secondaryCoords": "",
+        "warning": "Extreme remoteness, fierce caldera gales, and coastal brown bears; river exit takes Class IV skills.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -166.5272,
+          53.9117
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-49-fort-schwatka-mount-ballyhoo",
+        "order": 49,
+        "title": "Fort Schwatka (Mount Ballyhoo)",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Bering Sea Battery",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 49",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Highest US coastal battery (~1,000 ft over Bering Sea) • 100+ foggy WWII bunkers • Puffins & Makushin Volcano views",
+        "directions": "Fly into Unalaska / Dutch Harbor (DUT) on Amaknak Island and FIRST secure a mandatory Ounalashka Corporation Land Use Permit (online or at 400 Salmon Way in Unalaska). From the airport, drive north on Airport Beach Rd, turn left onto Ballyhoo Rd, and wind steadily uphill along steep gravel Ulakta Dr onto Ulakta Head / Mount Ballyhoo. Park at the marked turnouts along Battery 402 and walk designated cliffside paths among the sprawling concrete WWII ruins.",
+        "notes": "Bombed by Japanese carrier planes in June 1942, Fort Schwatka's hundred-plus concrete bunkers cling to treeless cliffs lashed by Bering Sea williwaws. Watch puffins and eagles riding updrafts right below the fire-control tower.",
+        "gearTips": "Printed Ounalashka Corporation Land Use Permit (carried on your person), heavy windproof rain gear, headlamp, sturdy boots, and binoculars for Bering Sea wildlife.",
+        "secondaryCoords": "Mount Ballyhoo Summit: 53.91417, -166.53040",
+        "warning": "Ounalashka Corp permit required (foot only); watch sheer cliffs, rotting bunkers, and possible WWII UXO.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.74278,
+          51.93639
+        ]
+      },
+      "properties": {
+        "id": "ak-ag-50-adak-nas-mount-moffett",
+        "order": 50,
+        "title": "Mount Moffett & Former NAS Adak",
+        "region": "Southwest, Kodiak & Aleutians",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Aleutian Peak & Cold War Ghost Base",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 50",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "3,924-ft volcano above America's westernmost town • Empty Cold War Navy base • Aleutian caribou & Bering fog",
+        "directions": "Fly via scheduled twice-weekly jet service from Anchorage to Adak Airport (ADK) in the central Aleutians, and secure a mandatory Aleut Corporation Adak Island Land Use Permit online prior to exploring outside city streets. From downtown Adak, drive north on the old military gravel roads toward the southern foothills of Mount Moffett (51.93639, -176.74278) and hike cross-country up the tundra ridges, or drive the public roads past the empty former Naval Air Station housing tracts.",
+        "notes": "Once housing 6,000 Cold War Navy personnel—and 90,000 WWII troops before that—Adak is down to under 200 folks. On a rare clear day, Mount Moffett's treeless tundra delivers views to Great Sitkin volcano and roaming caribou herds.",
+        "gearTips": "Printed Aleut Corporation Land Use Permit, rugged rental pickup arranged ahead of arrival, expedition-grade wind/rain layers, offline GPS topo, and crampons/poles for upper Moffett snowfields.",
+        "secondaryCoords": "Adak Airport / Former NAS Base: 51.87800, -176.64600",
+        "warning": "Aleut Corp permit required—entering old buildings is illegal; stay in cleared zones and avoid old UXO.",
+        "sourceCredit": "Outland Adventure Guide (Alaska)",
+        "stateCode": "ak"
+      }
+    }
+  ]
+}

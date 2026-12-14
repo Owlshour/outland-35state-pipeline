@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "ny_adventure_guide",
+  "metadata": {
+    "title": "Outland New York Adventure Guide",
+    "stateCode": "ny",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — New York",
+    "regions": [
+      "Adirondacks & Moose River Plains",
+      "Catskills",
+      "Finger Lakes & Western Gorges",
+      "Hudson Valley, Shawangunks & Montauk",
+      "Tug Hill, Thousand Islands & Allegany"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.05657,
+          44.07892
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-01-tahawus-blast-furnace",
+        "order": 1,
+        "title": "Tahawus Blast Furnace & Adirondac Ghost Town",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Blast Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "1854 stone blast furnace still standing on the Upper Hudson • Cellar holes and foundations of the Adirondac mining village • Where Teddy Roosevelt started his 1901 midnight ride to take the presidency",
+        "directions": "From NY-28N roughly 6.8 miles east of Newcomb, turn north onto Blue Ridge Rd (CR 84), then immediately bear left onto Tahawus Rd (CR 25 / Upper Works Rd). Drive 9.3 miles north past the old NL Industries titanium mine tailings until the stone blast furnace appears on the left bank of the Hudson River; continue 0.4 miles past it to the designated Open Space Institute lot near MacNaughton Cottage.",
+        "notes": "McIntyre Iron fired this 45-ft stone stack in 1854 before titanium fouled the ore—only for WWII crews to mine that titanium. An easy loop circles the arch and ghost-town cellars (stay off stonework and south reclamation fences).",
+        "gearTips": "Boots for slag and wet grass, a bug headnet May–July (black flies), and offline maps. No cell service on Upper Works Rd.",
+        "secondaryCoords": "Upper Works Trailhead lot: 44.08909, -74.05646",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.10161,
+          43.70905
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-02-hooper-garnet-mine",
+        "order": 2,
+        "title": "Hooper Garnet Mine",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Mine & Rockhounding",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "Open-pit 1898 garnet mine cut into the bedrock • Large almandine garnets still visible in the pit walls • View over Thirteenth Lake from the upper rim",
+        "directions": "From NY-28 in North River (roughly 5 miles west of North Creek), turn south onto Thirteenth Lake Rd (CR 78) and climb 3.8 miles past the Thirteenth Lake boat launch turnoff toward Garnet Hill Lodge. Follow signs for the Garnet Hill Outdoor Center and park in the public trailhead spaces near the tennis courts. Pick up the wooded footpath climbing 0.35 miles east to the old open quarry pit.",
+        "notes": "Opened in 1898 for industrial sandpaper grit before work moved to Gore Mountain, this wild open pit beats commercial tours. After rain, dark red garnets gleam in the tailings—climb the rim for a quiet look over Thirteenth Lake.",
+        "gearTips": "Grippy boots for loose talus, a hand lens for the garnet-hornblende rims, and a wind layer for the rim.",
+        "secondaryCoords": "Trailhead parking near tennis courts: 43.70886, -74.10471",
+        "warning": "Steep, unfenced pit walls with loose rock; use public trailhead spaces only and don't hammer faces.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.11083,
+          43.80083
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-03-ok-slip-falls",
+        "order": 3,
+        "title": "OK Slip Falls",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "250-ft waterfall in the Hudson Gorge Wilderness, one of the tallest in the Adirondacks • Off-limits to the public for over a century until state acquisition in 2014 • Steep optional spur down to the Hudson River",
+        "directions": "From Indian Lake village (NY-28/NY-30 junction), drive 7.5 miles east on NY-28 to the designated unpaved DEC lot on the south side of the highway (4 miles west of North River). Walk 0.2 miles west along the highway shoulder to the DEC trailhead on the north side of NY-28. Follow the shared Ross Pond trail 0.5 miles, turn right onto the blue-blazed OK Slip trail, and hike 2.6 miles across rolling logging grades and wet hardwood ridges to the cliffside gorge overlooks.",
+        "notes": "Locked inside private hunting-club land until 2014, this 250-ft cascade thins out in summer—hit spring melt or fall rain for real volume. A steep 0.8-mi spur past the overlook drops down to the boulder shore of the Hudson.",
+        "gearTips": "Waterproof boots and gaiters (the trail is known for mud), trekking poles for the river spur, and bug dope in late spring.",
+        "secondaryCoords": "NY-28 DEC parking area: 43.77160, -74.13082",
+        "warning": "Unfenced 250-ft gorge rim with slick edges; stay alert on the 0.2-mi walk along fast NY-28.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.99082,
+          44.10193
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-04-hanging-spear-falls",
+        "order": 4,
+        "title": "Hanging Spear Falls (Opalescent Gorge)",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "WATERFALL",
+        "categoryLabel": "Remote Wilderness Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "75-ft falls where the Opalescent River drops out of Flowed Lands into its gorge • Long High Peaks approach past the Henderson Monument at Calamity Pond • Sees far fewer people than the summit trails",
+        "directions": "From NY-28N east of Newcomb, turn north onto Tahawus Rd (CR 25 / Upper Works Rd) and drive 9.7 miles to its end at the Upper Works Trailhead lot. Follow the red-blazed Calamity Brook Trail 4.5 miles north past the 1845 Henderson Monument at Calamity Pond to Flowed Lands, then turn right onto the yellow-blazed East River / Opalescent trail and descend 0.9 miles to the rocky spur path overlooking the falls.",
+        "notes": "Nearly 11 quiet miles in, the Opalescent squeezes through a dark slot and plunges 75 ft across from a mist-wet rock perch. Clear skies open views toward Colden and the MacIntyre Range—great big day hike or Flowed Lands overnight.",
+        "gearTips": "Full day pack: water filter, headlamp, extra wool layer, and boots for roots, mud, and slick slab rock.",
+        "secondaryCoords": "Upper Works Trailhead: 44.08909, -74.05646",
+        "warning": "Remote 10.8-mi round trip with zero cell service and mist-slick rock; bear canisters required overnight.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.51517,
+          43.73568
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-05-wakely-mountain-fire-tower",
+        "order": 5,
+        "title": "Wakely Mountain Fire Tower",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "70-ft 1916 steel fire tower, the tallest in the Adirondacks • 360° view over the Moose River Plains and West Canada Lakes from the cab • Long gravel-road approach into Hamilton County",
+        "directions": "From the NY-28/NY-30 junction near Indian Lake, drive 2.1 miles west on NY-28 toward Blue Mountain Lake and turn left onto Cedar River Rd. Follow Cedar River Rd roughly 12 miles southwest (transitioning to washboarded dirt/gravel for the final 6 miles) to the DEC Wakely Mountain trailhead parking area on the right, just 1 mile east of Wakely Dam. Hike 3.2 miles (1,600 ft gain) along a wide 2-mile logging road before tackling steep final switchbacks to the 3,744-ft summit.",
+        "notes": "Wakely's summit is completely wooded, making this 70-ft 1916 cab—tallest in the Adirondacks—the whole payoff. Two mellow logging-road miles precede a steep push; late September lights up Moose River Plains in gold below.",
+        "gearTips": "Wind layer for the exposed cab, boots for the rocky upper switchbacks, and fill the tank in Indian Lake. There's nothing out there.",
+        "secondaryCoords": "Cedar River Rd Trailhead: 43.73920, -74.46290",
+        "warning": "Cedar River Rd isn't plowed past the winter gate; stay off the 70-ft tower in lightning or rime ice.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.69278,
+          43.6733
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-06-moose-river-plains-helldiver",
+        "order": 6,
+        "title": "Moose River Plains — Helldiver & Icehouse Ponds",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Backcountry Road",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "About 23 miles of dirt road with 100+ free roadside primitive sites • Wetlands, loons, and real dark skies • Short walks to Helldiver and Icehouse ponds",
+        "directions": "From Inlet on NY-28, turn southeast onto Limekiln Lake Rd for 2.8 miles to the Limekiln Lake DEC registration gate (sign the self-issuing register). Continue east along the rough single-lane dirt Moose River Plains Rd for 8.1 miles, then turn north onto the 0.3-mile spur road to Helldiver Pond and Campsite #61. To reach Icehouse Pond, continue east and turn south onto Otter Brook Rd for 0.8 miles to Campsite #81 and the 0.4-mile pond trail.",
+        "notes": "NY's biggest free roadside camping corridor strings 100+ first-come sites with fire rings and privies across 50,000 acres. Roof-rack a light canoe: Helldiver and Icehouse ponds are easy carries for dawn paddles past pitcher plants and loons.",
+        "gearTips": "High-clearance SUV or truck with a real spare (rocks and washboard), bear-proof food storage, extra fuel, and DEET/permethrin in June.",
+        "secondaryCoords": "Icehouse Pond Trailhead (Otter Brook Rd): 43.66108, -74.70848",
+        "warning": "Gates close roughly Dec–late May for mud/snowmobiles; zero cell signal and blind curves with trucks.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.18194,
+          44.12376
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-07-noah-john-rondeau-hermitage",
+        "order": 7,
+        "title": "Noah John Rondeau's Cold River Hermitage",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Hermitage Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of Noah John Rondeau's hermitage, the 'Mayor of Cold River City, Pop. 1' • About 13–14 miles in on the Northville-Placid Trail • Clearing and hearth remnants above the Cold River",
+        "directions": "From NY-3 roughly 7 miles east of Tupper Lake, turn south onto Coreys Rd (CR 40) and drive 5.7 miles to the Seward Mountain / Corey's Trailhead parking lot. Hike the Calkins Creek / Ward Brook truck trail and join the blue-blazed Northville-Placid Trail southwest past Duck Hole or via Shattuck Clearing (~13–14 miles one-way depending on approach) to the signed bluff clearing on the south bank of the Cold River.",
+        "notes": "The 'Mayor of Cold River City, Pop. 1' lived here year-round from 1929 to 1950 in bark wigwams, writing coded diaries. His cabin was flown to Blue Mountain Lake in 1959, leaving a mossy clearing 13+ miles in—the walk is the trip.",
+        "gearTips": "Multi-day backpacking kit, hard-sided bear canister (mandatory in the High Peaks), water treatment, and paper topo plus compass.",
+        "secondaryCoords": "Coreys Road Trailhead: 44.19735, -74.26554",
+        "warning": "Remote multi-day hike; unbridged Cold River crossings flood after rain and beavers reroute the trail.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98028,
+          44.15167
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-08-wright-peak-b47-crash",
+        "order": 8,
+        "title": "Wright Peak B-47E Stratojet Crash Site",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Alpine Summit & Plane Wreck",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Wreckage and bronze plaque from a 1962 USAF B-47E crash • 4,580-ft bare summit with alpine tundra and hard wind • Views to Algonquin, Marcy, and Avalanche Pass",
+        "directions": "From NY-73 about 3 miles southeast of Lake Placid, turn south onto Adirondack Loj Rd and drive 4.8 miles to the Heart Lake Program Center / Adirondak Loj paid parking lot. Hike the yellow-blazed Van Hoevenberg Trail 0.9 miles to the junction, bear right onto the Algonquin Trail for 2.5 steep, boulder-choked miles, then take the left spur 0.4 miles straight up exposed anorthosite slab to Wright Peak's bald summit.",
+        "notes": "On Jan. 16, 1962, a Plattsburgh B-47E Stratojet struck Wright Peak in cloud, killing all four crew. A bronze plaque just below the windswept 4,580-ft summit honors them, while aluminum skin and rivets still glint among the krummholz.",
+        "gearTips": "Windproof shell, microspikes or crampons October–May, extra warm layers even in July, and 3 liters of water.",
+        "secondaryCoords": "Adirondak Loj Trailhead: 44.18312, -73.96365",
+        "warning": "Alpine weather turns lethal fast any month; walk only on bare rock and leave crash memorial pieces untouched.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6763,
+          44.1061
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-09-lows-upper-dam-bog-river",
+        "order": 9,
+        "title": "Lows Upper Dam & Bog River Flow",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Paddle-In Wilderness & Dam Ruins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "1907 concrete dam and powerhouse ruins on a motor-free flow • Floating bogs, bald eagles, and 35+ paddle-in campsites • Paddle route toward the Oswegatchie headwaters and Five Ponds Wilderness",
+        "directions": "From NY-30 about 6.5 miles south of Tupper Lake, turn west onto NY-421 (Horseshoe Lake Rd) for 5.8 miles, then turn left onto gravel Sabattis Circle Rd (FR 421) for 2.3 miles to the Lows Lower Dam DEC parking lot and launch. Launch a canoe or kayak above the Lower Dam and paddle 3.0 miles upstream through winding Bog River marsh and Hitchins Pond to the concrete spillway and 120-yard portage at Lows Upper Dam.",
+        "notes": "Built in 1907 to power Abbot Low's maple-sugar estate before 1908 fires wiped it out, the grassy powerhouse clearing makes a sweet lunch stop on motor-free Lows Lake. Expect afternoon west wind, hang food for bears, and watch drifting bog mats.",
+        "gearTips": "Canoe or kayak with bow/stern painters, dry bags, PFD, and map/compass. Bays on Lows Lake all look alike in fog.",
+        "secondaryCoords": "Lows Lower Dam Kayak Launch: 44.17670, -74.67000",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.138,
+          43.8178
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-10-blue-ledges-hudson-gorge",
+        "order": 10,
+        "title": "Blue Ledges on the Hudson Gorge",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "SCENIC",
+        "categoryLabel": "Wilderness Gorge & Beach",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "300-ft blue-gray gneiss cliffs on a bend of the Hudson • Cobble beach for swimming inside the Hudson Gorge Wilderness • Rafters come through the rapids below",
+        "directions": "From Minerva on NY-28N, drive 1.7 miles north and turn west onto North Woods Club Rd. Follow the winding dirt road roughly 6.5 miles past the Boreas River bridge (passing strictly through private club easements—do not stop until DEC signs appear) to the Blue Ledges Trailhead parking area just before Huntley Pond. Follow the yellow-blazed trail 2.2 miles southwest over rolling eskers and down a steep final switchback to the rocky riverbank opposite the cliffs.",
+        "notes": "Here the upper Hudson slams into a 300-ft wall of blue-gray gneiss and turns hard past a sandy cobble beach. At late-summer low water, the deep eddy below the rapid makes a classic Adirondack wild swim while rafts shoot past.",
+        "gearTips": "Water shoes for slick cobbles, dry bag, bug spray, and decent tires for the washboard on North Woods Club Rd.",
+        "secondaryCoords": "North Woods Club Rd / Huntley Pond Trailhead: 43.83241, -74.10722",
+        "warning": "Never pull off on private North Woods Club Rd before DEC signs; skip swimming in spring melt or dam releases.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.3735,
+          44.2103
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-11-split-rock-barn-rock-harbor",
+        "order": 11,
+        "title": "Split Rock Mountain & Barn Rock Harbor",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Lake Cliffs & Backcountry Cove",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Longest undeveloped shoreline on Lake Champlain • Cliff-rimmed coves with views east to Vermont's Green Mountains • Pitch-pine and oak barrens on the ledges",
+        "directions": "From NY-22 roughly 5 miles north of Westport (or 4 miles south of Essex), turn east onto Lake Shore Rd (CR 80) and drive toward Whallons Bay. Look for the signed DEC Split Rock Mountain Wild Forest trailhead parking area along Lake Shore Rd (near the Split Rock Rd junction). Hike roughly 2.0 miles southeast along the undulating red-and-blue marked wild forest trail network through open oak ledges to descend into the sheltered limestone cove of Barn Rock Harbor.",
+        "notes": "Rising straight from Lake Champlain's deepest trench, Split Rock preserves five wild shoreline miles once used as a Mohawk-Abenaki landmark. Clear, deep Barn Rock and Snake Den coves shine for kayak camping facing Mount Mansfield.",
+        "gearTips": "Trail runners or light boots, tick repellent (the warm Champlain Valley slopes are bad for deer ticks), and binoculars for peregrines on the cliffs.",
+        "secondaryCoords": "Split Rock Summit: 44.24720, -73.35370",
+        "warning": "Unfenced cliffs over cold water, heavy ticks spring–fall, and seasonal peregrine cliff closures.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0932,
+          42.08509
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-12-overlook-mountain-house-ruins",
+        "order": 12,
+        "title": "Overlook Mountain House Ruins & Fire Tower",
+        "region": "Catskills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Hotel Ruins & Fire Tower",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Concrete shell of an unfinished 1920s summit hotel • 60-ft restored fire tower over the Ashokan Reservoir and Hudson River • Timber rattlesnakes sun on the ledges here",
+        "directions": "From NY-212 in the center of Woodstock, turn north onto Rock City Rd and drive 0.5 miles, bearing right onto Meads Mountain Rd. Climb steeply 2.2 miles to the DEC Overlook Mountain Trailhead parking lot directly across from the Karma Triyana Dharmachakra Tibetan Buddhist Monastery. Hike 2.0 miles steadily uphill (1,370 ft gain) along the wide red-blazed gravel carriage road straight into the concrete ruins, then continue 0.4 miles to the fire tower and rock ledges.",
+        "notes": "After two wooden hotels burned, owner Morris Newgold poured this concrete replacement in the 1920s before the Depression halted work—now trees sprout through empty windows. Walk 0.1 mi past the fire tower for Ashokan sunrise views.",
+        "gearTips": "Plenty of water (2.4 miles of steady uphill on the carriage road), sturdy boots, and a wide lens for the ruins.",
+        "secondaryCoords": "Meads Mountain Rd Trailhead: 42.07106, -74.12255",
+        "warning": "Timber rattlesnakes bask on sunny stone walls May–Oct (leash dogs); stay off crumbling concrete walls.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.08013,
+          42.16215
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-13-kaaterskill-high-peak-wrecks",
+        "order": 13,
+        "title": "Kaaterskill High Peak & Plane Wreck Ridge",
+        "region": "Catskills",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Plane Wrecks & Ledge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Trailless 3,655-ft summit with old plane wreckage in the woods • Hurricane Ledge viewpoint just south of the summit • Snowmobile-trail approach that skips the Kaaterskill Falls crowds",
+        "directions": "From NY-23A in Tannersville, take South Main St / Spruce St south onto Platte Clove Rd (CR 16) for 5.2 miles to the Steenburg Rd / Long Path DEC parking lot on the left (Platte Clove Rd is closed in winter from the east). Follow the yellow-blazed Huckleberry Point / snowmobile loop north roughly 1.8 miles, then follow well-worn unblazed herd paths climbing west through spruce thickets to the summit ridge and Hurricane Ledge.",
+        "notes": "Standing off the main escarpment, cloud-prone Kaaterskill High Peak hides mossy light-plane wreckage along its summit loop. Detour 0.15 mi south to Hurricane Ledge for big Platte Clove views without Kaaterskill Falls crowds.",
+        "gearTips": "GPS track or map and compass for the unblazed herd paths, long pants for spruce blowdown, and winter traction November–April.",
+        "secondaryCoords": "Hurricane Ledge Overlook: 42.16045, -74.08110",
+        "warning": "Unmarked spruce herd paths; Platte Clove Rd closes east Nov 15–Apr 15; leave memorial wreckage undisturbed.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.3705,
+          41.8718
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-14-vernooy-kill-falls",
+        "order": 14,
+        "title": "Vernooy Kill Falls & Colonial Mill Ruins",
+        "region": "Catskills",
+        "category": "WATERFALL",
+        "categoryLabel": "Waterfall & Mill Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "Stepped sandstone cascades in a hemlock ravine • Stone remains of a 1700s gristmill and dam • Wading pools in Sundown Wild Forest",
+        "directions": "From US-209 in Kerhonkson, turn northwest onto County Route 3 (Cherrytown Rd) and drive 5.6 miles up the valley (bearing left onto Upper Cherrytown Rd) to the signed NYSDEC Vernooy Kill parking area on the right. Cross the road to the trailhead register and hike 1.8 miles north along the blue-blazed Long Path over gentle forested ridges before descending to the wooden footbridge spanning the multi-tiered falls.",
+        "notes": "Dutch settlers ran a 1700s gristmill along this hemlock ravine—spot stone dam abutments and rusted iron in the laurel just upstream of the footbridge. Sandstone gets slick wet, but summer wading skips Peekamoose's permit hassle.",
+        "gearTips": "Water shoes for slick sandstone slabs, trekking poles, and bug spray for warm evenings by the creek.",
+        "secondaryCoords": "Upper Cherrytown Rd DEC Lot: 41.86411, -74.34633",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.43528,
+          41.91639
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-15-peekamoose-blue-hole",
+        "order": 15,
+        "title": "Peekamoose Blue Hole",
+        "region": "Catskills",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Swimming Hole",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 15",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "About 20-ft-deep green pool on Rondout Creek • Cold, clear water under sandstone ledges • Summer permit cap keeps crowds down",
+        "directions": "From NY-28 in Boiceville, turn southwest onto NY-28A, then south onto Peekamoose Rd (CR 42) and wind roughly 11.5 miles up and over Peekamoose Notch into the deep Sundown valley (or approach 9 miles northeast from NY-55A near Grahamsville). Park strictly inside the designated DEC Blue Hole parking lot and walk 0.6 miles along the accessible woodland connector path to the swimming basin.",
+        "notes": "Clean mountain runoff over pale sandstone turns this 20-ft Rondout Creek pool an icy emerald green all summer. Skip peak permit months and slip in on a weekday morning after Sept. 15, when it's just you and the hemlocks.",
+        "gearTips": "Screenshot your ReserveAmerica permit (no signal in the gorge), quick-dry towel, water sandals, and a trash bag to pack everything out.",
+        "secondaryCoords": "",
+        "warning": "ReserveAmerica permit required May 15–Sep 15 ($10, no walk-ins); strict tow zone with no glass or fires.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.04914,
+          42.16689
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-16-poets-ledge",
+        "order": 16,
+        "title": "Poet's Ledge Overlook",
+        "region": "Catskills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Cliffside Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Open rock ledge about 1,000 ft above Kaaterskill Clove • Viola Falls cascades along the climb • Fewer people than the North-South Lake side",
+        "directions": "From I-87 Exit 20 in Saugerties, take NY-32 north to NY-32A into Palenville, then turn left (west) onto NY-23A for 0.8 miles to the official DEC Harding Rd parking lot on the left. Walk carefully 0.4 miles west along NY-23A to Malden Ave / Morton Rd near the bridge, pick up the aqua-blazed Long Path heading south/west up the boulder-strewn clove wall, and follow yellow blazes at the 3.0-mile junction onto Poet's Ledge (~7.8 miles round-trip).",
+        "notes": "Perched 1,000 ft straight across Kaaterskill Clove from the Escarpment Trail, Poet's Ledge stays far quieter thanks to its steep rocky climb past Viola Falls. Go after heavy rain when Wildcat Ravine roars, and bring a headlamp for dusk.",
+        "gearTips": "Ankle-supporting boots for wet stone steps, trekking poles, 2.5 liters of water, and a headlamp for late descents.",
+        "secondaryCoords": "Official Harding Rd DEC Parking: 42.17624, -74.03050",
+        "warning": "Never park on Malden Ave (towed)—use Harding Rd lot; respect trespass signs and wet falls cliffs.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.39459,
+          42.04009
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-17-giant-ledge-primitive-camps",
+        "order": 17,
+        "title": "Giant Ledge Primitive Ridge Camps",
+        "region": "Catskills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Ridge Overlook & Primitive Camps",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Five east-facing ledges over Woodland Valley • Free designated DEC campsites just behind the ridge • Spring on the north saddle toward Panther Mountain",
+        "directions": "From NY-28 in Big Indian, turn south onto Oliverea Rd (CR 47) and drive 6.2 miles south to the sharp hairpin turn where the DEC Giant Ledge / Slide Mountain Wilderness parking lot sits on the left. Start uphill on the yellow-blazed Phoenicia-East Branch Trail for 0.75 miles, then bear left onto the steep, rocky blue-blazed Giant Ledge–Panther Mountain Trail for another 0.85 miles to reach the first cliff balcony and nearby yellow DEC 'Camp Here' discs.",
+        "notes": "A classic Catskill overnight: five east-facing ledges look straight across Woodland Valley at Slide and Wittenberg, often catching fiery sunrises over valley fog. A reliable spring seeps north of the upper camps toward Panther Mountain.",
+        "gearTips": "Bear canister or Ursack (bears work this ridge), water filter for the saddle spring, and boots for steep rock steps.",
+        "secondaryCoords": "Oliverea Rd (CR 47) Hairpin Trailhead Lot: 42.02651, -74.40350",
+        "warning": "Hairpin lot fills by 8 AM weekends; use yellow-disc sites below 3,500 ft and watch unfenced ledges.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.67656,
+          42.04897
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-18-alder-lake-coykendall-ruins",
+        "order": 18,
+        "title": "Alder Lake & Coykendall Mansion Ruins",
+        "region": "Catskills",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Pond & Estate Ruins",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone foundation and porch pillars of a 1901 railroad baron's lodge • 45-acre motor-free lake with 8–10 free DEC campsites • 1.7-mile shoreline loop into Balsam Lake Wild Forest",
+        "directions": "From NY-17 (I-86) Exit 96 in Livingston Manor, head northeast on Old Route 17 and Beaverkill Rd (CR 151/152) roughly 13 miles to Turnwood, then turn left onto Alder Creek Rd and follow signs onto Cross Mountain Rd / Alder Lake Rd. Drive the final 0.5 miles down the rutted unpaved DEC access track to the parking lot; walk 400 feet east onto the shoreline trail to reach the stone ruins and lakeside tent sites.",
+        "notes": "Railroad baron Samuel Coykendall dammed Alder Creek in 1901 for a grand lodge razed in 1974, leaving mossy stone porch pillars above a quiet brook-trout lake. Easy 1.7-mi loop past free spruce campsites (no swimming; go slow on the rutted road).",
+        "gearTips": "Light kayak or float tube (paddle/electric only), bear-proof food storage, and patience on the potholed final access road.",
+        "secondaryCoords": "Alder Lake DEC Parking Lot: 42.04977, -74.68283",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.57444,
+          42.06972
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-19-balsam-lake-mountain-fire-tower",
+        "order": 19,
+        "title": "Balsam Lake Mountain Fire Tower",
+        "region": "Catskills",
+        "category": "OVERLOOK",
+        "categoryLabel": "Historic Fire Tower Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of New York's first fire lookout (1887) • 47-ft 1919 steel tower on a 3,723-ft western Catskill summit • Observer's cabin clearing and a lean-to near the top",
+        "directions": "From Livingston Manor, follow Beaverkill Rd northeast roughly 17 miles past Lew Beach and Turnwood all the way to the dead-end DEC trailhead lot at Beaverkill Rd (alternative north approach via Mill Brook Rd from Margaretville). Hike the blue-blazed Dry Brook Ridge Trail 2.2 miles gradually uphill along an old jeep track to the junction, then turn left on the red-blazed summit trail 0.8 miles to the fire tower (~6.0 miles round-trip).",
+        "notes": "Site of NY's first fire lookout in 1887, this quiet 3,723-ft western Catskill peak swaps Hunter's crowds for unbroken ridges from its 1919 steel cab—skip in lightning or ice. A cozy lean-to and spring sit 0.7 mi below the top.",
+        "gearTips": "Windproof jacket for the exposed cab, microspikes November–April, and offline maps (no reception in the Beaverkill valley).",
+        "secondaryCoords": "Beaverkill Rd Trailhead: 42.02390, -74.59980",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.26066,
+          42.17693
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-20-diamond-notch-falls",
+        "order": 20,
+        "title": "Diamond Notch Falls",
+        "region": "Catskills",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "Two-step falls under a wooden footbridge • In the notch between West Kill and Southwest Hunter • Easy 0.8-mile walk up the West Kill",
+        "directions": "From NY-42 in Lexington (7 miles north of Shandaken), turn east onto Spruceton Rd (CR 6) and drive 6.8 miles up the dead-end hollow into the Hunter-West Kill Wilderness. Pass the main Spruceton horse/hunter lot and pull into the designated Diamond Notch DEC lot on the right just before the snowplow turnaround. Follow the blue-blazed Diamond Notch Trail 0.8 miles gently uphill along the bouldery stream to the bridge spanning the falls.",
+        "notes": "An easy 0.8-mi stroll up the West Kill reaches two cold mossy cascades under a wooden footbridge—mind slick rocks and skip the Spruceton Rd winter plow turnaround. Ambitious hikers can push right up the Devil's Path toward West Kill Mtn.",
+        "gearTips": "Waterproof boots for spring mud, microspikes in winter to reach the ice, and a tripod for the dark gorge.",
+        "secondaryCoords": "Spruceton Rd DEC Trailhead Lot: 42.18238, -74.26954",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.36551,
+          42.6332
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-21-conklin-gully-high-tor",
+        "order": 21,
+        "title": "Conklin Gully — High Tor WMA",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Unmarked Gorge & Scramble",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Unmaintained gorge with 10+ stepped waterfalls • Creek-walking and scrambling between 100-ft shale walls • Rim trail above Angel Falls if you'd rather stay dry",
+        "directions": "From the village of Naples on NY-21, drive 1.4 miles northeast on NY-245 and turn right onto Parish Hill Rd. Immediately pull into the unpaved DEC High Tor Wildlife Management Area gravel parking area on the right. Follow the faint path from the rear corner straight down into the rocky streambed of Conklin Gully and wade upstream into the narrowing canyon (or climb the blue-blazed High Tor rim trail on the north flank).",
+        "notes": "Zero railings, zero stairs: 10+ stepped shale waterfalls from 10 to 40 ft inside a cool, mossy 100-ft Finger Lakes canyon. At summer low water you can wade up through the lower five drops before climbing side paths to the High Tor rim.",
+        "gearTips": "Sticky-soled water shoes or old sneakers you don't mind soaking, a dry bag for phone/camera, and blaze orange in fall hunting seasons.",
+        "secondaryCoords": "Parish Hill Rd Parking: 42.63503, -77.36754",
+        "warning": "Wet shale sheds loose rock and flash-floods in storms—skip after heavy rain; wear orange in WMA hunting.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.41355,
+          42.61534
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-22-grimes-glen-fossil-gorge",
+        "order": 22,
+        "title": "Grimes Glen Fossil Gorge",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Creek-Walk Gorge & Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Wade up a creek bed to two 60-ft waterfalls • Site of the 1882 'Naples Tree' Devonian fossil find • Cool shale walls and plunge pools",
+        "directions": "From NY-21 (Main St) in Naples, turn northwest onto Vine St and drive 0.5 miles to the dead-end municipal lot at Grimes Glen Park (if full on summer weekends, use overflow municipal parking on Mill St and walk 0.4 miles). Follow the shaded dirt footpath 0.3 miles along Grimes Creek until the trail ends at the water, then wade directly upstream across flat submerged shale slabs 0.4 miles to the twin 60-foot waterfalls.",
+        "notes": "These shale walls yielded the 380-million-year-old 'Naples Tree' fossil trunk in 1882. Once the short park path ends, wade knee-deep straight up flat bedrock slabs to twin 60-ft veil falls—shady, cool, and completely rail-free.",
+        "gearTips": "Closed-toe water shoes with real tread (no flip-flops), a walking stick for algae-slick slabs, and a waterproof phone pouch.",
+        "secondaryCoords": "",
+        "warning": "Never climb crumbly shale cliffs at the second falls; skip wading after heavy rain; use Mill St overflow.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.5462,
+          42.3982
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-23-lick-brook-sweedler-preserve",
+        "order": 23,
+        "title": "Lick Brook Gorge & Sweedler Preserve",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Undeveloped Gorge & Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Undeveloped gorge next door to Buttermilk Falls • About 500 ft of drop past stacked cascades, including 90-to-150-ft Ribbon Falls • Hemlock ravines protected by the Finger Lakes Land Trust",
+        "directions": "From Ithaca, take NY-13 south past Buttermilk Falls State Park, turn left onto Sand Bank Rd, and climb steeply 1.3 miles to the intersection with Town Line Rd; pull into the small gravel Finger Lakes Land Trust parking pullout just before the stream bridge. Follow the blue-blazed Finger Lakes Trail descending steeply along the mossy gorge rim past views of multi-tiered waterfalls down toward Cayuga Inlet.",
+        "notes": "Right next door to busy Buttermilk Falls, Lick Brook skips entry fees, railings, and crowds across 500 vertical feet of stacked hemlock cascades including towering Ribbon Falls. Best in April melt or a wet October weekend.",
+        "gearTips": "Grippy boots and trekking poles for the steep, muddy 500-ft descent; traction in winter when spray ices the trail.",
+        "secondaryCoords": "Lower NY-13/34/96 Unmarked Pullout: 42.40415, -76.53042",
+        "warning": "Unfenced drop-offs along a wet gorge rim—stay on marked trails, leash dogs, and no swimming.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.03572,
+          42.77955
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-24-tinker-falls-jones-hill",
+        "order": 24,
+        "title": "Tinker Falls & Jones Hill Hang Glider Cliff",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall & Overlook",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft falls with a shale recess you can walk behind • Steep climb across the road to the Jones Hill hang glider launch • View down the glacial trough of Labrador Hollow",
+        "directions": "From I-81 Exit 14 in Tully, take NY-80 east 2.5 miles to Apulia Station, then turn south onto NY-91 for 3.6 miles to the DEC Labrador Hollow Unique Area parking lot on the west side of the highway (just south of the Cortland County line). Cross east onto the 0.3-mile trail to walk inside the grotto behind Tinker Falls, then return across NY-91 and climb 1.3 steep switchback miles up the orange-blazed North Country / Skyline Trail to the open cliff ramp at Jones Hill.",
+        "notes": "Soft shale worn beneath sandstone lets you walk right behind Tinker Falls' 50-ft veil—go in spring before summer thins it. Across NY-91, a steep 800-ft climb tops out at the Jones Hill hang-glider launch above Labrador Hollow.",
+        "gearTips": "Rain shell for the spray, boots for the rocky switchbacks, and binoculars for hawks and gliders at Jones Hill.",
+        "secondaryCoords": "Jones Hill Hang Glider Launch: 42.78340, -76.04680",
+        "warning": "Overhanging shale sheds rock (don't linger in the grotto); stay clear of hang-gliders and NY-91 traffic.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.93802,
+          42.70174
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-25-gibsonville-ghost-town-letchworth",
+        "order": 25,
+        "title": "Gibsonville Ghost Town & CCC Ruins (Letchworth)",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Canyon Trails",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Site of a vanished 1820s mill hamlet at the north end of Letchworth Gorge • Stone foundations and chimneys from a 1930s CCC camp • Silver Lake Outlet cascades, away from the Middle Falls crowds",
+        "directions": "Enter Letchworth State Park via the Mount Morris Gate (off NY-36 / NY-408) and follow the main park road roughly 4.5 miles south, crossing the Silver Lake Outlet bridge. Immediately north/west of the bridge, turn into the quiet Trail 19 / Gibsonville CCC parking area (free off-season; park vehicle fee May–Oct). Walk west along Trail 19 through the stone foundations of the vanished settlement and 1930s CCC barracks toward the Silver Lake Outlet cascades.",
+        "notes": "While most Letchworth visitors crowd Middle Falls, the quiet north end hides 1820s millraces and cellars beside 1930s CCC chimneys. Stay back from eroding Silver Lake Outlet rims; seasonal state park vehicle fees apply May–Oct.",
+        "gearTips": "Hiking shoes, tick spray for the overgrown clearings, and a headlamp if you stay for sunset at Hogsback Overlook.",
+        "secondaryCoords": "Genesee Valley Canal Oakland Locks (South Gorge): 42.57848, -77.97165",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.78988,
+          42.49993
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-26-foster-pond-flnf-dispersed",
+        "order": 26,
+        "title": "Foster Pond — Finger Lakes National Forest",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed National Forest Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Free dispersed camping in New York's only National Forest • Ridge pastures, hemlock ravines, and spring-fed Foster Pond • Interloken Trail between Seneca and Cayuga lakes",
+        "directions": "From NY-414 in Hector (roughly 9 miles north of Watkins Glen), turn east onto Potomac Rd (FR 204) and climb the ridge 3.2 miles to the gravel intersection with Chicken Coop Rd. Small gravel pullouts right at the corner stage easy foot access north into the Foster Pond woods, where free USFS dispersed camping is permitted along primitive wooded spurs and near the pond shoreline.",
+        "notes": "Pieced together from 1930s hill farms between Seneca and Cayuga lakes, NY's only National Forest blends open cattle pastures, old orchards, and hemlock ravines. Camp free near spring-fed Foster Pond and ramble south on the Interloken Trail.",
+        "gearTips": "Self-contained camp gear with a water filter and trowel (no toilets at dispersed spots), a tick check after the pastures, and local firewood.",
+        "secondaryCoords": "Potomac Group Camp & Trailhead: 42.49204, -76.78797",
+        "warning": "Camp 150 ft from water unless using rings; fall/spring hunting seasons and cattle pastures (close gates).",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.80551,
+          43.05164
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-27-geyser-island-spouter-saratoga-springs",
+        "order": 27,
+        "title": "Geyser Island Spouter & Saratoga Mineral Springs",
+        "region": "Adirondacks & Moose River Plains",
+        "category": "SCENIC",
+        "categoryLabel": "Cold Geyser & Natural Springs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold, naturally carbonated spouter shooting up to 15 ft from an orange-and-white tufa mound in Geyser Creek • Free mineral spring spigots along the creek and the Avenue of the Pines • Every spring tastes different",
+        "directions": "From I-87 Exit 13N south of Saratoga Springs, drive north on US-9 and turn west into Saratoga Spa State Park via Avenue of the Pines (or off NY-50 via Geyser Loop Rd). Park free near Geyser Picnic Area / creekside pullouts and walk the short shaded Geyser Creek footpath to the travertine cone of Geyser Island Spouter (43.05164, -73.80551). Swing by State Seal Spring (43.05680, -73.80120) or Ballston Spa's free 1800s Old Iron Spring pipe (43.00140, -73.85400) to fill jugs.",
+        "notes": "Natural fault-line CO2 shoots cold, fizzy water up to 15 ft from a layered tufa mound in Geyser Creek (don't climb it). Try the free spigots: State Seal pours sweet coffee water locals jug by the gallon; Orenda and Hathorn run salty-iron.",
+        "gearTips": "Clean jugs for State Seal or Old Iron Spring and waterproof shoes for muddy banks. In deep winter the spouter freezes into a 20-ft ice cone, worth the cold trip.",
+        "secondaryCoords": "State Seal Spring / Bruno Pavilion fill: 43.05680, -73.80120 | Old Iron Spring (Ballston Spa): 43.00140, -73.85400",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9108,
+          43.28895
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-28-chimney-bluffs-glacial-spires",
+        "order": 28,
+        "title": "Chimney Bluffs Glacial Spires",
+        "region": "Finger Lakes & Western Gorges",
+        "category": "SCENIC",
+        "categoryLabel": "Eroded Clay Spires & Shoreline",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "150-ft clay spires cut out of drumlins by Lake Ontario • Cobble beach full of glacial stones from the Canadian Shield • Faces west for sunset",
+        "directions": "From NY-104 roughly 2 miles west of Wolcott (40 miles east of Rochester), turn north onto Lake Bluff Rd for 3.6 miles, then bear right onto Garner Rd for 1.1 miles to the main Chimney Bluffs State Park parking lot (east trailhead sits off East Bay Rd). Follow the Bluff Trail along the undulating clay crest 1.0 mile east, or drop directly down to the cobble beach for views up at the clay spires.",
+        "notes": "Lake Ontario waves and winter freeze-thaw carve Ice Age drumlins into razor-edged 150-ft clay badlands that shift every year. Go late on a windy weekday afternoon when low sun lights the spires above the Canadian Shield cobble beach.",
+        "gearTips": "Windbreaker (lakefront gusts cut hard), trail shoes for the cobble beach, and a bag for beach pebbles (leave bedrock alone).",
+        "secondaryCoords": "Main Garner Rd Trailhead Parking: 43.28110, -76.92220",
+        "warning": "Extreme erosion hazard: never climb fragile clay spires or stand near overhanging rims—slabs collapse suddenly.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9704,
+          41.4406
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-30-cornish-estate-ruins",
+        "order": 30,
+        "title": "Cornish Estate Ruins (Northgate)",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Mansion Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone mansion walls, fireplaces, greenhouse, and dairy barn in the woods • Built in 1910 on the flank of Bull Hill, burned in 1956 • Easy walk in, or a hard loop over Mount Taurus past the quarry",
+        "directions": "From Cold Spring, drive 0.8 miles north on NY-9D to the Washburn Trailhead parking lot on the right directly across from Little Stony Point. Walk north along the wide carriage road (Cornish Estate Trail, blue blazes) for 0.8 miles past stone gateposts and an old arched brook bridge directly into the sprawling masonry ruins of the former 650-acre estate.",
+        "notes": "Built in 1910 for National Lead president Edward Cornish and burned in 1956, mossy stone gables, terraces, an empty concrete pool, and a pump house make an easy wander. Want more? Loop up Washburn Trail past the old Bull Hill quarry.",
+        "gearTips": "Hiking shoes, tick spray, and a headlamp if you're adding sunset on Bull Hill.",
+        "secondaryCoords": "Washburn Trailhead Parking (NY-9D): 41.42670, -73.96540",
+        "warning": "Unstable masonry and deep open cisterns; NY-9D lots fill early weekends and illegal parking is towed.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.3552,
+          41.6693
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-31-sams-point-ice-caves-verkeerderkill",
+        "order": 31,
+        "title": "Sam's Point Ice Caves & Verkeerderkill Falls",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "SCENIC",
+        "categoryLabel": "Tectonic Ice Caves & Waterfall",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Rock crevice caves that hold ice into July • 187-ft Verkeerderkill Falls off the plateau edge • Dwarf pitch-pine barrens and long views",
+        "directions": "From NY-52 roughly 3.5 miles east of Ellenville, turn north onto Cragsmoor Rd, bear left onto Sam's Point Rd, and climb 2.1 miles to the Minnewaska State Park Sam's Point parking lot (400 Sam's Point Rd). Hike the gravel Loop Rd 1.5 miles past the cliffside Sam's Point Overlook, drop through the signed wooden ladders of the Ellenville Fault Ice Caves, then follow the red-blazed Verkeerderkill Falls Trail 1.8 miles across open white bedrock barrens to the waterfall rim (~7.5-mile loop).",
+        "notes": "Deep slump fractures along the Shawangunk escarpment trap winter cold so well that ice lingers inside the caves into July. Past the wooden ladders, open white bedrock and dwarf pitch pines lead straight to 187-ft Verkeerderkill Falls.",
+        "gearTips": "Headlamp for the caves, fleece layer (it's about 25°F colder in the crevices), grippy shoes, and 3 liters of water.",
+        "secondaryCoords": "Sam's Point Parking Lot: 41.67015, -74.36167 | Verkeerderkill Falls: 41.69470, -74.33750",
+        "warning": "Weekend/holiday reservations required mid-Apr–mid-Nov; Ice Caves close Nov–Apr; wet ladders and unfenced rim.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.2482,
+          41.69454
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-32-gertrudes-nose-cliff-rim",
+        "order": 32,
+        "title": "Gertrude's Nose Cliff Rim",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sheer Conglomerate Cliffs",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "White conglomerate cliff point over the Palmaghatt Ravine • Miles of open bedrock path, deep crevices, and pitch pines • One of the best rim hikes in the Hudson Valley",
+        "directions": "From New Paltz, drive 9.5 miles west on US-44/NY-55 over the Shawangunk Ridge to the main Minnewaska State Park Preserve entrance on the left ($10 vehicle fee). Park at the Upper Awosting / Lake Minnewaska lot, walk south on the Millbrook Mountain Carriage Road 2.1 miles, then follow the red-blazed Gertrude's Nose footpath 1.8 miles along sheer white ledges and dark rock crevices out to the cliff point (~7.2-mile loop).",
+        "notes": "Trade Minnewaska's carriage roads for this rugged footpath winding through tight boulder slots and bare white ledges high above Palmaghatt Ravine's old-growth hemlocks. Midweek in October turns plateau blueberries bright red on white rock.",
+        "gearTips": "Sticky-soled boots, 2.5 liters of water (none on the ridge), sun hat, and windbreaker.",
+        "secondaryCoords": "Upper Awosting Parking Lot: 41.72877, -74.23730",
+        "warning": "Unfenced sheer cliffs hundreds of feet high and deep concealed fissures; lots often fill by 10 AM weekends.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.11806,
+          41.78889
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-33-bonticou-crag-scramble",
+        "order": 33,
+        "title": "Bonticou Crag Rock Scramble",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rock Scramble & Ridge View",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Hands-and-feet scramble up a quartz-conglomerate boulder field • 360° views of the Catskills, Wallkill Valley, and Sky Top Tower • Talus caves and the Table Rocks ridge nearby",
+        "directions": "From New Paltz, cross the Wallkill River west on NY-299 for 1.5 miles, turn right onto Springtown Rd for 0.8 miles, then left onto Mountain Rest Rd and right onto Upper 27 Knolls Rd to the Mohonk Preserve Spring Farm Trailhead lot (day pass required). Follow the Cedar Drive / Crag Trail 1.1 miles southwest past Million Dollar View, then turn uphill onto the steep yellow-blazed Bonticou Crag scramble climbing straight through the boulder field to the flat white summit ridge.",
+        "notes": "Rated among the Northeast's best non-technical rock scrambles, Bonticou routes straight up house-sized quartz boulders and chimneys to 360-degree Catskill views. Enjoy the scramble up, then cruise down the gentle carriage road loop.",
+        "gearTips": "Approach shoes or sticky-rubber hikers, fingerless gloves for rough quartz, and a small pack that won't snag in the chimneys.",
+        "secondaryCoords": "Spring Farm Trailhead Lot: 41.79590, -74.12706",
+        "warning": "Mohonk Preserve day pass required; skip the boulder chimney when wet or icy—falls can be serious.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0026,
+          41.2995
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-34-doodletown-ghost-town",
+        "order": 34,
+        "title": "Doodletown Ghost Town",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Mountain Village",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned village inside Bear Mountain State Park • Cellar holes, street signs, schoolhouse site, and two cemeteries • Quiet woods lanes a short climb from US-9W",
+        "directions": "From US-9W roughly 1.2 miles south of the Bear Mountain Bridge, pull into the signed Doodletown / 1777 Trail parking area along US-9W near the Iona Island causeway (or hike south from Bear Mountain Inn). Climb 0.7 miles uphill along the paved-turned-gravel Doodletown Bridle Path (blue/yellow markers) straight into the hollow where stone retaining walls, historic street-name signs, and mossy foundations line the forested lanes.",
+        "notes": "Settled in the 1760s, this hillside hamlet grew to 70 homes, two churches, and a school before Palisades Interstate Park bought out the last residents in 1965. Quiet woods lanes still pass street signs, cellars, and spring daffodils.",
+        "gearTips": "Hiking shoes, tick spray, and an offline trail map (unmarked old lanes branch off toward the Herbert and June cemeteries).",
+        "secondaryCoords": "US-9W Bridle Path Trailhead: 41.29940, -73.98980",
+        "warning": "Timber rattlesnakes and copperheads bask along sunny stone walls May–Oct; respect both historic cemeteries.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1003,
+          41.2764
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-35-bradley-iron-mine-harriman",
+        "order": 35,
+        "title": "Bradley Iron Mine — Harriman State Park",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned 1800s Iron Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "19th-century magnetite mine cuts in the Harriman woods • Flooded openings and tailings piles off an unmarked woods road • Part of the old Ramapo Mountains iron district",
+        "directions": "From the Palisades Interstate Parkway Exit 16, drive 2.7 miles west on Lake Welch Pkwy / Tiorati Brook Rd to the Lake Tiorati Circle parking area. Pick up the blue-blazed Long Path heading south from the circle for roughly 0.6 miles, then watch carefully on the right (west) for an unmarked woods road and mossy ore-tailing berm winding 0.4 miles west to the rock-cut trenches, stone support piers, and deep flooded mine openings of Bradley Mine.",
+        "notes": "Worked hard in the 1870s–1880s, Bradley Mine preserves some of Harriman's biggest hand-drilled iron cuts and rust-stained walls off an unmarked woods road. Peer safely into the clear flooded incline and scan tailings for heavy magnetite.",
+        "gearTips": "Flashlight for looking in from outside, boots, GPS or compass for the unmarked spur, and tick repellent.",
+        "secondaryCoords": "Lake Tiorati Circle Trailhead: 41.27550, -74.08870",
+        "warning": "Mine hazard: never enter shafts or flooded adits—loose ceilings, freezing vertical drops, and protected bats.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.5815,
+          41.73962
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-36-dover-stone-church",
+        "order": 36,
+        "title": "Dover Stone Church Natural Cavern",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Cavern & Waterfall",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Tall pointed-arch cave in schist with a brook running through • About 25-ft waterfall pouring in through a slot at the back • Said to have hidden Pequot sachem Sassacus in 1637",
+        "directions": "From NY-22 in Dover Plains (~20 mi east of Poughkeepsie), park in designated town lots—Tabor-Wing House or marked Route 22 public lots on weekdays (Dover Elementary School lot on Mill St is ONLY open outside school hours; NEVER park along narrow residential Stone Church Lane). Walk 0.4 mi west past the trailhead kiosk along clear Stone Church Brook straight into the triangular rock arch (41.73962, -73.58150).",
+        "notes": "Reopened after the Town of Dover settled a long easement dispute, this brook-cut 40-ft schist arch frames the Pulpit boulder and a 25-ft falls pouring in back. Go after April melt or heavy rain, follow town parking rules, and mind slick rock.",
+        "gearTips": "Waterproof boots for the wet boulders at the mouth and a headlamp for the upper cracks.",
+        "secondaryCoords": "Public Trailhead Parking: 41.73901, -73.57972",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.87444,
+          41.0625
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-37-camp-hero-montauk-radar-bunkers",
+        "order": 37,
+        "title": "Camp Hero State Park & Cold War AN/FPS-35 Radar Tower",
+        "region": "Hudson Valley, Shawangunks & Montauk",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Cold War Radar & WWII Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "1960 AN/FPS-35 radar tower over the Montauk bluffs • WWII gun batteries with buildings disguised as a fishing village • Beech forest and Atlantic bluffs",
+        "directions": "Drive NY-27 (Montauk Highway) all the way east through Montauk Village ~3.5 mi past downtown to the Camp Hero State Park entrance on the right at 1898 Montauk Hwy (41.07056, -71.87111; $8 seasonal vehicle fee or Empire Pass). Drive out to the blufftop Battery 113 and Point Woods lots, then hike the paved/dirt Bluff Trail and Old Military Roads past camouflaged WWII barracks, exterior battery emplacements, and right up to the perimeter fence beneath the AN/FPS-35 radar dish (41.06250, -71.87444).",
+        "notes": "Disguised in 1942 as a fishing village before hosting the giant 85-ft AN/FPS-35 Cold War radar dish until 1981, Camp Hero sparked Stranger Things lore. Skip summer traffic for November bluff walks when seals haul out on boulders below.",
+        "gearTips": "Windproof shell (Atlantic wind hits the bluffs hard), binoculars for whales and seabirds, boots for the cobble beach, and permethrin for Long Island deer ticks.",
+        "secondaryCoords": "Camp Hero Main Entrance (1898 Montauk Hwy): 41.07056, -71.87111",
+        "warning": "Stay outside all fencing (patrolled collapse hazards); eroding ocean bluffs and heavy ticks Apr–Nov.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.46531,
+          43.7025
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-38-whetstone-gulf-rim-trail",
+        "order": 38,
+        "title": "Whetstone Gulf State Park Rim Trail",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "OVERLOOK",
+        "categoryLabel": "Tug Hill Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "3-mile, 300-ft-deep shale gorge cut into the Tug Hill Plateau • 5.5-mile loop on the North and South rims • Reservoir and hemlock forest on top",
+        "directions": "From Lowville in Lewis County, drive 6.5 miles south on NY-26 directly into the Whetstone Gulf State Park entrance on the right (off-season gate closed—park at outer gate pullout and walk in). From the gorge mouth picnic area, climb the steep South Rim Trail roughly 2.5 miles along the cliff edge above Whetstone Creek to the secluded upland reservoir, then cross the dam and return along the wilder North Rim.",
+        "notes": "Locals call this 3-mi Ordovician shale canyon the Grand Canyon of Tug Hill. Sitting squarely under Lake Ontario's heaviest snowbands (250+ inches some winters), its rugged 5.5-mi rim loop and hemlock uplands stay delightfully quiet.",
+        "gearTips": "Lugged boots for muddy, rooty rim trails, snowshoes December–April, and a bug headnet in late May.",
+        "secondaryCoords": "Whetstone Gulf Park Entrance & Campground: 43.69841, -75.48324",
+        "warning": "Unfenced sheer 300-ft crumbly shale cliffs along both rims; leash dogs and stay back from undercut ledges.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9407,
+          43.5478
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-39-salmon-river-falls-hydro-ruins",
+        "order": 39,
+        "title": "Salmon River Falls & Hydro Dam Ruins",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "WATERFALL",
+        "categoryLabel": "Gorge Waterfall & Hydro Ruins",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "110-ft falls on the west edge of Tug Hill • Concrete remains of an early 1900s hydro diversion • Steep Gorge Trail down to the river floor",
+        "directions": "From I-81 Exit 36 in Pulaski, head east on NY-13 for 8.5 miles to Altmar, turn left onto CR 22 (Main St) for 4.2 miles, then turn right onto Falls Rd for 0.8 miles to the large gravel NYSDEC Salmon River Falls Unique Area parking area. Follow the level Upper Rim Trail 0.2 miles to the brink overlooks, then take the steep stone-step Gorge Trail down to the misty riverbed directly facing the 110-foot cascade.",
+        "notes": "Fed by Tug Hill snowmelt and hydro releases, this 110-ft curtain roars in spring and thins in summer, exposing fossil-rich Oswego sandstone on the gorge floor. Just above the brink sit concrete sluiceways from the 1914 power diversion.",
+        "gearTips": "Waterproof boots or hiking sandals for wet cobbles, a dry bag for the camera in spray, and microspikes in winter when a big ice cone builds.",
+        "secondaryCoords": "Falls Rd DEC Parking Lot: 43.54920, -75.94370",
+        "warning": "Sudden hydro dam releases raise water fast—never wade the plunge pool; gorge trail closes in winter ice.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8313,
+          43.8319
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-40-inman-gulf-tug-hill",
+        "order": 40,
+        "title": "Inman Gulf & Rainbow Falls — Tug Hill",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Shale Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "250-ft-deep shale gorge inside Tug Hill State Forest • Rough seasonal truck roads to the rim and Rainbow Falls • Real solitude in the state's heaviest snowbelt",
+        "directions": "From I-81 Exit 42 in Adams Center, take NY-177 east 11.5 miles toward Barnes Corners, then turn south onto seasonal unmaintained gravel Williams Truck Rd (Tug Hill State Forest). Drive carefully roughly 2.0 miles south to the rough pullout areas near the canyon rim, then hike short unmarked woodland spurs north and west to look down into the shale gorge of Inman Gulf and Rainbow Falls.",
+        "notes": "Three raw miles of shale canyon carved by Gulf Stream inside 12,000-acre Tug Hill State Forest—zero kiosks, zero railings, zero crowds. Expect mossy cliffs, wet-season side falls like Rainbow Falls, and primitive truck-trail camping.",
+        "gearTips": "High-clearance 4WD or AWD vehicle for rutted seasonal truck roads, offline topo maps (zero cell signal), compass, and sturdy boots.",
+        "secondaryCoords": "Williams Truck Rd Staging Pullout: 43.82310, -75.83210",
+        "warning": "Unplowed truck roads turn to deep mud Nov–May; stay well back from unguarded, crumbly 250-ft shale rims.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.75169,
+          42.70181
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-42-eternal-flame-falls",
+        "order": 42,
+        "title": "Eternal Flame Falls — Shale Creek Grotto",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "WATERFALL",
+        "categoryLabel": "Gas-Flame Grotto Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural gas seep burning in a grotto behind a 35-ft waterfall • Unusually rich ethane/propane seep studied by geologists • Steep ravine descent and a short creek-bed walk",
+        "directions": "From US-219 south of Buffalo, take the Armor Duells Rd / NY-277 exit east into Orchard Park, then turn south onto Chestnut Ridge Rd (NY-277) for 2.1 miles past the main Chestnut Ridge Park entrance to the dedicated gravel Eternal Flame Trailhead parking lot on the right just north of Seufert Rd. Hike 0.5 miles down timber stairs into the steep ravine and wade 0.25 miles upstream along Shale Creek to the flame in the recess on the right.",
+        "notes": "Natural gas rising 1,300 ft through fractured shale keeps a six-inch flame flickering inside a grotto behind this 35-ft waterfall—bring a lighter in case spray snuffs it. Expect muddy clay trail footing, stick to the creekbed, and go midweek.",
+        "gearTips": "Waterproof boots with good tread (the ravine stairs are clay mud), a windproof lighter, trekking poles, and a headlamp for dusk.",
+        "secondaryCoords": "Eternal Flame Gravel Parking Lot: 42.70282, -78.74765",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.9042,
+          42.4435
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-43-zoar-valley-valentine-flats",
+        "order": 43,
+        "title": "Zoar Valley Gorge — Valentine Flats",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "SCENIC",
+        "categoryLabel": "Deep Shale Canyon & Old-Growth",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "400-ft shale canyon cut by Cattaraugus Creek • One of the larger old-growth forests left in the Northeast • Big tulip poplars and hemlocks at the river confluence",
+        "directions": "From US-62 in Gowanda, head east on NY-39 for 0.6 miles, turn right onto Broadway Rd / Vail Rd (CR 4), bear left onto Point Peter Rd, and continue onto Wickham Rd and Valentine Flats Rd to the NYSDEC Valentine Flats parking lot (10112 Valentine Flats Rd). Follow the steep 0.6-mile wooded trail down switchbacks through old-growth hemlocks to the confluence of the Main and South Branches of Cattaraugus Creek.",
+        "notes": "Sheltered benches inside Cattaraugus Creek's 400-ft shale gorge hold some of the tallest old-growth white pines and tulip poplars in the East (160+ ft). At low summer water, stroll gravel bars and scan walls for nesting peregrines.",
+        "gearTips": "Water shoes for cobble bars, trekking poles for the steep muddy climb back out, and binoculars for nesting bald eagles and falcons.",
+        "secondaryCoords": "Forty Rd Alternative Gorge Access: 42.44480, -78.89350",
+        "warning": "Extreme cliff/flash-flood hazard (stay 15 ft off rims, no jumping); check DEC alerts for Mon–Fri trail closures.",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.70792,
+          42.20845
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-44-little-rock-city-state-forest",
+        "order": 44,
+        "title": "Little Rock City — Rock City State Forest",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Boulder Labyrinth & Primitive Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "Free state forest maze of house-sized conglomerate boulders • Narrow mossy slots and overhangs under hemlocks • Primitive camping and a North Country Trail lean-to nearby",
+        "directions": "From I-86 Exit 20 in Salamanca, take NY-353 north 1.9 miles, turn right onto Little Rock City Rd (CR 38), and climb 4.3 miles to the top of the ridge. Turn left onto unpaved Little Rock City Forest Rd and drive 1.1 miles straight into the signed NYSDEC Little Rock City parking pullout (distinct from the commercial paid Rock City Park down in Olean). Step directly off the lot into the rock corridors along the North Country / Finger Lakes Trail.",
+        "notes": "While nearby Rock City Park charges admission, this free state forest maze lets you wander street-like mossy alleys split through 320-million-year-old conglomerate blocks under hemlocks. Watch kids near cracks and camp free on the ridge.",
+        "gearTips": "Grippy shoes for scrambling mossy rock crevices, headlamp for tight shadowy slots, and bug spray in humid summer corridors.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.70153,
+          42.04236
+        ]
+      },
+      "properties": {
+        "id": "ny-ag-45-thunder-rocks-allegany",
+        "order": 45,
+        "title": "Thunder Rocks & Bear Caves — Allegany",
+        "region": "Tug Hill, Thousand Islands & Allegany",
+        "category": "SCENIC",
+        "categoryLabel": "Conglomerate Boulders & Caves",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 45",
+        "accessLevel": "Open / Public",
+        "highlights": "30-ft conglomerate blocks on Allegany's unglaciated plateau • Crevices and overhangs to squeeze through • Trail links to Ridge Run and the Mount Tuscarora fire tower",
+        "directions": "From I-86 Exit 19 (Red House), enter Allegany State Park south along ASP Route 1 for 5.2 miles past Red House Lake, then turn left onto winding Limestone Run Rd / ASP Route 3 and climb steeply toward the Pennsylvania border. Follow signs up Summit Rd to the signed Thunder Rocks parking area right atop the ridge (2,200 ft elevation); the moss-covered boulder maze lies right north of the road.",
+        "notes": "Because the last glacier stopped north of the Allegheny River, these 30-ft conglomerate blocks frost-split right in place (mind slick moss and winter roads). Pair with a quiet 3-mi ridge walk to Bear Caves or Mt. Tuscarora fire tower.",
+        "gearTips": "Sturdy closed-toe shoes for scrambling damp conglomerate cracks, headlamp for exploring deeper overhangs, and extra jacket (ridge sits 800 ft above valley).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New York)",
+        "stateCode": "ny"
+      }
+    }
+  ]
+}

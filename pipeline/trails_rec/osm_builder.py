@@ -53,17 +53,21 @@ from pipeline.trails_rec.common_trails import (
     CANONICAL_VEHICLE_CLASSES,
     CATEGORY_TO_SEARCH_KIND,
     DEFAULT_STATS_DIR,
+    HI_MAIN_ISLANDS_BBOX,
     MIN_SAFE_FREE_GB,
     STATE_COVERAGE_TIERS,
     STATE_NAMES,
     clip_out_wilderness_line,
     compile_trails_pmtiles,
     ensure_free_disk,
+    is_excluded_admin_office_poi,
     is_excluded_mtb_trail,
     is_excluded_ohv_staging_poi,
     is_excluded_ohv_trail,
     is_generic_unnamed_poi,
     is_horse_only_trailhead,
+    is_in_hi_closed_nw_islands,
+    is_nature_sanctuary_poi,
     load_nwps_wilderness_geoms,
     load_state_polygons_50,
     load_strict_bike_ban_geoms,
@@ -177,6 +181,111 @@ POI_EXCLUDED_ACCESS: frozenset[str] = frozenset({
     "private", "no", "customers", "permissive_private", "military", "restricted",
     "members", "residents", "guests", "employees",
 })
+
+_USACE_PUBLIC_RE = re.compile(r"\b(?:army\s+corps|corps\s+of\s+engineers|usace)\b", re.IGNORECASE)
+_OSM_MILITARY_POI_RE = re.compile(
+    r"\b(?:fam\s*camp|air\s+force(?:\s+(?:base|academy))?|space\s+force|afb|"
+    r"joint\s+base|naval\s+(?:base|station|air\s+station|weapons|support)|"
+    r"air\s+base|army\s+(?:base|post|depot|garrison|rec(?:reation)?)|"
+    r"marine\s+corps(?:\s+base)?|military(?:\s+(?:base|camp|reservation|rec))?|"
+    r"u\.?s\.?\s*(?:army|navy|air\s+force|marines?)|"
+    r"mwr|department\s+of\s+defense|dod|national\s+guard|"
+    r"navy\s+(?:camp|rv|rec|lodge|base|station)|"
+    r"army\s+camp|marine\s+base)\b",
+    re.IGNORECASE,
+)
+_OSM_MILITARY_BRANCH_RE = re.compile(r"\b(?:army|navy|marine)\b", re.IGNORECASE)
+_OSM_BENIGN_MARINE_RE = re.compile(
+    r"\bmarine\s+(?:park|state\s+park|sanctuary|reserve|preserve|trail|area|drive|way|view|overlook|life|habitat|garden)\b",
+    re.IGNORECASE,
+)
+_OSM_TRAILER_PARK_RE = re.compile(
+    r"\b(?:trailer\s+park|mobile\s+home(?:\s+park)?|manufactured\s+home(?:\s+park)?|"
+    r"rv\s+storage|mh\s+park|backyard)\b",
+    re.IGNORECASE,
+)
+_OSM_YOUTH_SCOUT_CAMP_RE = re.compile(
+    r"\b(?:boy\s+scouts?|girl\s*scouts?|girlscout|bsa|gsusa|"
+    r"scout\s+(?:camp|campground|hollow|ranch|reservation|base)|"
+    r"ymca|ywca|4-?h\s+(?:camp|campground|center|club)|"
+    r"youth\s+(?:camp|camping|campground|ranch|group)|"
+    r"church\s+camp|bible\s+camp|summer\s+camp|canoe\s+base|"
+    r"camp\s+hale\s+koa)\b",
+    re.IGNORECASE,
+)
+_OSM_CASINO_RE = re.compile(r"\bcasino\b", re.IGNORECASE)
+_OSM_COMMERCIAL_CAMP_RE = re.compile(
+    r"\b(?:koa(?:\s+(?:journey|holiday|resort|campground|kamp))?|kampgrounds?(?:\s+of\s+america)?|"
+    r"jellystone(?:\s+park)?|yogi\s+bear'?s?|sun\s+outdoors|sun\s+rv\s+resorts?|"
+    r"thousand\s+trails|good\s+sam|encore\s+rv|equity\s+lifestyle|"
+    r"rv\s+resort|camping\s+resort|family\s+resort|camp\s+resort|resort|"
+    r"rv\s+park|campground\s*(?:&|and)\s*rv|rv\s*(?:&|and)\s*campground|"
+    r"glamping|motel|hotel|spa|private\s+(?:camp|campground|rv|park)|"
+    r"country\s+club|golf\s+resort)\b|(?:&|and)\s+rv\b",
+    re.IGNORECASE,
+)
+_OSM_COMMERCIAL_BRANDS: frozenset[str] = frozenset({
+    "koa", "kampgrounds of america", "jellystone", "jellystone park",
+    "yogi bear's jellystone park", "sun outdoors", "sun rv resorts",
+    "thousand trails", "good sam", "encore",
+})
+_OSM_HOT_SPRING_NON_NATURAL_RE = re.compile(
+    r"\b(?:trail|trails|hiking|path|road|park|campground|motel|hotel|resort|spa|inn|lodge|bathhouse|baths|club|pools?|ranch)\b",
+    re.IGNORECASE,
+)
+
+
+def _is_military_poi(tags: dict[str, str], text_blob: str) -> bool:
+    if _tag_low(tags, "landuse") == "military":
+        return True
+    mil_tag = _tag_low(tags, "military")
+    if mil_tag and mil_tag not in ("no", "false", "0"):
+        return True
+    if not text_blob:
+        return False
+    if _OSM_MILITARY_POI_RE.search(text_blob):
+        # Allow legitimate US Army Corps of Engineers public campgrounds unless explicitly military base/FamCamp
+        if _USACE_PUBLIC_RE.search(text_blob) and not re.search(
+            r"\b(?:fam\s*camp|air\s+force|afb|naval|marine\s+corps|military|joint\s+base|mwr|dod)\b",
+            text_blob,
+            re.IGNORECASE,
+        ):
+            return False
+        return True
+    if _OSM_MILITARY_BRANCH_RE.search(text_blob) and not _USACE_PUBLIC_RE.search(text_blob):
+        cleaned = _OSM_BENIGN_MARINE_RE.sub("", text_blob)
+        if _OSM_MILITARY_BRANCH_RE.search(cleaned):
+            return True
+    return False
+
+
+def _is_excluded_commercial_or_restricted_camp(tags: dict[str, str], name: str, operator: str) -> bool:
+    """Return True if an OSM camp_site is military, trailer park, youth/scout, casino, or commercial resort/KOA."""
+    brand = _tag_raw(tags, "brand")
+    blob = f"{name} {operator} {brand}".strip()
+    if _is_military_poi(tags, blob):
+        return True
+    if _OSM_TRAILER_PARK_RE.search(blob):
+        return True
+    if _tag_low(tags, "permanent_camping") in ("only", "yes") or _tag_low(tags, "landuse") == "residential":
+        return True
+    if _OSM_YOUTH_SCOUT_CAMP_RE.search(blob):
+        return True
+    if (
+        _tag_low(tags, "group_only") in ("yes", "true", "1")
+        or _tag_low(tags, "scout") in ("yes", "only")
+        or _tag_low(tags, "camp_site") == "youth"
+    ):
+        return True
+    if _OSM_CASINO_RE.search(blob):
+        return True
+    if brand.lower() in _OSM_COMMERCIAL_BRANDS:
+        return True
+    if _OSM_COMMERCIAL_CAMP_RE.search(blob):
+        return True
+    if _tag_low(tags, "operator:type") in ("private", "business", "company", "commercial") or _tag_low(tags, "ownership") == "private":
+        return True
+    return False
 
 HAZARD_MAN_MADE: frozenset[str] = frozenset({
     "adit", "mineshaft", "mine", "tailings_pond", "shaft", "spoil_heap",
@@ -901,7 +1010,11 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
         return None
     if _tag_low(tags, "tourism") == "camp_pitch" or _tag_low(tags, "camp_site") == "pitch":
         return None
-    if _tag_low(tags, "amenity") == "bench":
+    if _tag_low(tags, "amenity") in ("bench", "townhall", "courthouse", "police", "fire_station", "post_office"):
+        return None
+    if _tag_low(tags, "office") not in ("", "no"):
+        return None
+    if _tag_low(tags, "information") in ("visitor_centre", "visitor_center", "office"):
         return None
     if "residential" in tags and _tag_low(tags, "residential") not in ("", "no"):
         return None
@@ -916,8 +1029,16 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
     desc = _tag_raw(tags, "description") or _tag_raw(tags, "note")
     name_low = name.lower()
 
+    # Hard-exclude military bases & non-recreation offices / city halls / visitor centers / headquarters
+    if _is_military_poi(tags, f"{name} {operator}".strip()):
+        return None
+    if name and is_excluded_admin_office_poi(name):
+        return None
+
     category = ""
     base_score = 40
+    no_ohv_upgrade = False
+    no_mtb_upgrade = False
 
     if highway == "trailhead":
         if not name or is_generic_unnamed_poi(name):
@@ -930,6 +1051,14 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
         mtb = _tag_low(tags, "mtb")
         sport = _tag_low(tags, "sport")
         horse = _tag_low(tags, "horse")
+        foot = _tag_low(tags, "foot")
+        hiking = _tag_low(tags, "hiking")
+        motor_banned = (
+            _tag_low(tags, "motor_vehicle") in ("no", "private", "prohibited")
+            or _tag_low(tags, "motorized") in ("no", "prohibited")
+            or _tag_low(tags, "vehicle") in ("no", "private", "prohibited")
+            or (atv == "no" and ohv not in YES_LIKE)
+        )
         has_ohv_intent = (
             atv in YES_LIKE
             or ohv in YES_LIKE
@@ -943,9 +1072,27 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
             or "mtb" in sport
             or any(k in name_low for k in ("mtb", "mountain bike", "bike trail", "singletrack"))
         )
+        foot_only_tagged = (
+            foot in ("yes", "designated", "only")
+            and not has_ohv_intent
+            and (motor_banned or bike == "no" or hiking in ("yes", "designated"))
+        )
+        sanctuary_or_excluded_ohv = (
+            motor_banned
+            or foot_only_tagged
+            or is_excluded_ohv_staging_poi(name, operator=operator)
+            or is_nature_sanctuary_poi(name, operator)
+        )
+        no_ohv_upgrade = sanctuary_or_excluded_ohv or is_horse_only_trailhead(name)
+        no_mtb_upgrade = (
+            bike in MTB_EXCLUDED_BICYCLE
+            or mtb in MTB_EXCLUDED_BICYCLE
+            or is_nature_sanctuary_poi(name, operator)
+            or is_horse_only_trailhead(name)
+        )
         if (
             has_ohv_intent
-            and not is_excluded_ohv_staging_poi(name)
+            and not sanctuary_or_excluded_ohv
             and not is_horse_only_trailhead(name)
             and not (horse in YES_LIKE and atv not in YES_LIKE and ohv not in YES_LIKE and moto not in YES_LIKE and fourwd != "yes")
         ):
@@ -953,7 +1100,7 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
             base_score = 62
         elif (
             has_mtb_intent
-            and not is_horse_only_trailhead(name)
+            and not no_mtb_upgrade
             and not (horse in YES_LIKE and bike not in YES_LIKE and mtb not in YES_LIKE)
         ):
             category = "mtb_trailhead"
@@ -971,21 +1118,29 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
         base_score = 60
         if not name or is_generic_unnamed_poi(name):
             return None
-        # W4L2-12: Reject hiking trails or buildings mistagged natural=hot_spring (e.g. LA "Hot spring hiking trails")
-        if re.search(r"\b(?:trail|trails|hiking|path|road|park|campground|motel|hotel|resort|spa|inn)\b", name_low):
+        if (
+            _tag_low(tags, "tourism") in ("resort", "hotel", "motel", "spa")
+            or _tag_low(tags, "leisure") in ("resort", "spa", "swimming_pool")
+            or _tag_low(tags, "amenity") in ("spa", "public_bath")
+            or _tag_low(tags, "operator:type") in ("private", "business", "company", "commercial")
+            or _tag_low(tags, "ownership") == "private"
+        ):
+            return None
+        # W4L2-12 + #413 #1: Reject hiking trails, resorts, spas, lodges & commercial facilities mistagged natural=hot_spring
+        if _OSM_HOT_SPRING_NON_NATURAL_RE.search(f"{name_low} {operator.lower()} {_tag_low(tags, 'brand')}"):
             return None
         if not desc:
             desc = "Natural hot spring — verify water temperature and public land access before entering."
     elif tourism == "camp_site":
         if not name and not operator:
             return None
-        if any(bad in name_low for bad in ("backyard", "private", "rv storage", "mobile home")):
+        if _is_excluded_commercial_or_restricted_camp(tags, name, operator):
             return None
         category = "campground"
         base_score = 54
         if not name:
             name = f"{operator} Campground"
-        if is_generic_unnamed_poi(name):
+        if is_generic_unnamed_poi(name) or is_excluded_admin_office_poi(name):
             return None
     elif tourism == "viewpoint":
         if not name or is_generic_unnamed_poi(name):
@@ -1003,8 +1158,17 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
         return None
 
     fee_low = _tag_low(tags, "fee")
-    access_type = "public_fee" if fee_low in ("yes", "donation", "permit", "season") else "public_free"
-    fee_note = "Fee or permit required (per OSM)" if access_type == "public_fee" else ""
+    has_charge = bool(_tag_raw(tags, "charge"))
+    if fee_low in ("yes", "donation", "permit", "season", "interval") or has_charge:
+        access_type = "public_fee"
+        fee_note = "Fee or permit required (per OSM)"
+    elif fee_low == "no":
+        access_type = "public_free"
+        fee_note = ""
+    else:
+        # Never stamp unverified OSM POIs with green "public_free" when fee=* is absent!
+        access_type = "unknown"
+        fee_note = ""
 
     trailer_parking = (
         _tag_low(tags, "caravans") in YES_LIKE
@@ -1028,7 +1192,7 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
     score = max(25, min(90, score))
     tier = 1 if score >= 75 else (2 if score >= 58 else (3 if score >= 44 else 4))
 
-    return {
+    props_out: dict[str, Any] = {
         "name": name,
         "category": category,
         "categoryLabel": CANONICAL_DESTINATION_CATEGORIES.get(category, "Trailhead"),
@@ -1045,6 +1209,11 @@ def classify_poi_tags(tags: dict[str, str], state_code: str = "") -> dict[str, A
         "score": score,
         "tier": tier,
     }
+    if no_ohv_upgrade:
+        props_out["_no_ohv_upgrade"] = True
+    if no_mtb_upgrade:
+        props_out["_no_mtb_upgrade"] = True
+    return props_out
 
 
 # ---------------------------------------------------------------------------
@@ -1520,11 +1689,17 @@ def apply_spatial_masks(
         if props.get("category") == "mtb_trailhead" and (in_wild or is_horse_only_trailhead(str(props.get("name") or ""))):
             props["category"] = "trailhead"
             props["categoryLabel"] = "Trailhead"
+        no_ohv_upgrade = bool(props.get("_no_ohv_upgrade"))
+        no_mtb_upgrade = bool(props.get("_no_mtb_upgrade"))
         out_p = _strip_internal_props(props)
         if in_nps:
             out_p["_in_nps"] = True
         if in_wild:
             out_p["_in_wild"] = True
+        if no_ohv_upgrade:
+            out_p["_no_ohv_upgrade"] = True
+        if no_mtb_upgrade:
+            out_p["_no_mtb_upgrade"] = True
         clean_pois.append({
             "type": "Feature",
             "geometry": feat["geometry"],
@@ -1552,20 +1727,43 @@ def enrich_and_dedupe_pois(
         props = dict(feat["properties"])
         in_nps = bool(props.pop("_in_nps", False))
         in_wild = bool(props.pop("_in_wild", False))
+        no_ohv_upgrade = bool(props.pop("_no_ohv_upgrade", False))
+        no_mtb_upgrade = bool(props.pop("_no_mtb_upgrade", False))
+        props = _strip_internal_props(props)
         coords = feat["geometry"]["coordinates"]
         lon, lat = float(coords[0]), float(coords[1])
         pname = str(props.get("name") or "")
+        op_name = str(props.get("operator") or "")
+
+        if is_generic_unnamed_poi(pname) or is_excluded_admin_office_poi(pname):
+            continue
 
         if props.get("category") == "trailhead":
             probe = Point(lon, lat).buffer(0.002)  # ~200m
             near_ohv = bool(ohv_tree is not None and len(ohv_tree.query(probe)) > 0)
             near_mtb = bool(mtb_tree is not None and len(mtb_tree.query(probe)) > 0)
-            if near_ohv and not near_mtb and not in_wild and not in_nps and not is_excluded_ohv_staging_poi(pname):
+            if (
+                near_ohv
+                and not near_mtb
+                and not in_wild
+                and not in_nps
+                and not no_ohv_upgrade
+                and not is_excluded_ohv_staging_poi(pname, operator=op_name)
+                and not is_nature_sanctuary_poi(pname, op_name)
+                and not is_horse_only_trailhead(pname)
+            ):
                 props["category"] = "ohv_staging"
                 props["categoryLabel"] = "OHV Staging"
                 props["trailerParking"] = True
                 props["score"] = min(90, int(props.get("score", 50)) + 10)
-            elif near_mtb and not in_wild and not in_nps and not is_horse_only_trailhead(pname):
+            elif (
+                near_mtb
+                and not in_wild
+                and not in_nps
+                and not no_mtb_upgrade
+                and not is_nature_sanctuary_poi(pname, op_name)
+                and not is_horse_only_trailhead(pname)
+            ):
                 props["category"] = "mtb_trailhead"
                 props["categoryLabel"] = "MTB Trailhead"
                 props["score"] = min(90, int(props.get("score", 50)) + 8)
@@ -1820,6 +2018,68 @@ def build_state_osm_pack(
         f["properties"]["stateCode"] = st
     for f in poi_features:
         f["properties"]["stateCode"] = st
+
+    # Enforce strict exact state polygon containment (+ HI closed NW islands / Nihoa NWR guard)
+    # on ALL layers (MVT + search DB) so Geofabrik/osm.fr border buffers never leak Canada or neighbor states!
+    if st == "hi":
+        poi_features = [
+            f for f in poi_features
+            if not is_in_hi_closed_nw_islands(
+                float(f["geometry"]["coordinates"][1]),
+                float(f["geometry"]["coordinates"][0]),
+            )
+        ]
+
+    if state_geom is not None:
+        st_prep = prep(state_geom)
+
+        def _clip_lines_to_state(feats: list[dict[str, Any]]) -> list[dict[str, Any]]:
+            kept: list[dict[str, Any]] = []
+            for ft in feats:
+                try:
+                    shp = shape(ft["geometry"])
+                except Exception:
+                    continue
+                if not st_prep.intersects(shp):
+                    continue
+                if st_prep.covers(shp):
+                    kept.append(ft)
+                    continue
+                try:
+                    inter = shp.intersection(state_geom)
+                except Exception:
+                    continue
+                if inter.is_empty:
+                    continue
+                lines: list[LineString] = []
+                if inter.geom_type == "LineString" and len(inter.coords) >= 2:
+                    lines = [inter]
+                elif inter.geom_type == "MultiLineString":
+                    lines = [ln for ln in inter.geoms if not ln.is_empty and len(ln.coords) >= 2]
+                elif inter.geom_type == "GeometryCollection":
+                    for sub in inter.geoms:
+                        if sub.geom_type == "LineString" and not sub.is_empty and len(sub.coords) >= 2:
+                            lines.append(sub)
+                        elif sub.geom_type == "MultiLineString":
+                            lines.extend(ln for ln in sub.geoms if not ln.is_empty and len(ln.coords) >= 2)
+                if not lines:
+                    continue
+                clipped = lines[0] if len(lines) == 1 else MultiLineString(lines)
+                gdict = mapping(clipped)
+                lmi = geodesic_length_miles(gdict) or 0.0
+                if lmi < 0.01:
+                    continue
+                np = dict(ft["properties"])
+                np["lengthMi"] = round(lmi, 2)
+                kept.append({"type": "Feature", "geometry": gdict, "properties": np})
+            return kept
+
+        mtb_features = _clip_lines_to_state(mtb_features)
+        ohv_features = _clip_lines_to_state(ohv_features)
+        poi_features = [
+            f for f in poi_features
+            if st_prep.intersects(Point(float(f["geometry"]["coordinates"][0]), float(f["geometry"]["coordinates"][1])))
+        ]
 
     clean_mtb, clean_ohv, clean_pois = apply_spatial_masks(
         mtb_features,
@@ -2109,13 +2369,13 @@ def _route_features_to_states(
     target_states: tuple[str, ...],
     state_polys: dict[str, dict[str, Any]],
 ) -> dict[str, dict[str, list[dict[str, Any]]]]:
-    """Assign extracted regional features cleanly into per-state buckets using buffered TIGER polys."""
+    """Assign extracted regional features cleanly into per-state buckets using EXACT TIGER state polys."""
     routed: dict[str, dict[str, list[dict[str, Any]]]] = {
         st: {"mtb_trails": [], "ohv_trails": [], "riding_destinations": []}
         for st in target_states
     }
     st_list = [st for st in target_states if st in state_polys]
-    st_geoms = [state_polys[st]["buffered"] for st in st_list]
+    st_geoms = [state_polys[st]["geom"] for st in st_list]
     st_preps = [prep(g) for g in st_geoms]
     st_tree = STRtree(st_geoms)
 
@@ -2180,7 +2440,7 @@ def process_single_state_geofabrik(
         wilderness_polys=w_polys,
         nps_polys=n_polys,
         non_ohv_state_park_polys=sp_polys,
-        state_geom=st_info["geom"].buffer(0.005),
+        state_geom=st_info["geom"],
         fallback_bbox=bbox,
         out_dir=Path(work_dir) / "out",
         stats_dir=stats_dir,
@@ -2249,7 +2509,7 @@ def process_region_osm_fr(
             wilderness_polys=w_polys,
             nps_polys=n_polys,
             non_ohv_state_park_polys=sp_polys,
-            state_geom=st_info["geom"].buffer(0.005),
+            state_geom=st_info["geom"],
             fallback_bbox=bbox,
             out_dir=Path(work_dir) / "out",
             stats_dir=stats_dir,

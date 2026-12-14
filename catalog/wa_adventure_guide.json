@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "wa_adventure_guide",
+  "metadata": {
+    "title": "Outland Washington Adventure Guide",
+    "stateCode": "wa",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Washington",
+    "regions": [
+      "Olympic Peninsula",
+      "North Cascades & Methow",
+      "Central & South Cascades / Gifford Pinchot",
+      "Channeled Scablands & Columbia Basin",
+      "Northeast, Selkirks & Blue Mountains"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.68821,
+          47.97622
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-01-olympic-hot-springs",
+        "order": 1,
+        "title": "Olympic Hot Springs",
+        "region": "Olympic Peninsula",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Wild gravel-bottom thermal pools in Sitka spruce • 10.9-mi bike-and-hike past Elwha washout • 1920s resort ruins",
+        "directions": "From Port Angeles, drive west on US-101 for 9.5 mi and turn left onto Olympic Hot Springs Rd into the Elwha Valley. Park at the Madison Falls Trailhead gate at 1.9 mi, where Elwha River washouts close the road to motor vehicles. Bike or walk 8.5 mi up the bypassed and paved road past the former Glines Canyon Dam site to the Boulder Creek Trailhead, then hike 2.4 mi uphill along Boulder Creek to the hot springs.",
+        "notes": "Elwha washouts gate cars 10.5 miles below, keeping crowds way thinner than Sol Duc. Eight shallow rock pools run lukewarm to 105°F—keep your head above the untreated water, and peek downstream for broken 1920s pool concrete.",
+        "gearTips": "Mountain or gravel bike with lock for the closed road stretch, bike lights, water shoes, and dry warm layers for the cold downhill coast back to Madison Falls.",
+        "secondaryCoords": "Madison Falls Trailhead parking: 48.04102, -123.59004",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.94142,
+          47.72062
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-02-rocky-brook-falls",
+        "order": 2,
+        "title": "Rocky Brook Falls",
+        "region": "Olympic Peninsula",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "229-ft horsetail falls into a basalt plunge pool • Mossy Dosewallips canyon • Easy 200-yard walk",
+        "directions": "From US-101 in Brinnon on the west shore of Hood Canal, turn west onto Dosewallips Rd and drive 2.9 mi. Immediately after the concrete bridge over Rocky Brook by the small hydro intake building, park in the unpaved gravel pullouts on the right. Walk the unmarked 200-yard muddy footpath uphill along the creek to the base of the falls.",
+        "notes": "Quick, effortless roadside detour just off Dosewallips River Rd. Snowmelt and fall rains send it roaring, while late August calms the plunge pool for a brisk dip—just watch slick wet moss and steer clear of the hydro pipes.",
+        "gearTips": "Waterproof boots with solid tread for slick roots and wet river cobbles, plus a lens cloth if shooting near the spray.",
+        "secondaryCoords": "Dosewallips Rd pullout: 47.71880, -122.94358",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.09612,
+          47.85298
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-03-tubal-cain-mine-b17",
+        "order": 3,
+        "title": "Tubal Cain Mine & Tull Canyon B-17 Crash",
+        "region": "Olympic Peninsula",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "1902 copper & manganese adits in Buckhorn Wilderness • 1952 B-17G crash up Tull Canyon • Collapsed log cabins",
+        "directions": "From Sequim, drive east on US-101 for 7.2 mi and turn right onto Louella Rd (becomes Palo Alto Rd at 2 mi). Continue 6.6 mi to FR 28, turn right for 1.8 mi, then turn left onto FR 2870 and climb 8.5 mi of winding gravel to the Tubal Cain Trailhead. Hike 3.0 mi up Trail #840 to the unsigned Tull Canyon spur (#847) on the left for the steep 0.6-mi climb to the bomber wreckage, or continue 0.5 mi further on #840 to the main Tubal Cain adits.",
+        "notes": "Miners packed heavy steam boilers up here after 1902 before thin copper grades ended the rush. Up snowy Tull Canyon, twisted wings, cowlings, and props from a 1952 USAF B-17G search-and-rescue crash still rest in the talus.",
+        "gearTips": "Trekking poles for the steep loose Tull Canyon bootpath, Northwest Forest Pass, headlamp for looking into adit mouths from outside, and extra mountain layers.",
+        "secondaryCoords": "Tubal Cain Trailhead: 47.88632, -123.09171",
+        "warning": "Never enter abandoned mine adits—rotten timbers and bad air; leave B-17 memorial wreckage untouched.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.70611,
+          48.16639
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-04-camp-hayden-wwii-bunkers",
+        "order": 4,
+        "title": "Camp Hayden WWII Battery 131 Bunkers",
+        "region": "Olympic Peninsula",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "1942 concrete casemates for 16-inch naval rifles • Bluff pillboxes over Tongue Point • Rich low-tide tidepools",
+        "directions": "From Port Angeles, drive west on US-101 for 5.0 mi, turn right onto SR 112 for 7.6 mi, then turn right onto Camp Hayden Rd for 3.2 mi into Salt Creek Recreation Area. Park near the upper bluff campground loop and walk the short paved and dirt headland paths heading east and north toward Tongue Point to reach the earth-bermed Battery 131 casemates and cliffside observation stations.",
+        "notes": "Built right after Pearl Harbor to guard the Strait of Juan de Fuca, Battery 131 hid huge guns under spruce-covered concrete roofs. Time your visit for a negative tide to explore Tongue Point's sea-star tidepools below; bring a flashlight.",
+        "gearTips": "Strong flashlight for the unlit open concrete corridors, grippy shoes for wet tidepool rock, and a windbreaker for strait wind.",
+        "secondaryCoords": "Tongue Point tidepool access: 48.16502, -123.70084",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -124.71962,
+          48.14854
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-05-wedding-rocks-petroglyphs",
+        "order": 5,
+        "title": "Wedding Rocks Ancient Petroglyphs",
+        "region": "Olympic Peninsula",
+        "category": "SCENIC",
+        "categoryLabel": "Coastal Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "40+ ancient Makah whale & ship carvings • 3.1-mi cedar coastal boardwalk • Low-tide basalt headland beach",
+        "directions": "From Sekiu on SR 112, drive west 2.6 mi to Hoko-Ozette Rd, turn left, and follow it 21.5 mi southwest to the Ozette Ranger Station parking lot at pavement's end. Walk 3.1 mi west on the cedar boardwalk of the Cape Alava Trail to the beach, then head south along the driftwood-choked rocky shore for 1.1 mi to the dark basalt headland of Wedding Rocks.",
+        "notes": "Pecked 300–500 years ago by Makah ancestors, weathered boulders depict killer whales, faces, and early sailing ships. Low afternoon side light—or wet rock right after a shower—makes the faint grooves pop.",
+        "gearTips": "Printed tide chart (required), trekking poles for slick cedar planks and kelp-covered cobbles, rain shell, and an Olympic Wilderness permit if camping on the beach.",
+        "secondaryCoords": "Ozette Ranger Station trailhead: 48.15861, -124.66694",
+        "warning": "Tides above +4 ft cut off the headland south of the rocks; never touch or take rubbings of carvings.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.36522,
+          47.93152
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-06-obstruction-point-ridgeline",
+        "order": 6,
+        "title": "Obstruction Point Ridgeline",
+        "region": "Olympic Peninsula",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 6",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Highest road in Olympic NP (6,150 ft) • Narrow shelf drive into Grand Valley • Clear views to Mount Olympus",
+        "directions": "From Port Angeles, climb 17.5 mi up Hurricane Ridge Rd to the main Hurricane Ridge lot. Just east of the lot, turn onto unpaved Obstruction Point Rd and drive 7.6 mi slowly along narrow talus ledges and exposed ridgelines—using pullouts for oncoming vehicles—to the gravel turnaround and trailhead at Obstruction Point.",
+        "notes": "Past busy Hurricane Ridge, this quiet dirt shelf road trades tour buses for whistling hoary marmots. Walk 1.5 miles onto Lillian Ridge or Badger Valley for Bailey Range glaciers and peak late-July to September wildflowers.",
+        "gearTips": "AWD or high-clearance 2WD with solid brakes (RVs and trailers prohibited), warm windproof shell, binoculars, and National Park pass.",
+        "secondaryCoords": "Hurricane Ridge turnoff: 47.96934, -123.49852",
+        "warning": "Snow-closed mid-Oct to early July; unguarded single-lane cliff edges and fast-moving whiteout fog.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.27978,
+          47.36796
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-07-high-steel-bridge",
+        "order": 7,
+        "title": "High Steel Bridge",
+        "region": "Olympic Peninsula",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Bridge & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "1929 riveted steel arch 420 ft over S. Fork Skokomish • One of North America's highest spans • Open forest road",
+        "directions": "From Shelton, drive north on US-101 for 5.0 mi and turn left onto Skokomish Valley Rd. Follow it 5.5 mi as it becomes FR 23, then turn right onto FR 2340 (signed High Steel Bridge) and drive 3.4 mi of winding paved-and-gravel timber road straight onto the span. Small gravel pullouts sit just past the far abutment.",
+        "notes": "Built by Simpson Logging in 1929 for old-growth rail trains and re-decked for trucks in the 1960s, this public span drops a dizzying 420 feet straight into the timbered Skokomish gorge.",
+        "gearTips": "Wide-angle lens, sturdy shoes for loose dirt along the bridge approaches, and offline maps (zero cell signal past the valley floor).",
+        "secondaryCoords": "FR 23 / FR 2340 junction: 47.35042, -123.23715",
+        "warning": "Stay behind guardrails and off steep canyon banks—fatal falls occur here; watch for log trucks.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.99538,
+          47.80658
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-08-south-fork-hoh-old-growth-camp",
+        "order": 8,
+        "title": "South Fork Hoh River Old-Growth Camp",
+        "region": "Olympic Peninsula",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Quiet Hoh Rain Forest fork with zero gate lines • Free DNR riverfront camp pads • Flat 3.5-mi Big Flat elk trail",
+        "directions": "From Forks, drive south on US-101 for 15.0 mi to roughly milepost 176 and turn left onto signed Hoh Mainline Rd. Follow the paved DNR mainline 6.8 mi, then turn left onto narrow H-1000 Rd (turns to gravel past the lower stretch) and continue 7.4 mi east up the braided river valley to the primitive South Fork Hoh Campground and the Olympic National Park trailhead just beyond.",
+        "notes": "Skip the multi-hour summer queue at the main Hoh booth: the South Fork has the same giant Sitka spruce, mossy maples, and Roosevelt elk with a fraction of the cars. Yield to log trucks on H-1000 and hit Big Flat early.",
+        "gearTips": "WA Discover Pass for DNR camp, bear-safe food storage, full rain gear even in July, and offline maps for the DNR timber-road spurs.",
+        "secondaryCoords": "Hoh Mainline turnoff on US-101: 47.75214, -124.22186 | Big Flat Park Trail Corridor: 47.79932, -123.95442",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.39389,
+          47.98583
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-10-monte-cristo-ghost-town",
+        "order": 10,
+        "title": "Monte Cristo Ghost Town",
+        "region": "North Cascades & Methow",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "1890s Rockefeller-backed gold boomtown • Hand-turned wooden rail turntable • 4.1-mi hike or bike past washout",
+        "directions": "From Granite Falls, drive east on Mountain Loop Highway for 31.2 mi to Barlow Pass (paved to Big Four, graded gravel beyond) and park at the Barlow Pass Trailhead on the right. Walk or bike past the locked gate down the old county road 1.1 mi to the washed-out South Fork Sauk River crossing (log crossing over braided water), then continue 3.0 mi up the rocky grade into the Monte Cristo townsite.",
+        "notes": "Floods buried Monte Cristo's steep switchback railroad and killed its 1894 gold boom. Today interpretive markers trace the vanished Royal Hotel and mill, and a restored wooden locomotive turntable still turns off Dumas Street.",
+        "gearTips": "Trekking poles for the slick log river crossing, Northwest Forest Pass, mountain bike for the rocky grade, and water filter (avoid drinking untreated water near old mill tailings).",
+        "secondaryCoords": "Barlow Pass Trailhead: 48.02641, -121.44392",
+        "warning": "Stay out of posted arsenic/lead tailing zones and skip the S. Fork Sauk log crossing in high runoff.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.67111,
+          48.76361
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-11-baker-hot-springs",
+        "order": 11,
+        "title": "Baker Hot Springs",
+        "region": "North Cascades & Methow",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "Sulfur-scented geothermal soak by Mount Baker • Short 0.3-mi cedar footpath • Prime fall shoulder-season soak",
+        "directions": "From Concrete on SR 20, turn north onto Baker Lake Rd (FR 11) and drive 20.5 mi past the Baker Lake campgrounds. Turn left onto gravel FR 1144 and climb 2.6 mi through switchbacks (deep potholes and washouts near the top) to a small roadside turnout and signed trailhead. Walk the muddy, rooty 0.3-mi trail downhill to the rock-and-clay soaking basin.",
+        "notes": "Warmed near 108°F by Sherman Crater, this forested pool is quietest on midweek mornings and crisp autumn days before snow closes FR 1144. Keep your head above the untreated water, skip glass bottles, and check road blowdowns.",
+        "gearTips": "Water shoes or sandals for the muddy pond floor, dry bag for clothes, headlamp for dusk walks out, and AWD/chains if driving FR 1144 in late fall.",
+        "secondaryCoords": "FR 1144 trailhead parking: 48.76382, -121.67172",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.64313,
+          48.95655
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-12-winchester-mountain-lookout",
+        "order": 12,
+        "title": "Winchester Mountain Lookout & Twin Lakes",
+        "region": "North Cascades & Methow",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 12",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Restored 1935 L-4 lookout at 6,521 ft • First-come overnight sleeping floor • Steep 4WD rock climb to Twin Lakes",
+        "directions": "From Glacier on Mount Baker Highway (SR 542), drive east 12.2 mi to the WSDOT Shuksan maintenance yard and turn left onto Twin Lakes Rd (FR 3065). Passenger cars must stop at the Yellow Aster Butte lot at 4.5 mi; high-clearance 4WD vehicles can climb the final 2.5 mi of rutted, rock-ledged switchbacks to Twin Lakes (5,200 ft). From the lakes, hike 1.7 mi and 1,300 ft of switchbacks to the summit cab.",
+        "notes": "Kept up by Mount Baker Club volunteers near the Canadian line, this cozy 1935 cab frames Mounts Shuksan, Baker, and the Pickets. If the sleeping floor fills up by sunset, Twin Lakes' alpine tent pads right below make a great backup.",
+        "gearTips": "True high-clearance 4WD with low-range for the final 2.5 miles, sleeping bag and pad if staying inside the cab, camp stove, and warm layers.",
+        "secondaryCoords": "Twin Lakes upper 4WD parking: 48.94462, -121.66004",
+        "warning": "FR 3065 above mile 4.5 has unguarded cliff drops and deep ruts—4WD only; snow lasts into late July.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.68072,
+          48.74172
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-13-slate-peak-harts-pass",
+        "order": 13,
+        "title": "Slate Peak & Harts Pass",
+        "region": "North Cascades & Methow",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Washington's highest drivable road (~7,440 ft) • 1950s radar footings & PCT crossing • Cliff shelf at Deadhorse Point",
+        "directions": "From Mazama on SR 20, turn north onto Lost River Rd for 7.2 mi until pavement ends at FR 5400 (Harts Pass Rd). Climb 12.2 mi of narrow single-lane gravel blasted across slate cliffs past Deadhorse Point to Harts Pass (6,198 ft). Turn right onto FR 5400-700 and climb 2.8 steep rocky miles to the locked gate just below Slate Peak, then walk 0.4 mi to the summit.",
+        "notes": "Carved for 1890s gold mines and widened for a 1950s radar site, this alpine ridge peers straight into the Pasayten Wilderness. Hit early October for golden subalpine larches right before winter snow shuts the pass.",
+        "gearTips": "High-clearance vehicle (no RVs or trailers past Lost River), full spare tire, windproof shell, binoculars for mountain goats, and full fuel tank from Mazama.",
+        "secondaryCoords": "Harts Pass Campground & PCT junction: 48.72062, -120.66992",
+        "warning": "Deadhorse Point is a narrow unguarded cliff shelf (uphill has right-of-way); snow-closed Oct to mid-July.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.12518,
+          48.87885
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-14-racehorse-falls-fossils",
+        "order": 14,
+        "title": "Racehorse Falls & Chuckanut Fossil Boulders",
+        "region": "North Cascades & Methow",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "150-ft two-tier falls in a mossy box canyon • 50-million-year-old palm fossils • Quiet DNR gravel spur",
+        "directions": "From Deming on Mount Baker Highway (SR 542), drive east 3.5 mi and turn right onto Mosquito Lake Rd. Continue 1.7 mi across the North Fork Nooksack bridge, then turn left onto gravel North Fork Rd (DNR timber road). Drive 1.2 mi to a small gravel pullout near the Racehorse Creek crossing; scramble 0.25 mi upstream on rough bootpaths to the base of the falls and inspect the Slide Mountain sandstone boulders along the creek.",
+        "notes": "One short gravel detour packs two killer stops: a two-tiered 150-ft waterfall and a landslide jumble of Eocene sandstone boulders stamped with crisp subtropical palm fronds and bird tracks. Watch muddy banks after rain.",
+        "gearTips": "WA Discover Pass for DNR land, lugged boots for mud and creek-hopping, headlamp, and camera (leave fossils intact on site).",
+        "secondaryCoords": "Mosquito Lake Rd / North Fork Rd junction: 48.87214, -122.14892",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.91566,
+          48.10257
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-15-robe-canyon-lime-kiln",
+        "order": 15,
+        "title": "Robe Canyon Historic Lime Kiln",
+        "region": "North Cascades & Methow",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact 20-ft 1890s stone lime kiln in woods • Rusted Everett & Monte Cristo rail relics • 3.2-mi river-gorge hike",
+        "directions": "From Granite Falls, drive east on Mountain Loop Highway for 1.3 mi and turn left onto Waite Mill Rd. Continue 0.8 mi to the cul-de-sac parking lot for Robe Canyon Historic Park / Lime Kiln Trailhead. Hike 3.2 mi one-way along the rolling forest trail beside the South Fork Stillaguamish—passing rusted rails and old bridge piers—until the stone kiln appears right next to the path.",
+        "notes": "Fired in the 1890s to bake limestone mortar for early Seattle bricks, this 20-ft mortared furnace still stands along the open Lime Kiln Trail off Waite Mill Rd (not the closed Old Robe tunnel trail farther east). Don't climb the stonework.",
+        "gearTips": "Waterproof boots (low trail sections stay boggy after rain), lunch for the river gravel bars below the kiln, and bug spray in summer.",
+        "secondaryCoords": "Lime Kiln Trailhead parking: 48.07742, -121.93251",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.47882,
+          48.57912
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-16-cedar-creek-falls-mazama",
+        "order": 16,
+        "title": "Cedar Creek Falls",
+        "region": "North Cascades & Methow",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Multi-tier granite waterfall off SR 20 • Late-summer Methow swimming pools • Easy 1.6-mi east-slope trail",
+        "directions": "From Mazama on SR 20 (North Cascades Highway), drive west 3.4 mi to roughly milepost 175.8 and turn left (south) onto the short unmarked gravel spur to Cedar Creek Trailhead (#476) just west of the highway bridge. Hike 1.6 mi gently uphill through ponderosa pine and boulder talus until the falls come into earshot, then drop down a short rocky spur to the lower granite pool.",
+        "notes": "Pin marks Trailhead #476; the falls sit 1.6 mi up Cedar Creek. Sitting in the dry rainshadow below Washington Pass, it melts out early—roaring in May–June (stay off wet granite slabs) before mellowing into clear August swim basins.",
+        "gearTips": "Northwest Forest Pass, quick-dry swimwear and water shoes for late summer, trekking poles, and sun protection on exposed burn-scar slopes.",
+        "secondaryCoords": "Cedar Creek Falls upper basin: 48.56214, -120.49432",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.69889,
+          48.91167
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-17-chopaka-lake-camp",
+        "order": 17,
+        "title": "Chopaka Lake Backcountry Camp",
+        "region": "North Cascades & Methow",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Glacial lake beneath Chopaka Mtn's 4,000-ft wall • Fly-fishing-only rainbow trout • Quiet DNR & BLM shore camps",
+        "directions": "From Loomis in the Sinlahekin Valley, drive north on Loomis-Oroville Rd for 2.2 mi and turn left (west) onto Toats Coulee Rd. After 1.3 mi, turn right onto Chopaka Mountain Rd (Chopaka Grade) and climb roughly 5.0 mi up narrow, steep, washboarded gravel switchbacks to the main fork. Stay right and descend 2.0 mi into the lake basin to reach the south-end DNR camp and the BLM Chopaka Lake Campground along the west shore.",
+        "notes": "Tucked in the Okanogan rainshadow with sagebrush east banks and sheer rock rising off the west shore. Prime mid-April to mid-November for spring chironomid fly hatches, calling loons, and dark skies miles from town.",
+        "gearTips": "High-clearance vehicle with good brakes (trailers discouraged on the Chopaka Grade), float tube or kayak (no gas motors), fly rod with single barbless hooks, offline maps, and bear-safe food storage.",
+        "secondaryCoords": "BLM Campground shoreline: 48.91402, -119.70231",
+        "warning": "Steep gravel road turns slick in rain/snow (no trailers); strict fly-fishing-only rules and no cell signal.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.19485,
+          48.52842
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-18-northern-state-farm-ruins",
+        "order": 18,
+        "title": "Northern State Hospital Abandoned Farm Ruins",
+        "region": "North Cascades & Methow",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "1910s concrete dairy barns & twin silos • Free Skagit County walking loops • Olmsted Brothers historic grounds",
+        "directions": "From Sedro-Woolley, drive east on SR 20 for 2.3 mi and turn left onto Fruitdale Rd. Continue 0.8 mi, turn right onto Hub Dr, then follow signs east onto Helmick Rd to the Skagit County Northern State Recreation Area parking lot. Walk the flat pasture and forest loop trails north and east past the abandoned milking parlor, twin concrete silos, cannery shell, and piggery.",
+        "notes": "From 1912 to 1973, patients ran a self-sufficient 1,000-acre hospital farm here. Now a peaceful free county park, you can stroll right past the mossy Spanish Colonial barns and silos—just stay outside the fenced interiors.",
+        "gearTips": "Mud-friendly walking shoes, tripod for low-light fog mornings, and binoculars for bald eagles along Hanson Creek.",
+        "secondaryCoords": "Helmick Rd trailhead lot: 48.52684, -122.19042",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.11942,
+          47.74942
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-19-iron-goat-wellington-snowsheds",
+        "order": 19,
+        "title": "Iron Goat Trail & Wellington Snowsheds",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Mossy concrete rail snowsheds on Windy Mtn • 1910 Wellington avalanche site • Sealed 1900 Cascade Tunnel portal",
+        "directions": "From Stevens Pass summit on US-2, drive west 2.6 mi toward Skykomish and turn right onto Old Cascade Highway just past milepost 62. Follow the rough paved-then-gravel road 3.1 mi to the signed Wellington Trailhead lot on the left. Walk 0.4 mi east past the interpretive markers to the sealed 1900 Cascade Tunnel portal, or hike west 1.5 mi along the old rail grade through the long concrete avalanche snowsheds.",
+        "notes": "After a March 1910 avalanche swept two Great Northern trains off the siding killing 96 people, the railroad poured miles of concrete snowsheds before abandoning the grade in 1929. Today hemlocks frame an eerie, easy rail-trail walk.",
+        "gearTips": "Headlamp for walking under the dark mossy snowshed arches, Northwest Forest Pass, rain shell, and microspikes in late fall or early spring.",
+        "secondaryCoords": "Wellington Trailhead parking: 47.74721, -121.12712",
+        "warning": "Active avalanche path Nov–May; stay outside fenced concrete collapse zones and away from the tunnel.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.39176,
+          47.48539
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-20-goldmyer-hot-springs",
+        "order": 20,
+        "title": "Goldmyer Hot Springs",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 20",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "111°F mineral water flowing from a 1900s mine adit • Strict 20-person daily lottery • 4.5-mi hike or bike approach",
+        "directions": "From North Bend on I-90, take Exit 34, drive north 0.6 mi on 468th Ave SE, and turn right onto Middle Fork Rd (FR 56). Follow paved FR 56 for 11.7 mi past Middle Fork Trailhead, then grind 5.9 mi of deeply potholed gravel on FR 5620 to the Dingford Creek Trailhead. Walk or mountain-bike 4.5 mi east along the gated road grade and cross the Burntboot Creek footbridge to the caretaker cabin.",
+        "notes": "Run by a nonprofit on a 20-acre wilderness inholding, Goldmyer caps entry at 20 people a day so it stays blissful. The hottest pool glows inside a dark timbered tunnel and cascades into outdoor rock tubs beside cold glacial creek water.",
+        "gearTips": "Confirmed advance lottery reservation (online), high-clearance vehicle for FR 5620 potholes, headlamp for the mine tunnel pool, and dry bag.",
+        "secondaryCoords": "Dingford Creek Trailhead: 47.52384, -121.45412",
+        "warning": "Strict advance lottery permit required—caretakers turn away drop-ins; check FR 5620 washout alerts.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.2525,
+          46.84917
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-21-little-mashel-falls-walk-behind",
+        "order": 21,
+        "title": "Little Mashel Falls (Walk-Behind Cascades)",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "WATERFALL",
+        "categoryLabel": "Walk-Behind Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Three basalt waterfalls in UW Pack Forest • Walk-behind alcove at 90-ft Middle Falls • Free year-round hike",
+        "directions": "Do NOT enter 'Little Mashel Falls' into phone GPS—it steers into locked private timber gates off Alder Cutoff Rd. Navigate to the Bud Blancher Trailhead on the east edge of Eatonville off Center St E / Weyerhaeuser Rd (46.86470, -122.25760) and hike ~2.2 mi south across two river bridges into UW Pack Forest (~4.5 mi RT). Alternatively, park free at the signed UW Pack Forest entrance off SR 7 (3 mi south of Eatonville; 46.83900, -122.29200) for a ~6-mi RT loop hitting Upper, Middle, and Lower Falls.",
+        "notes": "Inside UW's Pack Experimental Forest outside Eatonville—no parking pass needed—Little Mashel drops over three mossy basalt tiers. Save the walk-behind alcove at Middle Falls for calm summer flows and skip muddy banks after heavy rain.",
+        "gearTips": "Waterproof lugged boots (wet basalt behind the falls is glass-slick), trekking poles for steep muddy spur drop-ins, rain shell for spray, and offline map of Pack Forest roads.",
+        "secondaryCoords": "Bud Blancher Trailhead (Eatonville): 46.86470, -122.25760 | UW Pack Forest Trailhead (SR 7): 46.83900, -122.29200",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.86082,
+          46.46052
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-22-layser-cave",
+        "order": 22,
+        "title": "Layser Cave Ancient Rock Shelter",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "7,000-year-old Indigenous volcanic cliff shelter • Cispus Valley & Mount Adams views • Short detour south of Randle",
+        "directions": "From Randle on US-12, drive south on SR 131 for 1.0 mi, veer left onto FR 23 (Cispus Rd) for 5.0 mi, then turn left onto FR 2300-083 (signed Layser Cave). Climb this narrow rocky spur 1.3 mi to the small forest trailhead, then hike 0.3 mi up wooden stairs and switchbacks through old-growth fir to the dark cavern mouth in the cliff face.",
+        "notes": "1982 digs uncovered stone points, hearths, and mountain-goat bones proving Indigenous hunters camped in this dry cliff alcove for 7,000 years. It's a quick, quiet boardwalk stop off the Cispus—stay on the walkway to protect the site.",
+        "gearTips": "Flashlight or headlamp to inspect ceiling strata from the viewing platform, sturdy walking shoes, and offline maps.",
+        "secondaryCoords": "FR 23 / FR 083 turnoff: 46.46912, -121.86984",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.76091,
+          47.30179
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-23-red-top-lookout-agate-beds",
+        "order": 23,
+        "title": "Red Top Lookout & Teanaway Agate Beds",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1952 fire lookout at 5,335 ft facing Stuart Range • Teanaway jasper & Ellensburg Blue agates • 360° catwalk",
+        "directions": "From Cle Elum, drive east on SR 970 for 6.5 mi, turn north on US-97 toward Blewett Pass for 13.0 mi, and turn left onto FR 9738 just west of Mineral Creek Campground. Climb 2.6 mi, turn left onto rough gravel FR 9702, and grind 4.5 mi to the Red Top Trailhead. Hike 0.5 mi up to the lookout, or walk 1.0 mi north along Teanaway Ridge Trail to the open public rockhounding dig zones.",
+        "notes": "Weathered Miocene basalt here hides druzy quartz, banded jasper, and rare sky-blue Ellensburg agates—surface-hunting right after spring snowmelt often pays off without digging (just check for claim stakes). Killer views of Stuart and Rainier.",
+        "gearTips": "Rock hammer, safety glasses, garden trowel, cloth specimen bag, high-clearance vehicle for FR 9702 ruts, and plenty of water.",
+        "secondaryCoords": "Teanaway Agate Beds dig ridge: 47.30902, -120.75951",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.90142,
+          46.68442
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-24-high-rock-fire-lookout",
+        "order": 24,
+        "title": "High Rock Fire Lookout",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "1931 fire lookout atop a 600-ft volcanic cliff • Face-to-face Mount Rainier sunset • Steep 1.6-mi ridge climb",
+        "directions": "From Ashford on SR 706, drive west 1.3 mi and turn south onto Kernahan Rd (FR 52) for 2.1 mi across the Nisqually River. Turn left onto gravel FR 84 and climb 9.6 mi, then veer right onto narrower FR 8440 for 2.2 mi to Towhead Gap Trailhead. Hike 1.6 mi gaining 1,365 ft up the rocky hogback to the cliffside lookout site.",
+        "notes": "Flown out for restoration and rebuilt in 2025, High Rock's cab suffered June 2026 vandalism closing its 150-ft perimeter through Oct 2026. Trail #266 stays open to the ridge with dead-on sightlines to Rainier's Nisqually Glacier, St. Helens, and Adams.",
+        "gearTips": "Headlamp with fresh batteries for sunset descents, windproof shell, trekking poles for steep dusty switchbacks, and sturdy boots.",
+        "secondaryCoords": "Towhead Gap Trailhead (FR 8440): 46.66639, -121.89161",
+        "warning": "Check USFS cab-closure orders before going; unfenced 600-ft sheer cliffs drop off three sides.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.97111,
+          47.30306
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-25-franklin-ghost-town",
+        "order": 25,
+        "title": "Franklin Coal-Mining Ghost Town",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1880s coal ghost town above Green River Gorge • Concrete shaft collars & rail beds • Hillside pioneer cemetery",
+        "directions": "From Black Diamond on SR 169, drive south 2.4 mi and turn left onto Green River Gorge Rd. Follow it 3.0 mi across the single-lane gorge bridge to the small unmarked gravel pullout on the right beside a yellow steel gate (about 0.4 mi past the bridge). Walk 1.0 mi down the wide mossy gravel roadbed into the woods, exploring short side trails to the grated Mine Shaft #12 and the hillside cemetery.",
+        "notes": "Over 1,000 coal miners lived here before labor strife and an 1894 underground fire emptied the camp by the 1920s. Concrete hoist foundations, half-buried rail cars, and weathered headstones sit quiet beneath bigleaf maples and sword ferns.",
+        "gearTips": "Waterproof boots for wet leaves and mud, flashlight for looking down grated concrete shafts, and camera.",
+        "secondaryCoords": "Yellow gate trailhead pullout: 47.30112, -121.95241",
+        "warning": "Stay outside fenced mine shafts and respect private parcels near the road; never drop items down shafts.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.63142,
+          45.96142
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-26-guler-ice-cave",
+        "order": 26,
+        "title": "Guler Ice Cave",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "650-ft collapsed lava tube holding summer ice • 19th-century ice-harvest site • Easy pair with Natural Bridges",
+        "directions": "From Trout Lake on SR 141, drive west 1.3 mi and bear left onto FR 24 (signed Ice Cave and Natural Bridges). Follow paved-and-gravel FR 24 for 4.8 mi, then turn left onto FR 2400-031 for 0.6 mi to the signed Ice Cave picnic loop and parking lot. Climb down the steel staircase into the collapsed lava trench to inspect both ice-floored chambers.",
+        "notes": "Heavy winter cold sinks into this basalt lava tube and stays trapped under the rock roof through summer, freezing seepage into blue ice columns pioneers once sawed into blocks for Hood River creameries.",
+        "gearTips": "Two independent headlamps, warm fleece even on 90°F August days, and grippy boots (microspikes help along slick ice edges).",
+        "secondaryCoords": "Natural Bridges lava arch (3 mi further on FR 24): 45.97814, -121.68215",
+        "warning": "Glare ice coats cave floors year-round; avoid low passages in spring thaw when ceiling icicles drop.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -121.11454,
+          46.71769
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-27-bethel-ridge-dispersed-camp",
+        "order": 27,
+        "title": "Bethel Ridge 4WD Rim & Dispersed Camp",
+        "region": "Central & South Cascades / Gifford Pinchot",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,200-ft basalt rim road on WABDR Section 2 • Cliffside camps over Rimrock Lake • Rainier & Mount Adams views",
+        "directions": "From Naches on US-12, drive west 16.5 mi past the Tieton River campgrounds and turn right onto Cash Prairie / Bethel Ridge Rd (FR 1500) roughly 3 mi east of Rimrock Lake dam. Climb 11.5 mi of steep, rocky, washboarded gravel through ponderosa pine onto the 6,200-ft basalt crest, where dispersed camp pullouts and spur tracks (FR 1500-324) run right along the southern cliff edge.",
+        "notes": "Climbing out of Yakima dust onto breezy 6,200-ft basalt benches, Bethel Ridge opens 100-mile views over Goat Rocks, Rainier, and Adams. Watch for bighorn sheep on talus ledges and bugling elk in the ridge timber every September.",
+        "gearTips": "High-clearance 4WD or dual-sport bike, extra water (none on the ridge), tire plug kit and inflator for sharp basalt rock, and a wind-worthy tent.",
+        "secondaryCoords": "Bethel Ridge crest benchmark: 46.71976, -121.06542",
+        "warning": "Exposed rim camps catch sudden wind and afternoon lightning; check fire bans and June snow on FR 1500.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.95842,
+          47.14785
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-28-ancient-lakes-cataract-basin",
+        "order": 28,
+        "title": "Ancient Lakes Cataract Basin",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Missoula Flood basalt coulee & 200-ft walls • Three cataracts & pothole lakes • Prime March–May desert hike",
+        "directions": "From George on I-90, take Exit 149 north on SR 281 for 6.5 mi to Quincy, turn left onto SR 28 west for 5.0 mi, then turn left onto White Trail Rd for 5.0 mi. Turn left onto Rd U NW for 1.0 mi, right onto Rd 9 NW for 1.0 mi, and follow gravel Ancient Lake Rd NW 2.3 mi to the lower WDFW trailhead lot. Hike 2.0 mi flat west into the canyon basin to the waterfalls and walk-in lakeside tent pads.",
+        "notes": "Scoured by Ice Age Missoula Floods, this horseshoe coulee plays like a walk-in Dry Falls with 160-ft waterfalls and nesting prairie falcons. Go March–May for wildflowers before triple-digit heat and ticks move in.",
+        "gearTips": "WA Discover Pass, water filter plus backup drinking water (irrigation seepage carries agricultural runoff late in summer), sun hat, and tick/rattlesnake awareness.",
+        "secondaryCoords": "Lower Ancient Lakes Trailhead: 47.15192, -119.92231",
+        "warning": "Rattlesnakes sun on warm basalt ledges April–Oct, and summer brings intense heat with zero shade.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.91231,
+          47.49862
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-29-douglas-creek-railroad-canyon",
+        "order": 29,
+        "title": "Douglas Creek Canyon & Great Northern Grade",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Abandoned 1909 Great Northern grade in a 600-ft canyon • Creek fords & rotting trestles • Shaded desert swim holes",
+        "directions": "From Waterville on US-2, drive east 1.0 mi and turn right onto Road K SW (signed Douglas Creek), dropping 5.5 mi south down steep gravel switchbacks through Slack Canyon to the BLM North Trailhead and primitive camp area. You can also enter from the south via Palisades Rd north of Moses Coulee to reach the lower canyon falls and old rail grade.",
+        "notes": "Before Great Northern pulled its rails in 1985, wheat trains crossed Douglas Creek over twenty times inside this basalt gorge. Now a prime spring BLM corridor for gravel bikes, 4x4s, cottonwood shade, and cold swim holes.",
+        "gearTips": "Water-crossing sandals or waterproof boots, offline BLM parcel map, gravel bike or high-clearance 4WD for Slack Canyon Rd, and rattlesnake gaiters in warm weather.",
+        "secondaryCoords": "South Canyon Waterfall (Palisades end): 47.46142, -119.87261",
+        "warning": "Private ranches border both ends—stay inside the signed BLM corridor; flash floods hit Slack Canyon Rd.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.49381,
+          47.51736
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-30-lake-lenore-basalt-caves",
+        "order": 30,
+        "title": "Lake Lenore Basalt Caves",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Seven Missoula Flood basalt alcoves over Lake Lenore • Ancient Indigenous winter shelters • Short 0.7-mi scramble",
+        "directions": "From Soap Lake, drive north on SR 17 along the east shore of Lake Lenore for 8.4 mi to the signed gravel Lake Lenore Caves lot on the right (just north of milepost 86). Pass through the pedestrian gate and climb the rocky 0.7-mi switchback trail up the basalt talus bench to weave past seven overhanging rock shelters.",
+        "notes": "Ice Age floodwaters ripped giant slabs from horizontal basalt seams 15,000 years ago, carving dry vaulted shelters high over Lower Grand Coulee where Indigenous groups wintered out of the steppe wind for millennia.",
+        "gearTips": "WA Discover Pass, grippy hiking boots for talus scrambles, headlamp for deep back recesses, and plenty of water.",
+        "secondaryCoords": "",
+        "warning": "Rattlesnakes den in warm basalt talus right beside the trail April–Oct—watch every step and handhold.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.85556,
+          46.39167
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-31-juniper-dunes-wilderness",
+        "order": 31,
+        "title": "Juniper Dunes Wilderness",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Dunes & Wilderness",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 31",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,140 acres of 130-ft dunes behind wheat fields • Northernmost natural western junipers • Deep-sand 4WD only",
+        "directions": "From Pasco, take US-395 north for 3.0 mi, exit right onto Pasco-Kahlotus Rd for 7.2 mi, and turn left onto paved Juniper Dunes Rd. At 4.0 mi pavement ends at Peterson Rd; air down tires and drive 3.8 mi north up the deep loose sand corridor (public BLM strip fenced between private ranches) to the OHV staging area, then walk north across the wooden wilderness fence into the non-motorized dunes.",
+        "notes": "Tucked behind miles of dryland wheat, windblown volcanic sand rises into 130-ft ridges sheltering America's northernmost natural western juniper grove. Deep sugar sand keeps crowds scarce—stay for late-afternoon dune shadows.",
+        "gearTips": "True 4WD with aired-down tires (15–18 psi), shovel, traction boards, portable air compressor, GPS/compass (no trails in the dunes), and plenty of water.",
+        "secondaryCoords": "BLM OHV staging / Wilderness boundary: 46.34314, -118.93099",
+        "warning": "Deep sugar sand buries 2WD rigs on the 3.8-mi access track; stay inside public lines and on foot north.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.43865,
+          46.66792
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-33-white-bluffs-overlook",
+        "order": 33,
+        "title": "White Bluffs Overlook (Hanford Reach)",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "OVERLOOK",
+        "categoryLabel": "Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "350-ft Pliocene clay bluffs over Hanford Reach • Fossil-rich badlands • Free-flowing Columbia River views",
+        "directions": "From Pasco on I-182, take Exit 9 north on Road 68 for 2.4 mi where it bends right into Taylor Flats Rd. Drive 14.0 mi north to Ringold Rd, turn left for 3.0 mi, turn left down the hill toward Ringold Hatchery for 0.8 mi, and turn right onto gravel Ringold River Rd. Follow it 9.0 mi north to the White Bluffs South Slope trailhead gate and hike 2.0 mi up onto the pale clay rim.",
+        "notes": "Kept off-limits for decades across from the Hanford nuclear reactors, the White Bluffs remain untouched river badlands. Watch white pelicans wheel over the undammed Columbia braids while old reactors shimmer across the water.",
+        "gearTips": "Binoculars for pelicans and mule deer, high-clearance vehicle for washboard gravel, windproof layer, and extra drinking water.",
+        "secondaryCoords": "Ringold River Rd turnoff: 46.51124, -119.25462",
+        "warning": "Irrigation seepage constantly undercuts clay rims—stay well back; fossils and artifacts are protected.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.88947,
+          46.80886
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-34-saddle-mountains-petrified-wood",
+        "order": 34,
+        "title": "Saddle Mountains BLM Petrified Wood Beds",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 34",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Open BLM ridge eroding Miocene petrified logs • Wide Columbia Basin & Rainier views • Rocky 4WD scarp climb",
+        "directions": "From Mattawa on SR 243, drive east on Road 24 SW for 2.6 mi and turn north onto gravel Road R SW climbing into the Saddle Mountains foothills. Follow the rocky track uphill 4.2 mi to the main fork (46.79709, -119.88929); stay right toward the hilltop radio towers for 0.9 mi to the open BLM digging flats where opalized and agatized wood seams weather out of ash beds.",
+        "notes": "Collecting is barred across the river at Ginkgo State Park, but this BLM ridge allows up to 25 lbs plus one piece per day. Lava buried swamp forests of oak, elm, and sequoia here 15 million years ago, preserving crisp silica wood grain.",
+        "gearTips": "High-clearance SUV or 4WD, rock pick, cold chisel, safety goggles, leather gloves, bucket, and Outland Maps BLM parcel overlay.",
+        "secondaryCoords": "Road R SW upper fork: 46.79709, -119.88929",
+        "warning": "Private checkerboard borders BLM sections—check Outland Maps before digging, backfill, and watch snakes.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -120.64282,
+          46.89922
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-35-umtanum-creek-falls",
+        "order": 35,
+        "title": "Umtanum Creek Falls",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "40-ft basalt canyon falls in Yakima sagebrush • Shaded aspen & cottonwood grotto • Gateway to rough Durr Rd",
+        "directions": "From Ellensburg, take Canyon Rd south to Damman Rd, turn right, then immediately left onto Umtanum Rd heading southwest toward Wenas Wildlife Area. Follow Umtanum Rd 9.8 mi—staying on the main graded gravel once pavement ends—to the signed WDFW Umtanum Creek Falls lot on the right. Walk 1.2 mi gently downhill through sagebrush steppe and streamside aspens to the basalt canyon falls.",
+        "notes": "Ten miles west of Yakima River Canyon up a dusty rangeland track, Umtanum Creek drops 40 feet over dark columnar basalt into a cool shaded pool. Spring brings bright yellow balsamroot across the ridges and heavy snowmelt spray.",
+        "gearTips": "WA Discover Pass, sturdy hiking shoes, tick check after brushing streamside grass, and binoculars for bighorn sheep on Umtanum Ridge.",
+        "secondaryCoords": "Umtanum Rd / Durr Rd junction (east): 46.93842, -120.61914",
+        "warning": "Umtanum Rd turns to slick clay after rain, and rattlesnakes bask on warm canyon rocks spring–fall.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.22848,
+          46.59358
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-36-joso-high-trestle",
+        "order": 36,
+        "title": "Joso High Trestle & Snake River Canyon",
+        "region": "Channeled Scablands & Columbia Basin",
+        "category": "SCENIC",
+        "categoryLabel": "Historic Bridge & Gorge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "1914 Union Pacific trestle 200 ft above Snake River • 3,920 ft across Palouse basalt • Kayak beneath the piers",
+        "directions": "From Washtucna on SR 261, drive south 13.5 mi descending the basalt canyon rim to Lyons Ferry Marina and the Snake River bridge. Turn onto the Lyons Ferry park access road just before crossing the SR 261 bridge to reach public riverfront viewpoints and boat ramps facing the steel lattice of the Joso High Bridge 800 yards downstream.",
+        "notes": "Still carrying heavy Union Pacific freight trains daily since 1914, Joso High Bridge spans the stark basalt gorge where the Palouse meets the Snake. Launch a kayak from Lyons Ferry to glide right between its 200-ft concrete piers.",
+        "gearTips": "Kayak or paddleboard with PFD for under-bridge paddling, telephoto lens for dusk freight trains, and sun/wind gear.",
+        "secondaryCoords": "Lyons Ferry Marina public launch: 46.58951, -118.21950",
+        "warning": "Active freight rail line—view only from public parks, SR 261 pullouts, or the water, never on tracks.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.89667,
+          48.83278
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-37-bodie-ghost-town",
+        "order": 37,
+        "title": "Bodie Gold-Mining Ghost Town",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Verify Land Access",
+        "highlights": "1897 Okanogan gold-mining ghost town • Leaning log cabins & timber stamp mill • Quiet Toroda Creek backroad",
+        "directions": "From Tonasket on US-97, drive east on SR 20 over Wauconda Pass for 29.0 mi to signed Toroda Creek Rd (County Rd 9495) just east of Wauconda. Turn left (north) and drive 11.2 mi up the narrow timbered valley; the weathered gray timber ruins of Bodie appear right beside the road corridor and up the east slope.",
+        "notes": "Named after California's boomtown by 1888 prospectors, Washington's Bodie struck rich veins in 1902 before fizzling out in the late 1930s. Over a dozen original hand-hewn cabins, false fronts, and the big mill shell still lean by the creek.",
+        "gearTips": "Wide and medium telephoto lenses, full tank of gas (no fuel between Tonasket and Republic), and offline Outland parcel map.",
+        "secondaryCoords": "SR 20 / Toroda Creek Rd turnoff: 48.72412, -118.95241",
+        "warning": "Standing buildings mix private and public ground—verify parcel lines, view from the road, stay out of roofs.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.50083,
+          48.96583
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-38-enloe-dam-powerhouse-ruins",
+        "order": 38,
+        "title": "Enloe Dam & Similkameen Powerhouse Ruins",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "Abandoned 1920 concrete arch dam in Similkameen Canyon • Gutted brick powerhouse • 3.5-mi rail-trail & trestle",
+        "directions": "From US-97 in Oroville near milepost 331.8, turn west onto 12th Ave for 1 block, right onto Ironwood St for 2 blocks, and left onto Kernan St for 0.2 mi to the Similkameen Trailhead dirt pullout. Walk or bike 3.5 mi northwest along the Great Northern rail grade—crossing the 1907 high girder bridge at mile 1.6—straight to the gated overlook facing Enloe Dam and its ruined canyon powerhouse.",
+        "notes": "Retired in 1958 once cheap Columbia power beat it out, Enloe still spills 54 feet beside natural Coyote Falls above its gutted brick powerhouse. With removal under study for salmon restoration, this rail-trail walk is worth catching now.",
+        "gearTips": "Gravel bike or sturdy hiking boots, binoculars for inspecting the turbine hall across the gorge, drinking water, and sun protection.",
+        "secondaryCoords": "Similkameen Trailhead (Oroville): 48.94082, -119.44264",
+        "warning": "Stay behind PUD fencing around dam and powerhouse; spillway hydraulics are lethal and snakes use rail cuts.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.37052,
+          48.99462
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-39-gardner-cave",
+        "order": 39,
+        "title": "Gardner Cave (Crawford State Park)",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Canyon",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "WA's third-longest limestone cave near Canada • Soda straws & rimstone pools • Remote northeast Selkirks",
+        "directions": "From Metaline Falls on SR 31, drive north 1.8 mi and turn left onto Lehigh Hill Rd / Boundary Dam Rd. Follow the winding paved-then-gravel road 10.6 mi north past Boundary Dam overlooks to Crawford State Park Heritage Site, less than half a mile south of British Columbia. Walk the short forest trail from the kiosk down to the gated limestone sinkhole entrance.",
+        "notes": "Unlike southern Washington's lava tubes, Gardner dissolved out of 500-million-year-old marine limestone with delicate flowstone and rimstone pools. Free ranger tours run Thu–Mon mid-May to mid-September, booked weeks ahead on WA State Parks.",
+        "gearTips": "WA Discover Pass for parking, confirmed WA State Parks tour reservation, warm jacket (42°F inside year-round), waterproof grippy shoes, and backup flashlight.",
+        "secondaryCoords": "Boundary Dam overlook (en route): 48.98722, -117.34750",
+        "warning": "Locked mid-Sept to mid-May for roosting bats, and unreserved walk-ups are turned away—book online first.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.35503,
+          48.97096
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-40-peewee-falls-boundary-canyon",
+        "order": 40,
+        "title": "Peewee Falls & Boundary Canyon",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "200-ft falls plunging into Pend Oreille limestone gorge • Kayak into the spray cove • 0.7-mi cliff overlook trail",
+        "directions": "From Metaline Falls on SR 31, drive north 1.8 mi, turn left onto Boundary Dam Rd, and drive 9.2 mi north to Seattle City Light Forebay Campground and public boat launch on Boundary Reservoir. Launch a kayak and paddle 1.5 mi south into the narrow limestone gorge to reach the falls cove—or park at the signed Peewee Falls Scenic Overlook trailhead on Boundary Rd just south of the dam and hike 0.7 mi to the cliff viewpoint.",
+        "notes": "Dropping 200 feet straight down mossy limestone into deep green Pend Oreille water, Peewee Falls is magic from a kayak on calm mornings before canyon wind picks up. Look high on the rim for nesting ospreys.",
+        "gearTips": "Kayak or canoe with PFD and dry bag (or sturdy shoes for the land overlook trail), binoculars, and waterproof camera.",
+        "secondaryCoords": "Peewee Falls Scenic Overlook trail: 48.97642, -117.33921",
+        "warning": "Boundary Dam releases cause sudden surges and strong currents—heed sirens, stay clear of buoys, wear PFD.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.08112,
+          48.95552
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-41-salmo-priest-cedar-grove",
+        "order": 41,
+        "title": "Salmo-Priest Wilderness Old-Growth Cedar Grove",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Inland rainforest of 1,000-year-old red cedars • Grizzly & moose stronghold near ID–BC line • Sullivan Creek camps",
+        "directions": "From Ione on SR 31, turn east onto Sullivan Lake Rd (County Rd 9345) for 5.0 mi, then continue east past Sullivan Lake onto FR 22 (Sullivan Creek Rd) for 13.0 mi. Turn left onto FR 2220 (Upper Sullivan Creek Rd) and climb 7.8 mi of rocky gravel to Salmo Basin Trailhead (#506) at road's end, where the wilderness trail drops into ancient 10-foot-thick red cedars.",
+        "notes": "Pacific moisture meets Rocky Mountain elevation in Washington's far northeast corner, growing 10-foot-wide western red cedars along Salmo Creek. Backpack up to Shedroof Divide for multi-day solitude you can't find near the Cascades.",
+        "gearTips": "Bear spray carried on your hip (active grizzly country), bear-hang kit or canister, trekking poles, water filter, and offline Colville NF topo maps.",
+        "secondaryCoords": "Sullivan Lake Junction (FR 22 / 2220): 48.86412, -117.24184",
+        "warning": "Active grizzly, black bear, and moose country—make noise and hang food; snow blocks FR 2220 into June.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.48917,
+          48.57361
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-42-snow-peak-backcountry-cabin",
+        "order": 42,
+        "title": "Snow Peak Backcountry Cabin",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Shelter",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 42",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Log warming cabin at 6,215 ft on Kettle Crest • Reservable winter ski hut • Views toward the North Cascades",
+        "directions": "In summer, drive east from Republic on SR 20 for 7.6 mi, turn right onto Hall Creek Rd (County Rd 99) for 3.0 mi, then turn left onto FR 2050-100 for 4.3 mi to Snow Peak Trailhead and hike 2.7 mi up to Kettle Crest Trail #13. In winter, park at Sherman Pass Sno-Park atop SR 20 (5,575 ft) and ski or snowshoe 5.0 mi south along rolling Trail #13 directly to the log cabin.",
+        "notes": "Perched below the windswept 7,100-ft Kettle Crest, this cozy four-bunk log shelter comes with a cast-iron woodstove and sweeping Columbia-to-Cascades views. Book winter overnights on Recreation.gov; summer hikers can stop in for lunch.",
+        "gearTips": "Sleeping bag and pad, camp stove, headlamp, Sno-Park permit and touring skis in winter, and water supply (melt snow or carry from Hall Creek spring).",
+        "secondaryCoords": "Sherman Pass Sno-Park (SR 20): 48.60612, -118.47784",
+        "warning": "Winter stays require Recreation.gov bookings; check stove clearance and Kettle Crest avalanche danger.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.67917,
+          46.10944
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-43-oregon-butte-fire-lookout",
+        "order": 43,
+        "title": "Oregon Butte Fire Lookout",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Active 1931 fire lookout at 6,387 ft • Views over roadless Wenaha-Tucannon Wilderness • Elk-rich Blue Mountains",
+        "directions": "From Pomeroy on US-12, drive south on 15th St / Peola Rd for 13.5 mi, continue straight onto Mountain Rd (FR 40) past Big Springs for 20.5 mi of winding forest gravel, and park at Teepee Trailhead at road's end. Hike 3.2 mi steadily along the open Mt. Misery Trail (#3113) past volcanic spires and alpine meadows to the active timber lookout.",
+        "notes": "One of the Northwest's oldest staffed lookouts gazes across deep Wenaha-Tucannon canyons to Oregon's Wallowas and Idaho's Seven Devils. Hit it July–October once FR 40 melts out—early risers catch big elk herds grazing below.",
+        "gearTips": "Sturdy boots, 2+ liters of water (dry exposed ridge), binoculars, and full fuel tank leaving Pomeroy.",
+        "secondaryCoords": "Teepee Trailhead (FR 40 end): 46.11827, -117.71485",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.16142,
+          46.02886
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-44-shumaker-grade-grande-ronde",
+        "order": 44,
+        "title": "Shumaker Grade & Grande Ronde Canyon",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Camp & Canyon",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,600-ft unpaved switchback canyon drop • Hand-blasted 'Hole-in-the-Wall' passage • Primitive river steelhead camps",
+        "directions": "From Asotin, drive south on SR 129 for 22.0 mi through Anatone, then turn left (east) onto Montgomery Ridge Rd for 5.0 mi across high wheat plateau to the top sign for Shumaker Grade. Shift into low range and descend 7.0 mi of narrow, steep dirt switchbacks dropping 2,600 vertical feet straight to the Grande Ronde River and Chief Joseph Wildlife Area river access.",
+        "notes": "Tucked in Washington's far southeast corner near Hells Canyon, Shumaker Grade plunges steeply to primitive WDFW steelhead camps along the Grande Ronde. Spot bighorn sheep on the basalt rims and walk upriver to hand-blasted Hole-in-the-Wall.",
+        "gearTips": "High-clearance 4WD with solid brakes and full spare, WA Discover Pass (or WDFW Vehicle Access Pass), steelhead rod in fall, and offline maps.",
+        "secondaryCoords": "Upper Shumaker Grade switchbacks: 46.07878, -117.12126",
+        "warning": "Unpaved switchbacks turn to grease clay in rain or snow with zero guardrails—4WD and dry weather only.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.91194,
+          46.03111
+        ]
+      },
+      "properties": {
+        "id": "wa-ag-45-table-rock-fire-lookout",
+        "order": 45,
+        "title": "Table Rock Fire Lookout",
+        "region": "Northeast, Selkirks & Blue Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 45",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "6,249-ft timber tower above N. Fork Walla Walla canyon • High Kendall Skyline forest drive • Three-state horizon",
+        "directions": "From Dayton on US-12, drive south on South 4th St / North Touchet Rd for 14.2 mi past the Ski Bluewood turnoff, continuing up FR 64 (Kendall Skyline Rd) for 11.8 mi of winding ridgetop gravel along the Blue Mountains crest. Turn left onto rocky spur FR 6400-150 for 0.8 mi to the summit parking pullout beneath the stilted Table Rock Fire Lookout.",
+        "notes": "Standing on tall timber legs over Umatilla National Forest canyons, Table Rock sweeps from Palouse wheat hills to Mount Hood and the Wallowas. Dispersed clearings along Kendall Skyline Rd make breezy, quiet high-country camps.",
+        "gearTips": "High-clearance vehicle for rocky FR 6400-150, windbreaker for summit gusts, binoculars for elk and hawks, and full fuel tank from Dayton.",
+        "secondaryCoords": "Kendall Skyline Rd / FR 6400-150 turnoff: 46.03842, -117.90415",
+        "warning": "FR 64 stays snowbound late Oct–late June; keep off lookout stairs when staffed or posted closed.",
+        "sourceCredit": "Outland Adventure Guide (Washington)",
+        "stateCode": "wa"
+      }
+    }
+  ]
+}

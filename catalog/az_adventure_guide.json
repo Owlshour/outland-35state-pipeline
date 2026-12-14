@@ -1,0 +1,1266 @@
+{
+  "type": "FeatureCollection",
+  "name": "az_adventure_guide",
+  "metadata": {
+    "title": "Outland Arizona Adventure Guide",
+    "stateCode": "az",
+    "pinCount": 43,
+    "source": "Outland Backcountry Research — Arizona",
+    "regions": [
+      "Mogollon Rim & White Mountains",
+      "Arizona Strip & Vermilion Cliffs",
+      "Superstitions & Sonoran Desert",
+      "Southeast — Chiricahua & Dragoon",
+      "Northern — Coconino & Kaibab"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.70992,
+          34.35531
+        ]
+      },
+      "properties": {
+        "id": "az-ag-01-verde-hot-springs",
+        "order": 1,
+        "title": "Verde Hot Springs & Abandoned Resort Ruins",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Hot Spring",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "98–104°F rock-lined soaking pools inside 1920s concrete resort ruins • Remote Verde River canyon crossing • Primitive dispersed river camping at Childs",
+        "directions": "From Camp Verde, take AZ-260 east 15.6 mi to Fossil Creek Rd (FR 708); turn south and drive 14.2 mi down the rough dirt switchbacks to the signed Childs Power Plant junction on FR 502. Follow FR 502 west 6.2 mi down a rocky, rutted grade to the Childs Dispersed Area parking near the river, then hike ~1.0 mi upstream on the north bank and ford the knee-to-waist-deep Verde River to reach the ruins on the west shore.",
+        "notes": "A 1924 desert spa burned to its concrete shell in 1962, leaving two rock-lined 98–104°F travertine pools above the Verde River. Go midweek in late spring or fall when river levels are low enough to ford—skip waist-deep spring runoff.",
+        "gearTips": "High-clearance 4WD for FR 502, neoprene river shoes or sturdy sandals for the slippery Verde ford, headlamp for sunset soaks, and dry bag for clothes.",
+        "secondaryCoords": "Childs Dispersed Area parking: 34.34962, -111.69884",
+        "warning": "FR 502/708 often close winter/spring (check Coconino NF); sharp basalt ruts, don't ford high water or dunk head.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.93048,
+          33.81841
+        ]
+      },
+      "properties": {
+        "id": "az-ag-02-workman-creek-falls",
+        "order": 2,
+        "title": "Workman Creek Falls (Sierra Ancha)",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "200-foot sheer cliff plunge down a pine-shaded Sierra Ancha gorge • Abandoned Cold War uranium-mining canyon corridor • Cool 6,000-ft summer refuge above Roosevelt Lake",
+        "directions": "From the junction of AZ-188 and AZ-288 near Roosevelt Lake, drive north on AZ-288 (Young Highway) for 23.8 mi past the paved switchbacks and onto the dirt section. Turn east (right) onto Forest Road 487 (Workman Creek Rd) and crawl 2.7 mi up the rocky, shelf-edged dirt road to the small pullout just below the falls; a short scramble down the bank reaches the misty plunge pool.",
+        "notes": "Workman Creek plunges 200 feet down fractured quartzite in a cool 6,000-foot canyon once mined for Cold War uranium. March–May snowmelt delivers the steadiest flow, though summer monsoon bursts can turn it into a roaring torrent.",
+        "gearTips": "High-clearance 4WD with good sidewalls for FR 487, lug-soled shoes for slick wet boulders near the plunge pool, and a light layer for shaded canyon drafts.",
+        "secondaryCoords": "AZ-288 / FR 487 turnoff: 33.84656, -110.96868",
+        "warning": "Narrow shelf drive on FR 487 with loose ledges; stay out of old 1950s uranium adits and tailings.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.05957,
+          34.37144
+        ]
+      },
+      "properties": {
+        "id": "az-ag-03-horton-spring-resurgence",
+        "order": 3,
+        "title": "Horton Spring Karst Resurgence",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Karst Spring & Creek",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Cold creek pouring straight out of a Mogollon Rim limestone seam • Mossy stepped cascades along a shaded 3.5-mile canyon trail • Meets the Highline Trail below the Rim",
+        "directions": "From Payson, drive east on AZ-260 for 16.5 mi past Kohl's Ranch to milepost 268 and turn left (north) onto FR 289 (Tonto Creek Rd). Drive 1.0 mi across the bridge to the Upper Tonto Creek / Horton Creek Trailhead parking lot on the right just before the fish hatchery. Follow Horton Creek Trail (#285) 3.5 mi upstream, climbing 1,100 ft along the shaded stream to the limestone springhead where Trail #285 meets the Highline Trail (#31).",
+        "notes": "Instead of trickling off the Rim, Horton Creek bursts full-force straight out of a mossy Supai limestone seam. Bigtooth maples blaze red-orange in October; grab a Tonto day pass at the lot and push a mile higher for wide Rim views.",
+        "gearTips": "Water filter if topping off at the spring, trekking poles for rocky switchbacks, and grippy trail runners for wet limestone crossings.",
+        "secondaryCoords": "Horton Creek Trailhead parking (FR 289): 34.33991, -111.09552",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.25004,
+          34.44882
+        ]
+      },
+      "properties": {
+        "id": "az-ag-04-mineral-belt-railroad-tunnel",
+        "order": 4,
+        "title": "Arizona Mineral Belt Railroad Tunnel",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Tunnel Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "Unfinished 1883 railroad bore blasted 70 feet into the Mogollon Rim wall • Historic graded railbed and rusted spikes still visible • Solitary high-elevation forest approach from Rim Rd or Washington Park",
+        "directions": "From Payson, drive north on AZ-87 for 1.8 mi, turn right onto Houston Mesa Rd for 11.4 mi to Control Rd (FR 64), then head north 4.6 mi on FR 32 to Washington Park Trailhead at the road's end. Hike north on Colonel Devin Trail (#290) 1.7 mi climbing steeply up the Rim face, then bear onto the marked Railroad Tunnel Trail (#390) spur 0.3 mi to the blasted rock portal (alternatively drop in from General Springs Cabin off FR 300).",
+        "notes": "Promoter James Ward Eddy planned a 3,100-foot railroad bore straight through the Mogollon Rim in 1883 before going bust just 70 feet in. Bring a headlamp to see hand-chiseled drill scars and charred black-powder pockets inside.",
+        "gearTips": "Bright headlamp, sturdy hiking boots for loose scree on the Colonel Devin climb, and warm jacket — the tunnel air stays chilly year-round.",
+        "secondaryCoords": "Washington Park Trailhead: 34.43026, -111.26081",
+        "warning": "Unreinforced 1883 rock ceiling—watch for loose stone overhead and rattlesnakes near the portal.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.1935,
+          34.2864
+        ]
+      },
+      "properties": {
+        "id": "az-ag-05-diamond-point-quartz-dig",
+        "order": 5,
+        "title": "Diamond Point 'Payson Diamond' Quartz Dig",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "Designated 35-acre public USFS dig site for double-terminated quartz crystals • Glass-clear 'Payson Diamonds' weathering out of red soil • Free dispersed camping right beside the crystal washes",
+        "directions": "From Payson, drive east on AZ-260 for 13.0 mi past Star Valley to the signed left turn onto Control Rd (FR 64) near Tonto Village, then follow graded gravel FR 64 northwest ~4.0 mi to the signed FR 65 junction and Tonto National Forest Diamond Point Mineral Collection Area boundary signs. Pull into roadside clearings and work the red clay washes and shallow surface pits below the ridge.",
+        "notes": "Glass-clear double-terminated quartz crystals weather right out of red limestone soil in this public USFS dig area. Go the morning after a heavy rain when washed dirt leaves crystals glinting on top—hand tools only and fill your holes.",
+        "gearTips": "Small rock hammer, hand trowel, 1/4-inch classifier screen, knee pads, eye protection, and spray bottle of water to rinse red clay off finds.",
+        "secondaryCoords": "Diamond Point Tank / eastern approach wash: 34.30993, -111.17699",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.41291,
+          34.39782
+        ]
+      },
+      "properties": {
+        "id": "az-ag-06-milk-ranch-point-rim-camp",
+        "order": 6,
+        "title": "Milk Ranch Point Rim-Edge Dispersed Camp",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Dispersed Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 6",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "7,165-ft ponderosa point jutting south off the Mogollon Rim • Wide views over Pine, Strawberry, and the Mazatzals • Free rim-edge dispersed camping",
+        "directions": "From Strawberry on AZ-87, head north 12.1 mi up the Rim to the junction with Mogollon Rim Rd (FR 300); turn right (east) on FR 300 for 3.6 mi, then turn right (south) onto FR 218A and bear onto Milk Ranch Point Rd (FR 218). Follow the rocky dirt spine south 4.8 mi through ponderosa pines out to the cliff-rimmed point; dispersed camps line the final mile near the West Webber Trail (#228).",
+        "notes": "While Woods Canyon Lake packs out fast, running five miles south out to Milk Ranch Point buys cool ponderosa quiet. Elk bugle through the trees in September, and the point sits well away from Phoenix and Payson light domes.",
+        "gearTips": "High-clearance vehicle for rocky ledges on the last 1.5 miles of FR 218, self-contained water, and windproof stakes for exposed rim gusts.",
+        "secondaryCoords": "FR 218 / FR 218A junction: 34.43961, -111.36582",
+        "warning": "FR 300/218 close under winter snowpack (typically Dec–Apr); follow Coconino NF fire bans in dry months.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.70884,
+          34.53952
+        ]
+      },
+      "properties": {
+        "id": "az-ag-07-bull-pen-west-clear-creek",
+        "order": 7,
+        "title": "Bull Pen & West Clear Creek Swim Holes",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Swim & Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep sandstone swimming holes in a 30-mile roadless canyon • 1,000-ft canyon walls overhead • Hanging fern seeps and creek-wading bushwhack upstream",
+        "directions": "From I-17 Exit 287 (AZ-260 toward Camp Verde/Payson), drive east on AZ-260 for 6.2 mi and turn left (north) onto FR 618 (Beaver Creek Rd). Follow FR 618 for 2.1 mi, turn right (east) onto dirt FR 215 (Bull Pen Rd), and continue 3.1 mi to the Bull Pen Day-Use parking area and vehicle gate. Hike past the gate onto West Clear Creek Trail (#17) 0.5 mi to the first deep pools, or press 2–4 mi upstream into the wilderness narrows.",
+        "notes": "Named for an old ranch corral on the creek bench, this portal opens into a 30-mile basalt-and-sandstone chasm. Past mile 1.5 the trail fades into boulder-hopping and cold swims through shaded bends where almost nobody pushes in.",
+        "gearTips": "High-clearance vehicle helpful on washboard FR 215, sticky-soled water shoes, dry bag if swimming upstream narrows, and plenty of drinking water.",
+        "secondaryCoords": "FR 618 / FR 215 turnoff: 34.54418, -111.75912",
+        "warning": "Day-use only at Bull Pen lot (camp along FR 618/215); serious flash-flood danger inside the narrow canyon.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.86541,
+          33.83962
+        ]
+      },
+      "properties": {
+        "id": "az-ag-08-pueblo-canyon-cliff-dwellings",
+        "order": 8,
+        "title": "Pueblo Canyon Cliff Dwellings Portal (Sierra Ancha)",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Cliff Dwellings",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 8",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "14th-century Salado cliff dwellings high on quartzite ledges • Reached via old 1950s Big Buck uranium-mine tracks • Rarely visited corner of the Sierra Ancha Wilderness",
+        "directions": "From AZ-288 about 8.5 mi north of AZ-188 (Roosevelt Lake), turn right (east) onto Cherry Creek Rd (FR 203). Grind north 23.5 mi along the rough, narrow dirt shelf and rocky creek crossings of FR 203 to the unmarked Pueblo Canyon / Big Buck old mining-road pullout on the west side. From the trailhead pin, climb the steep old uranium track and rugged unmaintained canyon route ~1,500 ft up into the north cliff band of Pueblo Canyon.",
+        "notes": "Built around AD 1300 by Salado people into horizontal Sierra Ancha cliff clefts, these multi-story rooms still hold ponderosa roof vigas and mortar handprints. Pin marks the legal FR 203 trailhead—bring topo maps since there are zero signs.",
+        "gearTips": "True high-clearance 4WD with spare tire for FR 203, offline topo maps, sturdy lug boots, long pants for catclaw/manzanita, and 4L+ water.",
+        "secondaryCoords": "AZ-288 / Cherry Creek FR 203 turnoff: 33.66124, -110.94682",
+        "warning": "FR 203 washes out easily; protected ARPA ruins—never lean on walls, touch rock art, or remove sherds.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.12485,
+          33.95651
+        ]
+      },
+      "properties": {
+        "id": "az-ag-09-escudilla-mountain-lookout",
+        "order": 9,
+        "title": "Escudilla Mountain & Burned Lookout Summit",
+        "region": "Mogollon Rim & White Mountains",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "Arizona's third-highest peak (10,876 ft) with 100-mile views into New Mexico • Historic Aldo Leopold 'Thinking Like a Mountain' grizzly country • Subalpine aspen groves and Profanity Ridge",
+        "directions": "From Alpine on US-191/180, drive north on US-191 for 5.0 mi toward Nutrioso and turn right (east) onto dirt FR 56 (Terry Flat Loop). Follow FR 56 for 3.6 mi up to the Escudilla National Recreation Trailhead (#308) at Terry Flat (9,560 ft). Hike 3.0 mi one-way (1,300 ft climb) up through regenerating aspen and spruce across Profanity Ridge to the summit plateau and historic lookout site.",
+        "notes": "Aldo Leopold made Escudilla famous as the place Arizona's last known grizzly was trapped in 1911. The steel tower burned in 2011 and stays fenced off, while thick young aspens turn golden across the open scar in late September.",
+        "gearTips": "Wind shell and layers (summit sits near 10,900 ft), trekking poles, and bear-smart food storage if dispersed camping around Terry Flat.",
+        "secondaryCoords": "Terry Flat Trailhead (#308): 33.93782, -109.14635",
+        "warning": "Don't climb the fire-damaged closed tower; watch summer lightning above 10,000 ft and snow on FR 56.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.05641,
+          36.21532
+        ]
+      },
+      "properties": {
+        "id": "az-ag-10-toroweap-tuweep-overlook",
+        "order": 10,
+        "title": "Toroweap (Tuweep) Sheer Rim Overlook",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Canyon Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Unfenced 3,000-foot sheer drop straight down to Lava Falls Rapid • Black basalt lava flows frozen down red canyon walls • 61 miles of rough Arizona Strip dirt from the pavement",
+        "directions": "From Fredonia, drive west on AZ-389 for 8.1 mi (or 6 mi east of Pipe Spring NM) and turn south onto Mohave County Rd 109 / BLM 109 ('Sunshine Route'). Drive 54.5 mi south across barren sage flats and limestone ledges to the Tuweep Ranger Station, then crawl the final 6.2 mi over sharp slickrock steps to the rim overlook and primitive 9-site campground.",
+        "notes": "No railings here—just a bare sandstone lip where you actually hear Lava Falls Rapid roaring 3,000 feet straight down. Next door sits Vulcan's Throne, a 600-foot cinder cone whose ancient lava flows repeatedly dammed the Colorado River.",
+        "gearTips": "High-clearance 4WD with 10-ply LT tires (sharp limestone shreds passenger tires), full-size spare, tire plug kit, 12V compressor, and 5+ gallons extra water.",
+        "secondaryCoords": "AZ-389 / BLM 109 turnoff: 36.88342, -112.66591",
+        "warning": "NPS day ticket or camp permit required (Recreation.gov); no services for 120 mi and wet clay traps rigs.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.89331,
+          36.95501
+        ]
+      },
+      "properties": {
+        "id": "az-ag-11-white-pocket-vermilion-cliffs",
+        "order": 11,
+        "title": "White Pocket Brain-Rock Sandstone",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Sandstone & 4WD",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 11",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Swirled red-and-white Navajo sandstone domes with no lottery permit • Polygonal 'brain rock' caprock and rain-filled potholes • Deep-sand 4WD access keeps traffic thin",
+        "directions": "From US-89A near House Rock (or US-89 east of Kanab), turn onto House Rock Valley Rd (BLM 1065) and drive to the signed junction with Pine Tree Rd (BLM 1017). Head east on BLM 1017 for 6.2 mi past Pine Tree Pocket Ranch, turn northeast onto BLM 1087 through miles of axle-deep loose red sand, then bear left onto BLM 1086 for the final 2.8 mi to the fenced White Pocket trailhead clearing.",
+        "notes": "Skip The Wave's brutal lottery for a square mile of twisted sandstone swirls, polygonal 'brain rock' caprock, and potholes with zero permit needed. Air down before leaving House Rock Valley Road—the deep sand keeps crowds thin.",
+        "gearTips": "True 4WD with low range, tire deflator + portable air compressor (drop to 18–20 PSI for deep sand), traction boards, recovery shovel, and GPS offline tracks.",
+        "secondaryCoords": "BLM 1065 / BLM 1017 turnoff: 36.90612, -112.04934",
+        "warning": "Deep sugar sand on BLM 1017/1087—4WD low-range only (tows top $1,500); pack full self-sufficiency.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.01782,
+          36.92421
+        ]
+      },
+      "properties": {
+        "id": "az-ag-12-coyote-buttes-south-paw-hole",
+        "order": 12,
+        "title": "Coyote Buttes South — Paw Hole Teepees",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "SCENIC",
+        "categoryLabel": "Permit Sandstone Labyrinth",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Razor-thin swirling sandstone fins, teepees, and crimson ribs • Strictly capped at 20 permitted hikers per day • Vastly easier lottery odds than Coyote Buttes North",
+        "directions": "From US-89A at House Rock, drive north on House Rock Valley Rd (BLM 1065) ~17.5 mi (or south ~12.5 mi from US-89) to the signed turnoff for BLM 1079 near Lone Tree Reservoir. Turn east onto BLM 1079 and push 2.4 mi through deep, drifted sand to the Paw Hole fence-line parking pocket; cross the stile and roam freely southwest into the sculpted sandstone amphitheater.",
+        "notes": "Paw Hole packs swirling purple, gold, and tangerine Jurassic dunes into a compact half-mile bowl just inside Arizona. Low late-afternoon sun fires up the stripes—step lightly around the razor-thin sandstone fins, as they snap easily.",
+        "gearTips": "4WD with aired-down tires (or park near BLM 1065 and hike the 2.4 mi sandy track), offline topo/GPS, sun hoody, and 3L+ water.",
+        "secondaryCoords": "BLM 1065 / BLM 1079 turnoff: 36.92582, -112.05471",
+        "warning": "BLM Coyote Buttes South permit required (Recreation.gov); BLM 1079 has deep sugar-sand traps.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.79161,
+          36.32612
+        ]
+      },
+      "properties": {
+        "id": "az-ag-13-grand-gulch-copper-mine",
+        "order": 13,
+        "title": "Grand Gulch Copper Mine Ruins",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Remote 1870s copper smelter, stone cabins, and headframe timbers in Parashant NM • Miles from the nearest paved road or cell tower • Bright turquoise malachite and azurite ore dumps",
+        "directions": "From Mesquite, NV / Littlefield, AZ, take Gold Butte/Riverside routes or head south from St. George via Mohave County Rd 103 (Main Street Valley / Mud Mountain route) into Grand Canyon-Parashant National Monument. Turn west onto BLM 1002 (Grand Gulch Rd) through Pigeon Canyon and follow rugged, rocky 4WD track ~14 mi to the historic mining camp flat surrounded by pinyon and Joshua trees.",
+        "notes": "Worked from 1853 through WWI, Grand Gulch hauled rich copper ore 60 wagon miles north to St. Thomas. Stone cabins, rusted boilers, and turquoise-stained dumps still stand mostly because the three-hour dirt haul keeps vandals out.",
+        "gearTips": "High-clearance 4WD, two spare tires or heavy-duty patch kit, satellite communicator, extra fuel jerrycan, and sturdy boots around rusted iron debris.",
+        "secondaryCoords": "Pakoon Springs oasis (14 mi west): 36.41442, -113.95621",
+        "warning": "Remote 4WD with zero cell service—stay out of open shafts/tunnels and leave all monument artifacts.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.63038,
+          36.03302
+        ]
+      },
+      "properties": {
+        "id": "az-ag-14-twin-point-overlook-parashant",
+        "order": 14,
+        "title": "Twin Point Overlook (Parashant)",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 14",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Empty western Grand Canyon point 4,000 feet above the Colorado River • Free dispersed camping steps back from sheer limestone cliffs • 80+ miles of rough Parashant dirt",
+        "directions": "From St. George, UT, head south on River Rd into Arizona onto Mohave County Rd 5 / BLM 1004 (Mt. Trumbull Loop) for ~42 mi, then turn south onto BLM 1045 (Twin Point Rd) past Oak Grove. Follow BLM 1045 south-southwest ~36 mi across remote ponderosa mesas, basalt rubble, and sandy washes all the way to the dead-end cliff rim overlooking Separation Canyon.",
+        "notes": "You can camp on this limestone point 4,000 feet above the Lower Granite Gorge for days without seeing another set of headlights. Early morning sun cuts straight into Surprise Canyon and across the empty Shivwits Plateau.",
+        "gearTips": "High-clearance 4WD with LT tires, full spare + repair kit, 5+ gal spare fuel, satellite messenger, and warm sleeping bag (elevation sits ~6,000 ft).",
+        "secondaryCoords": "Oak Grove Junction (BLM 1045): 36.32914, -113.52481",
+        "warning": "4–5 hrs one-way on rough dirt from St. George with zero water/services; impassable mud or snow Nov–Apr.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.64042,
+          36.83381
+        ]
+      },
+      "properties": {
+        "id": "az-ag-15-cathedral-wash-slot-scramble",
+        "order": 15,
+        "title": "Cathedral Wash Slot Scramble",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Slot Canyon & River Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Sculpted Kaibab limestone canyon descending straight to Colorado River rapids • Fun Class 2–3 ledge downclimbs around dryfalls • Zero-permit Grand Canyon edge adventure",
+        "directions": "From Marble Canyon on US-89A just west of Navajo Bridge, turn north onto Lees Ferry Rd and drive 0.8 mi to the signed Cathedral Wash gravel pullout on the right. Drop straight into the sandy wash beneath the highway culvert and follow cairns 1.7 mi down-canyon through narrowing limestone benches and short bypass ledges until the wash opens straight onto the Colorado River.",
+        "notes": "Get an inner-gorge Grand Canyon feel without waiting months for permits. Look for cairned bypass ledges high on the north wall around 15–30-foot dryfalls, and scan the sky for endangered California condors riding Vermilion Cliffs thermals.",
+        "gearTips": "Sticky-soled approach shoes, 3L+ water, sun protection, and light gloves if scrambling rough limestone bypass ledges.",
+        "secondaryCoords": "Cathedral Wash Colorado River mouth: 36.82941, -111.62115",
+        "warning": "Big flash-flood watershed—never enter with storms within 30 miles; skip lethal canyon heat June–August.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.58056,
+          36.86556
+        ]
+      },
+      "properties": {
+        "id": "az-ag-16-charles-h-spencer-steamboat-wreck",
+        "order": 16,
+        "title": "Charles H. Spencer Steamboat Wreck",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Shipwreck",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "Sunken 92-foot 1911 sternwheel steamboat in clear Colorado River shallows • Rusted marine boiler pokes above water at low dam releases • Oddball gold-dredging flop",
+        "directions": "From US-89A at Marble Canyon, drive north 5.2 mi on paved Lees Ferry Rd past the historic Lonely Dell Ranch turnoff to the Lees Ferry boat launch parking lot at the end of the road. Walk ~0.3 mi upstream along the sandy shoreline trail (or paddle a kayak upstream from the ramp) to spot the submerged wooden hull ribs and exposed boiler resting along the south river bank.",
+        "notes": "Eccentric promoter Charles Spencer launched this 92-foot coal sternwheeler in 1911 for a doomed Lees Ferry gold scheme—it burned nearly its whole cargo fighting the current! Morning low-release flows reveal its hull ribs and boiler in clear 48°F water.",
+        "gearTips": "Polarized sunglasses to spot submerged hull timbers through river glare, water shoes for shoreline wading, and kayak/SUP if floating past the wreck.",
+        "secondaryCoords": "Lees Ferry boat launch parking: 36.86592, -111.58714",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.32563,
+          36.41206
+        ]
+      },
+      "properties": {
+        "id": "az-ag-17-mount-trumbull-schoolhouse",
+        "order": 17,
+        "title": "Mount Trumbull Schoolhouse (Bundyville)",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Schoolhouse",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Restored 1922 one-room log schoolhouse in remote 'Bundyville' Strip ghost settlement • Historic pioneer cemetery and wooden desks still inside • Stepping-stone to forested Mount Trumbull & Nixon Spring",
+        "directions": "From St. George, UT, follow River Rd south across the Arizona state line onto Mohave County Rd 5 (Mt. Trumbull Loop) for 52.4 mi past Hurricane Cliffs and across sagebrush flats to the signed Mt. Trumbull Schoolhouse turnoff on the east side. From Fredonia, take AZ-389 west 8.1 mi, south on BLM 109 for 37 mi, then west 17 mi on County Rd 5 across the volcanic flanks of Mt. Trumbull.",
+        "notes": "Homesteaded by the Bundy family in 1916 on the wild Arizona Strip, this tiny timber schoolhouse stayed open until 1966. Step inside to read pioneer chalk notes and sign the ledger, then drive 11 miles east to cool pines at Nixon Spring.",
+        "gearTips": "High-clearance vehicle with sturdy tires (washboard and volcanic rock), full spare, extra water, and offline topo maps.",
+        "secondaryCoords": "Nixon Spring pine camp (11 mi east): 36.40221, -113.14662",
+        "warning": "Zero gas or cell coverage across the Strip; respect surrounding ranch homesteads and shut cattle gates.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.48421,
+          36.46221
+        ]
+      },
+      "properties": {
+        "id": "az-ag-18-indian-hollow-kanab-creek",
+        "order": 18,
+        "title": "Indian Hollow & Kanab Creek Wilderness Portal",
+        "region": "Arizona Strip & Vermilion Cliffs",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Trail & Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 18",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Quiet pinyon-rim primitive camp above Kanab Creek gorge • Trailhead for Thunder River, Deer Creek, and nearby Jumpup Canyon • Wide cliffside views over the Tapeats Amphitheater",
+        "directions": "From Jacob Lake on US-89A, drive south on AZ-67 for 10.2 mi and turn right (west) onto FR 461, then follow signed forest roads FR 462 -> FR 22 -> FR 425 -> FR 232 west-southwest ~29 mi across the remote western Kaibab Plateau to Indian Hollow Campground at the rim edge. From camp, the rugged Bill Hall Trail drops 1,400 ft straight down the Esplanade ledges toward Surprise Valley and Thunder River.",
+        "notes": "At 6,200 feet on Kaibab NF right outside the park boundary, Indian Hollow is the launching pad for Jumpup Canyon and Thunder River. Even if you stay up on the rim, the quiet pinyon dispersed pullouts cost nothing.",
+        "gearTips": "High-clearance 4WD for rocky final miles on FR 232, offline Kaibab NF MVUM maps, 5+ gallons of camp water (zero water at trailhead), and warm layers.",
+        "secondaryCoords": "Jumpup Cabin & Canyon trailhead (FR 423): 36.52512, -112.56514",
+        "warning": "NPS backcountry permit needed to camp below the rim; FR 232 turns impassable in snow or wet clay.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.15541,
+          33.49116
+        ]
+      },
+      "properties": {
+        "id": "az-ag-19-reavis-ranch-and-falls",
+        "order": 19,
+        "title": "Reavis Ranch Orchard & Reavis Falls",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Waterfall & Homestead",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 19",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Historic 1870s hermit's apple orchard thriving at 4,850 ft deep in the Superstition Wilderness • Unmaintained canyon spur to 196-foot Reavis Falls • Perennial mountain stream amid saguaro desert",
+        "directions": "Northern approach: from Apache Junction, take AZ-88 (Apache Trail) east past Tortilla Flat—note ADOT reopened the repaired 5-mi Fish Creek Hill unpaved stretch in Sept 2024 strictly for High-Clearance 4WD/UTVs (no trailers)—to the FR 212 turnoff near Apache Lake. Alternate southern approach: from US-60 east of Florence Junction, climb FR 357 -> FR 172 -> rugged FR 172A to Rogers Trough Trailhead, then hike north 6.5 mi on Reavis Ranch Trail (#109) to the chimney ruins and orchard; an unmarked steep user spur east off #109 drops toward 196-ft Reavis Falls.",
+        "notes": "The 'Hermit of the Superstitions' planted this 4,850-ft apple orchard in 1874 and packed fruit out by burro until his 1896 murder. Fire crews saved the core trees in 2019 so apples still drop in October, and wet winters wake 196-ft Reavis Falls.",
+        "gearTips": "High-clearance 4WD for FR 172A or FR 212, overnight backpacking kit (13+ mi round-trip), water filter for Reavis Creek, and offline GPX track for the falls spur.",
+        "secondaryCoords": "Reavis Falls drainage approx: 33.47124, -111.12352",
+        "warning": "AZ-88 Fish Creek Hill is high-clearance 4WD/UTV only (check slides); falls spur dries up by late spring.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.17361,
+          33.42111
+        ]
+      },
+      "properties": {
+        "id": "az-ag-20-rogers-canyon-cliff-dwellings",
+        "order": 20,
+        "title": "Rogers Canyon Cliff Dwellings (Rogers Trough)",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Backcountry Cliff Dwellings",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 20",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "600-year-old Salado masonry cliff rooms inside a shaded canyon alcove • Rough 4WD shelf drive up FR 172A • Canyon pools that hold water through spring",
+        "directions": "From Florence Junction on US-60, drive east 9.8 mi toward Superior and turn left (north) onto Hewitt Station Rd (FR 357) just before Queen Valley. Follow FR 357 for 3.1 mi, turn right onto FR 172 for 9.5 mi, then climb the steep, rocky shelf of FR 172A for 4.8 mi to Rogers Trough Trailhead (pin location). Hike north 1.6 mi on Reavis Ranch Trail (#109), then branch left onto Rogers Canyon Trail (#110) for 2.4 mi down-canyon to spot the alcove ruins high on the canyon wall.",
+        "notes": "A rough shelf drive plus an 8-mile hike keeps foot traffic light, so these two-story Salado rooms still show original wood lintels and T-shaped doors. Go in spring when canyon tinajas hold water and poppies bloom along the wash.",
+        "gearTips": "High-clearance 4WD with low range for FR 172A, 3L+ water, trekking poles, binoculars to inspect upper rooms, and offline topo map.",
+        "secondaryCoords": "US-60 / FR 357 Hewitt Station turnoff: 33.30912, -111.27584",
+        "warning": "FR 172A has narrow ledges and eroded rock steps (4WD only); never climb walls or take artifacts.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.46923,
+          33.47138
+        ]
+      },
+      "properties": {
+        "id": "az-ag-21-massacre-falls-superstitions",
+        "order": 21,
+        "title": "Massacre Falls (Superstition Wilderness)",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "WATERFALL",
+        "categoryLabel": "Hidden Desert Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "30-foot seasonal desert waterfall pouring off a dark volcanic saguaro cliff • Historic 1848 Peralta Massacre Grounds canyon legend • Wide views of Four Peaks and Weaver's Needle ridge",
+        "directions": "From Apache Junction, drive northeast on AZ-88 (Apache Trail) 5.5 mi past Lost Dutchman State Park to First Water Rd (FR 78) and turn right. Drive 0.2 mi, turn right onto unmarked dirt road running along the fence toward Jacob's Crosscut / Massacre Grounds Trailhead (pin location; or park at First Water lot if road is rutted). Follow the cairned unmaintained trail 2.6 mi east-northeast climbing 1,000 ft up the rugged volcanic canyon directly to the base of the falls.",
+        "notes": "Bone-dry most of the year, this 30-foot saguaro-framed cascade flashes to life for 1–3 weeks after winter rains (Jan–Mar). The 5.5-mile round-trip climbs past the 1848 Peralta Massacre Grounds—skip summer heat and watch out for jumping cholla.",
+        "gearTips": "Lugged boots for loose volcanic scree, tweezers/comb for jumping cholla cactus along the narrow trail, 3L water, and offline GPX track (unmarked junctions).",
+        "secondaryCoords": "Massacre Falls canyon mouth (approx. 2.6 mi E): 33.45560, -111.44180",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.34691,
+          33.81218
+        ]
+      },
+      "properties": {
+        "id": "az-ag-22-harquahala-peak-observatory",
+        "order": 22,
+        "title": "Harquahala Peak & 1920 Smithsonian Observatory",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Peak & Historic Ruins",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1920 Smithsonian solar observatory on southwestern Arizona's highest peak (5,681 ft) • Steep 10.5-mile BLM 4WD byway climbing 3,800 ft • 100-mile desert views across five ranges",
+        "directions": "From US-60 at Aguila, drive south on paved Eagle Eye Rd for 9.3 mi (passing through ranch flats) to the signed BLM Harquahala Mountain Back Country Byway turnoff on the right (west). Air down at the staging lot and grind 10.5 mi up the steep, rocky, 20%-grade switchbacks — passing old mine cuts and narrow shelf ledges — straight to the fenced stone-and-tin observatory atop Harquahala Peak.",
+        "notes": "In 1920 the Smithsonian hauled lumber and solar mirrors up this desert massif by burro to track sunspots, leaving the outpost in 1925. Restored by the BLM with exhibits inside, the ridge makes a standout cool-season sunset bivouac.",
+        "gearTips": "True 4WD with low range and skid plates (20% rocky grades), tire repair kit, extra coolant/water, and windbreaker for the 5,681-ft summit.",
+        "secondaryCoords": "BLM Byway base staging area: 33.72941, -113.29672",
+        "warning": "Last 4 miles are steep loose rock with tight cliff hairpins—use 4-Low and watch brakes descending.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.85047,
+          34.16877
+        ]
+      },
+      "properties": {
+        "id": "az-ag-23-swansea-ghost-town-smelter",
+        "order": 23,
+        "title": "Swansea Ghost Town & Copper Smelter Ruins",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 23",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Massive concrete walls, adobe company houses, and iron smelter slag heaps in the Buckskin Mountains • Completely public BLM ghost town with zero crowds • Historic 1909 railway grade and mine cemetery",
+        "directions": "From Parker, drive northeast on AZ-95 for 14.5 mi to Shea Rd (just south of the Bill Williams River), turn east onto dirt Shea Rd and follow it 15.2 mi through sandy desert flats, then turn north onto signed Swansea Rd for 11.4 mi to the sprawling BLM townsite ruins (alternate southern approach runs north from Bouse via Swansea/Lincoln Ranch Rd, ~25 mi rough dirt).",
+        "notes": "Once a 750-person copper town with its own 22-mile rail spur and 700-ton smelter, Swansea went bust after 1937. Adobe walls and poured-concrete ore bunkers sit quiet in the Buckskin Mountains—check north of the plaza for the rock-lined cemetery.",
+        "gearTips": "High-clearance 4WD for sandy washes and rocky stretches, sturdy boots (rusted nails/glass everywhere), sun protection, and extra fuel from Parker or Bouse.",
+        "secondaryCoords": "Swansea BLM kiosk & camp clearing: 34.16741, -113.84822",
+        "warning": "Protected BLM district—leave artifacts, stay out of ruins, and watch for deep hillside mine shafts.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.70722,
+          34.07751
+        ]
+      },
+      "properties": {
+        "id": "az-ag-24-verde-river-sheep-bridge",
+        "order": 24,
+        "title": "Verde River Sheep Bridge & Hot Spring",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Bridge & Hot Spring",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "470-foot suspension footbridge over a remote saguaro-lined Verde River gorge • 96°F rock-walled warm spring right on the west bank • Riverside 4WD dispersed camping",
+        "directions": "From I-17 Exit 259 (Bloody Basin Rd), drive east 35.8 mi down the rough, rocky track of Bloody Basin Rd (FR 269) through mesquite plateaus and steep basalt switchbacks all the way to the river canyon floor (alternate approach from Carefree runs north 33 mi via Cave Creek Rd / FR 24, then east 12.2 mi on FR 269). Walk out onto the suspension span and follow the west bank ~200 yards upstream to the small rock-walled warm spring.",
+        "notes": "Built in 1943 (rebuilt 1989) to herd sheep across the flooded Verde toward summer Mogollon Rim pastures, this 470-foot footbridge is a classic Arizona 4WD overnighter—sandy mesquite river camps and a rustic 96°F warm pool on the west bank.",
+        "gearTips": "High-clearance 4WD with tough sidewalls (sharp volcanic rock on FR 269), camp shovel, water filter, and bug repellent near river willows.",
+        "secondaryCoords": "Sheep Bridge riverside warm spring: 34.07601, -111.70804",
+        "warning": "Slow 2–3 hr haul on rough FR 269 with washouts and no cell service; respect Mazatzal vehicle closures.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.10612,
+          33.36051
+        ]
+      },
+      "properties": {
+        "id": "az-ag-25-kofa-palm-canyon-fan-palms",
+        "order": 25,
+        "title": "Kofa NWR — Palm Canyon Native Fan Palms",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "SCENIC",
+        "categoryLabel": "Desert Canyon & Oasis",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Arizona's ONLY native wild California fan palms wedged inside a razor-narrow volcanic cleft • Rugged rhyolite spires of the Kofa Mountains • Unlimited free backcountry dispersed camping across Kofa NWR",
+        "directions": "From Quartzsite, drive south on US-95 for 18.2 mi to milepost 85 and turn left (east) onto signed Palm Canyon Rd (graded gravel). Follow Palm Canyon Rd 7.1 mi straight toward Signal Peak to the small trailhead loop. Hike 0.5 mi up the steep rocky scree chute into the dark gorge — around the bend, crane your neck straight up the left-hand side slot to spot the shaggy green palms growing out of sheer rock.",
+        "notes": "Ice Age holdouts: roughly two dozen wild native fan palms cling inside a tight volcanic fissure that shades their roots. Visit November–March to beat 115°F heat, and stretch the trip with free 14-day camping along Hoodoo Wash.",
+        "gearTips": "Binoculars for spotting the upper slot palms and bighorn sheep, sturdy hiking boots for loose rhyolite talus, and high-clearance vehicle for exploring Kofa's King of Arizona mine roads.",
+        "secondaryCoords": "US-95 / Palm Canyon Rd turnoff: 33.36381, -114.21942",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -113.37524,
+          32.93242
+        ]
+      },
+      "properties": {
+        "id": "az-ag-26-sears-point-petroglyphs",
+        "order": 26,
+        "title": "Sears Point Petroglyphs (Lower Gila River)",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "SCENIC",
+        "categoryLabel": "Ancient Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Over 10,000 Patayan and Hohokam petroglyphs blanketing black basalt bluffs • Ancient intaglio geoglyphs and prehistoric trail corridors • Remote BLM ACEC with almost zero foot traffic",
+        "directions": "From Gila Bend, drive west on I-8 for 36.5 mi to Exit 78 (Spot Rd). Go north across the interstate, double back east 1.0 mi on the north frontage road to Avenue 76½ East, then turn left (north) onto dirt Avenue 76½ East. Follow the gravelly desert track 8.5 mi north across Gila River floodplain washes straight to the BLM kiosk and basalt escarpment.",
+        "notes": "Overlooking an ancient Gila River bend traveled by Patayan, Hohokam, and Butterfield Stage riders, Sears Point packs over 10,000 petroglyphs with almost zero visitors. Walk the signed loop for bighorn sheep, solstice spirals, and intaglios.",
+        "gearTips": "High-clearance vehicle for washboard and sandy washes, binoculars for cliff-top panels, plenty of water, and wide-brimmed sun hat.",
+        "secondaryCoords": "BLM Trailhead Kiosk: 32.92866, -113.37072",
+        "warning": "Ave 76½ E turns to impassable clay gumbo when wet; BLM rock-art site—never touch or climb boulders.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -114.05162,
+          32.31173
+        ]
+      },
+      "properties": {
+        "id": "az-ag-27-tinajas-altas-el-camino-del-diablo",
+        "order": 27,
+        "title": "Tinajas Altas — El Camino del Diablo",
+        "region": "Superstitions & Sonoran Desert",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Extreme 4WD Overland",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Nine tiered natural granite rainwater tanks along the infamous 'Devil's Highway' • Historic graves of 1850s gold-rush pioneers who died searching for water • Classic ~130-mile Sonoran overland track",
+        "directions": "From Wellton on I-8 (30 mi east of Yuma), take Ave 29E south ~12 mi to the Barry M. Goldwater Range access gate and follow the sandy, washboarded track of El Camino del Diablo southeast ~27 mi along the eastern base of the Tinajas Altas Mountains to the primitive campsite clearing beside the granite canyon mouth (or approach 90+ mi west from Ajo through Cabeza Prieta NWR). Scramble carefully up the polished granite chutes above camp to inspect the lower natural tinajas.",
+        "notes": "For 400 years these nine stepped granite rainwater tanks were the only reliable water on the Devil's Highway; desperate 49ers sometimes died clawing up slick rock when the bottom tank ran dry. Today it's empty granite and pitch-black skies.",
+        "gearTips": "True 4WD with aired-down tires, 2 spares, extra fuel (10+ gal), 10+ gal drinking water, satellite communicator, and printed range permit.",
+        "secondaryCoords": "El Camino del Diablo Cabeza Prieta West Entry: 32.22841, -113.78452",
+        "warning": "Free Goldwater Range & Cabeza Prieta online permits required; active military range (no UXO) and extreme heat.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.96729,
+          31.92508
+        ]
+      },
+      "properties": {
+        "id": "az-ag-28-cochise-stronghold-granite-labyrinth",
+        "order": 28,
+        "title": "Cochise Stronghold Granite Labyrinth",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Backcountry Camp & Crags",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Granite domes and boulder maze that served as Chief Cochise's Dragoon sanctuary • Classic trad climbing crags and oak-shaded campsites • Trail #279 crossing the Dragoon crest",
+        "directions": "From I-10 Exit 331 (US-191 south toward Sunsites/Pearce), drive south on US-191 for 21.5 mi to Ironwood Rd (milepost 43) and turn right (west). Follow Ironwood Rd 8.3 mi as it turns to graded gravel (FR 84) and winds deep into the granite amphitheater of East Stronghold to the oak-shaded Forest Service campground and Cochise Trail (#279) trailhead.",
+        "notes": "Chiricahua chief Cochise held off the U.S. Cavalry for a decade inside these 800-foot granite domes and was secretly buried here in 1874. Hike 3 miles up oak-shaded Trail #279 to Stronghold Divide for views across both valleys.",
+        "gearTips": "Approach shoes or boots, 3L water (springs are seasonal), climbing rack if tackling the Sheepshead/Rockfellow domes, and warm evening layers (5,000 ft elevation).",
+        "secondaryCoords": "Stronghold Divide overlook on Trail #279: 31.92482, -109.99874",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.03285,
+          31.90925
+        ]
+      },
+      "properties": {
+        "id": "az-ag-29-council-rocks-pictograph-shelter",
+        "order": 29,
+        "title": "Council Rocks Pictograph Shelter",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "SCENIC",
+        "categoryLabel": "Rock Art & Historic Site",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Vivid red-and-white Apache & prehistoric pictographs tucked under giant granite boulders • Traditional 1872 peace-council meeting ground for Cochise and General Howard • Quiet West Stronghold backcountry camps",
+        "directions": "From Tombstone, head south 1.2 mi on US-80 and turn left (east) onto Middlemarch Rd (becomes FR 345). Drive 10.6 mi east on graded dirt toward the Dragoon Mountains, turn left (north) onto FR 687 for 2.4 mi, then turn right (east) onto rough FR 687K for 0.6 mi to the small trailhead clearing. Walk 0.2 mi up the faint rocky path around the giant granite boulder cluster to the shaded overhang panels.",
+        "notes": "On the quieter west side of the Dragoons, house-sized granite boulders shelter crisp red-ochre dancers, sun shields, and grinding mortars. Tradition holds Chiricahua warriors used this natural granite fortress as a council ground and lookout.",
+        "gearTips": "High-clearance vehicle for rutted FR 687K, headlamp/flashlight angled gently sideways (never flash-touch) to read faded ceiling pictographs, and offline Coronado NF maps.",
+        "secondaryCoords": "FR 687K trailhead parking: 31.91028, -110.03222",
+        "warning": "FR 687K ruts deeply after monsoons; federal law bans touching rock art or camping under the boulders.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.56912,
+          32.89714
+        ]
+      },
+      "properties": {
+        "id": "az-ag-30-aravaipa-canyon-west-portal",
+        "order": 30,
+        "title": "Aravaipa Canyon Wilderness — West Portal",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Desert River Canyon Trail",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 30",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Perennial desert creek cutting an 11-mile canyon with 1,000-ft red cliffs • Capped at 50 hikers per day across the whole gorge • Seven native fish species, bighorn sheep, and coatimundi",
+        "directions": "From AZ-77 about 11.5 mi south of Winkelman (or 11 mi north of Mammoth), turn east onto Aravaipa Rd (just south of milepost 123). Follow paved-then-graded gravel Aravaipa Rd 12.1 mi east along the green river corridor straight to the BLM West Trailhead parking lot and ranger kiosk; there is no built trail — step directly into ankle-to-knee-deep Aravaipa Creek and wade upstream.",
+        "notes": "No built trail here—just step into perennial Aravaipa Creek and wade upstream under cottonwoods and 1,000-foot volcanic cliffs. Push 3 to 5 miles past Horse Camp to spot coatimundi rummaging the banks and bighorn sheep overhead.",
+        "gearTips": "Quick-drying trail shoes or closed-toe river sandals (you will cross the creek 50+ times), trekking poles for mossy cobbles, dry sack, and 2L+ water filter.",
+        "secondaryCoords": "East Trailhead (Klondyke approach): 32.86541, -110.40522",
+        "warning": "Advance BLM permit required (Recreation.gov, no walk-ups); skip the gorge if upstream storms threaten floods.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -110.17353,
+          31.63592
+        ]
+      },
+      "properties": {
+        "id": "az-ag-31-millville-stamp-mill-petroglyphs",
+        "order": 31,
+        "title": "Millville Stamp Mill Ruins & Petroglyph Trail",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Petroglyphs",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "1879 Tombstone silver stamp-mill foundations overlooking the wild San Pedro River • Hundreds of ancient Hohokam petroglyphs hammered into adjacent dark basalt cliffs • Free public BLM river-corridor loop",
+        "directions": "From Sierra Vista, drive east on Charleston Rd for 7.5 mi, crossing the San Pedro River bridge; look 0.5 mi east of the bridge for the signed BLM Millville & Petroglyph Discovery Trail gravel parking lot and vault toilet on the north side of the road. Hike the 2.0-mile loop across the sandy wash to explore both the sprawling Corbin/Gird stamp-mill masonry terraces and the black rock-art ridge above.",
+        "notes": "Tombstone's silver barons put two roaring ore-crushing stamp mills down here on the San Pedro beside rowdy Charleston. Within 300 yards of 1880s boiler footings sit ancient Hohokam petroglyphs on dark basalt—admire both from the trail.",
+        "gearTips": "Sturdy boots, sun hat, binoculars for river birding in San Pedro RNCA, and plenty of water.",
+        "secondaryCoords": "BLM Charleston Rd parking lot: 31.62814, -110.17291",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.82979,
+          31.73398
+        ]
+      },
+      "properties": {
+        "id": "az-ag-32-gleeson-ghost-town-jail",
+        "order": 32,
+        "title": "Gleeson Ghost Town & Concrete Jail",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Standing 1910 poured-concrete frontier jail and crumbling hilltop hospital ruins • Turquoise-rich historic mining district on the southern Dragoon foothills • Old hillside cemetery down the valley road",
+        "directions": "From Tombstone, drive east on Gleeson Rd for 15.6 mi across wide mesquite grasslands straight into the scattered ruins along the southern slopes of the Dragoon Mountains (or drive west 14.5 mi from US-191 at Elfrida via High Lonesome / Gleeson Rd). Park along the wide public county road shoulder near the restored concrete jailhouse and hillside hospital foundation.",
+        "notes": "Born as 'Turquoise' in 1890 before booming to 500 around the Copper Belle Mine, Gleeson emptied by 1939. Volunteers sometimes unlock the restored 1910 concrete jail on first Saturdays, while turquoise-flecked dumps dot the surrounding hills.",
+        "gearTips": "Sturdy boots, camera, and Outland Maps parcel overlay to distinguish public county road corridors from surrounding private mining claims and Arizona State Trust Land.",
+        "secondaryCoords": "Historic Gleeson Cemetery (1.2 mi west): 31.73215, -109.85241",
+        "warning": "Mixed private/State Trust land—stay on public roads, skip fenced lots, and carry an AZ Trust permit off-road.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.23421,
+          31.87251
+        ]
+      },
+      "properties": {
+        "id": "az-ag-33-herb-martyr-dam-cave-creek",
+        "order": 33,
+        "title": "Herb Martyr Dam & Cave Creek Falls",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "WATERFALL",
+        "categoryLabel": "Sky Island Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "1930s CCC stone dam with a clear sycamore-shaded waterfall and swim pool • 1,500-ft rhyolite walls of Cave Creek Canyon • Prime habitat for elegant trogons and coatimundi",
+        "directions": "From Rodeo, NM on US-80, turn west onto NM-533 / Portal Rd crossing into Arizona and drive 7.2 mi to Portal. Continue west up paved-then-gravel FR 42 through Cave Creek Canyon for 5.0 mi, then turn left onto FR 42A (Herb Martyr Rd) for 2.1 mi to the shaded Forest Service campground and trailhead; walk 0.2 mi up the stream bed to the moss-rimmed CCC stone dam waterfall.",
+        "notes": "At 5,800 feet in the Chiricahuas, this 1930s CCC stone dam stays cool and sycamore-shaded while the desert bakes below. Stash food inside your car for local black bears, take a dip, or hike straight up Snowshed Trail (#246).",
+        "gearTips": "Binoculars for sky-island birds (trogons, hummingbirds), wading shoes for creek boulders, bear-safe food storage (black bears frequent Cave Creek), and rain shell in July–August.",
+        "secondaryCoords": "South Fork Cave Creek trailhead: 31.88412, -109.18592",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.84931,
+          32.64989
+        ]
+      },
+      "properties": {
+        "id": "az-ag-34-heliograph-peak-mount-graham",
+        "order": 34,
+        "title": "Heliograph Peak Fire Lookout (Mount Graham)",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sky Island Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 34",
+        "accessLevel": "Open / Public",
+        "highlights": "10,006-ft sky-island summit with surviving 100-ft steel fire lookout & CCC cabin • Historic 1886 U.S. Army heliograph mirror-signal peak from the Geronimo campaign • Engelmann spruce forest rising 7,000 ft above Chihuahuan desert flats",
+        "directions": "From Safford, drive south on US-191 for 7.4 mi and turn right (west) onto AZ-366 (Swift Trail). Climb ~26 mi up the winding mountain highway—passing through six life zones from saguaro to spruce-fir—to Shannon Campground / Arcadia Trailhead (#328) near 9,000 ft. Hike Arcadia Trail #328 onto Heliograph Trail #328A (FR 507 upper access is frequently gated/restricted for red-squirrel refugium protection) up through regenerating aspens to the 10,006-ft summit.",
+        "notes": "Army signalmen flashed mirror messages 40+ miles off this ridge in 1886 tracking Geronimo. Both the 100-foot steel tower and CCC cabin survived the 2017 Frye Fire, and young aspens now brighten the ridge with 100-mile views toward Mexico.",
+        "gearTips": "Warm jacket even in July (often 35°F cooler than Safford), high-clearance vehicle for FR 507 if open, and binoculars.",
+        "secondaryCoords": "Shannon Campground / AZ-366 trail access: 32.65730, -109.85840",
+        "warning": "Tower stairs closed to climbing; upper AZ-366 closes mid-Nov–mid-Apr for snow and red-squirrel refugium.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -109.39512,
+          32.87401
+        ]
+      },
+      "properties": {
+        "id": "az-ag-35-black-hills-fire-agate-area",
+        "order": 35,
+        "title": "Black Hills Fire Agate Rockhound Area",
+        "region": "Southeast — Chiricahua & Dragoon",
+        "category": "SCENIC",
+        "categoryLabel": "Rockhounding & Scenic",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Public BLM rockhounding zone yielding iridescent rainbow fire agates and chalcedony roses • Volcanic basalt hillscapes bordering the wild Gila Box RNCA • Free primitive desert camping right off the collecting ridges",
+        "directions": "From Safford, head east on US-70 for 6.5 mi to US-191 North (toward Clifton/Morenci) and drive north 18.2 mi to the signed BLM Black Hills Rockhound Area turnoff on the west side of the highway (near milepost 142). Follow the graded dirt loop roads 1–2 mi onto the low volcanic hills and scour weathered basalt seams and dry arroyos for botryoidal blue-white chalcedony and fire-agate nodules.",
+        "notes": "This public BLM volcanic bench drops iridescent rainbow fire agates and chalcedony roses right out of weathered rhyolite (hand tools only). Pack a water spray bottle—misting cloudy nodules in sunlight instantly flashes hidden red and green fire.",
+        "gearTips": "Rock hammer, cold chisel, safety goggles, spray bottle of water, 5-gallon bucket, and tough leather gloves for razor-sharp fractured basalt.",
+        "secondaryCoords": "US-191 / Black Hills BLM turnoff: 32.87124, -109.38491",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.83556,
+          35.34222
+        ]
+      },
+      "properties": {
+        "id": "az-ag-37-lava-river-cave-tube",
+        "order": 37,
+        "title": "Lava River Cave Volcanic Tube",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "SCENIC",
+        "categoryLabel": "Cave & Lava Tube",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "0.75-mile pitch-black volcanic lava tube formed 700,000 years ago • Permanent 35–42°F subterranean air even in mid-July • Ceiling lava-sicles and frozen molten flow-ripples along the walls",
+        "directions": "From Flagstaff, drive northwest on US-180 for 9.2 mi to milepost 230 and turn left (west) onto FR 245. Follow graded gravel FR 245 for 3.0 mi to FR 171, turn left (south) onto FR 171 for 1.0 mi, then turn left onto FR 171B for 0.3 mi to the pine-shaded parking loop. Scramble carefully down the steep jumbled basalt boulder pile at the collapsed skylight entrance into the dark tunnel.",
+        "notes": "Formed 700,000 years ago when molten basalt drained from a cooled shell, this undeveloped 0.75-mile tube stays 35–42°F even in July. About 0.4 miles in it splits around a rocky island—watch your forehead at the low 'Duck-Under' coming back.",
+        "gearTips": "Minimum TWO independent bright headlamps/flashlights with spare batteries per person, bike/climbing helmet, warm fleece/gloves (35–42°F inside), and sturdy ankle-supporting boots.",
+        "secondaryCoords": "US-180 / FR 245 turnoff: 35.34182, -111.77124",
+        "warning": "Pitch-black tube (pack 2 real headlamps, not phones); icy entrance boulders into June and WNS gear decon.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.76848,
+          34.97557
+        ]
+      },
+      "properties": {
+        "id": "az-ag-38-edge-of-the-world-east-pocket",
+        "order": 38,
+        "title": "Edge of the World — East Pocket Rim Camp",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Rim-Edge Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Coconino Rim cliff camp dropping 2,000 feet into Sedona's Secret Mountain canyons • Cool 7,200-ft ponderosa pine air above desert heat • Free dispersed camping right on the rim",
+        "directions": "From Flagstaff, head west on Route 66 and turn south onto Woody Mountain Rd (becomes FR 231). Follow FR 231 south through ponderosa forest for 21.8 mi (the final 6 miles turn slow, rocky, and root-laced after FR 535) until the trees open onto the cliff-edge clearing at East Pocket / 'The Knob' beside the historic fire lookout.",
+        "notes": "Sedona sits 2,000 feet straight below while you camp in cool 7,200-foot ponderosa pines overlooking Boynton Canyon and Secret Mountain. Claim a rim pad by early afternoon on weekends, or walk past the lookout for monsoon light shows.",
+        "gearTips": "High-clearance vehicle (4WD recommended for rutted basalt steps), full camp water supply, wind-rated tent, and warm sleeping bag (nights dip into the 40s even in summer).",
+        "secondaryCoords": "FR 231 / FR 535 fork: 35.03941, -111.77822",
+        "warning": "FR 231 closes under winter snow (Dec–Apr); sheer unfenced 2,000-ft cliff edge and strict Coconino fire bans.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.87544,
+          35.52306
+        ]
+      },
+      "properties": {
+        "id": "az-ag-39-red-mountain-volcanic-amphitheater",
+        "order": 39,
+        "title": "Red Mountain Volcanic Amphitheater",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "SCENIC",
+        "categoryLabel": "Volcanic Canyon & Hoodoos",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Half-eroded 740,000-year-old cinder cone cut open to show black basalt hoodoos • Short wooden ladder scramble into the volcanic amphitheater • Quiet pullout off US-180",
+        "directions": "From Flagstaff, drive northwest on US-180 for 31.8 mi (between mileposts 247 and 248) and turn left onto the short signed gravel road (FR 9123B) into the Red Mountain Trailhead parking lot. Follow the easy 1.3-mile trail through juniper flats into a dry cindery wash, climb a short fixed 6-foot wooden ladder up a dryfall ledge, and step straight inside the gutted red-and-black volcanic heart.",
+        "notes": "An ancient steam blast or erosion ripped open this 1,000-foot cinder cone, exposing black basalt hoodoos and volcanic bombs. Morning sun hits the inner wall best—stick to the flat amphitheater floor and spot shiny black hornblende in the cinders.",
+        "gearTips": "Trail shoes with gaiters or socks that keep gritty volcanic cinder out, sun hat, and 2L water.",
+        "secondaryCoords": "Red Mountain Trailhead (US-180): 35.53710, -111.85788",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -112.01389,
+          35.27001
+        ]
+      },
+      "properties": {
+        "id": "az-ag-40-keyhole-sink-petroglyphs",
+        "order": 40,
+        "title": "Keyhole Sink Box Canyon & Petroglyphs",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "SCENIC",
+        "categoryLabel": "Box Canyon & Petroglyphs",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Secluded lava-walled box canyon dead-ending at a seasonal waterfall pour-off • 1,000-year-old Cohonina petroglyphs etched across dark basalt cliffs • Pine-shaded 1.5-mile round-trip hidden just off Old Route 66",
+        "directions": "From Flagstaff, take I-40 west 16 mi to Exit 178 (Parks), cross north over the highway, and turn left (west) onto Historic Route 66 (Old Hwy 66) for 2.1 mi to the signed Oak Hill Snow Play Area / Keyhole Sink parking lot on the right. Walk past the gate on Trail #35 for 0.75 mi through ponderosa forest directly into the tight black-basalt box canyon cul-de-sac.",
+        "notes": "Half a mile off I-40 and almost nobody pulls over. Snowmelt drops over a 30-foot basalt pour-off into a pine-shaded box canyon where Cohonina hunters hammered deer and stick figures onto the south cliff—look closely without touching.",
+        "gearTips": "Waterproof boots during spring snowmelt (March–April) when the canyon floor floods and the waterfall flows, plus binoculars for high wall panels.",
+        "secondaryCoords": "Oak Hill / Keyhole Sink Trailhead: 35.26175, -112.01102",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.67801,
+          35.34632
+        ]
+      },
+      "properties": {
+        "id": "az-ag-41-humphreys-peak-arizona-highpoint",
+        "order": 41,
+        "title": "Humphreys Peak — Arizona Highpoint (12,633 ft)",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "OVERLOOK",
+        "categoryLabel": "State Highpoint & Peak",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest natural point in Arizona (12,633 ft) with rare Arctic-alpine tundra • 150-mile views straight into the Grand Canyon and Painted Desert • Rugged 9.6-mile climb through Kachina Peaks Wilderness",
+        "directions": "From Flagstaff, take US-180 northwest 7.0 mi and turn right onto Snowbowl Rd (FR 516). Climb 6.8 mi up the paved switchbacks to the lower Arizona Snowbowl lot and follow signs to the Humphreys Trailhead (#151) at 9,300 ft. Climb 4.8 mi one-way (3,380 ft gain) through spruce-fir forest to the windy 11,800-ft saddle, then turn north along the rocky volcanic tundra ridge over two false summits to the main summit.",
+        "notes": "Arizona's only true Arctic-alpine tundra holds rare San Francisco Peaks ragwort found nowhere else. Hit Snowbowl lot by 5:30 AM on summer weekends to beat crowds and storms, or take the longer, quieter Weatherford Trail from Schultz Pass.",
+        "gearTips": "Windproof shell, insulating layer, beanie/gloves even in July, 4L water, trekking poles, and microspikes if climbing before late June.",
+        "secondaryCoords": "Humphreys Trailhead (#151): 35.33041, -111.71184",
+        "warning": "Drop below treeline before noon lightning; high winds year-round and stay strictly on trail above 11,400 ft.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.85081,
+          35.40811
+        ]
+      },
+      "properties": {
+        "id": "az-ag-42-kendrick-peak-fire-lookout",
+        "order": 42,
+        "title": "Kendrick Peak Fire Lookout & 1911 Cabin",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "OVERLOOK",
+        "categoryLabel": "Peak & Historic Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "10,418-ft volcanic peak with a preserved 1911 hand-hewn log lookout cabin • Clear views of the San Francisco Peaks, Grand Canyon, and Sycamore Rim • Far quieter than neighboring Humphreys Peak",
+        "directions": "From Flagstaff, drive northwest on US-180 for 19.6 mi to FR 171 (signed Kendrick Park/Bull Basin) and turn left (west). Follow gravel FR 171 for 3.2 mi, turn right onto FR 190 for 1.8 mi to the Kendrick Mountain Trailhead (#22) at 7,800 ft. Hike 4.5 mi one-way (2,600 ft gain) up broad switchbacks through tall firs and regenerating aspen groves to the historic lookout cabin and modern steel tower.",
+        "notes": "Built in 1911 and still standing just below the steel tower, Kendrick's log cabin is one of the oldest USFS lookouts in the Southwest. Late September turns the slopes bright gold, with clear morning views to the North Rim 65 miles away.",
+        "gearTips": "Sturdy hiking boots, 3L+ water (zero water on trail), wind layer for the exposed 10,418-ft summit, and binoculars.",
+        "secondaryCoords": "Kendrick Trailhead (#22): 35.39452, -111.86914",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.65894,
+          34.67486
+        ]
+      },
+      "properties": {
+        "id": "az-ag-43-wet-beaver-creek-the-crack",
+        "order": 43,
+        "title": "Wet Beaver Creek — 'The Crack' Swim Hole",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "SCENIC",
+        "categoryLabel": "Canyon Swimming Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 43",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep swimming slot cut into red Supai sandstone walls • Smooth 15-to-25-foot natural rock jump ledges into icy spring-fed water • Scenic 3.5-mile canyon walk into Wet Beaver Wilderness",
+        "directions": "From I-17 Exit 298 (AZ-179 toward Sedona), turn EAST (away from Sedona) onto FR 618 for 2.1 mi to the signed Wet Beaver Creek / Bell Trail parking lot on the left (Red Rock Pass required). Follow wide Bell Trail (#13) 3.5 mi east along the red-rock bench until the trail drops down to the creek crossing — scramble 100 yards upstream along the smooth boulders straight into the deep swimming slot of 'The Crack.'",
+        "notes": "Mogollon Rim springs keep this red Supai sandstone slot swimming-deep all summer. Bell Trailhead packs out by 8 AM on weekends—start at 6 AM for morning sun on the pool, or scramble a mile upstream into roadless wilderness for quiet holes.",
+        "gearTips": "Red Rock Pass / America the Beautiful pass for parking, sticky water shoes, 3L+ water (the 3.5-mi bench trail has zero shade), and dry bag.",
+        "secondaryCoords": "Bell Trailhead parking (FR 618): 34.67430, -111.71340",
+        "warning": "Check depth before jumping (boulders shift yearly); brutal summer heat walking out and monsoon flash floods.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.95917,
+          35.05167
+        ]
+      },
+      "properties": {
+        "id": "az-ag-44-sycamore-point-kaibab-rim",
+        "order": 44,
+        "title": "Sycamore Point Rim Camp & Overlook (Kaibab FR 110)",
+        "region": "Northern — Coconino & Kaibab",
+        "category": "OVERLOOK",
+        "categoryLabel": "4WD Rim Overlook & Camp",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 44",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "2,000-ft red-rock point overlooking Arizona's second-largest canyon • Free Kaibab NF pine-forest dispersed camping near the rim • Quiet alternative to Sedona traffic",
+        "directions": "From Williams on I-40, take S. 4th St / Perkinsville Rd (CR 73 / FR 73) south ~7.8 mi and turn left (east) onto graded gravel FR 110 (Prairie Edge / JD Dam Rd). Follow FR 110 ~10.5 mi east/southeast past the White Horse Lake area, then turn onto FR 11 (Sycamore Point Rd) for the final ~4 mi through ponderosa pine to the dead-end cliff turnaround at Sycamore Point (~7,000 ft).",
+        "notes": "While Sedona sits in traffic 15 miles east, Sycamore Point gives you a wide pine rim staring straight down into Sycamore Canyon's red walls. Camp free in the trees off FR 11 outside the turnaround loop and watch sunset ignite the gorge.",
+        "gearTips": "High-clearance vehicle (4WD/AWD advised on rocky ruts of FR 11 or after monsoon showers), full camp water supply, windproof tent stakes, and offline Kaibab NF MVUM maps.",
+        "secondaryCoords": "White Horse Lake (FR 110 corridor): 35.11661, -112.01333",
+        "warning": "FR 110/11 turn slick clay in monsoons and close in winter snow; sheer unfenced 2,000-ft canyon drops.",
+        "sourceCredit": "Outland Adventure Guide (Arizona)",
+        "stateCode": "az"
+      }
+    }
+  ]
+}

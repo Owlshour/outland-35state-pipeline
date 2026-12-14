@@ -1,0 +1,1295 @@
+{
+  "type": "FeatureCollection",
+  "name": "va_adventure_guide",
+  "metadata": {
+    "title": "Outland Virginia Adventure Guide",
+    "stateCode": "va",
+    "pinCount": 44,
+    "source": "Outland Backcountry Research — Virginia",
+    "regions": [
+      "George Washington & Jefferson NF / Mount Rogers",
+      "Shenandoah Backcountry & Blue Ridge Waterfalls",
+      "Southwest, Breaks & Clinch Mountain",
+      "Piedmont, James River & Historic Iron Furnaces",
+      "Eastern Shore, Dismal Swamp & Coastal Forts"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.54499,
+          36.65998
+        ]
+      },
+      "properties": {
+        "id": "va-ag-01-mount-rogers-the-scales",
+        "order": 1,
+        "title": "Mount Rogers Highpoint & The Scales 4WD Road",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "State Highpoint & 4WD Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 1",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Virginia's 5,729-ft spruce-fir highpoint • Rocky 4x4 climb to 1800s stone Scales corral • Free-roaming highland ponies on AT balds",
+        "directions": "From Marion, take VA-16 South for 18.6 mi to Sugar Grove, stay south on VA-16 over the ridge to Troutdale, then turn right onto VA-603 West for 4.8 mi to Fairwood. Turn left onto Forest Road 613 / FS 88 (Scales Rd) and climb 3.3 mi of steep, washboarded rock ledges in high-clearance 4WD to The Scales corral and trailhead (36.63850, -81.50950). Hike the Appalachian Trail west across Stone Mountain and Pine Mountain 4.4 mi to the Mount Rogers Spur.",
+        "notes": "When Massie Gap fills early, locals with clearance climb FS 88 to The Scales—an 1800s stone cattle corral at 4,700 ft. Camp free on pine benches nearby, or hike the AT past highland ponies into Mount Rogers' dark spruce-fir summit.",
+        "gearTips": "High-clearance 4WD for FS 88 rock ledges, windproof warm shell (summit fog drops into the 40s even in summer), bear-hang rope, and water filter.",
+        "secondaryCoords": "The Scales 4WD Trailhead & Corral: 36.63850, -81.50950",
+        "warning": "Check GWJ NF post-Helene alerts for FR 613/FS 88; 4WD only, snowbound Nov–Apr, never feed ponies.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.4716,
+          37.58133
+        ]
+      },
+      "properties": {
+        "id": "va-ag-02-devils-marbleyard",
+        "order": 2,
+        "title": "Devil's Marbleyard Boulder Field",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "OVERLOOK",
+        "categoryLabel": "Wilderness Talus Scramble",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 2",
+        "accessLevel": "Open / Public",
+        "highlights": "8-acre field of car-sized Antietam quartzite boulders • Steep hands-and-feet rock scramble bordering James River Face Wilderness • Open views across Arnold Valley and the Blue Ridge crest",
+        "directions": "From Natural Bridge Station off US-11, take VA-130 East for 3.2 mi across the James River, turn right onto VA-759 (Arnold Valley Rd) for 3.6 mi, then turn left onto gravel Forest Service Road 781 (Belfast Creek Rd) and drive 1.1 mi to the Belfast Trailhead and dispersed camping clearing (37.57126, -79.49160). Hike the yellow-blazed Belfast Trail uphill 1.4 mi to the base of the boulder field.",
+        "notes": "Ice Age freeze-thaw shattered Little Hellgate's quartzite cap into an 8-acre field of car-sized boulders. Climb the upper left edge for cleaner holds and wide Blue Ridge views—hold tight to phones, since dropped gear vanishes 15 ft down.",
+        "gearTips": "Sticky-rubber approach shoes or trail runners, work gloves for abrasive quartzite, 2L water, and zippered pockets (loose items disappear into deep boulder gaps).",
+        "secondaryCoords": "Belfast Trailhead & Dispersed Camp: 37.57126, -79.49160",
+        "warning": "Rattlesnakes and copperheads den in boulder crevices Apr–Oct; skip wet mossy rock in rain.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1842,
+          38.50984
+        ]
+      },
+      "properties": {
+        "id": "va-ag-03-flagpole-knob-4x4",
+        "order": 3,
+        "title": "Flagpole Knob 4x4 Overland Trail (GWNF)",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Overland & Rim Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 3",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "4,380-ft Shenandoah Mtn 4x4 ridge (FS 85) • Mud holes, rock ledges & Union Springs climb • Dispersed summit truck camps & valley views",
+        "directions": "From Harrisonburg, take US-33 West for 13.8 mi to Rawley Springs, turn left onto VA-847 (Union Springs Rd) for 1.8 mi past pavement to the rocky Union Springs 4WD track (FS 227B). Climb roughly 5.8 mi over stepped sandstone ledges and mud holes to Shenandoah Mountain Rd (FS 85), then turn left onto FS 85 and run south 2.4 mi to the open grassy clearing at Flagpole Knob (38.50984, -79.18420).",
+        "notes": "FS 85 links Flagpole, Reddish, and Meadow knobs for one of Virginia's best legal overland runs. Expect deep spring mud pits climbing Union Springs, rewarded by wide dispersed Bortle-3 summit camps looking into both VA and WV.",
+        "gearTips": "Low-range 4WD with 32+ inch tires, skid plates, recovery strap and shackles, tire air-down kit, chainsaw for ridge blowdowns, and warm sleeping gear.",
+        "secondaryCoords": "Rawley Springs / Union Springs Rd Turnoff (US-33): 38.51120, -79.05180",
+        "warning": "Skip running Union Springs solo or in stock 2WD; winter ice seals FS 85 shut Dec–Mar.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.2417,
+          38.46234
+        ]
+      },
+      "properties": {
+        "id": "va-ag-04-reddish-knob-overlook",
+        "order": 4,
+        "title": "Reddish Knob Summit & Dark-Sky Crest",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "OVERLOOK",
+        "categoryLabel": "High-Crest Dark-Sky Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "4,397-ft Shenandoah Mountain highpoint on the VA/WV line • Open 360-degree views across George Washington National Forest • Dark-sky summit pad with dispersed camps nearby off Briery Branch",
+        "directions": "From Harrisonburg, drive west on VA-42 South to Dayton, turn right onto VA-257 West (Briery Branch Rd), and follow it 16.5 mi past Briery Branch Lake up the mountain as it becomes Briery Branch Rd / FS 85. At Briery Branch Gap, turn left onto paved Forest Road 85 South and climb 1.8 mi to the concrete observation pad on Reddish Knob (38.46234, -79.24170).",
+        "notes": "Concrete 1930s fire-tower footings still mark this 4,397-ft VA/WV crest looking west toward Dolly Sods. Roll up an hour before sunset—clear autumn nights pull a sharp Milky Way once valley haze drops, and wind bites hard after dark.",
+        "gearTips": "Red-light headlamp for stargazing, heavy windproof fleece (ridge gusts routinely top 35 mph), folding chairs, and offline map if linking north onto gravel FS 85.",
+        "secondaryCoords": "",
+        "warning": "Unplowed road blocks with snow and ice late Nov–early Apr; no cell signal or summit railings.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1707,
+          38.5687
+        ]
+      },
+      "properties": {
+        "id": "va-ag-05-high-knob-fire-tower-gwnf",
+        "order": 5,
+        "title": "High Knob Fire Tower (Shenandoah Mountain)",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "OVERLOOK",
+        "categoryLabel": "1939 CCC Stone Fire Lookout",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 5",
+        "accessLevel": "Open / Public",
+        "highlights": "1939 Civilian Conservation Corps stone-base fire tower at 4,104 ft • Wide views over Brandywine, WV and Virginia's Riven Rock valley • Quiet 1.7-mi ridge walk along Shenandoah Mountain Trail",
+        "directions": "From Harrisonburg, drive west on US-33 for 19.6 mi to the crest of Shenandoah Mountain on the VA/WV line (3,600 ft) and pull into the gated Forest Service gravel lot on the right (38.54400, -79.17500). Hike north along the old Forest Service fire road (FS 85 / Shenandoah Mountain Trail) for 1.7 mi uphill to the stone lookout tower (38.56870, -79.17070).",
+        "notes": "CCC crews hand-quarried ridge sandstone in 1939 for this 4,104-ft lookout, and the stairs to the open wooden gallery stay open. Come in October when table-mountain pines frame endless forest ridges and migrating hawks glide past the deck.",
+        "gearTips": "Binoculars for hawk watching, windbreaker, headlamp for sunrise hikes, and blaze orange during GWNF fall hunting seasons.",
+        "secondaryCoords": "US-33 Crest Trailhead Parking: 38.54400, -79.17500",
+        "warning": "Exposed steel-and-stone tower draws lightning in storms; US-33 switchbacks ice over in winter.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.10667,
+          37.92733
+        ]
+      },
+      "properties": {
+        "id": "va-ag-06-st-marys-wilderness-falls",
+        "order": 6,
+        "title": "St. Mary's Wilderness & Manganese Mine Falls",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "WATERFALL",
+        "categoryLabel": "Wilderness Gorge Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "25-ft gorge falls & deep cold swimming hole • 1800s manganese-mining rail bed & ore cuts • Unbridged rock-hop crossings in wilderness",
+        "directions": "From Raphine on I-81 (Exit 205), drive east on VA-606 (Raphine Rd) for 4.8 mi to Steeles Tavern, cross US-11, and continue east on VA-56 for 5.0 mi to Vesuvius. Turn left onto VA-608 (Cold Springs Rd) for 3.2 mi, then turn right onto gravel St. Mary's Rd (FS 41) for 1.4 mi to the wilderness trailhead lot (37.92538, -79.13786). Hike the old mining grade 2.2 mi east upstream across rocky river crossings to St. Mary's Falls (37.92733, -79.10667).",
+        "notes": "Before wilderness protection in 1984, St. Mary's Gorge ran iron and WWII manganese strip mines—rusted tramway cuts and stone washer footings still peek through rhododendron along the river. The deep blue pool stays chilly right through July.",
+        "gearTips": "Water-friendly trail shoes for multiple wet stream crossings, quick-dry towel, bear-safe food storage if camping on flat upstream benches, and offline map.",
+        "secondaryCoords": "FR 41 Wilderness Trailhead: 37.92538, -79.13786",
+        "warning": "Creek crossings turn waist-deep after heavy rain; slick mossy ledges ring shallow plunge-pool shelves.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5218,
+          38.7884
+        ]
+      },
+      "properties": {
+        "id": "va-ag-07-peters-mill-run-ohv",
+        "order": 7,
+        "title": "Peters Mill Run / Taskers Gap 4x4 OHV Trail",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "USFS Legal 4x4 Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 7",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Legal USFS 4x4 rock corridor across Massanutten Mountain • 7+ miles of shale ledges, boulder steps, and creek ruts connecting to Taskers Gap • Dispersed wooded pullout camps along FR 374",
+        "directions": "From Edinburg on I-81 (Exit 279), drive east on VA-675 (Stony Creek Rd / Edinburg Gap Rd) for 5.4 mi over Massanutten Mountain to Fort Valley Rd (VA-678). Turn right on VA-678 South for 0.2 mi, then turn right onto gravel Forest Road 374 (Peters Mill Run Rd) and climb 1.8 mi to the Peters Mill Run OHV Trailhead lot and kiosk (38.78840, -78.52180). Buy the required $5/day USFS OHV pass at Edinburg Exxon before heading up.",
+        "notes": "More about tire placement over fractured sandstone shelves than mud bogs, Peters Mill makes a fun test run for stock-plus 4x4s with skid plates. Run north-to-south midweek to dodge UTV traffic and pause at the mid-ridge rock overlook.",
+        "gearTips": "Required USFS Taskers Gap / Peters Mill OHV pass, low-range 4WD, skid plates, tire deflator and compressor (drop to 18 PSI for rock chatter), and tow strap.",
+        "secondaryCoords": "",
+        "warning": "USFS OHV permit is actively enforced; trail closes seasonally in winter and wet freeze-thaw mud.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.58367,
+          37.36707
+        ]
+      },
+      "properties": {
+        "id": "va-ag-08-barneys-wall-sandstone-cliff",
+        "order": 8,
+        "title": "Barney's Wall 700-Foot Sheer Sandstone Cliff",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "OVERLOOK",
+        "categoryLabel": "700-Foot Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "700-ft sheer Clinch sandstone cliff above Little Stony Creek Gorge • Quiet upper-gorge climb past the crowded Cascades waterfall • Jefferson National Forest canyon views and old-growth spruce pockets",
+        "directions": "From Blacksburg, take US-460 West 17.5 mi to Pembroke, then turn right onto VA-623 North (Cascade Dr) for 3.6 mi to the Jefferson National Forest Cascades Day Use parking lot (37.35340, -80.59970; $3 day-use fee). Hike 2.0 mi up the Lower Creek Trail past the 66-ft Cascades waterfall, then climb the steep, rocky Conservation Corps Trail (FT #70) another 2.2 mi (1,100 ft gain) to the open sandstone rim of Barney's Wall (37.36707, -80.58367).",
+        "notes": "Nearly everyone turns back at The Cascades pool, leaving upper Little Stony Gorge quiet. This vertical 700-ft sandstone wall hangs straight over hemlock forest—link it with Mountain Lake Conservancy trails for a rugged 8.5-mi loop.",
+        "gearTips": "$3 USFS day-use fee (cash/card or America the Beautiful pass), lugged boots for wet mossy gorge stones, 3L water, and trekking poles for the steep climb above the falls.",
+        "secondaryCoords": "Cascades Day Use Trailhead (VA-623): 37.35340, -80.59970",
+        "warning": "Unguarded 700-ft sheer cliff rim with zero railings; watch for rattlesnakes on warm ledges May–Sep.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.33112,
+          38.96122
+        ]
+      },
+      "properties": {
+        "id": "va-ag-09-signal-knob-civil-war",
+        "order": 9,
+        "title": "Signal Knob Civil War Signal Station",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Civil War Ridge Fortification",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "1862 Civil War stone rifle pits & signal post • 2,106-ft Massanutten prow over Shenandoah forks • Rocky 10-mi ridge loop",
+        "directions": "From Strasburg (I-81 Exit 296), take VA-55 East for 5.0 mi to Waterlick, turn right onto VA-678 South (Fort Valley Rd) into George Washington National Forest, and drive 2.4 mi to the signed Signal Knob Parking Area on the right just north of Elizabeth Furnace (38.93451, -78.32012). Hike the orange-blazed Signal Knob / Tuscarora Trail 4.8 mi up steady switchbacks to the stone fortifications on Signal Knob (38.96122, -78.33112).",
+        "notes": "Overlooking both Shenandoah River forks at once, Signal Knob saw Union and Confederate signal corps trading flag and torch messages before Cedar Creek. Step just past the radio clearing to trace mossy 1862 stone rifle pits.",
+        "gearTips": "Trekking poles for rocky Massanutten shale descents, 3L water (the ridge is dry), binoculars to scan the Shenandoah forks, and permethrin for spring ticks.",
+        "secondaryCoords": "Signal Knob / Fort Valley Trailhead: 38.93451, -78.32012",
+        "warning": "Exposed 10-mi ridge loop with no reliable water above Passage Creek; stay outside the fenced tower lot.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.9021,
+          37.1856
+        ]
+      },
+      "properties": {
+        "id": "va-ag-10-dismal-falls-bland",
+        "order": 10,
+        "title": "Dismal Falls Gorge & Swimming Hole",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "WATERFALL",
+        "categoryLabel": "Backcountry Waterfall & Swim Hole",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "Wide 15-ft sandstone falls & deep swim hole • Gravel access off Dismal Creek Rd near AT • Free creekside dispersed camping nearby",
+        "directions": "From Bland (I-77 Exit 52), take VA-42 East for 12.2 mi along Walker Creek, then turn left onto VA-606 North (Kimberling Rd) for 4.9 mi past mountain pastureland. Turn right onto gravel Dismal Creek Rd (VA-671 / FS 201) and follow it 1.6 mi to the signed Jefferson National Forest Dismal Falls pullout on the right (37.18560, -80.90210). Walk 0.2 mi downhill on the footpath to the sandstone ledges.",
+        "notes": "Early hunters got lost in Dismal Creek's thick hemlocks and hung the name on it, yet the falls is a bright 15-ft sandstone shelf over a clear swim pool (skip ledge jumping—hidden boulders). Walk a mile up the AT for quiet Walnut Flats camps.",
+        "gearTips": "Grippy river sandals, swimsuit, dry bag, and offline map (no cell signal in Bland County hollows).",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.41992,
+          38.49075
+        ]
+      },
+      "properties": {
+        "id": "va-ag-11-rapidan-camp-hoover",
+        "order": 11,
+        "title": "Rapidan Camp (President Hoover's Mountain Retreat)",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Backcountry Retreat",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "1929 presidential trout camp below Skyline Dr • Original chestnut-log cabins & river walls • Roadless backcountry hike on Mill Prong",
+        "directions": "From Skyline Drive at Milam Gap (Milepost 52.8 inside Shenandoah National Park), park in the gravel trailhead lot and hike down the blue-blazed Mill Prong Trail 2.0 mi through a hemlock hollow to Rapidan Camp (38.49075, -78.41992). You can also enter from outside the park via VA-649 (Quaker Run Rd) to the Rapidan Wildlife Management Area gate and hike 4.5 mi up Rapidan Fire Rd.",
+        "notes": "Before Camp David, Herbert Hoover paid out of pocket in 1929 for this roadless brook-trout camp, negotiating naval treaties on a riverside log with Britain's PM. Three American-chestnut cabins still stand (pack bear-safe food; single-barbless lures only).",
+        "gearTips": "SNP entrance pass (if starting from Skyline Drive), fly rod with barbless single hooks (catch-and-release native brook trout rules), and sturdy boots for the 700-ft return climb.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7645,
+          38.1218
+        ]
+      },
+      "properties": {
+        "id": "va-ag-12-blue-hole-sugar-hollow",
+        "order": 12,
+        "title": "Blue Hole (Sugar Hollow / Moormans River)",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "SCENIC",
+        "categoryLabel": "Gorge Swimming Hole",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear blue-green swimming hole on Moormans River • Lower east-side hike into Shenandoah NP • Sun-warmed greenstone boulder cascades",
+        "directions": "From Crozet, drive west on VA-810 (White Hall Rd) for 5.0 mi, then continue west on narrow, winding Sugar Hollow Rd (VA-614) for 4.8 mi past the Sugar Hollow Reservoir dam until pavement ends at the small Moormans River gate pullout (6796 Sugar Hollow Rd; 38.13588, -78.73662). Walk past the gate along the old South Fork Moormans River fire road ~1.5 mi southwest across shallow stream crossings into Shenandoah National Park to the Blue Hole pool (38.12180, -78.76450).",
+        "notes": "On Shenandoah's lower east flank below Blackrock, Blue Hole delivers icy greenstone boulder pools 1.5 mi upstream without driving Skyline Drive. Summer Saturdays turn the tiny gate lot chaotic—hit 8 AM midweek for open sunning slabs.",
+        "gearTips": "Water shoes for slick greenstone stream crossings, dry bag, SNP pass (park boundary begins past the gate), and trash bag to pack everything out.",
+        "secondaryCoords": "Sugar Hollow Gate Parking (6796 Sugar Hollow Rd): 38.13588, -78.73662",
+        "warning": "No swimming in Sugar Hollow Reservoir (water supply); county tickets and tows outside marked gate spots.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.7689,
+          38.1857
+        ]
+      },
+      "properties": {
+        "id": "va-ag-13-riprap-hollow-swimming-hole",
+        "order": 13,
+        "title": "Riprap Hollow Gorge & Wildcat Swimming Hole",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Gorge & Swim Hole",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep quartzite-gorge swim hole in South SNP • Calvary Rocks & Chimney Rock overlooks • Rugged, quieter 9.8-mi ridge-and-canyon loop",
+        "directions": "From Rockfish Gap (I-64 Exit 99), enter Shenandoah National Park South Entrance and drive north 14.6 mi on Skyline Drive to the Riprap Parking Area at Milepost 90.0 (38.17760, -78.76520). Hike the blue-blazed Riprap Trail steeply down Wildcat Ridge into Riprap Hollow for 3.6 mi (past Cold Spring Hollow) to the deep swimming hole along Paine Run / Riprap Hollow (38.18570, -78.76890).",
+        "notes": "This quiet South District loop pairs pale quartzite overlooks at Calvary and Chimney Rocks with a cold gorge swim hole 1,300 ft below. Grab a free SNP backcountry permit to camp off-trail on Wildcat Ridge and split the 2,100-ft climb out.",
+        "gearTips": "Sturdy boots for sharp quartzite talus, 3L water (plus filter for Riprap stream), swim trunks, and trekking poles for the 2,100-ft return climb.",
+        "secondaryCoords": "Skyline Drive MP 90 Riprap Trailhead: 38.17760, -78.76520",
+        "warning": "Rattlesnakes sun on warm quartzite at Chimney and Calvary Rocks; remote 9.8-mi loop with no cell.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.2942,
+          38.7827
+        ]
+      },
+      "properties": {
+        "id": "va-ag-14-overall-run-falls",
+        "order": 14,
+        "title": "Overall Run Falls (93-Foot Shenandoah Plunge)",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Tallest Park Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "93-ft basalt plunge—Shenandoah's tallest falls • Rim views across Page Valley & Massanutten • West-side Thompson Hollow approach",
+        "directions": "From Skyline Drive at Mathews Arm Campground (Milepost 22.1, parking at 38.76060, -78.29760), hike down Traces Trail and Tuscarora-Overall Run Trail 3.2 mi into the canyon to the upper 29-ft drop and 93-ft main overlook (38.78270, -78.29420). Alternatively, climb 3.8 mi up from the west via Thompson Hollow Trailhead off VA-613 near Rileyville to skip Skyline Drive.",
+        "notes": "Shenandoah's tallest drop is feast or famine: March melt and spring rains send two heavy tiers down dark basalt, while dry August shrinks it to a streak. Step past the main overlook late afternoon for wide Page Valley views.",
+        "gearTips": "Best March–May or within 48 hours of heavy rain; bring trekking poles for the steep rocky climb out and boots with solid ankle support.",
+        "secondaryCoords": "Mathews Arm Trailhead: 38.76060, -78.29760",
+        "warning": "Fatal cliff falls happen on wet algae rock above the 93-ft drop—stay strictly behind the rim.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.3673,
+          38.5423
+        ]
+      },
+      "properties": {
+        "id": "va-ag-15-cedar-run-natural-waterslide",
+        "order": 15,
+        "title": "Cedar Run Natural Rock Waterslide",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "WATERFALL",
+        "categoryLabel": "Natural Rock Waterslide",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "Natural slanted granite waterslide plunging into a deep Blue Ridge pool • Steep boulder gorge packed with stair-step cascades • Connects with Whiteoak Canyon for a tough 8-mile gorge loop",
+        "directions": "From Madison, take VA-231 North for 7.3 mi to Banco, turn left onto VA-670 (Old Blue Ridge Turnpike) for 6.5 mi to Syria, then turn left onto VA-600 (Weakley Hollow Rd) for 3.6 mi to the lower Whiteoak / Cedar Run boundary parking lot. Or descend 1.6 mi steeply from Hawksbill Gap Parking at Skyline Drive Milepost 45.6 (38.55618, -78.38680) down the blue-blazed Cedar Run Trail to the slide pool (38.54230, -78.36730).",
+        "notes": "Steeper and quieter than neighbor Whiteoak Canyon, Cedar Run polished a smooth slanted granite chute straight into a cold plunge pool. Hit a weekday morning at moderate flow, and save legs for the 2,000-ft climb back to Hawksbill Gap.",
+        "gearTips": "Sticky water shoes, rugged swim shorts, trekking poles for steep boulder descents, and SNP entry pass.",
+        "secondaryCoords": "Hawksbill Gap Trailhead (MP 45.6): 38.55618, -78.38680",
+        "warning": "Frequent SNP impact-injury spot—never slide head-first or in high runoff; check pool depth first.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8475,
+          38.0392
+        ]
+      },
+      "properties": {
+        "id": "va-ag-16-crozet-blue-ridge-tunnel",
+        "order": 16,
+        "title": "Claudius Crozet 1858 Blue Ridge Railroad Tunnel",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1858 Abandoned Rail Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 16",
+        "accessLevel": "Open / Public",
+        "highlights": "4,273-ft unlit 1858 hand-drilled rail tunnel • Brick arches & 54°F underground air under Rockfish Gap • Engineered by Claudius Crozet",
+        "directions": "From Waynesboro or Charlottesville on I-64, take Exit 99 (Afton / US-250). For the shorter EAST approach, head east on US-250 for 0.4 mi, turn right onto VA-6 South (Afton Mountain Rd) for 0.8 mi, then turn right onto Afton Depot Lane (215 Afton Depot Ln, Afton; East Trailhead lot at 38.03780, -78.83640) and walk 0.65 mi west up the old C&O grade into the stone-arched East Portal (38.03920, -78.84750). You can also start at the WEST Trailhead off US-250 at 483 Three Notched Mountain Hwy, Waynesboro (38.03830, -78.86250 West Portal).",
+        "notes": "Irish miners and enslaved laborers hand-blasted this 4,273-ft bore in 1850–58—once North America's longest rail tunnel. Pack a real light (closes at dusk; wet gravel), and halfway under the mountain click it off for ten seconds of pure 54°F dark.",
+        "gearTips": "Bright headlamp or flashlight plus spare batteries (no interior lighting), light jacket (stays ~54°F even in 95°F July heat), and waterproof shoes for puddles.",
+        "secondaryCoords": "West Portal (Waynesboro Side): 38.03830, -78.86250",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.16417,
+          37.84944
+        ]
+      },
+      "properties": {
+        "id": "va-ag-17-irish-creek-tin-mine",
+        "order": 17,
+        "title": "Irish Creek 1880s Tin Mine Ruins (Cash Mine)",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Tin Mine & Mineral Site",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Verify Land Access",
+        "highlights": "Rare 1880s–1919 eastern US tin-mining district • Overgrown adits, mill dumps & quartz veins • Public Panther Run drainage in GWNF",
+        "directions": "From the Blue Ridge Parkway at Milepost 37.6 (Irish Gap), turn west onto VA-603 (Irish Creek Rd) and drive 4.6 mi down the hollow past National Forest boundaries toward the Panther Run / No. 1 Cash Mine workings (37.84944, -79.16417). Park only at verified public USFS pullouts along VA-603 and check parcel boundaries on Outland Maps before walking National Forest slopes along Panther Run.",
+        "notes": "Heavy cassiterite crystals spotted in 1883 sparked a rare eastern tin boom with WWI stamp mills and bunkhouses until low ore shut it down in 1919. Rockhounds still walk public Panther Run USFS ground inspecting quartz-muscovite dump piles.",
+        "gearTips": "Offline parcel map (private inholdings border USFS land along VA-603), sturdy boots, hand lens for checking surface tailings (leave historic ruins intact), and headlamp.",
+        "secondaryCoords": "",
+        "warning": "Private timber lots mix tightly with GWNF—do not trespass on posted land or enter collapsing adits.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1211,
+          37.8264
+        ]
+      },
+      "properties": {
+        "id": "va-ag-18-spy-rock-granite-dome",
+        "order": 18,
+        "title": "Spy Rock Granite Dome (Montebello)",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "OVERLOOK",
+        "categoryLabel": "360° Granite Dome Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "3,960-ft bare granite dome in George Washington NF • 360-degree Priest & Three Ridges vistas • Sheltered pine-meadow tent pads below",
+        "directions": "From the Blue Ridge Parkway at Milepost 27.2 (Tye River Gap), take VA-56 West 3.0 mi toward Montebello, turn right onto VA-688 (Fish Hatchery Lane), and drive 0.5 mi past the Montebello Fish Hatchery to the National Forest hikers' gravel lot on the right. Hike uphill 1.6 mi on the old gravel road and Appalachian Trail, then take the blue-blazed Spy Rock Spur 0.2 mi up a short rock scramble onto the bare granite dome (37.82640, -79.12110).",
+        "notes": "Confederate scouts watched the valley from this 3,960-ft granite slab, and today a 3.5-mi round-trip hike hands you unbroken 360-degree views of The Priest and Three Ridges. Camp in the sheltered pine meadow 200 yards below and climb up at dusk.",
+        "gearTips": "Headlamp for sunrise or sunset descents, windproof layer, grippy boots for the final granite scramble, and extra water (the meadow spring slows to a trickle in dry summers).",
+        "secondaryCoords": "",
+        "warning": "Exposed bare granite with steep drop-offs and high lightning risk; never park on hatchery drives.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.1989,
+          37.7535
+        ]
+      },
+      "properties": {
+        "id": "va-ag-19-cole-mountain-appalachian-bald",
+        "order": 19,
+        "title": "Cole Mountain (Cold Mountain) Grassy Bald",
+        "region": "Shenandoah Backcountry & Blue Ridge Waterfalls",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Highland Bald Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "4,018-ft wind-swept Appalachian grassy bald crossed by the AT • Open views of Mount Pleasant, Bald Knob, and the Blue Ridge Parkway • Exposed stargazing ridge and July blueberry slopes",
+        "directions": "From Buena Vista, drive east on US-60 for 11.4 mi to Long Mountain Wayside (or exit the Blue Ridge Parkway at Milepost 45.6 onto US-60 East for 3.9 mi), turn left onto VA-634 (Coffeytown Rd) for 2.1 mi, then turn left onto steep gravel Wiggins Spring Rd (VA-755 / FS 51) for 2.8 mi to the Hog Camp Gap / AT gravel lot (37.75970, -79.19530). Hike northbound on the AT 1.5 mi up onto the open grassy dome of Cole Mountain (37.75350, -79.19890).",
+        "notes": "Cleared for 1800s highland cattle and kept open by USFS volunteers, Cole Mountain breaks out of dark woods onto a mile-wide AT grassy bald. Pair it with Mount Pleasant for a 6-mi loop, and graze wild blueberries on the south slope in late July.",
+        "gearTips": "Freestanding wind-rated tent (strong gusts sweep the bald overnight), 3L water (no water on the crest), warm layers, and higher-clearance vehicle for washboarded Wiggins Spring Rd.",
+        "secondaryCoords": "Hog Camp Gap / Wiggins Spring Parking: 37.75970, -79.19530",
+        "warning": "Treeless bald offers zero lightning shelter; steep gravel Wiggins Spring Rd turns icy in winter.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.94686,
+          36.86472
+        ]
+      },
+      "properties": {
+        "id": "va-ag-20-the-channels-sandstone-labyrinth",
+        "order": 20,
+        "title": "The Channels Sandstone Slot-Canyon Labyrinth",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "400-Million-Year-Old Slot Maze",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "20-acre maze of 20-ft-deep sandstone slot corridors atop 4,208-ft Middle Knob • Fractured by Ice Age permafrost frost-wedging along Clinch Mountain • 1930s fire-tower cabin perched above the rock maze",
+        "directions": "From Abingdon (I-81 Exit 17), take US-19 North for 9.5 mi, turn right onto VA-80 North (Hayters Gap Rd) for 6.9 mi up Clinch Mountain, and pull into the 10-car Hayters Gap / Channels State Forest gravel lot on the left at the crest (36.82879, -81.96254). Hike 3.2 mi northeast up the wide Brumley Mountain / Fire Road trail to the old lookout cabin, then drop directly into the 20-acre sandstone slot maze (36.86472, -81.94686).",
+        "notes": "Ice Age frost-wedging cracked thick Middle Knob sandstone into a 20-acre maze of 20-ft-deep corridors where snow lingers into May beside a 1930s fire-tower cabin. Beat the lot rush at dawn or hike the quieter 11-mi Brumley Gap route.",
+        "gearTips": "Headlamp for dark narrow rock squeezes, sticky-sole boots, 3L water for the 6.5-mi round-trip ridge climb, and light jacket (slot corridors run ~15°F cooler).",
+        "secondaryCoords": "Hayters Gap 10-Car Trailhead (VA-80): 36.82879, -81.96254",
+        "warning": "Strict 10-car Hayters Gap lot fills before 7:30 AM (VA-80 shoulder parking towed); use Brumley Gap if full.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.6547,
+          36.8269
+        ]
+      },
+      "properties": {
+        "id": "va-ag-21-devils-bathtub-scott-county",
+        "order": 21,
+        "title": "Devil's Bathtub Bedrock Cauldron",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Bedrock Gorge Swimming Hole",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "20-ft bedrock cauldron & natural rock chute • 13 creek fords up Devil's Fork Creek • Quiet 7.2-mi Jefferson NF coal-country loop",
+        "directions": "From Duffield on US-23, drive east on US-23/58 for 1.6 mi, turn left onto VA-65 North for 4.5 mi to Fort Blackmore, then turn left onto VA-619 North (Big Stoney Creek Rd) and wind 7.8 mi up the narrow valley to the signed Jefferson National Forest Devil's Fork Trailhead lot (36.81910, -82.62880). Hike upstream 1.7 mi on the yellow-blazed Devil's Fork Loop—crossing roughly a dozen rocky creek fords to reach the carved bedrock pool (36.82690, -82.65470).",
+        "notes": "Cold High Knob springs carve a swirling blue-green pothole straight into solid creek bedrock. Instead of turning back at the tub like everyone else, finish the full 7.2-mi Devil's Fork Loop for quiet ridge woods and mossy coal seams.",
+        "gearTips": "Water-draining trail runners or secure river sandals (feet get soaked across 13 crossings), dry bag, trekking poles, and offline GPS (no cell service in Scott County gorge).",
+        "secondaryCoords": "Devil's Fork Trailhead (VA-619): 36.81910, -82.62880",
+        "warning": "Flash-flood trap—skip during or after heavy rain when 13 fords strand hikers; no ledge jumping.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -83.44265,
+          36.66582
+        ]
+      },
+      "properties": {
+        "id": "va-ag-22-white-rocks-sand-cave",
+        "order": 22,
+        "title": "White Rocks Cliffs & Sand Cave Trail",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "OVERLOOK",
+        "categoryLabel": "Sheer Sandstone Cliffs & Cavern",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "500-ft white sandstone cliffs over Powell Valley • 1-mi spur to huge 250-ft Sand Cave alcove • Far-west Virginia tip past Detroit",
+        "directions": "From Jonesville in far Southwest Virginia, drive west on US-58 for 17.5 mi to Ewing, turn right onto VA-724 (Thomas Walker Rd) for 1.3 mi to Thomas Walker Civic Park, and park at the Cumberland Gap NHP Ewing Trailhead lot (36.65229, -83.43566). Climb the switchbacking Ewing Trail 3.2 mi (1,700 ft gain) to the Ridge Trail, then bear right 0.6 mi to the White Rocks cliff crest (36.66582, -83.44265)—and add 1.0 mi left along the crest to reach Sand Cave.",
+        "notes": "Spotted 20 miles away by Wilderness Road wagons, 3,451-ft White Rocks overlooks Powell Valley further west than Detroit. Take the 1-mi Ridge Trail spur across the KY line into Sand Cave—a 250-ft-wide sandstone alcove floored in soft sand.",
+        "gearTips": "3L water for the steep 1,700-ft climb, headlamp for Sand Cave's back corners, trekking poles, and spare socks (fine sandstone dust works into everything inside the cave).",
+        "secondaryCoords": "Ewing Trailhead (Thomas Walker Park): 36.65229, -83.43566 | Sand Cave (just over KY ridge line): 36.66746, -83.45908",
+        "warning": "Unfenced 500-ft sheer drops along White Rocks cliff edge; remote far-west Lee County with weak cell.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.28919,
+          37.28126
+        ]
+      },
+      "properties": {
+        "id": "va-ag-23-breaks-gorge-towers-overlook",
+        "order": 23,
+        "title": "Breaks Gorge — Towers & Lovers Leap Overlook",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "OVERLOOK",
+        "categoryLabel": "1,600-Foot Canyon Rim Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "1,600-ft Russell Fork canyon ('The Towers') • October dam-release Class V whitewater • Steep sandstone-overhang canyon trails",
+        "directions": "From Haysi in Dickenson County, take VA-80 North for 7.6 mi along Pine Mountain to the Breaks Interstate Park entrance on the VA/KY line. Follow the park rim road 2.4 mi past the Visitor Center to the Lovers Leap / Stateline Overlook pullout (37.28166, -82.28803), then walk out on the rocky rim trail overlooking The Towers and the Russell Fork horseshoe bend (37.28126, -82.28919).",
+        "notes": "Russell Fork sawed a 1,600-ft trench through Pine Mountain here, where October Flannagan Dam releases fire up Class V kayaking. Hike the steep Geological and Cold Spring trails to stand directly beneath massive sandstone overhangs.",
+        "gearTips": "Binoculars for watching October Class V whitewater kayakers and winter golden eagles, sturdy boots for rocky canyon trails, and headlamp for sunrise mist.",
+        "secondaryCoords": "Rim Pullout Parking: 37.28166, -82.28803",
+        "warning": "1,000+ ft vertical cliffs with fractured sandstone—stay behind guardrails; small park entry fee.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.44975,
+          36.92038
+        ]
+      },
+      "properties": {
+        "id": "va-ag-24-guest-river-gorge-swede-tunnel",
+        "order": 24,
+        "title": "Guest River Gorge & 1922 Swede Railroad Tunnel",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Rail Gorge & Tunnel",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "1922 coal rail trail cut through sandstone bluffs • Unlit hand-blasted Swede Railroad Tunnel • Class IV Guest River rapids (11.8 mi RT)",
+        "directions": "From Coeburn on US-58A, take VA-72 South for 3.6 mi down toward the Guest River, turn right onto gravel Forest Road 701 (Guest River Gorge Rd) right after the bridge, and drive 0.5 mi to the Jefferson National Forest Flatwoods / Guest River Trailhead lot (36.93698, -82.46554). Hike or gravel-bike 2.2 mi southeast downstream along the stone-walled rail bed to the dark mouth of Swede Tunnel (36.92038, -82.44975).",
+        "notes": "Scandinavian crews blasted this Wise County coal line through 300-million-year-old sandstone cliffs in 1922 right over Class IV rapids. Pack a light for unlit Swede Tunnel (watch spring freeze-thaw rockfall) and ride 3.5 mi past to the Clinch River confluence.",
+        "gearTips": "Gravel or mountain bike (turns the 11.8-mi round-trip rail bed into an easy cruise), strong headlamp for unlit Swede Tunnel, and rain shell for tunnel seepage.",
+        "secondaryCoords": "Flatwoods / Guest River Gorge Trailhead (FR 701): 36.93698, -82.46554",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.46311,
+          36.87495
+        ]
+      },
+      "properties": {
+        "id": "va-ag-25-little-stony-falls-gorge",
+        "order": 25,
+        "title": "Little Stony Falls Hanging Gorge",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "WATERFALL",
+        "categoryLabel": "Canyon Waterfall Trio",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "Three sandstone falls incl. 24-ft Lower Falls • Old 1910 narrow-gauge logging railroad grade • Hanging boulder grotto & hemlock gorge",
+        "directions": "From Coeburn, drive south on VA-72 for 4.2 mi toward Dungannon, turn right onto VA-664 (Hanging Rock Rd) / gravel Forest Road 701, and climb roughly 4.4 mi to the upper Jefferson National Forest Little Stony Trailhead lot (36.86958, -82.46343)—or hike 2.9 mi uphill from the lower Hanging Rock Recreation Area off VA-72. Walk 0.45 mi downstream past Upper and Middle Falls to the Lower Falls grotto (36.87495, -82.46311).",
+        "notes": "Little Stony drops through hemlock hollows and big hanging boulders along an old 1910 logging-trestle grade. The upper lot reaches all three falls under a mile, while lower Hanging Rock adds a canyon climb—late May brings rosebay rhododendron (slick wet bridges).",
+        "gearTips": "Lugged hiking boots for slick wet boardwalks and sandstone roots, camera tripod, and offline map for Forest Road 701.",
+        "secondaryCoords": "FR 701 Upper Trailhead: 36.86958, -82.46343",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.34149,
+          37.09817
+        ]
+      },
+      "properties": {
+        "id": "va-ag-26-burkes-garden-crater-valley",
+        "order": 26,
+        "title": "Burke's Garden ('God's Thumbprint' Valley)",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Collapsed Anticline Bowl Valley",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "10-mi bowl valley at 3,100 ft ('God's Thumbprint') • Ringed by 4,200-ft ridge with one road gap • Quiet Amish farm roads & AT overlook",
+        "directions": "From Tazewell, drive east on US-19/460 for 3.8 mi, turn right onto VA-61 East for 3.6 mi, then turn right onto narrow, twisting VA-623 South (Burke's Garden Rd). Climb 5.8 mi over Garden Mountain on tight hairpin switchbacks and drop into the bowl valley of Burke's Garden (37.09817, -81.34149). Hike the Appalachian Trail at the north rim gap (Chestnut Ridge) for an elevated look across the whole basin.",
+        "notes": "Looking like a meteor crater from space, Virginia's highest valley (3,100 ft) is a collapsed limestone anticline George Vanderbilt failed to buy for Biltmore. Ride the flat 14-mi valley loop past Amish farms (watch blind bends for horse buggies and fog on VA-623).",
+        "gearTips": "Gravel bike for the quiet 14-mi dirt-and-paved valley ring road, cash for Amish bakery stands, and binoculars for winter golden eagles along the rim.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0516,
+          37.6355
+        ]
+      },
+      "properties": {
+        "id": "va-ag-27-potts-mountain-jeep-trail",
+        "order": 27,
+        "title": "Potts Mountain Jeep Trail (FS 5036 Overland)",
+        "region": "George Washington & Jefferson NF / Mount Rogers",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Technical 4x4 Overland Trail",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 27",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Technical USFS rock crawl on 3,700-ft ridge • 7 mi of limestone ledges & off-camber ruts • Quiet ridgetop truck camps on VA/WV line",
+        "directions": "From New Castle on VA-311 in Craig County, drive north on VA-615 (Craig Creek Rd) for 1.8 mi, turn left onto VA-611 / VA-617 (Barbours Creek / Pines Campground corridor near 37.51345, -80.10961), and follow FS 176 / Potts Mountain Rd to the signed southern start of Potts Mountain Jeep Trail (FS 5036) near 37.63550, -80.05160. Run the 14.8-mi corridor (7 mi of sustained boulder gardens, ledges, and mud holes) only in built high-clearance 4x4 rigs with a second vehicle.",
+        "notes": "FS 5036 is genuine East Coast rock crawling, not a gravel stroll—stepped limestone ledges, off-camber ruts, and tight rhododendron tunnels along the VA/WV line chew up stock differentials. Built rigs score empty dispersed ridge camps.",
+        "gearTips": "Street-legal lifted 4x4 with 33+ inch M/T or A/T tires, skid plates, rock sliders, winch, snatch strap, tire deflator and compressor, full spare, and offline topo (no cell service).",
+        "secondaryCoords": "Pines Campground / Southern Approach (Craig County): 37.51345, -80.10961",
+        "warning": "Open Apr 1–early Jan only (winter mud closure); built 4x4s only—never run solo without a winch.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.05194,
+          36.95889
+        ]
+      },
+      "properties": {
+        "id": "va-ag-28-pinnacle-big-cedar-creek",
+        "order": 28,
+        "title": "The Pinnacle & Big Cedar Creek Gorge",
+        "region": "Southwest, Breaks & Clinch Mountain",
+        "category": "SCENIC",
+        "categoryLabel": "Dolomite Spire & Suspension Bridge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "400-ft knife-edge dolomite spire above Big Cedar Creek and the Clinch River • Swinging pedestrian suspension bridge crossing the limestone gorge • Big Falls cascade and rare freshwater mussel shoals",
+        "directions": "From Lebanon on US-19, drive north on US-19 for 5.2 mi, turn left onto VA-82 West (Cleveland Rd) for 0.4 mi, then turn right onto narrow paved State Park Rd (SR 721) and drive 1.9 mi to the Virginia DCR Pinnacle Natural Area Preserve gravel lot (36.95321, -82.05504). Hike 0.5 mi to the overlooks facing the 400-ft dolomite fin (36.95889, -82.05194), then descend 0.7 mi down steep stone steps to cross the swinging suspension bridge to Big Falls.",
+        "notes": "A razor-backed 400-ft dolomite blade towers right where Big Cedar Creek meets the Clinch—one of North America's richest native mussel rivers. Cross the swinging footbridge and come in April when wildflowers carpet the limestone talus.",
+        "gearTips": "Sturdy hiking boots for steep limestone steps, wide-angle lens for the spire and suspension bridge, and binoculars for river otters along the Clinch.",
+        "secondaryCoords": "SR 721 Preserve Trailhead Parking: 36.95321, -82.05504",
+        "warning": "Unguarded sheer dolomite cliffs and slick Big Falls ledges; wading prohibited to protect rare mussels.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.89312,
+          37.70795
+        ]
+      },
+      "properties": {
+        "id": "va-ag-29-roaring-run-iron-furnace",
+        "order": 29,
+        "title": "Roaring Run 1832 Iron Furnace & Gorge Falls",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Antebellum Iron Furnace & Falls",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "1832 dry-stacked stone cold-blast iron furnace beside Roaring Run • 25-ft gorge waterfall and old surface iron-ore pits 0.8 mi upstream • Blue-green glassy furnace slag scattered along the creek bank",
+        "directions": "From Eagle Rock on US-220 (between Roanoke and Clifton Forge), turn west onto VA-615 (Craigs Creek Rd) for 5.8 mi, then turn right onto VA-621 (Roaring Run Rd) and drive 1.2 mi to the Jefferson National Forest Roaring Run Day Use lot (37.70722, -79.89333). Walk 100 yards to the stone iron stack (37.70795, -79.89312), then hike the 1.6-mi loop past cascades and old ore trenches to Roaring Run Falls.",
+        "notes": "From 1832 to 1854 this cold-blast stone stack burned an acre of hardwood charcoal a day smelting ridge ore (stay off the unmortared walls). Hike Creekside Trail to 25-ft Roaring Run Falls and return via Woodland Trail past hand-dug ore benches and glassy blue slag.",
+        "gearTips": "Sturdy boots for mossy gorge footbridges, camera, and fly rod for stocked and native trout in Roaring Run.",
+        "secondaryCoords": "Day Use Trailhead Parking: 37.70722, -79.89333",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.05561,
+          37.57957
+        ]
+      },
+      "properties": {
+        "id": "va-ag-30-fenwick-mines-ghost-village",
+        "order": 30,
+        "title": "Fenwick Mines Ghost Village & Ore Wetlands",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1890s Iron Mining Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "1896–1924 iron town reclaimed by beaver marsh • Concrete ore washers & narrow-gauge grades • Quiet Mill Creek boardwalk & side falls",
+        "directions": "From New Castle on VA-311, take VA-615 North (Craig Creek Rd) for 5.0 mi, then turn left onto narrow gravel Forest Service Road 685 (Fenwick Mines Rd) and follow it 0.8 mi into Jefferson National Forest to the Fenwick Mines Recreation Area lot (37.56917, -80.05444). Hike the 2.2-mi Mill Creek & Fenwick Nature loop north into the old mining hollow (37.57957, -80.05561) past beaver-flooded ore ponds, concrete piers, and a mossy side waterfall.",
+        "notes": "Low Moor Iron ran a 500-worker mining village and narrow-gauge rail line here until 1924, when beavers flooded the settling ponds into orchid-and-heron wetlands. Stroll the quiet Mill Creek boardwalk and waterfall loop (stay on trail away from old ore pits).",
+        "gearTips": "Waterproof boots for marshy boardwalk sections, binoculars for herons and beavers at dusk, and offline GPS map (no cell coverage in Craig Creek valley).",
+        "secondaryCoords": "Fenwick Mines Rec Area Parking (FS 685): 37.56917, -80.05444",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.63557,
+          38.55762
+        ]
+      },
+      "properties": {
+        "id": "va-ag-31-catherine-furnace-massanutten",
+        "order": 31,
+        "title": "Catherine Furnace (1836 Civil War Iron Stack)",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1836 Limestone Blast Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 31",
+        "accessLevel": "Open / Public",
+        "highlights": "35-ft hand-cut limestone charcoal blast furnace along Cub Run • Smelted pig iron for Confederate ordnance before Union troops burned it in 1864 • Gravel Crisman Hollow corridor linking to Duncan Knob",
+        "directions": "From New Market (I-81 Exit 264), take US-211 East 4.2 mi over New Market Gap, turn right onto VA-675 (Crisman Hollow Rd / FS 274) right past the crest, and drive 2.8 mi south on the gravel National Forest road to the signed Catherine Furnace pullout on the right (38.55762, -78.63557). Walk 50 yards into the hemlocks to the stone furnace stack and adjacent slag piles.",
+        "notes": "Opened in 1836, torched by Sheridan's troops in 1864, and rebuilt until 1903, this 35-ft limestone furnace still stands behind protective fencing along Cub Run. Spot glassy blue-green slag in the creek bed, then pair with the 3-mi hike up Duncan Knob.",
+        "gearTips": "Camera, headlamp to look into the arched masonry tuyeres from outside the fence, and higher-clearance car if continuing south on gravel Crisman Hollow Rd toward Luray.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.60658,
+          37.42776
+        ]
+      },
+      "properties": {
+        "id": "va-ag-32-sharp-top-b25-bomber-wreckage",
+        "order": 32,
+        "title": "Sharp Top Mountain 1943 WWII B-25D Bomber Wreckage",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Plane Crash Wreckage",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "1943 WWII B-25D wing, fuselage & radial engine • Memorial plaque honoring five fallen airmen • Steep off-trail bushwhack off Buzzard's Roost",
+        "directions": "From the Blue Ridge Parkway at Milepost 86.0 (Peaks of Otter, near Bedford), park at the Sharp Top Trailhead lot across from the Camp Store (37.44337, -79.60955). Climb the stone-stair Sharp Top Trail ~1.1 mi to the Buzzard's Roost spur, head west on Buzzard's Roost, and follow faint, steep unblazed traces dropping ~0.4 mi down the southern boulder flank to the aluminum wreckage and memorial plaque (37.42776, -79.60658).",
+        "notes": "On Feb 2, 1943, an Army B-25D bomber struck Sharp Top's slope at 3,100 ft, killing all five crewmen. Unlike picked-clean crash sites elsewhere, a riveted wing section, fuselage framing, and radial engine remain beside a boulder memorial plaque.",
+        "gearTips": "Offline GPS track (no blazes or official signs past Buzzard's Roost), lugged boots with ankle support for steep leaf-covered talus, trekking poles, and leather gloves.",
+        "secondaryCoords": "Sharp Top Trailhead Parking (BRP MP 86): 37.44337, -79.60955",
+        "warning": "Protected WWII war grave—disturbing any metal is a federal crime; steep talus holds summer snakes.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.35056,
+          38.57667
+        ]
+      },
+      "properties": {
+        "id": "va-ag-33-cabin-branch-pyrite-mine",
+        "order": 33,
+        "title": "Cabin Branch Pyrite Mine Ruins (Quantico Creek)",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1889–1920 Abandoned Sulfur Mine",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "1889–1920 pyrite mine crusher pads & rail grades • Once pulled sulfur ore 1,000 ft underground • Quiet Quantico Creek woods hike",
+        "directions": "From Dumfries (I-95 Exit 150B), drive west on VA-234 (Dumfries Rd) for 0.6 mi, turn right into Prince William Forest Park on Park Entrance Rd, and continue 2.2 mi to Pine Grove Picnic Area / Parking Lot #1. Hike the Pyrite Mine Trail and North Valley Trail 1.9 mi down to Quantico Creek to reach the concrete crusher foundations, capped shaft markers, and rail-spur masonry of Cabin Branch Mine (38.57667, -77.35056).",
+        "notes": "From 1889 to 1920 Cabin Branch was Virginia's second-largest pyrite mine, railing sulfur ore to Potomac barges for WWI gunpowder until flooding closed it. A 1995 cleanup restored Quantico Creek, leaving concrete crusher pads along quiet woods trails (stay on trail).",
+        "gearTips": "NPS park entry pass, sturdy hiking shoes, permethrin tick spray (heavy Piedmont ticks April–October), and flashlight for inspecting masonry culverts.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.34946,
+          36.81143
+        ]
+      },
+      "properties": {
+        "id": "va-ag-34-rock-castle-gorge-ruins",
+        "order": 34,
+        "title": "Rock Castle Gorge Hollow Ruins & Loop",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Hollow Ruins & Backcountry Loop",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 34",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "10.8-mi loop through a vacated 1930s hollow • Stone cabin chimneys & CCC camp remains • Breezy 3,572-ft Rocky Knob & creek camps",
+        "directions": "From Floyd, drive south on VA-8 for 8.5 mi to the Blue Ridge Parkway, turn south (right) on the Parkway for 3.6 mi to Milepost 168.8 (Rock Castle Gorge Overlook, 36.81215, -80.34595)—or start from the lower trailhead off VA-8 / VA-726 (Rock Castle Gorge Rd) near Woolwine. Drop into the gorge on the blue-blazed Rock Castle Gorge Trail past old homestead stone chimneys to the primitive backcountry campground (36.81143, -80.34946).",
+        "notes": "Named for weathering quartz crystals, this vacated 1930s Parkway hollow preserves stone chimneys, cellar holes, and old apple trees. Hike counter-clockwise to cross breezy 3,572-ft Rocky Knob first and drop into the shaded valley on the return.",
+        "gearTips": "Free NPS backcountry permit (register at Rocky Knob Visitor Center or Recreation.gov) for overnight camping, water filter, trekking poles for the 1,500-ft climb, and bear-hang kit.",
+        "secondaryCoords": "Blue Ridge Parkway MP 168.8 Overlook: 36.81215, -80.34595",
+        "warning": "Zero cell service inside the deep hollow and active black bears at camp; strenuous 10.8-mi full loop.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.47694,
+          36.79583
+        ]
+      },
+      "properties": {
+        "id": "va-ag-35-buffalo-mountain-serpentine-dome",
+        "order": 35,
+        "title": "Buffalo Mountain Rare Serpentine Dome",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "OVERLOOK",
+        "categoryLabel": "Rare Endemic Rock Summit",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "3,971-ft treeless magnesium-rich rock dome above Floyd County • Home to 13 globally rare plant and insect species • Open 360-degree views spanning Mount Rogers, Pilot Mountain, and the Blue Ridge",
+        "directions": "From Willis on US-221 in Floyd County, take VA-799 South (Moles Rd) for 4.3 mi, turn right onto gravel VA-727 (Buffalo Mountain Rd) for 2.6 mi, then follow signed gravel VA-726 / access track 1.4 mi uphill to the small Virginia DCR Buffalo Mountain Natural Area Preserve lot. Hike 1.0 mi steeply up the rocky switchback trail onto the open bedrock summit (36.79583, -80.47694).",
+        "notes": "Magnesium-rich serpentine rock and steady wind keep trees off this 3,971-ft dome, creating an alpine-like pocket for 13 globally rare species and a clean 360-degree horizon. Keep boots strictly on bare rock paths so rare sedges survive.",
+        "gearTips": "Windproof jacket (gusts rip across the open dome), sturdy boots for steep gravel ruts, binoculars, and AWD or decent ground clearance for washboarded VA-727.",
+        "secondaryCoords": "",
+        "warning": "No pets, camping, or off-trail walking in this Natural Area Preserve; zero shelter in lightning.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.0883,
+          36.7854
+        ]
+      },
+      "properties": {
+        "id": "va-ag-36-fairy-stone-staurolite-rockhounding",
+        "order": 36,
+        "title": "Fairy Stone Staurolite Creek & Iron Pits",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "SCENIC",
+        "categoryLabel": "Natural Crystal Rockhounding",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 36",
+        "accessLevel": "Open / Public",
+        "highlights": "Legal public surface hunt for cross-shaped 'fairy stones' • Weathered mica schist & 1800s iron pits • Trails overlooking Philpott Reservoir",
+        "directions": "From Stuart on US-58, take VA-8 North for 7.8 mi, turn right onto VA-57 East (Fairystone Park Hwy) for 6.5 mi past Fairy Stone State Park's main gate, and pull into the signed public Fairy Stone Hunt Site lot next to the white Fairy Stone Pit Stop station (10705 Fairystone Park Hwy, Bassett; 36.78540, -80.08830, just east of VA-346). Walk up the reddish mica-schist hillside to surface-collect staurolite crystals, then pair it with Stuart's Knob Loop's 1800s iron pits inside the state park (36.78458, -80.08282).",
+        "notes": "Metamorphic pressure twinned staurolite crystals here into natural 60° and 90° crosses weathering loose out of mica schist. Go after rain with a water squirt bottle to spot dark-brown crosses fast—hand surface collecting only at the signed VA-57/346 hunt site.",
+        "gearTips": "Squirt bottle of water for rinsing surface crystals (no shovels, picks, or digging tools allowed), kneeling pad, small collection tin, and tick spray.",
+        "secondaryCoords": "Fairy Stone State Park / Stuart's Knob Vicinity: 36.78458, -80.08282",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.15754,
+          38.34862
+        ]
+      },
+      "properties": {
+        "id": "va-ag-37-caledon-boyds-hole-fossil-cliffs",
+        "order": 37,
+        "title": "Caledon — Boyd's Hole Fossil Shark Tooth Cliffs",
+        "region": "Piedmont, James River & Historic Iron Furnaces",
+        "category": "SCENIC",
+        "categoryLabel": "Miocene Fossil Beach & Sanctuary",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "Hike-in Potomac River gravel beach eroding 15-million-year-old Miocene shark teeth • Old-growth tulip-poplar woods and dense East Coast bald eagle roosts • Primitive hike-in and paddle-in Potomac campsites",
+        "directions": "From Fredericksburg, drive east on VA-3 for 15.8 mi, turn left onto VA-218 East (Caledon Rd) for 8.5 mi into Caledon State Park (11617 Caledon Rd; Visitor Center lot at 38.34102, -77.15581). Pay the $5 VA State Park parking fee and hike or gravel-bike 1.7 mi down Boyd's Hole Trail (trailhead 38.34862, -77.15754) through old-growth hardwoods to the tidal gravel beach and Miocene clay bluffs on the Potomac River.",
+        "notes": "A 1659 plantation spared long enough to keep old-growth eagle-roost hardwoods and 15-million-year-old Potomac fossil beds. Comb the low-tide gravel line for glossy black shark teeth, and book a primitive riverside camp for dawn beach walks.",
+        "gearTips": "Polarized sunglasses and mesh scoop for low-tide gravel bars (surface collecting only; never dig into cliffs), tide chart, binoculars for eagles, and strong tick spray.",
+        "secondaryCoords": "Caledon Visitor Center Parking: 38.34102, -77.15581",
+        "warning": "Never dig into or stand beneath unstable clay cliffs (landslide hazard); check Visitor Center fossil rules.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.47028,
+          36.60228
+        ]
+      },
+      "properties": {
+        "id": "va-ag-38-lake-drummond-washington-ditch",
+        "order": 38,
+        "title": "Lake Drummond & Washington Ditch (Dismal Swamp)",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Blackwater Peat Swamp & Lake",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "3,100-acre tea-colored natural peat lake • 4.5-mi straight dike surveyed by Washington (1763) • Bald cypress, black bears & Maroon refuge",
+        "directions": "From Suffolk, drive south on VA-642 (White Marsh Rd) for 5.0 mi, then turn left onto gravel Washington Ditch Rd at the Great Dismal Swamp National Wildlife Refuge gate (3076 White Marsh Rd; trailhead lot at 36.61930, -76.55980). Bike or hike 4.5 mi straight southeast along the canal dike to the wooden viewing pier on Lake Drummond (36.60228, -76.47028).",
+        "notes": "One of Virginia's two natural lakes, peat-stained Lake Drummond filled colonial ship water casks because its acidic water stayed sweet at sea. For two centuries, freedom-seeking Maroon communities lived off-grid on sandy islands deep in these woods.",
+        "gearTips": "Gravel or mountain bike (9 miles round-trip on flat dirt), strong DEET and head-net (yellow flies and mosquitoes are brutal May–September), binoculars, and plenty of water.",
+        "secondaryCoords": "Washington Ditch Trailhead Gate: 36.61930, -76.55980",
+        "warning": "Zero cell deep in the swamp; watch gravel dikes for sunning rattlesnakes, cottonmouths, and bears.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8841,
+          36.5876
+        ]
+      },
+      "properties": {
+        "id": "va-ag-39-false-cape-wash-woods",
+        "order": 39,
+        "title": "False Cape & Wash Woods Ghost Town Beach Camps",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Roadless Barrier Island & Ghost Town",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 39",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "6 miles of roadless Atlantic beach reached only by foot, bike, or boat • Vanished 1900s Wash Woods village—church steeple base and wooded cemetery • 12 primitive oceanfront and bayfront tent sites",
+        "directions": "From Virginia Beach, drive south on Sandbridge Rd (VA-629) and Sandpiper Rd to the dead end at Back Bay National Wildlife Refuge (4005 Sandpiper Rd). Park at the refuge lot, then bike or backpack 4.2 mi south along the refuge's closed dirt dikes (or on hard low-tide sand Nov–Mar when interior dikes close for wintering waterfowl) into False Cape State Park (36.58760, -75.88410); continue 1.8 mi south on Cemetery Trail to the Wash Woods ruins.",
+        "notes": "Watermen built Wash Woods from shipwreck cedar before 1930s nor'easters buried the village, leaving a steeple base and wooded graveyard. Book one of 12 primitive campsites for six miles of empty deer-tracked beach just 20 mi south of VA Beach.",
+        "gearTips": "VA State Parks primitive camping reservation, wide-tire bike or backpack, 2 gallons drinking water (well pump water is heavy with iron), sand tent stakes, and serious bug protection.",
+        "secondaryCoords": "Wash Woods Cemetery Vicinity: 36.57120, -75.88150",
+        "warning": "Back Bay interior dikes close Nov 1–Mar 31 (beach stays open); zero public vehicles or on-site rescue.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9913,
+          37.1641
+        ]
+      },
+      "properties": {
+        "id": "va-ag-40-kiptopeke-concrete-ghost-fleet",
+        "order": 40,
+        "title": "Kiptopeke WWII Concrete Ghost Fleet",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Scuttled WWII Concrete Ships",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "Nine 366-ft WWII concrete ships scuttled in 1948 • Decaying hulls 400 yds off Chesapeake shore • Sea-kayak loop past pelicans & stripers",
+        "directions": "From the north toll plaza of the Chesapeake Bay Bridge-Tunnel on Virginia's Eastern Shore, drive north on US-13 for 3.6 mi, turn left onto VA-704 West (Kiptopeke Dr), and follow it 0.8 mi into Kiptopeke State Park. Launch a sea kayak from South Beach (or walk out on the fishing pier) to reach the concrete breakwater fleet sitting 400 yards offshore at 37.16410, -75.99130.",
+        "notes": "Poured from reinforced concrete during WWII steel shortages and scuttled in 1948 as a ferry breakwater, nine 366-ft freighters sit 400 yards offshore. Paddle around them past nesting brown pelicans, cormorants, and striped bass shoals.",
+        "gearTips": "Sea kayak or stable touring paddleboard, PFD, marine radio or phone in dry bag, tide and wind check (Bay chop builds fast), and telephoto lens.",
+        "secondaryCoords": "",
+        "warning": "Never climb on or enter the hulls—rusted rebar, rotten slabs, and Bay tidal currents are dangerous.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.9619,
+          37.1299
+        ]
+      },
+      "properties": {
+        "id": "va-ag-41-fort-john-custis-battery-winslow",
+        "order": 41,
+        "title": "Fort John Custis — WWII Battery Winslow Bunker",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII Coastal Artillery Bunker",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 41",
+        "accessLevel": "Open / Public",
+        "highlights": "1942 concrete bunker for 16-inch battleship guns • Cold War SAGE radar site at Wise Point • Major October monarch & raptor funnel",
+        "directions": "From the north end of the Chesapeake Bay Bridge-Tunnel on US-13, drive north 0.8 mi, turn right onto VA-600 (Seaside Rd) into Eastern Shore of Virginia National Wildlife Refuge, and park at the Visitor Center lot (37.13640, -75.96460). Walk 0.45 mi south-southeast on the Wildlife Trail to the concrete gun casemates, steel blast doors, and 16-inch naval shell display at Battery Winslow (37.12990, -75.96190).",
+        "notes": "Engineers buried this concrete bunker under an artificial pine hill in 1942 for two 16-inch battleship guns guarding Chesapeake Bay, later used as a Cold War SAGE radar site (exterior viewing only). Hit the deck next door in October for migrating monarchs and raptors.",
+        "gearTips": "Binoculars for fall raptor and monarch migration, tick spray for coastal scrub, and wide-angle lens for the heavy concrete casemates.",
+        "secondaryCoords": "Eastern Shore NWR Visitor Parking: 37.13640, -75.96460",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.0117,
+          37.3261
+        ]
+      },
+      "properties": {
+        "id": "va-ag-42-savage-neck-dunes",
+        "order": 42,
+        "title": "Savage Neck Dunes Natural Area Preserve",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "SCENIC",
+        "categoryLabel": "50-Foot Coastal Sand Dunes",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 42",
+        "accessLevel": "Open / Public",
+        "highlights": "50-ft bayside dunes on an undeveloped Bay mile • 1.4-mi maritime pine & pond walk • Threatened Northeastern Beach Tiger Beetle habitat",
+        "directions": "From Eastville on Virginia's Eastern Shore (US-13), turn west onto VA-634 (Savage Neck Dr) and follow the country lane 3.6 mi past Eastern Shore farms to the small Virginia DCR Natural Area Preserve gravel lot at road's end (37.32610, -76.01170). Hike the marked Dune Trail 1.4 mi through maritime pines out over the rolling sand ridges to the Chesapeake shoreline.",
+        "notes": "The 1.4-mi maritime pine walk keeps Virginia's tallest intact bayside dunes quiet even when Cape Charles is packed. Face west for clean Chesapeake sunsets, and scan damp low-tide sand in summer for threatened tiger beetles (no dogs/bikes; respect roped zones).",
+        "gearTips": "Sandals or shoes that shed deep hot sand, tick repellent for the pine trail, 2L water, and headlamp if staying past sunset.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6963,
+          37.6337
+        ]
+      },
+      "properties": {
+        "id": "va-ag-43-dragon-run-cypress-swamp",
+        "order": 43,
+        "title": "Dragon Run Cypress Swamp Paddle",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Blackwater Swamp Paddle",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 43",
+        "accessLevel": "Verify Land Access",
+        "highlights": "40 mi of undeveloped bald-cypress blackwater • Braided channels, knees & wild orchids • Top-ranked Chesapeake ecological corridor",
+        "directions": "From Saluda on US-17, drive west on VA-33 / US-17 Business to VA-602 (Wares Bridge Rd), or approach via VA-603 (Mascot Rd) in King & Queen / Middlesex County to the public Mascot Bridge / USGS gauge access area (37.63370, -76.69630). Most upper Dragon Run landings cross private conservation parcels—launch only at verified public state road bridges (Mascot / VA-603 or Wares Bridge / VA-602) or book a spring/fall guided paddle with Friends of Dragon Run.",
+        "notes": "Locals call this 40-mi blackwater maze 'The Dragon'—home to river otters, spotted turtles, warblers, and huge hollow cypresses. Paddle spring high water (Mar–May, Mascot gauge 2.5–4.5 ft) to clear beaver dams without endless pull-overs.",
+        "gearTips": "Short maneuverable plastic kayak (10–12 ft for tight cypress turns and pull-overs), dry bags, offline GPS breadcrumb map, and check USGS 01669520 Mascot gauge before driving.",
+        "secondaryCoords": "",
+        "warning": "Much of the bank is private—verify public bridge access; braided maze has zero cell and beaver logjams.",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.6199,
+          37.0348
+        ]
+      },
+      "properties": {
+        "id": "va-ag-44-fort-boykin-james-river-ghost-fleet",
+        "order": 44,
+        "title": "Fort Boykin Star Earthworks & Ghost Fleet View",
+        "region": "Eastern Shore, Dismal Swamp & Coastal Forts",
+        "category": "RUINS_MINE",
+        "categoryLabel": "1623 Star Fort & Ghost Fleet View",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 44",
+        "accessLevel": "Open / Public",
+        "highlights": "1623–Civil War seven-pointed earthen star fort on a James River bluff • Distant views across Burwell Bay toward the James River Reserve 'Ghost Fleet' • Miocene shell-marl beach below the ramparts",
+        "directions": "From Smithfield, drive north on VA-10 Bypass / VA-258 for 3.6 mi, turn right onto VA-673 (Battery Park Rd), then follow VA-674 (Morgarts Beach Rd) and VA-673 (Fort Boykin Trail) 4.1 mi out to the dead-end bluff at 7410 Fort Boykin Trail (37.03480, -76.61990). Walk straight into the grassy 15-ft Civil War earthwork ramparts and take the wooden bluff stairs down to the shell-strewn river shoreline.",
+        "notes": "First thrown up in 1623 against Spanish raiders and shelled by USS Monitor in 1862, Fort Boykin keeps sharp seven-pointed star earthworks on a quiet bluff (stay clear of undercut marl cliffs below). Bring binoculars to glass the James River Ghost Fleet across the bay.",
+        "gearTips": "Binoculars for scanning across the river toward the Reserve Fleet anchorage, sturdy shoes for bluff stairs, and bug spray in humid Tidewater summers.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (Virginia)",
+        "stateCode": "va"
+      }
+    }
+  ]
+}

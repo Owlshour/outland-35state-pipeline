@@ -1,0 +1,1150 @@
+{
+  "type": "FeatureCollection",
+  "name": "nj_adventure_guide",
+  "metadata": {
+    "title": "Outland New Jersey Adventure Guide",
+    "stateCode": "nj",
+    "pinCount": 39,
+    "source": "Outland Backcountry Research — New Jersey",
+    "regions": [
+      "Pine Barrens & Wharton",
+      "Delaware Water Gap & Kittatinny",
+      "Highlands, Ramapo & Iron Mines",
+      "Sourland, Watchung & Palisades",
+      "Sandy Hook & Cape May Coast"
+    ]
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.52182,
+          39.66151
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-01-harrisville-ghost-town-ruins",
+        "order": 1,
+        "title": "Harrisville Ghost Town & Paper Mill Ruins",
+        "region": "Pine Barrens & Wharton",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Ghost Town & Mill Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 1",
+        "accessLevel": "Open / Public",
+        "highlights": "Jersey ironstone walls of an 1850s Pine Barrens paper-mill company town • Flowing artesian well, hand-dug mill raceway, and tea-colored Oswego River • Swallowed by pitch pines after a catastrophic 1914 wildfire",
+        "directions": "From US-206 or the Garden State Parkway Exit 52 (New Gretna), take County Route 542 west and turn north onto County Route 679 (Chatsworth–Harrisville Road) roughly 4.5 mi deep into Wharton State Forest. Pull off into the sandy clearing right beside the Oswego River bridge and Harrisville Pond spillway (39.66151, -74.52182); the fenced ironstone mill walls and old raceway sit yards from the shoulder.",
+        "notes": "This 1850s Pine Barrens mill town made salt-hay paper before folding in the 1890s and burning in a 1914 wildfire. Wander sandy lanes past fenced ironstone walls (no climbing/digging; check ticks) to hear cedar water spilling over the dam.",
+        "gearTips": "Download offline Wharton State Forest maps (spotty cell service), permethrin-treated pants for heavy Pine Barrens ticks/chiggers, and high-clearance tires if venturing onto side sand tracks.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.51114,
+          39.68228
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-02-martha-furnace-ghost-town",
+        "order": 2,
+        "title": "Martha Furnace Ghost Town & Bog Iron Slag Banks",
+        "region": "Pine Barrens & Wharton",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Bog Iron Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 2",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "1793 bog-iron smelter village hidden deep along the cedar-stained Oswego River • Strewn banks of glassy cobalt-blue and emerald iron slag chunks • Zero-pavement Batona Trail and sugar-sand forest road approach",
+        "directions": "From Harrisville on County Route 679, hike or paddle 2.0 mi north along the Batona Trail beside the cedar-dark Oswego River, OR drive north on CR-679 toward Chatsworth and turn east onto unpaved Martha Furnace Rd / Calico Ridge sand tracks (strictly 4WD/high-clearance). Follow the rutted sugar-sand track to the wooden bridge clearing and fenced bog-iron furnace mound along the Oswego River (39.68228, -74.51114).",
+        "notes": "From 1793 to 1844, 400+ workers smelted local bog ore here into stoves and cannonballs until PA anthracite priced them out. Today an earthen furnace mound and cobalt-blue glassy slag chunks glimmer in white sand by the Oswego River.",
+        "gearTips": "True 4WD with recovery strap and air-down capability if driving sugar-sand roads; otherwise hike in from Harrisville via the Batona Trail with tick spray and plenty of water.",
+        "secondaryCoords": "Harrisville paved trailhead access: 39.66151, -74.52182",
+        "warning": "Deep sugar sand and deceptive puddles trap 2WD/AWD cars on Martha Furnace Rd; leave slag in place.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.58944,
+          39.80722
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-03-apple-pie-hill-fire-tower",
+        "order": 3,
+        "title": "Apple Pie Hill Fire Tower (Pinelands Crest)",
+        "region": "Pine Barrens & Wharton",
+        "category": "OVERLOOK",
+        "categoryLabel": "Fire Tower & Ridge",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 3",
+        "accessLevel": "Open / Public",
+        "highlights": "Highest natural crest in the Pine Barrens at 205 feet • 60-foot steel fire tower directly on the pink-blazed Batona Trail • Clear-day skyline views stretching from Philadelphia to Atlantic City",
+        "directions": "From US-206 in Tabernacle, turn east onto Carranza Road for 7.6 mi to the Carranza Memorial / Batona Campground parking area (39.77734, -74.63210). Hike 3.6 mi northeast along the sandy pink-blazed Batona Trail straight through pitch pines and scrub oak up the gradual rise to the fenced steel Apple Pie Hill Fire Tower clearing (39.80722, -74.58944).",
+        "notes": "At 205 ft, Apple Pie Hill clears a million flat acres of pitch pine from Philadelphia to Atlantic City. Foresters keep it fenced except on posted Open Tower Days, so pair a breezy 7-mi Batona Trail sand hike with a fall open-cab date.",
+        "gearTips": "Gaiters or high-top trail shoes to keep fine sugar sand out of socks, 2 liters of water (zero potable water along the sandy ridge), and heavy tick repellent.",
+        "secondaryCoords": "Carranza Memorial / Batona Trailhead parking: 39.77734, -74.63210",
+        "warning": "Tower climbing is prohibited outside Open Tower Days; sandy side tracks off Carranza Rd need 4WD.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6321,
+          39.77734
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-04-carranza-memorial-sugar-sand",
+        "order": 4,
+        "title": "Carranza Memorial & Wharton Sugar-Sand Crossroads",
+        "region": "Pine Barrens & Wharton",
+        "category": "SCENIC",
+        "categoryLabel": "Backcountry Monument",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 4",
+        "accessLevel": "Open / Public",
+        "highlights": "12-foot Aztec-carved limestone obelisk marking a 1928 Mexican aviator's crash site in the pines • Trailhead junction for Wharton's deep-sand backcountry road network • Directly across from primitive Batona Camp",
+        "directions": "From US-206 in Tabernacle (south of Vincentown), turn southeast onto Carranza Road and drive 7.6 mi past Indian Mills as smooth asphalt gives way to narrow weathered pavement winding deep into Wharton State Forest. Pull into the sandy clearing on the right where the stone Carranza Memorial stands directly across from the entrance to Batona Campground (39.77734, -74.63210).",
+        "notes": "Mexican aviator Emilio Carranza crashed here in a midnight 1928 thunderstorm flying home from New York; Mexican schoolchildren raised pennies for the carved obelisk. Easy paved drive—just skip deep-sand side cuts without true 4WD.",
+        "gearTips": "Download offline Wharton motorized/trail maps before leaving Route 206; pack mosquito and tick repellent if exploring Batona Trail spurs from the memorial.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.6746,
+          39.6902
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-05-mullica-river-wilderness-camp",
+        "order": 5,
+        "title": "Mullica River Wilderness Backcountry Camp",
+        "region": "Pine Barrens & Wharton",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Hike / Paddle-In Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 5",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Car-free Pine Barrens wilderness campground reachable only on foot or by canoe • Cedar-stained river landing under white cedars and sandy pitch pine bluffs • Dark night skies miles from highway glare",
+        "directions": "Reserve a backcountry permit online via camping.nj.gov, then drive US-206 to the Atsion Ranger Station (7.3 mi north of US-30 in Hammonton) to check in and park. Hike 4.5 mi east along the yellow-blazed Mullica River Trail to the riverfront campsites (39.69020, -74.67460), or launch a canoe/kayak at Atsion Lake Spillway (39.73977, -74.72543) for a winding 4-hour paddle downstream.",
+        "notes": "Reachable only on foot or canoe, this car-free white-cedar camp offers spaced sand pads, a hand pump, and dark skies. Go in spring or October for crisp mornings, beaver slaps at dusk, and zero summer biting flies.",
+        "gearTips": "NJ State Park campsite permit (required in advance), water filter even for hand-pump water, dry bags if canoeing around submerged cedar logs, and permethrin tick treatment.",
+        "secondaryCoords": "Atsion Lake Spillway canoe put-in: 39.73977, -74.72543",
+        "warning": "Advance NJDEP permit required; dry spells trigger strict fire bans and cedar strainers hazard paddlers.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.44157,
+          39.8879
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-06-brooksbrae-brick-factory-ruins",
+        "order": 6,
+        "title": "Brooksbrae Terracotta Brick Factory Ruins",
+        "region": "Pine Barrens & Wharton",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Abandoned Kiln Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 6",
+        "accessLevel": "Open / Public",
+        "highlights": "Graffiti-covered 1906 concrete foundations and brick kilns back inside Pasadena WMA • Parallels the abandoned Raritan & Delaware Bay Railroad grade • Classic Pine Barrens industrial ruins",
+        "directions": "Stay strictly on paved roads—approach via County Route 539 and turn onto Pasadena–Woodmanse Road in Manchester/Woodland Township (do NOT follow GPS down sandy Railroad Avenue). Park cleanly on the road shoulder where spray-painted markers appear on the asphalt and roadside pines (39.88991, -74.44147), cross the old railroad bed, and walk 0.2 mi northwest through the pines straight into the concrete kiln ruins.",
+        "notes": "Built in 1906 to fire terracotta bricks from local swamp clay, Brooksbrae burned in Pinelands wildfires and shut down by 1916. Thick concrete walls, arched kiln tunnels, and engine mounts still stand painted bright deep in the pines.",
+        "gearTips": "Heavy-soled boots for broken brick shards and hidden glass, offline maps, and bright blaze orange during active NJ Wildlife Management Area hunting seasons.",
+        "secondaryCoords": "Pasadena-Woodmanse Rd shoulder pulloff: 39.88921, -74.44010",
+        "warning": "Skip 2WD shortcuts on sandy Railroad Ave (cars bog down); watch open cisterns, broken walls, and WMA hunters.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.37061,
+          39.74642
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-07-west-plains-pygmy-pine-forest",
+        "order": 7,
+        "title": "West Plains Pygmy Pine Forest (Warren Grove)",
+        "region": "Pine Barrens & Wharton",
+        "category": "SCENIC",
+        "categoryLabel": "Dwarf Bonsai Forest",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 7",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "Globally rare 12,000-acre dwarf forest of 100-year-old pitch pines standing only 4 feet tall • Wide open sightlines across miniature rolling hills • Shaped by centuries of frequent Pinelands wildfires",
+        "directions": "From NJ-72 in Ocean County (west of Barnegat), turn south onto County Route 539 and drive 6.0 mi south to the Bombing Range Road / Warren Grove Air Range access turnoff (39.70031, -74.36842). Drive roughly 1.0 mi down the sandy gravel road to clearings and intersecting public pinelands tracks outside the fenced military range boundary to walk through the waist-high miniature forest.",
+        "notes": "Poor quartz soil and centuries of intense wildfires sculpted a rare 12,000-acre dwarf forest of 100-year-old pitch pines barely shoulder high. You can look miles across the miniature canopy from flat sand while Air Guard jets roar overhead.",
+        "gearTips": "High-clearance 4WD for sandy side spurs, sun hat and sunscreen (zero overhead shade in a 4-foot forest), and offline Pinelands boundary map so you never cross onto restricted range land.",
+        "secondaryCoords": "CR-539 / Bombing Range Road turnoff: 39.70031, -74.36842",
+        "warning": "Borders active Warren Grove bombing range—obey military signs; soft sand off the main gravel road.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.89603,
+          39.62651
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-08-blue-hole-winslow-wma",
+        "order": 8,
+        "title": "The Blue Hole of Winslow WMA",
+        "region": "Pine Barrens & Wharton",
+        "category": "SCENIC",
+        "categoryLabel": "Spring Sinkhole Pond",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 8",
+        "accessLevel": "Open / Public",
+        "highlights": "Circular, vivid blue spring-fed pool back in scrub oak woods • Tied to South Jersey Pine Barrens and Jersey Devil folklore • Quiet sandy trail near the Great Egg Harbor River",
+        "directions": "From US-322 (Black Horse Pike) near Williamstown, turn north onto Piney Hollow Road and drive 0.9 mi to the dirt Winslow Wildlife Management Area entrance clearing on the left beside the public archery range (39.61992, -74.89661). Park at the outer clearing (skip driving deeper ruts) and hike roughly 0.9 mi north along the sandy WMA access road toward the Great Egg Harbor River bottomlands to find the turquoise-blue basin.",
+        "notes": "While nearby Pinelands ponds run root-beer brown with tannins, cold aquifer springs keep the Blue Hole glowing robin's-egg blue over white quartz sand. Go on a sunny mid-morning when high light makes the water pop against dark oaks.",
+        "gearTips": "Park at the outer lot and hike on foot unless driving high-clearance 4WD; bring tick repellent, polarized sunglasses for viewing the clear spring floor, and blaze orange during hunting seasons.",
+        "secondaryCoords": "Piney Hollow Road WMA trailhead clearing: 39.61992, -74.89661",
+        "warning": "Swimming prohibited (cold thermal drops/silt); active shooting range nearby and sand traps 2WD cars.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.07322,
+          41.00291
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-09-sunfish-pond-glacial-tarn",
+        "order": 9,
+        "title": "Sunfish Pond Glacial Mountaintop Tarn",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "SCENIC",
+        "categoryLabel": "Glacial Tarn & Ridge",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 9",
+        "accessLevel": "Open / Public",
+        "highlights": "44-acre glacial lake sitting atop the 1,375-foot Kittatinny Ridge • Ringed by white-quartz boulders, lowbush blueberries, and the Appalachian Trail • National Natural Landmark saved from a 1960s hydro-dam proposal",
+        "directions": "Take I-80 West to the final New Jersey exit (Exit 1, Dunnfield / Worthington State Forest) and pull into the Dunnfield Creek Trailhead lot (40.97182, -75.12561). Hike 3.7 mi northeast along the rocky Dunnfield Creek Trail (green blazes) or parallel Appalachian Trail (white blazes) climbing steady hemlock cascades straight up to the rocky boulder shoreline of Sunfish Pond; return via Douglas Trail for a 9-mile loop.",
+        "notes": "Carved by glaciers 12,000 years ago atop Kittatinny Ridge, this clear acidic tarn was saved from a 1960s dam plan by hikers. Ringed by white quartz boulders and laurel—scan shoreline ledges for wild lowbush blueberries in late July.",
+        "gearTips": "Sturdy ankle-supporting boots (Kittatinny quartzite rocks eat soft sneakers), 2–3 liters of water, and arrive before 7:30 AM on weekends since the Dunnfield I-80 lot fills early.",
+        "secondaryCoords": "Dunnfield Creek / I-80 parking lot: 40.97182, -75.12561",
+        "warning": "No swimming, fires, or camping within 0.25 mi of the pond; active black bears patrol the AT ridge.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.11139,
+          40.96917
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-10-mount-tammany-red-dot-overlook",
+        "order": 10,
+        "title": "Mount Tammany Red Dot Cliff Overlook",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "OVERLOOK",
+        "categoryLabel": "Gorge Cliff Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 10",
+        "accessLevel": "Open / Public",
+        "highlights": "1,200-foot sheer quartzite cliff facing straight across the Delaware Water Gap at Mount Minsi • Steep, relentless 1.2-mile rocky climb up the Red Dot Trail • Loops back past mossy Dunnfield Creek pools",
+        "directions": "Take I-80 West to the Dunnfield / Worthington State Forest exit right before the Delaware River toll bridge and park at the Dunnfield Creek lot (40.97182, -75.12561). Pick up the Red Dot Trail at the west end of the lot, climb 1.2 steep rocky miles gaining 1,200 feet to the cliffside summit ledges (40.96917, -75.11139), then loop down the gentler Blue-blazed Pahaquarry Trail to splash through Dunnfield Creek.",
+        "notes": "The red-blazed ridge climbs 1,200 rocky feet onto tilted quartzite slabs facing Mount Minsi across the Delaware Water Gap. Start at dawn midweek to skip crowds, or go in late October when migrating hawks glide right past the ledges.",
+        "gearTips": "High-traction hiking boots, trekking poles to save knees on the rocky Blue Trail descent, 2 liters of water, and microspikes in winter when trail runoff turns to blue glaze ice.",
+        "secondaryCoords": "Dunnfield Creek / I-80 trailhead lot: 40.97182, -75.12561",
+        "warning": "I-80 shoulder parking is towed immediately (arrive early); steep cliff ledges and summer rattlesnakes.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.88974,
+          41.13703
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-11-buttermilk-falls-crater-lake",
+        "order": 11,
+        "title": "Buttermilk Falls & Crater Lake Backcountry Climb",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "WATERFALL",
+        "categoryLabel": "Tallest NJ Waterfall",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 11",
+        "accessLevel": "Open / Public",
+        "highlights": "New Jersey's tallest waterfall dropping ~85 to 130 feet down stepped Kittatinny shale • Steep timber stairs climb beside the falls toward the Appalachian Trail • Connects to glacial Crater Lake high on the ridge",
+        "directions": "From US-206 near Branchville/Stokes State Forest, turn west onto Struble Road (watch for seasonal park detours), follow to the Walpack Cemetery four-way intersection, and turn onto unpaved Mountain Road directly to the small gravel lot right at the base of Buttermilk Falls (41.13745, -74.88907). Climb the steep stairs and follow the blue-blazed Buttermilk Falls Trail 1.4 mi uphill to intersect the Appalachian Trail and quiet glacial Crater Lake.",
+        "notes": "Don't stop at the roadside deck—push up the steep 1.4-mi ravine trail climbing 900 vertical feet onto the Kittatinny crest to quiet, spruce-ringed Crater Lake. NJ's tallest waterfall runs fullest in April and May after spring rains.",
+        "gearTips": "Grippy boots for steep wet steps and rocky ridge trails, offline maps (zero cell service in Walpack Valley), and check NPS DWGNRA road alerts before driving unpaved Mountain Road.",
+        "secondaryCoords": "Crater Lake ridge tarn: 41.10940, -74.89580",
+        "warning": "Rough, unpaved Mountain Rd closes in winter/spring (check NPS alerts); slick stairs and zero cell signal.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.98906,
+          41.06161
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-12-van-campens-glen-waterfalls",
+        "order": 12,
+        "title": "Van Campens Glen Waterfalls & Hemlock Ravine",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "WATERFALL",
+        "categoryLabel": "Ravine Waterfalls",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 12",
+        "accessLevel": "Open / Public",
+        "highlights": "Cool hemlock-and-rhododendron gorge with twin waterfalls and clear pools • Mossy bedrock slides along Van Campens Brook • Right off historic Old Mine Road south of Millbrook Village",
+        "directions": "From I-80 Exit 1 in NJ, bear right onto River Rd / historic Old Mine Rd and drive 9.6 mi north through Worthington State Forest and DWGNRA to the signed Van Campens Glen lower trailhead lot on the right (41.05811, -74.99766). Hike 0.8 mi upstream along the yellow-blazed ravine trail past Lower Falls directly to the main hemlock-shaded Van Campens Falls grotto (41.06161, -74.98906).",
+        "notes": "Shaded under tall hemlocks and rosebay rhododendrons, Van Campens Glen runs 10 degrees cooler than the valley on July afternoons as twin falls spill over dark shale. Easy pairing with Millbrook Village or Pahaquarry along Old Mine Rd.",
+        "gearTips": "Waterproof lugged hiking shoes for muddy roots and slick mossy rocks along the ravine edge; arrive early on weekends since the small Old Mine Road lot fills fast.",
+        "secondaryCoords": "Old Mine Rd Lower Trailhead lot: 41.05811, -74.99766",
+        "warning": "No swimming or waterfall climbing; Old Mine Rd has winter closures and bridge delays—check NPS alerts.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.88028,
+          41.15889
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-13-walpack-center-ghost-town",
+        "order": 13,
+        "title": "Walpack Center Ghost Town (Tocks Island Valley)",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Dam-Threatened Ghost Town",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 13",
+        "accessLevel": "Open / Public",
+        "highlights": "1850s farm village emptied in the 1960s for the cancelled Tocks Island Dam • Empty wooden church, post office, schoolhouse, and weathered barns • Surrounded by quiet fields and Flat Brook trout water",
+        "directions": "From US-206 at Tuttle's Corner in Sussex County, turn west onto County Route 560 toward Layton, turn south onto County Route 615 (Walpack–Flatbrook Road) past Peters Valley, and wind 5.5 mi down the quiet Flat Brook Valley directly into the preserved quiet crossroads of Walpack Center (41.15889, -74.88028). Park neatly near the Methodist Church or historic schoolhouse.",
+        "notes": "Condemned in the 1960s for the cancelled Tocks Island Dam, Walpack shrank to under a dozen residents, leaving a white church, old post office, and quiet lanes. Stick to public roads and exteriors (zero cell service) along Flat Brook.",
+        "gearTips": "Camera for misty autumn morning barn photography, fly rod if fishing the famed Big Flat Brook nearby, and download offline maps since Walpack Valley is a cellular dead zone.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.02742,
+          41.03803
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-14-pahaquarry-copper-mines",
+        "order": 14,
+        "title": "Pahaquarry Copper Mines & Coppermine Trail",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Copper Mine Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 14",
+        "accessLevel": "Open / Public",
+        "highlights": "17th-century Dutch colonial and 1900s copper mine workings along Mine Brook • Concrete mill foundations, iron ore-car relics, and gated mine adits • Steep backcountry climb up Coppermine Trail to the Appalachian Trail",
+        "directions": "From I-80 Exit 1, drive roughly 7.0 mi north along Old Mine Road through Worthington State Forest into DWGNRA; because the old trailhead lot directly at Coppermine Trail (41.03803, -75.02742) is barricaded, park legally at the nearby Poxono Boat Launch lot 0.35 mi north (41.04002, -75.02266) and walk carefully back along the shoulder to the red-blazed Coppermine Trail heading uphill into the ruins.",
+        "notes": "Tied to early Dutch settlers along Old Mine Rd, Pahaquarry boomed in 1901–1911 with a concrete crushing mill and red-sandstone drifts. Follow Mine Brook past mill walls and rusted ore chutes to gated portals before climbing Kaiser Ridge.",
+        "gearTips": "Sturdy hiking boots for steep rocky footing along Mine Brook, headlamp for peering safely through exterior grates, and offline map.",
+        "secondaryCoords": "Legal Poxono Boat Launch parking: 41.04002, -75.02266",
+        "warning": "Never enter gated mine adits (collapse/protected bats); check NPS Old Mine Rd alerts and park at Poxono.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.97245,
+          41.04758
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-15-catfish-fire-tower-kittatinny",
+        "order": 15,
+        "title": "Catfish Fire Tower & Rattlesnake Swamp Ridge",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "OVERLOOK",
+        "categoryLabel": "Appalachian Ridge Tower",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 15",
+        "accessLevel": "Open / Public",
+        "highlights": "60-foot steel fire tower right on the rocky Appalachian Trail ridge • Bi-state views across the Delaware River Valley into the Poconos • Loops cleanly through backcountry Rattlesnake Swamp",
+        "directions": "From I-80 Exit 12 (Hope/Blairstown), take CR-521 north through Blairstown and follow signs toward Millbrook Village / Mohican Outdoor Center along Millbrook Road. Park at the designated gravel pullout where the white-blazed Appalachian Trail crosses Millbrook Road (41.05802, -74.96425) and hike 1.2 mi south up the rocky ridge directly to the Catfish Fire Tower clearing (41.04758, -74.97245); extend via Rattlesnake Swamp Trail for a 4.9-mile loop.",
+        "notes": "Perched at 1,558 ft along the wildest stretch of NJ's AT, Catfish Fire Tower keeps its top cab locked unmanned, but open steel stairs clear the scrub oaks for sweeping sunset views west over Pennsylvania's Pocono Plateau.",
+        "gearTips": "Lugged boots for sharp Kittatinny ridge rock, windproof jacket for the exposed steel stairs, and binoculars for autumn hawk-watching.",
+        "secondaryCoords": "Millbrook Road AT crossing parking: 41.05802, -74.96425",
+        "warning": "Stay off the tower in lightning, high wind, or ice; active black bears and rattlesnakes along the swamp.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.85959,
+          41.15728
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-16-tillman-ravine-natural-area",
+        "order": 16,
+        "title": "Tillman Ravine Natural Area & The Teacup",
+        "region": "Delaware Water Gap & Kittatinny",
+        "category": "WATERFALL",
+        "categoryLabel": "Hemlock Gorge & Cascades",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 16",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "Cool hemlock gorge on the western flank of Kittatinny Mountain • Disappearing subterranean stream section and eroded 'Teacup' rock basin • 1.3-mile loop trail through 525 protected acres in Stokes State Forest",
+        "directions": "From US-206 near Branchville in Sussex County, turn west onto Struble Road or County Route 560 into Stokes State Forest, following brown park signs onto Dimon Road down to the Tillman Ravine Natural Area lower parking lot (41.15728, -74.85959). Follow the well-marked 1.3-mile ravine loop trail down into the shaded mossy gorge past the stepped cascades, wooden bridges, and eroded sandstone Teacup rock basin.",
+        "notes": "Cold air settles under hemlocks and mossy boulder jams so thick Tillman Brook vanishes underground before resurfacing below the 'Teacup' basin. April snowmelt feeds lively cascades, while late June brings bright rhododendron bloom.",
+        "gearTips": "Waterproof grippy boots for damp roots and mossy stone stairs, tripod for dark gorge water shots, and check Stokes SF winter road dates before driving Dimon Road.",
+        "secondaryCoords": "",
+        "warning": "Dimon and Struble Rd gates close roughly Dec 15–Apr 15 (walk-in only); stay on marked Natural Area trails.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.4611,
+          40.9608
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-17-splitrock-iron-furnace-reservoir",
+        "order": 17,
+        "title": "Splitrock Iron Furnace & Reservoir Gorge",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Historic Blast Furnace",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 17",
+        "accessLevel": "Open / Public",
+        "highlights": "Intact 1862 pyramid-shaped stone iron blast furnace in the Highlands • Unpaved Split Rock Road skirting cliff-lined Splitrock Reservoir • Connects straight into the rugged 11-mile reservoir loop",
+        "directions": "From I-80 Exit 37 (Rockaway/Hibernia), drive north on Green Pond Road (CR-513) roughly 4.5 mi through Marcella, turn right onto Lyonsville Road, then left onto Split Rock Road as it turns into narrow, bumpy dirt skirting Splitrock Reservoir. Park at the hikers' lot just east of the earthen reservoir dam and hike roughly 0.4 mi along the rocky Splitrock Furnace / Four Birds connector path straight to the massive 32-foot dry-stone furnace stack (40.96092, -74.46098).",
+        "notes": "Built in 1862 to smelt local magnetite ore, this pyramid-shaped stone blast furnace still stands nearly intact with arched tuyeres below the dam—don't climb the dry stack, and watch icy winter ruts on dirt Split Rock Rd.",
+        "gearTips": "Sturdy boots for rocky Highlands trails, decent clearance for potholed dirt Split Rock Road, and flashlight to examine the interior brick furnace hearth without climbing inside.",
+        "secondaryCoords": "Splitrock Reservoir dam hiker lot: 40.96315, -74.45890",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.49222,
+          40.94694
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-18-hibernia-mine-bat-cave-wildcat",
+        "order": 18,
+        "title": "Hibernia Mine 'Bat Cave' & Wildcat Ridge Hawkwatch",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Gated Iron Mine & Ridge",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 18",
+        "accessLevel": "Open / Public",
+        "highlights": "Massive 19th-century magnetite iron mine drift housing NJ's largest endangered bat colony • Public wooden observation deck overlooking the dark rock-cut adit • Loops up Wildcat Ridge to rocky hawkwatch overlooks and mine pits",
+        "directions": "From I-80 Exit 37 (Hibernia/Rockaway), head north on Green Pond Rd (CR-513) ~3.5 mi, turn right onto Lower Hibernia Rd, and park at the signed Wildcat Ridge Wildlife Management Area gravel lot (40.94473, -74.49293). Follow the white-blazed Wildcat Ridge Trail east past mossy stone ore-rail walls directly to the fenced wooden observation platform facing the dark rock-cut tunnel mouth of Hibernia Mine (40.94694, -74.49222).",
+        "notes": "Driven thousands of feet into gneiss during the 1800s iron boom, Hibernia Mine now shelters tens of thousands of little brown and endangered Indiana bats. Wait quietly on the deck at late-summer dusk to watch them pour out.",
+        "gearTips": "Binoculars for dusk bat emergence and fall raptors, sturdy boots for sharp Highlands granite, and blaze orange during active WMA hunting seasons.",
+        "secondaryCoords": "Wildcat Ridge WMA Lower Hibernia parking: 40.94473, -74.49293",
+        "warning": "Stay strictly behind the deck fence—protected bat mine with shaft-collapse risk; wear orange in hunting season.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.26376,
+          41.04235
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-19-van-slyke-castle-ruins-ramapo",
+        "order": 19,
+        "title": "Van Slyke Castle Ruins (Foxcroft) & Water Tower",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Hilltop Castle Ruins",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 19",
+        "accessLevel": "Open / Public",
+        "highlights": "Stone walls, fireplaces, and tall cylindrical water tower of a 1910 mountaintop mansion • Clear-day NYC skyline and Wanaque Reservoir overlooks • Connects via ridge trails to Ramapo Lake",
+        "directions": "From I-287 Exit 57 (Skyline Dr in Oakland), drive 1.5 mi uphill west on Skyline Dr past the lower Ramapo Lake lot to the Ramapo Mountain State Forest Upper Parking Lot on the left at 265 Skyline Dr (41.04738, -74.25127). Cross Skyline Dr and hike the white-blazed Castle Loop Trail 1.5 mi uphill past Ramapo Lake and mossy carriage roads onto Castle Point (41.04235, -74.26376).",
+        "notes": "Built as the hilltop estate 'Foxcroft' in 1910 and burned in 1959, heavy stone chimneys, an empty pool, and a tall water tower sit on bare granite ledges looking 25 miles to Manhattan. Late afternoon lights up Wanaque Reservoir below.",
+        "gearTips": "Trail runners or hiking boots for rocky granite pitches, headlamp if staying for sunset over Wanaque Reservoir, and camera.",
+        "secondaryCoords": "Skyline Drive Upper Parking Lot: 41.04738, -74.25127",
+        "warning": "Unstable masonry and open cisterns—stay off walls and the fenced tower; Skyline Dr lots fill fast weekends.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.32776,
+          41.06087
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-20-wyanokie-high-point-roomy-mine",
+        "order": 20,
+        "title": "Wyanokie High Point & Roomy Iron Mine",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "OVERLOOK",
+        "categoryLabel": "360° Peak & Iron Mine",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 20",
+        "accessLevel": "Open / Public",
+        "highlights": "360-degree bare granite summit overlooking Wanaque Reservoir and the Manhattan skyline • Accessible 1800s Roomy Iron Mine adit set along Blue Mine Brook • Rugged 4.5-mile Norvin Green loop",
+        "directions": "From I-287 Exit 55 (Wanaque/Ringwood), follow CR-511 north, turn west onto Westbrook Rd, then left onto Snake Den Rd to the outer gravel hiker lot at The New Weis Center, 150 Snake Den Rd, Ringwood (41.06984, -74.32179). Follow the Blue/Yellow Highlands trails past Chikahoki Falls and climb steep bare granite slabs to Wyanokie High Point (41.06087, -74.32776), looping back on the Orange Mine Trail past the open horizontal drift of Roomy Mine (41.06370, -74.32140).",
+        "notes": "One rugged 4.5-mi Norvin Green loop links mossy Chikahoki Falls, the hand-drilled 1800s drift at Roomy Mine, and a bare 360-degree summit facing Manhattan. Pack a Trail Conference map—Norvin Green's blazed junctions tangle fast.",
+        "gearTips": "High-traction boots for steep bare granite slabs, small flashlight to inspect the entrance of Roomy Mine without venturing deep, and offline NY-NJTC Norvin Green map.",
+        "secondaryCoords": "New Weis Center parking: 41.06984, -74.32179 | Roomy Mine: 41.06370, -74.32140",
+        "warning": "No parking on Snake Den Rd (use Weis Center lot); never push deep inside unstable Roomy Mine shafts.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.30921,
+          41.14102
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-21-long-pond-ironworks-furnaces",
+        "order": 21,
+        "title": "Long Pond Ironworks Stone Blast Furnaces",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Colonial Ironworks Village",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 21",
+        "accessLevel": "Open / Public",
+        "highlights": "Three 18th-and-19th-century stone iron blast furnaces standing beside Wanaque River rapids • Rusted 20-foot iron waterwheels, casting house arches, and deserted company houses • Forged cannon shot and chains for the American Revolution",
+        "directions": "From I-287 Exit 55, drive 11 mi north on County Route 511 (Ringwood Ave / Greenwood Lake Turnpike) past Wanaque Reservoir and Monksville Reservoir into Hewitt (West Milford). Turn right at the signed Long Pond Ironworks State Park historic entrance directly beside the river gorge (41.14102, -74.30921) and walk the dirt carriage path across the old iron bridge right into the furnace complex.",
+        "notes": "Started in 1766 and expanded by Cooper & Hewitt, Long Pond preserves three stone blast furnaces, brick arches, and rusted 20-ft waterwheels beside Wanaque River rapids. Keep outside fences and hike north on the yellow trail for mine trenches.",
+        "gearTips": "Sturdy walking shoes for uneven slag roads and steep mine-pit footpaths, plus wide-angle lens for capturing the giant stone arches framed by autumn maples.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.39474,
+          41.13899
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-22-terrace-pond-bearfort-ridge",
+        "order": 22,
+        "title": "Terrace Pond Glacial Tarn (Bearfort Ridge)",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "SCENIC",
+        "categoryLabel": "Cliff-Ringed Glacial Tarn",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 22",
+        "accessLevel": "Open / Public",
+        "highlights": "Clear, deep glacial pond ringed by pink-quartz conglomerate cliffs • Rugged puddingstone ridge scrambles on Wawayanda's Bearfort Mountain • Sharp autumn foliage reflections off the cliff-walled water",
+        "directions": "From NJ-23 near Newfoundland/Oak Ridge, turn north onto Clinton Rd in West Milford and drive ~6.8 mi north to the Terrace Pond North/West gravel pullout (41.14017, -74.39273; or park earlier at P7 at 41.09682, -74.40741 for a longer 4.5-mi Bearfort Ridge approach). Hike the blue-blazed Terrace Pond trails across pink-quartz puddingstone slabs straight to the cliff-rimmed glacial shoreline (41.13899, -74.39474).",
+        "notes": "At 1,380 ft atop Bearfort Ridge, Terrace Pond brings miniature Shawangunks vibes—pink puddingstone cliffs plunging straight into clear glacial water lined with pitch pines. Walk the high eastern rim loop for sharp fall reflections.",
+        "gearTips": "Sticky-soled hiking boots for angled conglomerate rock scrambles, 2 liters of water, and offline Wawayanda/Bearfort trail map (trail junctions multiply near the pond).",
+        "secondaryCoords": "Clinton Rd Terrace Pond North pullout: 41.14017, -74.39273 | Clinton Rd P7 lot: 41.09682, -74.40741",
+        "warning": "Swimming and cliff jumping are strictly illegal and patrolled after drownings; active bear habitat.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.44515,
+          41.2136
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-23-stairway-to-heaven-pinwheel-vista",
+        "order": 23,
+        "title": "Stairway to Heaven & Pinwheel Vista (Wawayanda)",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "OVERLOOK",
+        "categoryLabel": "AT Ridge Vista & Boardwalk",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 23",
+        "accessLevel": "Open / Public",
+        "highlights": "Mile-long elevated timber Pochuck Boardwalk and suspension bridge across open marsh • Steep stone 'Stairway to Heaven' quartzite climb up Wawayanda Mountain • Wide Vernon Valley overlook at Pinwheel Vista",
+        "directions": "From NJ-23 north, take CR-515 north, turn left onto Vernon Crossing Road (CR-644), then right onto County Route 517 south to the Appalachian Trail / Pochuck Boardwalk gravel lot near 893 CR-517, Glenwood (41.23473, -74.48087; closer lower lot at NJ-94: 41.21931, -74.45504). Walk across the boardwalk, suspension bridge, and cow-pasture stiles, then grind 900 vertical feet straight up the stone slabs of the white-blazed AT to Pinwheel Vista (41.21360, -74.44515).",
+        "notes": "Start early from Route 517 to cross the misty mile-long Pochuck marsh boardwalk while herons hunt, then grind 900 rock-stepped feet up Stairway to Heaven to Pinwheel Vista for wide Vernon Valley views toward High Point.",
+        "gearTips": "Lugged boots for relentless rocky climbs, 2 liters of water (zero reliable springs along the upper climb), and arrive before 8:00 AM on summer weekends before lots overflow.",
+        "secondaryCoords": "Route 517 Pochuck parking: 41.23473, -74.48087 | Route 94 lot: 41.21931, -74.45504",
+        "warning": "No parking on Route 94 shoulders (heavily towed); respect pasture fences and watch wet rock steps.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9111,
+          40.92147
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-24-ghost-lake-fairy-hole-jenny-jump",
+        "order": 24,
+        "title": "Ghost Lake & Fairy Hole Rock Shelter (Jenny Jump)",
+        "region": "Highlands, Ramapo & Iron Mines",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Lake, Cave & Backcountry Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 24",
+        "accessLevel": "Open / Public",
+        "highlights": "Mist-prone Ghost Lake sitting right off Shades of Death Road • Natural Lenni Lenape limestone rock shelter 'Fairy Hole' up the shoreline bluff • Primitive hilltop campsites and ridge trails in Jenny Jump State Forest",
+        "directions": "From I-80 Exit 12 (Hope/Blairstown), take CR-521 south 1.2 mi into Hope, turn left onto CR-519, then right onto Shiloh Rd bending directly into winding Shades of Death Rd. Pull into the gravel Jenny Jump State Forest lot right beside Ghost Lake (40.92147, -74.91110); follow the shoreline path north and climb the short unmarked rocky spur uphill to the shadowed Lenape overhang of Fairy Hole.",
+        "notes": "Park in the forest lot off curving Shades of Death Rd to catch dawn mist rising off Ghost Lake's sunken stumps. Up the north bluff sits Fairy Hole, a Lenape limestone rock shelter; store food safely if camping up on the ridge.",
+        "gearTips": "Waterproof boots for boggy lakeshore edges, headlamp for inspecting the shadowed Fairy Hole overhang, and canoe/kayak if paddling Ghost Lake's silent coves.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.90471,
+          40.99062
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-25-giant-stairs-peanut-leap-palisades",
+        "order": 25,
+        "title": "Giant Stairs Boulder Scramble & Peanut Leap Cascade",
+        "region": "Sourland, Watchung & Palisades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Technical Boulder Scramble",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 25",
+        "accessLevel": "Open / Public",
+        "highlights": "1-mile hand-over-foot scramble across house-sized basalt talus boulders beside the Hudson River • 25-foot Peanut Leap Cascade pouring off the NY/NJ border cliff • 500-foot sheer volcanic Palisades cliffs overhead",
+        "directions": "Drive north on the Palisades Interstate Parkway past Exit 2 to the unnumbered State Line Lookout exit in Alpine and park in the cliff-top lot (40.98852, -73.90881). Follow the aqua-blazed Long Path north to the NY/NJ border monument, descend the steep stone cliff stairs to the Hudson shoreline past Peanut Leap Cascade (40.99301, -73.90302), then scramble south across the white-blazed Giant Stairs talus field before climbing the steep Blue/White Forest View Trail back to the plateau.",
+        "notes": "Barely 15 miles from Midtown Manhattan, this 3.8-mi loop puts you hands-and-feet across house-sized basalt talus below 500-ft Palisades cliffs. Go after spring rain for Peanut Leap Cascade, plus a flat walk to the 1929 stone watchtower.",
+        "gearTips": "Sticky-soled hiking boots or approach shoes (never sneakers), grippy fingerless gloves if preferred for coarse rock, and 2 liters of water for the steep Forest View climb out.",
+        "secondaryCoords": "State Line Lookout parking: 40.98852, -73.90881 | Peanut Leap Cascade: 40.99301, -73.90302 | Stone Castle Tower: 40.98076, -73.90943",
+        "warning": "Technical boulder scramble—skip when wet or icy, leave dogs home, and watch for cliff-base rockfall.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.7411,
+          39.413
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-26-estell-manor-wwi-munitions-artesian-well",
+        "order": 26,
+        "title": "Estell Manor WWI Munitions Ruins & Artesian Well",
+        "region": "Pine Barrens & Wharton",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWI Ruins & Artesian Well",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 26",
+        "accessLevel": "Open / Public",
+        "highlights": "Crumbling 1918 concrete shell-loading bunkers and powerhouses of the WWI Bethlehem Loading Company • Continuously flowing 200-foot deep Pinelands artesian well pipe along Artesian Well Road • 1.8-mile elevated swamp boardwalk weaving through Atlantic white cedars",
+        "directions": "From Mays Landing, drive south on NJ-50 roughly 3.5 mi past Estell Manor Park's main entrance (or ~1.0 mi north of the main entrance at 109 NJ-50) and turn east onto unpaved Artesian Well Rd (39.41260, -74.74240). Follow Artesian Well Rd to the gravel clearing and constantly flowing artesian well pipe (39.41300, -74.74110), then hike the Swamp Trail boardwalk and WWI Historic Loop past concrete detonator vaults, brick smokestack bases, and old rail grades toward the South River.",
+        "notes": "Built fast in 1918 to load WWI shells and abandoned at the Armistice, Estell Manor's concrete blast walls sit beside an easy 1.8-mi white-cedar boardwalk. Stop on Artesian Well Rd to see the cold aquifer gushing non-stop (posted non-potable).",
+        "gearTips": "Permethrin-treated pants for fierce Pinelands ticks and chiggers, waterproof boots for muddy spur paths off the boardwalk, and flashlight for peering into exterior concrete bays.",
+        "secondaryCoords": "NJ-50 / Artesian Well Rd turnoff: 39.41260, -74.74240 | WWI Bethlehem Marker: 39.40670, -74.74080",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.38694,
+          40.68139
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-27-feltville-deserted-village-watchung",
+        "order": 27,
+        "title": "Feltville — Deserted Village of Watchung Reservation",
+        "region": "Sourland, Watchung & Palisades",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Deserted Mill Village",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 27",
+        "accessLevel": "Open / Public",
+        "highlights": "1845 deserted paper-mill village hidden inside a forested Watchung gorge • Ten weathered Victorian cottages, church/general store, and 18th-century hillside cemetery • Trail loop past old copper prospecting trenches and Lake Surprise",
+        "directions": "From I-78 Exit 43 (Berkeley Heights/Watchung), follow Diamond Hill Road south, turn left onto Glenside Avenue roughly 1.5 mi, and turn right onto Cataract Hollow Road directly into the Deserted Village parking lot at 9 Cataract Hollow Road, Berkeley Heights (40.68139, -74.38694). Walk the quiet dirt lane lined with 19th-century cottages and follow the white-blazed History Trail past the old Willcocks Cemetery and Blue Brook gorge.",
+        "notes": "Founded in 1845 as a mill town and briefly an 1880s resort, Feltville stays calm just 20 miles from Newark—exteriors only outside tour hours. Walk uphill to the cedar graveyard, then drop into Blue Brook's colonial copper trenches.",
+        "gearTips": "Walking shoes or trail boots if looping past Blue Brook and Lake Surprise; foggy weekday mornings keep the dirt lane nearly empty.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.22306,
+          40.31944
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-28-big-brook-shark-tooth-fossil-creek",
+        "order": 28,
+        "title": "Big Brook Cretaceous Shark-Tooth Fossil Creek",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Fossil Creek Wading",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 28",
+        "accessLevel": "Open / Public",
+        "highlights": "Free public creek-bed sifting for genuine 70-million-year-old Late Cretaceous goblin shark teeth • Real belemnites, extinct oyster shells, sawfish rostrals, and rare mosasaur bones washing out of coastal marl • Pure hands-dirty backcountry rockhounding",
+        "directions": "From NJ-18 or US-9 in Marlboro Township (Monmouth County), follow County Route 520 (Newman Springs Rd) to Boundary Rd and turn into the legal Monmouth County Park System lot at Big Brook Park Activity Center, 80 Boundary Rd, Marlboro (40.32020, -74.22260). DO NOT use old online directions to Hillsdale Rd in Colts Neck (closed by police order). Walk down the marked wooded path to the sandy-gravel streambed of Big Brook (40.31944, -74.22306) and wade straight into the gravel bars.",
+        "notes": "Big Brook cuts 70-million-year-old Cretaceous seafloor marl loaded with black goblin shark teeth, belemnites, and rare mosasaur bones. Wade after a heavy thunderstorm with a 1/4-inch colander and scoop only loose active gravel bars.",
+        "gearTips": "Laced waterproof wading boots or old high-top sneakers (deep sucking clay mud steals loose sandals), 1/4-inch wire mesh sifter, small hand trowel (strictly <=14 inches total length per county rules), and pill bottle for shark teeth.",
+        "secondaryCoords": "Legal Boundary Rd parking (80 Boundary Rd, Marlboro): 40.32020, -74.22260",
+        "warning": "Park only at Boundary Rd (Hillsdale closed); sift loose streambed gravel only with hand tools <=14 in.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.7005,
+          40.476
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-29-sourland-mountain-devils-half-acre",
+        "order": 29,
+        "title": "Sourland Mountain — Devil's Half Acre & Roaring Rocks",
+        "region": "Sourland, Watchung & Palisades",
+        "category": "SCENIC",
+        "categoryLabel": "Diabase Boulder Labyrinth",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 29",
+        "accessLevel": "Open / Public",
+        "highlights": "House-sized volcanic diabase boulder field popular with Mid-Atlantic boulderers • Subterranean Roaring Brook audible running underground beneath stacked rock slabs • Largest unbroken forest block in central New Jersey",
+        "directions": "From US-206 in Hillsborough (Somerset County), turn west onto Amwell Road (CR-514) or approach from Princeton via CR-601 north, then turn onto East Mountain Road and climb the wooded ridge to the Somerset County Sourland Mountain Preserve main trailhead lot (40.47389, -74.69439). Hike the 5-mile white-blazed Ridge Trail loop climbing past Devil's Half Acre boulder maze and the subterranean boulder cascades of Roaring Rocks.",
+        "notes": "Weathered from a 200-million-year-old magma intrusion, Sourland's mossy diabase blocks form tight caves and classic bouldering—watch damp rock gaps. Stand still on Roaring Rocks after rain to hear the brook rushing six feet underfoot.",
+        "gearTips": "Sturdy ankle-supporting boots for relentless rocky Piedmont terrain, offline trail map (bouldering spur paths branch everywhere), and tick repellent spring through fall.",
+        "secondaryCoords": "East Mountain Rd trailhead lot: 40.47389, -74.69439",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.93741,
+          40.34592
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-30-goat-hill-overlook-lambertville",
+        "order": 30,
+        "title": "Goat Hill Overlook & Washington's Signal Ridge",
+        "region": "Sourland, Watchung & Palisades",
+        "category": "OVERLOOK",
+        "categoryLabel": "River Valley Overlook",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 30",
+        "accessLevel": "Open / Public",
+        "highlights": "Windy 400-foot traprock bluff directly above the Delaware River Gorge • Wide view of Lambertville, New Hope, and wooded river islands • Revolutionary War lookout where George Washington scouted river crossings",
+        "directions": "From NJ-29 just south of Lambertville in Hunterdon County, turn east onto Valley Road and take the immediate first left uphill onto Goat Hill Road. Climb 1.3 mi up Goat Hill Road, turn left onto George Washington Road, and keep straight through the open wooden park gates where the road bends sharply right to reach the small hidden lot (40.35313, -74.93719). Walk 0.5 mi south down the wooded dirt road straight to the rocky cliff overlook (40.34592, -74.93741).",
+        "notes": "Most weekend visitors miss this quiet Washington Crossing annex tucked past a sharp neighborhood bend. Bring a thermos an hour before sunset to watch light drop behind Bucks County while vultures and hawks ride the river updrafts.",
+        "gearTips": "Light jacket for breezy cliff-edge evenings, binoculars, and headlamp if lingering through sunset before walking back up the shaded gravel track.",
+        "secondaryCoords": "George Washington Road hidden gate lot: 40.35313, -74.93719",
+        "warning": "Unfenced 400-ft bluff drop-offs; drive slowly on narrow Goat Hill Rd and exit before dusk closing.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.8324,
+          40.60512
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-31-round-valley-wilderness-camp",
+        "order": 31,
+        "title": "Round Valley Reservoir Wilderness Campground",
+        "region": "Sourland, Watchung & Palisades",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "Wilderness Reservoir Camp",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 31",
+        "accessLevel": "Permit / Seasonal",
+        "highlights": "New Jersey's ONLY hike-in and boat-in wilderness campground ring around a 180-foot-deep sunken valley • Clear deep reservoir nicknamed the 'Bermuda Triangle of NJ' for sudden fierce winds • Shoreline tent pads lined up under Cushetunk Mountain",
+        "directions": "Take I-78 Exit 20 (Lebanon/Clinton) and follow signs to Round Valley Recreation Area, 1220 Stanton-Lebanon Rd. Check in with your advance camping.nj.gov permit, park at the South / Backpacker Lot (40.61952, -74.84918), and hike 3.0 to 6.0 mi along the rolling Cushetunk / Wilderness Campground Trail—or paddle across the cove—to the southeastern shoreline wilderness tent sites (40.60512, -74.83240).",
+        "notes": "Flooded in 1960 to 180 ft deep, NJ's only hike-in/boat-in wilderness campground rings a car-free southeast shore (April–Oct). With dam repairs complete, lakeside tent pads with bear boxes again catch crisp sunrises over the basalt rim.",
+        "gearTips": "Advance NJ State Parks permit, water filter or haul-in capacity (spigots shut off seasonally), sturdy pack for the hilly 3–6 mile approach, and dry bags + PFD if paddling across.",
+        "secondaryCoords": "South Parking / Backpacker Trailhead lot: 40.61952, -74.84918",
+        "warning": "Sudden fierce winds off Cushetunk Mtn whip up dangerous whitecaps fast—watch shore storm strobes.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.7277,
+          40.74929
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-32-hacklebarney-black-river-gorge",
+        "order": 32,
+        "title": "Hacklebarney Gorge & Trout Brook Waterfall",
+        "region": "Sourland, Watchung & Palisades",
+        "category": "WATERFALL",
+        "categoryLabel": "Glacial Boulder Gorge",
+        "guideSection": "Waterfalls & Springs",
+        "guidePage": "Spot 32",
+        "accessLevel": "Open / Public",
+        "highlights": "Deep glacial boulder chasm cut by the fast Black River under old hemlocks • 19-foot mossy Trout Brook Falls spilling beside a timber footbridge • 19th-century iron mining ledges along the upper ravine trails",
+        "directions": "From US-206 in Chester (Morris County), drive west on County Route 513 toward Long Valley, turn left onto State Park Road / Hacklebarney Road, and park in the Hacklebarney State Park main lot at 119 Hacklebarney Road (40.75127, -74.73179). Descend the stone steps onto the Red Riverside Trail, turning briefly at the Trout Brook bridge to view 19-foot Trout Brook Falls (40.74929, -74.72770) before looping right along the boulder-choked Black River gorge (40.74563, -74.72890).",
+        "notes": "Hidden in Morris County's hills, Hacklebarney drops into a rocky granite chasm that feels straight out of northern New England. Skip October weekend afternoons and hike early in spring melt when Trout Brook Falls roars into the Black River.",
+        "gearTips": "Waterproof lugged boots for wet granite steps and slick ravine mud; bring a fly rod if chasing wild and stocked trout in the gorge pools.",
+        "secondaryCoords": "Main parking lot: 40.75127, -74.73179 | Black River boulder gorge: 40.74563, -74.72890",
+        "warning": "Fast, cold river over slick boulders—no swimming, and stone gorge stairs ice over heavily in winter.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.00238,
+          40.4667
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-33-battery-potter-fort-hancock",
+        "order": 33,
+        "title": "Battery Potter & Fort Hancock Coastal Batteries",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Coastal Fort & Bunkers",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 33",
+        "accessLevel": "Open / Public",
+        "highlights": "America's first concrete steam-powered disappearing gun battery built in 1890 • Abandoned brick officers' row, mortar pits, and Cold War Nike NY-56 radar complex nearby • Dune-and-holly barrier spit extending straight into New York Harbor",
+        "directions": "From Garden State Parkway Exit 117, take NJ-36 east through Atlantic Highlands and cross the Highlands Bridge directly into the Gateway National Recreation Area — Sandy Hook Unit. Drive 4.8 mi north along Hartshorne Drive all the way to the historic Fort Hancock Parade Ground and Battery Potter parking pullouts (40.46670, -74.00238); explore the exterior concrete gun emplacements, mortar batteries, and adjacent Nike NY-56 Radar Site (40.44889, -73.99222).",
+        "notes": "Guarding NY Harbor from 1859 to 1974, Fort Hancock preserves America's first concrete disappearing gun battery—respect barricades and Mar–Aug plover fencing. Walk the East Coast's oldest maritime holly grove or bike the flat 7-mi spit.",
+        "gearTips": "Beach cruiser or gravel bike to link every fort battery and Nike NY-56 in one sweep, windbreaker for fierce harbor breezes, and seasonal NPS beach parking fee (Memorial Day–Labor Day).",
+        "secondaryCoords": "Nike Missile Site NY-56 Radar Area: 40.44889, -73.99222",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.98903,
+          40.39001
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-35-battery-lewis-hartshorne-woods",
+        "order": 35,
+        "title": "Battery Lewis — Hartshorne Woods 16-Inch Gun Casemate",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "WWII 16-Inch Gun Bunker",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 35",
+        "accessLevel": "Open / Public",
+        "highlights": "Massive 1943 WWII concrete bunker cut into the Navesink Highlands bluff for battleship-size 16-inch rifles • Hilltop views straight down onto Sandy Hook and Manhattan • Steep, twisting coastal forest trail network",
+        "directions": "From Garden State Parkway Exit 117, take NJ-36 east roughly 11 mi into Highlands, turn right uphill onto Portland Road right before the Sandy Hook bridge, and climb to the Rocky Point parking lot of Hartshorne Woods Park at 200 Portland Road (40.39306, -73.99917). Follow the short paved and gravel Bunker Loop trails directly to the massive restored concrete casemate of Battery Lewis and adjacent subterranean observation bunkers.",
+        "notes": "Atop the highest ocean headland south of Maine, this 1943 bunker hid 16-inch battleship guns overlooking Sandy Hook and Manhattan. Stay off roof vents and yield to mountain bikers on the twisty oak singletrack past smaller spotting bunkers.",
+        "gearTips": "Trail shoes or mountain bike for the surprisingly steep roller-coaster trails of Hartshorne Woods, plus binoculars for NY Harbor views.",
+        "secondaryCoords": "Rocky Point / Portland Rd parking lot: 40.39306, -73.99917",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.09585,
+          39.76812
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-36-island-beach-barnegat-4wd-spit",
+        "order": 36,
+        "title": "Island Beach State Park — Barnegat Inlet 4WD Spit",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "CAMP_TRAIL",
+        "categoryLabel": "4WD Barrier Island Beach",
+        "guideSection": "Backcountry Camps & Trails",
+        "guidePage": "Spot 36",
+        "accessLevel": "4WD / High-Clearance",
+        "highlights": "10-mile undeveloped Atlantic barrier island with intact maritime cedar forest and primary dunes • True 4WD deep-sand beach driving corridor down to Barnegat Inlet south jetty • Strong fall striped bass runs and dark coastal horizons",
+        "directions": "From Garden State Parkway Exit 82, take NJ-37 east to NJ-35 south through Seaside Heights to its dead end at the Island Beach State Park gate, 2401 Central Ave, Seaside Park (39.90500, -74.08139). Drive 8.5 mi south down the paved park spine road to the southern beach crossovers; air down tires and drive south along the designated 4WD beach corridor all the way to the Barnegat Inlet spit tip (39.76812, -74.09585) looking straight across at Barnegat Lighthouse.",
+        "notes": "Ten undeveloped miles preserve the raw Jersey Shore—maritime cedars, dusk red foxes, and Atlantic swells pounding Barnegat Inlet's jetty. No beach buggy permit? Park at paved lot A21 and hike the final sandy miles out on foot.",
+        "gearTips": "True 4WD with tires aired down to 15–18 PSI, valid NJ MSFV permit, required recovery gear (tow strap, shovel, jack board, tire gauge, spare tire), and surf rod if driving the beach.",
+        "secondaryCoords": "Island Beach main park entrance gate: 39.90500, -74.08139",
+        "warning": "4WD beach driving requires an NJ MSFV permit, recovery gear, and active fishing; watch king tides.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.95553,
+          38.93149
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-37-battery-223-cape-may-bunker",
+        "order": 37,
+        "title": "Battery 223 — Surf-Edge WWII Coastal Bunker",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Submerged WWII Bunker",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 37",
+        "accessLevel": "Open / Public",
+        "highlights": "1942 reinforced-concrete artillery casemate standing right in the Atlantic surf • Originally buried 900 feet inland before beach erosion stripped its dune away • Low-tide sunrise spot right below Cape May Lighthouse",
+        "directions": "Take the Garden State Parkway all the way south to Exit 0, follow NJ-109 south into Cape May, then take Sunset Boulevard (CR-606) and Lighthouse Avenue directly into Cape May Point State Park. Park in the free state park lot near the lighthouse and walk 0.25 mi east along the wooden boardwalk and open sandy beach straight to the wave-washed concrete bunker of Battery 223 (38.93149, -74.95553).",
+        "notes": "Built in 1942 under 900 ft of sand dunes to guard Delaware Bay from U-boats, Battery 223 lost its whole beach to storms, stranding the concrete block right in the surf. Dead low tide reveals twisted rebar below Cape May Light.",
+        "gearTips": "Check Cape May tide charts (best beach walking and reflections happen within two hours of dead low tide), waterproof sandals, and telephoto lens for migrating shorebirds.",
+        "secondaryCoords": "",
+        "warning": "Sealed interiors; climbing the wet roof or swimming near jagged underwater rebar is illegal and dangerous.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.96701,
+          38.94343
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-38-fire-control-tower-23-ss-atlantus",
+        "order": 38,
+        "title": "Fire Control Tower No. 23 & SS Atlantus Concrete Shipwreck",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "OVERLOOK",
+        "categoryLabel": "WWII Tower & Shipwreck",
+        "guideSection": "Overlooks & Peaks",
+        "guidePage": "Spot 38",
+        "accessLevel": "Open / Public",
+        "highlights": "New Jersey's last fully standing WWII coastal artillery spotting tower overlooking Delaware Bay • Half-sunk 1919 WWI experimental concrete cargo ship SS Atlantus 150 yards offshore • Cape May Diamond quartz pebble beachcombing at Sunset Beach",
+        "directions": "From Garden State Parkway Exit 0, take NJ-109 south to US-9 / Sunset Boulevard (County Route 606) west toward Cape May Point. Stop 0.3 mi before the beach at Fire Control Tower No. 23 on the north side of Sunset Blvd (38.94343, -74.96701), then continue to the west terminus of Sunset Blvd at Sunset Beach to view the crumbling concrete hull of the SS Atlantus sitting just offshore (38.94444, -74.97194).",
+        "notes": "Climb the restored WWII spotting tower during open hours for sweeping bay views, then walk Sunset Beach after a storm to hunt clear quartz 'Cape May Diamonds' right beside the half-sunk 1919 concrete cargo freighter hull.",
+        "gearTips": "Binoculars for dolphins and migrating seabirds off Delaware Bay, windbreaker, and late-afternoon sun to light up the concrete hull.",
+        "secondaryCoords": "SS Atlantus offshore shipwreck: 38.94444, -74.97194",
+        "warning": "Never swim out to or climb the sunken SS Atlantus—strong Delaware Bay rips and submerged rebar.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.02722,
+          39.19583
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-39-east-point-lighthouse-heislerville",
+        "order": 39,
+        "title": "East Point Lighthouse & Heislerville Tidal Marsh",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "SCENIC",
+        "categoryLabel": "Remote Marsh Lighthouse",
+        "guideSection": "Hidden Gems & Oddities",
+        "guidePage": "Spot 39",
+        "accessLevel": "Open / Public",
+        "highlights": "Remote 1849 brick lighthouse standing at the marshy mouth of the Maurice River • Thousands of undeveloped Delaware Bay salt-marsh acres inside Heislerville WMA • Heavy May horseshoe crab spawn and migrating shorebird stopover",
+        "directions": "From NJ-47 south of Millville in Cumberland County, turn west onto County Route 616 / Cumberland Avenue into the tiny bayshore village of Heislerville, then follow narrow paved Lighthouse Road south 2.8 mi across wide cordgrass salt marshes straight to its dead-end gravel turnaround beside East Point Lighthouse (39.19583, -75.02722).",
+        "notes": "Far from boardwalks, this red-roofed 1849 brick lighthouse guards quiet cordgrass marshes at the Maurice River mouth—reopened Oct. 2026 under county stewardship. Time a May full-moon high tide for horseshoe crab spawns and red knots.",
+        "gearTips": "Heavy-duty DEET or picaridin bug spray plus head net (greenhead horseflies and salt-marsh mosquitoes swarm viciously from June through August), binoculars, and waterproof boots for muddy dike trails.",
+        "secondaryCoords": "",
+        "warning": "Lighthouse Rd floods during nor'easters and extreme king tides; fierce greenhead flies peak in summer.",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.55242,
+          39.60317
+        ]
+      },
+      "properties": {
+        "id": "nj-ag-40-fort-mott-batteries-finns-point",
+        "order": 40,
+        "title": "Fort Mott Concrete Batteries & Finns Point Range Light",
+        "region": "Sandy Hook & Cape May Coast",
+        "category": "RUINS_MINE",
+        "categoryLabel": "Endicott Coastal Fort",
+        "guideSection": "Ghost Towns & Ruins",
+        "guidePage": "Spot 40",
+        "accessLevel": "Open / Public",
+        "highlights": "1896 Endicott-era reinforced-concrete disappearing gun batteries guarding the Delaware River • Open arched ammunition magazines, observation slits, and echoing concrete galleries • 115-foot 1877 black wrought-iron Finns Point Rear Range Light nearby",
+        "directions": "From the Delaware Memorial Bridge (I-295 / US-40), take the first exit into New Jersey onto NJ-49 East for 3.2 mi through Pennsville, turn right onto Fort Mott Road for 2.0 mi, bear right around the bend, and continue 1.3 mi straight to Fort Mott State Park at 454 Fort Mott Road (39.60317, -75.55242). Walk the riverfront moat and concrete ramparts of Batteries Arnold, Harker, and Gregg, then swing 0.6 mi north to Supawna Meadows NWR for the 115-foot iron Finns Point Range Light.",
+        "notes": "Built in 1896–1902 to defend Philadelphia's river approach, Fort Mott lets you walk vaulted concrete galleries as cargo ships glide by—bring a flashlight and mind wet parapet stairs. Pair with the 115-ft iron Finns Point Range Light.",
+        "gearTips": "Bright headlamp for exploring the dim vaulted interior ammunition corridors, sturdy shoes for damp concrete stairs, and bug spray during summer marsh evenings.",
+        "secondaryCoords": "",
+        "warning": "",
+        "sourceCredit": "Outland Adventure Guide (New Jersey)",
+        "stateCode": "nj"
+      }
+    }
+  ]
+}
