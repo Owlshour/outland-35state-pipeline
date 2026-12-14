@@ -33,6 +33,7 @@ import json
 import math
 import os
 import re
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -50,6 +51,7 @@ from pmtiles.writer import Writer as PMTilesWriter
 from pyogrio import raw as pyogrio_raw
 from shapely import wkb as shapely_wkb
 from shapely.geometry import Point, Polygon, MultiPolygon, box, mapping, shape
+from shapely.ops import nearest_points
 from shapely.prepared import prep
 from shapely.strtree import STRtree
 
@@ -196,6 +198,396 @@ SCIENCEBASE_ITEMS = {
 # Pure Helpers & Scientific Formatting (Unit-Tested)
 # ---------------------------------------------------------------------------
 
+AK_WEST_CLIP_BOX = box(-179.5, 51.0, -129.5, 71.6)
+_INVALID_ALIQUOTS = frozenset({"", "NONE", "NULL", "N/A", "NA", "-"})
+_FGDC_GLYPH_CHARS = set("_^@|<}*&=!Â¬")
+_NONE_ON_MAP_RE = re.compile(r"\[?\s*NONE\s+ON\s+MAP\s*\]?", re.I)
+
+
+def extract_polygonal_geometry(geom: Any) -> Any:
+    """Return only valid Polygon/MultiPolygon parts from any Shapely geometry (dropping line/point slivers)."""
+    if geom is None or geom.is_empty:
+        return None
+    gt = geom.geom_type
+    if gt == "Polygon":
+        return geom if geom.area > 0.0 else None
+    if gt == "MultiPolygon":
+        parts = [p for p in geom.geoms if not p.is_empty and p.area > 0.0]
+        if not parts:
+            return None
+        return parts[0] if len(parts) == 1 else MultiPolygon(parts)
+    if gt == "GeometryCollection":
+        parts: list[Polygon] = []
+        for sub in geom.geoms:
+            if sub.is_empty:
+                continue
+            if sub.geom_type == "Polygon" and sub.area > 0.0:
+                parts.append(sub)
+            elif sub.geom_type == "MultiPolygon":
+                parts.extend(p for p in sub.geoms if not p.is_empty and p.area > 0.0)
+        if not parts:
+            return None
+        return parts[0] if len(parts) == 1 else MultiPolygon(parts)
+    return None
+
+
+def clip_geom_to_state(
+    geom: Any,
+    state_geom: Any | None,
+    state_prep: Any | None,
+    *,
+    is_ak: bool = False,
+    simplify_tol: float = 0.0,
+) -> Any:
+    """Validate, clip strictly to `state_geom` (and Western Hemisphere for AK), and optionally simplify."""
+    if geom is None or geom.is_empty:
+        return None
+    is_poly = geom.geom_type in ("Polygon", "MultiPolygon", "GeometryCollection")
+    if is_poly and not geom.is_valid:
+        geom = geom.buffer(0)
+        if geom.is_empty:
+            return None
+    if is_ak:
+        b = geom.bounds
+        # Reject purely Eastern Hemisphere polygons (>0° E Aleutian wrap) immediately
+        if b[0] >= 0.0:
+            return None
+        if b[0] < -179.5 or b[2] > -129.5 or b[1] < 51.0 or b[3] > 71.6:
+            geom = geom.intersection(AK_WEST_CLIP_BOX)
+            if is_poly:
+                geom = extract_polygonal_geometry(geom)
+            if geom is None or geom.is_empty:
+                return None
+    if state_prep is not None:
+        if not state_prep.intersects(geom):
+            return None
+        if state_geom is not None and not state_prep.contains(geom):
+            geom = geom.intersection(state_geom)
+            if is_poly:
+                geom = extract_polygonal_geometry(geom)
+            if geom is None or geom.is_empty:
+                return None
+    if simplify_tol > 0.0:
+        sg = geom.simplify(simplify_tol, preserve_topology=True)
+        if sg is not None and not sg.is_empty:
+            if is_poly:
+                if not sg.is_valid:
+                    sg = sg.buffer(0)
+                sg = extract_polygonal_geometry(sg)
+            if sg is not None and not sg.is_empty:
+                geom = sg
+    if is_ak:
+        b = geom.bounds
+        if b[2] >= 0.0 or b[0] < -179.6 or b[2] > -129.4:
+            return None
+    return geom
+
+
+def subtract_active_leases_from_trust(
+    lease_features: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Geometrically subtract `ACTIVE_LEASE` polygons from `AVAILABLE_STATE_TRUST` polygons and order trust first.
+
+    Guarantees that open State Trust (`AVAILABLE_STATE_TRUST`) NEVER overlaps `ACTIVE_LEASE`, and emits
+    `AVAILABLE_STATE_TRUST` before `ACTIVE_LEASE`/`ACTIVE_OPS` so active tenure always renders & hit-tests on top.
+    """
+    trust_feats: list[dict[str, Any]] = []
+    active_lease_feats: list[dict[str, Any]] = []
+    active_ops_feats: list[dict[str, Any]] = []
+    other_feats: list[dict[str, Any]] = []
+
+    for ft in lease_features:
+        st = str((ft.get("properties") or {}).get("leaseStatus") or "").upper()
+        if st == "AVAILABLE_STATE_TRUST":
+            trust_feats.append(ft)
+        elif st == "ACTIVE_LEASE":
+            active_lease_feats.append(ft)
+        elif st == "ACTIVE_OPS":
+            active_ops_feats.append(ft)
+        else:
+            other_feats.append(ft)
+
+    if not trust_feats or not active_lease_feats:
+        return trust_feats + other_feats + active_ops_feats + active_lease_feats
+
+    active_geoms = [ft["geometry"] for ft in active_lease_feats]
+    active_tree = STRtree(active_geoms)
+    cleaned_trust: list[dict[str, Any]] = []
+    dropped_cnt = 0
+    clipped_cnt = 0
+
+    for ft in trust_feats:
+        tg = ft["geometry"]
+        cands = active_tree.query(tg)
+        hits = []
+        for idx in cands:
+            ag = active_geoms[int(idx)]
+            if tg.intersects(ag):
+                hits.append(ag)
+        if not hits:
+            cleaned_trust.append(ft)
+            continue
+        orig_area = tg.area
+        try:
+            union_active = hits[0] if len(hits) == 1 else shapely.unary_union(hits)
+            diff = tg.difference(union_active)
+            if not diff.is_valid:
+                diff = diff.buffer(0)
+            diff = extract_polygonal_geometry(diff)
+        except Exception:
+            diff = tg
+        if diff is None or diff.is_empty or diff.area < 1e-9:
+            dropped_cnt += 1
+            continue
+        # Drop tiny border-sliver artifacts (<1% of original area and < ~0.5 acre)
+        if orig_area > 0.0 and (diff.area / orig_area) < 0.01 and diff.area < 1e-6:
+            dropped_cnt += 1
+            continue
+        clipped_cnt += 1
+        new_props = dict(ft.get("properties") or {})
+        if orig_area > 0.0 and isinstance(new_props.get("acres"), (int, float)) and new_props["acres"] > 0:
+            ratio = diff.area / orig_area
+            if ratio < 0.98:
+                new_props["acres"] = round(float(new_props["acres"]) * ratio, 1)
+        cleaned_trust.append({"type": "Feature", "geometry": diff, "properties": new_props})
+
+    if dropped_cnt or clipped_cnt:
+        print(
+            f"[prospect] Subtracted {len(active_lease_feats):,} active leases from State Trust: "
+            f"dropped={dropped_cnt:,}, clipped={clipped_cnt:,}, remaining={len(cleaned_trust):,}",
+            flush=True,
+        )
+    return cleaned_trust + other_feats + active_ops_feats + active_lease_feats
+
+
+def decode_fgdc_geologic_code(raw_code: str | None, sgmc_label: str | None = None) -> str:
+    """Decode FGDCGeoAge font-encoded geologic map unit codes into clean human-readable ASCII."""
+    s = _NONE_ON_MAP_RE.sub("", str(raw_code or "")).strip()
+    sgmc_clean = ""
+    if sgmc_label:
+        sgmc_clean = _NONE_ON_MAP_RE.sub("", str(sgmc_label).split(";")[0]).strip()
+    if not s:
+        s = sgmc_clean
+    if not s:
+        return ""
+
+    has_fgdc = any(ch in _FGDC_GLYPH_CHARS or ord(ch) > 127 for ch in s)
+    # Detect corrupted '?' placeholder in AZ/CONUS shapefiles when SGMC_LABEL has clean ASCII without '?'
+    has_corrupt_q = ("?" in s) and bool(sgmc_clean) and ("?" not in sgmc_clean)
+
+    if (has_fgdc or has_corrupt_q) and sgmc_clean:
+        # USGS SGMC_LABEL already maps FGDC font glyphs to standard ASCII age codes (TR, CA, PA, MZ, PZ, PR)
+        out = sgmc_clean
+        # Normalize uppercase 2-letter USGS SGMC era/period codes to standard geologic mixed-case symbols
+        for src, dst in (
+            ("MZ", "Mz"),
+            ("PZ", "Pz"),
+            ("TR", "Tr"),
+            ("PA", "IP"),
+            ("CA", "C"),
+            ("PR", "pC"),
+        ):
+            out = out.replace(src, dst)
+        out = re.sub(r"[^\x20-\x7E]", "", out).strip()
+        return sanitize_trail_text(out, max_len=24)
+
+    # Direct FGDCGeoAge glyph substitution (used for MT MBMG, AK fallback, and non-SGMC labels)
+    out = s
+    # Known UTF-8/Latin-1 mojibake from AZ SGMC shapefile (`?Â¬` = MzPz)
+    out = out.replace("?Â¬", "MzPz").replace("Â¬", "Pz")
+    out = out.replace("Â", "").replace("¬", "").replace("\ufffd", "")
+    # Standard FGDCGeoAge character map
+    fgdc_map = (
+        ("_", "C"),    # Cambrian C-bar
+        ("^", "Tr"),   # Triassic T-r ligature
+        ("@", "Tr"),   # Triassic T-r ligature (variant)
+        ("|", "Pz"),   # Paleozoic
+        ("<", "Px"),   # Proterozoic
+        ("}", "Mz"),   # Mesozoic
+        ("*", "IP"),   # Pennsylvanian
+        ("&", "IP"),   # Pennsylvanian (SGMC variant)
+        ("=", "pC"),   # Precambrian
+        ("!", "pC"),   # Proterozoic/Precambrian (WY variant)
+    )
+    for glyph, ascii_tok in fgdc_map:
+        if glyph in out:
+            out = out.replace(glyph, ascii_tok)
+    out = re.sub(r"[^\x20-\x7E]", "", out).strip()
+    return sanitize_trail_text(out, max_len=24)
+
+
+def clean_geology_age(raw_age: str | None) -> str:
+    """Clean raw pipe-delimited USGS SGMC ages into concise, human-readable geologic period/era."""
+    s = _NONE_ON_MAP_RE.sub("", str(raw_age or "")).strip()
+    if not s:
+        return ""
+    if "|" in s:
+        segs = [seg.strip() for seg in s.split("|") if seg.strip()]
+        # Pick the most specific (rightmost) meaningful segment
+        leaf = segs[-1] if segs else ""
+        # Strip bracketed local stage notes like '[Upper Wisconsin]' and '(?)' markers
+        leaf = re.sub(r"\[[^\]]*\]", "", leaf)
+        leaf = re.sub(r"\(\?\)|\?", "", leaf)
+        leaf = re.sub(r"\s+", " ", leaf).strip()
+        if not leaf and len(segs) >= 2:
+            leaf = re.sub(r"\(\?\)|\?", "", segs[-2]).strip()
+        # Parse tokens like 'Triassic-Early Triassic-Middle Triassic-Late' or 'Cretaceous Tertiary'
+        toks = leaf.split()
+        periods_ordered: list[str] = []
+        period_mods: dict[str, list[str]] = {}
+        for tok in toks:
+            t = tok.strip(",;")
+            if not t:
+                continue
+            m = re.match(r"^([A-Za-z]+)-(Early|Middle|Late|Lower|Upper)$", t, flags=re.I)
+            if m:
+                per = m.group(1).capitalize()
+                mod = m.group(2).capitalize()
+                if per not in period_mods:
+                    periods_ordered.append(per)
+                    period_mods[per] = []
+                if mod not in period_mods[per]:
+                    period_mods[per].append(mod)
+            else:
+                per = t if t[0].isupper() else t.capitalize()
+                if per not in period_mods:
+                    periods_ordered.append(per)
+                    period_mods[per] = []
+        # Drop redundant 'Carboniferous' when Pennsylvanian or Mississippian is explicitly named
+        if "Carboniferous" in periods_ordered and (
+            "Pennsylvanian" in periods_ordered or "Mississippian" in periods_ordered
+        ):
+            periods_ordered = [p for p in periods_ordered if p != "Carboniferous"]
+
+        def _fmt_period(per: str) -> str:
+            mods = period_mods.get(per) or []
+            if len(mods) == 1:
+                return f"{mods[0]} {per}"
+            # If all sub-epochs (Early+Middle+Late or 3+ mods), just emit the Period name cleanly
+            return per
+
+        formatted = [_fmt_period(p) for p in periods_ordered]
+        if not formatted:
+            s = leaf
+        elif len(formatted) == 1:
+            s = formatted[0]
+        elif len(formatted) == 2:
+            s = f"{formatted[0]}–{formatted[1]}"
+        else:
+            s = f"{formatted[0]}–{formatted[-1]}"
+    else:
+        s = re.sub(r"\(\?\)", "", s)
+        s = re.sub(r"\s+", " ", s).strip()
+    return sanitize_trail_text(s, max_len=60)
+
+
+_UNIT_AGE_PREFIXES: tuple[tuple[str, str], ...] = (
+    ("MzPz", "Mesozoic–Paleozoic"),
+    ("QT", "Quaternary–Tertiary"),
+    ("TK", "Tertiary–Cretaceous"),
+    ("KT", "Cretaceous–Tertiary"),
+    ("JK", "Jurassic–Cretaceous"),
+    ("KJ", "Cretaceous–Jurassic"),
+    ("JTr", "Jurassic–Triassic"),
+    ("TrP", "Triassic–Permian"),
+    ("PIP", "Permian–Pennsylvanian"),
+    ("IPM", "Pennsylvanian–Mississippian"),
+    ("PM", "Permian–Mississippian"),
+    ("MD", "Mississippian–Devonian"),
+    ("DS", "Devonian–Silurian"),
+    ("SO", "Silurian–Ordovician"),
+    ("OS", "Ordovician–Silurian"),
+    ("OC", "Ordovician–Cambrian"),
+    ("MC", "Mississippian–Cambrian"),
+    ("DC", "Devonian–Cambrian"),
+    ("CZ", "Cambrian–Neoproterozoic"),
+    ("Tr", "Triassic"),
+    ("IP", "Pennsylvanian"),
+    ("Pz", "Paleozoic"),
+    ("Mz", "Mesozoic"),
+    ("Cz", "Cenozoic"),
+    ("Px", "Proterozoic"),
+    ("pC", "Precambrian"),
+    ("Q", "Quaternary"),
+    ("T", "Tertiary"),
+    ("K", "Cretaceous"),
+    ("J", "Jurassic"),
+    ("P", "Permian"),
+    ("M", "Mississippian"),
+    ("D", "Devonian"),
+    ("S", "Silurian"),
+    ("O", "Ordovician"),
+    ("C", "Cambrian"),
+    ("Z", "Neoproterozoic"),
+    ("Y", "Mesoproterozoic"),
+    ("X", "Paleoproterozoic"),
+    ("W", "Archean"),
+    ("A", "Archean"),
+)
+
+
+def infer_age_from_unit_code(unit_code: str | None) -> str:
+    """Infer clean geologic Period/Era from a decoded USGS/FGDC map-unit symbol when age metadata is blank."""
+    c = (unit_code or "").strip()
+    if not c or c.lower() in ("water", "ice", "unmapped", "br"):
+        return ""
+    for prefix, age_label in _UNIT_AGE_PREFIXES:
+        if c.startswith(prefix):
+            return age_label
+    return ""
+
+
+def clean_generalize_unit_name(gen: str | None) -> str:
+    """Convert USGS SGMC `GENERALIZE` category string into a readable rock-unit fallback name."""
+    g = _NONE_ON_MAP_RE.sub("", str(gen or "")).strip()
+    if not g:
+        return ""
+    low = g.lower()
+    mapping_table = (
+        ("metamorphic and sedimentary", "Metamorphic & Sedimentary Rocks"),
+        ("igneous and sedimentary", "Igneous & Sedimentary Rocks"),
+        ("igneous and metamorphic", "Igneous & Metamorphic Rocks"),
+        ("igneous, intrusive", "Intrusive Igneous Rocks"),
+        ("igneous, volcanic", "Volcanic Igneous Rocks"),
+        ("igneous, ultramafic", "Ultramafic Igneous Rocks"),
+        ("unconsolidated, alluvium", "Alluvial Deposits"),
+        ("unconsolidated, glacial", "Glacial Deposits"),
+        ("unconsolidated, eolian", "Eolian Deposits"),
+        ("unconsolidated", "Unconsolidated Surficial Deposits"),
+        ("sedimentary, clastic", "Clastic Sedimentary Rocks"),
+        ("sedimentary, carbonate", "Carbonate Sedimentary Rocks"),
+        ("sedimentary, undifferentiated", "Sedimentary Rocks"),
+        ("metamorphic, undifferentiated", "Metamorphic Rocks"),
+        ("tectonite", "Tectonite / Melange Rocks"),
+    )
+    for k, label in mapping_table:
+        if k in low:
+            return label
+    cleaned = g.replace(", undifferentiated", "").replace(" and ", " & ").strip(" ,")
+    return sanitize_trail_text(cleaned, max_len=90)
+
+
+def clean_ut_trscombo(raw: str | None) -> str:
+    """Normalize UT SITLA float PLSS like 'T43.0S R12.0W Section 32.0SL' -> 'T43S R12W Sec 32'."""
+    s = sanitize_trail_text(raw, max_len=64)
+    if not s:
+        return ""
+    s = re.sub(r"\b([TR])(\d+)\.0([NSEW])\b", r"\1\2\3", s, flags=re.I)
+    s = re.sub(r"\bSection\s+(\d+)(?:\.0)?(?:SL|UB)?\b", r"Sec \1", s, flags=re.I)
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def _safe_round_pos(val: float | None, ndigits: int) -> float | None:
+    """Round a strictly positive float without ever truncating a positive trace value to exact 0.0."""
+    if val is None or not math.isfinite(val) or val <= 0.0:
+        return None
+    r = round(val, ndigits)
+    if r > 0.0:
+        return r
+    return float(f"{val:.3g}")
+
+
 def haversine_miles(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     r = 3958.7613
     p1 = math.radians(lat1)
@@ -232,6 +624,10 @@ def format_plss_legal(cse_meta: str) -> str:
             continue
         t_raw, r_raw, s_raw = toks[2], toks[3], toks[4]
         aliquot = toks[6] if len(toks) >= 7 else (toks[5] if len(toks) >= 6 and toks[5] != "A" else "")
+        aliquot = aliquot.strip()
+        if aliquot.upper() in _INVALID_ALIQUOTS:
+            aliquot = ""
+
         def _clean_tr(tok: str) -> str:
             m = re.match(r"^0*(\d+)0?([NSEW])$", tok.upper())
             if not m:
@@ -245,12 +641,14 @@ def format_plss_legal(cse_meta: str) -> str:
             if len(raw_num) >= 2 and raw_num.endswith("5"):
                 return f"{int(raw_num[:-1])}.5{hemi}"
             return f"{int(num)}{hemi}"
+
         t_clean = _clean_tr(t_raw)
         r_clean = _clean_tr(r_raw)
         s_clean = s_raw.lstrip("0") or s_raw
         key = (t_clean, r_clean, s_clean)
-        if aliquot and aliquot not in by_trs[key]:
-            by_trs[key].append(aliquot)
+        aliqs = by_trs[key]  # Always register TRS even when aliquot is blank!
+        if aliquot and aliquot not in aliqs:
+            aliqs.append(aliquot)
     if not by_trs:
         return raw[:80]
     pieces = []
@@ -299,19 +697,51 @@ def parse_ngdb_qualified_float(val_str: str | None, qual_str: str | None) -> tup
     return fv, (qs in (">", "G"))
 
 
-def fmt_pct_or_ppm(pct_val: float | None, symbol: str) -> str | None:
-    if pct_val is None or pct_val <= 0:
+def fmt_ppb(ppb_val: float | None, symbol: str, *, compact: bool = False) -> str | None:
+    """Format ppb value cleanly without ever zero-rounding sub-ppb measurements to '0 ppb'."""
+    if ppb_val is None or not math.isfinite(ppb_val) or ppb_val <= 0.0:
         return None
+    sp = "" if compact else " "
+    if ppb_val >= 1000.0:
+        unit = "g/t" if compact else "ppm"
+        return f"{symbol} {ppb_val / 1000.0:.2f}{sp}{unit}"
+    if ppb_val >= 1.0:
+        return f"{symbol} {ppb_val:.0f}{sp}ppb"
+    if ppb_val >= 0.05:
+        return f"{symbol} {ppb_val:.1f}{sp}ppb"
+    if ppb_val >= 0.005:
+        return f"{symbol} {ppb_val:.2f}{sp}ppb"
+    return None
+
+
+def fmt_ppm_or_pct(ppm_val: float | None, symbol: str, *, pct_threshold: float = 1000.0, compact: bool = False) -> str | None:
+    """Format ppm value cleanly (promoting to % above threshold, demoting to ppb below 0.1 ppm; never '0 ppm')."""
+    if ppm_val is None or not math.isfinite(ppm_val) or ppm_val <= 0.0:
+        return None
+    sp = "" if compact else " "
+    if ppm_val >= pct_threshold:
+        pct = ppm_val / 10000.0
+        return f"{symbol} {pct:.2f}%"
+    if ppm_val >= 10.0:
+        return f"{symbol} {ppm_val:.0f}{sp}ppm"
+    if ppm_val >= 0.1:
+        return f"{symbol} {ppm_val:.1f}{sp}ppm"
+    return fmt_ppb(ppm_val * 1000.0, symbol, compact=compact)
+
+
+def fmt_pct_or_ppm(pct_val: float | None, symbol: str, *, compact: bool = False) -> str | None:
+    if pct_val is None or not math.isfinite(pct_val) or pct_val <= 0.0:
+        return None
+    if pct_val >= 10.0:
+        return f"{symbol} {pct_val:.1f}%"
     if pct_val >= 0.01:
-        return f"{symbol} {pct_val:.2f}%" if pct_val < 10 else f"{symbol} {pct_val:.1f}%"
+        return f"{symbol} {pct_val:.2f}%"
     ppm = pct_val * 10000.0
-    if ppm >= 10:
-        return f"{symbol} {ppm:.0f} ppm"
-    return f"{symbol} {ppm:.1f} ppm"
+    return fmt_ppm_or_pct(ppm, symbol, pct_threshold=100.0, compact=compact)
 
 
 def fmt_precious_ppm(ppm_val: float | None, symbol: str, include_ozt: bool = False) -> str | None:
-    if ppm_val is None or ppm_val <= 0:
+    if ppm_val is None or not math.isfinite(ppm_val) or ppm_val <= 0.0:
         return None
     if ppm_val >= 10000.0:
         pct = ppm_val / 10000.0
@@ -321,8 +751,9 @@ def fmt_precious_ppm(ppm_val: float | None, symbol: str, include_ozt: bool = Fal
     elif ppm_val >= 0.1:
         base = f"{symbol} {ppm_val:.2f} ppm"
     else:
-        ppb = ppm_val * 1000.0
-        base = f"{symbol} {ppb:.0f} ppb"
+        base = fmt_ppb(ppm_val * 1000.0, symbol, compact=False)
+        if not base:
+            return None
     if include_ozt and ppm_val >= 0.5:
         ozt = ppm_val / 34.285714
         return f"{base} ({ozt:.2f} oz/t)"
@@ -387,57 +818,121 @@ def compute_top_commodity_and_badge(metrics: dict[str, float]) -> tuple[str, str
         return "W", badge, (1 if w >= 1000.0 else 2)
     if li >= 150.0:
         return "Li", f"Li {li:.0f}ppm", (1 if li >= 500.0 else 2)
-    # Background / minor positive readings (tier 3, shown at z10+)
+    # Background / minor positive readings (tier 3, shown at z10+) — zero-safe formatters!
     if au > 0:
-        return "Au", f"Au {au * 1000.0:.0f}ppb", 3
+        b = fmt_ppb(au * 1000.0, "Au", compact=True)
+        if b:
+            return "Au", b, 3
+    if ptpd > 0:
+        b = fmt_ppb(ptpd, "PGE", compact=True)
+        if b:
+            return "PGE", b, 3
     if ag > 0:
-        return "Ag", f"Ag {ag:.1f}ppm", 3
+        b = fmt_ppm_or_pct(ag, "Ag", pct_threshold=10000.0, compact=True)
+        if b:
+            return "Ag", b, 3
     if cu > 0:
-        return "Cu", fmt_pct_or_ppm(cu, "Cu") or "Cu", 3
+        b = fmt_pct_or_ppm(cu, "Cu", compact=True)
+        if b:
+            return "Cu", b, 3
     if pb > 0:
-        return "Pb", fmt_pct_or_ppm(pb, "Pb") or "Pb", 3
+        b = fmt_pct_or_ppm(pb, "Pb", compact=True)
+        if b:
+            return "Pb", b, 3
     if zn > 0:
-        return "Zn", fmt_pct_or_ppm(zn, "Zn") or "Zn", 3
+        b = fmt_pct_or_ppm(zn, "Zn", compact=True)
+        if b:
+            return "Zn", b, 3
     if ree > 0:
-        return "REE", f"REE {ree:.0f}ppm", 3
+        b = fmt_ppm_or_pct(ree, "REE", pct_threshold=1000.0, compact=True)
+        if b:
+            return "REE", b, 3
+    if cr > 0:
+        b = fmt_pct_or_ppm(cr, "Cr", compact=True)
+        if b:
+            return "Cr", b, 3
+    if ni > 0:
+        b = fmt_pct_or_ppm(ni, "Ni", compact=True)
+        if b:
+            return "Ni", b, 3
+    if mo > 0:
+        b = fmt_ppm_or_pct(mo, "Mo", pct_threshold=1000.0, compact=True)
+        if b:
+            return "Mo", b, 3
+    if w > 0:
+        b = fmt_ppm_or_pct(w, "W", pct_threshold=1000.0, compact=True)
+        if b:
+            return "W", b, 3
+    if li > 0:
+        b = fmt_ppm_or_pct(li, "Li", pct_threshold=10000.0, compact=True)
+        if b:
+            return "Li", b, 3
     if fe > 0:
-        return "Fe", f"Fe {fe:.1f}%", 3
+        b = f"Fe {fe:.1f}%" if fe >= 0.1 else fmt_pct_or_ppm(fe, "Fe", compact=True)
+        if b:
+            return "Fe", b, 3
     return "Other", "", 3
 
 
-def build_assay_summary(metrics: dict[str, float]) -> str:
-    """Format concise human-readable percentage/ppm string for a single sample or tract rollup."""
-    parts: list[str] = []
+def build_assay_summary(metrics: dict[str, float], top_commodity: str | None = None) -> str:
+    """Format concise human-readable percentage/ppm string with `topCommodity` always placed first."""
+    keyed: list[tuple[str, str]] = []
     if metrics.get("au_ppm", 0) > 0:
         s = fmt_precious_ppm(metrics["au_ppm"], "Au", include_ozt=True)
         if s:
-            parts.append(s)
+            keyed.append(("Au", s))
     if metrics.get("pt_pd_ppb", 0) > 0:
-        p = metrics["pt_pd_ppb"]
-        parts.append(f"Pt/Pd {p / 1000.0:.2f} ppm" if p >= 1000 else f"Pt/Pd {p:.0f} ppb")
+        s = fmt_ppb(metrics["pt_pd_ppb"], "Pt/Pd", compact=False)
+        if s:
+            keyed.append(("PGE", s))
     if metrics.get("ag_ppm", 0) > 0:
         s = fmt_precious_ppm(metrics["ag_ppm"], "Ag", include_ozt=False)
         if s:
-            parts.append(s)
+            keyed.append(("Ag", s))
     for k, sym in [("cu_pct", "Cu"), ("pb_pct", "Pb"), ("zn_pct", "Zn"), ("cr_pct", "Cr"), ("ni_pct", "Ni")]:
         if metrics.get(k, 0) > 0:
             s = fmt_pct_or_ppm(metrics[k], sym)
             if s:
-                parts.append(s)
+                keyed.append((sym, s))
     if metrics.get("mo_ppm", 0) > 0:
-        m = metrics["mo_ppm"]
-        parts.append(f"Mo {m / 10000.0:.2f}%" if m >= 1000 else f"Mo {m:.0f} ppm")
+        s = fmt_ppm_or_pct(metrics["mo_ppm"], "Mo", pct_threshold=1000.0)
+        if s:
+            keyed.append(("Mo", s))
     if metrics.get("ree_ppm", 0) > 0:
-        r = metrics["ree_ppm"]
-        parts.append(f"REE {r / 10000.0:.2f}%" if r >= 1000 else f"REE {r:.0f} ppm")
+        s = fmt_ppm_or_pct(metrics["ree_ppm"], "REE", pct_threshold=1000.0)
+        if s:
+            keyed.append(("REE", s))
     if metrics.get("w_ppm", 0) > 0:
-        w = metrics["w_ppm"]
-        parts.append(f"W {w / 10000.0:.2f}%" if w >= 1000 else f"W {w:.0f} ppm")
+        s = fmt_ppm_or_pct(metrics["w_ppm"], "W", pct_threshold=1000.0)
+        if s:
+            keyed.append(("W", s))
     if metrics.get("li_ppm", 0) > 0:
-        parts.append(f"Li {metrics['li_ppm']:.0f} ppm")
-    if metrics.get("fe_pct", 0) > 0 and len(parts) < 5:
-        parts.append(f"Fe {metrics['fe_pct']:.1f}%")
-    return " • ".join(parts[:6])
+        s = fmt_ppm_or_pct(metrics["li_ppm"], "Li", pct_threshold=10000.0)
+        if s:
+            keyed.append(("Li", s))
+    if metrics.get("fe_pct", 0) > 0:
+        fe = metrics["fe_pct"]
+        s = f"Fe {fe:.1f}%" if fe >= 0.1 else fmt_pct_or_ppm(fe, "Fe")
+        if s:
+            keyed.append(("Fe", s))
+
+    top_c = top_commodity or compute_top_commodity_and_badge(metrics)[0]
+    if top_c and keyed:
+        for i, (code, _) in enumerate(keyed):
+            if code == top_c:
+                if i > 0:
+                    keyed.insert(0, keyed.pop(i))
+                break
+
+    # Keep Fe only when it's top_comm or total entries <= 5
+    parts: list[str] = []
+    for code, txt in keyed:
+        if code == "Fe" and top_c != "Fe" and len(parts) >= 5:
+            continue
+        parts.append(txt)
+        if len(parts) >= 6:
+            break
+    return " • ".join(parts)
 
 
 # ---------------------------------------------------------------------------
@@ -537,7 +1032,36 @@ def load_mt_boundary(border_geojsonl: Path) -> Any:
     if not geoms:
         return box(*MT_BBOX)
     u = shapely.unary_union(geoms)
-    return u.buffer(0.015).simplify(0.002, preserve_topology=True)
+    return u.buffer(0.002).simplify(0.001, preserve_topology=True)
+
+
+def load_mt_sgmc_age_lookup(work_dir: Path) -> dict[str, str]:
+    """Download USGS SGMC `MT.zip` (small ~6 MB) and build clean decoded-code -> geologic age lookup for MT MBMG."""
+    lookup: dict[str, str] = {}
+    try:
+        zpath = _download_cached("https://mrdata.usgs.gov/geology/state/shp/MT.zip", work_dir / "sgmc_MT.zip")
+        with zipfile.ZipFile(zpath) as zf:
+            ucsv = next((n for n in zf.namelist() if n.endswith("_units.csv")), None)
+            if not ucsv:
+                return lookup
+            with zf.open(ucsv) as fh:
+                for row in csv.DictReader(io.TextIOWrapper(fh, encoding="utf-8", errors="replace")):
+                    age = clean_geology_age(row.get("unit_age"))
+                    if not age:
+                        continue
+                    for raw_k in (row.get("orig_label"), row.get("map_sym1")):
+                        if not raw_k:
+                            continue
+                        for tok in str(raw_k).split(";"):
+                            dk = decode_fgdc_geologic_code(tok.strip())
+                            if dk and dk not in lookup:
+                                lookup[dk] = age
+                    un = sanitize_trail_text(row.get("unit_name"), max_len=110).lower()
+                    if un and f"name:{un}" not in lookup:
+                        lookup[f"name:{un}"] = age
+    except Exception as ex:
+        print(f"[prospect:MT] Optional SGMC MT age lookup skipped ({ex}); using prefix decoder.", flush=True)
+    return lookup
 
 
 # ---------------------------------------------------------------------------
@@ -712,7 +1236,7 @@ def load_usgs_geochem_mt(
         rec["top_comm"] = top_c
         rec["badge"] = badge
         rec["tier"] = tier
-        rec["summary"] = build_assay_summary(rec["metrics"])
+        rec["summary"] = build_assay_summary(rec["metrics"], top_commodity=top_c)
         if rec["summary"]:
             results.append(rec)
 
@@ -791,7 +1315,7 @@ def load_usgs_geochem_mt(
                 if not metrics:
                     continue
                 top_c, badge, tier = compute_top_commodity_and_badge(metrics)
-                summary = build_assay_summary(metrics)
+                summary = build_assay_summary(metrics, top_commodity=top_c)
                 if not summary:
                     continue
                 med = sanitize_trail_text(r.get("MEDIUM") or "Stream Sediment", max_len=32) or "Stream Sediment"
@@ -1019,8 +1543,11 @@ def cluster_blm_claims(
     geojsonl_path: Path,
     status_code: str,
     mt_prep: Any,
+    *,
+    state_geom: Any = None,
+    is_ak: bool = False,
 ) -> tuple[list[dict[str, Any]], list[tuple[str, str, str, float, float]]]:
-    """Cluster overlapping BLM MLRS PLSS claims sharing identical rounded geometry; also emit individual search rows."""
+    """Cluster overlapping BLM MLRS PLSS claims clipped strictly to state bounds; emit individual search rows."""
     clusters: dict[tuple[int, int, int, int, int], dict[str, Any]] = {}
     search_rows: list[tuple[str, str, str, float, float]] = []
     raw_count = 0
@@ -1032,11 +1559,10 @@ def cluster_blm_claims(
             continue
         try:
             g = shape(raw_g)
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
-                continue
         except Exception:
+            continue
+        g = clip_geom_to_state(g, state_geom, mt_prep, is_ak=is_ak)
+        if g is None or g.is_empty:
             continue
         pt = g.representative_point()
         if not mt_prep.intersects(pt):
@@ -1116,27 +1642,109 @@ def cluster_blm_claims(
     return cluster_list, search_rows
 
 
+_NF_ESTABLISHMENT_RE = re.compile(
+    r"(?:^|\b)(?:NF|FR|NATL\s+FOR(?:EST)?|NTL\s+FS\s+RS|NATIONAL\s+FOREST|FOREST\s+RESERVE)(?:\b|$)",
+    re.I,
+)
+_NF_TARGETED_WITHDRAWAL_TOKENS = (
+    "WITHDRAWAL",
+    "WDL",
+    "EXP ",
+    "EXPERIMENTAL",
+    "REC ",
+    "RECREATION",
+    "WATERSHED",
+    "ADMIN",
+    "ADMS",
+    "CAMPGROUND",
+    "CAMPGRND",
+    "SITE",
+    "CAVE",
+    "CREEK",
+    "LAKE",
+    "RIVER",
+    "HIGHWAY",
+    "HISTORICAL",
+    "BOTANICAL",
+    "ZOOLOGICAL",
+    "RGR DIST",
+    "RANGER",
+    "HDQTRS",
+    "HEADQUARTERS",
+    "RESEARCH",
+    "NATURAL AREA",
+    "SUMMER HOME",
+    "SU HOME",
+    "SCENIC",
+    "WILDERNESS",
+    "MONUMENT",
+    "MEMORIAL",
+    "RESERVOIR",
+)
+_PRE_FLPMA_AA_RE = re.compile(r"[A-Z]{2,4}AA\b")
+
+
 def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     """Return True only when a BLM MLRS Withdrawal record genuinely closes locatable mineral entry.
 
-    BLM MLRS includes thousands of historical `CSE_DISP='Status Record'` polygons with `SEG_MIN=None`
-    for Organic Act National Forest boundaries (`FOREST SERVICE NATIONAL FORESTS WITHDRAWAL`), stock
-    driveways, and power-site classifications that DO NOT close federal land to 1872 Mining Law entry
-    (16 U.S.C. § 478), as well as withdrawals explicitly marked `CLSD-EXCP METALIFRUS MNG` (open to
-    metalliferous hard-rock mining). Only keep:
-      1. Active (`Authorized` / `Interim` / `Pending`) withdrawals where `SEG_MIN` segregates
-         `LOCATABLE` or `ALL` minerals, OR
-      2. Statutory mineral-entry closures (Wilderness, National Parks/Monuments/Refuges/Battlefields/
-         Recreation Areas, Wild & Scenic Rivers, Military/Defense, Indian Reservations).
+    Excludes:
+      - `CLSD-EXCP METALIFRUS MNG` (explicitly open to metalliferous hard-rock mining, 30 U.S.C. § 621).
+      - Land `OPENING ORDER` polygons (open ground, not closures).
+      - Historical 1897 Organic Act National Forest establishment proclamations (`FOREST SERVICE NATIONAL
+        FORESTS WITHDRAWAL` when `Status Record`, pre-FLPMA `AA` serial like `NMNMAA 025018` Carson NF /
+        Gila NF / Cibola NF / Santa Fe NF, >=100k ac whole-forest proclamation, or bare NF/FR name like
+        `INYO NATL FOREST`) — National Forests are statutorily open to 1872 Mining Law entry (16 U.S.C. § 478)
+        unless covered by a specific targeted site/watershed/recreation/wilderness withdrawal.
+      - Historic 19th-century Indian Treaty land-cession `Status Record` polygons (e.g. MT Fort Laramie / Crow
+        `MTMTAA 100746 / 100807`, CO Ute Treaty `COC 057152*`), while keeping active `Authorized`/`Interim`/
+        `Pending` Tribal reservation withdrawals.
+
+    Keeps:
+      1. True statutory closures (Wilderness, National Parks, National Monuments, National Refuges,
+         National Battlefields, National Recreation Areas, Wild & Scenic Rivers, Military/Defense/Navy/Army/
+         Air Force) — EVEN when `SEG_MIN='NONE'` (preserving NV Devils Hole NM, NV Desert NWR, CA USFS
+         Wild & Scenic Rivers, etc.) or `Status Record` (preserving Glacier NP, Bob Marshall Wilderness, etc.).
+      2. Active (`Authorized`/`Interim`/`Pending`) Indian Reservation / Indian Use / Indian Trust withdrawals.
+      3. Active (`Authorized`/`Interim`/`Pending`) targeted withdrawals where `SEG_MIN` explicitly segregates
+         `LOCATABLE` or `ALL` minerals (excluding `SEG_MIN='NONE'` surface-only power sites / stock driveways).
     """
     disp = str(props.get("CSE_DISP") or "").strip().upper()
     seg_min = str(props.get("SEG_MIN") or "").strip().upper()
     prod = str(props.get("BLM_PROD") or "").strip().upper()
-    if "EXCP METALIFRUS" in seg_min or seg_min == "NONE":
+    cname = str(props.get("CSE_NAME") or "").strip().upper()
+    cse_nr = str(props.get("CSE_NR") or "").strip().upper()
+    leg_nr = str(props.get("LEG_CSE_NR") or "").strip().upper()
+    try:
+        acres = float(props.get("RCRD_ACRS") or 0.0)
+    except Exception:
+        acres = 0.0
+
+    # 1. Explicit statutory exemptions / opening orders
+    if "EXCP METALIFRUS" in seg_min:
         return False
-    is_seg_closed = ("LOCATABLE" in seg_min) or (seg_min in ("ALL", "ALL MINERALS")) or ("ALL MINERALS" in seg_min)
-    if disp in ("AUTHORIZED", "INTERIM", "PENDING") and is_seg_closed:
-        return True
+    if "OPENING ORDER" in cname:
+        return False
+
+    is_active_disp = disp in ("AUTHORIZED", "INTERIM", "PENDING")
+
+    # 2. Exclude Organic Act National Forest establishment proclamations (open under 16 U.S.C. § 478)
+    if "NATIONAL FORESTS WITHDRAWAL" in prod:
+        if not is_active_disp:
+            return False
+        if acres >= 100_000.0:
+            return False
+        if _PRE_FLPMA_AA_RE.search(leg_nr) or _PRE_FLPMA_AA_RE.search(cse_nr):
+            return False
+        if cname and _NF_ESTABLISHMENT_RE.search(cname) and not any(
+            tok in cname for tok in _NF_TARGETED_WITHDRAWAL_TOKENS
+        ):
+            return False
+
+    # 3. Exclude historic 19th-century Indian Treaty `Status Record` MTP boundaries
+    if "INDIAN" in prod and not is_active_disp:
+        return False
+
+    # 4. True statutory mineral-entry closures (checked BEFORE rejecting SEG_MIN='NONE'!)
     statutory_tokens = (
         "WILDERNESS",
         "NATIONAL PARK",
@@ -1149,11 +1757,26 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
         "DEFENSE",
         "AIR FORCE",
         "ARMY",
+        "NAVY",
         "MILITARY",
+    )
+    if any(tok in prod for tok in statutory_tokens):
+        return True
+
+    # 5. Active current Indian Reservations / Tribal Trust withdrawals (Authorized/Interim/Pending only)
+    active_indian_tokens = (
         "INDIAN RESERVATION",
         "INDIAN USE",
+        "INDIAN TRUST",
     )
-    return any(tok in prod for tok in statutory_tokens)
+    if is_active_disp and any(tok in prod for tok in active_indian_tokens):
+        return True
+
+    # 6. Non-statutory withdrawals: surface-only `SEG_MIN='NONE'` (e.g. Power Sites, Stock Driveways) do NOT close locatables
+    if seg_min == "NONE":
+        return False
+    is_seg_closed = ("LOCATABLE" in seg_min) or (seg_min in ("ALL", "ALL MINERALS")) or ("ALL MINERALS" in seg_min)
+    return is_active_disp and is_seg_closed
 
 
 def enrich_polygon_with_spatial_geology(
@@ -1172,13 +1795,15 @@ def enrich_polygon_with_spatial_geology(
     mine_recs: list[dict[str, Any]],
     mine_tree: STRtree | None,
 ) -> dict[str, Any]:
-    """Spatially join real USGS lab assays (inside & within 1 mi), MBMG 1:100k geology, district & mines."""
+    """Spatially join real USGS lab assays (inside & within 1 mi of polygon boundary), geology, district & mines."""
     out: dict[str, Any] = {}
     b = poly_geom.bounds
+    lat_pad = 0.016
+    lon_pad = min(0.15, lat_pad / max(0.2, math.cos(math.radians(rep_pt.y))))
 
-    # 1. USGS Lab Assays (inside polygon + within ~1.0 mi = 0.016 deg lat / 0.022 deg lon in MT)
+    # 1. USGS Lab Assays (inside polygon + within 1.0 mi of polygon boundary)
     if assay_tree is not None:
-        search_box = box(b[0] - 0.022, b[1] - 0.016, b[2] + 0.022, b[3] + 0.016)
+        search_box = box(b[0] - lon_pad, b[1] - lat_pad, b[2] + lon_pad, b[3] + lat_pad)
         cand_idxs = assay_tree.query(search_box)
         in_metrics: dict[str, float] = {}
         near_metrics: dict[str, float] = {}
@@ -1200,9 +1825,9 @@ def enrich_polygon_with_spatial_geology(
                     if v > near_metrics.get(k, 0.0):
                         near_metrics[k] = v
             else:
-                dmi = haversine_miles(rep_pt.y, rep_pt.x, pt.y, pt.x)
-                # Also check distance to polygon boundary if polygon is large (>1 mi wide)
-                if dmi <= 1.0 or poly_geom.distance(pt) <= 0.015:
+                p_edge, _ = nearest_points(poly_geom, pt)
+                dmi = haversine_miles(p_edge.y, p_edge.x, pt.y, pt.x)
+                if dmi <= 1.0:
                     near_cnt += 1
                     if dmi < nearest_mi:
                         nearest_mi = dmi
@@ -1213,7 +1838,7 @@ def enrich_polygon_with_spatial_geology(
         if near_cnt > 0:
             active_metrics = in_metrics if in_cnt > 0 else near_metrics
             top_c, badge, _tier = compute_top_commodity_and_badge(active_metrics)
-            summ = build_assay_summary(active_metrics)
+            summ = build_assay_summary(active_metrics, top_commodity=top_c)
             out["assayCountIn"] = in_cnt
             out["assayCount1Mi"] = near_cnt
             if nearest_mi < 99.0:
@@ -1222,7 +1847,12 @@ def enrich_polygon_with_spatial_geology(
             if badge:
                 out["assayBadge"] = badge
             if summ:
-                prefix = f"Inside ({in_cnt} USGS assays): " if in_cnt > 0 else f"Within 1 mi ({near_cnt} USGS assays): "
+                if in_cnt > 0:
+                    noun = "USGS assay" if in_cnt == 1 else "USGS assays"
+                    prefix = f"Inside ({in_cnt} {noun}): "
+                else:
+                    noun = "USGS assay" if near_cnt == 1 else "USGS assays"
+                    prefix = f"Within 1 mi ({near_cnt} {noun}): "
                 out["assaySummary"] = (prefix + summ)[:240]
             for k, prop_k in (
                 ("au_ppm", "auMaxPpm"),
@@ -1234,11 +1864,16 @@ def enrich_polygon_with_spatial_geology(
                 ("pt_pd_ppb", "ptPdMaxPpb"),
                 ("fe_pct", "feMaxPct"),
                 ("ree_ppm", "reeMaxPpm"),
+                ("cr_pct", "crMaxPct"),
+                ("ni_pct", "niMaxPct"),
+                ("li_ppm", "liMaxPpm"),
+                ("w_ppm", "wMaxPpm"),
             ):
-                if active_metrics.get(k, 0) > 0:
-                    out[prop_k] = round(active_metrics[k], 4)
+                rv = _safe_round_pos(active_metrics.get(k), 4)
+                if rv is not None:
+                    out[prop_k] = rv
 
-    # 2. MBMG 1:100k Bedrock Geology at representative point
+    # 2. Bedrock Geology at representative point
     if geo_tree is not None:
         for idx in geo_tree.query(rep_pt):
             ii = int(idx)
@@ -1254,7 +1889,7 @@ def enrich_polygon_with_spatial_geology(
                     out["geologyAge"] = gp["age"]
                 break
 
-    # 3. MT DEQ Hard Rock Mining District / Sapphire Belt
+    # 3. Hard Rock Mining District / Sapphire Belt
     if dist_tree is not None:
         for idx in dist_tree.query(rep_pt):
             ii = int(idx)
@@ -1262,16 +1897,20 @@ def enrich_polygon_with_spatial_geology(
                 out["districtName"] = dist_names[ii]
                 break
 
-    # 4. Historic Mines within 1 mi
+    # 4. Historic Mines within 1 mi of polygon boundary
     if mine_tree is not None:
-        mbox = box(b[0] - 0.022, b[1] - 0.016, b[2] + 0.022, b[3] + 0.016)
+        mbox = box(b[0] - lon_pad, b[1] - lat_pad, b[2] + lon_pad, b[3] + lat_pad)
         m_idxs = mine_tree.query(mbox)
         mcnt = 0
         comms_counter: Counter[str] = Counter()
         for idx in m_idxs:
             ii = int(idx)
             pt = mine_pts[ii]
-            if poly_geom.contains(pt) or haversine_miles(rep_pt.y, rep_pt.x, pt.y, pt.x) <= 1.0:
+            is_near = poly_geom.contains(pt)
+            if not is_near:
+                p_edge, _ = nearest_points(poly_geom, pt)
+                is_near = haversine_miles(p_edge.y, p_edge.x, pt.y, pt.x) <= 1.0
+            if is_near:
                 mcnt += 1
                 for tok in (mine_recs[ii].get("commodities") or "").split(","):
                     t = tok.strip()
@@ -1537,6 +2176,7 @@ def compile_prospect_pmtiles(
     return {
         "tiles_written": len(encoded_tiles),
         "size_bytes": out_pmtiles.stat().st_size,
+        "bounds": [round(minx, 4), round(miny, 4), round(maxx, 4), round(maxy, 4)],
         "min_zoom": min_zoom,
         "max_zoom": max_zoom,
         "layers": layer_names,
@@ -1571,6 +2211,14 @@ def write_prospect_search_and_assay_db(
         deduped.append((t, sub, k, round(float(lat), 5), round(float(lon), 5)))
 
     conn = init_search_db(db_path, seed_places=deduped, reset=True)
+    # Upgrade Prospect search DB with FTS5 prefix='2 3' B-trees + kind index (snappy even at 300k+ rows in NV!)
+    conn.execute("DROP TABLE IF EXISTS places_fts;")
+    conn.execute(
+        "CREATE VIRTUAL TABLE places_fts USING fts5("
+        "title, subtitle, kind, content='places', content_rowid='id', "
+        "tokenize='unicode61 remove_diacritics 2', prefix='2 3');"
+    )
+    conn.execute("CREATE INDEX IF NOT EXISTS idx_places_kind ON places(kind);")
     conn.execute(
         """
         CREATE TABLE IF NOT EXISTS geochem_assays (
@@ -1612,19 +2260,19 @@ def write_prospect_search_and_assay_db(
             r["date_str"],
             r["source"],
             r["top_comm"],
-            round(m["au_ppm"], 5) if "au_ppm" in m else None,
-            round(m["ag_ppm"], 4) if "ag_ppm" in m else None,
-            round(m["cu_pct"], 5) if "cu_pct" in m else None,
-            round(m["pb_pct"], 5) if "pb_pct" in m else None,
-            round(m["zn_pct"], 5) if "zn_pct" in m else None,
-            round(m["mo_ppm"], 3) if "mo_ppm" in m else None,
-            round(m["pt_pd_ppb"], 2) if "pt_pd_ppb" in m else None,
-            round(m["fe_pct"], 4) if "fe_pct" in m else None,
-            round(m["ree_ppm"], 2) if "ree_ppm" in m else None,
-            round(m["cr_pct"], 5) if "cr_pct" in m else None,
-            round(m["ni_pct"], 5) if "ni_pct" in m else None,
-            round(m["li_ppm"], 2) if "li_ppm" in m else None,
-            round(m["w_ppm"], 2) if "w_ppm" in m else None,
+            _safe_round_pos(m.get("au_ppm"), 5),
+            _safe_round_pos(m.get("ag_ppm"), 4),
+            _safe_round_pos(m.get("cu_pct"), 5),
+            _safe_round_pos(m.get("pb_pct"), 5),
+            _safe_round_pos(m.get("zn_pct"), 5),
+            _safe_round_pos(m.get("mo_ppm"), 3),
+            _safe_round_pos(m.get("pt_pd_ppb"), 2),
+            _safe_round_pos(m.get("fe_pct"), 4),
+            _safe_round_pos(m.get("ree_ppm"), 2),
+            _safe_round_pos(m.get("cr_pct"), 5),
+            _safe_round_pos(m.get("ni_pct"), 5),
+            _safe_round_pos(m.get("li_ppm"), 2),
+            _safe_round_pos(m.get("w_ppm"), 2),
             r["summary"],
         ))
     conn.executemany(
@@ -1660,6 +2308,8 @@ def publish_mt_prospect_to_r2(
     pmtiles_path: Path,
     search_db_path: Path,
     coverage: dict[str, int],
+    *,
+    verify_cdn: bool = True,
 ) -> dict[str, Any]:
     s3 = r2_sync.create_r2_client()
     pm_meta = upload_to_state_r2(pmtiles_path, "mt", verify_pmtiles=True, delete_local=False, client=s3)
@@ -1688,6 +2338,21 @@ def publish_mt_prospect_to_r2(
         Metadata={"sha256": m_sha},
     )
     print(f"[r2] Updated r2://{bucket}/{manifest_key} with prospect section (sha256={m_sha[:16]}...)")
+
+    if verify_cdn:
+        pm_url = f"https://packs.outlandmaps.com/mt/{pm_meta['name']}"
+        req = urllib.request.Request(pm_url, headers={**UA, "Range": "bytes=0-15"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            magic = r.read()[:7]
+            if r.status not in (200, 206) or magic != b"PMTiles":
+                raise RuntimeError(f"Live CDN verify failed for {pm_url}: status={r.status} magic={magic!r}")
+        m_url = "https://packs.outlandmaps.com/mt/manifest.json"
+        with urllib.request.urlopen(urllib.request.Request(m_url, headers=UA), timeout=25) as r:
+            live_m = json.loads(r.read().decode("utf-8"))
+            if not live_m.get("prospect", {}).get("files"):
+                raise RuntimeError(f"Live CDN manifest missing prospect section at {m_url}")
+        print("[cdn:MT] Verified live zero-auth HTTP 206 PMTiles + manifest.json on packs.outlandmaps.com", flush=True)
+
     return {"pmtiles": pm_meta, "search_db": db_meta, "manifest_sha256": m_sha}
 
 
@@ -1695,19 +2360,28 @@ def publish_mt_prospect_to_r2(
 # Main Build Orchestrator
 # ---------------------------------------------------------------------------
 
-def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str, Any]:
+def build_montana_prospect(
+    work_dir: Path,
+    *,
+    publish: bool = False,
+    national_dir: Path | None = None,
+    cleanup_after_publish: bool = False,
+) -> dict[str, Any]:
     work_dir.mkdir(parents=True, exist_ok=True)
-    usgs_files = ensure_usgs_bulk_files(work_dir)
+    bulk_dir = national_dir if national_dir is not None else work_dir
+    bulk_dir.mkdir(parents=True, exist_ok=True)
+    usgs_files = ensure_usgs_bulk_files(bulk_dir)
     arcgis_files = asyncio.run(harvest_all_arcgis_layers(work_dir))
 
     mt_geom = load_mt_boundary(arcgis_files["mt_state_border"])
     mt_prep = prep(mt_geom)
+    mt_point_prep = prep(mt_geom.buffer(0.01))
 
     # 1. Load USGS Lab Assays
     assay_recs = load_usgs_geochem_mt(
         usgs_files["ngdbrock-tab.zip"],
         usgs_files["geochem.zip"],
-        mt_prep,
+        mt_point_prep,
     )
     assay_pts = [Point(r["lon"], r["lat"]) for r in assay_recs]
     assay_tree = STRtree(assay_pts) if assay_pts else None
@@ -1718,24 +2392,23 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
         usgs_files["critical_mineral_deposits_v3.zip"],
         usgs_files["USGS_NMWI_v2_shapefiles.zip"],
         arcgis_files["deq_abandoned_mines"],
-        mt_prep,
-        work_dir,
+        mt_point_prep,
+        bulk_dir,
     )
     mine_pts = [Point(r["lon"], r["lat"]) for r in mine_recs]
     mine_tree = STRtree(mine_pts) if mine_pts else None
 
-    # 3. Load Mining Districts + Sapphire Belts
+    # 3. Load Mining Districts + Sapphire Belts (clipped strictly to MT border)
     district_features: list[dict[str, Any]] = []
     dist_geoms: list[Any] = []
     dist_names: list[str] = []
-    search_rows: list[tuple[str, str, str, float, float]] = []
+    priority_search_rows: list[tuple[str, str, str, float, float]] = []
+    claim_search_rows: list[tuple[str, str, str, float, float]] = []
 
     for ft in iter_geojsonl(arcgis_files["deq_mining_districts"]):
         try:
-            g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
+            g = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep)
+            if g is None or g.is_empty:
                 continue
         except Exception:
             continue
@@ -1758,15 +2431,13 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
             },
         })
         sub = f"Montana Hard Rock Mining District" + (f" ({alt})" if alt else "")
-        search_rows.append((f"{dname} Mining District", sub, "MINING_DISTRICT", round(pt.y, 5), round(pt.x, 5)))
+        priority_search_rows.append((f"{dname} Mining District", sub, "MINING_DISTRICT", round(pt.y, 5), round(pt.x, 5)))
 
     for s_key, s_kind in (("mbmg_yogo_sapphire", "YOGO_SAPPHIRE"), ("mbmg_alluvial_sapphire", "ALLUVIAL_SAPPHIRE")):
         for ft in iter_geojsonl(arcgis_files[s_key]):
             try:
-                g = shape(ft["geometry"])
-                if not g.is_valid:
-                    g = g.buffer(0)
-                if g.is_empty:
+                g = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep)
+                if g is None or g.is_empty:
                     continue
             except Exception:
                 continue
@@ -1786,60 +2457,70 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
                     "source": "MBMG",
                 },
             })
-            search_rows.append((f"{dname} Sapphire Belt", desc or "Montana Sapphire Deposit (MBMG)", "SAPPHIRE_BELT", round(pt.y, 5), round(pt.x, 5)))
+            priority_search_rows.append((f"{dname} Sapphire Belt", desc or "Montana Sapphire Deposit (MBMG)", "SAPPHIRE_BELT", round(pt.y, 5), round(pt.x, 5)))
 
     dist_tree = STRtree(dist_geoms) if dist_geoms else None
     print(f"[prospect] Loaded {len(district_features):,} mining districts & sapphire belts", flush=True)
 
-    # 4. Load MBMG 1:100k Seamless Statewide Geology (pre-simplified cleanly for z7-z13)
+    # 4. Load MBMG 1:100k Seamless Statewide Geology (FGDC decoded + SGMC/prefix ages + clipped to MT)
+    # Note: Live ArcGIS schema of MapUnitPolys100k_DM3/FeatureServer/0 exposes ONLY
+    # ['OBJECTID','MapUnit','Name','Description'] (requesting MapUnitAgeDisplay triggers HTTP 400);
+    # we still read MapUnitAgeDisplay if present, and fill age cleanly from USGS SGMC MT_units + unit prefix.
+    mt_age_lookup = load_mt_sgmc_age_lookup(work_dir)
     geology_features: list[dict[str, Any]] = []
     geo_geoms: list[Any] = []
     geo_props: list[dict[str, Any]] = []
     for ft in iter_geojsonl(arcgis_files["mbmg_geology_100k"]):
         try:
-            g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
+            sg = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep, simplify_tol=0.00022)
+            if sg is None or sg.is_empty:
                 continue
         except Exception:
             continue
         p = ft.get("properties") or {}
-        ucode = sanitize_trail_text(p.get("MapUnit") or p.get("Label"), max_len=24)
-        uname = sanitize_trail_text(p.get("Name") or p.get("MapUnitName"), max_len=110)
-        uage = sanitize_trail_text(p.get("MapUnitAgeDisplay"), max_len=60)
+        raw_ucode = p.get("MapUnit") or p.get("Label") or ""
+        ucode = decode_fgdc_geologic_code(raw_ucode)
+        uname = sanitize_trail_text(_NONE_ON_MAP_RE.sub("", str(p.get("Name") or p.get("MapUnitName") or "")), max_len=110)
         raw_desc = p.get("MapUnitLith") or p.get("Description") or ""
-        # Extract concise first lithology sentence from MBMG DM3 Description (strip quadrangle header prefixes if long)
         if raw_desc and not p.get("MapUnitLith"):
             cleaned_desc = re.sub(r"\s+", " ", str(raw_desc)).strip()
             cleaned_desc = re.sub(r"^[A-Za-z0-9\s\-/]+quadrangle:\s*", "", cleaned_desc, flags=re.I)
             first_sent = cleaned_desc.split(". ")[0].strip()
             raw_desc = first_sent if len(first_sent) >= 18 else cleaned_desc
-        ulith = sanitize_trail_text(raw_desc, max_len=130)
+        ulith = sanitize_trail_text(_NONE_ON_MAP_RE.sub("", str(raw_desc)), max_len=130)
+        if not uname or (ucode and uname.lower() == ucode.lower()):
+            uname = sanitize_trail_text(ulith.split(" — ")[0], max_len=90) if ulith else "Geologic Unit"
+        uage = clean_geology_age(p.get("MapUnitAgeDisplay") or p.get("MapUnitAge"))
+        if not uage:
+            uage = (
+                mt_age_lookup.get(ucode)
+                or mt_age_lookup.get(f"name:{uname.lower()}")
+                or infer_age_from_unit_code(ucode)
+            )
         lclass = classify_lithology(ulith, uname, ucode)
         pr = {
             "unitCode": ucode,
-            "unitName": uname or ucode or "Geologic Unit",
+            "unitName": uname or "Geologic Unit",
             "age": uage,
             "lithology": ulith,
             "lithClass": lclass,
             "source": "MBMG 1:100k",
         }
-        # Light topology-preserving simplification (~22m) keeps 116k polygons fast and compact
-        sg = g.simplify(0.00022, preserve_topology=True)
-        if sg.is_empty:
-            sg = g
         geo_geoms.append(sg)
         geo_props.append(pr)
         geology_features.append({"type": "Feature", "geometry": sg, "properties": pr})
     geo_tree = STRtree(geo_geoms) if geo_geoms else None
     print(f"[prospect] Loaded {len(geology_features):,} MBMG 1:100k geology polygons", flush=True)
 
-    # 5. Cluster Active & Recently Closed BLM Mining Claims + Enrich with Spatial USGS Percentages!
-    active_clusters, active_search = cluster_blm_claims(arcgis_files["blm_claims_active"], "ACTIVE", mt_prep)
-    closed_clusters, closed_search = cluster_blm_claims(arcgis_files["blm_claims_closed"], "CLOSED_RECENT", mt_prep)
-    search_rows.extend(active_search)
-    search_rows.extend(closed_search)
+    # 5. Cluster Active & Recently Closed BLM Mining Claims (clipped strictly to MT!) + Spatial USGS Rollup
+    active_clusters, active_search = cluster_blm_claims(
+        arcgis_files["blm_claims_active"], "ACTIVE", mt_prep, state_geom=mt_geom
+    )
+    closed_clusters, closed_search = cluster_blm_claims(
+        arcgis_files["blm_claims_closed"], "CLOSED_RECENT", mt_prep, state_geom=mt_geom
+    )
+    claim_search_rows.extend(active_search)
+    claim_search_rows.extend(closed_search)
 
     active_claim_features: list[dict[str, Any]] = []
     for c in active_clusters:
@@ -1895,22 +2576,17 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
         }
         closed_claim_features.append({"type": "Feature", "geometry": c["geom"], "properties": props})
 
-    # 6. Federal Withdrawals (Strictly TRUE Locatable-Mineral Closures — Exclude Open National Forest Organic Act Proclamations!)
+    # 6. Federal Withdrawals (Strictly TRUE Locatable-Mineral Closures — Exclude Treaty Status Records & NF Proclamations!)
     withdrawal_features: list[dict[str, Any]] = []
     for ft in iter_geojsonl(arcgis_files["blm_withdrawals"]):
         p = ft.get("properties") or {}
         if not is_true_locatable_mineral_withdrawal(p):
             continue
         try:
-            g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
+            g = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep, simplify_tol=0.00015)
+            if g is None or g.is_empty:
                 continue
         except Exception:
-            continue
-        pt = g.representative_point()
-        if not mt_prep.intersects(pt):
             continue
         raw_wname = p.get("CSE_NAME") or p.get("BLM_PROD") or "Federal Mineral Withdrawal"
         wname = sanitize_trail_text(raw_wname, max_len=90) or "Federal Mineral Withdrawal"
@@ -1925,7 +2601,7 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
             pass
         withdrawal_features.append({
             "type": "Feature",
-            "geometry": g.simplify(0.00015, preserve_topology=True),
+            "geometry": g,
             "properties": {
                 "status": "WITHDRAWN",
                 "caseName": wname,
@@ -1945,16 +2621,12 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
     # 7a. MT DNRC State Trust Metalliferous / Other Minerals (14,745 tracts — Leaseable via DNRC MMB)
     for ft in iter_geojsonl(arcgis_files["dnrc_other_minerals"]):
         try:
-            g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
+            g = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep, simplify_tol=0.00012)
+            if g is None or g.is_empty:
                 continue
         except Exception:
             continue
         pt = g.representative_point()
-        if not mt_prep.intersects(pt):
-            continue
         p = ft.get("properties") or {}
         strid = sanitize_trail_text(p.get("STRID"), max_len=40)
         glegl = sanitize_trail_text(p.get("Othr_GLegl"), max_len=60)
@@ -1975,7 +2647,7 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
         )
         lease_features.append({
             "type": "Feature",
-            "geometry": g.simplify(0.00012, preserve_topology=True),
+            "geometry": g,
             "properties": {
                 "leaseKind": "STATE_METALLIFEROUS",
                 "leaseStatus": "AVAILABLE_STATE_TRUST",
@@ -1993,16 +2665,12 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
     # 7b. MT DNRC Active State Oil & Gas Leases (1,057)
     for ft in iter_geojsonl(arcgis_files["dnrc_og_active_leases"]):
         try:
-            g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
+            g = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep, simplify_tol=0.00012)
+            if g is None or g.is_empty:
                 continue
         except Exception:
             continue
         pt = g.representative_point()
-        if not mt_prep.intersects(pt):
-            continue
         p = ft.get("properties") or {}
         agree = sanitize_trail_text(p.get("AgreementNumber"), max_len=40)
         lessee = sanitize_trail_text(p.get("PrimaryCustomer"), max_len=90)
@@ -2014,13 +2682,14 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
             acres = round(float(p.get("OGLeaseAcres") or 0.0), 1)
         except Exception:
             pass
+        title = f"Active State O&G Lease {agree}".strip()
         lease_features.append({
             "type": "Feature",
-            "geometry": g.simplify(0.00012, preserve_topology=True),
+            "geometry": g,
             "properties": {
                 "leaseKind": "STATE_OIL_GAS",
                 "leaseStatus": "ACTIVE_LEASE",
-                "title": f"Active State O&G Lease {agree}".strip(),
+                "title": title,
                 "agreementNo": agree,
                 "lessee": lessee,
                 "plssLegal": f"{trs} {legal}".strip(),
@@ -2030,6 +2699,13 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
             },
         })
         dnrc_active_lease_count += 1
+        priority_search_rows.append((
+            title,
+            f"Active MT DNRC Lease • {lessee}" if lessee else "Active MT DNRC State Lease",
+            "STATE_MINERAL_LEASE",
+            round(pt.y, 5),
+            round(pt.x, 5),
+        ))
 
     # 7c. BLM Active Exploration Notices, Plans of Ops, Non-Energy Solid Leasables & Coal Cases
     for src_key, lkind, lstat, lbl in (
@@ -2040,15 +2716,10 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
     ):
         for ft in iter_geojsonl(arcgis_files[src_key]):
             try:
-                g = shape(ft["geometry"])
-                if not g.is_valid:
-                    g = g.buffer(0)
-                if g.is_empty:
+                g = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep, simplify_tol=0.00012)
+                if g is None or g.is_empty:
                     continue
             except Exception:
-                continue
-            pt = g.representative_point()
-            if not mt_prep.intersects(pt):
                 continue
             p = ft.get("properties") or {}
             cname = sanitize_trail_text(p.get("CSE_NAME"), max_len=80) or lbl
@@ -2061,7 +2732,7 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
                 pass
             lease_features.append({
                 "type": "Feature",
-                "geometry": g.simplify(0.00012, preserve_topology=True),
+                "geometry": g,
                 "properties": {
                     "leaseKind": lkind,
                     "leaseStatus": lstat,
@@ -2074,13 +2745,18 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
                 },
             })
 
+    # Geometrically subtract active lease polygons from AVAILABLE_STATE_TRUST and emit trust BEFORE active leases/ops
+    lease_features = subtract_active_leases_from_trust(lease_features)
+    dnrc_state_trust_count = sum(
+        1 for ft in lease_features if (ft.get("properties") or {}).get("leaseStatus") == "AVAILABLE_STATE_TRUST"
+    )
     print(
         f"[prospect] Prepared {len(lease_features):,} mineral lease/trust/ops polygons "
         f"(DNRC State Trust={dnrc_state_trust_count:,}, Active State O&G={dnrc_active_lease_count:,})",
         flush=True,
     )
 
-    # 8. Build Point GeoJSONs for `geochem_assays` & `historic_mines` + search rows
+    # 8. Build Point GeoJSONs for `geochem_assays` & `historic_mines` + priority search rows
     assay_features: list[dict[str, Any]] = []
     for r in assay_recs:
         m = r["metrics"]
@@ -2110,15 +2786,16 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
             ("li_ppm", "liPpm"),
             ("w_ppm", "wPpm"),
         ):
-            if k in m and m[k] > 0:
-                props[pk] = round(m[k], 4)
+            rv = _safe_round_pos(m.get(k), 4)
+            if rv is not None:
+                props[pk] = rv
         assay_features.append({
             "type": "Feature",
             "geometry": Point(r["lon"], r["lat"]),
             "properties": props,
         })
         if r["tier"] == 1 and r["badge"]:
-            search_rows.append((
+            priority_search_rows.append((
                 f"USGS Assay {r['badge']} ({r['lab_id']})",
                 f"{r['medium']} • {r['summary']}",
                 "USGS_ASSAY",
@@ -2144,7 +2821,10 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
         })
         kind = "CRITICAL_MINERAL" if r["source"] == "USGS Critical Minerals v3.0" else "HISTORIC_MINE"
         sub = " • ".join(x for x in (r["siteType"], r["commodities"], r["source"]) if x)
-        search_rows.append((r["name"], sub, kind, r["lat"], r["lon"]))
+        priority_search_rows.append((r["name"], sub, kind, r["lat"], r["lon"]))
+
+    # Always index mines, districts, leases, and tier-1 assays BEFORE claim rows
+    search_rows = priority_search_rows + claim_search_rows
 
     # 9. Compile PMTiles + SQLite Search/Assay DB
     out_dir = work_dir / "out"
@@ -2181,6 +2861,9 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
         "state": "mt",
         "pmtiles": str(pmtiles_path),
         "search_db": str(search_db_path),
+        "pmtiles_mb": round(pm_info["size_bytes"] / 1e6, 2),
+        "bounds": pm_info["bounds"],
+        "search_db_mb": round(search_db_path.stat().st_size / 1e6, 2),
         "pmtiles_info": pm_info,
         "search_db_info": db_info,
         "coverage": coverage,
@@ -2189,8 +2872,11 @@ def build_montana_prospect(work_dir: Path, *, publish: bool = False) -> dict[str
     print("[prospect] BUILD SUMMARY:", json.dumps(coverage, indent=2), flush=True)
 
     if publish:
-        summary["r2"] = publish_mt_prospect_to_r2(pmtiles_path, search_db_path, coverage)
+        summary["r2"] = publish_mt_prospect_to_r2(pmtiles_path, search_db_path, coverage, verify_cdn=True)
         (out_dir / "mt_prospect_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+        if cleanup_after_publish:
+            shutil.rmtree(work_dir, ignore_errors=True)
+            print(f"[clean:MT] Deleted temporary scratch {work_dir}", flush=True)
 
     return summary
 

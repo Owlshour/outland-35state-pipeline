@@ -53,27 +53,38 @@ from shapely.prepared import prep
 from shapely.strtree import STRtree
 
 from pipeline.prospect.mt_prospect_builder import (
+    AK_WEST_CLIP_BOX,
     BLM_HUB_BASE,
     SCIENCEBASE_ITEMS,
     UA,
     USGS_BULK_URLS,
     _NGDB_CHEM_TABLES,
     _NGDB_ELEM_SPEC,
+    _NONE_ON_MAP_RE,
     _convert_unit,
     _download_cached,
+    _safe_round_pos,
     build_assay_summary,
     build_montana_prospect,
     classify_lithology,
+    clean_generalize_unit_name,
+    clean_geology_age,
+    clean_ut_trscombo,
+    clip_geom_to_state,
     cluster_blm_claims,
     compile_prospect_pmtiles,
     compute_top_commodity_and_badge,
+    decode_fgdc_geologic_code,
     enrich_polygon_with_spatial_geology,
     ensure_usgs_bulk_files,
+    extract_polygonal_geometry,
     format_plss_legal,
     haversine_miles,
+    infer_age_from_unit_code,
     is_true_locatable_mineral_withdrawal,
     iter_geojsonl,
     parse_ngdb_qualified_float,
+    subtract_active_leases_from_trust,
     write_prospect_search_and_assay_db,
 )
 from pipeline.trails_rec.common_trails import (
@@ -149,7 +160,7 @@ STATE_EXTRA_ARCGIS: dict[str, dict[str, dict[str, Any]]] = {
     "ut": {
         "ut_sitla_mineral_own": {
             "url": "https://gis.trustlands.utah.gov/mapping/rest/services/Ownership_Mineral/FeatureServer/0",
-            "where": "1=1",
+            "where": "otherown = 1",
             "out_fields": "objectid,oilgasown,coalown,otherown,legalown,minownacres,countylabel,trscombo",
             "concurrency": 6,
         },
@@ -169,23 +180,23 @@ STATE_EXTRA_ARCGIS: dict[str, dict[str, dict[str, Any]]] = {
         },
         "az_asld_mineral_leases": {
             "url": "https://gisdata.azland.gov/server/rest/services/ASLD/Arizona_State_Trust_Land_Mineral_Lease_Parcels/FeatureServer/0",
-            "where": "1=1",
-            "out_fields": "objectid,township,townshipdirection,range,rangedirection,section,acres,gisacres,legaldescription,name,accountname",
+            "where": "name <> '' AND name IS NOT NULL",
+            "out_fields": "objectid,township,townshipdirection,range,rangedirection,section,acres,gisacres,legaldescription,name,accountname,openstatus",
             "concurrency": 6,
         },
     },
     "nm": {
         "nm_slo_active_leases": {
-            "url": "https://mapservice.nmstatelands.org/arcgis/rest/services/Public/SLO_Active_Leases_t/MapServer/0",
-            "where": "1=1",
-            "out_fields": "OBJECTID,UNIQUEKEY,STATUS,LSE_ACRG,OGRID_NAM",
+            "url": "https://mapservice.nmstatelands.org/arcgis/rest/services/Public/SLO_Active_Leases_t/MapServer/1",
+            "where": "LEASE_TYPE NOT IN ('Salt Water Disposal', 'Water')",
+            "out_fields": "OBJECTID,UNIQUEKEY,STATUS,LEASE_TYPE,SUB_TYPE,LSE_ACRG,OGRID_NAM",
             "concurrency": 4,
         },
     },
     "id": {
         "id_idl_endowment": {
             "url": "https://services2.arcgis.com/1cvrwLhZRFh3okEF/arcgis/rest/services/State_Ownership/FeatureServer/0",
-            "where": "1=1",
+            "where": "OWNERTYPE = 'Beneficiary: IDL Endowment'",
             "out_fields": "OBJECTID,PARCELID,GISACRES,L_ACRES,OWNERTYPE,SURF_ENDOWMENT_DESC",
             "concurrency": 6,
         },
@@ -210,9 +221,9 @@ STATE_EXTRA_ARCGIS: dict[str, dict[str, dict[str, Any]]] = {
             "concurrency": 4,
         },
         "ak_dnr_mineral_orders": {
-            "url": "https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/MineralActivity_MineralOrder/FeatureServer/0",
+            "url": "https://arcgis.dnr.alaska.gov/arcgis/rest/services/OpenData/MineralActivity_MineralOrder/FeatureServer/1",
             "where": "1=1",
-            "out_fields": "OBJECTID,CASE_ID,CSTMRNM,CSTYPDSCRP,CSSTTSDSCR,LNDSTTSDSC,LANDSTATUS",
+            "out_fields": "OBJECTID,CASE_ID,CSTMRNM,CSTYPDSCRP,CSSTTSDSCR,LNDSTTSDSC,LANDSTATUS,CTSCLABEL",
             "concurrency": 4,
         },
         "ak_usgs_geology": {
@@ -233,7 +244,7 @@ def safe_query_bbox_for_state(state_code: str, geom: Any) -> tuple[float, float,
     """Compute a clean WGS84 ArcGIS query bbox, avoiding Alaska ±180° antimeridian globe wrap."""
     st = state_code.strip().lower()
     if st == "ak":
-        return (-179.9, 51.2, -129.9, 71.5)
+        return (-179.5, 51.0, -129.5, 71.6)
     minx, miny, maxx, maxy = geom.bounds
     return (round(minx - 0.05, 4), round(miny - 0.05, 4), round(maxx + 0.05, 4), round(maxy + 0.05, 4))
 
@@ -242,7 +253,7 @@ def load_state_boundary(
     state_code: str,
     national_dir: Path,
 ) -> tuple[Any, Any, tuple[float, float, float, float], str, str]:
-    """Return `(buffered_geom, prepared_geom, query_bbox, fips_2digit, display_name)` from Census TIGER."""
+    """Return `(clip_geom, prepared_geom, query_bbox, fips_2digit, display_name)` from Census TIGER."""
     st = state_code.strip().lower()
     if st not in STATE_FIPS:
         raise ValueError(f"Unknown US state code: {state_code!r}")
@@ -264,13 +275,15 @@ def load_state_boundary(
             g = shapely_wkb.loads(geom_wkb[i])
             if not g.is_valid:
                 g = g.buffer(0)
-            # For Alaska, discard tiny >0° E Aleutian wrap slivers for bbox math while keeping Western Hemisphere intact
-            if st == "ak" and g.geom_type == "MultiPolygon":
-                west_parts = [p for p in g.geoms if p.bounds[2] <= 0.0]
-                if west_parts:
-                    g = shapely.unary_union(west_parts)
+            # For Alaska, strictly clip to Western Hemisphere [-179.5, 51.0, -129.5, 71.6]
+            if st == "ak":
+                g = extract_polygonal_geometry(g.intersection(AK_WEST_CLIP_BOX))
+                if g is None or g.is_empty:
+                    g = AK_WEST_CLIP_BOX
             qbbox = safe_query_bbox_for_state(st, g)
-            buf = g.buffer(0.015).simplify(0.002, preserve_topology=True)
+            buf = g.buffer(0.002).simplify(0.001, preserve_topology=True)
+            if st == "ak":
+                buf = extract_polygonal_geometry(buf.intersection(AK_WEST_CLIP_BOX)) or g
             return buf, prep(buf), qbbox, str(fields[fp_i][i]).zfill(2), str(fields[nm_i][i])
     raise RuntimeError(f"State {target_upper} not found in Census TIGER shapefile")
 
@@ -398,7 +411,7 @@ def load_usgs_geochem_for_state(
         rec["top_comm"] = top_c
         rec["badge"] = badge
         rec["tier"] = tier
-        rec["summary"] = build_assay_summary(rec["metrics"])
+        rec["summary"] = build_assay_summary(rec["metrics"], top_commodity=top_c)
         if rec["summary"]:
             results.append(rec)
 
@@ -477,7 +490,7 @@ def load_usgs_geochem_for_state(
                 if not metrics:
                     continue
                 top_c, badge, tier = compute_top_commodity_and_badge(metrics)
-                summary = build_assay_summary(metrics)
+                summary = build_assay_summary(metrics, top_commodity=top_c)
                 if not summary:
                     continue
                 med = sanitize_trail_text(r.get("MEDIUM") or "Stream Sediment", max_len=32) or "Stream Sediment"
@@ -697,6 +710,8 @@ def load_sgmc_geology_for_state(
     state_code: str,
     state_prep: Any,
     work_dir: Path,
+    *,
+    state_geom: Any = None,
 ) -> tuple[list[dict[str, Any]], list[Any], list[dict[str, Any]]]:
     """Download & parse USGS SGMC `{ST}.zip` (`{ST}_geol_poly.shp` + `{ST}_units.csv`) for any CONUS state."""
     st_up = state_code.strip().upper()
@@ -732,25 +747,33 @@ def load_sgmc_geology_for_state(
     for i in range(n_rows):
         try:
             g = shapely_wkb.loads(geom_wkb[i])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
-                continue
         except Exception:
             continue
-        orig_lbl = sanitize_trail_text(fields[idx["ORIG_LABEL"]][i] if "ORIG_LABEL" in idx else "", max_len=24)
+        raw_orig = str(fields[idx["ORIG_LABEL"]][i] if "ORIG_LABEL" in idx else "").strip()
+        raw_sgmc = str(fields[idx["SGMC_LABEL"]][i] if "SGMC_LABEL" in idx else "").strip()
         ulink = str(fields[idx["UNIT_LINK"]][i] if "UNIT_LINK" in idx else "").strip()
         gen = str(fields[idx["GENERALIZE"]][i] if "GENERALIZE" in idx else "").strip()
         # Skip open-water polygons
-        if orig_lbl.lower() == "water" or gen.lower() == "water" or "water;" in ulink.lower():
+        if raw_orig.lower() == "water" or gen.lower() == "water" or "water;" in ulink.lower():
             continue
 
+        sg = clip_geom_to_state(g, state_geom, state_prep, simplify_tol=0.00022)
+        if sg is None or sg.is_empty:
+            continue
+
+        ucode = decode_fgdc_geologic_code(raw_orig, sgmc_label=raw_sgmc)
         urow = units_by_link.get(ulink) or {}
-        uname = sanitize_trail_text(urow.get("unit_name"), max_len=110) or orig_lbl or "Geologic Unit"
-        uage = sanitize_trail_text(urow.get("unit_age"), max_len=60)
-        rocks = [sanitize_trail_text(urow.get(k), max_len=50) for k in ("rocktype1", "rocktype2", "rocktype3")]
+        raw_uname = _NONE_ON_MAP_RE.sub("", str(urow.get("unit_name") or "")).strip()
+        uname = sanitize_trail_text(raw_uname, max_len=110)
+        uage = clean_geology_age(urow.get("unit_age"))
+        if not uage:
+            uage = infer_age_from_unit_code(ucode)
+        rocks = [
+            sanitize_trail_text(_NONE_ON_MAP_RE.sub("", str(urow.get(k) or "")), max_len=50)
+            for k in ("rocktype1", "rocktype2", "rocktype3")
+        ]
         rocks = [r for r in rocks if r]
-        raw_desc = (urow.get("unitdesc") or "").strip()
+        raw_desc = _NONE_ON_MAP_RE.sub("", str(urow.get("unitdesc") or "")).strip()
         first_sent = re.sub(r"\s+", " ", raw_desc).split(". ")[0].strip() if raw_desc else ""
         if rocks and first_sent:
             ulith = sanitize_trail_text(f"{', '.join(rocks[:3])} — {first_sent}", max_len=130)
@@ -759,18 +782,29 @@ def load_sgmc_geology_for_state(
         else:
             ulith = sanitize_trail_text(first_sent or gen, max_len=130)
 
-        lclass = classify_sgmc_generalize(gen, ulith, uname, orig_lbl)
+        # Fallback unitName to clean rock/lithology description whenever unitName is empty or equals unitCode
+        if not uname or (ucode and uname.lower() == ucode.lower()) or (raw_orig and uname.lower() == raw_orig.lower()):
+            rock_name = sanitize_trail_text(", ".join(r.title() for r in rocks[:3]), max_len=90) if rocks else ""
+            if rock_name and (not ucode or rock_name.lower() != ucode.lower()):
+                uname = rock_name
+            elif ucode.lower() == "dam":
+                uname = "Dam / Artificial Fill"
+            else:
+                gen_name = clean_generalize_unit_name(gen)
+                if gen_name and (not ucode or gen_name.lower() != ucode.lower()):
+                    uname = gen_name
+                else:
+                    uname = sanitize_trail_text(first_sent, max_len=90) or "Geologic Unit"
+
+        lclass = classify_sgmc_generalize(gen, ulith, uname, ucode)
         pr = {
-            "unitCode": orig_lbl,
-            "unitName": uname,
+            "unitCode": ucode,
+            "unitName": uname or "Geologic Unit",
             "age": uage,
             "lithology": ulith,
             "lithClass": lclass,
             "source": "USGS SGMC",
         }
-        sg = g.simplify(0.00022, preserve_topology=True)
-        if sg.is_empty:
-            sg = g
         geo_geoms.append(sg)
         geo_props.append(pr)
         geology_features.append({"type": "Feature", "geometry": sg, "properties": pr})
@@ -782,6 +816,8 @@ def load_sgmc_geology_for_state(
 def load_ak_usgs_geology(
     geol_geojsonl: Path,
     state_prep: Any,
+    *,
+    state_geom: Any = None,
 ) -> tuple[list[dict[str, Any]], list[Any], list[dict[str, Any]]]:
     """Load official USGS Geologic Map of Alaska (`Geologic_map_of_Alaska_FeatureLayer/FeatureServer/6`)."""
     geology_features: list[dict[str, Any]] = []
@@ -790,35 +826,40 @@ def load_ak_usgs_geology(
     for ft in iter_geojsonl(geol_geojsonl):
         try:
             g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
-                continue
         except Exception:
             continue
         p = ft.get("properties") or {}
-        ucode = sanitize_trail_text(p.get("STATE_LABEL"), max_len=24)
-        uname = sanitize_trail_text(p.get("STATE_UNITNAME"), max_len=110) or ucode or "Geologic Unit"
+        raw_legend = sanitize_trail_text(p.get("LEGEND"), max_len=180)
+        legend_code = ""
+        legend_desc = raw_legend
+        if " - " in raw_legend:
+            legend_code, legend_desc = [part.strip() for part in raw_legend.split(" - ", 1)]
+        ucode = decode_fgdc_geologic_code(legend_code) if legend_code else decode_fgdc_geologic_code(p.get("STATE_LABEL"))
+        uname = sanitize_trail_text(p.get("STATE_UNITNAME"), max_len=110) or sanitize_trail_text(legend_desc, max_len=110)
         if uname.lower() in ("water", "ice", "glacier", "icefield"):
             continue
-        uage = sanitize_trail_text(p.get("AGE_RANGE"), max_len=60)
-        ulith = sanitize_trail_text(p.get("LEGEND"), max_len=130)
+
+        sg = clip_geom_to_state(g, state_geom, state_prep, is_ak=True, simplify_tol=0.0005)
+        if sg is None or sg.is_empty:
+            continue
+
+        uage = clean_geology_age(p.get("AGE_RANGE")) or infer_age_from_unit_code(ucode)
+        ulith = sanitize_trail_text(legend_desc, max_len=130)
+        if not uname or (ucode and uname.lower() == ucode.lower()):
+            uname = ulith or "Geologic Unit"
         lclass = classify_lithology(ulith, uname, ucode)
         pr = {
             "unitCode": ucode,
-            "unitName": uname,
+            "unitName": uname or "Geologic Unit",
             "age": uage,
-            "lithology": ulith if ulith != uname else "",
+            "lithology": ulith if ulith.lower() != uname.lower() else "",
             "lithClass": lclass,
             "source": "USGS AK Geology",
         }
-        sg = g.simplify(0.0005, preserve_topology=True)
-        if sg.is_empty:
-            sg = g
         geo_geoms.append(sg)
         geo_props.append(pr)
         geology_features.append({"type": "Feature", "geometry": sg, "properties": pr})
-    print(f"[prospect:AK] Loaded {len(geology_features):,} USGS AK Geology polygons", flush=True)
+    print(f"[prospect:AK] Loaded {len(geology_features):,} USGS AK Geology polygons (Western Hemisphere clipped)", flush=True)
     return geology_features, geo_geoms, geo_props
 
 
@@ -829,8 +870,10 @@ def load_ak_usgs_geology(
 def cluster_ak_state_claims(
     geojsonl_path: Path,
     state_prep: Any,
+    *,
+    state_geom: Any = None,
 ) -> tuple[list[dict[str, Any]], list[tuple[str, str, str, float, float]]]:
-    """Cluster AK DNR Active State Mining Claims cleanly by TRS/geometry cell so 41k claims tile crisply."""
+    """Cluster AK DNR Active State Mining Claims cleanly by TRS/geometry cell and index ALL into search."""
     clusters: dict[str, dict[str, Any]] = {}
     search_rows: list[tuple[str, str, str, float, float]] = []
     raw_count = 0
@@ -838,15 +881,12 @@ def cluster_ak_state_claims(
     for ft in iter_geojsonl(geojsonl_path):
         try:
             g = shape(ft["geometry"])
-            if not g.is_valid:
-                g = g.buffer(0)
-            if g.is_empty:
-                continue
         except Exception:
             continue
-        pt = g.representative_point()
-        if not state_prep.intersects(pt):
+        g = clip_geom_to_state(g, state_geom, state_prep, is_ak=True, simplify_tol=0.00012)
+        if g is None or g.is_empty:
             continue
+        pt = g.representative_point()
         raw_count += 1
         p = ft.get("properties") or {}
         cname = sanitize_trail_text(p.get("CLAIM_NAME") or p.get("CASE_ID"), max_len=80) or "AK State Claim"
@@ -870,7 +910,7 @@ def cluster_ak_state_claims(
         key = f"{round(b[0],4)}_{round(b[1],4)}_{round(b[2],4)}_{round(b[3],4)}"
         if key not in clusters:
             clusters[key] = {
-                "geom": g.simplify(0.00012, preserve_topology=True),
+                "geom": g,
                 "rep_pt": pt,
                 "status": "ACTIVE",
                 "claimCount": 0,
@@ -896,12 +936,14 @@ def cluster_ak_state_claims(
         if mod_str and mod_str > rec["modifiedDate"]:
             rec["modifiedDate"] = mod_str
 
-        if raw_count <= 25000 and cname:
+        # Index ALL AK DNR state claims (no 25k truncation cap!)
+        if cname:
             sub = " • ".join(x for x in ("Active AK State Claim", owner, mtrs) if x)
-            search_rows.append((f"{cname} ({cid})" if cid else cname, sub, "MINING_CLAIM", round(pt.y, 5), round(pt.x, 5)))
+            title = f"{cname} ({cid})" if cid and cid not in cname else cname
+            search_rows.append((title, sub, "MINING_CLAIM", round(pt.y, 5), round(pt.x, 5)))
 
     cluster_list = list(clusters.values())
-    print(f"[prospect:AK] Clustered AK DNR State Claims: {raw_count:,} raw -> {len(cluster_list):,} polygons", flush=True)
+    print(f"[prospect:AK] Clustered AK DNR State Claims: {raw_count:,} raw -> {len(cluster_list):,} polygons (search={len(search_rows):,})", flush=True)
     return cluster_list, search_rows
 
 
@@ -921,13 +963,17 @@ def build_state_extra_features(
     mine_pts: list[Point],
     mine_recs: list[dict[str, Any]],
     mine_tree: STRtree | None,
+    *,
+    state_geom: Any = None,
 ) -> dict[str, Any]:
     """Convert harvested state-agency layers into unified Prospect features (leases, state claims, withdrawals)."""
     st = state_code.strip().lower()
+    is_ak = st == "ak"
     lease_features: list[dict[str, Any]] = []
     extra_active_claims: list[dict[str, Any]] = []
     extra_withdrawals: list[dict[str, Any]] = []
-    search_rows: list[tuple[str, str, str, float, float]] = []
+    priority_search_rows: list[tuple[str, str, str, float, float]] = []
+    claim_search_rows: list[tuple[str, str, str, float, float]] = []
     state_trust_count = 0
     active_state_lease_count = 0
     ak_state_claims_raw = 0
@@ -940,29 +986,31 @@ def build_state_extra_features(
             mine_pts, mine_recs, mine_tree,
         )
 
+    def _clean_legal_str(raw_val: Any, max_len: int = 60) -> str:
+        val = sanitize_trail_text(raw_val, max_len=max_len)
+        return "" if val.strip().upper() in ("NONE", "NULL", "N/A") else val
+
     # --- UTAH (SITLA) ---
     if st == "ut":
         if "ut_sitla_mineral_own" in extra_paths:
             for ft in iter_geojsonl(extra_paths["ut_sitla_mineral_own"]):
+                p = ft.get("properties") or {}
+                if p.get("otherown") is not None and str(p.get("otherown")).strip() not in ("1", "1.0"):
+                    continue
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, simplify_tol=0.00014)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
-                p = ft.get("properties") or {}
-                trs = sanitize_trail_text(p.get("trscombo"), max_len=48)
-                legal = sanitize_trail_text(p.get("legalown"), max_len=60)
+                trs = clean_ut_trscombo(p.get("trscombo"))
+                legal = _clean_legal_str(p.get("legalown"), max_len=60)
                 county = sanitize_trail_text(p.get("countylabel"), max_len=40)
                 acres = round(float(p.get("minownacres") or 0.0), 1)
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00014, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_METALLIFEROUS",
                         "leaseStatus": "AVAILABLE_STATE_TRUST",
@@ -979,16 +1027,12 @@ def build_state_extra_features(
         if "ut_sitla_mineral_contracts" in extra_paths:
             for ft in iter_geojsonl(extra_paths["ut_sitla_mineral_contracts"]):
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, simplify_tol=0.00012)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
                 p = ft.get("properties") or {}
                 lbl = sanitize_trail_text(p.get("label") or p.get("leasegis"), max_len=36)
                 lessee = sanitize_trail_text(p.get("customer_name"), max_len=90)
@@ -997,7 +1041,7 @@ def build_state_extra_features(
                 title = f"UT SITLA Lease {lbl}" + (f" ({comm.title()})" if comm else "")
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00012, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_METALLIFEROUS",
                         "leaseStatus": "ACTIVE_LEASE",
@@ -1010,35 +1054,42 @@ def build_state_extra_features(
                     },
                 })
                 active_state_lease_count += 1
-                search_rows.append((title, f"Active UT SITLA Lease • {lessee}" if lessee else "Active UT SITLA Mineral Lease", "MINERAL_LEASE", round(pt.y, 5), round(pt.x, 5)))
+                priority_search_rows.append((
+                    title,
+                    f"Active UT SITLA Lease • {lessee}" if lessee else "Active UT SITLA Mineral Lease",
+                    "STATE_MINERAL_LEASE",
+                    round(pt.y, 5),
+                    round(pt.x, 5),
+                ))
 
     # --- ARIZONA (ASLD) ---
     elif st == "az":
         if "az_asld_base_mineral" in extra_paths:
             for ft in iter_geojsonl(extra_paths["az_asld_base_mineral"]):
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, simplify_tol=0.00014)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
                 p = ft.get("properties") or {}
                 twp = p.get("township")
-                twpd = p.get("townshipdirection") or ""
+                twpd = sanitize_trail_text(p.get("townshipdirection"), max_len=4)
                 rng = p.get("range")
-                rngd = p.get("rangedirection") or ""
+                rngd = sanitize_trail_text(p.get("rangedirection"), max_len=4)
                 sec = p.get("section")
-                trs = f"T{int(twp)}{twpd} R{int(rng)}{rngd} Sec {int(sec)}" if (twp and rng and sec) else ""
-                legal = sanitize_trail_text(p.get("legaldescription"), max_len=50)
+                trs = ""
+                try:
+                    if twp and rng and sec:
+                        trs = f"T{int(float(twp))}{twpd} R{int(float(rng))}{rngd} Sec {int(float(sec))}"
+                except Exception:
+                    trs = ""
+                legal = _clean_legal_str(p.get("legaldescription"), max_len=50)
                 acres = round(float(p.get("acres") or p.get("gisacres") or 0.0), 1)
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00014, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_METALLIFEROUS",
                         "leaseStatus": "AVAILABLE_STATE_TRUST",
@@ -1053,65 +1104,85 @@ def build_state_extra_features(
 
         if "az_asld_mineral_leases" in extra_paths:
             for ft in iter_geojsonl(extra_paths["az_asld_mineral_leases"]):
+                p = ft.get("properties") or {}
+                # Only real active leases have a non-empty agreement `name` (filters out 18,390 unleased base tracts!)
+                agree = sanitize_trail_text(p.get("name"), max_len=40)
+                if not agree:
+                    continue
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, simplify_tol=0.00012)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
-                p = ft.get("properties") or {}
-                agree = sanitize_trail_text(p.get("name"), max_len=40)
                 lessee = sanitize_trail_text(p.get("accountname"), max_len=90)
-                legal = sanitize_trail_text(p.get("legaldescription"), max_len=60)
+                twp = p.get("township")
+                twpd = sanitize_trail_text(p.get("townshipdirection"), max_len=4)
+                rng = p.get("range")
+                rngd = sanitize_trail_text(p.get("rangedirection"), max_len=4)
+                sec = p.get("section")
+                trs = ""
+                try:
+                    if twp and rng and sec:
+                        trs = f"T{int(float(twp))}{twpd} R{int(float(rng))}{rngd} Sec {int(float(sec))}"
+                except Exception:
+                    trs = ""
+                legal = _clean_legal_str(p.get("legaldescription"), max_len=60)
                 acres = round(float(p.get("acres") or p.get("gisacres") or 0.0), 1)
+                title = f"AZ State Mineral Lease {agree}"
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00012, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_METALLIFEROUS",
                         "leaseStatus": "ACTIVE_LEASE",
-                        "title": f"AZ State Mineral Lease {agree}" if agree else "AZ State Mineral Lease",
+                        "title": title,
                         "agreementNo": agree,
                         "lessee": lessee,
-                        "plssLegal": legal,
+                        "plssLegal": f"{trs} {legal}".strip(),
                         "acres": acres,
                         "source": "AZ ASLD",
                         **_enrich(g, pt),
                     },
                 })
                 active_state_lease_count += 1
+                priority_search_rows.append((
+                    title,
+                    f"Active AZ ASLD Mineral Lease • {lessee}" if lessee else "Active AZ ASLD Mineral Lease",
+                    "STATE_MINERAL_LEASE",
+                    round(pt.y, 5),
+                    round(pt.x, 5),
+                ))
 
-    # --- NEW MEXICO (NM SLO) ---
+    # --- NEW MEXICO (NM SLO Minerals Leases MapServer/1) ---
     elif st == "nm":
         if "nm_slo_active_leases" in extra_paths:
             for ft in iter_geojsonl(extra_paths["nm_slo_active_leases"]):
+                p = ft.get("properties") or {}
+                ltype = sanitize_trail_text(p.get("LEASE_TYPE"), max_len=50)
+                if ltype.lower() in ("salt water disposal", "water"):
+                    continue
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, simplify_tol=0.00014)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
-                p = ft.get("properties") or {}
                 agree = sanitize_trail_text(p.get("UNIQUEKEY"), max_len=40)
                 lessee = sanitize_trail_text(p.get("OGRID_NAM"), max_len=90)
                 acres = round(float(p.get("LSE_ACRG") or 0.0), 1)
+                title = f"NM Mineral Lease {agree}" if agree else "NM State Mineral Lease"
+                if ltype:
+                    title = f"{title} ({ltype})"
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00014, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_METALLIFEROUS",
                         "leaseStatus": "ACTIVE_LEASE",
-                        "title": f"NM State Lease {agree}" if agree else "NM State Active Lease",
+                        "title": title,
                         "agreementNo": agree,
                         "lessee": lessee,
                         "acres": acres,
@@ -1120,29 +1191,35 @@ def build_state_extra_features(
                     },
                 })
                 active_state_lease_count += 1
+                priority_search_rows.append((
+                    title,
+                    f"Active NM SLO Mineral Lease • {lessee}" if lessee else "Active NM SLO Mineral Lease",
+                    "STATE_MINERAL_LEASE",
+                    round(pt.y, 5),
+                    round(pt.x, 5),
+                ))
 
-    # --- IDAHO (ID IDL Endowment Lands) ---
+    # --- IDAHO (ID IDL Endowment Lands Only) ---
     elif st == "id":
         if "id_idl_endowment" in extra_paths:
             for ft in iter_geojsonl(extra_paths["id_idl_endowment"]):
+                p = ft.get("properties") or {}
+                ownertype = str(p.get("OWNERTYPE") or "").strip()
+                if ownertype and ownertype != "Beneficiary: IDL Endowment":
+                    continue
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, simplify_tol=0.00014)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
-                p = ft.get("properties") or {}
                 pid = sanitize_trail_text(p.get("PARCELID"), max_len=36)
-                desc = sanitize_trail_text(p.get("SURF_ENDOWMENT_DESC"), max_len=70)
+                desc = _clean_legal_str(p.get("SURF_ENDOWMENT_DESC"), max_len=70)
                 acres = round(float(p.get("GISACRES") or p.get("L_ACRES") or 0.0), 1)
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00014, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_METALLIFEROUS",
                         "leaseStatus": "AVAILABLE_STATE_TRUST",
@@ -1156,11 +1233,13 @@ def build_state_extra_features(
                 })
                 state_trust_count += 1
 
-    # --- ALASKA (AK DNR State Mining Claims, Leaseholds, Mineral Leases & Closing Orders) ---
+    # --- ALASKA (AK DNR State Mining Claims, Leaseholds, Mineral Leases & Closing Order Polygons) ---
     elif st == "ak":
         if "ak_dnr_claims_active" in extra_paths:
-            ak_clusters, ak_search = cluster_ak_state_claims(extra_paths["ak_dnr_claims_active"], state_prep)
-            search_rows.extend(ak_search)
+            ak_clusters, ak_search = cluster_ak_state_claims(
+                extra_paths["ak_dnr_claims_active"], state_prep, state_geom=state_geom
+            )
+            claim_search_rows.extend(ak_search)
             for c in ak_clusters:
                 ak_state_claims_raw += c["claimCount"]
                 enrich = _enrich(c["geom"], c["rep_pt"])
@@ -1189,22 +1268,18 @@ def build_state_extra_features(
         if "ak_dnr_leasehold" in extra_paths:
             for ft in iter_geojsonl(extra_paths["ak_dnr_leasehold"]):
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, is_ak=True, simplify_tol=0.00025)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
                 p = ft.get("properties") or {}
                 cid = sanitize_trail_text(p.get("CASE_ID"), max_len=32)
                 lessee = sanitize_trail_text(p.get("CSTMRNM"), max_len=90)
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00025, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": "STATE_LEASEHOLD",
                         "leaseStatus": "ACTIVE_OPS",
@@ -1219,28 +1294,25 @@ def build_state_extra_features(
         if "ak_dnr_mineral_leases" in extra_paths:
             for ft in iter_geojsonl(extra_paths["ak_dnr_mineral_leases"]):
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    g = clip_geom_to_state(shape(ft["geometry"]), state_geom, state_prep, is_ak=True, simplify_tol=0.00025)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
                 pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
                 p = ft.get("properties") or {}
                 cid = sanitize_trail_text(p.get("CASE_ID"), max_len=32)
                 lessee = sanitize_trail_text(p.get("CSTMRNM"), max_len=90)
                 lbl = sanitize_trail_text(p.get("CTSCLABEL") or p.get("CSTYPDSCRP"), max_len=48)
                 lkind = "STATE_OIL_GAS" if "O&G" in lbl.upper() or "OIL" in lbl.upper() else "STATE_METALLIFEROUS"
+                title = f"AK State Lease ({cid})" if cid else "AK State Mineral Lease"
                 lease_features.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00025, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "leaseKind": lkind,
                         "leaseStatus": "ACTIVE_LEASE",
-                        "title": f"AK State Lease ({cid})" if cid else "AK State Mineral Lease",
+                        "title": title,
                         "agreementNo": cid,
                         "lessee": lessee,
                         "source": "AK DNR",
@@ -1248,6 +1320,13 @@ def build_state_extra_features(
                     },
                 })
                 active_state_lease_count += 1
+                priority_search_rows.append((
+                    title,
+                    f"Active AK DNR Mineral Lease • {lessee}" if lessee else "Active AK DNR Mineral Lease",
+                    "STATE_MINERAL_LEASE",
+                    round(pt.y, 5),
+                    round(pt.x, 5),
+                ))
 
         if "ak_dnr_mineral_orders" in extra_paths:
             for ft in iter_geojsonl(extra_paths["ak_dnr_mineral_orders"]):
@@ -1255,20 +1334,19 @@ def build_state_extra_features(
                 if str(p.get("LANDSTATUS") or "").strip().upper() != "CL":
                     continue
                 try:
-                    g = shape(ft["geometry"])
-                    if not g.is_valid:
-                        g = g.buffer(0)
-                    if g.is_empty:
+                    raw_g = shape(ft["geometry"])
+                    g = extract_polygonal_geometry(raw_g if raw_g.is_valid else raw_g.buffer(0))
+                    if g is None or g.is_empty:
+                        continue
+                    g = clip_geom_to_state(g, state_geom, state_prep, is_ak=True, simplify_tol=0.00025)
+                    if g is None or g.is_empty:
                         continue
                 except Exception:
                     continue
-                pt = g.representative_point()
-                if not state_prep.intersects(pt):
-                    continue
-                cid = sanitize_trail_text(p.get("CASE_ID"), max_len=32)
+                cid = sanitize_trail_text(p.get("CASE_ID") or p.get("CTSCLABEL"), max_len=32)
                 extra_withdrawals.append({
                     "type": "Feature",
-                    "geometry": g.simplify(0.00025, preserve_topology=True),
+                    "geometry": g,
                     "properties": {
                         "status": "WITHDRAWN",
                         "caseName": f"AK Mineral Closing Order ({cid})" if cid else "AK Mineral Closing Order",
@@ -1283,7 +1361,8 @@ def build_state_extra_features(
         "leases": lease_features,
         "extra_active_claims": extra_active_claims,
         "extra_withdrawals": extra_withdrawals,
-        "search_rows": search_rows,
+        "search_rows": priority_search_rows,
+        "claim_search_rows": claim_search_rows,
         "state_trust_count": state_trust_count,
         "active_state_lease_count": active_state_lease_count,
         "ak_state_claims_raw": ak_state_claims_raw,
@@ -1481,22 +1560,33 @@ def build_state_prospect(
 
     # Montana keeps its flagship MBMG 1:100k DM3 + DNRC + DEQ + Yogo Sapphire builder
     if st == "mt":
-        return build_montana_prospect(Path("runs/scratch/prospect_mt"), publish=publish)
+        return build_montana_prospect(
+            state_root / "mt",
+            publish=publish,
+            national_dir=national_dir,
+            cleanup_after_publish=cleanup_after_publish,
+        )
 
     t0 = time.monotonic()
+    is_ak = st == "ak"
     national_dir.mkdir(parents=True, exist_ok=True)
     work_dir = state_root / st
     work_dir.mkdir(parents=True, exist_ok=True)
 
     usgs_files = ensure_usgs_bulk_files(national_dir)
-    _st_geom, state_prep, state_bbox, state_fips, state_name = load_state_boundary(st, national_dir)
+    st_geom, state_prep, state_bbox, state_fips, state_name = load_state_boundary(st, national_dir)
+    point_prep = prep(
+        extract_polygonal_geometry(st_geom.buffer(0.01).intersection(AK_WEST_CLIP_BOX)) or st_geom
+        if is_ak
+        else st_geom.buffer(0.01)
+    )
     bbox_str = f"{state_bbox[0]},{state_bbox[1]},{state_bbox[2]},{state_bbox[3]}"
 
     arcgis_files = asyncio.run(harvest_state_arcgis_layers(st, bbox_str, work_dir))
 
     # 1. Load USGS Lab Geochemistry Assays
     assay_recs = load_usgs_geochem_for_state(
-        st, state_name, state_fips, state_bbox, state_prep,
+        st, state_name, state_fips, state_bbox, point_prep,
         usgs_files["ngdbrock-tab.zip"], usgs_files["geochem.zip"],
     )
     assay_pts = [Point(r["lon"], r["lat"]) for r in assay_recs]
@@ -1504,7 +1594,7 @@ def build_state_prospect(
 
     # 2. Load Historic Mines & Critical Mineral Deposits
     mine_recs = load_historic_mines_for_state(
-        st, state_name, state_bbox, state_prep,
+        st, state_name, state_bbox, point_prep,
         usgs_files["mrds-csv.zip"],
         usgs_files["critical_mineral_deposits_v3.zip"],
         usgs_files["USGS_NMWI_v2_shapefiles.zip"],
@@ -1513,13 +1603,17 @@ def build_state_prospect(
     mine_pts = [Point(r["lon"], r["lat"]) for r in mine_recs]
     mine_tree = STRtree(mine_pts) if mine_pts else None
 
-    # 3. Load Bedrock Geology (USGS SGMC for CONUS 48; USGS AK Geology for AK)
-    if st == "ak":
-        geology_features, geo_geoms, geo_props = load_ak_usgs_geology(arcgis_files["ak_usgs_geology"], state_prep)
+    # 3. Load Bedrock Geology (USGS SGMC for CONUS 48; USGS AK Geology for AK) — clipped strictly to state!
+    if is_ak:
+        geology_features, geo_geoms, geo_props = load_ak_usgs_geology(
+            arcgis_files["ak_usgs_geology"], state_prep, state_geom=st_geom
+        )
     elif st == "hi":
         geology_features, geo_geoms, geo_props = [], [], []
     else:
-        geology_features, geo_geoms, geo_props = load_sgmc_geology_for_state(st, state_prep, work_dir)
+        geology_features, geo_geoms, geo_props = load_sgmc_geology_for_state(
+            st, state_prep, work_dir, state_geom=st_geom
+        )
     geo_tree = STRtree(geo_geoms) if geo_geoms else None
 
     district_features: list[dict[str, Any]] = []
@@ -1527,16 +1621,19 @@ def build_state_prospect(
     dist_names: list[str] = []
     dist_tree: STRtree | None = None
 
-    search_rows: list[tuple[str, str, str, float, float]] = []
+    priority_search_rows: list[tuple[str, str, str, float, float]] = []
+    claim_search_rows: list[tuple[str, str, str, float, float]] = []
 
-    # 4. BLM Federal Mining Claims (Active & Recently Closed)
+    # 4. BLM Federal Mining Claims (Active & Recently Closed — clipped strictly to state!)
     active_claim_features: list[dict[str, Any]] = []
     closed_claim_features: list[dict[str, Any]] = []
     raw_blm_active_total = 0
 
     if "blm_claims_active" in arcgis_files:
-        active_clusters, active_search = cluster_blm_claims(arcgis_files["blm_claims_active"], "ACTIVE", state_prep)
-        search_rows.extend(active_search)
+        active_clusters, active_search = cluster_blm_claims(
+            arcgis_files["blm_claims_active"], "ACTIVE", state_prep, state_geom=st_geom, is_ak=is_ak
+        )
+        claim_search_rows.extend(active_search)
         for c in active_clusters:
             raw_blm_active_total += c["claimCount"]
             enrich = enrich_polygon_with_spatial_geology(
@@ -1567,8 +1664,10 @@ def build_state_prospect(
             })
 
     if "blm_claims_closed" in arcgis_files:
-        closed_clusters, closed_search = cluster_blm_claims(arcgis_files["blm_claims_closed"], "CLOSED_RECENT", state_prep)
-        search_rows.extend(closed_search)
+        closed_clusters, closed_search = cluster_blm_claims(
+            arcgis_files["blm_claims_closed"], "CLOSED_RECENT", state_prep, state_geom=st_geom, is_ak=is_ak
+        )
+        claim_search_rows.extend(closed_search)
         for c in closed_clusters:
             enrich = enrich_polygon_with_spatial_geology(
                 c["geom"], c["rep_pt"], assay_pts, assay_recs, assay_tree,
@@ -1595,7 +1694,7 @@ def build_state_prospect(
                 },
             })
 
-    # 5. True Federal Locatable-Mineral Withdrawals
+    # 5. True Federal Locatable-Mineral Withdrawals (clipped strictly to state!)
     withdrawal_features: list[dict[str, Any]] = []
     if "blm_withdrawals" in arcgis_files:
         for ft in iter_geojsonl(arcgis_files["blm_withdrawals"]):
@@ -1603,15 +1702,10 @@ def build_state_prospect(
             if not is_true_locatable_mineral_withdrawal(p):
                 continue
             try:
-                g = shape(ft["geometry"])
-                if not g.is_valid:
-                    g = g.buffer(0)
-                if g.is_empty:
+                g = clip_geom_to_state(shape(ft["geometry"]), st_geom, state_prep, is_ak=is_ak, simplify_tol=0.00018)
+                if g is None or g.is_empty:
                     continue
             except Exception:
-                continue
-            pt = g.representative_point()
-            if not state_prep.intersects(pt):
                 continue
             raw_wname = p.get("CSE_NAME") or p.get("BLM_PROD") or "Federal Mineral Withdrawal"
             wname = sanitize_trail_text(raw_wname, max_len=90) or "Federal Mineral Withdrawal"
@@ -1626,7 +1720,7 @@ def build_state_prospect(
                 pass
             withdrawal_features.append({
                 "type": "Feature",
-                "geometry": g.simplify(0.00018, preserve_topology=True),
+                "geometry": g,
                 "properties": {
                     "status": "WITHDRAWN",
                     "caseName": wname,
@@ -1638,7 +1732,7 @@ def build_state_prospect(
             })
     print(f"[prospect:{st.upper()}] True BLM locatable-mineral withdrawals: {len(withdrawal_features):,}", flush=True)
 
-    # 6. BLM Federal Solid Leasables, Coal Cases, Notices & Plans of Operations
+    # 6. BLM Federal Solid Leasables, Coal Cases, Notices & Plans of Operations (clipped strictly to state!)
     lease_features: list[dict[str, Any]] = []
     for key, lkind, lstat, lbl in (
         ("blm_notices", "BLM_NOTICE", "ACTIVE_OPS", "BLM Exploration Notice"),
@@ -1650,16 +1744,12 @@ def build_state_prospect(
             continue
         for ft in iter_geojsonl(arcgis_files[key]):
             try:
-                g = shape(ft["geometry"])
-                if not g.is_valid:
-                    g = g.buffer(0)
-                if g.is_empty:
+                g = clip_geom_to_state(shape(ft["geometry"]), st_geom, state_prep, is_ak=is_ak, simplify_tol=0.00015)
+                if g is None or g.is_empty:
                     continue
             except Exception:
                 continue
             pt = g.representative_point()
-            if not state_prep.intersects(pt):
-                continue
             p = ft.get("properties") or {}
             cname = sanitize_trail_text(p.get("CSE_NAME") or p.get("BLM_PROD"), max_len=80) or lbl
             serial = sanitize_trail_text(p.get("CSE_NR") or p.get("LEG_CSE_NR"), max_len=32)
@@ -1675,7 +1765,7 @@ def build_state_prospect(
             )
             lease_features.append({
                 "type": "Feature",
-                "geometry": g.simplify(0.00015, preserve_topology=True),
+                "geometry": g,
                 "properties": {
                     "leaseKind": lkind,
                     "leaseStatus": lstat,
@@ -1694,14 +1784,21 @@ def build_state_prospect(
         geo_geoms, geo_props, geo_tree,
         dist_geoms, dist_names, dist_tree,
         mine_pts, mine_recs, mine_tree,
+        state_geom=st_geom,
     )
     lease_features.extend(extras["leases"])
+    # Geometrically subtract active leases from AVAILABLE_STATE_TRUST and emit trust BEFORE active leases/ops
+    lease_features = subtract_active_leases_from_trust(lease_features)
+    final_state_trust_count = sum(
+        1 for ft in lease_features if (ft.get("properties") or {}).get("leaseStatus") == "AVAILABLE_STATE_TRUST"
+    )
     active_claim_features.extend(extras["extra_active_claims"])
     withdrawal_features.extend(extras["extra_withdrawals"])
-    search_rows.extend(extras["search_rows"])
+    priority_search_rows.extend(extras["search_rows"])
+    claim_search_rows.extend(extras["claim_search_rows"])
     total_raw_active = raw_blm_active_total + extras["ak_state_claims_raw"]
 
-    # 8. Build Assay & Mine Point Features + Search Rows
+    # 8. Build Assay & Mine Point Features + Priority Search Rows (ALL historic mines ALWAYS indexed BEFORE claims!)
     assay_features: list[dict[str, Any]] = []
     for r in assay_recs:
         props = {
@@ -1721,11 +1818,12 @@ def build_state_prospect(
             ("zn_pct", "znPct"), ("mo_ppm", "moPpm"), ("pt_pd_ppb", "ptPdPpb"), ("fe_pct", "fePct"),
             ("ree_ppm", "reePpm"), ("cr_pct", "crPct"), ("ni_pct", "niPct"), ("li_ppm", "liPpm"), ("w_ppm", "wPpm"),
         ):
-            if m.get(k_src, 0.0) > 0:
-                props[k_dst] = round(m[k_src], 4)
+            rv = _safe_round_pos(m.get(k_src), 4)
+            if rv is not None:
+                props[k_dst] = rv
         assay_features.append({"type": "Feature", "geometry": Point(r["lon"], r["lat"]), "properties": props})
         if r["tier"] == 1 and r["badge"]:
-            search_rows.append((
+            priority_search_rows.append((
                 f"USGS Assay {r['badge']} ({r['lab_id']})",
                 f"{r['medium']} • {r['summary']}",
                 "USGS_ASSAY",
@@ -1749,10 +1847,12 @@ def build_state_prospect(
                 "tier": r["tier"],
             },
         })
-        if r["tier"] <= 2 or len(search_rows) < 60000:
-            kind = "CRITICAL_MINERAL" if r["source"] == "USGS Critical Minerals v3.0" else "HISTORIC_MINE"
-            sub = " • ".join(p for p in (r["siteType"], r["commodities"], r["source"]) if p)
-            search_rows.append((r["name"], sub, kind, r["lat"], r["lon"]))
+        kind = "CRITICAL_MINERAL" if r["source"] == "USGS Critical Minerals v3.0" else "HISTORIC_MINE"
+        sub = " • ".join(p for p in (r["siteType"], r["commodities"], r["source"]) if p)
+        priority_search_rows.append((r["name"], sub, kind, r["lat"], r["lon"]))
+
+    # Always index ALL mines, active leases & tier-1 assays FIRST before BLM/state claim rows
+    search_rows = priority_search_rows + claim_search_rows
 
     # 9. Compile PMTiles + Search/Spatial Assay SQLite DB
     out_dir = work_dir / "out"
@@ -1761,7 +1861,7 @@ def build_state_prospect(
     search_db_path = out_dir / f"{st}_geology_mining_search.db"
 
     # Alaska spans >45° of longitude; z6-z11 keeps AK compact (~60-85 MB) while z6-z12 gives crisp 1.7m CONUS precision
-    max_z = 11 if st == "ak" else 12
+    max_z = 11 if is_ak else 12
     pm_info = compile_prospect_pmtiles(
         {
             "mining_districts": district_features,
@@ -1784,7 +1884,7 @@ def build_state_prospect(
         "activeClaimsTotal": total_raw_active,
         "closedClaimClusters": len(closed_claim_features),
         "withdrawalCount": len(withdrawal_features),
-        "stateTrustTracts": extras["state_trust_count"],
+        "stateTrustTracts": final_state_trust_count,
         "activeStateLeases": extras["active_state_lease_count"],
         "geochemSamples": len(assay_recs),
         "historicMines": len(mine_recs),
@@ -1794,6 +1894,7 @@ def build_state_prospect(
         "state": st,
         "elapsed_sec": round(time.monotonic() - t0, 1),
         "pmtiles_mb": round(pm_info["size_bytes"] / 1e6, 2),
+        "bounds": pm_info["bounds"],
         "search_db_mb": round(search_db_path.stat().st_size / 1e6, 2),
         "coverage": coverage,
     }
