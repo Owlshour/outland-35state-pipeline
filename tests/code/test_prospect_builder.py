@@ -16,6 +16,14 @@ from pipeline.prospect.mt_prospect_builder import (
     parse_ngdb_qualified_float,
     write_prospect_search_and_assay_db,
 )
+from pipeline.prospect.state_prospect_builder import (
+    BLM_OFFICE_BY_STATE,
+    STATE_FIPS,
+    classify_sgmc_generalize,
+    manifest_r2_target_for_state,
+    parse_state_list,
+    safe_query_bbox_for_state,
+)
 
 
 class TestProspectBuilder(unittest.TestCase):
@@ -103,6 +111,47 @@ class TestProspectBuilder(unittest.TestCase):
                 "BLM_PROD": "NATIONAL PARKS WITHDRAWAL",
             })
         )
+
+    def test_50_state_generalization_registry_routing_and_ak_antimeridian_guard(self):
+        # All 50 US states registered with valid 2-digit FIPS
+        self.assertEqual(len(STATE_FIPS), 50)
+        self.assertEqual(STATE_FIPS["mt"], "30")
+        self.assertEqual(STATE_FIPS["ak"], "02")
+        self.assertEqual(STATE_FIPS["nv"], "32")
+
+        # Multi-state BLM administrative office mapping
+        self.assertEqual(BLM_OFFICE_BY_STATE["sd"], "MT")
+        self.assertEqual(BLM_OFFICE_BY_STATE["wa"], "OR")
+        self.assertEqual(BLM_OFFICE_BY_STATE["nv"], "NV")
+        self.assertEqual(BLM_OFFICE_BY_STATE["ak"], "AK")
+
+        # Alaska antimeridian bbox must NEVER wrap to +180° globe-wide query
+        ak_bbox = safe_query_bbox_for_state("ak", None)
+        self.assertLess(ak_bbox[0], -170.0)
+        self.assertLess(ak_bbox[2], -125.0)
+
+        # SGMC GENERALIZE mapping
+        self.assertEqual(classify_sgmc_generalize("Igneous, intrusive", "", "", ""), "IGNEOUS_INTRUSIVE")
+        self.assertEqual(classify_sgmc_generalize("Igneous, volcanic", "", "", ""), "IGNEOUS_VOLCANIC")
+        self.assertEqual(classify_sgmc_generalize("Unconsolidated, alluvium", "", "", ""), "ALLUVIAL_PLACER")
+        self.assertEqual(classify_sgmc_generalize("Metamorphic, undifferentiated", "", "", ""), "METAMORPHIC")
+
+        # 50-state R2 manifest routing: prod-15 write manifest.json; expansion-35 write states/{st}/manifest.dropin.json
+        b_id, k_id = manifest_r2_target_for_state("id")
+        self.assertEqual(b_id, "outland-id-packs")
+        self.assertEqual(k_id, "manifest.json")
+        b_ak, k_ak = manifest_r2_target_for_state("ak")
+        self.assertEqual(b_ak, "outland-35state-staging")
+        self.assertEqual(k_ak, "states/ak/manifest.dropin.json")
+        b_ca, k_ca = manifest_r2_target_for_state("ca")
+        self.assertEqual(b_ca, "outland-35state-staging")
+        self.assertEqual(k_ca, "states/ca/manifest.dropin.json")
+
+        # Presets parse cleanly
+        self.assertEqual(len(parse_state_list("wave1")), 6)
+        self.assertEqual(len(parse_state_list("wave2")), 6)
+        self.assertEqual(len(parse_state_list("west")), 12)
+        self.assertEqual(len(parse_state_list("all50")), 50)
 
     def test_write_prospect_search_and_assay_db_creates_fts5_and_spatial_table(self):
         with tempfile.TemporaryDirectory() as td:
