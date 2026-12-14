@@ -365,7 +365,7 @@ class TestEngCoreContractAndBugChecks(unittest.TestCase):
         )
 
     def test_mi_adventure_guide_catalog_clean_and_strips_removed_pins(self):
-        """R3-01 / DATA-16 regression: catalog/mi_adventure_guide.json has 64 clean Adam DiPietro pins,
+        """R3-01 / DATA-16 regression: catalog/mi_adventure_guide.json has 63 clean Adam DiPietro pins,
         and merge_adventure_guide_into_pmtiles strips removed pins from tiles even when no remaining pin sits in that tile."""
         import gzip
         import json
@@ -376,12 +376,16 @@ class TestEngCoreContractAndBugChecks(unittest.TestCase):
 
         cat_path = Path(__file__).resolve().parents[2] / "catalog" / "mi_adventure_guide.json"
         fc = json.loads(cat_path.read_text(encoding="utf-8"))
-        self.assertEqual(len(fc["features"]), 64)
+        self.assertEqual(len(fc["features"]), 63)
         for feat in fc["features"]:
             p = feat["properties"]
             self.assertIn("Adam DiPietro", str(p.get("sourceCredit", "")))
             self.assertNotIn("restrict", str(p.get("accessLevel", "")).lower())
             self.assertNotIn("665th", str(p.get("title", "")).lower())
+            self.assertNotEqual(str(p.get("id", "")), "mi-up-40-baltic-mine-stella-cheese")
+            if str(p.get("id", "")) == "mi-up-46c-lake-mine-spring":
+                self.assertEqual(str(p.get("guideSection", "")), "General Cool Places")
+                self.assertEqual(str(p.get("secondaryCoords", "")).strip(), "")
 
         with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as td:
             work = Path(td)
