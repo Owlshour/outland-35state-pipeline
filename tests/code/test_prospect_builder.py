@@ -14,6 +14,7 @@ from shapely.strtree import STRtree
 
 from pipeline.prospect.mt_prospect_builder import (
     _safe_round_pos,
+    backfill_geology_with_sgmc,
     build_assay_summary,
     classify_lithology,
     clean_generalize_unit_name,
@@ -27,6 +28,7 @@ from pipeline.prospect.mt_prospect_builder import (
     format_plss_legal,
     infer_age_from_unit_code,
     is_true_locatable_mineral_withdrawal,
+    load_nps_statutory_withdrawals,
     parse_ngdb_qualified_float,
     subtract_active_leases_from_trust,
     write_prospect_search_and_assay_db,
@@ -625,10 +627,232 @@ class TestProspectBuilder(unittest.TestCase):
                 encoding="utf-8",
             )
             ak_clusters, ak_rows = cluster_ak_state_claims(ak_path, ak_prep, state_geom=ak_geom)
-            self.assertEqual(len(ak_clusters), 1)
+            self.assertEqual(ak_clusters[0]["claimCount"], 1)
             self.assertEqual(len(ak_rows), 1)
             self.assertEqual(ak_rows[0][0], "R77 (ADL 744609)")
             self.assertEqual(ak_rows[0][2], "MINING_CLAIM")
+
+    def test_is_true_locatable_mineral_withdrawal_excludes_pending_bloated_and_non_locatable(self):
+        # 1. UT Lisbon Valley false positive: UTUT105861977 (Pending 164.7k ac BLM Misc / cancelled Bears Ears swap)
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "UTUT105861977",
+            "LEG_CSE_NR": "UTU    096094",
+            "CSE_NAME": None,
+            "CSE_DISP": "Pending",
+            "CSE_TYPE_NR": "231170",
+            "SEG_MIN": "ALL MINERALS",
+            "SEG_SUR": "SURFACE ESTATE CLOSED",
+            "BLM_PROD": "BLM MISCELLANEOUS WITHDRAWAL",
+            "RCRD_ACRS": 164748.708,
+            "QLTY": "15",
+            "Shape__Area": 0.07245708125939199,
+        }))
+
+        # 2. MT Elkhorn false positive: MTMT106244299 (MTM 001171 bloated 4.7x whole-section Freeform RENDER placeholder)
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "MTMT106244299",
+            "LEG_CSE_NR": "MTM    001171",
+            "CSE_NAME": None,
+            "CSE_DISP": "Authorized",
+            "CSE_TYPE_NR": "232113",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "SEG_SUR": "NONE",
+            "BLM_PROD": "FOREST SERVICE NATIONAL FORESTS WITHDRAWAL",
+            "RCRD_ACRS": 1791.32,
+            "QLTY": "15: Map to entire section Freeform (RENDER)\n, 7 intersecting parts",
+            "Shape__Area": 0.003976367843449104,
+        }))
+
+        # 3. Non-locatable statutory classes: Oil Shale (EO 5327), Power Site (30 U.S.C. 621), FERC hydro
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "UTUT106051016",
+            "CSE_DISP": "Authorized",
+            "SEG_MIN": "LEASEABLE MINERALS,LOCATABLE MINERALS",
+            "BLM_PROD": "OIL SHALE WITHDRAWAL",
+            "RCRD_ACRS": 1.0,
+            "Shape__Area": 1.319365239231279,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "MTMT106007916",
+            "CSE_DISP": "Authorized",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "BLM_PROD": "POWER SITE CLASSIFICATION WITHDRAWAL",
+            "RCRD_ACRS": 26168.0,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "MTMT105910120",
+            "CSE_DISP": "Authorized",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "BLM_PROD": "FEDERAL ENERGY REGULATORY COMMISSION WITHDRAWAL",
+            "CSE_NAME": "GIBSON DAM HYDRO",
+            "RCRD_ACRS": 68.5,
+            "QLTY": "15: Only township found , Map to entire section Freeform (RENDER)",
+            "Shape__Area": 0.0076,
+        }))
+
+        # 4. Genuine hardrock closures MUST remain True: Cooke City PLO, Rocky Mtn Front, Pending Canyonlands NP
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "MTMT106207567",
+            "LEG_CSE_NR": "MTM    092256",
+            "CSE_NAME": None,
+            "CSE_DISP": "Authorized",
+            "CSE_TYPE_NR": "232170",
+            "SEG_MIN": "ALL MINERALS",
+            "SEG_SUR": "SURFACE ESTATE CLOSED",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "RCRD_ACRS": 26223.0,
+            "QLTY": "15: Map to entire FRSTDIVNO",
+            "Shape__Area": 0.013050676781530246,
+        }))
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "MTMT106129586",
+            "LEG_CSE_NR": "MTM    097291",
+            "CSE_NAME": "RKY MTN FRONT LEGIS",
+            "CSE_DISP": "Authorized",
+            "SEG_MIN": "ALL MINERALS",
+            "BLM_PROD": "BLM MONTANA ROCKY MOUNTAIN FRONT WITHDRAWAL",
+            "RCRD_ACRS": 1.0,
+            "QLTY": "15: Map to entire section Freeform (RENDER)",
+            "Shape__Area": 0.29,
+        }))
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "UTUT106237915",
+            "CSE_NAME": "CANYONLANDS NATL PK",
+            "CSE_DISP": "Pending",
+            "SEG_MIN": "ALL MINERALS",
+            "BLM_PROD": "NATIONAL PARKS WITHDRAWAL",
+            "RCRD_ACRS": 337258.0,
+        }))
+
+    def test_load_nps_statutory_withdrawals_clips_cross_border_parks_and_filters_types(self):
+        with tempfile.TemporaryDirectory() as td:
+            nps_path = Path(td) / "nps_park_boundaries.geojsonl"
+            mt_geom = box(-116.06, 45.00, -104.03, 49.01)
+            mt_prep = prep(mt_geom)
+            # Cross-border Yellowstone NP spanning WY (44.1..45.0) + MT strip (45.0..45.10)
+            yell_poly = mapping(box(-111.10, 44.10, -109.80, 45.10))
+            libi_poly = mapping(box(-107.45, 45.55, -107.40, 45.58))
+            trail_poly = mapping(box(-114.00, 46.00, -113.50, 46.50))
+            nps_path.write_text(
+                json.dumps({
+                    "type": "Feature",
+                    "geometry": yell_poly,
+                    "properties": {
+                        "UNIT_CODE": "YELL",
+                        "UNIT_NAME": "Yellowstone National Park",
+                        "UNIT_TYPE": "National Parks",
+                        "STATE": "ID-MT-WY",
+                        "Status": "Official",
+                    },
+                }) + "\n"
+                + json.dumps({
+                    "type": "Feature",
+                    "geometry": libi_poly,
+                    "properties": {
+                        "UNIT_CODE": "LIBI",
+                        "UNIT_NAME": "Little Bighorn Battlefield National Monument",
+                        "UNIT_TYPE": "National Monuments",
+                        "STATE": "MT",
+                        "Status": "Official",
+                    },
+                }) + "\n"
+                + json.dumps({
+                    "type": "Feature",
+                    "geometry": trail_poly,
+                    "properties": {
+                        "UNIT_CODE": "CDT",
+                        "UNIT_NAME": "Continental Divide National Scenic Trail",
+                        "UNIT_TYPE": "National Scenic Trails",
+                        "STATE": "MT",
+                        "Status": "Official",
+                    },
+                }) + "\n",
+                encoding="utf-8",
+            )
+            feats = load_nps_statutory_withdrawals(nps_path, mt_geom, mt_prep)
+            self.assertEqual(len(feats), 2)
+            by_code = {f["properties"]["serialNo"]: f for f in feats}
+            self.assertIn("NPS-YELL", by_code)
+            self.assertIn("NPS-LIBI", by_code)
+            yell = by_code["NPS-YELL"]
+            # Must cover Yellowstone NP inside Montana (45.018, -110.71) and be clipped strictly to >= 45.00 N
+            self.assertTrue(yell["geometry"].contains(Point(-110.71, 45.018)))
+            self.assertGreaterEqual(yell["geometry"].bounds[1], 44.999)
+            self.assertEqual(yell["properties"]["status"], "WITHDRAWN")
+            self.assertEqual(yell["properties"]["prodType"], "National Park")
+            self.assertEqual(yell["properties"]["source"], "NPS Unit Boundaries")
+            self.assertGreater(yell["properties"]["acres"], 1000.0)
+            self.assertEqual(by_code["NPS-LIBI"]["properties"]["prodType"], "National Monument")
+
+    def test_backfill_geology_with_sgmc_fills_quad_holes_without_overlapping_mbmg(self):
+        # MBMG 1:100k stops sharply at -113.00 deg (leaving Bannack 45.161, -112.997 uncovered)
+        mbmg_poly = box(-113.50, 45.00, -113.00, 45.50)
+        mbmg_props = {
+            "unitCode": "Qal",
+            "unitName": "Alluvium",
+            "age": "Quaternary",
+            "lithology": "Alluvial gravel",
+            "lithClass": "ALLUVIAL_PLACER",
+            "source": "MBMG 1:100k",
+        }
+        mbmg_feats = [{"type": "Feature", "geometry": mbmg_poly, "properties": mbmg_props}]
+
+        # SGMC covers both sides of -113.00 deg seam + a separate uncovered Troy quad
+        sgmc_seam = {
+            "type": "Feature",
+            "geometry": box(-113.20, 45.10, -112.80, 45.30),
+            "properties": {
+                "unitCode": "Ts",
+                "unitName": "Tertiary sedimentary rocks, undifferentiated",
+                "age": "Tertiary",
+                "lithology": "medium-grained mixed clastic",
+                "lithClass": "SEDIMENTARY",
+                "source": "USGS SGMC",
+            },
+        }
+        sgmc_covered = {
+            "type": "Feature",
+            "geometry": box(-113.40, 45.10, -113.10, 45.30),
+            "properties": {
+                "unitCode": "Qal",
+                "unitName": "Alluvium",
+                "age": "Quaternary",
+                "lithology": "Alluvium",
+                "lithClass": "ALLUVIAL_PLACER",
+                "source": "USGS SGMC",
+            },
+        }
+        sgmc_troy = {
+            "type": "Feature",
+            "geometry": box(-116.00, 48.20, -115.60, 48.35),
+            "properties": {
+                "unitCode": "Yr",
+                "unitName": "Revett Formation",
+                "age": "Mesoproterozoic",
+                "lithology": "Quartzite",
+                "lithClass": "METAMORPHIC",
+                "source": "USGS SGMC",
+            },
+        }
+
+        merged, geoms, props, added = backfill_geology_with_sgmc(
+            mbmg_feats, [mbmg_poly], [mbmg_props], [sgmc_seam, sgmc_covered, sgmc_troy]
+        )
+        # 1 original MBMG + 2 SGMC (seam clipped to east of -113.00 + Troy full; fully covered dropped)
+        self.assertEqual(added, 2)
+        self.assertEqual(len(merged), 3)
+        self.assertEqual(props[0]["source"], "MBMG 1:100k")
+        # Backfilled seam polygon must cover Bannack (-112.997, 45.161) and have ZERO overlap with MBMG
+        sgmc_out = [f for f in merged if f["properties"]["source"] == "USGS SGMC"]
+        bannack_hits = [f for f in sgmc_out if f["geometry"].contains(Point(-112.997, 45.161))]
+        self.assertEqual(len(bannack_hits), 1)
+        self.assertEqual(bannack_hits[0]["properties"]["unitCode"], "Ts")
+        self.assertAlmostEqual(bannack_hits[0]["geometry"].intersection(mbmg_poly).area, 0.0, places=9)
+        # Troy & Cabinet Mtns must be covered by clean decoded SGMC
+        troy_hits = [f for f in sgmc_out if f["geometry"].contains(Point(-115.88, 48.27))]
+        self.assertEqual(len(troy_hits), 1)
+        self.assertEqual(troy_hits[0]["properties"]["unitCode"], "Yr")
+        self.assertEqual(clean_generalize_unit_name("Metamorphic, sedimentary clastic"), "Metasedimentary Rocks")
 
 
 if __name__ == "__main__":

@@ -55,7 +55,10 @@ from shapely.strtree import STRtree
 from pipeline.prospect.mt_prospect_builder import (
     AK_WEST_CLIP_BOX,
     BLM_HUB_BASE,
+    NPS_BOUNDARIES_URL,
+    NPS_WITHDRAWAL_WHERE,
     SCIENCEBASE_ITEMS,
+    SGMC_SHP_URL_TMPL,
     UA,
     USGS_BULK_URLS,
     _NGDB_CHEM_TABLES,
@@ -67,6 +70,7 @@ from pipeline.prospect.mt_prospect_builder import (
     build_assay_summary,
     build_montana_prospect,
     classify_lithology,
+    classify_sgmc_generalize,
     clean_generalize_unit_name,
     clean_geology_age,
     clean_ut_trscombo,
@@ -83,6 +87,8 @@ from pipeline.prospect.mt_prospect_builder import (
     infer_age_from_unit_code,
     is_true_locatable_mineral_withdrawal,
     iter_geojsonl,
+    load_nps_statutory_withdrawals,
+    load_sgmc_geology_for_state,
     parse_ngdb_qualified_float,
     subtract_active_leases_from_trust,
     write_prospect_search_and_assay_db,
@@ -104,7 +110,6 @@ from pipeline.orchestrator import r2_sync
 # ---------------------------------------------------------------------------
 
 CENSUS_STATES_URL = "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_state_500k.zip"
-SGMC_SHP_URL_TMPL = "https://mrdata.usgs.gov/geology/state/shp/{ST}.zip"
 AK_USGS_GEOL_URL = "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/Geologic_map_of_Alaska_FeatureLayer/FeatureServer/6"
 
 DEFAULT_NATIONAL_DIR = Path("runs/scratch/prospect_national")
@@ -687,130 +692,8 @@ def load_historic_mines_for_state(
 
 
 # ---------------------------------------------------------------------------
-# Universal Bedrock Geology Loader (USGS SGMC for CONUS 48 + USGS AK Geology)
+# Alaska Bedrock Geology Loader (CONUS SGMC loader shared in mt_prospect_builder)
 # ---------------------------------------------------------------------------
-
-def classify_sgmc_generalize(generalize: str | None, lith_text: str | None, unit_name: str | None, unit_code: str | None) -> str:
-    """Map USGS SGMC `GENERALIZE` + lithology fields cleanly to Outland's 6 visual lithClass buckets."""
-    gen = (generalize or "").lower()
-    if "ultramafic" in gen:
-        return "ULTRAMAFIC"
-    if "intrusive" in gen or "plutonic" in gen:
-        return "IGNEOUS_INTRUSIVE"
-    if "volcanic" in gen or "extrusive" in gen:
-        return "IGNEOUS_VOLCANIC"
-    if "metamorphic" in gen or "tectonite" in gen or "melange" in gen:
-        return "METAMORPHIC"
-    if "unconsolidated" in gen or "alluvi" in gen or "surficial" in gen or "glacial" in gen:
-        return "ALLUVIAL_PLACER"
-    return classify_lithology(lith_text, unit_name, unit_code)
-
-
-def load_sgmc_geology_for_state(
-    state_code: str,
-    state_prep: Any,
-    work_dir: Path,
-    *,
-    state_geom: Any = None,
-) -> tuple[list[dict[str, Any]], list[Any], list[dict[str, Any]]]:
-    """Download & parse USGS SGMC `{ST}.zip` (`{ST}_geol_poly.shp` + `{ST}_units.csv`) for any CONUS state."""
-    st_up = state_code.strip().upper()
-    url = SGMC_SHP_URL_TMPL.format(ST=st_up)
-    zpath = _download_cached(url, work_dir / f"sgmc_{st_up}.zip")
-    ext_dir = work_dir / f"sgmc_{st_up}"
-    if not list(ext_dir.rglob("*_geol_poly.shp")):
-        ext_dir.mkdir(parents=True, exist_ok=True)
-        with zipfile.ZipFile(zpath) as zf:
-            zf.extractall(ext_dir)
-
-    # 1. Load `{ST}_units.csv` metadata lookup keyed by `unit_link`
-    units_by_link: dict[str, dict[str, str]] = {}
-    csv_files = list(ext_dir.rglob("*_units.csv"))
-    if csv_files:
-        with csv_files[0].open("r", encoding="utf-8", errors="replace") as fh:
-            for row in csv.DictReader(fh):
-                lk = (row.get("unit_link") or "").strip()
-                if lk and lk not in units_by_link:
-                    units_by_link[lk] = row
-
-    # 2. Parse `{ST}_geol_poly.shp`
-    shp = next(ext_dir.rglob("*_geol_poly.shp"))
-    meta, _, geom_wkb, fields = pyogrio_raw.read(shp)
-    fnames = list(meta["fields"])
-    idx = {n.upper(): i for i, n in enumerate(fnames)}
-
-    geology_features: list[dict[str, Any]] = []
-    geo_geoms: list[Any] = []
-    geo_props: list[dict[str, Any]] = []
-    n_rows = len(fields[0]) if len(fields) > 0 else 0
-
-    for i in range(n_rows):
-        try:
-            g = shapely_wkb.loads(geom_wkb[i])
-        except Exception:
-            continue
-        raw_orig = str(fields[idx["ORIG_LABEL"]][i] if "ORIG_LABEL" in idx else "").strip()
-        raw_sgmc = str(fields[idx["SGMC_LABEL"]][i] if "SGMC_LABEL" in idx else "").strip()
-        ulink = str(fields[idx["UNIT_LINK"]][i] if "UNIT_LINK" in idx else "").strip()
-        gen = str(fields[idx["GENERALIZE"]][i] if "GENERALIZE" in idx else "").strip()
-        # Skip open-water polygons
-        if raw_orig.lower() == "water" or gen.lower() == "water" or "water;" in ulink.lower():
-            continue
-
-        sg = clip_geom_to_state(g, state_geom, state_prep, simplify_tol=0.00022)
-        if sg is None or sg.is_empty:
-            continue
-
-        ucode = decode_fgdc_geologic_code(raw_orig, sgmc_label=raw_sgmc)
-        urow = units_by_link.get(ulink) or {}
-        raw_uname = _NONE_ON_MAP_RE.sub("", str(urow.get("unit_name") or "")).strip()
-        uname = sanitize_trail_text(raw_uname, max_len=110)
-        uage = clean_geology_age(urow.get("unit_age"))
-        if not uage:
-            uage = infer_age_from_unit_code(ucode)
-        rocks = [
-            sanitize_trail_text(_NONE_ON_MAP_RE.sub("", str(urow.get(k) or "")), max_len=50)
-            for k in ("rocktype1", "rocktype2", "rocktype3")
-        ]
-        rocks = [r for r in rocks if r]
-        raw_desc = _NONE_ON_MAP_RE.sub("", str(urow.get("unitdesc") or "")).strip()
-        first_sent = re.sub(r"\s+", " ", raw_desc).split(". ")[0].strip() if raw_desc else ""
-        if rocks and first_sent:
-            ulith = sanitize_trail_text(f"{', '.join(rocks[:3])} — {first_sent}", max_len=130)
-        elif rocks:
-            ulith = sanitize_trail_text(", ".join(rocks[:3]), max_len=130)
-        else:
-            ulith = sanitize_trail_text(first_sent or gen, max_len=130)
-
-        # Fallback unitName to clean rock/lithology description whenever unitName is empty or equals unitCode
-        if not uname or (ucode and uname.lower() == ucode.lower()) or (raw_orig and uname.lower() == raw_orig.lower()):
-            rock_name = sanitize_trail_text(", ".join(r.title() for r in rocks[:3]), max_len=90) if rocks else ""
-            if rock_name and (not ucode or rock_name.lower() != ucode.lower()):
-                uname = rock_name
-            elif ucode.lower() == "dam":
-                uname = "Dam / Artificial Fill"
-            else:
-                gen_name = clean_generalize_unit_name(gen)
-                if gen_name and (not ucode or gen_name.lower() != ucode.lower()):
-                    uname = gen_name
-                else:
-                    uname = sanitize_trail_text(first_sent, max_len=90) or "Geologic Unit"
-
-        lclass = classify_sgmc_generalize(gen, ulith, uname, ucode)
-        pr = {
-            "unitCode": ucode,
-            "unitName": uname or "Geologic Unit",
-            "age": uage,
-            "lithology": ulith,
-            "lithClass": lclass,
-            "source": "USGS SGMC",
-        }
-        geo_geoms.append(sg)
-        geo_props.append(pr)
-        geology_features.append({"type": "Feature", "geometry": sg, "properties": pr})
-
-    print(f"[prospect:{st_up}] Loaded {len(geology_features):,} USGS SGMC geology polygons", flush=True)
-    return geology_features, geo_geoms, geo_props
 
 
 def load_ak_usgs_geology(
@@ -1503,6 +1386,15 @@ async def harvest_state_arcgis_layers(
             "concurrency": 4,
         }
 
+    # Always harvest official NPS National Park / National Monument boundaries (all 50 states, incl. cross-border parks)
+    specs["nps_park_boundaries"] = {
+        "url": NPS_BOUNDARIES_URL,
+        "where": NPS_WITHDRAWAL_WHERE,
+        "bbox": bbox_str,
+        "out_fields": "OBJECTID,UNIT_CODE,UNIT_NAME,UNIT_TYPE,STATE,PARKNAME,Status",
+        "concurrency": 2,
+    }
+
     # Add state-specific mineral agencies (UT SITLA, AZ ASLD, NM SLO, ID IDL, AK DNR + AK USGS Geology)
     for k, v in STATE_EXTRA_ARCGIS.get(st, {}).items():
         specs[k] = {**v, "bbox": None}
@@ -1730,7 +1622,21 @@ def build_state_prospect(
                     "source": "BLM MLRS Withdrawals",
                 },
             })
-    print(f"[prospect:{st.upper()}] True BLM locatable-mineral withdrawals: {len(withdrawal_features):,}", flush=True)
+    nps_withdrawals: list[dict[str, Any]] = []
+    if "nps_park_boundaries" in arcgis_files:
+        nps_withdrawals = load_nps_statutory_withdrawals(
+            arcgis_files["nps_park_boundaries"],
+            st_geom,
+            state_prep,
+            is_ak=is_ak,
+            simplify_tol=0.00018,
+        )
+        withdrawal_features.extend(nps_withdrawals)
+    print(
+        f"[prospect:{st.upper()}] True locatable-mineral withdrawals: {len(withdrawal_features):,} "
+        f"(BLM={len(withdrawal_features) - len(nps_withdrawals):,}, NPS NP/NM={len(nps_withdrawals):,})",
+        flush=True,
+    )
 
     # 6. BLM Federal Solid Leasables, Coal Cases, Notices & Plans of Operations (clipped strictly to state!)
     lease_features: list[dict[str, Any]] = []

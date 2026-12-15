@@ -75,6 +75,21 @@ DEFAULT_WORK_DIR = PROJECT_ROOT / "runs" / "scratch" / "prospect_mt"
 
 # Authoritative Federal & Montana State Public-Domain Endpoints
 BLM_HUB_BASE = "https://nlsdbpubgis.blm.gov/arcgishub/rest/services/HUB"
+NPS_BOUNDARIES_URL = (
+    "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/"
+    "NPS_Land_Resources_Division_Boundary_and_Tract_Data_Service/FeatureServer/2"
+)
+NPS_WITHDRAWAL_UNIT_TYPES = frozenset({
+    "national parks",
+    "national park",
+    "national monuments",
+    "national monument",
+})
+NPS_WITHDRAWAL_WHERE = (
+    "UNIT_TYPE IN ('National Parks', 'National Park', 'National Monuments', 'National Monument')"
+)
+SGMC_SHP_URL_TMPL = "https://mrdata.usgs.gov/geology/state/shp/{ST}.zip"
+
 ARCGIS_SOURCES: dict[str, dict[str, Any]] = {
     "blm_claims_active": {
         "url": f"{BLM_HUB_BASE}/BLM_Natl_MLRS_Mining_Claims_Not_Closed/FeatureServer/0",
@@ -179,6 +194,13 @@ ARCGIS_SOURCES: dict[str, dict[str, Any]] = {
         "where": "1=1",
         "bbox": None,
         "out_fields": "*",
+        "concurrency": 2,
+    },
+    "nps_park_boundaries": {
+        "url": NPS_BOUNDARIES_URL,
+        "where": NPS_WITHDRAWAL_WHERE,
+        "bbox": MT_BBOX_STR,
+        "out_fields": "OBJECTID,UNIT_CODE,UNIT_NAME,UNIT_TYPE,STATE,PARKNAME,Status",
         "concurrency": 2,
     },
 }
@@ -557,6 +579,8 @@ def clean_generalize_unit_name(gen: str | None) -> str:
         ("sedimentary, clastic", "Clastic Sedimentary Rocks"),
         ("sedimentary, carbonate", "Carbonate Sedimentary Rocks"),
         ("sedimentary, undifferentiated", "Sedimentary Rocks"),
+        ("metamorphic, sedimentary", "Metasedimentary Rocks"),
+        ("metamorphic, volcanic", "Metavolcanic Rocks"),
         ("metamorphic, undifferentiated", "Metamorphic Rocks"),
         ("tectonite", "Tectonite / Melange Rocks"),
     )
@@ -586,6 +610,402 @@ def _safe_round_pos(val: float | None, ndigits: int) -> float | None:
     if r > 0.0:
         return r
     return float(f"{val:.3g}")
+
+
+def approx_acres_for_geom(geom: Any) -> float:
+    """Estimate planar acreage of a WGS84 Polygon/MultiPolygon using latitude-corrected cosine scaling."""
+    if geom is None or geom.is_empty or geom.area <= 0.0:
+        return 0.0
+    b = geom.bounds
+    mid_lat = max(-85.0, min(85.0, 0.5 * (b[1] + b[3])))
+    sq_mi_per_deg2 = 69.05 * 69.17 * math.cos(math.radians(mid_lat))
+    return max(0.0, float(geom.area) * sq_mi_per_deg2 * 640.0)
+
+
+def classify_sgmc_generalize(
+    generalize: str | None,
+    lith_text: str | None,
+    unit_name: str | None,
+    unit_code: str | None,
+) -> str:
+    """Map USGS SGMC `GENERALIZE` + lithology fields cleanly to Outland's 6 visual lithClass buckets."""
+    gen = (generalize or "").lower()
+    if "ultramafic" in gen:
+        return "ULTRAMAFIC"
+    if "intrusive" in gen or "plutonic" in gen:
+        return "IGNEOUS_INTRUSIVE"
+    if "volcanic" in gen or "extrusive" in gen:
+        return "IGNEOUS_VOLCANIC"
+    if "metamorphic" in gen or "tectonite" in gen or "melange" in gen:
+        return "METAMORPHIC"
+    if "unconsolidated" in gen or "alluvi" in gen or "surficial" in gen or "glacial" in gen:
+        return "ALLUVIAL_PLACER"
+    return classify_lithology(lith_text or "", unit_name or "", unit_code or "")
+
+
+def load_sgmc_geology_for_state(
+    state_code: str,
+    state_prep: Any,
+    work_dir: Path,
+    *,
+    state_geom: Any = None,
+    extra_unit_lookup: dict[str, dict[str, str]] | None = None,
+) -> tuple[list[dict[str, Any]], list[Any], list[dict[str, Any]]]:
+    """Download & parse USGS SGMC `{ST}.zip` (`{ST}_geol_poly.shp` + `{ST}_units.csv`) for any CONUS state."""
+    st_up = state_code.strip().upper()
+    url = SGMC_SHP_URL_TMPL.format(ST=st_up)
+    zpath = _download_cached(url, work_dir / f"sgmc_{st_up}.zip")
+    ext_dir = work_dir / f"sgmc_{st_up}"
+    if not list(ext_dir.rglob("*_geol_poly.shp")):
+        ext_dir.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(zpath) as zf:
+            zf.extractall(ext_dir)
+
+    # 1. Load `{ST}_units.csv` metadata lookup keyed by `unit_link`
+    units_by_link: dict[str, dict[str, str]] = {}
+    csv_files = list(ext_dir.rglob("*_units.csv"))
+    if csv_files:
+        with csv_files[0].open("r", encoding="utf-8", errors="replace") as fh:
+            for row in csv.DictReader(fh):
+                lk = (row.get("unit_link") or "").strip()
+                if lk and lk not in units_by_link:
+                    units_by_link[lk] = row
+
+    # 2. Parse `{ST}_geol_poly.shp`
+    shp = next(ext_dir.rglob("*_geol_poly.shp"))
+    meta, _, geom_wkb, fields = pyogrio_raw.read(shp)
+    fnames = list(meta["fields"])
+    idx = {n.upper(): i for i, n in enumerate(fnames)}
+
+    geology_features: list[dict[str, Any]] = []
+    geo_geoms: list[Any] = []
+    geo_props: list[dict[str, Any]] = []
+    n_rows = len(fields[0]) if len(fields) > 0 else 0
+
+    for i in range(n_rows):
+        try:
+            g = shapely_wkb.loads(geom_wkb[i])
+        except Exception:
+            continue
+        raw_orig = str(fields[idx["ORIG_LABEL"]][i] if "ORIG_LABEL" in idx else "").strip()
+        raw_sgmc = str(fields[idx["SGMC_LABEL"]][i] if "SGMC_LABEL" in idx else "").strip()
+        ulink = str(fields[idx["UNIT_LINK"]][i] if "UNIT_LINK" in idx else "").strip()
+        gen = str(fields[idx["GENERALIZE"]][i] if "GENERALIZE" in idx else "").strip()
+        # Skip open-water polygons
+        if raw_orig.lower() == "water" or gen.lower() == "water" or "water;" in ulink.lower():
+            continue
+
+        sg = clip_geom_to_state(g, state_geom, state_prep, simplify_tol=0.00022)
+        if sg is None or sg.is_empty:
+            continue
+
+        ucode = decode_fgdc_geologic_code(raw_orig, sgmc_label=raw_sgmc)
+        urow = units_by_link.get(ulink) or {}
+        ext_info = (extra_unit_lookup or {}).get(ucode) if ucode else None
+        raw_uname = _NONE_ON_MAP_RE.sub("", str(urow.get("unit_name") or "")).strip()
+        uname = sanitize_trail_text(raw_uname, max_len=110)
+        if not uname and ext_info and ext_info.get("unitName"):
+            uname = sanitize_trail_text(ext_info["unitName"], max_len=110)
+        uage = clean_geology_age(urow.get("unit_age"))
+        if not uage and ext_info and ext_info.get("age"):
+            uage = sanitize_trail_text(ext_info["age"], max_len=60)
+        if not uage:
+            uage = infer_age_from_unit_code(ucode)
+        rocks = [
+            sanitize_trail_text(_NONE_ON_MAP_RE.sub("", str(urow.get(k) or "")), max_len=50)
+            for k in ("rocktype1", "rocktype2", "rocktype3")
+        ]
+        rocks = [r for r in rocks if r]
+        raw_desc = _NONE_ON_MAP_RE.sub("", str(urow.get("unitdesc") or "")).strip()
+        first_sent = re.sub(r"\s+", " ", raw_desc).split(". ")[0].strip() if raw_desc else ""
+        if rocks and first_sent:
+            ulith = sanitize_trail_text(f"{', '.join(rocks[:3])} — {first_sent}", max_len=130)
+        elif rocks:
+            ulith = sanitize_trail_text(", ".join(rocks[:3]), max_len=130)
+        elif first_sent:
+            ulith = sanitize_trail_text(first_sent, max_len=130)
+        elif ext_info and ext_info.get("lithology"):
+            ulith = sanitize_trail_text(ext_info["lithology"], max_len=130)
+        else:
+            ulith = sanitize_trail_text(gen, max_len=130)
+
+        # Fallback unitName to clean rock/lithology description whenever unitName is empty or equals unitCode
+        if not uname or (ucode and uname.lower() == ucode.lower()) or (raw_orig and uname.lower() == raw_orig.lower()):
+            rock_name = sanitize_trail_text(", ".join(r.title() for r in rocks[:3]), max_len=90) if rocks else ""
+            if rock_name and (not ucode or rock_name.lower() != ucode.lower()):
+                uname = rock_name
+            elif ucode.lower() == "dam":
+                uname = "Dam / Artificial Fill"
+            else:
+                gen_name = clean_generalize_unit_name(gen)
+                if gen_name and (not ucode or gen_name.lower() != ucode.lower()):
+                    uname = gen_name
+                else:
+                    uname = sanitize_trail_text(first_sent, max_len=90) or "Geologic Unit"
+
+        lclass = classify_sgmc_generalize(gen, ulith, uname, ucode)
+        pr = {
+            "unitCode": ucode,
+            "unitName": uname or "Geologic Unit",
+            "age": uage,
+            "lithology": ulith,
+            "lithClass": lclass,
+            "source": "USGS SGMC",
+        }
+        geo_geoms.append(sg)
+        geo_props.append(pr)
+        geology_features.append({"type": "Feature", "geometry": sg, "properties": pr})
+
+    print(f"[prospect:{st_up}] Loaded {len(geology_features):,} USGS SGMC geology polygons", flush=True)
+    return geology_features, geo_geoms, geo_props
+
+
+def backfill_geology_with_sgmc(
+    primary_features: list[dict[str, Any]],
+    primary_geoms: list[Any],
+    primary_props: list[dict[str, Any]],
+    sgmc_features: list[dict[str, Any]],
+    *,
+    min_clipped_area: float = 1e-6,
+    min_sliver_width: float = 0.0003,
+    mask_grid_size: float = 0.0005,
+    hole_fill_area: float = 0.0002,
+) -> tuple[list[dict[str, Any]], list[Any], list[dict[str, Any]], int]:
+    """Keep 100% of primary (e.g., MBMG 1:100k) geology polygons and backfill uncovered holes with USGS SGMC.
+
+    Builds a fast 0.25°×0.25° tiled coverage mask of `primary_geoms` via GEOS OverlayNG snap-grid union
+    (filling tiny internal simplification micro-holes `< hole_fill_area` without shifting outer quad edges),
+    fast-paths interior/exterior SGMC polygons with a prepared full-coverage mask, and subtracts local cells
+    only for seam-straddling SGMC polygons via `STRtree`.
+    """
+    merged_features = list(primary_features)
+    merged_geoms = list(primary_geoms)
+    merged_props = list(primary_props)
+
+    if not sgmc_features:
+        return merged_features, merged_geoms, merged_props, 0
+
+    if not primary_geoms:
+        added = 0
+        for ft in sgmc_features:
+            g = extract_polygonal_geometry(ft.get("geometry"))
+            if g is None or g.is_empty:
+                continue
+            pr = dict(ft.get("properties") or {})
+            pr.setdefault("source", "USGS SGMC")
+            merged_features.append({"type": "Feature", "geometry": g, "properties": pr})
+            merged_geoms.append(g)
+            merged_props.append(pr)
+            added += 1
+        return merged_features, merged_geoms, merged_props, added
+
+    t_mask = time.monotonic()
+    # 1. Bucket primary polygons into 0.25°×0.25° cells and clip per cell before OverlayNG union
+    cell_step = 0.25
+    inv_step = 1.0 / cell_step
+    cell_buckets: dict[tuple[int, int], list[Any]] = defaultdict(list)
+    for g in primary_geoms:
+        if g is None or g.is_empty:
+            continue
+        b = g.bounds
+        c0, r0 = math.floor(b[0] * inv_step), math.floor(b[1] * inv_step)
+        c1, r1 = math.floor(b[2] * inv_step), math.floor(b[3] * inv_step)
+        if c0 == c1 and r0 == r1:
+            cell_buckets[(c0, r0)].append(g)
+        else:
+            for cx in range(c0, c1 + 1):
+                for cy in range(r0, r1 + 1):
+                    cell_buckets[(cx, cy)].append(g)
+
+    mask_parts: list[Any] = []
+    for (cx, cy), polys in cell_buckets.items():
+        minx, miny = cx * cell_step, cy * cell_step
+        maxx, maxy = (cx + 1) * cell_step, (cy + 1) * cell_step
+        cell_box = box(minx, miny, maxx, maxy)
+        clipped_in: list[Any] = []
+        for pg in polys:
+            pb = pg.bounds
+            if pb[0] >= minx and pb[1] >= miny and pb[2] <= maxx and pb[3] <= maxy:
+                clipped_in.append(pg)
+            else:
+                try:
+                    cp = extract_polygonal_geometry(pg.intersection(cell_box))
+                    if cp is not None and not cp.is_empty:
+                        clipped_in.append(cp)
+                except Exception:
+                    pass
+        if not clipped_in:
+            continue
+        try:
+            u = shapely.unary_union(clipped_in, grid_size=mask_grid_size) if mask_grid_size > 0.0 else shapely.unary_union(clipped_in)
+        except Exception:
+            try:
+                u = shapely.unary_union(clipped_in)
+            except Exception:
+                u = None
+        u = extract_polygonal_geometry(u)
+        if u is None or u.is_empty:
+            continue
+        # Strip tiny internal simplification micro-holes (< hole_fill_area) without altering outer quad edges
+        raw_parts = [u] if u.geom_type == "Polygon" else list(u.geoms)
+        clean_parts: list[Polygon] = []
+        for part in raw_parts:
+            if part.is_empty or part.area <= 0.0:
+                continue
+            big_holes = [h for h in part.interiors if Polygon(h).area >= hole_fill_area] if hole_fill_area > 0.0 else list(part.interiors)
+            cp = Polygon(part.exterior, big_holes)
+            if not cp.is_valid:
+                cp = cp.buffer(0)
+            cp = extract_polygonal_geometry(cp)
+            if cp is not None and not cp.is_empty:
+                if cp.geom_type == "Polygon":
+                    clean_parts.append(cp)
+                else:
+                    clean_parts.extend(cp.geoms)
+        if clean_parts:
+            cell_geom = clean_parts[0] if len(clean_parts) == 1 else MultiPolygon(clean_parts)
+            mask_parts.append(cell_geom)
+
+    mask_tree = STRtree(mask_parts) if mask_parts else None
+    mask_preps = [prep(m) for m in mask_parts]
+    full_mask_prep = None
+    if mask_parts:
+        try:
+            full_mask = mask_parts[0] if len(mask_parts) == 1 else shapely.unary_union(mask_parts)
+            if full_mask is not None and not full_mask.is_empty:
+                full_mask_prep = prep(full_mask)
+        except Exception:
+            full_mask_prep = None
+    print(
+        f"[prospect] Built primary geology coverage mask: {len(mask_parts):,} cells in {time.monotonic() - t_mask:.1f}s",
+        flush=True,
+    )
+
+    t_diff = time.monotonic()
+    added_cnt = 0
+    clipped_cnt = 0
+    dropped_cnt = 0
+
+    for ft in sgmc_features:
+        sg = extract_polygonal_geometry(ft.get("geometry"))
+        if sg is None or sg.is_empty:
+            continue
+        if not sg.is_valid:
+            sg = extract_polygonal_geometry(sg.buffer(0))
+            if sg is None or sg.is_empty:
+                continue
+
+        out_geom = sg
+        if full_mask_prep is not None:
+            if full_mask_prep.covers(sg):
+                dropped_cnt += 1
+                continue
+            intersects_primary = full_mask_prep.intersects(sg)
+        else:
+            intersects_primary = mask_tree is not None
+
+        if intersects_primary and mask_tree is not None:
+            cand_idxs = mask_tree.query(sg)
+            hits = [mask_parts[int(i)] for i in cand_idxs if mask_preps[int(i)].intersects(sg)]
+            if hits:
+                if any(mask_preps[int(i)].covers(sg) for i in cand_idxs):
+                    dropped_cnt += 1
+                    continue
+                try:
+                    cover_u = hits[0] if len(hits) == 1 else shapely.unary_union(hits)
+                    diff = sg.difference(cover_u)
+                    if not diff.is_valid:
+                        diff = diff.buffer(0)
+                    diff = extract_polygonal_geometry(diff)
+                except Exception:
+                    diff = None
+                if diff is None or diff.is_empty:
+                    dropped_cnt += 1
+                    continue
+
+                raw_parts = [diff] if diff.geom_type == "Polygon" else list(diff.geoms)
+                kept_parts: list[Polygon] = []
+                for part in raw_parts:
+                    if part.is_empty or part.area < min_clipped_area:
+                        continue
+                    # Drop thin edge-simplification slivers (~<30 m wide)
+                    if part.length > 0.0 and (2.0 * part.area / part.length) < min_sliver_width:
+                        continue
+                    kept_parts.append(part)
+                if not kept_parts:
+                    dropped_cnt += 1
+                    continue
+                out_geom = kept_parts[0] if len(kept_parts) == 1 else MultiPolygon(kept_parts)
+                clipped_cnt += 1
+
+        pr = dict(ft.get("properties") or {})
+        pr["source"] = "USGS SGMC"
+        merged_features.append({"type": "Feature", "geometry": out_geom, "properties": pr})
+        merged_geoms.append(out_geom)
+        merged_props.append(pr)
+        added_cnt += 1
+
+    print(
+        f"[prospect] Backfilled uncovered geology holes with USGS SGMC in {time.monotonic() - t_diff:.1f}s: "
+        f"added={added_cnt:,} (clipped={clipped_cnt:,}, covered_skipped={dropped_cnt:,}), "
+        f"total={len(merged_features):,}",
+        flush=True,
+    )
+    return merged_features, merged_geoms, merged_props, added_cnt
+
+
+def load_nps_statutory_withdrawals(
+    geojsonl_path: Path,
+    state_geom: Any,
+    state_prep: Any,
+    *,
+    is_ak: bool = False,
+    simplify_tol: float = 0.00018,
+) -> list[dict[str, Any]]:
+    """Load official NPS National Park / National Monument statutory withdrawals (54 U.S.C. § 100731).
+
+    Clips cross-border parks (e.g. Yellowstone NP in MT/ID/WY, Dinosaur NM in CO/UT, Death Valley NP in NV/CA)
+    strictly to `state_geom` so no National Park or Monument is ever missing when BLM MLRS omits it or files
+    it under a neighboring state office.
+    """
+    out: list[dict[str, Any]] = []
+    for ft in iter_geojsonl(geojsonl_path):
+        p = ft.get("properties") or {}
+        utype = str(p.get("UNIT_TYPE") or "").strip()
+        utype_low = utype.lower()
+        if utype_low not in NPS_WITHDRAWAL_UNIT_TYPES:
+            continue
+        status = str(p.get("Status") or p.get("STATUS") or "").strip().lower()
+        if status and status in ("proposed", "unauthorized", "deleted", "inactive"):
+            continue
+        raw_g = ft.get("geometry")
+        if not raw_g:
+            continue
+        try:
+            g = clip_geom_to_state(shape(raw_g), state_geom, state_prep, is_ak=is_ak, simplify_tol=simplify_tol)
+            if g is None or g.is_empty:
+                continue
+        except Exception:
+            continue
+        unit_name = sanitize_trail_text(
+            p.get("UNIT_NAME") or p.get("PARKNAME") or "National Park Unit",
+            max_len=90,
+        ) or "National Park Unit"
+        unit_code = sanitize_trail_text(p.get("UNIT_CODE"), max_len=16).upper()
+        prod_type = "National Park" if "park" in utype_low else "National Monument"
+        out.append({
+            "type": "Feature",
+            "geometry": g,
+            "properties": {
+                "status": "WITHDRAWN",
+                "caseName": unit_name,
+                "serialNo": f"NPS-{unit_code}" if unit_code else "",
+                "prodType": prod_type,
+                "acres": round(approx_acres_for_geom(g), 1),
+                "source": "NPS Unit Boundaries",
+            },
+        })
+    return out
 
 
 def haversine_miles(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
@@ -1690,23 +2110,36 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     Excludes:
       - `CLSD-EXCP METALIFRUS MNG` (explicitly open to metalliferous hard-rock mining, 30 U.S.C. § 621).
       - Land `OPENING ORDER` polygons (open ground, not closures).
+      - `OIL SHALE WITHDRAWAL` (EO 5327 withdrew oil shale from leasing, NOT 1872 Mining Law locatables).
+      - `POWER SITE RESERVATION / CLASSIFICATION` and `FEDERAL ENERGY REGULATORY COMMISSION` hydro withdrawals
+        (statutorily reopened to 1872 Mining Law entry by the Mining Claims Rights Restoration Act of 1955,
+        30 U.S.C. § 621).
+      - Unapproved/stale non-statutory `Pending` withdrawal applications (e.g. cancelled 2022 UT Bears Ears
+        SITLA swap `UTUT105861977`; under FLPMA 43 U.S.C. § 1714(b)(1) pending applications are not enacted
+        withdrawals and temporary segregations lapse after 2 years).
+      - Coarse MLRS whole-section/township `Freeform (RENDER)` / `Only township found` placeholder polygons on
+        non-statutory cases where MLRS failed to geocode small metes-and-bounds lots/campgrounds and painted
+        entire 640-acre sections over active mining claims (e.g. `MTMT106244299` / `MTM 001171` painting
+        8,413 acres for 1,791 recorded campground acres over active Elkhorn claim `HARDCASH`).
       - Historical 1897 Organic Act National Forest establishment proclamations (`FOREST SERVICE NATIONAL
         FORESTS WITHDRAWAL` when `Status Record`, pre-FLPMA `AA` serial like `NMNMAA 025018` Carson NF /
         Gila NF / Cibola NF / Santa Fe NF, >=100k ac whole-forest proclamation, or bare NF/FR name like
         `INYO NATL FOREST`) — National Forests are statutorily open to 1872 Mining Law entry (16 U.S.C. § 478)
         unless covered by a specific targeted site/watershed/recreation/wilderness withdrawal.
       - Historic 19th-century Indian Treaty land-cession `Status Record` polygons (e.g. MT Fort Laramie / Crow
-        `MTMTAA 100746 / 100807`, CO Ute Treaty `COC 057152*`), while keeping active `Authorized`/`Interim`/
-        `Pending` Tribal reservation withdrawals.
+        `MTMTAA 100746 / 100807`, CO Ute Treaty `COC 057152*`), while keeping active `Authorized`/`Interim`
+        Tribal reservation withdrawals.
 
     Keeps:
       1. True statutory closures (Wilderness, National Parks, National Monuments, National Refuges,
          National Battlefields, National Recreation Areas, Wild & Scenic Rivers, Military/Defense/Navy/Army/
          Air Force) — EVEN when `SEG_MIN='NONE'` (preserving NV Devils Hole NM, NV Desert NWR, CA USFS
-         Wild & Scenic Rivers, etc.) or `Status Record` (preserving Glacier NP, Bob Marshall Wilderness, etc.).
-      2. Active (`Authorized`/`Interim`/`Pending`) Indian Reservation / Indian Use / Indian Trust withdrawals.
-      3. Active (`Authorized`/`Interim`/`Pending`) targeted withdrawals where `SEG_MIN` explicitly segregates
-         `LOCATABLE` or `ALL` minerals (excluding `SEG_MIN='NONE'` surface-only power sites / stock driveways).
+         Wild & Scenic Rivers, etc.) or `Status Record`/`Pending` (preserving Glacier NP, Canyonlands NP,
+         Bob Marshall Wilderness, Hill AFB, etc.).
+      2. Active (`Authorized`/`Interim`) Indian Reservation / Indian Use / Indian Trust withdrawals.
+      3. Enacted (`Authorized`/`Interim`) targeted withdrawals where `SEG_MIN` explicitly segregates
+         `LOCATABLE` or `ALL` minerals (preserving Cooke City PLO `MTMT106207567`, Emigrant Crevice PLO
+         `MTMT106270174`, Rocky Mountain Front `MTMT106129586`, Red Cliffs NCA, etc.).
     """
     disp = str(props.get("CSE_DISP") or "").strip().upper()
     seg_min = str(props.get("SEG_MIN") or "").strip().upper()
@@ -1714,18 +2147,28 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     cname = str(props.get("CSE_NAME") or "").strip().upper()
     cse_nr = str(props.get("CSE_NR") or "").strip().upper()
     leg_nr = str(props.get("LEG_CSE_NR") or "").strip().upper()
+    qlty = str(props.get("QLTY") or "").strip().upper()
     try:
         acres = float(props.get("RCRD_ACRS") or 0.0)
     except Exception:
         acres = 0.0
+    try:
+        shape_area = float(props.get("Shape__Area") or 0.0)
+    except Exception:
+        shape_area = 0.0
 
-    # 1. Explicit statutory exemptions / opening orders
+    # 1. Explicit statutory exemptions, non-locatable mineral classes & opening orders
     if "EXCP METALIFRUS" in seg_min:
         return False
     if "OPENING ORDER" in cname:
         return False
+    if "OIL SHALE" in prod:
+        return False
+    if "POWER SITE" in prod or "FEDERAL ENERGY REGULATORY COMMISSION" in prod:
+        return False
 
-    is_active_disp = disp in ("AUTHORIZED", "INTERIM", "PENDING")
+    # Enacted non-statutory dispositions only (exclude unapproved/expired FLPMA `Pending` applications)
+    is_active_disp = disp in ("AUTHORIZED", "INTERIM")
 
     # 2. Exclude Organic Act National Forest establishment proclamations (open under 16 U.S.C. § 478)
     if "NATIONAL FORESTS WITHDRAWAL" in prod:
@@ -1744,7 +2187,7 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     if "INDIAN" in prod and not is_active_disp:
         return False
 
-    # 4. True statutory mineral-entry closures (checked BEFORE rejecting SEG_MIN='NONE'!)
+    # 4. True statutory mineral-entry closures (checked BEFORE rejecting SEG_MIN='NONE' or Pending/Status Record!)
     statutory_tokens = (
         "WILDERNESS",
         "NATIONAL PARK",
@@ -1763,7 +2206,7 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     if any(tok in prod for tok in statutory_tokens):
         return True
 
-    # 5. Active current Indian Reservations / Tribal Trust withdrawals (Authorized/Interim/Pending only)
+    # 5. Active current Indian Reservations / Tribal Trust withdrawals (Authorized/Interim only)
     active_indian_tokens = (
         "INDIAN RESERVATION",
         "INDIAN USE",
@@ -1772,7 +2215,15 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     if is_active_disp and any(tok in prod for tok in active_indian_tokens):
         return True
 
-    # 6. Non-statutory withdrawals: surface-only `SEG_MIN='NONE'` (e.g. Power Sites, Stock Driveways) do NOT close locatables
+    # 6. Exclude coarse MLRS whole-section/township Freeform (RENDER) placeholders on non-statutory cases
+    #    where MLRS failed to geocode small metes-and-bounds lots/campgrounds and painted entire 640-ac sections
+    if "FREEFORM (RENDER)" in qlty or "ONLY TOWNSHIP FOUND" in qlty:
+        est_acres = shape_area * 2_000_000.0
+        is_bloated = acres > 1.0 and est_acres > (acres * 2.0)
+        if is_bloated or (not cname and "NATIONAL FORESTS WITHDRAWAL" in prod):
+            return False
+
+    # 7. Non-statutory withdrawals: surface-only `SEG_MIN='NONE'` (e.g. Stock Driveways) do NOT close locatables
     if seg_min == "NONE":
         return False
     is_seg_closed = ("LOCATABLE" in seg_min) or (seg_min in ("ALL", "ALL MINERALS")) or ("ALL MINERALS" in seg_min)
@@ -2462,7 +2913,7 @@ def build_montana_prospect(
     dist_tree = STRtree(dist_geoms) if dist_geoms else None
     print(f"[prospect] Loaded {len(district_features):,} mining districts & sapphire belts", flush=True)
 
-    # 4. Load MBMG 1:100k Seamless Statewide Geology (FGDC decoded + SGMC/prefix ages + clipped to MT)
+    # 4. Load MBMG 1:100k Seamless Statewide Geology + USGS SGMC backfill for uncovered western MT quads
     # Note: Live ArcGIS schema of MapUnitPolys100k_DM3/FeatureServer/0 exposes ONLY
     # ['OBJECTID','MapUnit','Name','Description'] (requesting MapUnitAgeDisplay triggers HTTP 400);
     # we still read MapUnitAgeDisplay if present, and fill age cleanly from USGS SGMC MT_units + unit prefix.
@@ -2470,6 +2921,7 @@ def build_montana_prospect(
     geology_features: list[dict[str, Any]] = []
     geo_geoms: list[Any] = []
     geo_props: list[dict[str, Any]] = []
+    mbmg_unit_lookup: dict[str, dict[str, str]] = {}
     for ft in iter_geojsonl(arcgis_files["mbmg_geology_100k"]):
         try:
             sg = clip_geom_to_state(shape(ft["geometry"]), mt_geom, mt_prep, simplify_tol=0.00022)
@@ -2506,11 +2958,28 @@ def build_montana_prospect(
             "lithClass": lclass,
             "source": "MBMG 1:100k",
         }
+        if ucode and ucode not in mbmg_unit_lookup and uname and uname != "Geologic Unit":
+            mbmg_unit_lookup[ucode] = {"unitName": uname, "lithology": ulith, "age": uage}
         geo_geoms.append(sg)
         geo_props.append(pr)
         geology_features.append({"type": "Feature", "geometry": sg, "properties": pr})
-    geo_tree = STRtree(geo_geoms) if geo_geoms else None
     print(f"[prospect] Loaded {len(geology_features):,} MBMG 1:100k geology polygons", flush=True)
+
+    # Backfill uncovered MBMG 1:100k quads (e.g. Bannack, Troy, Cabinet Mtns) using USGS SGMC MT polygons
+    sgmc_mt_features, _, _ = load_sgmc_geology_for_state(
+        "mt",
+        mt_prep,
+        work_dir,
+        state_geom=mt_geom,
+        extra_unit_lookup=mbmg_unit_lookup,
+    )
+    geology_features, geo_geoms, geo_props, _sgmc_added = backfill_geology_with_sgmc(
+        geology_features,
+        geo_geoms,
+        geo_props,
+        sgmc_mt_features,
+    )
+    geo_tree = STRtree(geo_geoms) if geo_geoms else None
 
     # 5. Cluster Active & Recently Closed BLM Mining Claims (clipped strictly to MT!) + Spatial USGS Rollup
     active_clusters, active_search = cluster_blm_claims(
@@ -2611,7 +3080,18 @@ def build_montana_prospect(
                 "source": "BLM MLRS Withdrawals",
             },
         })
-    print(f"[prospect] Prepared {len(withdrawal_features):,} true MT locatable-mineral withdrawals", flush=True)
+    nps_withdrawals = load_nps_statutory_withdrawals(
+        arcgis_files["nps_park_boundaries"],
+        mt_geom,
+        mt_prep,
+        simplify_tol=0.00015,
+    )
+    withdrawal_features.extend(nps_withdrawals)
+    print(
+        f"[prospect] Prepared {len(withdrawal_features):,} true MT locatable-mineral withdrawals "
+        f"(BLM={len(withdrawal_features) - len(nps_withdrawals):,}, NPS NP/NM={len(nps_withdrawals):,})",
+        flush=True,
+    )
 
     # 7. Mineral Leases & State Trust Mineral Tracts (Leasing!)
     lease_features: list[dict[str, Any]] = []
