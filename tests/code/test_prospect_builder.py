@@ -29,6 +29,7 @@ from pipeline.prospect.mt_prospect_builder import (
     infer_age_from_unit_code,
     is_true_locatable_mineral_withdrawal,
     load_nps_statutory_withdrawals,
+    load_padus_statutory_withdrawals,
     parse_ngdb_qualified_float,
     subtract_active_leases_from_trust,
     write_prospect_search_and_assay_db,
@@ -74,6 +75,9 @@ class TestProspectBuilder(unittest.TestCase):
         # Literal "None" aliquot must be stripped (WA/AZ bug)
         self.assertEqual(format_plss_legal("OR 33 0210N 0170E 035 A None"), "T21N R17E Sec 35")
         self.assertNotIn("None", format_plss_legal("OR 33 0210N 0170E 035 A None"))
+        # Sectionless PLSS (CA106735106 repro from #502) must decode cleanly instead of raw CSE_META
+        self.assertEqual(format_plss_legal("CA 21 0400N 0110W"), "T40N R11W")
+        self.assertEqual(format_plss_legal("CA 21 0400N 0110W|CA 21 0400N 0120W"), "T40N R11W; T40N R12W")
 
     def test_clean_ut_trscombo_fixes_float_plss(self):
         self.assertEqual(clean_ut_trscombo("T43.0S R12.0W Section 32.0SL"), "T43S R12W Sec 32")
@@ -853,6 +857,152 @@ class TestProspectBuilder(unittest.TestCase):
         self.assertEqual(len(troy_hits), 1)
         self.assertEqual(troy_hits[0]["properties"]["unitCode"], "Yr")
         self.assertEqual(clean_generalize_unit_name("Metamorphic, sedimentary clastic"), "Metasedimentary Rocks")
+
+    def test_is_true_locatable_mineral_withdrawal_502_western_defects_and_active_closures(self):
+        # 1. Expired non-statutory FLPMA `Interim` segregations MUST BE EXCLUDED
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "NVNV105892456",
+            "LEG_CSE_NR": "NVN    093666",
+            "CSE_DISP": "Interim",
+            "BLM_PROD": "BLM MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 2797399.0,
+            "Shape__Area": 1.96,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "CACA106254166",
+            "CSE_DISP": "Interim",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 44575.0,
+            "Shape__Area": 0.0237,
+        }))
+
+        # 2. Dissolved 1985 NWF Lawsuit injunction (Lujan v. NWF, 1990) MUST BE EXCLUDED
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "CACA106069648",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "NATIONAL WILDLIFE FEDERATION LAWSUIT WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 67471.376,
+            "Shape__Area": 0.0281,
+        }))
+
+        # 3. Historic revoked WWII Military & superseded NPS Monument `Status Record` (`0 ac`) MUST BE EXCLUDED
+        for nr, prod in (
+            ("NVN   0040230", "DEPARTMENT OF NAVY WITHDRAWAL"),
+            ("NVN   0054515  01", "DEPARTMENT OF DEFENSE MISCELLANEOUS WITHDRAWAL"),
+            ("NMNM   052335  03", "DEPARTMENT OF ARMY WITHDRAWAL"),
+            ("NVN   0051741", "NATIONAL PARKS SERVICE NATIONAL MONUMENT WITHDRAWAL"),
+            ("CACAAA 161336", "NATIONAL PARKS SERVICE NATIONAL MONUMENT WITHDRAWAL"),
+            ("CALA  0102641", "DEPARTMENT OF NAVY WITHDRAWAL"),
+        ):
+            self.assertFalse(is_true_locatable_mineral_withdrawal({
+                "CSE_NR": nr,
+                "CSE_DISP": "Status Record",
+                "BLM_PROD": prod,
+                "SEG_MIN": None,
+                "RCRD_ACRS": None,
+            }), f"Expected historic Status Record {nr} ({prod}) to be False")
+
+        # 4. Bloated non-statutory MLRS placeholders (OR Bohemia 2900x, CO Alma 3.9x, CO Park Creek 425x, CO Weminuche 1.9x)
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "OROR105925480",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 0.22,
+            "QLTY": "8.3: Map to entire section Freeform (RENDER)",
+            "Shape__Area": 0.000287,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "COCO106213733",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 666.0,
+            "QLTY": "8.3: aliquot 36 sections retrieved",
+            "Shape__Area": 0.001179,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "COCO106142991",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 100.0,
+            "QLTY": "15: 1 intersecting parts",
+            "Shape__Area": 0.01934,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "COCO105947773",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 808.98,
+            "QLTY": "8.3: Map to entire section Freeform (RENDER)",
+            "Shape__Area": 0.0007014,
+        }))
+        self.assertFalse(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "OROR106142445",
+            "CSE_DISP": "Pending",
+            "BLM_PROD": "FOREST SERVICE MISCELLANEOUS WITHDRAWAL",
+            "SEG_MIN": "LOCATABLE MINERALS",
+            "RCRD_ACRS": 82829.35,
+        }))
+
+        # 5. Active Military Ranges, active PLOs (PLO 7737, PLO 7424, Cooke City), Sheldon NWR MUST BE KEPT
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "NVNV105990184",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "DEPARTMENT OF AIR FORCE WITHDRAWAL",
+            "SEG_MIN": "ALL MINERALS,LOCATABLE MINERALS",
+            "RCRD_ACRS": 3032031.2,
+            "Shape__Area": 1.252,
+        }))
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "NVNV106236331",
+            "CSE_DISP": "Interim",
+            "BLM_PROD": "DEPARTMENT OF AIR FORCE WITHDRAWAL",
+            "CSE_NAME": "NELLIS AFB",
+            "SEG_MIN": "ALL MINERALS",
+            "RCRD_ACRS": 301507.0,
+        }))
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "NVNV105996999",
+            "CSE_DISP": "Authorized",
+            "BLM_PROD": "BLM SPECIAL DESIGNATION WITHDRAWAL",
+            "SEG_MIN": "ALL MINERALS",
+            "RCRD_ACRS": 1029907.8,
+            "Shape__Area": 0.4018,
+        }))
+        self.assertTrue(is_true_locatable_mineral_withdrawal({
+            "CSE_NR": "NVN   0051742",
+            "CSE_DISP": "Status Record",
+            "BLM_PROD": "FISH AND WILDLIFE SERVICE NATIONAL REFUGE SYSTEM WITHDRAWAL",
+            "SEG_MIN": None,
+        }))
+
+    def test_load_padus_statutory_withdrawals_keeps_wa_nm_np_and_excludes_wsa_and_dups(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "padus.geojsonl"
+            st_geom = box(-125.0, 35.0, -104.0, 49.0)
+            st_prep = prep(st_geom)
+            p.write_text(
+                json.dumps({"type": "Feature", "geometry": mapping(box(-122.25, 46.15, -122.10, 46.25)), "properties": {"Unit_Nm": "Mount St. Helens National Volcanic Monument", "Des_Tp": "NM", "Mang_Name": "USFS"}}) + "\n"
+                + json.dumps({"type": "Feature", "geometry": mapping(box(-109.70, 43.00, -109.50, 43.10)), "properties": {"Unit_Nm": "Bridger Wilderness", "Des_Tp": "WA", "Mang_Name": "USFS"}}) + "\n"
+                + json.dumps({"type": "Feature", "geometry": mapping(box(-110.00, 37.50, -109.70, 37.70)), "properties": {"Unit_Nm": "Bears Ears National Monument", "Des_Tp": "NM", "Mang_Name": "BLM"}}) + "\n"
+                + json.dumps({"type": "Feature", "geometry": mapping(box(-115.60, 40.40, -115.40, 40.60)), "properties": {"Unit_Nm": "Open WSA", "Des_Tp": "WSA", "Mang_Name": "BLM"}}) + "\n"
+                + json.dumps({"type": "Feature", "geometry": mapping(box(-111.00, 44.40, -110.50, 44.80)), "properties": {"Unit_Nm": "Yellowstone National Park", "Des_Tp": "NP", "Mang_Name": "NPS"}}) + "\n",
+                encoding="utf-8",
+            )
+            feats = load_padus_statutory_withdrawals(p, st_geom, st_prep, skip_nps_names={"Yellowstone National Park"})
+            # Keeps Mount St. Helens NVM, Bridger Wilderness, Bears Ears NM; skips open WSA & duplicate NPS YELL
+            self.assertEqual(len(feats), 3)
+            by_name = {f["properties"]["caseName"]: f["properties"] for f in feats}
+            self.assertEqual(by_name["Mount St. Helens National Volcanic Monument"]["prodType"], "National Volcanic Monument")
+            self.assertEqual(by_name["Mount St. Helens National Volcanic Monument"]["source"], "USGS PAD-US (USFS)")
+            self.assertEqual(by_name["Bridger Wilderness"]["prodType"], "Wilderness Area")
+            self.assertEqual(by_name["Bears Ears National Monument"]["source"], "USGS PAD-US (BLM)")
 
 
 if __name__ == "__main__":

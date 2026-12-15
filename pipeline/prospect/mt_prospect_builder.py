@@ -88,6 +88,13 @@ NPS_WITHDRAWAL_UNIT_TYPES = frozenset({
 NPS_WITHDRAWAL_WHERE = (
     "UNIT_TYPE IN ('National Parks', 'National Park', 'National Monuments', 'National Monument')"
 )
+PADUS_FED_URL = (
+    "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/"
+    "Federal_Management_Agencies_PADUS/FeatureServer/0"
+)
+PADUS_STATUTORY_DES_TPS = frozenset({"NP", "NM", "WA"})
+PADUS_STATUTORY_MANG_NAMES = frozenset({"NPS", "USFS", "BLM", "FWS"})
+PADUS_STATUTORY_WHERE = "Des_Tp IN ('NP', 'NM', 'WA')"
 SGMC_SHP_URL_TMPL = "https://mrdata.usgs.gov/geology/state/shp/{ST}.zip"
 
 ARCGIS_SOURCES: dict[str, dict[str, Any]] = {
@@ -109,7 +116,7 @@ ARCGIS_SOURCES: dict[str, dict[str, Any]] = {
         "url": f"{BLM_HUB_BASE}/BLM_Natl_MLRS_Withdrawals/FeatureServer/1",
         "where": "1=1",
         "bbox": MT_BBOX_STR,
-        "out_fields": "*",
+        "out_fields": "OBJECTID,CSE_NR,LEG_CSE_NR,CSE_NAME,CSE_DISP,BLM_PROD,SEG_MIN,SEG_SUR,RCRD_ACRS,QLTY,Shape__Area",
         "concurrency": 6,
     },
     "blm_notices": {
@@ -202,6 +209,13 @@ ARCGIS_SOURCES: dict[str, dict[str, Any]] = {
         "bbox": MT_BBOX_STR,
         "out_fields": "OBJECTID,UNIT_CODE,UNIT_NAME,UNIT_TYPE,STATE,PARKNAME,Status",
         "concurrency": 2,
+    },
+    "padus_fed_closures": {
+        "url": PADUS_FED_URL,
+        "where": PADUS_STATUTORY_WHERE,
+        "bbox": MT_BBOX_STR,
+        "out_fields": "OBJECTID,Unit_Nm,Des_Tp,Mang_Name,Loc_Ds,State_Nm,GIS_Acres",
+        "concurrency": 4,
     },
 }
 
@@ -1008,6 +1022,68 @@ def load_nps_statutory_withdrawals(
     return out
 
 
+def load_padus_statutory_withdrawals(
+    geojsonl_path: Path,
+    state_geom: Any,
+    state_prep: Any,
+    *,
+    is_ak: bool = False,
+    simplify_tol: float = 0.0002,
+    skip_nps_names: set[str] | None = None,
+) -> list[dict[str, Any]]:
+    """Load official USGS PAD-US 4.1 Federal statutory closures (`NP`, `NM`, `WA` across NPS/USFS/BLM/FWS).
+
+    Covers all Congressionally designated Wilderness Areas (`WA`, excluding open `WSA` study areas),
+    USFS/BLM/FWS National Monuments & National Volcanic Monuments (e.g. Mount St. Helens NVM, Newberry NVM,
+    Bears Ears NM, Rio Grande del Norte NM, Browns Canyon NM, Hanford Reach NM), and National Parks not
+    already emitted from `nps_park_boundaries`.
+    """
+    skip_set = {s.strip().lower() for s in (skip_nps_names or set()) if s}
+    out: list[dict[str, Any]] = []
+    for ft in iter_geojsonl(geojsonl_path):
+        p = ft.get("properties") or {}
+        des_tp = str(p.get("Des_Tp") or "").strip().upper()
+        if des_tp not in PADUS_STATUTORY_DES_TPS:
+            continue
+        mang = str(p.get("Mang_Name") or "").strip().upper()
+        if mang not in PADUS_STATUTORY_MANG_NAMES:
+            continue
+        unit_name = sanitize_trail_text(p.get("Unit_Nm"), max_len=90)
+        if not unit_name:
+            continue
+        # Avoid duplicating NPS NP/NM boundaries already loaded with crisp official NPS geometries
+        if mang == "NPS" and des_tp in ("NP", "NM") and unit_name.lower() in skip_set:
+            continue
+        raw_g = ft.get("geometry")
+        if not raw_g:
+            continue
+        try:
+            g = clip_geom_to_state(shape(raw_g), state_geom, state_prep, is_ak=is_ak, simplify_tol=simplify_tol)
+            if g is None or g.is_empty:
+                continue
+        except Exception:
+            continue
+        if des_tp == "NP":
+            prod_type = "National Park"
+        elif des_tp == "WA":
+            prod_type = "Wilderness Area"
+        else:
+            prod_type = "National Volcanic Monument" if "volcanic" in unit_name.lower() else "National Monument"
+        out.append({
+            "type": "Feature",
+            "geometry": g,
+            "properties": {
+                "status": "WITHDRAWN",
+                "caseName": unit_name,
+                "serialNo": f"PADUS-{mang}-{des_tp}",
+                "prodType": prod_type,
+                "acres": round(approx_acres_for_geom(g), 1),
+                "source": f"USGS PAD-US ({mang})",
+            },
+        })
+    return out
+
+
 def haversine_miles(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     r = 3958.7613
     p1 = math.radians(lat1)
@@ -1040,9 +1116,10 @@ def format_plss_legal(cse_meta: str) -> str:
     by_trs: dict[tuple[str, str, str], list[str]] = defaultdict(list)
     for part in raw.split("|"):
         toks = part.strip().split()
-        if len(toks) < 5:
+        if len(toks) < 4:
             continue
-        t_raw, r_raw, s_raw = toks[2], toks[3], toks[4]
+        t_raw, r_raw = toks[2], toks[3]
+        s_raw = toks[4] if len(toks) >= 5 else ""
         aliquot = toks[6] if len(toks) >= 7 else (toks[5] if len(toks) >= 6 and toks[5] != "A" else "")
         aliquot = aliquot.strip()
         if aliquot.upper() in _INVALID_ALIQUOTS:
@@ -1064,17 +1141,20 @@ def format_plss_legal(cse_meta: str) -> str:
 
         t_clean = _clean_tr(t_raw)
         r_clean = _clean_tr(r_raw)
-        s_clean = s_raw.lstrip("0") or s_raw
+        s_clean = (s_raw.lstrip("0") or s_raw) if s_raw else ""
         key = (t_clean, r_clean, s_clean)
-        aliqs = by_trs[key]  # Always register TRS even when aliquot is blank!
+        aliqs = by_trs[key]  # Always register TRS even when section or aliquot is blank!
         if aliquot and aliquot not in aliqs:
             aliqs.append(aliquot)
     if not by_trs:
         return raw[:80]
     pieces = []
     for (t, r, s), aliqs in list(by_trs.items())[:2]:
-        al_str = f" ({', '.join(aliqs[:4])})" if aliqs else ""
-        pieces.append(f"T{t} R{r} Sec {s}{al_str}")
+        if s:
+            al_str = f" ({', '.join(aliqs[:4])})" if aliqs else ""
+            pieces.append(f"T{t} R{r} Sec {s}{al_str}")
+        else:
+            pieces.append(f"T{t} R{r}")
     if len(by_trs) > 2:
         pieces.append(f"+{len(by_trs) - 2} sec")
     return "; ".join(pieces)
@@ -2157,7 +2237,7 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     except Exception:
         shape_area = 0.0
 
-    # 1. Explicit statutory exemptions, non-locatable mineral classes & opening orders
+    # 1. Explicit statutory exemptions, dissolved injunctions, non-locatable classes & opening orders
     if "EXCP METALIFRUS" in seg_min:
         return False
     if "OPENING ORDER" in cname:
@@ -2166,9 +2246,12 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
         return False
     if "POWER SITE" in prod or "FEDERAL ENERGY REGULATORY COMMISSION" in prod:
         return False
+    if "LAWSUIT" in prod:
+        return False
 
-    # Enacted non-statutory dispositions only (exclude unapproved/expired FLPMA `Pending` applications)
-    is_active_disp = disp in ("AUTHORIZED", "INTERIM")
+    # Enacted non-statutory dispositions only (exclude unapproved `Pending` & expired FLPMA § 204(b) `Interim` segregations)
+    is_active_disp = disp == "AUTHORIZED"
+    is_non_status_disp = disp in ("AUTHORIZED", "INTERIM", "PENDING")
 
     # 2. Exclude Organic Act National Forest establishment proclamations (open under 16 U.S.C. § 478)
     if "NATIONAL FORESTS WITHDRAWAL" in prod:
@@ -2187,26 +2270,35 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     if "INDIAN" in prod and not is_active_disp:
         return False
 
-    # 4. True statutory mineral-entry closures (checked BEFORE rejecting SEG_MIN='NONE' or Pending/Status Record!)
-    statutory_tokens = (
-        "WILDERNESS",
-        "NATIONAL PARK",
+    # 4a. Statutory Military & National Monument closures: require active/non-Status disposition so historic
+    #     revoked WWII gunnery ranges (`NVN 0040230`, `NVN 0054515`, `NMNM 052335`, `CALA 0102641`) and
+    #     superseded monument MTP Status Records (`NVN 0051741`, `CACAAA 161336`) are excluded while all active
+    #     military ranges (`Authorized`/`Interim`/`Pending`) and official NPS/PAD-US monuments stay covered!
+    active_statutory_tokens = (
         "NATIONAL MONUMENT",
-        "NATIONAL REFUGE",
-        "NATIONAL BATTLEFIELD",
-        "NATIONAL RECREATION",
-        "NATIONAL RECREATIONAL",
-        "WILD AND SCENIC",
         "DEFENSE",
         "AIR FORCE",
         "ARMY",
         "NAVY",
         "MILITARY",
     )
+    if any(tok in prod for tok in active_statutory_tokens):
+        return is_non_status_disp
+
+    # 4b. Other true statutory mineral-entry closures (kept even when SEG_MIN='NONE' or Status Record/Pending!)
+    statutory_tokens = (
+        "WILDERNESS",
+        "NATIONAL PARK",
+        "NATIONAL REFUGE",
+        "NATIONAL BATTLEFIELD",
+        "NATIONAL RECREATION",
+        "NATIONAL RECREATIONAL",
+        "WILD AND SCENIC",
+    )
     if any(tok in prod for tok in statutory_tokens):
         return True
 
-    # 5. Active current Indian Reservations / Tribal Trust withdrawals (Authorized/Interim only)
+    # 5. Active current Indian Reservations / Tribal Trust withdrawals (Authorized only)
     active_indian_tokens = (
         "INDIAN RESERVATION",
         "INDIAN USE",
@@ -2215,13 +2307,18 @@ def is_true_locatable_mineral_withdrawal(props: dict[str, Any]) -> bool:
     if is_active_disp and any(tok in prod for tok in active_indian_tokens):
         return True
 
-    # 6. Exclude coarse MLRS whole-section/township Freeform (RENDER) placeholders on non-statutory cases
-    #    where MLRS failed to geocode small metes-and-bounds lots/campgrounds and painted entire 640-ac sections
+    # 6. Exclude coarse MLRS whole-section/township placeholders & grossly bloated polygons on non-statutory cases
+    #    (preserves named legislative acts with sentinel RCRD_ACRS=1.0 like `RKY MTN FRONT LEGIS`, while dropping
+    #    bloated campground/site placeholders like `MTMT106244299` 4.7x, `OROR105925480` 2900x, `COCO106142991` 425x,
+    #    `COCO106213733` 3.9x, `COCO105947773` 1.9x, `COCO105865787` 5.4x)
+    est_acres = shape_area * 2_200_000.0
+    is_named_sentinel = (acres == 1.0 and bool(cname))
     if "FREEFORM (RENDER)" in qlty or "ONLY TOWNSHIP FOUND" in qlty:
-        est_acres = shape_area * 2_000_000.0
-        is_bloated = acres > 1.0 and est_acres > (acres * 2.0)
-        if is_bloated or (not cname and "NATIONAL FORESTS WITHDRAWAL" in prod):
+        is_bloated_ff = acres > 0.0 and (not is_named_sentinel) and est_acres > (acres * 1.75)
+        if is_bloated_ff or (not cname and "NATIONAL FORESTS WITHDRAWAL" in prod):
             return False
+    elif acres > 0.0 and (not is_named_sentinel) and est_acres > (acres * 2.5):
+        return False
 
     # 7. Non-statutory withdrawals: surface-only `SEG_MIN='NONE'` (e.g. Stock Driveways) do NOT close locatables
     if seg_min == "NONE":
@@ -3087,9 +3184,23 @@ def build_montana_prospect(
         simplify_tol=0.00015,
     )
     withdrawal_features.extend(nps_withdrawals)
+    nps_names = {str((f.get("properties") or {}).get("caseName") or "") for f in nps_withdrawals}
+    padus_withdrawals = (
+        load_padus_statutory_withdrawals(
+            arcgis_files["padus_fed_closures"],
+            mt_geom,
+            mt_prep,
+            simplify_tol=0.00018,
+            skip_nps_names=nps_names,
+        )
+        if "padus_fed_closures" in arcgis_files
+        else []
+    )
+    withdrawal_features.extend(padus_withdrawals)
     print(
         f"[prospect] Prepared {len(withdrawal_features):,} true MT locatable-mineral withdrawals "
-        f"(BLM={len(withdrawal_features) - len(nps_withdrawals):,}, NPS NP/NM={len(nps_withdrawals):,})",
+        f"(BLM={len(withdrawal_features) - len(nps_withdrawals) - len(padus_withdrawals):,}, "
+        f"NPS={len(nps_withdrawals):,}, PAD-US={len(padus_withdrawals):,})",
         flush=True,
     )
 

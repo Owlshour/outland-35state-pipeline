@@ -57,6 +57,8 @@ from pipeline.prospect.mt_prospect_builder import (
     BLM_HUB_BASE,
     NPS_BOUNDARIES_URL,
     NPS_WITHDRAWAL_WHERE,
+    PADUS_FED_URL,
+    PADUS_STATUTORY_WHERE,
     SCIENCEBASE_ITEMS,
     SGMC_SHP_URL_TMPL,
     UA,
@@ -88,6 +90,7 @@ from pipeline.prospect.mt_prospect_builder import (
     is_true_locatable_mineral_withdrawal,
     iter_geojsonl,
     load_nps_statutory_withdrawals,
+    load_padus_statutory_withdrawals,
     load_sgmc_geology_for_state,
     parse_ngdb_qualified_float,
     subtract_active_leases_from_trust,
@@ -1352,9 +1355,9 @@ async def harvest_state_arcgis_layers(
         }
         specs["blm_withdrawals"] = {
             "url": f"{BLM_HUB_BASE}/BLM_Natl_MLRS_Withdrawals/FeatureServer/1",
-            "where": "1=1",
-            "bbox": bbox_str,
-            "out_fields": "*",
+            "where": "ADMIN_STATE = 'AK'" if st == "ak" else "1=1",
+            "bbox": None if st == "ak" else bbox_str,
+            "out_fields": "OBJECTID,CSE_NR,LEG_CSE_NR,CSE_NAME,CSE_DISP,BLM_PROD,SEG_MIN,SEG_SUR,RCRD_ACRS,QLTY,Shape__Area",
             "concurrency": 6,
         }
         specs["blm_notices"] = {
@@ -1386,13 +1389,20 @@ async def harvest_state_arcgis_layers(
             "concurrency": 4,
         }
 
-    # Always harvest official NPS National Park / National Monument boundaries (all 50 states, incl. cross-border parks)
+    # Always harvest official NPS National Park / National Monument boundaries + USGS PAD-US 4.1 Federal NP/NM/WA closures
     specs["nps_park_boundaries"] = {
         "url": NPS_BOUNDARIES_URL,
         "where": NPS_WITHDRAWAL_WHERE,
         "bbox": bbox_str,
         "out_fields": "OBJECTID,UNIT_CODE,UNIT_NAME,UNIT_TYPE,STATE,PARKNAME,Status",
         "concurrency": 2,
+    }
+    specs["padus_fed_closures"] = {
+        "url": PADUS_FED_URL,
+        "where": PADUS_STATUTORY_WHERE,
+        "bbox": bbox_str,
+        "out_fields": "OBJECTID,Unit_Nm,Des_Tp,Mang_Name,Loc_Ds,State_Nm,GIS_Acres",
+        "concurrency": 4,
     }
 
     # Add state-specific mineral agencies (UT SITLA, AZ ASLD, NM SLO, ID IDL, AK DNR + AK USGS Geology)
@@ -1632,9 +1642,22 @@ def build_state_prospect(
             simplify_tol=0.00018,
         )
         withdrawal_features.extend(nps_withdrawals)
+    padus_withdrawals: list[dict[str, Any]] = []
+    if "padus_fed_closures" in arcgis_files:
+        nps_names = {str((f.get("properties") or {}).get("caseName") or "") for f in nps_withdrawals}
+        padus_withdrawals = load_padus_statutory_withdrawals(
+            arcgis_files["padus_fed_closures"],
+            st_geom,
+            state_prep,
+            is_ak=is_ak,
+            simplify_tol=0.00025 if is_ak else 0.0002,
+            skip_nps_names=nps_names,
+        )
+        withdrawal_features.extend(padus_withdrawals)
     print(
         f"[prospect:{st.upper()}] True locatable-mineral withdrawals: {len(withdrawal_features):,} "
-        f"(BLM={len(withdrawal_features) - len(nps_withdrawals):,}, NPS NP/NM={len(nps_withdrawals):,})",
+        f"(BLM={len(withdrawal_features) - len(nps_withdrawals) - len(padus_withdrawals):,}, "
+        f"NPS={len(nps_withdrawals):,}, PAD-US={len(padus_withdrawals):,})",
         flush=True,
     )
 
