@@ -9,6 +9,11 @@ on:
         required: false
         type: boolean
         default: false
+      publish_only:
+        description: "Skip PMTiles slicing and only re-publish + verify live CA & TX manifests from R2 ready/"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -25,6 +30,7 @@ concurrency:
 jobs:
   split-sat:
     name: "Sat ${{ matrix.state }}:${{ matrix.region }} (${{ matrix.layer }})"
+    if: ${{ inputs.publish_only != true }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     strategy:
@@ -106,6 +112,7 @@ jobs:
 
   split-lidar:
     name: "LiDAR ${{ matrix.label }}"
+    if: ${{ inputs.publish_only != true }}
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     strategy:
@@ -169,6 +176,7 @@ jobs:
   publish-manifests:
     name: "Publish & Verify Live CA + TX OTA Manifests"
     needs: [split-sat, split-lidar]
+    if: ${{ !cancelled() && (needs.split-sat.result == 'success' || needs.split-sat.result == 'skipped') && (needs.split-lidar.result == 'success' || needs.split-lidar.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

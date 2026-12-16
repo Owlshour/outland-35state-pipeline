@@ -157,6 +157,50 @@ class TestSplitRegionPmtiles(unittest.TestCase):
         self.assertIn("ca_terrain_hd_8-42-97.pmtiles", r3b_lidar_names)
         self.assertNotIn("ca_terrain_hd_7-21-48.pmtiles", r3b_lidar_names)
 
+    def test_tx_five_decimal_seam_never_leaks_west_lidar_column(self) -> None:
+        sha = "b" * 64
+        existing = {
+            "version": "2026-12-14",
+            "core": {"id": "core", "files": [{"name": "tx_basemap.pmtiles", "sizeBytes": 100, "sha256": sha}]},
+            "trailsRec": {"version": "2026-12-14", "files": [{"name": "tx_trails_gov.pmtiles", "sizeBytes": 50, "sha256": sha}]},
+            "regions": [
+                {
+                    "id": rid,
+                    "title": f"Region {rid}",
+                    "subtitle": "Orig",
+                    "bbox": [-106.0, 26.0, -94.0, 36.0],
+                    "hdFiles": [{"name": f"tx_sat_{rid}_z14_16-part0000.pmtiles", "sizeBytes": 1000, "sha256": sha}],
+                    "lidarFiles": [{"name": "tx_terrain_hd_7-28-51.pmtiles", "sizeBytes": 500, "sha256": sha}],
+                    "ultraZ17Files": [{"name": f"tx_sat_{rid}_z17-part0000.pmtiles", "sizeBytes": 2000, "sha256": sha}],
+                }
+                for rid in ("r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8")
+            ],
+        }
+        ready_index = {}
+        for tid in ("r3a", "r3b", "r6a", "r6b"):
+            ready_index[f"tx_sat_{tid}_z14_16-part0000.pmtiles"] = {"sizeBytes": 400, "sha256": sha}
+            ready_index[f"tx_sat_{tid}_z17-part0000.pmtiles"] = {"sizeBytes": 800, "sha256": sha}
+        for x8 in (55, 56, 57, 58, 59):
+            for y8 in (101, 102, 103, 104, 105, 106):
+                ready_index[f"tx_terrain_hd_8-{x8}-{y8}.pmtiles"] = {"sizeBytes": 300, "sha256": sha}
+
+        updated = build_updated_manifest(
+            state="tx",
+            existing_manifest=existing,
+            ready_file_index=ready_index,
+            spec=SPLIT_CATALOG["tx"],
+        )
+        r3a = next(r for r in updated["regions"] if r["id"] == "r3a")
+        r6a = next(r for r in updated["regions"] if r["id"] == "r6a")
+        self.assertEqual(r3a["bbox"][0], -99.84375)
+        self.assertEqual(r6a["bbox"][0], -99.84375)
+        r3a_lidar = {f["name"] for f in r3a["lidarFiles"]}
+        r6a_lidar = {f["name"] for f in r6a["lidarFiles"]}
+        self.assertFalse(any("_8-56-" in n for n in r3a_lidar), f"r3a leaked x8=56: {sorted(r3a_lidar)}")
+        self.assertFalse(any("_8-56-" in n for n in r6a_lidar), f"r6a leaked x8=56: {sorted(r6a_lidar)}")
+        self.assertEqual(len(r3a_lidar), 8)
+        self.assertEqual(len(r6a_lidar), 9)
+
     def test_all_r2_keys_pass_staging_safety_policy(self) -> None:
         for st, spec in SPLIT_CATALOG.items():
             validate_staging_target(STAGING_BUCKET, f"states/{st}/manifest.dropin.json", operation="write")

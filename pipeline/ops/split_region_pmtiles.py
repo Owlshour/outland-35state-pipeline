@@ -518,7 +518,7 @@ def build_updated_manifest(
     for _src_rid, targets in (spec.get("sat_splits") or {}).items():
         for t in targets:
             tid = str(t["id"])
-            bb = [round(float(v), 4) for v in t["bbox"]]
+            bb = [round(float(v), 6) for v in t["bbox"]]
             hd = collect_sat_entries(tid, "z14_16")
             z17 = collect_sat_entries(tid, "z17")
             ld = select_clean_lidar_for_bbox(bb)
