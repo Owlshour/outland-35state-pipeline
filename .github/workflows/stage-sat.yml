@@ -323,6 +323,7 @@ jobs:
             --part-index "$MATRIX_PART_INDEX" \
             --layers "$MATRIX_LAYERS" \
             --max-tiles-per-part "$MAX_TILES" \
+            --registry catalog/registry_35states.json \
             --sat-catalog catalog/sat_lidar_sources.json \
             --out-dir /tmp/sat_out \
             --threads "$INPUT_THREADS" \

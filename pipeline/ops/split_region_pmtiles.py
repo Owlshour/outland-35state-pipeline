@@ -471,7 +471,7 @@ def build_updated_manifest(
         if not m:
             continue
         z, x, y = map(int, m.groups())
-        entry = {"name": name, "sizeBytes": int(meta["sizeBytes"]), "sha256": str(meta["sha256"])}
+        entry = {"name": name, "sizeBytes": int(meta["sizeBytes"]), "sha256": str(meta["sha256"]).lower()}
         if z == 8:
             z8_lidar[(x, y)] = entry
         elif z == 7:

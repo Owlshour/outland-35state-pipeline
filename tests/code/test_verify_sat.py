@@ -228,6 +228,152 @@ class TestSatPlannerAndCrossModule(unittest.TestCase):
         # Also verify plan["matrix"] excludes skipped_policy entries so stage-sat.yml won't launch them
         self.assertEqual(ak_z17["matrix"], [])
 
+    def test_06b_ak_sat_base_antimeridian_and_polygon_clipping(self) -> None:
+        from shapely.geometry import box as box_fn
+        from shapely.ops import unary_union
+        from pipeline.sat.cog_engine import (
+            SAT_BASE_CLIP_MIN_ZOOM,
+            build_sat_part,
+            count_sat_base_tiles,
+            enumerate_sat_base_tiles,
+            get_state_bboxes,
+            plan_state_sat,
+        )
+        from pipeline.sat.pmtiles_stream import DirectPMTilesWriter, lat2y, lon2x, verify_sat_pmtiles
+        from pipeline.orchestrator import r2_sync
+
+        # 1. get_state_bboxes('ak') MUST include BOTH Western Hemisphere and Western Aleutians r8 (antimeridianBbox)
+        ak_bboxes = get_state_bboxes("ak", registry_path=REGISTRY_PATH)
+        self.assertEqual(len(ak_bboxes), 2, f"Expected 2 AK bboxes (main + antimeridianBbox), got {ak_bboxes}")
+        self.assertLess(ak_bboxes[0][2], 0.0)
+        self.assertGreater(ak_bboxes[1][0], 170.0)
+        self.assertAlmostEqual(ak_bboxes[1][0], 172.35, places=2)
+
+        # 2. Unclipped enumeration covers Western Aleutians r8 (Attu Island ~172.95E, 52.88N) with zero duplicates
+        attu_z6 = (6, lon2x(172.95, 6), lat2y(52.88, 6))
+        attu_z10 = (10, lon2x(172.95, 10), lat2y(52.88, 10))
+        attu_z13 = (13, lon2x(172.95, 13), lat2y(52.88, 13))
+        ocean_z8 = (8, lon2x(-172.0, 8), lat2y(56.0, 8))
+        ocean_z10 = (10, lon2x(-172.0, 10), lat2y(56.0, 10))
+        ocean_z13 = (13, lon2x(-172.0, 13), lat2y(56.0, 13))
+        anch_z13 = (13, lon2x(-149.9, 13), lat2y(61.2, 13))
+
+        unclipped_cnt = count_sat_base_tiles(ak_bboxes, z_min=0, z_max=13)
+        self.assertGreater(unclipped_cnt, 1_500_000)
+
+        # 3. Polygon-clipped AK sat_base (z0..z8 rectangular overview, z9..z13 clipped to buffered regions)
+        #    Synthetic GeoJSON with mainland r2 polygon + Western Aleutians r8 island polygon (excluding open ocean!)
+        r2_poly = box_fn(-151.0, 60.5, -148.5, 62.0)
+        r8_poly = box_fn(172.7, 52.7, 173.4, 53.05)
+        fc = {
+            "type": "FeatureCollection",
+            "features": [
+                {
+                    "type": "Feature",
+                    "properties": {"regionId": "r2", "kind": "buffered_2mi", "bbox": list(r2_poly.bounds)},
+                    "geometry": r2_poly.__geo_interface__,
+                },
+                {
+                    "type": "Feature",
+                    "properties": {"regionId": "r8", "kind": "buffered_2mi", "bbox": list(r8_poly.bounds)},
+                    "geometry": r8_poly.__geo_interface__,
+                },
+            ],
+        }
+        clip_geom = unary_union([r2_poly, r8_poly])
+        clipped_jobs = enumerate_sat_base_tiles(
+            ak_bboxes,
+            z_min=0,
+            z_max=13,
+            clip_geom=clip_geom,
+            clip_min_zoom=SAT_BASE_CLIP_MIN_ZOOM,
+        )
+        clipped_set = set(clipped_jobs)
+        # Zero duplicate tiles across hemispheres/zooms and exact parity with count_sat_base_tiles()
+        self.assertEqual(len(clipped_jobs), len(clipped_set))
+        self.assertEqual(
+            len(clipped_jobs),
+            count_sat_base_tiles(ak_bboxes, z_min=0, z_max=13, clip_geom=clip_geom, clip_min_zoom=SAT_BASE_CLIP_MIN_ZOOM),
+        )
+        # Massive ocean-tile pruning vs unclipped 1.53M
+        self.assertLess(len(clipped_jobs), 50_000)
+        # z0..z8 stay rectangular (ocean overview tile kept + r8 z6 kept)
+        self.assertIn(ocean_z8, clipped_set)
+        self.assertIn(attu_z6, clipped_set)
+        # z9..z13 drop open Bering Sea ocean while keeping 100% of mainland r2 and Western Aleutians r8!
+        self.assertNotIn(ocean_z10, clipped_set)
+        self.assertNotIn(ocean_z13, clipped_set)
+        self.assertIn(anch_z13, clipped_set)
+        self.assertIn(attu_z10, clipped_set)
+        self.assertIn(attu_z13, clipped_set)
+
+        # 4. plan_state_sat() + build_sat_part(dry_run=True) with explicit --regions-geojson AND R2 auto-load
+        with tempfile.TemporaryDirectory(prefix="verify_ak_sat_base_") as td:
+            geo_path = Path(td) / "ak_regions_buffered.geojson"
+            geo_path.write_text(json.dumps(fc), encoding="utf-8")
+
+            plan = plan_state_sat(
+                "ak",
+                registry_path=REGISTRY_PATH,
+                regions_geojson=geo_path,
+                layers="sat_base",
+                auto_load_regions_r2=False,
+            )
+            self.assertEqual(len(plan["shards"]), 1)
+            sh = plan["shards"][0]
+            self.assertTrue(sh["polygonClipped"])
+            self.assertEqual(len(sh["bboxes"]), 2)
+            # Note: load_state_regions keeps registry r1,r3..r7 without geom + r2,r8 with geom
+            self.assertLess(sh["estimatedTiles"], unclipped_cnt)
+
+            dry_explicit = build_sat_part(
+                "ak",
+                "statewide",
+                layers="sat_base",
+                registry_path=REGISTRY_PATH,
+                regions_geojson=geo_path,
+                out_dir=td,
+                dry_run=True,
+                min_free_gb=1.0,
+                auto_load_regions_r2=False,
+            )
+            self.assertTrue(dry_explicit["polygonClipped"])
+            self.assertEqual(dry_explicit["plannedTiles"], sh["estimatedTiles"])
+            self.assertEqual(len(dry_explicit["bboxes"]), 2)
+
+            # Auto-load states/ak/regions/ak_regions_buffered.geojson from R2 when regions_geojson is omitted
+            with mock.patch("pipeline.orchestrator.r2_sync.read_json_object", return_value=fc) as m_read:
+                dry_auto = build_sat_part(
+                    "ak",
+                    "statewide",
+                    layers="sat_base",
+                    registry_path=REGISTRY_PATH,
+                    regions_geojson=None,
+                    out_dir=td,
+                    dry_run=True,
+                    min_free_gb=1.0,
+                    auto_load_regions_r2=True,
+                )
+            m_read.assert_called_once()
+            self.assertEqual(m_read.call_args[0][0], "states/ak/regions/ak_regions_buffered.geojson")
+            self.assertTrue(dry_auto["polygonClipped"])
+            self.assertEqual(dry_auto["plannedTiles"], dry_explicit["plannedTiles"])
+
+            # 5. PMTiles writer + verifier accept dual-hemisphere AK archive (mainland + r8 Attu)
+            ak_pm = Path(td) / "ak_sat_base_z0_13.pmtiles"
+            tile_b = _make_webp_tile(77)
+            with DirectPMTilesWriter(ak_pm, tile_type=TileType.WEBP, min_free_gb=1.0) as w:
+                w.write_tile(0, 0, 0, tile_b)
+                w.write_tile(*attu_z6, tile_b)
+                w.write_tile(*anch_z13, tile_b)
+                w.write_tile(*attu_z13, tile_b)
+                w.finalize(metadata={"name": "AK Dual Hemisphere Test", "format": "webp"})
+            sv = verify_sat_pmtiles(ak_pm, expected_min_zoom=0, expected_max_zoom=13, run_go_pmtiles=False)
+            self.assertTrue(sv["ok"], sv["errors"])
+            with mock.patch("shutil.which", return_value=None):
+                hdr_info = r2_sync.verify_pmtiles_header_quick(ak_pm)
+                self.assertEqual(hdr_info["addressed_tiles"], 4)
+
 
 class TestDirectPMTilesWriterAndVerifier(unittest.TestCase):
     def test_07a_multizoom_tight_bbox(self) -> None:

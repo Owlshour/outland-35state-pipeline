@@ -389,6 +389,191 @@ class TestEngSyncR2AndOrchestratorLogic(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 r2_sync.publish_state_manifests("ca", ca_entry, dry_run=True, client=fake_s3_err, max_retries=2)
 
+    def test_publish_manifests_autoloads_r2_regions_preserves_bboxes_heals_stale_prev_and_tiers(self):
+        """Auto-load regions_buffered.geojson from R2, preserve live bboxes, heal stale prev artifacts & sticky pending tiers."""
+        import io
+
+        sha = "c" * 64
+        reg = json.loads((ROOT / "catalog" / "registry_35states.json").read_text(encoding="utf-8"))
+        states_map = reg.get("states", reg)
+        ak_entry = states_map["ak"]
+        ca_entry = states_map["ca"]
+
+        # 1. AK: regions_geojson_path=None MUST auto-load states/ak/regions/ak_regions_buffered.geojson from R2,
+        #    preserve polygon-clipped bboxes + polygonClipped=True, heal misclassified prev artifacts, and
+        #    recompute tiersStatus out of sticky "pending" (with AK sat_z17 -> "skipped_policy")!
+        ak_r1_clipped = [-141.0, 54.63164, -129.95, 60.5]
+        ak_r8_clipped = [172.42969, 51.32597, 179.81038, 53.04271]
+        ak_regions_fc = {
+            "type": "FeatureCollection",
+            "features": [
+                {"type": "Feature", "properties": {"regionId": "r1", "kind": "buffered_2mi", "bbox": ak_r1_clipped}, "geometry": None},
+                {"type": "Feature", "properties": {"regionId": "r8", "kind": "buffered_2mi", "bbox": ak_r8_clipped}, "geometry": None},
+            ],
+        }
+        stale_ak_staging = {
+            "tiersStatus": {
+                "core": "complete",
+                "lidar": "pending",
+                "sat_hd": "pending",
+                "sat_z17": "pending",
+            },
+            "artifacts": [
+                {
+                    "r2Key": "states/ak/ready/ak_trails_gov.pmtiles",
+                    "layerType": "normalized_vector",
+                    "format": "json",
+                    "crs": "EPSG:4326",
+                    "regionId": None,
+                    "zoomRange": None,
+                    "pmtilesVerified": False,
+                },
+                {
+                    "r2Key": "states/ak/ready/ak_geology_mining_search.db",
+                    "layerType": "normalized_vector",
+                    "format": "json",
+                    "crs": "EPSG:4326",
+                    "regionId": None,
+                    "zoomRange": None,
+                },
+                {
+                    "r2Key": "states/ak/ready/ak_sat_r1_z14_15-part0000.pmtiles",
+                    "layerType": "normalized_vector",
+                    "format": "json",
+                    "crs": "EPSG:4326",
+                    "regionId": None,
+                    "zoomRange": None,
+                    "bbox": ak_entry["bbox"],
+                },
+            ],
+        }
+        fake_s3_ak = mock.MagicMock()
+        fake_s3_ak.list_objects_v2.return_value = {
+            "Contents": [
+                {"Key": "states/ak/staging_manifest.json", "Size": 500, "ETag": '"m1"'},
+                {"Key": "states/ak/regions/ak_regions_buffered.geojson", "Size": 400, "ETag": '"g1"'},
+                {"Key": "states/ak/ready/ak_basemap.pmtiles", "Size": 1000, "ETag": '"e1"'},
+                {"Key": "states/ak/ready/ak_terrain_hd_7-10-34.pmtiles", "Size": 2000, "ETag": '"e2"'},
+                {"Key": "states/ak/ready/ak_sat_r1_z14_15-part0000.pmtiles", "Size": 3000, "ETag": '"e3"'},
+                {"Key": "states/ak/ready/ak_trails_gov.pmtiles", "Size": 1500, "ETag": '"e4"'},
+                {"Key": "states/ak/ready/ak_geology_mining_search.db", "Size": 1200, "ETag": '"e5"'},
+            ],
+            "IsTruncated": False,
+        }
+
+        def _get_ak(Bucket, Key):
+            if Key.endswith("ak_regions_buffered.geojson"):
+                payload = ak_regions_fc
+            else:
+                payload = stale_ak_staging
+            return {"Body": io.BytesIO(json.dumps(payload).encode("utf-8"))}
+
+        fake_s3_ak.get_object.side_effect = _get_ak
+        fake_s3_ak.head_object.return_value = {"ContentLength": 1500, "Metadata": {"sha256": sha}}
+
+        out_ak = r2_sync.publish_state_manifests("ak", ak_entry, regions_geojson_path=None, dry_run=True, client=fake_s3_ak)
+        dm_ak = out_ak["dropin_manifest"]
+        sm_ak = out_ak["staging_manifest"]
+
+        # Polygon-clipped bboxes preserved in BOTH dropin & staging manifests, with polygonClipped=True!
+        dm_r1 = next(r for r in dm_ak["regions"] if r["id"] == "r1")
+        dm_r8 = next(r for r in dm_ak["regions"] if r["id"] == "r8")
+        sm_r1 = next(r for r in sm_ak["regions"] if r["id"] == "r1")
+        sm_r8 = next(r for r in sm_ak["regions"] if r["id"] == "r8")
+        self.assertEqual(dm_r1["bbox"], ak_r1_clipped)
+        self.assertEqual(dm_r8["bbox"], ak_r8_clipped)
+        self.assertEqual(sm_r1["bbox"], ak_r1_clipped)
+        self.assertEqual(sm_r8["bbox"], ak_r8_clipped)
+        self.assertTrue(sm_r1["polygonClipped"])
+        self.assertTrue(sm_r8["polygonClipped"])
+
+        # Stale misclassified prev artifacts MUST self-heal!
+        arts_ak = {a["filename"]: a for a in sm_ak["artifacts"]}
+        self.assertEqual(arts_ak["ak_trails_gov.pmtiles"]["layerType"], "trails_gov")
+        self.assertEqual(arts_ak["ak_trails_gov.pmtiles"]["format"], "pmtiles_mvt")
+        self.assertEqual(arts_ak["ak_trails_gov.pmtiles"]["crs"], "EPSG:3857")
+        self.assertEqual(arts_ak["ak_trails_gov.pmtiles"]["zoomRange"], {"minZoom": 7, "maxZoom": 14})
+        self.assertTrue(arts_ak["ak_trails_gov.pmtiles"]["pmtilesVerified"])
+
+        self.assertEqual(arts_ak["ak_geology_mining_search.db"]["layerType"], "geology_mining")
+        self.assertEqual(arts_ak["ak_geology_mining_search.db"]["format"], "sqlite_fts5")
+        self.assertIsNone(arts_ak["ak_geology_mining_search.db"]["zoomRange"])
+
+        self.assertEqual(arts_ak["ak_sat_r1_z14_15-part0000.pmtiles"]["layerType"], "sat_hd")
+        self.assertEqual(arts_ak["ak_sat_r1_z14_15-part0000.pmtiles"]["format"], "pmtiles_webp_lossy")
+        self.assertEqual(arts_ak["ak_sat_r1_z14_15-part0000.pmtiles"]["regionId"], "r1")
+        self.assertEqual(arts_ak["ak_sat_r1_z14_15-part0000.pmtiles"]["zoomRange"], {"minZoom": 14, "maxZoom": 15})
+        self.assertEqual(arts_ak["ak_sat_r1_z14_15-part0000.pmtiles"]["bbox"], ak_r1_clipped)
+
+        # Sticky tiersStatus="pending" MUST recompute from actual ready artifacts!
+        self.assertEqual(sm_ak["tiersStatus"]["lidar"], "in_progress")
+        self.assertEqual(sm_ak["tiersStatus"]["sat_hd"], "in_progress")
+        self.assertEqual(sm_ak["tiersStatus"]["sat_z17"], "skipped_policy")
+
+        # Validate both against Draft 2020-12 schema
+        schema_p = ROOT / "docs" / "manifest_schema.json"
+        with tempfile.TemporaryDirectory() as td:
+            p1, p2 = Path(td) / "ak_sm.json", Path(td) / "ak_dm.json"
+            p1.write_text(json.dumps(sm_ak), encoding="utf-8")
+            p2.write_text(json.dumps(dm_ak), encoding="utf-8")
+            self.assertTrue(V.validate_manifest(p1, schema_path=schema_p).ok)
+            self.assertTrue(V.validate_manifest(p2, schema_path=schema_p).ok)
+
+        # 2. CA without regions_buffered.geojson: MUST preserve live manifest.dropin.json region.bbox,
+        #    heal stale r3a split satellite artifact, and transition sat_z17 out of sticky "pending"!
+        live_ca_r1_bbox = [-124.25, 39.12, -120.05, 41.98]
+        live_ca_dropin = {
+            "version": "2026-12-16-1550",
+            "core": {"id": "core", "title": "CA", "subtitle": "CA", "files": []},
+            "regions": [{"id": "r1", "title": "R1", "subtitle": "R1", "bbox": live_ca_r1_bbox, "hdFiles": [], "lidarFiles": [], "ultraZ17Files": []}],
+        }
+        stale_ca_staging = {
+            "regions": [{"id": "r1", "title": "R1", "subtitle": "R1", "bbox": live_ca_r1_bbox, "polygonClipped": True, "bufferMiles": 2.0}],
+            "tiersStatus": {"core": "in_progress", "lidar": "complete", "sat_hd": "pending", "sat_z17": "pending"},
+            "artifacts": [
+                {
+                    "r2Key": "states/ca/ready/ca_sat_r3a_z17-part0000.pmtiles",
+                    "layerType": "normalized_vector",
+                    "format": "json",
+                    "crs": "EPSG:4326",
+                    "regionId": None,
+                    "zoomRange": None,
+                    "bbox": ca_entry["bbox"],
+                },
+            ],
+        }
+        fake_s3_ca = mock.MagicMock()
+        fake_s3_ca.list_objects_v2.return_value = {
+            "Contents": [
+                {"Key": "states/ca/manifest.dropin.json", "Size": 500, "ETag": '"m1"'},
+                {"Key": "states/ca/staging_manifest.json", "Size": 500, "ETag": '"m2"'},
+                {"Key": "states/ca/ready/ca_sat_r3a_z17-part0000.pmtiles", "Size": 4000, "ETag": '"e1"'},
+            ],
+            "IsTruncated": False,
+        }
+        fake_s3_ca.get_object.side_effect = lambda Bucket, Key: {
+            "Body": io.BytesIO(json.dumps(live_ca_dropin if Key.endswith("manifest.dropin.json") else stale_ca_staging).encode("utf-8"))
+        }
+        fake_s3_ca.head_object.return_value = {"ContentLength": 4000, "Metadata": {"sha256": sha}}
+
+        out_ca = r2_sync.publish_state_manifests("ca", ca_entry, regions_geojson_path=None, dry_run=True, client=fake_s3_ca)
+        ca_dm_r1 = next(r for r in out_ca["dropin_manifest"]["regions"] if r["id"] == "r1")
+        ca_sm_r1 = next(r for r in out_ca["staging_manifest"]["regions"] if r["id"] == "r1")
+        self.assertEqual(ca_dm_r1["bbox"], live_ca_r1_bbox)
+        self.assertEqual(ca_sm_r1["bbox"], live_ca_r1_bbox)
+        self.assertTrue(ca_sm_r1["polygonClipped"])
+
+        r3a_art = next(a for a in out_ca["staging_manifest"]["artifacts"] if a["filename"] == "ca_sat_r3a_z17-part0000.pmtiles")
+        self.assertEqual(r3a_art["layerType"], "sat_z17")
+        self.assertEqual(r3a_art["format"], "pmtiles_webp_lossy")
+        self.assertEqual(r3a_art["regionId"], "r3a")
+        self.assertEqual(r3a_art["zoomRange"], {"minZoom": 17, "maxZoom": 17})
+        ca_r3a_bbox = next(r["bbox"] for r in ca_entry["regions"] if r["id"] == "r3a")
+        self.assertEqual(r3a_art["bbox"], [round(float(v), 6) for v in ca_r3a_bbox])
+
+        self.assertEqual(out_ca["staging_manifest"]["tiersStatus"]["sat_z17"], "in_progress")
+        self.assertEqual(out_ca["staging_manifest"]["tiersStatus"]["lidar"], "pending")
+
     def test_list_prefix_isolation_download_missing_sha_warning_and_ak_antimeridian_pmtiles(self):
         # _validate_list_prefix must block empty, truncated, and 15-state prefixes
         for bad_pref in ("", "s", "states", "states/mt/", "checkpoints/mt/", "states/TX/", "states/m", "../states/tx/"):

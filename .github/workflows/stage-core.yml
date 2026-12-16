@@ -195,8 +195,9 @@ jobs:
           if [ "$INCLUDE_SAT_BASE" = "true" ]; then
             python3 -u -m pipeline.sat.cli build-part \
               --state "$TARGET_STATE" \
-              --region r1 \
+              --region statewide \
               --layers sat_base \
+              --registry catalog/registry_35states.json \
               --sat-catalog catalog/sat_lidar_sources.json \
               --out-dir /tmp/core_out \
               --threads 8 \

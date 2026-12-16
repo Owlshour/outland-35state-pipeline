@@ -27,6 +27,7 @@ import json
 import math
 import os
 import sys
+import tempfile
 import threading
 import time
 from collections import OrderedDict
@@ -75,6 +76,7 @@ from pipeline.sat.sources import (
 
 DEFAULT_MAX_TILES_PER_PART: int = 160_000
 MAX_PART_BYTES_SOFT: int = int(3.5 * (1024 ** 3))
+SAT_BASE_CLIP_MIN_ZOOM: int = 9
 
 # Optimal GDAL /vsicurl/ HTTP/2 & range-coalescing environment for Azure Blob & AWS S3 COGs.
 # Note: GDAL_CACHEMAX >= 100000 is interpreted as exact bytes by both os.environ and rasterio.Env!
@@ -234,6 +236,327 @@ def load_state_regions(
             f"No region definitions found for state {st!r} (provide --registry, --regions-geojson, or --bbox)."
         )
     return state_name, state_bbox, regions
+
+
+def get_state_bboxes(
+    state_code: str,
+    *,
+    registry_path: str | Path | None = None,
+    state_bbox: list[float] | None = None,
+    regions: list[dict[str, Any]] | None = None,
+) -> list[list[float]]:
+    """Return normalized non-wrapping WGS84 [w,s,e,n] bboxes covering the full state.
+
+    Includes Alaska's `antimeridianBbox` (Western Aleutians r8 east of 180 deg) from
+    `catalog/registry_35states.json`, plus any disjoint antimeridian or buffered region boxes.
+    """
+    st = validate_state_code(state_code, allow_national=False)
+    raw_boxes: list[list[float]] = []
+
+    if registry_path and Path(registry_path).exists():
+        reg = json.loads(Path(registry_path).read_text(encoding="utf-8"))
+        states_map = reg.get("states", reg) if isinstance(reg, dict) else {}
+        cfg = states_map.get(st) if isinstance(states_map, dict) else None
+        if isinstance(cfg, dict):
+            if isinstance(cfg.get("bbox"), (list, tuple)) and len(cfg["bbox"]) == 4:
+                raw_boxes.append([float(v) for v in cfg["bbox"]])
+            anti = cfg.get("antimeridianBbox")
+            if isinstance(anti, (list, tuple)) and len(anti) == 4:
+                aw, as_, ae, an = [float(v) for v in anti]
+                if aw < ae and as_ < an:
+                    raw_boxes.append([aw, as_, ae, an])
+
+    if not raw_boxes and state_bbox is not None and len(state_bbox) == 4:
+        raw_boxes.append([float(v) for v in state_bbox])
+
+    boxes: list[list[float]] = []
+    for rb in raw_boxes:
+        for sb in split_antimeridian_bbox(rb):
+            if sb not in boxes:
+                boxes.append(sb)
+
+    if regions:
+        for r in regions:
+            rbb = r.get("bbox")
+            if not isinstance(rbb, (list, tuple)) or len(rbb) != 4:
+                continue
+            for sb in split_antimeridian_bbox([float(v) for v in rbb]):
+                covered = any(
+                    b[0] <= sb[0] + 1e-6
+                    and b[1] <= sb[1] + 1e-6
+                    and b[2] >= sb[2] - 1e-6
+                    and b[3] >= sb[3] - 1e-6
+                    for b in boxes
+                )
+                if not covered:
+                    merged = False
+                    for b in boxes:
+                        if bbox_intersects(b, sb):
+                            b[0] = min(b[0], sb[0])
+                            b[1] = min(b[1], sb[1])
+                            b[2] = max(b[2], sb[2])
+                            b[3] = max(b[3], sb[3])
+                            merged = True
+                            break
+                    if not merged:
+                        boxes.append(sb)
+
+    if not boxes:
+        raise ValueError(f"Unable to resolve state bboxes for {st!r}")
+    return [[round(v, 6) for v in b] for b in boxes]
+
+
+def _build_statewide_clip_geom(regions: list[dict[str, Any]]) -> Any:
+    """Build a unified Shapely clipping geometry across buffered state regions, or None if unclipped."""
+    if not regions or not any(r.get("geom") is not None for r in regions):
+        return None
+    from shapely.geometry import box as box_fn
+    from shapely.ops import unary_union
+
+    parts: list[Any] = []
+    for r in regions:
+        g = r.get("geom")
+        if g is not None:
+            if not g.is_empty:
+                parts.append(g)
+        elif isinstance(r.get("bbox"), (list, tuple)) and len(r["bbox"]) == 4:
+            for sb in split_antimeridian_bbox([float(v) for v in r["bbox"]]):
+                parts.append(box_fn(sb[0], sb[1], sb[2], sb[3]))
+    if not parts:
+        return None
+    return unary_union(parts)
+
+
+def _try_autoload_regions_geojson(state_code: str, tmp_dir: Path) -> Path | None:
+    """Best-effort download of `states/{st}/regions/{st}_regions_buffered.geojson` from R2 staging."""
+    st = validate_state_code(state_code, allow_national=False)
+    r2_key = f"states/{st}/regions/{st}_regions_buffered.geojson"
+    try:
+        from pipeline.orchestrator import r2_sync
+
+        fc = r2_sync.read_json_object(r2_key, bucket=STAGING_BUCKET)
+        if isinstance(fc, dict) and fc.get("features"):
+            dest = tmp_dir / f"{st}_regions_buffered.geojson"
+            dest.write_text(json.dumps(fc), encoding="utf-8")
+            return dest
+    except Exception as exc:
+        print(
+            f"[sat][warn] Auto-load of {r2_key} from R2 skipped: "
+            f"{type(exc).__name__}: {redact_secrets(str(exc))}",
+            file=sys.stderr,
+            flush=True,
+        )
+    return None
+
+
+def _normalize_sat_base_inputs(
+    bboxes: list[list[float]],
+    clip_geom: Any,
+) -> tuple[list[list[float]], Any]:
+    sub_boxes: list[list[float]] = []
+    for bb in bboxes:
+        for sb in split_antimeridian_bbox(bb):
+            if sb not in sub_boxes:
+                sub_boxes.append(sb)
+    if not sub_boxes or clip_geom is None:
+        return sub_boxes, clip_geom
+    from shapely.geometry import box as box_fn
+    from shapely.ops import unary_union
+
+    bounds_union = unary_union([box_fn(sb[0], sb[1], sb[2], sb[3]) for sb in sub_boxes])
+    clipped = clip_geom.intersection(bounds_union)
+    return sub_boxes, clipped
+
+
+def enumerate_sat_base_tiles(
+    bboxes: list[list[float]],
+    *,
+    z_min: int = 0,
+    z_max: int = 13,
+    clip_geom: Any = None,
+    clip_min_zoom: int = SAT_BASE_CLIP_MIN_ZOOM,
+) -> list[tuple[int, int, int]]:
+    """Enumerate deduplicated `(z, x, y)` tiles for statewide `sat_base` (`z0..z13`).
+
+    - `z < clip_min_zoom` (`z0..z8` by default): rectangular across all normalized `bboxes`
+      (including Alaska's Western Aleutians `antimeridianBbox`) so low-zoom overviews never show gaps.
+    - `z >= clip_min_zoom` (`z9..z13` by default): quadtree-pruned against `clip_geom` when provided
+      so open ocean and out-of-state tiles are skipped while 100% of buffered land/islands are kept.
+    """
+    sub_boxes, eff_geom = _normalize_sat_base_inputs(bboxes, clip_geom)
+    if not sub_boxes or z_min > z_max:
+        return []
+
+    jobs: list[tuple[int, int, int]] = []
+    use_clip = eff_geom is not None and not eff_geom.is_empty
+    rect_end = min(z_max, clip_min_zoom - 1) if use_clip else z_max
+
+    for z in range(z_min, rect_end + 1):
+        seen_z: set[tuple[int, int]] = set()
+        for sb in sub_boxes:
+            x1, x2 = lon2x(sb[0], z), lon2x(sb[2], z)
+            y1, y2 = lat2y(sb[3], z), lat2y(sb[1], z)
+            for y in range(y1, y2 + 1):
+                for x in range(x1, x2 + 1):
+                    if (x, y) not in seen_z:
+                        seen_z.add((x, y))
+                        jobs.append((z, x, y))
+
+    if not use_clip or z_max < clip_min_zoom:
+        return jobs
+
+    from shapely.geometry import box as box_fn
+    from shapely.prepared import prep
+
+    pg = prep(eff_geom)
+    z_start = max(z_min, clip_min_zoom)
+    cur_full: list[tuple[int, int]] = []
+    cur_partial: list[tuple[int, int]] = []
+    seen_start: set[tuple[int, int]] = set()
+
+    for sb in sub_boxes:
+        x1, x2 = lon2x(sb[0], z_start), lon2x(sb[2], z_start)
+        y1, y2 = lat2y(sb[3], z_start), lat2y(sb[1], z_start)
+        for y in range(y1, y2 + 1):
+            for x in range(x1, x2 + 1):
+                if (x, y) in seen_start:
+                    continue
+                seen_start.add((x, y))
+                tb = box_fn(*tile_bbox_ll(z_start, x, y))
+                if not pg.intersects(tb):
+                    continue
+                jobs.append((z_start, x, y))
+                if z_start < z_max:
+                    if pg.contains(tb):
+                        cur_full.append((x, y))
+                    else:
+                        cur_partial.append((x, y))
+
+    for z in range(z_start + 1, z_max + 1):
+        next_full: list[tuple[int, int]] = []
+        next_partial: list[tuple[int, int]] = []
+        is_leaf = z == z_max
+
+        for px, py in cur_full:
+            cx0, cy0 = px << 1, py << 1
+            c00 = (cx0, cy0)
+            c10 = (cx0 + 1, cy0)
+            c01 = (cx0, cy0 + 1)
+            c11 = (cx0 + 1, cy0 + 1)
+            jobs.append((z, c00[0], c00[1]))
+            jobs.append((z, c10[0], c10[1]))
+            jobs.append((z, c01[0], c01[1]))
+            jobs.append((z, c11[0], c11[1]))
+            if not is_leaf:
+                next_full.extend((c00, c10, c01, c11))
+
+        for px, py in cur_partial:
+            cx0, cy0 = px << 1, py << 1
+            for dy in (0, 1):
+                cy = cy0 + dy
+                for dx in (0, 1):
+                    cx = cx0 + dx
+                    tb = box_fn(*tile_bbox_ll(z, cx, cy))
+                    if not pg.intersects(tb):
+                        continue
+                    jobs.append((z, cx, cy))
+                    if not is_leaf:
+                        if pg.contains(tb):
+                            next_full.append((cx, cy))
+                        else:
+                            next_partial.append((cx, cy))
+
+        cur_full = next_full
+        cur_partial = next_partial
+
+    return jobs
+
+
+def count_sat_base_tiles(
+    bboxes: list[list[float]],
+    *,
+    z_min: int = 0,
+    z_max: int = 13,
+    clip_geom: Any = None,
+    clip_min_zoom: int = SAT_BASE_CLIP_MIN_ZOOM,
+) -> int:
+    """Fast exact count matching `len(enumerate_sat_base_tiles(...))` via O(1) interior subtree math."""
+    sub_boxes, eff_geom = _normalize_sat_base_inputs(bboxes, clip_geom)
+    if not sub_boxes or z_min > z_max:
+        return 0
+
+    total = 0
+    use_clip = eff_geom is not None and not eff_geom.is_empty
+    rect_end = min(z_max, clip_min_zoom - 1) if use_clip else z_max
+
+    for z in range(z_min, rect_end + 1):
+        if len(sub_boxes) == 1:
+            sb = sub_boxes[0]
+            x1, x2 = lon2x(sb[0], z), lon2x(sb[2], z)
+            y1, y2 = lat2y(sb[3], z), lat2y(sb[1], z)
+            total += max(0, x2 - x1 + 1) * max(0, y2 - y1 + 1)
+        else:
+            seen_z: set[tuple[int, int]] = set()
+            for sb in sub_boxes:
+                x1, x2 = lon2x(sb[0], z), lon2x(sb[2], z)
+                y1, y2 = lat2y(sb[3], z), lat2y(sb[1], z)
+                for y in range(y1, y2 + 1):
+                    for x in range(x1, x2 + 1):
+                        seen_z.add((x, y))
+            total += len(seen_z)
+
+    if not use_clip or z_max < clip_min_zoom:
+        return total
+
+    from shapely.geometry import box as box_fn
+    from shapely.prepared import prep
+
+    pg = prep(eff_geom)
+    z_start = max(z_min, clip_min_zoom)
+    cur_partial: list[tuple[int, int]] = []
+    seen_start: set[tuple[int, int]] = set()
+    full_subtree_start = (4 ** (z_max - z_start + 1) - 1) // 3
+
+    for sb in sub_boxes:
+        x1, x2 = lon2x(sb[0], z_start), lon2x(sb[2], z_start)
+        y1, y2 = lat2y(sb[3], z_start), lat2y(sb[1], z_start)
+        for y in range(y1, y2 + 1):
+            for x in range(x1, x2 + 1):
+                if (x, y) in seen_start:
+                    continue
+                seen_start.add((x, y))
+                tb = box_fn(*tile_bbox_ll(z_start, x, y))
+                if not pg.intersects(tb):
+                    continue
+                if z_start < z_max and pg.contains(tb):
+                    total += full_subtree_start
+                else:
+                    total += 1
+                    if z_start < z_max:
+                        cur_partial.append((x, y))
+
+    for z in range(z_start + 1, z_max + 1):
+        next_partial: list[tuple[int, int]] = []
+        is_leaf = z == z_max
+        full_subtree = (4 ** (z_max - z + 1) - 1) // 3
+        for px, py in cur_partial:
+            cx0, cy0 = px << 1, py << 1
+            for dy in (0, 1):
+                cy = cy0 + dy
+                for dx in (0, 1):
+                    cx = cx0 + dx
+                    tb = box_fn(*tile_bbox_ll(z, cx, cy))
+                    if not pg.intersects(tb):
+                        continue
+                    if not is_leaf and pg.contains(tb):
+                        total += full_subtree
+                    else:
+                        total += 1
+                        if not is_leaf:
+                            next_partial.append((cx, cy))
+        cur_partial = next_partial
+
+    return total
 
 
 @dataclasses.dataclass(slots=True)
@@ -1107,10 +1430,13 @@ async def _fetch_xyz_tiles_async(
 
     # Sort jobs by (z, hilbert_id) and process in streaming chunks so DirectPMTilesWriter stays clustered!
     sorted_jobs = sorted(jobs, key=lambda t: zxy_to_tileid(t[0], t[1], t[2]))
+    total_jobs = len(sorted_jobs)
+    t_fetch0 = time.perf_counter()
+    last_log = t_fetch0
     headers = {"User-Agent": USER_AGENT}
     async with aiohttp.ClientSession(connector=connector, timeout=timeout, headers=headers) as session:
         chunk_size = max(128, concurrency * 8)
-        for start in range(0, len(sorted_jobs), chunk_size):
+        for start in range(0, total_jobs, chunk_size):
             batch_jobs = sorted_jobs[start:start + chunk_size]
             tasks = [asyncio.create_task(_fetch_one(session, z, x, y)) for (z, x, y) in batch_jobs]
             results = await asyncio.gather(*tasks)
@@ -1123,6 +1449,18 @@ async def _fetch_xyz_tiles_async(
                     nodata_404 += 1
                 else:
                     http_errors += 1
+            done_cnt = start + len(batch_jobs)
+            now_t = time.perf_counter()
+            if total_jobs >= 5000 and ((now_t - last_log) >= 60.0 or done_cnt == total_jobs):
+                elapsed_s = max(0.001, now_t - t_fetch0)
+                rate = done_cnt / elapsed_s
+                print(
+                    f"[sat_xyz] {done_cnt:,}/{total_jobs:,} ({100.0 * done_cnt / total_jobs:.1f}%) "
+                    f"written={written:,} nodata={nodata_404:,} errs={http_errors:,} ({rate:.1f} tiles/s)",
+                    file=sys.stderr,
+                    flush=True,
+                )
+                last_log = now_t
 
     return written, http_errors, nodata_404
 
@@ -1243,16 +1581,35 @@ def plan_state_sat(
     max_tiles_per_part: int = DEFAULT_MAX_TILES_PER_PART,
     prefer_state_cog: bool = False,
     out_path: str | Path | None = None,
+    auto_load_regions_r2: bool | None = None,
 ) -> dict[str, Any]:
     """Plan deterministic, polygon-clipped, GitHub Actions matrix-ready satellite shards for `state_code`."""
     st = validate_state_code(state_code, allow_national=False)
     parsed_layers = _parse_layers_arg(layers)
-    state_name, state_bbox, regions = load_state_regions(
-        st,
-        registry_path=registry_path,
-        regions_geojson=regions_geojson,
-        load_geometry=True,
+    auto_reg_tmp: tempfile.TemporaryDirectory[str] | None = None
+    effective_regions_geojson = regions_geojson
+    should_autoload = (
+        effective_regions_geojson is None
+        and "sat_base" in parsed_layers
+        and (
+            auto_load_regions_r2 is True
+            or (auto_load_regions_r2 is None and bool(os.environ.get("R2_ACCOUNT_ID")))
+        )
     )
+    if should_autoload:
+        auto_reg_tmp = tempfile.TemporaryDirectory(prefix=f"sat_regions_{st}_")
+        effective_regions_geojson = _try_autoload_regions_geojson(st, Path(auto_reg_tmp.name))
+
+    try:
+        state_name, state_bbox, regions = load_state_regions(
+            st,
+            registry_path=registry_path,
+            regions_geojson=effective_regions_geojson,
+            load_geometry=True,
+        )
+    finally:
+        if auto_reg_tmp is not None:
+            auto_reg_tmp.cleanup()
 
     shards: list[dict[str, Any]] = []
     skipped_policies: list[dict[str, Any]] = []
@@ -1261,12 +1618,20 @@ def plan_state_sat(
         route = resolve_imagery_route(st, state_bbox, "sat_base", prefer_state_cog=prefer_state_cog)
         fname = _part_filename(st, "statewide", "sat_base", 0, 1)
         _, r2_key = validate_sat_r2_key(st, fname)
-        est_tiles = 0
-        for sb in split_antimeridian_bbox(state_bbox):
-            for z in range(route.z_min, route.z_max + 1):
-                x1, x2 = lon2x(sb[0], z), lon2x(sb[2], z)
-                y1, y2 = lat2y(sb[3], z), lat2y(sb[1], z)
-                est_tiles += max(0, x2 - x1 + 1) * max(0, y2 - y1 + 1)
+        sat_base_bboxes = get_state_bboxes(
+            st,
+            registry_path=registry_path,
+            state_bbox=state_bbox,
+            regions=regions,
+        )
+        clip_geom = _build_statewide_clip_geom(regions)
+        est_tiles = count_sat_base_tiles(
+            sat_base_bboxes,
+            z_min=route.z_min,
+            z_max=route.z_max,
+            clip_geom=clip_geom,
+            clip_min_zoom=SAT_BASE_CLIP_MIN_ZOOM,
+        )
         shards.append({
             "shardId": fname.removesuffix(".pmtiles"),
             "stateCode": st,
@@ -1280,7 +1645,8 @@ def plan_state_sat(
             "zoomRange": {"minZoom": route.z_min, "maxZoom": route.z_max},
             "estimatedTiles": est_tiles,
             "bbox": state_bbox,
-            "polygonClipped": any(r["polygon_clipped"] for r in regions),
+            "bboxes": sat_base_bboxes,
+            "polygonClipped": clip_geom is not None,
         })
 
     regional_layers = [l for l in parsed_layers if l in ("hd", "z17")]
@@ -1453,6 +1819,7 @@ def build_sat_part(
     dry_run: bool = False,
     max_supertiles: int | None = None,
     smoke_to_tmp: bool = False,
+    auto_load_regions_r2: bool | None = None,
 ) -> dict[str, Any]:
     """Build (and optionally verify, checkpoint, upload & clean up) one satellite shard/part."""
     st = validate_state_code(state_code, allow_national=False)
@@ -1470,18 +1837,24 @@ def build_sat_part(
     region_title = rid.upper()
     state_name = st.upper()
     geom = None
+    sat_base_bboxes: list[list[float]] = []
+    sat_base_clip_geom = None
     if bbox is not None:
         if len(bbox) != 4:
             raise ValueError(f"bbox must have 4 floats [w,s,e,n], got {bbox!r}")
         target_bbox = [float(v) for v in bbox]
+        sat_base_bboxes = split_antimeridian_bbox(target_bbox)
         if regions_geojson and Path(regions_geojson).exists():
             try:
                 state_name, _, regs = load_state_regions(st, regions_geojson=regions_geojson, load_geometry=True)
-                for r in regs:
-                    if r["id"] == rid:
-                        region_title = r["title"]
-                        geom = r["geom"]
-                        break
+                if parsed_layers == ["sat_base"] or rid == "statewide":
+                    sat_base_clip_geom = _build_statewide_clip_geom(regs)
+                else:
+                    for r in regs:
+                        if r["id"] == rid:
+                            region_title = r["title"]
+                            geom = r["geom"]
+                            break
             except Exception as exc:
                 print(
                     f"[sat][warn] Failed loading region clip geometry from {regions_geojson}: "
@@ -1490,15 +1863,44 @@ def build_sat_part(
                     flush=True,
                 )
     else:
-        state_name, state_bbox, regs = load_state_regions(
-            st,
-            registry_path=registry_path,
-            regions_geojson=regions_geojson,
-            load_geometry=True,
+        auto_reg_tmp: tempfile.TemporaryDirectory[str] | None = None
+        effective_regions_geojson = regions_geojson
+        should_autoload = (
+            effective_regions_geojson is None
+            and parsed_layers == ["sat_base"]
+            and (
+                auto_load_regions_r2 is True
+                or (
+                    auto_load_regions_r2 is None
+                    and (upload_r2 or bool(os.environ.get("R2_ACCOUNT_ID")))
+                )
+            )
         )
+        if should_autoload:
+            auto_reg_tmp = tempfile.TemporaryDirectory(prefix=f"sat_regions_{st}_")
+            effective_regions_geojson = _try_autoload_regions_geojson(st, Path(auto_reg_tmp.name))
+
+        try:
+            state_name, state_bbox, regs = load_state_regions(
+                st,
+                registry_path=registry_path,
+                regions_geojson=effective_regions_geojson,
+                load_geometry=True,
+            )
+        finally:
+            if auto_reg_tmp is not None:
+                auto_reg_tmp.cleanup()
+
         if parsed_layers == ["sat_base"] or rid == "statewide":
             target_bbox = state_bbox
             region_title = "Statewide"
+            sat_base_bboxes = get_state_bboxes(
+                st,
+                registry_path=registry_path,
+                state_bbox=state_bbox,
+                regions=regs,
+            )
+            sat_base_clip_geom = _build_statewide_clip_geom(regs)
         else:
             reg_map = {r["id"]: r for r in regs}
             if rid not in reg_map:
@@ -1518,14 +1920,15 @@ def build_sat_part(
         out_pmtiles = out_root / fname
         ckpt_path = out_root / f"{fname.removesuffix('.pmtiles')}.checkpoint.json"
 
-        jobs: list[tuple[int, int, int]] = []
-        for sb in split_antimeridian_bbox(target_bbox):
-            for z in range(route.z_min, route.z_max + 1):
-                x1, x2 = lon2x(sb[0], z), lon2x(sb[2], z)
-                y1, y2 = lat2y(sb[3], z), lat2y(sb[1], z)
-                for y in range(y1, y2 + 1):
-                    for x in range(x1, x2 + 1):
-                        jobs.append((z, x, y))
+        if not sat_base_bboxes:
+            sat_base_bboxes = split_antimeridian_bbox(target_bbox)
+        jobs = enumerate_sat_base_tiles(
+            sat_base_bboxes,
+            z_min=route.z_min,
+            z_max=route.z_max,
+            clip_geom=sat_base_clip_geom,
+            clip_min_zoom=SAT_BASE_CLIP_MIN_ZOOM,
+        )
 
         full_sat_base_tiles = len(jobs)
         if is_truncated_smoke:
@@ -1545,7 +1948,11 @@ def build_sat_part(
                 "provider": route.provider,
                 "zoomRange": {"minZoom": route.z_min, "maxZoom": route.z_max},
                 "plannedTiles": len(jobs),
+                "fullPlannedTiles": full_sat_base_tiles,
                 "bbox": target_bbox,
+                "bboxes": sat_base_bboxes,
+                "polygonClipped": sat_base_clip_geom is not None,
+                "clipMinZoom": SAT_BASE_CLIP_MIN_ZOOM if sat_base_clip_geom is not None else None,
             }
 
         if resume:
@@ -2278,11 +2685,15 @@ def build_sat_part(
 __all__ = [
     "DEFAULT_MAX_TILES_PER_PART",
     "OPTIMAL_GDAL_ENV",
+    "SAT_BASE_CLIP_MIN_ZOOM",
     "SuperTileWork",
     "ThreadLocalCogVrtPool",
     "build_sat_part",
+    "count_sat_base_tiles",
     "downsample_2x2_masked",
     "enumerate_hilbert_supertiles",
+    "enumerate_sat_base_tiles",
+    "get_state_bboxes",
     "load_state_regions",
     "partition_supertiles",
     "plan_state_sat",

@@ -159,6 +159,17 @@ class TestSplitRegionPmtiles(unittest.TestCase):
         r3b_lidar_names = {f["name"] for f in r3b["lidarFiles"]}
         self.assertIn("ca_terrain_hd_8-42-97.pmtiles", r3b_lidar_names)
         self.assertNotIn("ca_terrain_hd_7-21-48.pmtiles", r3b_lidar_names)
+        # Uppercase LiDAR sha256 in ready_file_index MUST be normalized to lowercase
+        upper_index = {k: {"sizeBytes": v["sizeBytes"], "sha256": v["sha256"].upper()} for k, v in ready_index.items()}
+        updated_upper = build_updated_manifest(
+            state="ca",
+            existing_manifest=existing,
+            ready_file_index=upper_index,
+            spec=SPLIT_CATALOG["ca"],
+        )
+        r3b_upper = next(r for r in updated_upper["regions"] if r["id"] == "r3b")
+        for f in r3b_upper["lidarFiles"] + r3b_upper["hdFiles"] + r3b_upper["ultraZ17Files"]:
+            self.assertEqual(f["sha256"], f["sha256"].lower())
 
     def test_tx_five_decimal_seam_never_leaks_west_lidar_column(self) -> None:
         sha = "b" * 64

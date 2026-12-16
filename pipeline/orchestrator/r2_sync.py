@@ -947,6 +947,98 @@ def _infer_artifact_spec(state_code: str, r2_key: str, filename: str) -> dict[st
     return {"layerType": "normalized_vector", "format": "json", "crs": "EPSG:4326", "zoomRange": None}
 
 
+def _geojson_geometry_bbox(geom: Any) -> list[float] | None:
+    """Compute [minLon, minLat, maxLon, maxLat] from a GeoJSON geometry dict using pure stdlib."""
+    if not isinstance(geom, dict):
+        return None
+    coords = geom.get("coordinates")
+    geoms = geom.get("geometries")
+    bounds = [float("inf"), float("inf"), float("-inf"), float("-inf")]
+
+    def _walk(obj: Any) -> None:
+        if isinstance(obj, (list, tuple)):
+            if len(obj) >= 2 and isinstance(obj[0], (int, float)) and isinstance(obj[1], (int, float)):
+                x, y = float(obj[0]), float(obj[1])
+                if x < bounds[0]:
+                    bounds[0] = x
+                if y < bounds[1]:
+                    bounds[1] = y
+                if x > bounds[2]:
+                    bounds[2] = x
+                if y > bounds[3]:
+                    bounds[3] = y
+            else:
+                for item in obj:
+                    _walk(item)
+
+    if coords is not None:
+        _walk(coords)
+    if isinstance(geoms, list):
+        for sub in geoms:
+            sub_bb = _geojson_geometry_bbox(sub)
+            if sub_bb is not None:
+                bounds[0] = min(bounds[0], sub_bb[0])
+                bounds[1] = min(bounds[1], sub_bb[1])
+                bounds[2] = max(bounds[2], sub_bb[2])
+                bounds[3] = max(bounds[3], sub_bb[3])
+
+    if bounds[0] == float("inf") or bounds[2] == float("-inf"):
+        return None
+    return [round(bounds[0], 6), round(bounds[1], 6), round(bounds[2], 6), round(bounds[3], 6)]
+
+
+def _extract_geo_bboxes_from_fc(fc: Any) -> dict[str, list[float]]:
+    """Extract per-region 6-decimal WGS84 bboxes from a GeoJSON FeatureCollection (preferring buffered features)."""
+    if not isinstance(fc, dict):
+        return {}
+    by_id: dict[str, tuple[int, list[float]]] = {}
+    for feat in fc.get("features") or []:
+        if not isinstance(feat, dict):
+            continue
+        p = feat.get("properties") or {}
+        rid = p.get("regionId") or p.get("id") or p.get("region_id")
+        if not rid:
+            num = p.get("regionNum") or p.get("region_num") or p.get("REGION")
+            if num is not None:
+                rid = f"r{num}"
+        if not rid:
+            continue
+        rid_str = str(rid).strip().lower()
+        raw_bb = p.get("bbox")
+        if isinstance(raw_bb, (list, tuple)) and len(raw_bb) == 4:
+            bb = [round(float(v), 6) for v in raw_bb]
+        else:
+            bb = _geojson_geometry_bbox(feat.get("geometry"))
+            if bb is None:
+                continue
+        kind = str(p.get("kind") or "").strip().lower()
+        priority = 2 if "buffered" in kind else (1 if kind == "" else 0)
+        prev = by_id.get(rid_str)
+        if prev is None or priority >= prev[0]:
+            by_id[rid_str] = (priority, bb)
+    return {rid: bb for rid, (_, bb) in by_id.items()}
+
+
+def _resolve_tier_status(
+    prior_status: Any,
+    *,
+    has_artifacts: bool,
+    allow_skipped_policy: bool = False,
+    force_skipped_policy: bool = False,
+) -> str:
+    """Recompute tier status from actual present artifacts without letting stale 'pending' stick."""
+    prior_str = str(prior_status or "").strip().lower()
+    if force_skipped_policy and not has_artifacts:
+        return "skipped_policy"
+    if has_artifacts:
+        return "complete" if prior_str == "complete" else "in_progress"
+    if allow_skipped_policy and prior_str == "skipped_policy":
+        return "skipped_policy"
+    if prior_str == "failed":
+        return "failed"
+    return "pending"
+
+
 def build_dropin_manifest(
     state_code: str,
     registry_entry: dict[str, Any],
@@ -1038,11 +1130,23 @@ def build_dropin_manifest(
         return sorted(chosen_by_name.values(), key=lambda e: e["name"])
 
     gb = geo_bboxes or {}
+    existing_reg_bboxes: dict[str, list[float]] = {}
+    if isinstance(existing_dropin_manifest, dict):
+        for er in existing_dropin_manifest.get("regions") or []:
+            if (
+                isinstance(er, dict)
+                and er.get("id")
+                and isinstance(er.get("bbox"), (list, tuple))
+                and len(er["bbox"]) == 4
+            ):
+                existing_reg_bboxes[str(er["id"])] = [round(float(v), 6) for v in er["bbox"]]
+
     regions_out: list[dict[str, Any]] = []
     seen_exclusive: dict[str, str] = {}
     for reg in registry_entry.get("regions") or []:
         rid = str(reg["id"])
-        bb = [round(float(v), 6) for v in gb.get(rid, reg["bbox"])]
+        raw_bb = gb.get(rid) or existing_reg_bboxes.get(rid) or reg["bbox"]
+        bb = [round(float(v), 6) for v in raw_bb]
         hd_pat = re.compile(rf"^{re.escape(st)}_sat_{re.escape(rid)}_z14_1[56](?:-part\d+)?\.pmtiles\Z")
         z17_pat = re.compile(rf"^{re.escape(st)}_sat_{re.escape(rid)}_z17(?:-part\d+)?\.pmtiles\Z")
         hd = sorted(
@@ -1187,13 +1291,27 @@ def publish_state_manifests(
     enriched_norm = [x for x in enriched_all if x["key"].startswith(f"states/{st}/normalized/")]
 
     geo_bboxes: dict[str, list[float]] = {}
+    auto_regions_key = f"states/{st}/regions/{st}_regions_buffered.geojson"
     if regions_geojson_path and Path(regions_geojson_path).exists():
         fc = json.loads(Path(regions_geojson_path).read_text(encoding="utf-8"))
-        for feat in fc.get("features") or []:
-            p = feat.get("properties") or {}
-            rid = p.get("regionId") or p.get("id")
-            if rid and len(p.get("bbox") or []) == 4:
-                geo_bboxes[str(rid)] = [round(float(v), 6) for v in p["bbox"]]
+        geo_bboxes = _extract_geo_bboxes_from_fc(fc)
+    elif regions_geojson_path is None and auto_regions_key in all_keys:
+        try:
+            fc = read_json_object(
+                auto_regions_key,
+                bucket=bucket,
+                client=s3,
+                policy=policy,
+                max_retries=max_retries,
+            )
+            if isinstance(fc, dict):
+                geo_bboxes = _extract_geo_bboxes_from_fc(fc)
+        except Exception as exc:
+            LOGGER.warning(
+                "Auto-load of %s failed (falling back to live/registry bboxes): %s",
+                auto_regions_key,
+                redact_secrets(str(exc)),
+            )
 
     dropin_manifest = build_dropin_manifest(
         st,
@@ -1206,9 +1324,48 @@ def publish_state_manifests(
     # Merge any existing staging manifest metadata (QA gates, provenance, parcel/search stats)
     prior = existing_staging_manifest or {}
     prior_by_key = {a.get("r2Key"): a for a in (prior.get("artifacts") or []) if isinstance(a, dict)}
+    prior_reg_by_id = {
+        str(r["id"]): r
+        for r in (prior.get("regions") or [])
+        if isinstance(r, dict) and r.get("id")
+    }
+    existing_dropin_reg_bboxes = {
+        str(r["id"]): [round(float(v), 6) for v in r["bbox"]]
+        for r in ((existing_dropin_manifest or {}).get("regions") or [])
+        if isinstance(r, dict)
+        and r.get("id")
+        and isinstance(r.get("bbox"), (list, tuple))
+        and len(r["bbox"]) == 4
+    }
     now_iso = utc_now_iso()
     state_bbox = [float(v) for v in registry_entry["bbox"]]
-    region_bbox_map = {str(r["id"]): [float(v) for v in geo_bboxes.get(str(r["id"]), r["bbox"])] for r in (registry_entry.get("regions") or [])}
+
+    staging_regions: list[dict[str, Any]] = []
+    region_bbox_map: dict[str, list[float]] = {}
+    for r in (registry_entry.get("regions") or []):
+        rid_str = str(r["id"])
+        prior_reg = prior_reg_by_id.get(rid_str) or {}
+        if rid_str in geo_bboxes:
+            reg_bb = geo_bboxes[rid_str]
+            poly_clipped = True
+        elif rid_str in existing_dropin_reg_bboxes:
+            reg_bb = existing_dropin_reg_bboxes[rid_str]
+            poly_clipped = bool(prior_reg.get("polygonClipped", False))
+        elif isinstance(prior_reg.get("bbox"), (list, tuple)) and len(prior_reg["bbox"]) == 4:
+            reg_bb = [round(float(v), 6) for v in prior_reg["bbox"]]
+            poly_clipped = bool(prior_reg.get("polygonClipped", False))
+        else:
+            reg_bb = [round(float(v), 6) for v in r["bbox"]]
+            poly_clipped = False
+        region_bbox_map[rid_str] = reg_bb
+        staging_regions.append({
+            "id": rid_str,
+            "title": str(r.get("title") or rid_str.upper()),
+            "subtitle": str(r.get("subtitle") or registry_entry.get("name") or rid_str.upper()),
+            "bbox": reg_bb,
+            "polygonClipped": poly_clipped,
+            "bufferMiles": 2.0,
+        })
 
     artifacts: list[dict[str, Any]] = []
     seen_artifact_ids: set[str] = set()
@@ -1222,8 +1379,38 @@ def publish_state_manifests(
         fname = item["name"]
         prev = prior_by_key.get(key) or {}
         inferred = _infer_artifact_spec(st, key, fname)
-        rid = prev.get("regionId", inferred.get("regionId"))
-        bb = prev.get("bbox") or inferred.get("bbox") or (region_bbox_map.get(rid) if rid else None) or state_bbox
+        inferred_is_fallback = (
+            inferred.get("layerType") == "normalized_vector"
+            and inferred.get("format") == "json"
+        )
+        prev_is_stale_fallback = (
+            prev.get("layerType") in (None, "normalized_vector")
+            and prev.get("format") in (None, "json")
+        )
+        if not inferred_is_fallback:
+            layer_type = inferred["layerType"]
+            art_format = inferred["format"]
+            art_crs = inferred["crs"]
+        else:
+            layer_type = prev.get("layerType") or inferred["layerType"]
+            art_format = prev.get("format") or inferred["format"]
+            art_crs = prev.get("crs") or inferred["crs"]
+
+        rid = inferred.get("regionId") if inferred.get("regionId") is not None else prev.get("regionId")
+        block_key = inferred.get("blockKey") if inferred.get("blockKey") is not None else prev.get("blockKey")
+        vert_datum = prev.get("verticalDatum") or inferred.get("verticalDatum")
+        if not inferred_is_fallback and prev_is_stale_fallback:
+            zoom_range = inferred.get("zoomRange")
+        elif inferred.get("zoomRange") is not None:
+            zoom_range = prev.get("zoomRange") or inferred.get("zoomRange")
+        else:
+            zoom_range = None if not inferred_is_fallback else prev.get("zoomRange")
+
+        use_fresh_bbox = prev_is_stale_fallback or (rid is not None and prev.get("regionId") != rid)
+        if use_fresh_bbox:
+            bb = inferred.get("bbox") or (region_bbox_map.get(rid) if rid else None) or prev.get("bbox") or state_bbox
+        else:
+            bb = prev.get("bbox") or inferred.get("bbox") or (region_bbox_map.get(rid) if rid else None) or state_bbox
         stem = re.sub(r"[^a-z0-9._-]+", "_", Path(fname).stem.lower()).strip("._-") or "artifact"
         if key.startswith(f"states/{st}/normalized/"):
             default_art_id = f"norm_{stem}"
@@ -1249,13 +1436,18 @@ def publish_state_manifests(
             "license": "US Federal / State Open Data",
             "fetchedAtUtc": now_iso,
         }
+        pmtiles_verified = (
+            fname.endswith(".pmtiles")
+            if prev_is_stale_fallback
+            else prev.get("pmtilesVerified", fname.endswith(".pmtiles"))
+        )
         artifacts.append({
             "artifactId": art_id,
             "stateCode": st,
             "regionId": rid,
-            "blockKey": prev.get("blockKey", inferred.get("blockKey")),
-            "layerType": prev.get("layerType", inferred["layerType"]),
-            "format": prev.get("format", inferred["format"]),
+            "blockKey": block_key,
+            "layerType": layer_type,
+            "format": art_format,
             "dropInReady": key.startswith(f"states/{st}/ready/"),
             "r2Bucket": bucket,
             "r2Key": key,
@@ -1263,15 +1455,15 @@ def publish_state_manifests(
             "sizeBytes": int(item["size_bytes"]),
             "sha256": sha,
             "bbox": bb,
-            "crs": prev.get("crs", inferred["crs"]),
-            "verticalDatum": prev.get("verticalDatum", inferred.get("verticalDatum")),
-            "zoomRange": prev.get("zoomRange", inferred.get("zoomRange")),
+            "crs": art_crs,
+            "verticalDatum": vert_datum,
+            "zoomRange": zoom_range,
             "tileCount": prev.get("tileCount"),
             "featureCount": prev.get("featureCount"),
             "vectorLayers": prev.get("vectorLayers"),
             "rasterStats": prev.get("rasterStats"),
             "elevationStats": prev.get("elevationStats"),
-            "pmtilesVerified": prev.get("pmtilesVerified", fname.endswith(".pmtiles")),
+            "pmtilesVerified": pmtiles_verified,
             "provenance": prov,
             "verificationStatus": "verified_r2",
             "verifiedAtUtc": now_iso,
@@ -1296,9 +1488,14 @@ def publish_state_manifests(
     prior_tiers = prior.get("tiersStatus") or {}
     tiers_status = {
         "core": core_status,
-        "lidar": prior_tiers.get("lidar") or ("in_progress" if has_lidar else "pending"),
-        "sat_hd": prior_tiers.get("sat_hd") or ("in_progress" if has_hd else "pending"),
-        "sat_z17": prior_tiers.get("sat_z17") or ("skipped_policy" if (st == "ak" and not has_z17) else ("in_progress" if has_z17 else "pending")),
+        "lidar": _resolve_tier_status(prior_tiers.get("lidar"), has_artifacts=has_lidar),
+        "sat_hd": _resolve_tier_status(prior_tiers.get("sat_hd"), has_artifacts=has_hd),
+        "sat_z17": _resolve_tier_status(
+            prior_tiers.get("sat_z17"),
+            has_artifacts=has_z17,
+            allow_skipped_policy=True,
+            force_skipped_policy=(st == "ak"),
+        ),
     }
 
     # Deduplicate qaGates by gateId so re-runs replace stale gate results instead of appending duplicates.
@@ -1342,17 +1539,7 @@ def publish_state_manifests(
         "r2StatePrefix": f"states/{st}/",
         "builtAtUtc": now_iso,
         "bbox": state_bbox,
-        "regions": [
-            {
-                "id": str(r["id"]),
-                "title": str(r.get("title") or r["id"].upper()),
-                "subtitle": str(r.get("subtitle") or registry_entry.get("name") or r["id"].upper()),
-                "bbox": [round(float(v), 6) for v in geo_bboxes.get(str(r["id"]), r["bbox"])],
-                "polygonClipped": str(r["id"]) in geo_bboxes,
-                "bufferMiles": 2.0,
-            }
-            for r in (registry_entry.get("regions") or [])
-        ],
+        "regions": staging_regions,
         "tiersStatus": tiers_status,
         "parcelCoverage": prior.get("parcelCoverage"),
         "publicHuntLayerCounts": prior.get("publicHuntLayerCounts"),
