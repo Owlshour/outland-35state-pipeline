@@ -1,0 +1,224 @@
+name: Split CA & TX Oversized Regions (Lossless OTA)
+run-name: "Split CA & TX Regions (dry_run=${{ inputs.dry_run || false }})"
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Verify splitting locally without uploading to R2 or updating manifests"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"
+  R2_STAGING_BUCKET: "outland-35state-staging"
+  PYTHONPATH: "."
+
+concurrency:
+  group: split-ca-tx-regions-ota
+  cancel-in-progress: false
+
+jobs:
+  split-sat:
+    name: "Sat ${{ matrix.state }}:${{ matrix.region }} (${{ matrix.layer }})"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        include:
+          - state: ca
+            region: r3
+            layer: hd
+          - state: ca
+            region: r3
+            layer: z17
+          - state: ca
+            region: r5
+            layer: hd
+          - state: ca
+            region: r5
+            layer: z17
+          - state: tx
+            region: r3
+            layer: hd
+          - state: tx
+            region: r3
+            layer: z17
+          - state: tx
+            region: r6
+            layer: hd
+          - state: tx
+            region: r6
+            layer: z17
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free Runner Disk Space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift || true
+          df -h /
+
+      - name: Install Splitter Dependencies & go-pmtiles
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles
+          if python3 -m pipeline.orchestrator.r2_sync download \
+               --key national/tools/linux_x86_64_tools.tar.gz \
+               --out /tmp/linux_x86_64_tools.tar.gz \
+               --min-free-gb 5.0; then
+            sudo tar -xzf /tmp/linux_x86_64_tools.tar.gz -C /usr/local/bin pmtiles
+            sudo chmod +x /usr/local/bin/pmtiles
+            rm -f /tmp/linux_x86_64_tools.tar.gz
+            pmtiles --version || true
+          fi
+
+      - name: Run Unit Tests
+        run: python3 -B -m unittest tests/code/test_split_region_pmtiles.py -v
+
+      - name: Losslessly Split Satellite Region
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          DRY_FLAG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python3 -u -m pipeline.ops.split_region_pmtiles split-sat-region \
+            --state "${{ matrix.state }}" \
+            --source-region "${{ matrix.region }}" \
+            --layer "${{ matrix.layer }}" \
+            --min-free-gb 5.0 \
+            $DRY_FLAG
+          df -h /
+
+  split-lidar:
+    name: "LiDAR ${{ matrix.label }}"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - label: "ca (4 z7 -> z8)"
+            state: ca
+            z7_tiles: "7-21-48,7-22-48,7-22-49,7-22-50"
+          - label: "tx north (6 z7 -> z8)"
+            state: tx
+            z7_tiles: "7-27-50,7-27-51,7-28-50,7-28-51,7-29-50,7-29-51"
+          - label: "tx south (6 z7 -> z8)"
+            state: tx
+            z7_tiles: "7-27-52,7-27-53,7-28-52,7-28-53,7-29-52,7-29-53"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free Runner Disk Space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/share/swift || true
+          df -h /
+
+      - name: Install Splitter Dependencies & go-pmtiles
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles
+          if python3 -m pipeline.orchestrator.r2_sync download \
+               --key national/tools/linux_x86_64_tools.tar.gz \
+               --out /tmp/linux_x86_64_tools.tar.gz \
+               --min-free-gb 5.0; then
+            sudo tar -xzf /tmp/linux_x86_64_tools.tar.gz -C /usr/local/bin pmtiles
+            sudo chmod +x /usr/local/bin/pmtiles
+            rm -f /tmp/linux_x86_64_tools.tar.gz
+            pmtiles --version || true
+          fi
+
+      - name: Losslessly Split z7 LiDAR into z8 Quadrants
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          DRY_FLAG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python3 -u -m pipeline.ops.split_region_pmtiles split-lidar-z7-to-z8 \
+            --state "${{ matrix.state }}" \
+            --z7-tiles "${{ matrix.z7_tiles }}" \
+            --min-free-gb 5.0 \
+            $DRY_FLAG
+          df -h /
+
+  publish-manifests:
+    name: "Publish & Verify Live CA + TX OTA Manifests"
+    needs: [split-sat, split-lidar]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Dependencies
+        run: python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles
+
+      - name: Publish Updated CA & TX Manifests to R2
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: |
+          set -euo pipefail
+          DRY_FLAG=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            DRY_FLAG="--dry-run"
+          fi
+          python3 -u -m pipeline.ops.split_region_pmtiles publish-split-manifest --state ca $DRY_FLAG
+          python3 -u -m pipeline.ops.split_region_pmtiles publish-split-manifest --state tx $DRY_FLAG
+
+      - name: Live End-to-End Verification against packs.outlandmaps.com
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          python3 - <<'PYEOF'
+          import json, urllib.request
+          expected = {
+              "ca": ["r1", "r2", "r3a", "r3b", "r4", "r5a", "r5b", "r6", "r3", "r5"],
+              "tx": ["r1", "r2", "r3a", "r3b", "r4", "r5", "r6a", "r6b", "r7", "r8", "r3", "r6"],
+          }
+          for st, exp_ids in expected.items():
+              url = f"https://packs.outlandmaps.com/{st}/manifest.json"
+              req = urllib.request.Request(url, headers={"User-Agent": "OutlandSplitVerifier/1.0", "Cache-Control": "no-cache"})
+              with urllib.request.urlopen(req, timeout=20) as resp:
+                  assert resp.status == 200, f"{url} returned {resp.status}"
+                  m = json.loads(resp.read().decode("utf-8"))
+              ids = [r["id"] for r in m["regions"]]
+              assert ids == exp_ids, f"{st}: got {ids}, expected {exp_ids}"
+              assert m.get("core") and m["core"].get("files"), f"{st}: core missing"
+              assert m.get("trailsRec") and m["trailsRec"].get("files"), f"{st}: trailsRec missing"
+              if st == "ca":
+                  assert m.get("prospect") and m["prospect"].get("files"), "ca: prospect missing"
+              seen = set()
+              for r in m["regions"]:
+                  for f in r["hdFiles"] + r["ultraZ17Files"]:
+                      assert f["name"] not in seen, f"{st}: non-disjoint sat file {f['name']}"
+                      seen.add(f["name"])
+                      assert f["sizeBytes"] > 0 and len(f["sha256"]) == 64
+                  for f in r["lidarFiles"]:
+                      assert f["sizeBytes"] > 0 and len(f["sha256"]) == 64
+              print(f"VERIFIED LIVE {url}: v={m['version']}, {len(ids)} regions, all invariants OK!")
+          PYEOF
