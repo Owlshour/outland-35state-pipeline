@@ -215,37 +215,61 @@
         "id": "r1",
         "title": "Region 1 \u2014 North Coast & Klamath-Shasta",
         "subtitle": "Eureka, Redding, Yreka, Klamath, Six Rivers & Shasta-Trinity NFs",
-        "bbox": [-124.50, 39.50, -121.60, 42.05]
+        "bbox": [-124.44, 39.5, -121.6, 42.0415]
       },
       {
         "id": "r2",
         "title": "Region 2 \u2014 Northeast & Modoc-Lassen",
         "subtitle": "Alturas, Susanville, Quincy, Modoc NF, Lassen NF, Plumas NF",
-        "bbox": [-121.60, 39.50, -119.95, 42.05]
+        "bbox": [-121.6, 39.5, -119.9642, 42.0323]
       },
       {
-        "id": "r3",
-        "title": "Region 3 \u2014 Bay Area, Sacramento & North Sierra",
-        "subtitle": "Sacramento, San Francisco, South Lake Tahoe, Mendocino, Tahoe & Stanislaus NFs",
-        "bbox": [-123.90, 37.20, -117.70, 39.50]
+        "id": "r3a",
+        "title": "Region 3A \u2014 Bay Area, Mendocino & Sacramento Valley",
+        "subtitle": "San Francisco, Sacramento, Santa Rosa, Stockton, Mendocino NF, Point Reyes",
+        "bbox": [-123.8591, 37.2, -120.9375, 39.5]
+      },
+      {
+        "id": "r3b",
+        "title": "Region 3B \u2014 Northern Sierra, Tahoe & Gold Country",
+        "subtitle": "Lake Tahoe, Truckee, Auburn, Sonora, Tahoe, Eldorado & Stanislaus NFs",
+        "bbox": [-120.9375, 37.2, -117.7, 39.5]
       },
       {
         "id": "r4",
         "title": "Region 4 \u2014 Central Coast & San Joaquin Valley",
         "subtitle": "Fresno, Monterey, San Luis Obispo, Santa Barbara, Los Padres NF",
-        "bbox": [-122.40, 34.40, -119.00, 37.20]
+        "bbox": [-122.4, 34.4, -119.0, 37.2]
       },
       {
-        "id": "r5",
-        "title": "Region 5 \u2014 Southern Sierra, Owens Valley & Mojave",
-        "subtitle": "Bishop, Bakersfield, Ridgecrest, Sierra, Sequoia & Inyo NFs, Mojave",
-        "bbox": [-119.00, 34.40, -114.10, 37.20]
+        "id": "r5a",
+        "title": "Region 5A \u2014 Southern & Eastern Sierra",
+        "subtitle": "Bishop, Mammoth Lakes, Mt. Whitney, Sequoia, Sierra & Inyo NFs",
+        "bbox": [-119.0, 34.4, -118.125, 37.2]
+      },
+      {
+        "id": "r5b",
+        "title": "Region 5B \u2014 Mojave Desert & Death Valley",
+        "subtitle": "Ridgecrest, Barstow, Death Valley NP, Mojave Preserve & Needles",
+        "bbox": [-118.125, 34.4, -114.2142, 37.2]
       },
       {
         "id": "r6",
         "title": "Region 6 \u2014 Southern California & Colorado Desert",
         "subtitle": "Los Angeles, San Diego, San Bernardino NF, Cleveland NF, Imperial Valley",
-        "bbox": [-120.50, 32.50, -114.10, 34.40]
+        "bbox": [-120.486, 32.5026, -114.1, 34.4]
+      },
+      {
+        "id": "r3",
+        "title": "Full Corridor \u2014 Bay Area, Sacramento & North Sierra (3A + 3B)",
+        "subtitle": "Optional 1-tap combined bundle: San Francisco, Sacramento, Tahoe & Stanislaus NFs",
+        "bbox": [-123.8591, 37.2, -117.7, 39.5]
+      },
+      {
+        "id": "r5",
+        "title": "Full Corridor \u2014 Southern Sierra, Owens Valley & Mojave (5A + 5B)",
+        "subtitle": "Optional 1-tap combined bundle: Bishop, Sequoia, Inyo, Death Valley & Mojave",
+        "bbox": [-119.0, 34.4, -114.2142, 37.2]
       }
     ],
     "seedPlaces": [
