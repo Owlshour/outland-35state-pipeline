@@ -71,7 +71,7 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
           set -euo pipefail
-          python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles
+          python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles numpy requests pillow shapely mercantile aiohttp
           if python3 -m pipeline.orchestrator.r2_sync download \
                --key national/tools/linux_x86_64_tools.tar.gz \
                --out /tmp/linux_x86_64_tools.tar.gz \
@@ -137,7 +137,7 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
           set -euo pipefail
-          python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles
+          python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles numpy requests pillow shapely mercantile aiohttp
           if python3 -m pipeline.orchestrator.r2_sync download \
                --key national/tools/linux_x86_64_tools.tar.gz \
                --out /tmp/linux_x86_64_tools.tar.gz \
@@ -175,7 +175,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install Dependencies
-        run: python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles
+        run: python3 -m pip install --break-system-packages --prefer-binary -q boto3 pmtiles numpy requests pillow shapely mercantile aiohttp
 
       - name: Publish Updated CA & TX Manifests to R2
         env:
