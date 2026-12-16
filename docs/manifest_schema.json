@@ -74,7 +74,12 @@
         "lidar_cog_index",
         "normalized_vector",
         "regions_geojson",
-        "national_bulk"
+        "national_bulk",
+        "trails_gov",
+        "trails_osm",
+        "trails_rec",
+        "geology_mining",
+        "prospect"
       ]
     },
     "ArtifactFormat": {
@@ -220,8 +225,8 @@
         },
         "regionId": {
           "type": ["string", "null"],
-          "pattern": "^r[1-9][0-9]*$",
-          "description": "Region ID ('r1'..'rN') for regional HD/z17 artifacts; null for statewide or block-indexed LiDAR."
+          "pattern": "^r[1-9][0-9]*[a-z]?$",
+          "description": "Region ID ('r1'..'rN', including split sub-regions like 'r3a'/'r5b') for regional HD/z17 artifacts; null for statewide or block-indexed LiDAR."
         },
         "blockKey": {
           "type": ["string", "null"],
@@ -365,7 +370,7 @@
       "additionalProperties": false,
       "required": ["id", "title", "subtitle", "bbox"],
       "properties": {
-        "id": { "type": "string", "pattern": "^r[1-9][0-9]*$" },
+        "id": { "type": "string", "pattern": "^r[1-9][0-9]*[a-z]?$" },
         "title": { "type": "string", "minLength": 1 },
         "subtitle": { "type": "string", "minLength": 1 },
         "bbox": { "$ref": "#/$defs/BBox4" },
@@ -561,6 +566,69 @@
         "sha256": { "$ref": "#/$defs/Sha256Hex" }
       }
     },
+    "DropInTrailsRecPack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "files"],
+      "properties": {
+        "version": { "type": "string", "minLength": 1 },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "mtbTier": { "type": "string" },
+            "ohvTier": { "type": "string" },
+            "mtbSegments": { "type": "integer", "minimum": 0 },
+            "ohvSegments": { "type": "integer", "minimum": 0 },
+            "openAreaCount": { "type": "integer", "minimum": 0 },
+            "destinationCount": { "type": "integer", "minimum": 0 }
+          },
+          "additionalProperties": true
+        },
+        "files": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DropInFileEntry" }
+        }
+      }
+    },
+    "DropInProspectPack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "files"],
+      "properties": {
+        "version": { "type": "string", "minLength": 1 },
+        "coverage": {
+          "type": "object",
+          "properties": {
+            "activeClaimClusters": { "type": "integer", "minimum": 0 },
+            "activeClaimsTotal": { "type": "integer", "minimum": 0 },
+            "closedClaimClusters": { "type": "integer", "minimum": 0 },
+            "withdrawalCount": { "type": "integer", "minimum": 0 },
+            "stateTrustTracts": { "type": "integer", "minimum": 0 },
+            "activeStateLeases": { "type": "integer", "minimum": 0 },
+            "geochemSamples": { "type": "integer", "minimum": 0 },
+            "historicMines": { "type": "integer", "minimum": 0 },
+            "geologyUnits": { "type": "integer", "minimum": 0 }
+          },
+          "additionalProperties": true
+        },
+        "files": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DropInFileEntry" }
+        }
+      }
+    },
+    "DropInRefreshOffer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["productId", "year"],
+      "properties": {
+        "productId": { "type": "string", "minLength": 1 },
+        "year": { "type": "integer", "minimum": 2025, "maximum": 2100 },
+        "title": { "type": "string" },
+        "summary": { "type": "string" },
+        "fallbackPrice": { "type": "string" }
+      }
+    },
     "DropInProdManifest": {
       "type": "object",
       "description": "100% drop-in compatible with MontanaFree/outland-z17-builder tools/deploy_r2.py manifest.json schema for zero-rework promotion to outland-{st}-packs.",
@@ -593,7 +661,7 @@
             "additionalProperties": false,
             "required": ["id", "title", "subtitle", "bbox", "hdFiles", "lidarFiles", "ultraZ17Files"],
             "properties": {
-              "id": { "type": "string", "pattern": "^r[1-9][0-9]*$" },
+              "id": { "type": "string", "pattern": "^r[1-9][0-9]*[a-z]?$" },
               "title": { "type": "string", "minLength": 1 },
               "subtitle": { "type": "string", "minLength": 1 },
               "bbox": { "$ref": "#/$defs/BBox4" },
@@ -611,6 +679,24 @@
               }
             }
           }
+        },
+        "trailsRec": {
+          "oneOf": [
+            { "$ref": "#/$defs/DropInTrailsRecPack" },
+            { "type": "null" }
+          ]
+        },
+        "prospect": {
+          "oneOf": [
+            { "$ref": "#/$defs/DropInProspectPack" },
+            { "type": "null" }
+          ]
+        },
+        "refreshOffer": {
+          "oneOf": [
+            { "$ref": "#/$defs/DropInRefreshOffer" },
+            { "type": "null" }
+          ]
         }
       }
     }

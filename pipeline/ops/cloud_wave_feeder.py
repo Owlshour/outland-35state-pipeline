@@ -59,9 +59,9 @@ WAVE_ORDER_35 = [
     "mi", "or", "ca", "tx", "ak",
 ]
 
-sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import sync_ledger_from_r2 as r2_ledger
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from pipeline.ops import sync_ledger_from_r2 as r2_ledger
 from pipeline.orchestrator import r2_sync
 
 # --- Cached GitHub REST Client (ETag + updated_at diffing, zero secret logging) ---
@@ -488,7 +488,8 @@ def estimate_lidar_slots(state_code: str, wf_lidar_mp: int) -> tuple[bool, int]:
             source="mapterhorn",
         )
         block_count = max(1, len(plan.get("blocks") or plan.get("hdBlocks") or []))
-    except Exception:
+    except Exception as exc:
+        log(f"WARN estimate_lidar_slots({state_code}) failed: {type(exc).__name__}: {exc}")
         block_count = wf_lidar_mp
     hd_slots = min(wf_lidar_mp, block_count)
     return need_base, hd_slots + (1 if need_base else 0)
@@ -507,7 +508,8 @@ def estimate_sat_slots(state_code: str, layers: str, wf_sat_mp: int) -> int:
         )
         parts = [s for s in (plan.get("shards") or []) if not s.get("skipped_policy")]
         part_count = max(1, len(parts))
-    except Exception:
+    except Exception as exc:
+        log(f"WARN estimate_sat_slots({state_code}, {layers}) failed: {type(exc).__name__}: {exc}")
         part_count = wf_sat_mp
     return min(wf_sat_mp, part_count)
 

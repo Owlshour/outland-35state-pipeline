@@ -16,7 +16,6 @@ import json
 import os
 import shutil
 import subprocess
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -67,7 +66,7 @@ def load_r2_s3_client():
         ]
         for rc in rclone_paths:
             if rc.exists():
-                cfg = configparser.ConfigParser()
+                cfg = configparser.ConfigParser(interpolation=None)
                 cfg.read(rc, encoding="utf-8")
                 if "r2" in cfg:
                     sec = cfg["r2"]

@@ -31,7 +31,7 @@ class TestEngCoreStaticAndSafety(unittest.TestCase):
         for st in ("mt", "id", "wy", "co", "fl", "va"):
             with self.assertRaises(config.StagingIsolationError):
                 config.validate_state_code(st)
-        r = V.verify_disk_guard_callable(config.assert_disk_space, "C:\\", min_free_gb=15.0)
+        r = V.verify_disk_guard_callable(config.assert_disk_space, min_free_gb=15.0)
         self.assertTrue(r.ok, r.errors)
 
     def test_cohort_download_and_schema_rules(self):

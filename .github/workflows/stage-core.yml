@@ -116,7 +116,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq gdal-bin sqlite3 aria2 zstd curl unzip python3-pip
           python3 -m pip install --break-system-packages --prefer-binary -q \
-            boto3 aiohttp requests pyarrow pyogrio pyproj shapely duckdb jsonschema pmtiles mercantile pillow rasterio numpy zstandard
+            boto3 aiohttp requests pyarrow pyogrio pyproj shapely duckdb jsonschema pmtiles mercantile pillow numpy zstandard
 
           # Fast path: pull precompiled tippecanoe + go-pmtiles from R2 national/tools/ (~2s at 175 MB/s)
           if python3 -m pipeline.orchestrator.r2_sync download \
@@ -155,9 +155,18 @@ jobs:
           set -euo pipefail
           python3 -c 'import os; from pipeline.orchestrator.safety import validate_state_code; validate_state_code(os.environ["TARGET_STATE"], allow_national=False)'
 
+          CORE_FLAGS=()
           COMMON_FLAGS=()
-          if [ "$RESUME" = "true" ]; then COMMON_FLAGS+=(--resume); fi
-          if [ "$DRY_RUN" = "true" ]; then COMMON_FLAGS+=(--dry-run); fi
+          if [ "$RESUME" = "true" ]; then
+            CORE_FLAGS+=(--resume)
+            COMMON_FLAGS+=(--resume)
+          else
+            CORE_FLAGS+=(--no-resume)
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            CORE_FLAGS+=(--dry-run)
+            COMMON_FLAGS+=(--dry-run)
+          fi
 
           python3 -u -m pipeline.core.cli build-state \
             --state "$TARGET_STATE" \
@@ -170,7 +179,7 @@ jobs:
             --upload-r2 \
             --cleanup \
             --min-free-gb 10.0 \
-            "${COMMON_FLAGS[@]}"
+            "${CORE_FLAGS[@]}"
 
           if [ "$INCLUDE_TERRAIN_BASE" = "true" ]; then
             python3 -u -m pipeline.lidar.engine build-base \

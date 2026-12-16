@@ -34,13 +34,12 @@ from pmtiles.reader import Reader, all_tiles
 from pmtiles.tile import Compression, TileType
 
 from pipeline.orchestrator import r2_sync
-from pipeline.orchestrator.safety import STAGING_BUCKET, validate_state_code
+from pipeline.orchestrator.safety import SAFE_OBJECT_KEY_RE, STAGING_BUCKET, validate_state_code
 from pipeline.sat.pmtiles_stream import DirectPMTilesWriter, tile_bbox_ll
 
 DEFAULT_HD_MAX_BYTES = 750 * 1024 * 1024
 DEFAULT_Z17_MAX_BYTES = 1800 * 1024 * 1024
-SAFE_FILENAME_RE = re.compile(r"^[A-Za-z0-9._-]+$")
-LIDAR_TILE_RE = re.compile(r"_terrain_hd_(\d+)-(\d+)-(\d+)\.pmtiles$", re.IGNORECASE)
+LIDAR_TILE_RE = re.compile(r"_terrain_hd_(\d+)-(\d+)-(\d+)\.pmtiles\Z", re.IGNORECASE)
 
 # Canonical split specs for California (CA) and Texas (TX), aligned to exact z8 LiDAR seams:
 #   CA: -120.9375 (Stockton/Placerville foothills) & -118.125 (Lone Pine / Eastern Sierra escarpment)
@@ -387,6 +386,7 @@ def split_local_lidar_z7_to_z8(
         return writers[key][0]
 
     src_tiles = 0
+    dropped_oob_tiles = 0
     with open_pmtiles_source(z7_path) as src:
         for (z, x, y), data in all_tiles(src):
             if not data:
@@ -397,6 +397,8 @@ def split_local_lidar_z7_to_z8(
                 qx, qy = x >> shift, y >> shift
                 if (qx, qy) in quad_coords:
                     get_writer(qx, qy).write_tile(z, x, y, data)
+                else:
+                    dropped_oob_tiles += 1
             else:
                 # Replicate rare z<8 overview tiles into overlapping z8 quadrants
                 tb = list(tile_bbox_ll(z, x, y))
@@ -404,6 +406,12 @@ def split_local_lidar_z7_to_z8(
                     qbb = list(tile_bbox_ll(8, qx, qy))
                     if bboxes_overlap(tb, qbb):
                         get_writer(qx, qy).write_tile(z, x, y, data)
+    if dropped_oob_tiles:
+        print(
+            f"  [WARN] {z7_path.name}: skipped {dropped_oob_tiles:,} z>=8 tile(s) outside parent 7-{src_x}-{src_y} quadrants",
+            file=sys.stderr,
+            flush=True,
+        )
 
     results: list[dict[str, Any]] = []
     for (qx, qy), (w, out_path) in sorted(writers.items()):
@@ -474,12 +482,10 @@ def build_updated_manifest(
     def select_clean_lidar_for_bbox(bbox: list[float]) -> list[dict[str, Any]]:
         """Prefer lean z8 quadrants whenever a z7 parent has been split; fall back to z7 if not split."""
         chosen: list[dict[str, Any]] = []
-        covered_z7: set[tuple[int, int]] = set()
         for (x8, y8), entry in sorted(z8_lidar.items()):
             tb = list(tile_bbox_ll(8, x8, y8))
             if bboxes_overlap(bbox, tb):
                 chosen.append(entry)
-                covered_z7.add((x8 // 2, y8 // 2))
         for (x7, y7), entry in sorted(z7_lidar.items()):
             # If ANY z8 child exists for this z7 parent in ready/, the parent was split into z8 quadrants
             parent_was_split = any((x7 * 2 + dx, y7 * 2 + dy) in z8_lidar for dx in (0, 1) for dy in (0, 1))
@@ -497,14 +503,17 @@ def build_updated_manifest(
     def collect_sat_entries(rid: str, layer_tag: str) -> list[dict[str, Any]]:
         prefix = f"{st}_sat_{rid}_{layer_tag}"
         out = [
-            {"name": name, "sizeBytes": int(meta["sizeBytes"]), "sha256": str(meta["sha256"])}
+            {"name": name, "sizeBytes": int(meta["sizeBytes"]), "sha256": str(meta["sha256"]).lower()}
             for name, meta in sorted(ready_file_index.items())
             if name.startswith(prefix) and name.endswith(".pmtiles")
         ]
         return out
 
     new_regions_by_id: dict[str, dict[str, Any]] = {}
-    # 1. Start with all untouched regions + renamed full-corridor bundles
+    # 1. Start with all untouched regions + renamed full-corridor bundles.
+    #    Upgrade split full-corridor / full-region bundles (r3/r5 in CA, r3/r6 in TX) to use
+    #    lean z8 LiDAR quadrants so they drop 11.82 GiB of stale z7 LiDAR bloat while keeping
+    #    non-split regions verbatim.
     bundle_renames = spec.get("bundle_renames") or {}
     for rid, reg in existing_by_id.items():
         copy_reg = dict(reg)
@@ -512,6 +521,11 @@ def build_updated_manifest(
             new_title, new_sub = bundle_renames[rid]
             copy_reg["title"] = new_title
             copy_reg["subtitle"] = new_sub
+            bundle_bb = [round(float(v), 6) for v in copy_reg["bbox"]]
+            clean_ld = select_clean_lidar_for_bbox(bundle_bb)
+            if not clean_ld:
+                raise RuntimeError(f"Missing clean LiDAR files for full bundle {st}:{rid}")
+            copy_reg["lidarFiles"] = clean_ld
         new_regions_by_id[rid] = copy_reg
 
     # 2. Construct every split sub-region from verified R2 ready/ files
@@ -538,30 +552,40 @@ def build_updated_manifest(
                 "ultraZ17Files": z17,
             }
 
-    ordered_regions = [new_regions_by_id[rid] for rid in spec["region_order"] if rid in new_regions_by_id]
+    # Preserve canonical region_order AND keep any existing regions not listed in region_order (never drop!).
+    ordered_ids = [rid for rid in spec["region_order"] if rid in new_regions_by_id]
+    extra_ids = [rid for rid in new_regions_by_id if rid not in ordered_ids]
+    ordered_regions = [new_regions_by_id[rid] for rid in ordered_ids + extra_ids]
+
+    def _validate_pack_file(f: dict[str, Any], label: str) -> str:
+        fname = str(f.get("name") or "")
+        if not SAFE_OBJECT_KEY_RE.match(fname) or not fname.startswith(f"{st}_"):
+            raise ValueError(f"Unsafe {label} filename: {fname!r}")
+        sha = str(f.get("sha256") or "")
+        if int(f.get("sizeBytes") or 0) <= 0 or not r2_sync.SHA256_RE.match(sha):
+            raise ValueError(f"Invalid size/sha256 for {label} {fname!r}: {f}")
+        return fname
 
     # Strict invariants:
     # 1. All hdFiles and ultraZ17Files must be 100% disjoint across ALL regions (zero LocalPackManager delete-lock bugs!)
-    # 2. All lidarFiles must also have safe filenames, positive sizes, and valid 64-hex SHA-256.
+    # 2. All regional & top-level pack files must satisfy SAFE_OBJECT_KEY_RE, positive sizeBytes, and strict 64-hex SHA256_RE.
     seen_exclusive: dict[str, str] = {}
     for r in ordered_regions:
         for f in (r.get("hdFiles") or []) + (r.get("ultraZ17Files") or []):
-            fname = f["name"]
-            if not SAFE_FILENAME_RE.match(fname):
-                raise ValueError(f"Unsafe pack filename: {fname}")
+            fname = _validate_pack_file(f, f"sat({r['id']})")
             if fname in seen_exclusive:
                 raise RuntimeError(
                     f"Non-disjoint exclusive sat file {fname} shared by {seen_exclusive[fname]} and {r['id']}"
                 )
             seen_exclusive[fname] = r["id"]
-            if int(f.get("sizeBytes") or 0) <= 0 or len(str(f.get("sha256") or "")) != 64:
-                raise ValueError(f"Invalid size/sha256 for {fname}: {f}")
         for f in (r.get("lidarFiles") or []):
-            fname = f["name"]
-            if not SAFE_FILENAME_RE.match(fname):
-                raise ValueError(f"Unsafe lidar filename: {fname}")
-            if int(f.get("sizeBytes") or 0) <= 0 or len(str(f.get("sha256") or "")) != 64:
-                raise ValueError(f"Invalid size/sha256 for {fname}: {f}")
+            _validate_pack_file(f, f"lidar({r['id']})")
+
+    for sec_name in ("core", "trailsRec", "prospect"):
+        sec = existing_manifest.get(sec_name)
+        if isinstance(sec, dict):
+            for f in (sec.get("files") or []):
+                _validate_pack_file(f, sec_name)
 
     updated = dict(existing_manifest)
     updated["version"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d-%H%M")
@@ -590,7 +614,11 @@ def cmd_split_sat_region(args: argparse.Namespace) -> int:
     if not src_reg:
         raise RuntimeError(f"Region {src_rid} not found in {st} manifest")
 
-    file_list = src_reg["hdFiles"] if layer == "hd" else src_reg["ultraZ17Files"]
+    file_list = src_reg.get("hdFiles") if layer == "hd" else src_reg.get("ultraZ17Files")
+    if not file_list:
+        raise RuntimeError(
+            f"Region {st}:{src_rid} has no source files for layer {layer!r}; refusing to split empty layer"
+        )
     layer_tag = "z14_16" if layer == "hd" else "z17"
     cap = args.max_part_bytes or (DEFAULT_HD_MAX_BYTES if layer == "hd" else DEFAULT_Z17_MAX_BYTES)
 
@@ -712,20 +740,22 @@ def cmd_publish_manifest(args: argparse.Namespace) -> int:
 
     ready_objs = r2_sync.list_objects(f"states/{st}/ready/", client=s3)
 
-    def _head(obj: dict[str, Any]) -> tuple[str, dict[str, Any] | None]:
-        try:
-            head = s3.head_object(Bucket=STAGING_BUCKET, Key=obj["key"])
-            sha = r2_sync._extract_sha256_meta(head)
-            sz = int(head.get("ContentLength", obj["size_bytes"]))
-            if sha and sz > 0:
-                return obj["name"], {"sizeBytes": sz, "sha256": sha}
-        except Exception:
-            pass
-        return obj["name"], None
+    def _head(obj: dict[str, Any]) -> tuple[str, dict[str, Any]]:
+        head = r2_sync._retry_call(
+            lambda: s3.head_object(Bucket=STAGING_BUCKET, Key=obj["key"])
+        )
+        sha = r2_sync.extract_sha256_meta(head)
+        sz = int(head.get("ContentLength", obj["size_bytes"]))
+        if not sha or sz <= 0:
+            raise RuntimeError(
+                f"Fail-closed: R2 object {obj['key']} missing valid sha256 metadata or invalid size "
+                f"(size={sz}, sha256={sha!r})"
+            )
+        return obj["name"], {"sizeBytes": sz, "sha256": sha}
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
         pairs = list(ex.map(_head, ready_objs))
-    ready_index = {name: meta for name, meta in pairs if meta is not None}
+    ready_index = dict(pairs)
 
     updated = build_updated_manifest(
         state=st,

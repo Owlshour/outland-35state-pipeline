@@ -23,11 +23,10 @@ from typing import Any
 import mercantile
 from pmtiles.tile import Compression, TileType, zxy_to_tileid
 from pmtiles.writer import Writer as PMTilesWriter
-from shapely.geometry import LineString, MultiLineString, MultiPoint, MultiPolygon, Point, Polygon, box, shape
+from shapely.geometry import MultiLineString, MultiPoint, MultiPolygon, box, shape
 from shapely.strtree import STRtree
 
-from .config import DEFAULT_MIN_FREE_GB, assert_disk_space, find_pmtiles_bin, find_tile_join_bin, find_tippecanoe_bin
-from .schema import compute_bbox
+from .config import DEFAULT_MIN_FREE_GB, assert_disk_space, find_pmtiles_bin, find_tippecanoe_bin
 
 # ---------------------------------------------------------------------------
 # Minimal Spec-Compliant MVT v2.1 Protobuf Wire Encoder (Zero External Deps)

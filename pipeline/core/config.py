@@ -160,8 +160,9 @@ class CoreConfig:
 def probe_capabilities() -> dict[str, dict[str, str | bool | None]]:
     """Inspect locally available Python packages and geospatial CLI binaries."""
     py_pkgs = [
-        "aiohttp", "aiofiles", "duckdb", "pyogrio", "shapely",
-        "pyarrow", "pmtiles", "mercantile", "boto3", "zstandard", "jsonschema",
+        "aiohttp", "boto3", "botocore", "duckdb", "jsonschema", "mercantile",
+        "numpy", "osmium", "PIL", "pmtiles", "pyarrow", "pyogrio", "pyproj",
+        "rasterio", "requests", "shapely", "zstandard",
     ]
     py_status: dict[str, str | bool | None] = {}
     for pkg in py_pkgs:

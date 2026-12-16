@@ -56,7 +56,6 @@ MEGA_STATES = {"tx", "ca", "ak"}
 REG_PATH = ROOT / "catalog" / "registry_35states.json"
 CAT_PATH = ROOT / "catalog" / "sat_lidar_sources.json"
 TMP_GEO = Path(tempfile.gettempdir()) / "outland_tail_geo"
-TMP_GEO.mkdir(parents=True, exist_ok=True)
 
 _GH_TOKEN: str | None = None
 _PLAN_CACHE: dict[str, tuple[list[tuple[str, int, str]], list[str]]] = {}
@@ -130,6 +129,7 @@ def gh_dispatch(repo: str, workflow: str, inputs: dict[str, str]) -> None:
 
 
 def get_state_plan(s3, st: str) -> tuple[list[tuple[str, int, str]], list[str]]:
+    TMP_GEO.mkdir(parents=True, exist_ok=True)
     if not _PLAN_CACHE and _PLAN_CACHE_FILE.exists():
         try:
             raw = json.loads(_PLAN_CACHE_FILE.read_text(encoding="utf-8"))

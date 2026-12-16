@@ -28,7 +28,6 @@ import aiohttp
 from pmtiles.tile import (
     Compression,
     Entry,
-    TileType,
     deserialize_directory,
     deserialize_header,
     tileid_to_zxy,
@@ -37,7 +36,6 @@ from pmtiles.tile import (
 
 from .geo import (
     PolygonClipper,
-    bboxes_intersect,
     lat2y,
     lon2x,
     tile_bbox_ll,

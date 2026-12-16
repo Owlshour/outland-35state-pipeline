@@ -266,6 +266,26 @@ class TestValidatorToolkit(unittest.TestCase):
             bad.write_text('URL = "s3://naip-analytic/tx/file.tif"\n', encoding="utf-8")
             self.assertTrue(any(f.category == "forbidden_source" for f in V.scan_file_safety(bad)))
 
+            # Dynamic f-string prod-15 bucket reference MUST be flagged outside authorized allowlist
+            bad_fstr = td_p / "sneaky_prod.py"
+            bad_fstr.write_text('def push(st):\n    return f"outland-{st}-packs"\n', encoding="utf-8")
+            self.assertTrue(any(f.category == "prod_r2_reference" for f in V.scan_file_safety(bad_fstr)))
+
+            # Distant "NEVER" 6 lines earlier MUST NOT suppress literal prod bucket findings
+            distant_never = td_p / "distant_never.py"
+            distant_never.write_text(
+                '"""\nNEVER touch stuff.\nline3\nline4\nline5\nline6\nline7\n"""\n'
+                'BUCKET = "outland-wy-packs"\n',
+                encoding="utf-8",
+            )
+            self.assertTrue(any(f.category == "prod_r2_reference" for f in V.scan_file_safety(distant_never)))
+
+            # Authorized trails/prospect/heal allowlist path passes cleanly
+            auth_p = td_p / "pipeline" / "trails_rec" / "common_trails.py"
+            auth_p.parent.mkdir(parents=True, exist_ok=True)
+            auth_p.write_text('def target(st):\n    return f"outland-{st}-packs"\n', encoding="utf-8")
+            self.assertFalse(any(f.category == "prod_r2_reference" for f in V.scan_file_safety(auth_p)))
+
         # Reference compliant §2.2 R2 guard
         safe_fn_re = re.compile(r"^[a-z0-9][a-z0-9._-]{0,127}\.(pmtiles|db|json)$")
         def good_r2_guard(bucket: str, key: str):

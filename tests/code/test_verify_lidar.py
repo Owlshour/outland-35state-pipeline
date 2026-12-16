@@ -58,7 +58,7 @@ class TestEngLidarStaticAndGuards(unittest.TestCase):
                 sources.query_mpc_supplementary_lidar((-122.9, 47.0, -122.8, 47.1), collections=(bad_col,))
 
     def test_disk_guard_behavior(self):
-        res = V.verify_disk_guard_callable(guards.check_disk_free_space, "C:\\", min_free_gb=15.0)
+        res = V.verify_disk_guard_callable(guards.check_disk_free_space, min_free_gb=15.0)
         self.assertTrue(res.ok, res.errors)
 
     def test_terrarium_vp8l_roundtrip_and_nodata_rejection(self):

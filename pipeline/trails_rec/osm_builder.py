@@ -28,9 +28,6 @@ import math
 import os
 import re
 import shutil
-import sqlite3
-import sys
-import tempfile
 import time
 import urllib.parse
 from pathlib import Path
@@ -38,7 +35,7 @@ from typing import Any
 
 import osmium
 import requests
-from shapely.geometry import LineString, MultiLineString, MultiPolygon, Point, Polygon, mapping, shape
+from shapely.geometry import LineString, MultiLineString, Point, Polygon, mapping, shape
 from shapely.ops import polygonize, unary_union
 from shapely.prepared import prep
 from shapely.strtree import STRtree
@@ -47,13 +44,10 @@ from pipeline.core.config import PROJECT_ROOT, USER_AGENT, get_free_disk_gb
 from pipeline.core.schema import clean_str, geodesic_length_miles
 from pipeline.orchestrator import r2_sync
 from pipeline.trails_rec.common_trails import (
-    ALL_50_STATES,
     CANONICAL_DESTINATION_CATEGORIES,
-    CANONICAL_MTB_DIFFICULTIES,
     CANONICAL_VEHICLE_CLASSES,
     CATEGORY_TO_SEARCH_KIND,
     DEFAULT_STATS_DIR,
-    HI_MAIN_ISLANDS_BBOX,
     MIN_SAFE_FREE_GB,
     STATE_COVERAGE_TIERS,
     STATE_NAMES,
@@ -72,7 +66,6 @@ from pipeline.trails_rec.common_trails import (
     load_state_polygons_50,
     load_strict_bike_ban_geoms,
     point_in_wilderness,
-    r2_target_for_state,
     upload_to_state_r2,
     write_state_stats_json,
     write_trails_search_db,

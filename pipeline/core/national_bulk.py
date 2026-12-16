@@ -14,19 +14,16 @@ import datetime
 import json
 import re
 import shutil
-import tempfile
 import urllib.request
 import zipfile
 from pathlib import Path
 from typing import Any, Callable, Iterator
 
 import pyarrow as pa
-import pyarrow.compute as pc
 import pyarrow.parquet as pq
 import pyogrio
 from shapely import force_2d, from_wkb
 from shapely.geometry import MultiPolygon, Polygon, box, mapping, shape
-from shapely.ops import unary_union
 from shapely.prepared import prep
 
 from .config import (
@@ -334,11 +331,12 @@ def iter_vector_features_4326(
         transformer: Callable[[Any], Any] | None = None
         if needs_reproject:
             batch_reprojector, transformer = _make_reprojectors(str(src_crs))
-            mode = (
-                "vectorized-pyproj"
-                if batch_reprojector is not None
-                else ("row-fallback" if transformer is not None else "NONE")
-            )
+            if batch_reprojector is None and transformer is None:
+                raise RuntimeError(
+                    f"Cannot reproject {src_path.name} ({str(src_crs)[:120]}) -> EPSG:4326: "
+                    "neither pyproj nor duckdb spatial could initialize a CRS reprojector"
+                )
+            mode = "vectorized-pyproj" if batch_reprojector is not None else "row-fallback"
             print(
                 f"[national_bulk] reprojecting {src_path.name} ({str(src_crs)[:80]}) -> EPSG:4326 via {mode}",
                 flush=True,
@@ -454,33 +452,61 @@ def _make_reprojectors(
         return None, _make_reprojector(src_crs_str)
 
 
-def _make_reprojector(src_crs_str: str) -> Callable[[Any], Any] | None:
-    """Create a Shapely geometry reprojector from `src_crs_str` -> EPSG:4326 (DuckDB/pyproj)."""
+def _make_reprojector(src_crs_str: str) -> Callable[[Any], Any]:
+    """Create a Shapely geometry reprojector from `src_crs_str` -> EPSG:4326 (pyproj or DuckDB Spatial).
+
+    Fails closed with `RuntimeError` if neither backend can construct a valid CRS
+    transformer, preventing projected meters/feet from ever being emitted as EPSG:4326.
+    """
+    pyproj_err: Exception | None = None
     try:
         import pyproj
         from shapely.ops import transform as shp_transform
 
-        tr = pyproj.Transformer.from_crs(src_crs_str, "EPSG:4326", always_xy=True)
+        try:
+            crs_obj = pyproj.CRS.from_user_input(src_crs_str)
+        except Exception:
+            crs_obj = pyproj.CRS.from_wkt(src_crs_str)
+        tr = pyproj.Transformer.from_crs(crs_obj, "EPSG:4326", always_xy=True)
         return lambda g: shp_transform(tr.transform, g)
-    except Exception:
-        pass
-    # Fallback via DuckDB Spatial ST_Transform (always available since duckdb 2.0 is installed!)
+    except Exception as exc:
+        pyproj_err = exc
+
+    # Fallback via DuckDB Spatial ST_Transform
+    duckdb_err: Exception | None = None
     try:
         import duckdb
 
         con = duckdb.connect(":memory:")
         con.execute("INSTALL spatial; LOAD spatial;")
+        # Eagerly validate CRS string so invalid/unsupported projections fail immediately
+        probe = con.execute(
+            "SELECT ST_AsWKB(ST_Transform(ST_Point(0, 0), ?, 'EPSG:4326', always_xy := true))",
+            [src_crs_str],
+        ).fetchone()
+        if not probe or not probe[0]:
+            raise RuntimeError("DuckDB ST_Transform returned empty geometry during CRS validation")
 
         def _duck_tr(g):
             row = con.execute(
                 "SELECT ST_AsWKB(ST_Transform(ST_GeomFromWKB(?), ?, 'EPSG:4326', always_xy := true))",
                 [g.wkb, src_crs_str],
             ).fetchone()
-            return from_wkb(bytes(row[0])) if row and row[0] else g
+            if not row or not row[0]:
+                raise RuntimeError(
+                    f"DuckDB ST_Transform returned empty geometry reprojecting {src_crs_str[:120]!r} -> EPSG:4326"
+                )
+            return from_wkb(bytes(row[0]))
 
         return _duck_tr
-    except Exception:
-        return None
+    except Exception as exc:
+        duckdb_err = exc
+
+    raise RuntimeError(
+        f"Cannot reproject non-EPSG:4326 CRS {src_crs_str[:120]!r} -> EPSG:4326: "
+        f"neither pyproj ({type(pyproj_err).__name__}: {pyproj_err}) nor "
+        f"duckdb spatial ({type(duckdb_err).__name__}: {duckdb_err}) could initialize a reprojector."
+    ) from duckdb_err
 
 
 def _split_ak_antimeridian_polygon(geom) -> dict[str, Any]:

@@ -26,7 +26,7 @@ import io
 import json
 import math
 import os
-import re
+import sys
 import threading
 import time
 from collections import OrderedDict
@@ -34,7 +34,7 @@ from pathlib import Path
 from typing import Any
 
 import numpy as np
-from pmtiles.tile import Compression, TileType
+from pmtiles.tile import TileType
 
 from pipeline.sat.guards import (
     MIN_FREE_DISK_GIB,
@@ -50,7 +50,6 @@ from pipeline.sat.guards import (
     validate_state_code,
 )
 from pipeline.sat.pmtiles_stream import (
-    HALF_WM,
     DirectPMTilesWriter,
     PMTilesWriteResult,
     lat2y,
@@ -1224,7 +1223,12 @@ def _try_r2_object_exists(state_code: str, filename: str, *, smoke_tmp_only: boo
 
         if hasattr(r2_sync, "object_exists"):
             return r2_sync.object_exists(r2_key, min_bytes=16_384)
-    except Exception:
+    except Exception as exc:
+        print(
+            f"[sat][warn] _try_r2_object_exists({r2_key}) failed: {type(exc).__name__}: {redact_secrets(str(exc))}",
+            file=sys.stderr,
+            flush=True,
+        )
         return None
     return None
 
@@ -1448,11 +1452,14 @@ def build_sat_part(
     resume: bool = False,
     dry_run: bool = False,
     max_supertiles: int | None = None,
+    smoke_to_tmp: bool = False,
 ) -> dict[str, Any]:
     """Build (and optionally verify, checkpoint, upload & clean up) one satellite shard/part."""
     st = validate_state_code(state_code, allow_national=False)
     rid = (region_id or "r1").strip().lower()
     parsed_layers = _parse_layers_arg(layers)
+    is_truncated_smoke = bool(max_supertiles is not None and max_supertiles > 0)
+    use_smoke_tmp = bool(smoke_to_tmp or is_truncated_smoke)
     out_root = Path(out_dir).resolve()
     out_root.mkdir(parents=True, exist_ok=True)
 
@@ -1475,8 +1482,13 @@ def build_sat_part(
                         region_title = r["title"]
                         geom = r["geom"]
                         break
-            except Exception:
-                pass
+            except Exception as exc:
+                print(
+                    f"[sat][warn] Failed loading region clip geometry from {regions_geojson}: "
+                    f"{type(exc).__name__}: {redact_secrets(str(exc))}",
+                    file=sys.stderr,
+                    flush=True,
+                )
     else:
         state_name, state_bbox, regs = load_state_regions(
             st,
@@ -1499,7 +1511,10 @@ def build_sat_part(
     if parsed_layers == ["sat_base"]:
         route = resolve_imagery_route(st, target_bbox, "sat_base", prefer_state_cog=prefer_state_cog)
         fname = _part_filename(st, "statewide", "sat_base", 0, 1)
-        _, r2_key = validate_sat_r2_key(st, fname)
+        if use_smoke_tmp:
+            _, r2_key = validate_sat_smoke_tmp_key(st, fname)
+        else:
+            _, r2_key = validate_sat_r2_key(st, fname)
         out_pmtiles = out_root / fname
         ckpt_path = out_root / f"{fname.removesuffix('.pmtiles')}.checkpoint.json"
 
@@ -1512,6 +1527,11 @@ def build_sat_part(
                     for x in range(x1, x2 + 1):
                         jobs.append((z, x, y))
 
+        full_sat_base_tiles = len(jobs)
+        if is_truncated_smoke:
+            assert max_supertiles is not None
+            jobs = jobs[: max(1, int(max_supertiles) * 64)]
+
         if dry_run:
             return {
                 "status": "dry_run",
@@ -1520,6 +1540,8 @@ def build_sat_part(
                 "layers": ["sat_base"],
                 "filename": fname,
                 "r2Key": r2_key,
+                "smokeTmpOnly": use_smoke_tmp,
+                "truncatedSmokeCap": is_truncated_smoke,
                 "provider": route.provider,
                 "zoomRange": {"minZoom": route.z_min, "maxZoom": route.z_max},
                 "plannedTiles": len(jobs),
@@ -1527,7 +1549,7 @@ def build_sat_part(
             }
 
         if resume:
-            remote = _try_r2_object_exists(st, fname) if upload_r2 else None
+            remote = _try_r2_object_exists(st, fname, smoke_tmp_only=use_smoke_tmp) if upload_r2 else None
             if remote:
                 cp = _build_shard_checkpoint(
                     shard_id=fname.removesuffix(".pmtiles"),
@@ -1536,7 +1558,7 @@ def build_sat_part(
                     layer="sat_base",
                     part_index=0,
                     part_total=1,
-                    status="skipped_existing",
+                    status="in_progress" if use_smoke_tmp else "skipped_existing",
                     r2_key=r2_key,
                     size_bytes=remote.get("size_bytes") or remote.get("Size"),
                     sha256=remote.get("sha256"),
@@ -1550,17 +1572,25 @@ def build_sat_part(
                 v = verify_sat_pmtiles(out_pmtiles, sample_limit=4, run_go_pmtiles=False)
                 if v["ok"]:
                     cp = json.loads(ckpt_path.read_text(encoding="utf-8"))
-                    if upload_r2:
-                        cp["status"] = "completed"
-                        up_info = _try_upload_artifact(out_pmtiles, st, fname, cp, delete_local=cleanup)
-                        return {
-                            "status": "completed",
-                            "resumedLocalUpload": True,
-                            "artifacts": [{**cp, "upload": up_info}],
-                            "checkpoints": [cp],
-                        }
-                    cp["status"] = "skipped_existing"
-                    return {"status": "skipped_existing", "artifacts": [cp], "checkpoints": [cp]}
+                    cp_is_smoke = (
+                        cp.get("status") != "completed"
+                        or str(cp.get("r2Key") or "").startswith("tmp/")
+                    )
+                    if not (not use_smoke_tmp and cp_is_smoke):
+                        if upload_r2:
+                            cp["status"] = "in_progress" if use_smoke_tmp else "completed"
+                            up_info = _try_upload_artifact(
+                                out_pmtiles, st, fname, cp, delete_local=cleanup, smoke_tmp_only=use_smoke_tmp
+                            )
+                            return {
+                                "status": "completed",
+                                "resumedLocalUpload": True,
+                                "smokeTmpOnly": use_smoke_tmp,
+                                "artifacts": [{**cp, "upload": up_info}],
+                                "checkpoints": [cp],
+                            }
+                        cp["status"] = "in_progress" if use_smoke_tmp else "skipped_existing"
+                        return {"status": "skipped_existing", "artifacts": [cp], "checkpoints": [cp]}
 
         t0 = time.perf_counter()
         with DirectPMTilesWriter(out_pmtiles, tile_type=TileType.WEBP, min_free_gb=min_free_gb) as writer:
@@ -1594,6 +1624,11 @@ def build_sat_part(
             safe_unlink(res.path)
             raise RuntimeError(f"PMTiles verification failed for {fname}: {verify['errors']}")
 
+        cp_note = (
+            f"Smoke build ({len(jobs)}/{full_sat_base_tiles} sat_base tiles); staged to tmp/smoke only."
+            if use_smoke_tmp
+            else None
+        )
         cp = _build_shard_checkpoint(
             shard_id=fname.removesuffix(".pmtiles"),
             state_code=st,
@@ -1601,18 +1636,21 @@ def build_sat_part(
             layer="sat_base",
             part_index=0,
             part_total=1,
-            status="completed",
+            status="in_progress" if use_smoke_tmp else "completed",
             r2_key=r2_key,
             size_bytes=res.size_bytes,
             sha256=res.sha256,
             elapsed_sec=elapsed,
             tiles_per_sec=res.tile_count / elapsed,
             mb_per_sec=(res.size_bytes / (1024 * 1024)) / elapsed,
+            error_message=cp_note,
         )
         ckpt_path.write_text(json.dumps(cp, indent=2) + "\n", encoding="utf-8")
         upload_info = None
         if upload_r2:
-            upload_info = _try_upload_artifact(res.path, st, fname, cp, delete_local=cleanup)
+            upload_info = _try_upload_artifact(
+                res.path, st, fname, cp, delete_local=cleanup, smoke_tmp_only=use_smoke_tmp
+            )
         return {
             "status": "completed",
             "stateCode": st,
@@ -1687,7 +1725,6 @@ def build_sat_part(
         raise ValueError(f"part_index={part_index} out of range [0, {part_total - 1}] for {st}/{rid}")
     p_start, p_end, _ = part_slices[part_index]
     full_part_supertiles = p_end - p_start
-    is_truncated_smoke = bool(max_supertiles is not None and max_supertiles > 0)
     if is_truncated_smoke:
         assert max_supertiles is not None
         p_end = min(p_end, p_start + max_supertiles)
@@ -1696,8 +1733,8 @@ def build_sat_part(
 
     z17_fname = _part_filename(st, rid, "z17", part_index, part_total) if want_z17 else None
     hd_fname = _part_filename(st, rid, "hd", part_index, part_total) if want_hd else None
-    if is_truncated_smoke:
-        # Guard against polluting drop-in states/{st}/ready/ or checkpoints/{st}/ with smoke caps!
+    if use_smoke_tmp:
+        # Guard against polluting drop-in states/{st}/ready/ or checkpoints/{st}/ with smoke runs!
         z17_r2_key = validate_sat_smoke_tmp_key(st, z17_fname)[1] if z17_fname else None
         hd_r2_key = validate_sat_smoke_tmp_key(st, hd_fname)[1] if hd_fname else None
     else:
@@ -1737,7 +1774,7 @@ def build_sat_part(
         for lyr, fn, rk in outputs_to_check:
             lp = out_root / fn
             cp_p = out_root / f"{fn.removesuffix('.pmtiles')}.checkpoint.json"
-            remote = _try_r2_object_exists(st, fn, smoke_tmp_only=is_truncated_smoke) if upload_r2 else None
+            remote = _try_r2_object_exists(st, fn, smoke_tmp_only=use_smoke_tmp) if upload_r2 else None
             if remote:
                 existing_cps.append(
                     _build_shard_checkpoint(
@@ -1747,7 +1784,7 @@ def build_sat_part(
                         layer=lyr,
                         part_index=part_index,
                         part_total=part_total,
-                        status="in_progress" if is_truncated_smoke else "skipped_existing",
+                        status="in_progress" if use_smoke_tmp else "skipped_existing",
                         r2_key=rk,
                         size_bytes=remote.get("size_bytes") or remote.get("Size"),
                         sha256=remote.get("sha256"),
@@ -1763,15 +1800,15 @@ def build_sat_part(
                     or str(cp_loaded.get("r2Key") or "").startswith("tmp/")
                 )
                 # Full production run MUST NEVER reuse or skip a leftover truncated smoke file!
-                if not is_truncated_smoke and cp_is_smoke:
+                if not use_smoke_tmp and cp_is_smoke:
                     all_exist = False
                     break
                 if upload_r2:
                     # Remote object missing despite verified local file: upload instead of skipping!
-                    cp_loaded["status"] = "in_progress" if is_truncated_smoke else "completed"
+                    cp_loaded["status"] = "in_progress" if use_smoke_tmp else "completed"
                     local_pending_uploads.append((lp, fn, cp_loaded))
                 else:
-                    cp_loaded["status"] = "in_progress" if is_truncated_smoke else "skipped_existing"
+                    cp_loaded["status"] = "in_progress" if use_smoke_tmp else "skipped_existing"
                 existing_cps.append(cp_loaded)
             else:
                 all_exist = False
@@ -1781,13 +1818,14 @@ def build_sat_part(
                 uploaded_arts: list[dict[str, Any]] = []
                 for lp, fn, cp_loaded in local_pending_uploads:
                     up_info = _try_upload_artifact(
-                        lp, st, fn, cp_loaded, delete_local=cleanup, smoke_tmp_only=is_truncated_smoke
+                        lp, st, fn, cp_loaded, delete_local=cleanup, smoke_tmp_only=use_smoke_tmp
                     )
                     uploaded_arts.append({**cp_loaded, "upload": up_info})
                 return {
                     "status": "completed",
                     "resumedLocalUpload": True,
                     "truncatedSmokeCap": is_truncated_smoke,
+                    "smokeTmpOnly": use_smoke_tmp,
                     "stateCode": st,
                     "regionId": rid,
                     "partIndex": part_index,
@@ -1855,7 +1893,7 @@ def build_sat_part(
             f"Truncated smoke cap ({len(part_supers)}/{full_part_supertiles} super-tiles); "
             f"not a complete production part."
             if is_truncated_smoke
-            else None
+            else ("Smoke build staged to tmp/smoke only." if use_smoke_tmp else None)
         )
         cp = _build_shard_checkpoint(
             shard_id=hd_fname.removesuffix(".pmtiles"),
@@ -1864,7 +1902,7 @@ def build_sat_part(
             layer="hd",
             part_index=part_index,
             part_total=part_total,
-            status="in_progress" if is_truncated_smoke else "completed",
+            status="in_progress" if use_smoke_tmp else "completed",
             r2_key=hd_r2_key,
             size_bytes=res.size_bytes,
             sha256=res.sha256,
@@ -1876,7 +1914,7 @@ def build_sat_part(
         ckpt_path.write_text(json.dumps(cp, indent=2) + "\n", encoding="utf-8")
         upload_info = (
             _try_upload_artifact(
-                res.path, st, hd_fname, cp, delete_local=cleanup, smoke_tmp_only=is_truncated_smoke
+                res.path, st, hd_fname, cp, delete_local=cleanup, smoke_tmp_only=use_smoke_tmp
             )
             if upload_r2
             else None
@@ -2145,14 +2183,14 @@ def build_sat_part(
 
         tps = res.tile_count / elapsed_total
         mbps = (res.size_bytes / (1024.0 * 1024.0)) / elapsed_total
-        # Truncated `--max-supertiles` smoke builds MUST NEVER mark a ShardCheckpoint "completed"
+        # Truncated `--max-supertiles` or `--smoke-to-tmp` smoke builds MUST NEVER mark a ShardCheckpoint "completed"
         # or upload to drop-in `states/{st}/ready/` / `checkpoints/{st}/`!
-        cp_status = "in_progress" if is_truncated_smoke else "completed"
+        cp_status = "in_progress" if use_smoke_tmp else "completed"
         cp_note = (
             f"Truncated smoke cap ({len(part_supers)}/{full_part_supertiles} super-tiles); "
             f"not a complete production part."
             if is_truncated_smoke
-            else None
+            else ("Smoke build staged to tmp/smoke only." if use_smoke_tmp else None)
         )
         cp = _build_shard_checkpoint(
             shard_id=fname.removesuffix(".pmtiles"),
@@ -2176,7 +2214,7 @@ def build_sat_part(
         upload_info = None
         if upload_r2:
             upload_info = _try_upload_artifact(
-                res.path, st, fname, cp, delete_local=cleanup, smoke_tmp_only=is_truncated_smoke
+                res.path, st, fname, cp, delete_local=cleanup, smoke_tmp_only=use_smoke_tmp
             )
 
         artifacts_out.append({

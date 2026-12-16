@@ -70,13 +70,13 @@ FORBIDDEN_PROD_BUCKETS: frozenset[str] = frozenset(
     "outland-prod",
     "outland-production",
 })
-FORBIDDEN_BUCKET_RE: re.Pattern[str] = re.compile(r"^outland-.*-packs$", re.IGNORECASE)
+FORBIDDEN_BUCKET_RE: re.Pattern[str] = re.compile(r"^outland-.*-packs\Z", re.IGNORECASE)
 
-# Exact production Cloudflare Worker SAFE_OBJECT_KEY_RE flat basename (no slashes).
+# Exact production Cloudflare Worker SAFE_OBJECT_KEY_RE flat basename (no slashes, no '..', no trailing newline).
 SAFE_OBJECT_KEY_RE: re.Pattern[str] = re.compile(
-    r"^[a-z0-9][a-z0-9._-]{0,127}\.(pmtiles|db|json)$"
+    r"^(?!.*\.\.)[a-z0-9][a-z0-9._-]{0,127}\.(pmtiles|db|json)\Z"
 )
-VALID_SEGMENT_RE: re.Pattern[str] = re.compile(r"^[A-Za-z0-9._-]+$")
+VALID_SEGMENT_RE: re.Pattern[str] = re.compile(r"^[A-Za-z0-9._-]+\Z")
 
 # Hard local disk floor: 15.0 GiB (strictly >= 15 GB decimal AND 15 GiB binary).
 MIN_FREE_DISK_GIB: float = 15.0
@@ -90,9 +90,19 @@ _ALLOWED_STATE_ROOT_FILES: frozenset[str] = frozenset({
 })
 
 _SECRET_PATTERNS: tuple[re.Pattern[str], ...] = (
+    # Authorization headers (e.g. "Authorization: Bearer <TOKEN>" redacts <TOKEN>, NOT "Bearer")
+    re.compile(
+        r"(?i)(authorization\s*[:=]\s*['\"]?(?:(?:bearer|basic|token|digest)\s+)?['\"]?)([^\s'\",;&]+)"
+    ),
+    # Standalone space-separated "Bearer <TOKEN>"
+    re.compile(r"(?i)(\bbearer\s+['\"]?)([^\s'\",;&]+)"),
+    # AWS/R2 SigV4 headers & presigned query parameters
+    re.compile(
+        r"(?i)([?&]?(?:x-amz-signature|x-amz-credential|x-amz-security-token)\s*[:=]\s*['\"]?)([^&\s'\",;]+)"
+    ),
     re.compile(
         r"(?i)(aws_secret_access_key|r2_secret_access_key|secret_access_key|"
-        r"cloudflare_api_token|api_token|auth_token|authorization|bearer|password|token)"
+        r"cloudflare_api_token|api_token|auth_token|password|token)"
         r"\s*[:=]\s*['\"]?([^\s'\",;&]+)"
     ),
     re.compile(
@@ -135,12 +145,27 @@ class StagingPolicy:
                 or not prefix.endswith("/")
                 or prefix.startswith("/")
                 or "\\" in prefix
-                or ".." in prefix.split("/")
+                or ".." in prefix
             ):
                 raise StagingIsolationError(f"Invalid staging prefix in policy: {prefix!r}")
+        if not self.delete_allowed_prefixes:
+            raise StagingIsolationError("delete_allowed_prefixes must be non-empty")
+        for prefix in self.delete_allowed_prefixes:
+            if (
+                not prefix
+                or not prefix.endswith("/")
+                or prefix.startswith("/")
+                or "\\" in prefix
+                or ".." in prefix
+                or not any(prefix.startswith(ap) for ap in self.allowed_prefixes)
+            ):
+                raise StagingIsolationError(
+                    f"Invalid delete_allowed_prefix in policy (must end with '/' and lie within allowed_prefixes): {prefix!r}"
+                )
         if not self.allow_shared_prod_bucket_with_prefix:
             for b in self.allowed_buckets:
-                if b in FORBIDDEN_PROD_BUCKETS or FORBIDDEN_BUCKET_RE.match(b):
+                b_low = (b or "").strip().lower()
+                if b_low in FORBIDDEN_PROD_BUCKETS or FORBIDDEN_BUCKET_RE.match(b_low):
                     raise StagingIsolationError(
                         f"Forbidden production bucket in allowed_buckets: {b!r}"
                     )
@@ -159,7 +184,7 @@ def normalize_s3_key(key: str) -> str:
         raise StagingIsolationError(f"Remote key must not start or end with '/': {key!r}")
     parts = key.split("/")
     for seg in parts:
-        if seg in ("", ".", ".."):
+        if seg in ("", ".", "..") or ".." in seg:
             raise StagingIsolationError(f"Remote key contains illegal path segment: {key!r}")
         if not VALID_SEGMENT_RE.match(seg):
             raise StagingIsolationError(f"Remote key segment contains illegal characters: {seg!r}")
@@ -199,8 +224,17 @@ def validate_staging_target(
     if not b:
         raise StagingIsolationError("Bucket name must be non-empty")
 
+    if operation is not None and not isinstance(operation, str):
+        raise StagingIsolationError(f"BLOCKED: invalid staging operation {operation!r}")
+    op = (operation or "write").strip().lower()
+    if op not in ("read", "write", "delete"):
+        raise StagingIsolationError(
+            f"BLOCKED: unknown staging operation {operation!r}; allowed: ('read', 'write', 'delete')."
+        )
+
     if not policy.allow_shared_prod_bucket_with_prefix:
-        if b in FORBIDDEN_PROD_BUCKETS or FORBIDDEN_BUCKET_RE.match(b):
+        b_low = b.lower()
+        if b_low in FORBIDDEN_PROD_BUCKETS or FORBIDDEN_BUCKET_RE.match(b_low):
             raise StagingIsolationError(
                 f"BLOCKED: bucket {b!r} matches an existing production bucket pattern."
             )
@@ -215,7 +249,7 @@ def validate_staging_target(
             f"BLOCKED: key {norm_key!r} does not start with an allowed staging prefix {policy.allowed_prefixes}."
         )
 
-    if operation == "delete":
+    if op == "delete":
         if not policy.allow_remote_delete:
             raise StagingIsolationError("BLOCKED: remote delete operations are disabled by StagingPolicy.")
         if not any(norm_key.startswith(pref) for pref in policy.delete_allowed_prefixes):
@@ -344,7 +378,14 @@ def redact_secrets(text: str) -> str:
     out = str(text)
     for pat in _SECRET_PATTERNS:
         if pat.groups >= 2:
-            out = pat.sub(lambda m: f"{m.group(1)}[REDACTED]" if m.group(1).endswith("=") else f"{m.group(1)}=[REDACTED]", out)
+            out = pat.sub(
+                lambda m: (
+                    f"{m.group(1)}[REDACTED]"
+                    if m.group(1).endswith(("=", ":", " ", "\t", "'", '"'))
+                    else f"{m.group(1)}=[REDACTED]"
+                ),
+                out,
+            )
         else:
             out = pat.sub("[REDACTED]", out)
 

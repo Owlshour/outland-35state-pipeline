@@ -19,10 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import shutil
-import sys
-import time
 from pathlib import Path
 from typing import Any, Literal, Optional
 
@@ -55,7 +52,6 @@ from .guards import (
     write_shard_checkpoint_file,
 )
 from .mapterhorn import (
-    ExtractionResult,
     extract_from_local_pmtiles,
     extract_mapterhorn_hd_block_smart,
     extract_remote_pmtiles,

@@ -34,9 +34,7 @@ import math
 import os
 import re
 import shutil
-import sqlite3
 import subprocess
-import sys
 import time
 import urllib.request
 import zipfile
@@ -50,7 +48,7 @@ from pmtiles.tile import Compression, TileType, zxy_to_tileid
 from pmtiles.writer import Writer as PMTilesWriter
 from pyogrio import raw as pyogrio_raw
 from shapely import wkb as shapely_wkb
-from shapely.geometry import Point, Polygon, MultiPolygon, box, mapping, shape
+from shapely.geometry import Point, Polygon, MultiPolygon, box, shape
 from shapely.ops import nearest_points
 from shapely.prepared import prep
 from shapely.strtree import STRtree
@@ -58,11 +56,10 @@ from shapely.strtree import STRtree
 from pipeline.core.arcgis_fast import harvest_arcgis_layer_async
 from pipeline.core.config import PROJECT_ROOT, find_pmtiles_bin
 from pipeline.core.schema import finalize_search_db, init_search_db
-from pipeline.core.vector_tiler import _encode_mvt_layer, _extract_valid_geom, _pb_bytes, _pb_varint
+from pipeline.core.vector_tiler import _encode_mvt_layer, _pb_bytes
 from pipeline.orchestrator import r2_sync
 from pipeline.trails_rec.common_trails import (
     _clip_geom_to_rect,
-    compute_file_sha256,
     r2_target_for_state,
     sanitize_trail_text,
     upload_to_state_r2,

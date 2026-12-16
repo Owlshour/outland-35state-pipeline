@@ -32,11 +32,9 @@ import html
 import io
 import json
 import math
-import os
 import re
 import shutil
 import struct
-import sys
 import time
 import zipfile
 from pathlib import Path
@@ -44,7 +42,7 @@ from typing import Any, Iterator
 
 import pyogrio
 import shapely
-from shapely.geometry import LineString, MultiLineString, MultiPolygon, Point, Polygon, mapping, shape
+from shapely.geometry import Point, mapping, shape
 from shapely.ops import unary_union
 from shapely.prepared import prep
 from shapely.strtree import STRtree
@@ -52,7 +50,7 @@ from shapely.strtree import STRtree
 from pipeline.core.arcgis_fast import harvest_arcgis_layer_async
 from pipeline.core.config import PROJECT_ROOT, get_free_disk_gb
 from pipeline.core.download import download_file_async
-from pipeline.core.national_bulk import _is_geographic_lonlat_crs, _make_reprojectors, _open_vector_source_path, iter_vector_features_4326
+from pipeline.core.national_bulk import _is_geographic_lonlat_crs, _make_reprojectors, _open_vector_source_path
 from pipeline.core.schema import (
     approx_centroid,
     clean_str,
@@ -2685,15 +2683,19 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cleanup-cache", action="store_true", help="Delete local national cache after finishing")
     parser.add_argument("--batch-size", type=int, default=8)
     parser.add_argument("--workers", type=int, default=6)
+    parser.add_argument("--stats-dir", type=Path, default=DEFAULT_STATS_DIR, help="Directory for per-state {st}_gov.json stats")
     args = parser.parse_args(argv)
 
-    if args.states.strip():
-        target = [s.strip().lower() for s in args.states.split(",") if s.strip()]
-    else:
+    if args.all_50 and args.states.strip():
+        parser.error("Cannot combine --all-50 with --states")
+    if args.all_50 or not args.states.strip():
         target = list(ALL_50_STATES)
+    else:
+        target = [s.strip().lower() for s in args.states.split(",") if s.strip()]
 
     run_gov_pipeline(
         target,
+        stats_dir=args.stats_dir,
         upload_r2=not args.no_upload,
         cleanup_state_outputs=not args.no_upload,
         cleanup_cache_at_end=args.cleanup_cache,

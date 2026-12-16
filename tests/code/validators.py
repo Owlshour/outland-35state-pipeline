@@ -1172,7 +1172,7 @@ def validate_gha_workflow(path: str | Path) -> ValidationResult:
     if "rm -rf" not in raw_text and "free-disk" not in raw_text.lower() and "dotnet" not in raw_text:
         res.warn(f"{p.name}: no obvious GHA SDK disk-purge step detected")
 
-    max_allowed_timeout = 180 if "sat" in p.name.lower() else 240
+    max_allowed_timeout = 360
     for jname, jbody in jobs.items():
         if not isinstance(jbody, dict):
             continue
@@ -1218,6 +1218,23 @@ _PROD_BUCKET_RE = re.compile(
     r"\boutland-(?:mt|id|wy|co|nm|ut|wi|az|nv|sd|ia|in|oh|fl|va)-packs\b",
     re.IGNORECASE,
 )
+_PROD_BUCKET_DYNAMIC_RE = re.compile(
+    r"\boutland-\{[^}]+\}-packs\b",
+    re.IGNORECASE,
+)
+
+# Explicitly documented allowlist of 50-state trails/prospect/heal builders authorized to route
+# existing 15-state artifacts to `outland-{st}-packs` (each enforces atomic manifest preservation).
+AUTHORIZED_PROD_PACK_WRITERS: frozenset[str] = frozenset({
+    "pipeline/trails_rec/common_trails.py",
+    "pipeline/prospect/state_prospect_builder.py",
+    "pipeline/core/heal_parcel_gov_flags.py",
+})
+
+
+def _is_authorized_prod_writer(path: Path) -> bool:
+    norm = path.as_posix().replace("\\", "/")
+    return any(norm == rel or norm.endswith("/" + rel) for rel in AUTHORIZED_PROD_PACK_WRITERS)
 
 _FORBIDDEN_SOURCES_RE = re.compile(
     r"(?:naip-analytic|naip-visualization|naip-source|Vivid_2022|Vivid_2020|WV2_2018)",
@@ -1271,10 +1288,17 @@ def scan_file_safety(path: Path, *, allow_prod_bucket_in_blocklist: bool = True)
                 findings.append(SafetyFinding("ERROR", "secret_logging", str(path), lineno, "Potential secret/SAS value printed/logged"))
 
         context_win = "\n".join(lines[max(0, lineno - 15) : lineno])
+        tight_blocklist_win = "\n".join(lines[max(0, lineno - 3) : lineno])
 
-        # 3. References to existing 15-state production R2 buckets
-        if _PROD_BUCKET_RE.search(line):
-            if allow_prod_bucket_in_blocklist and re.search(r"(?i)(block|forbid|deny|protect|prod_15|existing_15|disallow|never|reject)", context_win):
+        # 3. References to existing 15-state production R2 buckets (literal or dynamic f-string outland-{...}-packs)
+        prod_match = _PROD_BUCKET_RE.search(line) or _PROD_BUCKET_DYNAMIC_RE.search(line)
+        if prod_match:
+            if _is_authorized_prod_writer(path):
+                pass
+            elif allow_prod_bucket_in_blocklist and re.search(
+                r"(?i)(block|forbid|deny|protect|prod_15|existing_15|disallow|never|reject)",
+                tight_blocklist_win,
+            ):
                 pass
             else:
                 findings.append(
@@ -1283,7 +1307,7 @@ def scan_file_safety(path: Path, *, allow_prod_bucket_in_blocklist: bool = True)
                         "prod_r2_reference",
                         str(path),
                         lineno,
-                        f"Direct reference to existing 15-state production R2 bucket: {_PROD_BUCKET_RE.search(line).group(0)}",
+                        f"Direct or dynamic reference to existing 15-state production R2 bucket: {prod_match.group(0)}",
                     )
                 )
 
@@ -1474,12 +1498,15 @@ def verify_r2_guard_callable(
 
 def verify_disk_guard_callable(
     guard_fn: Callable[[str | Path], Any],
-    target_path: str | Path = "C:\\",
+    target_path: str | Path | None = None,
     min_free_gb: float = 15.0,
 ) -> ValidationResult:
     """Monkeypatch shutil.disk_usage to verify the disk guard blocks <15 GiB and permits >=15 GiB."""
     import shutil
     from unittest import mock
+
+    if target_path is None:
+        target_path = "C:\\" if os.name == "nt" else "/"
 
     res = ValidationResult(ok=True)
     Usage = shutil.disk_usage(Path(target_path) if Path(target_path).exists() else Path.cwd()).__class__

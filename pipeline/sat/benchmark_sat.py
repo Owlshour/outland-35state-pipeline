@@ -19,7 +19,6 @@ import datetime
 import hashlib
 import io
 import json
-import os
 import shutil
 import sqlite3
 import subprocess
@@ -28,7 +27,6 @@ import time
 from pathlib import Path
 from typing import Any
 
-import numpy as np
 import requests
 from pmtiles.tile import TileType
 

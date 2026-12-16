@@ -1998,8 +1998,9 @@ def main():
     print(json.dumps(res, indent=2))
     if args.cleanup and args.upload:
         shutil.rmtree(work, ignore_errors=True)
-        free_gb = shutil.disk_usage("C:\\").free / (1024 ** 3)
-        print(f"[{args.state.upper()}] Cleaned {work} -> C: free = {free_gb:.2f} GiB", flush=True)
+        disk_root = "C:\\" if os.name == "nt" else "/"
+        free_gb = shutil.disk_usage(disk_root).free / (1024 ** 3)
+        print(f"[{args.state.upper()}] Cleaned {work} -> {disk_root} free = {free_gb:.2f} GiB", flush=True)
 
 
 if __name__ == "__main__":

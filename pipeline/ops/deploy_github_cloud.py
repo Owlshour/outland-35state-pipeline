@@ -163,7 +163,7 @@ def load_r2_credentials_masked() -> tuple[dict[str, str], dict[str, bool]]:
             Path.home() / ".config" / "rclone" / "rclone.conf",
         ):
             if rc.exists():
-                cfg = configparser.ConfigParser()
+                cfg = configparser.ConfigParser(interpolation=None)
                 cfg.read(rc, encoding="utf-8")
                 if "r2" in cfg:
                     sec = cfg["r2"]

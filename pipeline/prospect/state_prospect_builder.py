@@ -35,20 +35,17 @@ import hashlib
 import io
 import json
 import math
-import os
 import re
 import shutil
 import time
 import urllib.request
 import zipfile
-from collections import defaultdict
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any
 
-import shapely
 from pyogrio import raw as pyogrio_raw
 from shapely import wkb as shapely_wkb
-from shapely.geometry import Point, box, shape
+from shapely.geometry import Point, shape
 from shapely.prepared import prep
 from shapely.strtree import STRtree
 
@@ -59,21 +56,16 @@ from pipeline.prospect.mt_prospect_builder import (
     NPS_WITHDRAWAL_WHERE,
     PADUS_FED_URL,
     PADUS_STATUTORY_WHERE,
-    SCIENCEBASE_ITEMS,
-    SGMC_SHP_URL_TMPL,
     UA,
-    USGS_BULK_URLS,
     _NGDB_CHEM_TABLES,
     _NGDB_ELEM_SPEC,
-    _NONE_ON_MAP_RE,
     _convert_unit,
     _download_cached,
     _safe_round_pos,
     build_assay_summary,
     build_montana_prospect,
     classify_lithology,
-    classify_sgmc_generalize,
-    clean_generalize_unit_name,
+    classify_sgmc_generalize,  # Re-exported for tests/code/test_prospect_builder.py
     clean_geology_age,
     clean_ut_trscombo,
     clip_geom_to_state,
@@ -84,8 +76,6 @@ from pipeline.prospect.mt_prospect_builder import (
     enrich_polygon_with_spatial_geology,
     ensure_usgs_bulk_files,
     extract_polygonal_geometry,
-    format_plss_legal,
-    haversine_miles,
     infer_age_from_unit_code,
     is_true_locatable_mineral_withdrawal,
     iter_geojsonl,

@@ -25,10 +25,12 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import configparser
+import copy
 import dataclasses
 import datetime
 import hashlib
 import json
+import logging
 import math
 import os
 import re
@@ -45,8 +47,12 @@ from pipeline.orchestrator.safety import (
     ALLOWED_BUCKETS,
     ALLOWED_PREFIXES,
     DEFAULT_STAGING_POLICY,
+    FORBIDDEN_BUCKET_RE,
+    FORBIDDEN_PROD_BUCKETS,
     MIN_FREE_DISK_GIB,
+    SAFE_OBJECT_KEY_RE,
     STAGING_BUCKET,
+    VALID_SEGMENT_RE,
     DiskSpaceGuardError,
     StagingIsolationError,
     StagingPolicy,
@@ -56,6 +62,8 @@ from pipeline.orchestrator.safety import (
     validate_staging_target,
     validate_state_code,
 )
+
+LOGGER = logging.getLogger(__name__)
 
 SHA256_RE = re.compile(r"^[0-9a-f]{64}\Z")
 MULTIPART_THRESHOLD_BYTES = 64 * 1024 * 1024  # 64 MiB
@@ -167,7 +175,13 @@ def verify_pmtiles_header_quick(path: str | Path) -> dict[str, Any]:
         raise ValueError(f"PMTiles archive {p.name} has invalid zoom range {min_zoom}..{max_zoom}")
 
     bbox = [min_lon_e7 / 1e7, min_lat_e7 / 1e7, max_lon_e7 / 1e7, max_lat_e7 / 1e7]
-    if bbox[0] > bbox[2] or bbox[1] > bbox[3]:
+    if bbox[1] > bbox[3] or bbox[1] < -90.0 or bbox[3] > 90.0:
+        raise ValueError(f"PMTiles archive {p.name} has inverted/invalid latitude bbox {bbox}")
+    if bbox[0] < -180.0 or bbox[0] > 180.0 or bbox[2] < -180.0 or bbox[2] > 180.0:
+        raise ValueError(f"PMTiles archive {p.name} has out-of-range longitude bbox {bbox}")
+    # Antimeridian-crossing archives (e.g., Alaska Aleutians crossing +-180 deg) have min_lon > 0 and max_lon < 0.
+    is_antimeridian = bbox[0] > 0.0 and bbox[2] < 0.0
+    if bbox[0] > bbox[2] and not is_antimeridian:
         raise ValueError(f"PMTiles archive {p.name} has inverted bbox {bbox}")
 
     pmtiles_bin = shutil.which("pmtiles")
@@ -290,6 +304,16 @@ def _extract_sha256_meta(head_resp: dict[str, Any]) -> str | None:
                 break
     s = str(raw or "").strip().lower()
     return s if SHA256_RE.match(s) else None
+
+
+extract_sha256_meta = _extract_sha256_meta
+
+
+def _is_not_found_exc(exc: Exception) -> bool:
+    resp = getattr(exc, "response", None) or {}
+    code = str((resp.get("Error") or {}).get("Code", ""))
+    status = int((resp.get("ResponseMetadata") or {}).get("HTTPStatusCode", 0) or 0)
+    return status == 404 or code in ("404", "NoSuchKey", "NotFound")
 
 
 def _retry_call(fn, *, max_retries: int = 4, base_delay: float = 1.5):
@@ -581,7 +605,7 @@ def download_file(
         }
 
     s3 = client or create_r2_client()
-    head = s3.head_object(Bucket=b, Key=norm_key)
+    head = _retry_call(lambda: s3.head_object(Bucket=b, Key=norm_key), max_retries=max_retries)
     remote_size = int(head.get("ContentLength", 0))
     remote_sha = _extract_sha256_meta(head)
 
@@ -616,10 +640,19 @@ def download_file(
 
         _retry_call(_do_dl, max_retries=max_retries)
         actual_sha = compute_sha256(tmp_path)
-        if verify_sha256 and remote_sha and actual_sha != remote_sha:
-            raise RuntimeError(
-                f"Download SHA-256 mismatch for {norm_key}: local={actual_sha} != remote={remote_sha}"
-            )
+        if verify_sha256:
+            if remote_sha is None:
+                LOGGER.warning(
+                    "Remote object r2://%s/%s lacks Metadata.sha256; skipping SHA-256 verification "
+                    "for legacy object (local=%s)",
+                    b,
+                    norm_key,
+                    actual_sha,
+                )
+            elif actual_sha != remote_sha:
+                raise RuntimeError(
+                    f"Download SHA-256 mismatch for {norm_key}: local={actual_sha} != remote={remote_sha}"
+                )
         os.replace(tmp_path, dest)
     except Exception:
         tmp_path.unlink(missing_ok=True)
@@ -633,6 +666,7 @@ def download_file(
         "local_path": str(dest),
         "size_bytes": remote_size,
         "sha256": actual_sha,
+        "sha256_verified": bool(verify_sha256 and remote_sha is not None),
         "elapsed_sec": round(elapsed, 3),
         "throughput_mb_s": round(mb_s, 2),
         "dry_run": False,
@@ -641,14 +675,45 @@ def download_file(
 
 def _validate_list_prefix(prefix: str, bucket: str, policy: StagingPolicy) -> tuple[str, str]:
     b = (bucket or "").strip()
+    if not b:
+        raise StagingIsolationError("BLOCKED: list bucket must be non-empty")
+    if not policy.allow_shared_prod_bucket_with_prefix:
+        b_low = b.lower()
+        if b_low in FORBIDDEN_PROD_BUCKETS or FORBIDDEN_BUCKET_RE.match(b_low):
+            raise StagingIsolationError(f"BLOCKED: list bucket {b!r} matches production bucket pattern")
     if b not in policy.allowed_buckets:
         raise StagingIsolationError(f"BLOCKED: list bucket {b!r} not in allowed_buckets")
-    p = (prefix or "").replace("\\", "/")
-    if p and not any(p.startswith(ap) or ap.startswith(p) for ap in policy.allowed_prefixes):
-        raise StagingIsolationError(f"BLOCKED: list prefix {p!r} outside allowed_prefixes {policy.allowed_prefixes}")
-    if ".." in p.split("/"):
-        raise StagingIsolationError(f"BLOCKED: traversal in list prefix {p!r}")
-    return b, p
+
+    if not isinstance(prefix, str) or not prefix:
+        raise StagingIsolationError("BLOCKED: list prefix must be non-empty (whole-bucket listing is disallowed)")
+    if "\\" in prefix or "\n" in prefix or "\r" in prefix:
+        raise StagingIsolationError(f"BLOCKED: illegal characters in list prefix {prefix!r}")
+    if prefix.startswith("/") or "//" in prefix:
+        raise StagingIsolationError(f"BLOCKED: non-canonical slashes in list prefix {prefix!r}")
+    if not any(prefix.startswith(ap) for ap in policy.allowed_prefixes):
+        raise StagingIsolationError(
+            f"BLOCKED: list prefix {prefix!r} must start with an allowed prefix {policy.allowed_prefixes}"
+        )
+
+    parts = prefix.rstrip("/").split("/")
+    for seg in parts:
+        if seg in ("", ".", "..") or ".." in seg or not VALID_SEGMENT_RE.match(seg):
+            raise StagingIsolationError(f"BLOCKED: illegal path segment in list prefix {prefix!r}")
+
+    top = parts[0]
+    if top == "states" and len(parts) >= 2:
+        st = validate_state_code(parts[1], allow_national=False)
+        if parts[1] != st:
+            raise StagingIsolationError(
+                f"BLOCKED: state list prefix segment {parts[1]!r} must be strictly lowercase {st!r}"
+            )
+    elif top == "checkpoints" and len(parts) >= 2:
+        scope = validate_state_code(parts[1], allow_national=True)
+        if parts[1] != scope:
+            raise StagingIsolationError(
+                f"BLOCKED: checkpoint list prefix segment {parts[1]!r} must be strictly lowercase {scope!r}"
+            )
+    return b, prefix
 
 
 def list_objects(
@@ -759,8 +824,14 @@ def _tile_bbox(z: int, x: int, y: int) -> list[float]:
     return [w, so, e, no]
 
 
-def _bboxes_overlap(a: list[float], b: list[float]) -> bool:
-    return a[0] < b[2] and a[2] > b[0] and a[1] < b[3] and a[3] > b[1]
+def _bboxes_overlap(a: list[float], b: list[float], eps: float = 1e-6) -> bool:
+    """Return True if two WGS84 [w, s, e, n] boxes have positive-area intersection."""
+    return not (
+        a[2] <= b[0] + eps
+        or a[0] >= b[2] - eps
+        or a[3] <= b[1] + eps
+        or a[1] >= b[3] - eps
+    )
 
 
 def _sanitize_agency_code(raw: str | None, state_code: str) -> str:
@@ -813,7 +884,7 @@ def _infer_artifact_spec(state_code: str, r2_key: str, filename: str) -> dict[st
             "zoomRange": {"minZoom": 13, "maxZoom": 14},
         }
 
-    m_hd = re.match(rf"^{st}_sat_(r\d+)_z14_1[56](?:-part\d+)?\.pmtiles\Z", filename)
+    m_hd = re.match(rf"^{st}_sat_(r\d+[a-z]?)_z14_1[56](?:-part\d+)?\.pmtiles\Z", filename)
     if m_hd:
         max_z = 15 if "_z14_15" in filename else 16
         return {
@@ -824,7 +895,7 @@ def _infer_artifact_spec(state_code: str, r2_key: str, filename: str) -> dict[st
             "zoomRange": {"minZoom": 14, "maxZoom": max_z},
         }
 
-    m_z17 = re.match(rf"^{st}_sat_(r\d+)_z17(?:-part\d+)?\.pmtiles\Z", filename)
+    m_z17 = re.match(rf"^{st}_sat_(r\d+[a-z]?)_z17(?:-part\d+)?\.pmtiles\Z", filename)
     if m_z17:
         return {
             "layerType": "sat_z17",
@@ -832,6 +903,40 @@ def _infer_artifact_spec(state_code: str, r2_key: str, filename: str) -> dict[st
             "crs": "EPSG:3857",
             "regionId": m_z17.group(1),
             "zoomRange": {"minZoom": 17, "maxZoom": 17},
+        }
+
+    m_trails = re.match(rf"^{st}_trails_(gov|osm)(?:_search)?\.(pmtiles|db)\Z", filename)
+    if m_trails:
+        src_kind, ext = m_trails.groups()
+        if ext == "pmtiles":
+            return {
+                "layerType": f"trails_{src_kind}",
+                "format": "pmtiles_mvt",
+                "crs": "EPSG:3857",
+                "zoomRange": {"minZoom": 7, "maxZoom": 14},
+            }
+        return {
+            "layerType": f"trails_{src_kind}",
+            "format": "sqlite_fts5",
+            "crs": "EPSG:4326",
+            "zoomRange": None,
+        }
+
+    m_prospect = re.match(rf"^{st}_geology_mining(?:_search)?\.(pmtiles|db)\Z", filename)
+    if m_prospect:
+        ext = m_prospect.group(1)
+        if ext == "pmtiles":
+            return {
+                "layerType": "geology_mining",
+                "format": "pmtiles_mvt",
+                "crs": "EPSG:3857",
+                "zoomRange": {"minZoom": 6, "maxZoom": 14},
+            }
+        return {
+            "layerType": "geology_mining",
+            "format": "sqlite_fts5",
+            "crs": "EPSG:4326",
+            "zoomRange": None,
         }
 
     if r2_key.startswith(f"states/{st}/normalized/") and filename.endswith(".parquet"):
@@ -848,6 +953,7 @@ def build_dropin_manifest(
     ready_items: list[dict[str, Any]],
     *,
     geo_bboxes: dict[str, list[float]] | None = None,
+    existing_dropin_manifest: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Build a DropInProdManifest matching `deploy_r2.py` & `docs/manifest_schema.json`."""
     st = validate_state_code(state_code, allow_national=False)
@@ -860,50 +966,102 @@ def build_dropin_manifest(
         f"{st}_terrain_z0_12.pmtiles",
     ]
 
-    by_name = {x["name"]: x for x in ready_items if x.get("sha256") and int(x.get("size_bytes", 0)) > 0}
+    # Strictly filter and validate all candidate ready/ items before inclusion in any manifest section.
+    valid_ready: list[dict[str, Any]] = []
+    for raw in ready_items:
+        name = str(raw.get("name") or "")
+        sha = str(raw.get("sha256") or "").strip().lower()
+        size = int(raw.get("size_bytes") or 0)
+        if (
+            size > 0
+            and SHA256_RE.match(sha)
+            and SAFE_OBJECT_KEY_RE.match(name)
+            and name.startswith(f"{st}_")
+        ):
+            valid_ready.append({"name": name, "size_bytes": size, "sha256": sha})
+    valid_ready.sort(key=lambda item: item["name"])
+
+    by_name = {x["name"]: x for x in valid_ready}
 
     def _entry(item: dict[str, Any]) -> dict[str, Any]:
         return {
             "name": item["name"],
             "sizeBytes": int(item["size_bytes"]),
-            "sha256": str(item["sha256"]).lower(),
+            "sha256": item["sha256"],
         }
 
     core_files = [_entry(by_name[n]) for n in expected_core if n in by_name]
 
+    # Index LiDAR tiles by zoom level so split z7 parents are suppressed whenever ANY z8 child exists in ready/.
     lidar_re = re.compile(rf"^{st}_terrain_hd_([678])-(\d+)-(\d+)\.pmtiles\Z")
-    lidar_grid = []
-    for item in ready_items:
-        if not item.get("sha256"):
-            continue
+    z8_lidar: dict[tuple[int, int], dict[str, Any]] = {}
+    z7_lidar: dict[tuple[int, int], dict[str, Any]] = {}
+    other_lidar: list[tuple[list[float], dict[str, Any]]] = []
+    for item in valid_ready:
         m = lidar_re.match(item["name"])
-        if m:
-            z, x, y = map(int, m.groups())
-            lidar_grid.append({"item": item, "bbox": _tile_bbox(z, x, y)})
+        if not m:
+            continue
+        z, x, y = map(int, m.groups())
+        entry = _entry(item)
+        if z == 8:
+            z8_lidar[(x, y)] = entry
+        elif z == 7:
+            z7_lidar[(x, y)] = entry
+        else:
+            other_lidar.append((_tile_bbox(z, x, y), entry))
+
+    def _select_lidar(bbox: list[float], rid: str) -> list[dict[str, Any]]:
+        chosen_by_name: dict[str, dict[str, Any]] = {}
+        for (x8, y8), entry in sorted(z8_lidar.items()):
+            if _bboxes_overlap(bbox, _tile_bbox(8, x8, y8)):
+                chosen_by_name[entry["name"]] = entry
+        for (x7, y7), entry in sorted(z7_lidar.items()):
+            parent_was_split = any(
+                (x7 * 2 + dx, y7 * 2 + dy) in z8_lidar
+                for dx in (0, 1)
+                for dy in (0, 1)
+            )
+            if parent_was_split:
+                continue
+            if _bboxes_overlap(bbox, _tile_bbox(7, x7, y7)):
+                chosen_by_name[entry["name"]] = entry
+        for tb, entry in other_lidar:
+            if _bboxes_overlap(bbox, tb):
+                chosen_by_name[entry["name"]] = entry
+        # Legacy region-named LiDAR files require an explicit delimiter ('_' or '.') after rid (prevents r3 matching r3a).
+        legacy_exact = f"{st}_lidar_{rid}.pmtiles"
+        legacy_prefix = f"{st}_lidar_{rid}_"
+        for item in valid_ready:
+            fname = item["name"]
+            if fname == legacy_exact or (fname.startswith(legacy_prefix) and fname.endswith(".pmtiles")):
+                chosen_by_name[fname] = _entry(item)
+        return sorted(chosen_by_name.values(), key=lambda e: e["name"])
 
     gb = geo_bboxes or {}
-    regions_out = []
+    regions_out: list[dict[str, Any]] = []
+    seen_exclusive: dict[str, str] = {}
     for reg in registry_entry.get("regions") or []:
         rid = str(reg["id"])
-        bb = [round(float(v), 4) for v in gb.get(rid, reg["bbox"])]
-        hd = [
-            _entry(x)
-            for x in ready_items
-            if x.get("sha256")
-            and (x["name"].startswith(f"{st}_sat_{rid}_z14_16") or x["name"].startswith(f"{st}_sat_{rid}_z14_15"))
-            and x["name"].endswith(".pmtiles")
-        ]
-        z17 = [
-            _entry(x)
-            for x in ready_items
-            if x.get("sha256")
-            and x["name"].startswith(f"{st}_sat_{rid}_z17")
-            and x["name"].endswith(".pmtiles")
-        ]
-        ld = [_entry(t["item"]) for t in lidar_grid if _bboxes_overlap(bb, t["bbox"])]
-        for x in ready_items:
-            if x.get("sha256") and x["name"].startswith(f"{st}_lidar_{rid}") and x["name"].endswith(".pmtiles"):
-                ld.append(_entry(x))
+        bb = [round(float(v), 6) for v in gb.get(rid, reg["bbox"])]
+        hd_pat = re.compile(rf"^{re.escape(st)}_sat_{re.escape(rid)}_z14_1[56](?:-part\d+)?\.pmtiles\Z")
+        z17_pat = re.compile(rf"^{re.escape(st)}_sat_{re.escape(rid)}_z17(?:-part\d+)?\.pmtiles\Z")
+        hd = sorted(
+            (_entry(x) for x in valid_ready if hd_pat.match(x["name"])),
+            key=lambda e: e["name"],
+        )
+        z17 = sorted(
+            (_entry(x) for x in valid_ready if z17_pat.match(x["name"])),
+            key=lambda e: e["name"],
+        )
+        for entry in hd + z17:
+            fname = entry["name"]
+            if fname in seen_exclusive:
+                raise ValueError(
+                    f"Non-disjoint regional satellite file {fname!r} shared by "
+                    f"{seen_exclusive[fname]!r} and {rid!r}"
+                )
+            seen_exclusive[fname] = rid
+        ld = _select_lidar(bb, rid)
 
         regions_out.append({
             "id": rid,
@@ -915,7 +1073,7 @@ def build_dropin_manifest(
             "ultraZ17Files": z17,
         })
 
-    return {
+    manifest: dict[str, Any] = {
         "version": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d-%H%M"),
         "core": {
             "id": "core",
@@ -929,6 +1087,15 @@ def build_dropin_manifest(
         "regions": regions_out,
     }
 
+    # Never wipe live optional sections (trailsRec, prospect, refreshOffer) on re-run!
+    if isinstance(existing_dropin_manifest, dict):
+        for section in ("refreshOffer", "trailsRec", "prospect"):
+            val = existing_dropin_manifest.get(section)
+            if val is not None:
+                manifest[section] = copy.deepcopy(val)
+
+    return manifest
+
 
 def read_json_object(
     r2_key: str,
@@ -936,20 +1103,27 @@ def read_json_object(
     bucket: str = STAGING_BUCKET,
     client=None,
     policy: StagingPolicy = DEFAULT_STAGING_POLICY,
+    max_retries: int = 4,
 ) -> dict[str, Any] | None:
     """Read and parse a JSON object from staging, returning None if absent (404)."""
     b, norm_key = validate_staging_target(bucket, r2_key, policy=policy, operation="read")
     s3 = client or create_r2_client()
+
+    def _do_get() -> dict[str, Any] | None:
+        try:
+            resp = s3.get_object(Bucket=b, Key=norm_key)
+            raw = resp["Body"].read().decode("utf-8")
+            return json.loads(raw)
+        except Exception as exc:
+            if _is_not_found_exc(exc):
+                return None
+            raise
+
     try:
-        resp = s3.get_object(Bucket=b, Key=norm_key)
-        raw = resp["Body"].read().decode("utf-8")
-        return json.loads(raw)
+        return _retry_call(_do_get, max_retries=max_retries)
     except Exception as exc:
-        err_resp = getattr(exc, "response", None) or {}
-        code = str((err_resp.get("Error") or {}).get("Code", ""))
-        status = int((err_resp.get("ResponseMetadata") or {}).get("HTTPStatusCode", 0) or 0)
-        if status == 404 or code in ("404", "NoSuchKey", "NotFound"):
-            return None
+        if isinstance(exc, _NON_RETRYABLE_EXC):
+            raise
         raise RuntimeError(redact_secrets(f"get_object failed for r2://{b}/{norm_key}: {exc}")) from exc
 
 
@@ -959,30 +1133,51 @@ def publish_state_manifests(
     *,
     bucket: str = STAGING_BUCKET,
     existing_staging_manifest: dict[str, Any] | None = None,
+    existing_dropin_manifest: dict[str, Any] | None = None,
     regions_geojson_path: str | Path | None = None,
     dry_run: bool = False,
     client=None,
     policy: StagingPolicy = DEFAULT_STAGING_POLICY,
+    max_retries: int = 4,
 ) -> dict[str, Any]:
     """Inspect R2 `states/{st}/ready/*`, build and upload dropin/staging manifests & checksums."""
     st = validate_state_code(state_code, allow_national=False)
     s3 = client or create_r2_client()
 
     all_objs = list_objects(f"states/{st}/", bucket=bucket, client=s3, policy=policy)
+    all_keys = {o["key"] for o in all_objs}
     ready_objs = [o for o in all_objs if o["key"].startswith(f"states/{st}/ready/")]
     norm_objs = [o for o in all_objs if o["key"].startswith(f"states/{st}/normalized/")]
     reg_objs = [o for o in all_objs if o["key"].startswith(f"states/{st}/regions/")]
+
+    # Load live drop-in & staging manifests if present in R2 so trailsRec/prospect/refreshOffer & QA metadata are preserved.
+    if existing_dropin_manifest is None and f"states/{st}/manifest.dropin.json" in all_keys:
+        existing_dropin_manifest = read_json_object(
+            f"states/{st}/manifest.dropin.json",
+            bucket=bucket,
+            client=s3,
+            policy=policy,
+            max_retries=max_retries,
+        )
+    if existing_staging_manifest is None and f"states/{st}/staging_manifest.json" in all_keys:
+        existing_staging_manifest = read_json_object(
+            f"states/{st}/staging_manifest.json",
+            bucket=bucket,
+            client=s3,
+            policy=policy,
+            max_retries=max_retries,
+        )
 
     inspect_objs = ready_objs + norm_objs + reg_objs
 
     def _head_sha(obj: dict[str, Any]) -> dict[str, Any]:
         enriched = dict(obj)
-        try:
-            head = s3.head_object(Bucket=bucket, Key=obj["key"])
-            enriched["sha256"] = _extract_sha256_meta(head)
-            enriched["size_bytes"] = int(head.get("ContentLength", obj["size_bytes"]))
-        except Exception:
-            enriched["sha256"] = None
+        head = _retry_call(
+            lambda: s3.head_object(Bucket=bucket, Key=obj["key"]),
+            max_retries=max_retries,
+        )
+        enriched["sha256"] = _extract_sha256_meta(head)
+        enriched["size_bytes"] = int(head.get("ContentLength", obj["size_bytes"]))
         return enriched
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
@@ -998,9 +1193,15 @@ def publish_state_manifests(
             p = feat.get("properties") or {}
             rid = p.get("regionId") or p.get("id")
             if rid and len(p.get("bbox") or []) == 4:
-                geo_bboxes[str(rid)] = [round(float(v), 4) for v in p["bbox"]]
+                geo_bboxes[str(rid)] = [round(float(v), 6) for v in p["bbox"]]
 
-    dropin_manifest = build_dropin_manifest(st, registry_entry, enriched_ready, geo_bboxes=geo_bboxes)
+    dropin_manifest = build_dropin_manifest(
+        st,
+        registry_entry,
+        enriched_ready,
+        geo_bboxes=geo_bboxes,
+        existing_dropin_manifest=existing_dropin_manifest,
+    )
 
     # Merge any existing staging manifest metadata (QA gates, provenance, parcel/search stats)
     prior = existing_staging_manifest or {}
@@ -1077,28 +1278,35 @@ def publish_state_manifests(
             "createdAtUtc": prev.get("createdAtUtc") or now_iso,
         })
 
-    ready_names = {x["name"] for x in enriched_ready if x.get("sha256")}
+    ready_names = {x["name"] for x in enriched_ready if x.get("sha256") and int(x.get("size_bytes", 0)) > 0}
     core_required = {
         f"{st}_basemap.pmtiles",
         f"{st}_parcels.pmtiles",
         f"{st}_public_hunt.pmtiles",
         f"{st}_search.db",
+        f"{st}_terrain_z0_12.pmtiles",
+        f"{st}_sat_base_z0_13.pmtiles",
     }
     has_core_any = any(n in ready_names for n in core_required)
     core_status = "complete" if core_required.issubset(ready_names) else ("in_progress" if has_core_any else "pending")
+    missing_core_base = sorted({f"{st}_terrain_z0_12.pmtiles", f"{st}_sat_base_z0_13.pmtiles"} - ready_names)
     has_lidar = any(n.startswith(f"{st}_terrain_hd_") or n.startswith(f"{st}_lidar_") for n in ready_names)
     has_hd = any("_z14_16" in n or "_z14_15" in n for n in ready_names)
     has_z17 = any("_z17" in n for n in ready_names)
     prior_tiers = prior.get("tiersStatus") or {}
     tiers_status = {
-        "core": prior_tiers.get("core") if prior_tiers.get("core") == "complete" else core_status,
+        "core": core_status,
         "lidar": prior_tiers.get("lidar") or ("in_progress" if has_lidar else "pending"),
         "sat_hd": prior_tiers.get("sat_hd") or ("in_progress" if has_hd else "pending"),
         "sat_z17": prior_tiers.get("sat_z17") or ("skipped_policy" if (st == "ak" and not has_z17) else ("in_progress" if has_z17 else "pending")),
     }
 
-    qa_gates = list(prior.get("qaGates") or [])
-    qa_gates.append({
+    # Deduplicate qaGates by gateId so re-runs replace stale gate results instead of appending duplicates.
+    gates_by_id: dict[str, dict[str, Any]] = {}
+    for g in (prior.get("qaGates") or []):
+        if isinstance(g, dict) and g.get("gateId"):
+            gates_by_id[str(g["gateId"])] = dict(g)
+    gates_by_id["r2_sha256_metadata"] = {
         "gateId": "r2_sha256_metadata",
         "passed": len(missing_sha_keys) == 0,
         "detail": (
@@ -1106,7 +1314,19 @@ def publish_state_manifests(
             if not missing_sha_keys
             else f"{len(missing_sha_keys)} object(s) missing Metadata.sha256"
         ),
-    })
+    }
+    qa_gates = list(gates_by_id.values())
+
+    qa_warnings = [
+        w for w in (prior.get("qaWarnings") or [])
+        if isinstance(w, str)
+        and not w.startswith("Missing sha256 metadata on:")
+        and not w.startswith("Missing core base raster(s):")
+    ]
+    if missing_sha_keys:
+        qa_warnings.append(f"Missing sha256 metadata on: {', '.join(missing_sha_keys[:5])}")
+    if has_core_any and missing_core_base:
+        qa_warnings.append(f"Missing core base raster(s): {', '.join(missing_core_base)}")
 
     staging_manifest: dict[str, Any] = {
         "manifestKind": "state_staging_manifest",
@@ -1127,7 +1347,7 @@ def publish_state_manifests(
                 "id": str(r["id"]),
                 "title": str(r.get("title") or r["id"].upper()),
                 "subtitle": str(r.get("subtitle") or registry_entry.get("name") or r["id"].upper()),
-                "bbox": [round(float(v), 4) for v in geo_bboxes.get(str(r["id"]), r["bbox"])],
+                "bbox": [round(float(v), 6) for v in geo_bboxes.get(str(r["id"]), r["bbox"])],
                 "polygonClipped": str(r["id"]) in geo_bboxes,
                 "bufferMiles": 2.0,
             }
@@ -1142,10 +1362,16 @@ def publish_state_manifests(
         "totalNormalizedBytes": sum(int(x["size_bytes"]) for x in enriched_norm),
         "qaPassed": all(bool(g.get("passed")) for g in qa_gates) and len(enriched_ready) > 0,
         "qaGates": qa_gates,
-        "qaWarnings": list(prior.get("qaWarnings") or []) + (
-            [f"Missing sha256 metadata on: {', '.join(missing_sha_keys[:5])}"] if missing_sha_keys else []
-        ),
+        "qaWarnings": qa_warnings,
     }
+
+    # Fail-closed: NEVER upload manifest.dropin.json when qaPassed is False!
+    if not staging_manifest["qaPassed"] and not dry_run:
+        failed_gates = [g["gateId"] for g in qa_gates if not g.get("passed")]
+        raise RuntimeError(
+            f"Refusing to publish states/{st}/manifest.dropin.json with qaPassed=False "
+            f"(failed_gates={failed_gates}, ready_count={len(enriched_ready)}, missing_sha256={len(missing_sha_keys)})"
+        )
 
     checksum_lines = [
         f"{x['sha256']}  {x['name']}"

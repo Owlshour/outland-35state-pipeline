@@ -199,7 +199,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_nat.add_argument("--upload-r2", action="store_true")
     p_nat.add_argument("--no-cleanup", action="store_true")
     p_nat.add_argument("--min-free-gb", type=float, default=DEFAULT_MIN_FREE_GB)
-    p_nat.add_argument("--resume", action="store_true", default=True)
+    p_nat.add_argument("--resume", action=argparse.BooleanOptionalAction, default=True, help="Skip already-built national outputs (use --no-resume to force rebuild)")
     p_nat.add_argument("--dry-run", action="store_true")
     p_nat.add_argument("--json-out", default=None)
 
@@ -219,7 +219,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_st.add_argument("--cleanup", action="store_true", default=False)
     p_st.add_argument("--no-pmtiles", action="store_true")
     p_st.add_argument("--min-free-gb", type=float, default=DEFAULT_MIN_FREE_GB)
-    p_st.add_argument("--resume", action="store_true", default=True)
+    p_st.add_argument("--resume", action=argparse.BooleanOptionalAction, default=True, help="Skip already-built state outputs (use --no-resume to force rebuild)")
     p_st.add_argument("--dry-run", action="store_true")
     p_st.add_argument("--json-out", default=None)
 

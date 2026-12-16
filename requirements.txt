@@ -1,0 +1,32 @@
+# Outland Maps 35-State Pipeline — Third-Party Python Dependencies
+# Declares all 17 third-party runtime packages used across pipeline/** plus dev/audit test tools.
+
+# --- Core, Vector ETL, & R2 Orchestration ---
+aiohttp>=3.9
+boto3>=1.34
+botocore>=1.34
+duckdb>=1.0
+jsonschema>=4.20
+mercantile>=1.2
+pmtiles>=3.3
+pyarrow>=15.0
+pyogrio>=0.8
+pyproj>=3.6
+shapely>=2.0
+zstandard>=0.22
+
+# --- Satellite (Direct-COG HD & Ultra-HD) ---
+numpy>=1.26
+Pillow>=10.0
+rasterio>=1.3
+requests>=2.31
+
+# --- LiDAR & USGS 3DEP Terrain ---
+# Uses shared runtime packages declared above: aiohttp, numpy, Pillow, pmtiles, shapely
+
+# --- Trails & Recreation (OSM PBF & Public-Domain ETL) ---
+osmium>=4.0
+
+# --- Dev, Audit, & Verification Tests ---
+brotli>=1.1
+ruamel.yaml>=0.18

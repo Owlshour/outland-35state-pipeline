@@ -167,6 +167,7 @@ def main(argv: list[str] | None = None) -> int:
                 resume=args.resume,
                 dry_run=args.dry_run,
                 max_supertiles=args.max_supertiles,
+                smoke_to_tmp=args.smoke_to_tmp,
             )
             _emit_json(res, json_out=args.json_out)
             return 0

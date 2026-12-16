@@ -40,9 +40,10 @@ class TestDedicatedOrgCutoverPrep(unittest.TestCase):
         y = YAML(typ="safe")
         expected_mp = {
             "stage-core.yml": {"stage-core": 8},
-            "stage-lidar.yml": {"stage-lidar-base": 8, "stage-lidar": 8},
-            "stage-sat.yml": {"stage-sat-part": 8},
+            "stage-lidar.yml": {"stage-lidar-base": 8, "stage-lidar": 12},
+            "stage-sat.yml": {"stage-sat-part": 20},
             "stage-national.yml": {},
+            "split-ca-tx-regions.yml": {"split-sat": 8, "split-lidar": 3},
         }
         wf_dir = REPO_ROOT / ".github" / "workflows"
         for name, exp in expected_mp.items():
@@ -88,9 +89,9 @@ class TestDedicatedOrgCutoverPrep(unittest.TestCase):
         from pipeline.ops import cloud_wave_feeder as feeder
 
         wf_mp = feeder.read_workflow_static_max_parallel(REPO_ROOT)
-        self.assertEqual(wf_mp, {"core": 8, "lidar": 8, "sat": 8})
+        self.assertEqual(wf_mp, {"core": 8, "lidar": 12, "sat": 20})
 
-        def _fake_count(repo: str):
+        def _fake_count(repo: str, wf_mp=None):
             if repo == "Owlshour/outland-z17-builder":
                 return 15, 0, [{"repo": repo, "run_id": 1, "workflow": "z17", "status": "in_progress", "live_jobs": 15, "queued_jobs": 0, "job_names": [], "url": ""}]
             if repo == "Owlshour/outland-35state-pipeline":
@@ -120,10 +121,10 @@ class TestDedicatedOrgCutoverPrep(unittest.TestCase):
         self.assertEqual(b_sh["spare_slots_for_dispatch"], 1)
 
         # Fail-closed when target org repo returns 404 / error!
-        def _fake_404(repo: str):
+        def _fake_404(repo: str, wf_mp=None):
             if repo == "OutlandMaps-Staging/outland-35state-pipeline":
                 raise RuntimeError("HTTP 404: Not Found")
-            return _fake_count(repo)
+            return _fake_count(repo, wf_mp=wf_mp)
 
         with mock.patch.object(feeder, "count_repo_active_jobs", side_effect=_fake_404):
             b_404 = feeder.probe_slot_budget("OutlandMaps-Staging/outland-35state-pipeline", 16)

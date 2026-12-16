@@ -20,10 +20,10 @@ on:
         type: boolean
         default: true
       max_parallel:
-        description: "Legacy compatibility input (strategy.max-parallel is statically locked to 8 for dedicated 20-slot org pool)"
+        description: "Legacy compatibility input (strategy.max-parallel is statically locked to 12 for stage-lidar and 8 for stage-lidar-base)"
         required: false
         type: number
-        default: 8
+        default: 12
       download_threads:
         description: "HTTP/2 concurrent range threads per runner (default 16)"
         required: false
@@ -62,7 +62,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install Minimal Planner Deps
-        run: python3 -m pip install --break-system-packages -q boto3 mercantile shapely numpy pmtiles pillow requests aiohttp zstandard
+        run: python3 -m pip install --break-system-packages -q boto3 shapely numpy pmtiles pillow aiohttp zstandard
       - id: meta
         env:
           INPUT_STATES: ${{ inputs.states || 'ri,de,vt,nh,ct,me' }}
@@ -195,7 +195,7 @@ jobs:
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
         run: |
           set -euo pipefail
-          python3 -m pip install --break-system-packages -q boto3 requests aiohttp numpy pillow shapely mercantile pmtiles zstandard
+          python3 -m pip install --break-system-packages -q boto3 aiohttp numpy pillow shapely pmtiles zstandard
           if python3 -m pipeline.orchestrator.r2_sync download \
                --key national/tools/linux_x86_64_tools.tar.gz \
                --out /tmp/linux_x86_64_tools.tar.gz \
@@ -265,7 +265,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq gdal-bin curl python3-pip
           python3 -m pip install --break-system-packages --prefer-binary -q \
-            boto3 aiohttp requests rasterio numpy pillow shapely mercantile pmtiles zstandard
+            boto3 aiohttp numpy pillow shapely pmtiles zstandard
 
           if python3 -m pipeline.orchestrator.r2_sync download \
                --key national/tools/linux_x86_64_tools.tar.gz \
@@ -332,7 +332,7 @@ jobs:
 
   publish-manifests:
     needs: [plan, stage-lidar-base, stage-lidar]
-    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.stage-lidar-base.result == 'success' || needs.stage-lidar-base.result == 'skipped') && (needs.stage-lidar.result == 'success' || needs.stage-lidar.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

@@ -28,7 +28,7 @@ from typing import Any, Iterable
 import pyarrow as pa
 import pyarrow.parquet as pq
 from shapely import from_wkb, to_wkb
-from shapely.geometry import MultiPolygon, Point, mapping, shape
+from shapely.geometry import MultiPolygon, mapping, shape
 from shapely.ops import unary_union
 from shapely.prepared import prep
 

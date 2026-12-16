@@ -298,13 +298,6 @@
         "sizeMb": 1.89
       },
       {
-        "url": "https://files.hawaii.gov/dbedt/op/gis/data/gov_own_detailed.shp.zip",
-        "format": "SHP_ZIP",
-        "agency": "AUTO",
-        "name": "Government Land Ownership Detailed by TMK (Federal, State, County, DHHL)",
-        "sizeMb": 14.31
-      },
-      {
         "url": "https://files.hawaii.gov/dbedt/op/gis/data/gov_own.shp.zip",
         "format": "SHP_ZIP",
         "agency": "AUTO",
@@ -345,7 +338,7 @@
     "accessUrl": "https://geodata.hawaii.gov/arcgis/rest/services/Terrestrial/MapServer/33",
     "bmaUrl": null,
     "verifiedStatus": "verified_bulk",
-    "notes": "ALL PRIMARY DATASETS AVAILABLE AS DIRECT BULK SHP ZIPS on files.hawaii.gov (100% HTTP 200 with valid PK zip headers): tmk_state.shp.zip (67.97 MB, 384,035 TMK parcels across all main islands; private owner names not bundled — qpub_link links to county tax portals, public ownership joins via gov_own_detailed.shp.zip), hunting_areas.shp.zip (0.77 MB, 186 DLNR DOFAW Public Hunting Units for game mammals & game birds — serves as both GMU and Public Access layer), reserves.shp.zip (1.89 MB, 381 DLNR reserves), gov_own_detailed.shp.zip (14.31 MB), gov_own.shp.zip (8.77 MB), and dhhl_lands_detailed.shp.zip (2.78 MB). RATE-LIMIT WARNING: files.hawaii.gov enforces aggressive burst rate limiting (HTTP 429 on rapid concurrent requests) — fetch the 4-6 HI ZIPs sequentially with a >=2s delay between requests. REST CAVEAT: geodata.hawaii.gov ParcelsZoning/MapServer/19 (gov_own_detailed) returns HTTP 500 on full-table query, so REST fallback uses /23 (gov_own, 28 multi-part polygons) and bulk gov_own_detailed.shp.zip is strictly preferred. Also Terrestrial/MapServer/34 provides Na Ala Hele public trails. Bbox covers the 8 main Hawaiian Islands (Niihau to Hawaii Island).",
+    "notes": "ALL PRIMARY DATASETS AVAILABLE AS DIRECT BULK SHP ZIPS on files.hawaii.gov (100% HTTP 200 with valid PK zip headers): tmk_state.shp.zip (67.97 MB, 384,035 TMK parcels across all main islands; private owner names not bundled — qpub_link links to county tax portals, public ownership uses generalized gov_own.shp.zip after privacy purge of detailed TMK owner file), hunting_areas.shp.zip (0.77 MB, 186 DLNR DOFAW Public Hunting Units for game mammals & game birds — serves as both GMU and Public Access layer), reserves.shp.zip (1.89 MB, 381 DLNR reserves), gov_own.shp.zip (8.77 MB), and dhhl_lands_detailed.shp.zip (2.78 MB). RATE-LIMIT WARNING: files.hawaii.gov enforces aggressive burst rate limiting (HTTP 429 on rapid concurrent requests) — fetch the HI ZIPs sequentially with a >=2s delay between requests. REST fallback uses geodata.hawaii.gov ParcelsZoning/MapServer/23 (gov_own, 28 multi-part polygons). Also Terrestrial/MapServer/34 provides Na Ala Hele public trails. Bbox covers the 8 main Hawaiian Islands (Niihau to Hawaii Island).",
     "regions": [
       {
         "id": "r1",

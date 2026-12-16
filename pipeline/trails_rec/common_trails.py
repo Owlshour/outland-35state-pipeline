@@ -24,8 +24,8 @@ import json
 import math
 import os
 import re
-import sqlite3
 import subprocess
+import tempfile
 import time
 from pathlib import Path
 from typing import Any, Iterable
@@ -37,10 +37,7 @@ from pmtiles.writer import Writer as PMTilesWriter
 from shapely.geometry import (
     LineString,
     MultiLineString,
-    MultiPoint,
-    MultiPolygon,
     Point,
-    Polygon,
     box,
     mapping,
     shape,
@@ -54,21 +51,16 @@ from pipeline.core.config import (
     assert_disk_space,
     find_pmtiles_bin,
     find_tippecanoe_bin,
-    get_free_disk_gb,
 )
 from pipeline.core.national_bulk import _split_ak_antimeridian_polygon, read_vector_features_4326
 from pipeline.core.schema import (
-    clean_str,
-    compute_bbox,
     finalize_search_db,
     geodesic_length_miles,
     init_search_db,
-    read_geoparquet_features,
 )
 from pipeline.core.vector_tiler import (
     _encode_mvt_layer,
     _extract_valid_geom,
-    _iter_geojson_or_seq,
     _pb_bytes,
     _pb_varint,
 )
@@ -174,7 +166,10 @@ STATE_COVERAGE_TIERS: dict[str, dict[str, str]] = {
 }
 
 DEFAULT_STATS_DIR: Path = Path(
-    r"C:\Users\16176\.gemini\antigravity\brain\5b59cf15-d70c-494c-9473-704abc9633c4\scratch\trails_rec_stats"
+    os.environ.get(
+        "OUTLAND_TRAILS_STATS_DIR",
+        str(Path(tempfile.gettempdir()) / "outland_trails_rec_stats"),
+    )
 )
 
 CANONICAL_VEHICLE_CLASSES: frozenset[str] = frozenset({
@@ -342,8 +337,8 @@ def publish_trails_manifest_for_state(
 def r2_target_for_state(state_code: str, filename: str) -> tuple[str, str]:
     """Return `(bucket, key)` matching `MontanaFree/worker/worker_play_billing.js:1304-1311`.
 
-    - 15 live production states (`mt..va`): bucket `outland-{st}-packs`, key `{filename}`
-      (MT serves both `/{filename}` and `/mt/{filename}` from `outland-mt-packs` root).
+    - 15 live production states (`mt..va`): bucket `outland-<st>-packs`, key `{filename}`
+      (legacy root alias serves both `/{filename}` and `/<st>/{filename}` from `outland-<st>-packs` root).
     - 35 expansion states: bucket `outland-35state-staging`, key `states/{st}/ready/{filename}`.
     """
     st = state_code.strip().lower()

@@ -15,7 +15,6 @@ or PNG) at 512x512 pixels to match MapLibre tileSize=512 and engine.html's
 from __future__ import annotations
 
 import io
-import json
 import struct
 from dataclasses import dataclass
 from pathlib import Path
@@ -24,7 +23,7 @@ from typing import Any, Optional
 import numpy as np
 from PIL import Image
 from pmtiles.reader import MmapSource, Reader
-from pmtiles.tile import Compression, TileType, tileid_to_zxy, zxy_to_tileid
+from pmtiles.tile import Compression, TileType, zxy_to_tileid
 from pmtiles.writer import Writer as PMTilesWriter
 
 from .geo import tile_bbox_ll

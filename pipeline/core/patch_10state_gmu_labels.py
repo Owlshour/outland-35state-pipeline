@@ -14,12 +14,12 @@ strict integrity checks.
 from __future__ import annotations
 
 import argparse
-import concurrent.futures
 import gzip
 import json
 import math
 import os
 import re
+import shutil
 import sqlite3
 import subprocess
 import sys
@@ -40,6 +40,7 @@ from shapely.strtree import STRtree
 REPO_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(REPO_ROOT))
 
+from pipeline.core.config import find_pmtiles_bin
 from pipeline.core.schema import STATE_WILDLIFE_AGENCY_CODES, normalize_gmu_feature
 from pipeline.core.vector_tiler import _encode_mvt_value, _encode_varint, _pb_bytes, _pb_packed_uint32, _pb_varint
 from pipeline.orchestrator.r2_sync import (
@@ -51,7 +52,14 @@ from pipeline.orchestrator.r2_sync import (
 )
 from tests.code import validators as V
 
-PMTILES_EXE = Path(r"C:\Users\16176\Downloads\OutlandMT-Offline-Repo\tools\_bin\pmtiles.exe")
+
+def _resolve_pmtiles_bin() -> str:
+    exe = shutil.which("pmtiles") or find_pmtiles_bin()
+    if not exe:
+        raise FileNotFoundError(
+            "pmtiles CLI binary not found on PATH or via pipeline.core.config.find_pmtiles_bin() (set PMTILES_BIN)"
+        )
+    return exe
 
 ALL_10_TARGETS = ("ca", "ak", "me", "ne", "ma", "nc", "mi", "vt", "il", "md")
 
@@ -739,7 +747,7 @@ def patch_state(state_code: str, state_cfg: dict[str, Any], dry_run: bool = Fals
         old_gmu_rows, new_gmu_rows = patch_search_db_gmus(src_db, dst_db, st, geoms, props_list)
 
         # 5. Validate PMTiles structure + layers + spot-check tile decoded string!
-        subprocess.run([str(PMTILES_EXE), "verify", str(dst_pm)], check=True, capture_output=True)
+        subprocess.run([_resolve_pmtiles_bin(), "verify", str(dst_pm)], check=True, capture_output=True)
         orig_layer_ids = [
             vl["id"] for vl in (orig_meta.get("vector_layers") or []) if isinstance(vl, dict) and vl.get("id")
         ]

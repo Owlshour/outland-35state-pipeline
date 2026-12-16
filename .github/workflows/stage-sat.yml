@@ -113,7 +113,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install Planner Dependencies
-        run: python3 -m pip install --break-system-packages -q shapely mercantile requests boto3 pmtiles pillow numpy aiohttp
+        run: python3 -m pip install --break-system-packages -q shapely requests boto3 pmtiles pillow numpy aiohttp
       - id: meta
         env:
           INPUT_STATE: ${{ inputs.state }}
@@ -121,6 +121,7 @@ jobs:
           INPUT_REGIONS: ${{ inputs.regions || 'all' }}
           INPUT_PARTS: ${{ inputs.parts || 'all' }}
           INPUT_RESUME: ${{ inputs.resume }}
+          PREFER_STATE_COG: ${{ inputs.prefer_state_cog }}
           MAX_TILES: ${{ inputs.max_tiles_per_part }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -137,6 +138,8 @@ jobs:
                --min-free-gb 10.0 2>/dev/null; then
             REG_FLAG=(--regions-geojson "/tmp/${INPUT_STATE}_regions_buffered.geojson")
           fi
+          PLAN_EXTRA=()
+          if [ "$PREFER_STATE_COG" = "true" ]; then PLAN_EXTRA+=(--prefer-state-cog); fi
 
           python3 -u -m pipeline.sat.cli plan \
             --state "$INPUT_STATE" \
@@ -145,6 +148,7 @@ jobs:
             --layers "$INPUT_LAYERS" \
             --max-tiles-per-part "$MAX_TILES" \
             "${REG_FLAG[@]}" \
+            "${PLAN_EXTRA[@]}" \
             --out /tmp/sat_plan.json
 
           python3 - << 'PYEOF' > /tmp/sat_matrix.json
@@ -161,9 +165,12 @@ jobs:
               wanted_parts = set()
               for tok in parts_filter.split(","):
                   tok = tok.strip()
-                  if ":" in tok:
-                      r, p = tok.split(":", 1)
-                      wanted_parts.add((r.strip(), int(p.strip())))
+                  if not tok:
+                      continue
+                  if ":" not in tok:
+                      raise SystemExit(f"Invalid inputs.parts token {tok!r}; expected 'region:part_index' (e.g. r2:3)")
+                  r, p = tok.split(":", 1)
+                  wanted_parts.add((r.strip(), int(p.strip())))
 
           ready = set()
           if resume:
@@ -182,28 +189,36 @@ jobs:
           out = []
           skipped_done = 0
           for s in shards:
-              rid = str(s.get("region") or s.get("regionId") or "r1")
+              ly = str(s.get("layers") or os.environ["INPUT_LAYERS"]).strip().lower()
+              ly_set = {x.strip() for x in ly.split(",") if x.strip()}
+              raw_rid = s.get("region") or s.get("regionId")
+              if "sat_base" in ly_set and not raw_rid:
+                  rid = "statewide"
+              else:
+                  rid = str(raw_rid or "r1")
               pi = int(s.get("part_index", s.get("partIndex", 0)))
-              if wanted_regs is not None and rid not in wanted_regs:
+              if wanted_regs is not None and rid != "statewide" and rid not in wanted_regs:
                   continue
               if wanted_parts is not None and (rid, pi) not in wanted_parts:
                   continue
               if s.get("skipped_policy"):
                   continue
-              ly = str(s.get("layers") or os.environ["INPUT_LAYERS"])
               if resume and ready:
-                  hd_ok = (
+                  need_base = "sat_base" in ly_set
+                  need_hd = "hd" in ly_set
+                  need_z17 = ("z17" in ly_set) and (st != "ak")
+                  base_ok = (not need_base) or (f"{st}_sat_base_z0_13.pmtiles" in ready)
+                  hd_ok = (not need_hd) or (
                       f"{st}_sat_{rid}_z14_16-part{pi:04d}.pmtiles" in ready
                       or f"{st}_sat_{rid}_z14_15-part{pi:04d}.pmtiles" in ready
                       or f"{st}_sat_{rid}_z14_16.pmtiles" in ready
                       or f"{st}_sat_{rid}_z14_15.pmtiles" in ready
                   )
-                  need_z17 = ("z17" in ly) and (st != "ak")
                   z17_ok = (not need_z17) or (
                       f"{st}_sat_{rid}_z17-part{pi:04d}.pmtiles" in ready
                       or f"{st}_sat_{rid}_z17.pmtiles" in ready
                   )
-                  if hd_ok and z17_ok:
+                  if base_ok and hd_ok and z17_ok:
                       skipped_done += 1
                       continue
               out.append({
@@ -254,7 +269,7 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq gdal-bin curl python3-pip
           python3 -m pip install --break-system-packages --prefer-binary -q \
-            boto3 aiohttp requests rasterio numpy pillow shapely mercantile pmtiles pystac-client planetary-computer
+            boto3 aiohttp requests rasterio numpy pillow shapely pmtiles
 
           if python3 -m pipeline.orchestrator.r2_sync download \
                --key national/tools/linux_x86_64_tools.tar.gz \
@@ -277,6 +292,7 @@ jobs:
           MATRIX_REGION: ${{ matrix.part.region }}
           MATRIX_PART_INDEX: ${{ matrix.part.part_index }}
           MATRIX_LAYERS: ${{ matrix.part.layers }}
+          MAX_TILES: ${{ inputs.max_tiles_per_part }}
           INPUT_THREADS: ${{ inputs.threads }}
           PREFER_STATE_COG: ${{ inputs.prefer_state_cog }}
           RESUME: ${{ inputs.resume }}
@@ -306,6 +322,7 @@ jobs:
             --region "$MATRIX_REGION" \
             --part-index "$MATRIX_PART_INDEX" \
             --layers "$MATRIX_LAYERS" \
+            --max-tiles-per-part "$MAX_TILES" \
             --sat-catalog catalog/sat_lidar_sources.json \
             --out-dir /tmp/sat_out \
             --threads "$INPUT_THREADS" \
@@ -320,7 +337,7 @@ jobs:
 
   publish-manifests:
     needs: [plan, stage-sat-part]
-    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    if: ${{ !cancelled() && needs.plan.result == 'success' && (needs.stage-sat-part.result == 'success' || needs.stage-sat-part.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
