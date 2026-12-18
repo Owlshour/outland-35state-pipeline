@@ -675,11 +675,6 @@ def normalize_usfs_ohv_feature(
         shp = geom_shp if geom_shp is not None else shape(feat["geometry"])
     except Exception:
         return None
-    # W4L2-04: Hard-exclude KY Land Between the Lakes Turkey Bay OHV Area motorized trails from mtb_trails
-    if state_code.lower() == "ky":
-        sb = shp.bounds
-        if sb[2] >= -88.11 and sb[0] <= -88.01 and sb[3] >= 36.71 and sb[1] <= 36.81:
-            return None
     clipped = clip_out_wilderness_line(shp, list(wilderness_geoms), wilderness_tree)
     if clipped is None:
         return None

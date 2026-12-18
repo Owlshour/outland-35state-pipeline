@@ -1380,6 +1380,149 @@ def _slice_pyramid_tiles(
     return z17_tiles, hd_tiles
 
 
+def _synthesize_missing_xyz_parents(
+    writer: DirectPMTilesWriter,
+    missing_by_zoom: dict[int, list[tuple[int, int, str]]],
+    *,
+    quality: int = 75,
+    webp_method: int = 1,
+) -> tuple[int, int, dict[int, int]]:
+    """Bottom-up backfill for missing mid-zoom XYZ tiles (e.g. upstream HTTP 404 cache holes).
+
+    Upstream USGS National Map `USGSImageryOnly` returns HTTP 404 across large mid-zoom regions
+    (AK west of -146 deg W at z9-z11; HI statewide at z9) even when higher-zoom tiles exist
+    (z10-z13 in HI; z11-z13 or z12-z13 in AK). Iterating bottom-up from the highest missing zoom
+    down to the lowest lets each synthesized zoom feed its parent (z12 -> z11 -> z10 -> z9) with
+    zero extra HTTP requests. Tiles with 0 existing `z+1` children (open ocean) are skipped to
+    prevent archive bloat; partial coastal/island tiles (1-3 children) pre-fill missing quadrants
+    from the nearest lower-zoom ancestor (`1 <= z - az <= 6`) before compositing child imagery.
+    """
+    from PIL import Image
+
+    if not missing_by_zoom:
+        return 0, 0, {}
+    if not (hasattr(writer, "get_bucket_tile_map") and hasattr(writer, "read_bucket_tile")):
+        return 0, 0, {}
+
+    synthesized_total = 0
+    synthesized_from_404 = 0
+    per_zoom_counts: dict[int, int] = {}
+
+    anc_maps: dict[int, dict[int, tuple[int, int]]] = {}
+    anc_img_cache: OrderedDict[tuple[int, int], Any] = OrderedDict()
+
+    def _get_anc_map(az: int) -> dict[int, tuple[int, int]]:
+        m = anc_maps.get(az)
+        if m is None:
+            m = writer.get_bucket_tile_map(az)
+            anc_maps[az] = m
+        return m
+
+    def _load_ancestor_rgb(z: int, x: int, y: int) -> np.ndarray | None:
+        for dz in range(1, min(z, 6) + 1):
+            az = z - dz
+            amap = _get_anc_map(az)
+            if not amap:
+                continue
+            ax, ay = x >> dz, y >> dz
+            atid = zxy_to_tileid(az, ax, ay)
+            loc = amap.get(atid)
+            if loc is None:
+                continue
+            ckey = (az, atid)
+            anc_im = anc_img_cache.get(ckey)
+            if anc_im is not None:
+                anc_img_cache.move_to_end(ckey)
+            else:
+                raw = writer.read_bucket_tile(az, loc[0], loc[1])
+                with Image.open(io.BytesIO(raw)) as im:
+                    anc_im = im.convert("RGB")
+                    if anc_im.size != (256, 256):
+                        anc_im = anc_im.resize((256, 256), Image.Resampling.BILINEAR)
+                anc_img_cache[ckey] = anc_im
+                while len(anc_img_cache) > 32:
+                    anc_img_cache.popitem(last=False)
+            step = 256 >> dz
+            sub_x = x - (ax << dz)
+            sub_y = y - (ay << dz)
+            left = sub_x * step
+            top = sub_y * step
+            crop = anc_im.crop((left, top, left + step, top + step)).resize(
+                (512, 512), Image.Resampling.BILINEAR
+            )
+            return np.asarray(crop, dtype=np.uint8)
+        return None
+
+    for z in sorted(missing_by_zoom.keys(), reverse=True):
+        child_map = writer.get_bucket_tile_map(z + 1)
+        if not child_map:
+            continue
+        existing_z = writer.get_bucket_tile_map(z)
+        candidates = sorted(
+            missing_by_zoom[z],
+            key=lambda item: zxy_to_tileid(z, item[0], item[1]),
+        )
+        z_synth = 0
+        for x, y, orig_status in candidates:
+            tid = zxy_to_tileid(z, x, y)
+            if tid in existing_z:
+                continue
+            cx0, cy0 = x << 1, y << 1
+            avail: list[tuple[int, int, int, int]] = []
+            for dy in (0, 1):
+                for dx in (0, 1):
+                    loc = child_map.get(zxy_to_tileid(z + 1, cx0 + dx, cy0 + dy))
+                    if loc is not None:
+                        avail.append((dx, dy, loc[0], loc[1]))
+            if not avail:
+                continue
+
+            canvas = np.zeros((512, 512, 3), dtype=np.uint8)
+            filled = np.zeros((512, 512), dtype=bool)
+            has_anc = False
+            if len(avail) < 4:
+                anc_rgb = _load_ancestor_rgb(z, x, y)
+                if anc_rgb is not None:
+                    canvas[:, :, :] = anc_rgb
+                    filled[:, :] = True
+                    has_anc = True
+
+            for dx, dy, off, length in avail:
+                raw = writer.read_bucket_tile(z + 1, off, length)
+                with Image.open(io.BytesIO(raw)) as cim:
+                    rgb_im = cim.convert("RGB")
+                    if rgb_im.size != (256, 256):
+                        rgb_im = rgb_im.resize((256, 256), Image.Resampling.BILINEAR)
+                    c_rgb = np.asarray(rgb_im, dtype=np.uint8)
+                y0, x0 = dy * 256, dx * 256
+                if has_anc:
+                    valid = (c_rgb[:, :, 0] | c_rgb[:, :, 1] | c_rgb[:, :, 2]) > 0
+                    quad = canvas[y0 : y0 + 256, x0 : x0 + 256]
+                    quad[valid] = c_rgb[valid]
+                else:
+                    canvas[y0 : y0 + 256, x0 : x0 + 256] = c_rgb
+                    filled[y0 : y0 + 256, x0 : x0 + 256] = True
+
+            out_rgb, _ = downsample_2x2_masked(canvas, filled)
+            if _is_blank_rgb(out_rgb):
+                continue
+            payload = _encode_webp_tile(out_rgb, quality=quality, method=webp_method)
+            if float(out_rgb.mean()) < 2.0 and _webp_decodes_blank(payload):
+                continue
+            writer.write_tile(z, x, y, payload)
+            existing_z[tid] = (0, 0)
+            z_synth += 1
+            synthesized_total += 1
+            if orig_status == "404":
+                synthesized_from_404 += 1
+
+        if z_synth > 0:
+            per_zoom_counts[z] = z_synth
+            anc_maps.pop(z, None)
+
+    return synthesized_total, synthesized_from_404, per_zoom_counts
+
+
 async def _fetch_xyz_tiles_async(
     tile_url_template: str,
     jobs: list[tuple[int, int, int]],
@@ -1388,6 +1531,7 @@ async def _fetch_xyz_tiles_async(
     quality: int = 75,
     concurrency: int = 32,
     webp_method: int = 1,
+    fill_missing_parents: bool = True,
 ) -> tuple[int, int, int]:
     """High-throughput async HTTP pooled XYZ tile fetcher -> DirectPMTilesWriter (z0-13 & HI fallback)."""
     import aiohttp
@@ -1398,6 +1542,7 @@ async def _fetch_xyz_tiles_async(
     written = 0
     http_errors = 0
     nodata_404 = 0
+    missing_by_zoom: dict[int, list[tuple[int, int, str]]] = {}
 
     connector = aiohttp.TCPConnector(limit=max(8, concurrency * 2), ttl_dns_cache=300)
     timeout = aiohttp.ClientTimeout(total=20, connect=8)
@@ -1451,8 +1596,10 @@ async def _fetch_xyz_tiles_async(
                     written += 1
                 elif status == "404":
                     nodata_404 += 1
+                    missing_by_zoom.setdefault(z, []).append((x, y, "404"))
                 else:
                     http_errors += 1
+                    missing_by_zoom.setdefault(z, []).append((x, y, "err"))
             done_cnt = start + len(batch_jobs)
             now_t = time.perf_counter()
             if total_jobs >= 5000 and ((now_t - last_log) >= 60.0 or done_cnt == total_jobs):
@@ -1465,6 +1612,23 @@ async def _fetch_xyz_tiles_async(
                     flush=True,
                 )
                 last_log = now_t
+
+    if fill_missing_parents and missing_by_zoom:
+        synth_total, synth_404, synth_by_z = _synthesize_missing_xyz_parents(
+            writer,
+            missing_by_zoom,
+            quality=quality,
+            webp_method=webp_method,
+        )
+        if synth_total > 0:
+            written += synth_total
+            nodata_404 = max(0, nodata_404 - synth_404)
+            z_summary = ", ".join(f"z{z}:{cnt:,}" for z, cnt in sorted(synth_by_z.items()))
+            print(
+                f"[sat_xyz] Backfilled {synth_total:,} missing parent tile(s) from higher-zoom children ({z_summary})",
+                file=sys.stderr,
+                flush=True,
+            )
 
     return written, http_errors, nodata_404
 

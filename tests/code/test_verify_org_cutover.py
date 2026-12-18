@@ -133,7 +133,7 @@ class TestDedicatedOrgCutoverPrep(unittest.TestCase):
 
     def test_04_deploy_github_cloud_org_dryrun_and_commit_guard(self) -> None:
         proc = subprocess.run(
-            [sys.executable, "pipeline/ops/deploy_github_cloud.py", "--org", "OutlandMaps-Staging", "--dry-run"],
+            [sys.executable, "pipeline/ops/deploy_github_cloud.py", "--org", "OutlandMaps-Staging", "--dry-run", "--offline"],
             cwd=str(REPO_ROOT),
             capture_output=True,
             text=True,

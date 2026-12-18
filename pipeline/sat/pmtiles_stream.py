@@ -186,6 +186,21 @@ class _ZoomBucket:
         self.entries.append((tile_id, off, length))
         return (off, length)
 
+    def read_at(self, local_off: int, length: int) -> bytes:
+        """Read a previously written tile payload without disturbing the append file pointer."""
+        self.fp.flush()
+        self.fp.seek(local_off)
+        try:
+            data = self.fp.read(length)
+        finally:
+            self.fp.seek(self.offset)
+        if len(data) != length:
+            raise IOError(
+                f"Short read in z{self.zoom} bucket at offset={local_off}: "
+                f"expected {length} bytes, got {len(data)}"
+            )
+        return data
+
     def flush(self) -> None:
         self.fp.flush()
 
@@ -455,6 +470,22 @@ class DirectPMTilesWriter:
                 cleanup_paths=self._cleanup_targets(),
             )
         return written
+
+    def get_bucket_tile_map(self, zoom: int) -> dict[int, tuple[int, int]]:
+        """Return a snapshot mapping `tile_id -> (local_offset, length)` for an in-progress zoom bucket."""
+        b = self._buckets.get(zoom)
+        if b is None or not b.entries:
+            return {}
+        return {tid: (off, length) for tid, off, length in b.entries}
+
+    def read_bucket_tile(self, zoom: int, local_off: int, length: int) -> bytes:
+        """Read raw tile bytes from an in-progress zoom bucket without disturbing append offsets."""
+        if self._finalized or self._closed:
+            raise RuntimeError("DirectPMTilesWriter is already finalized or closed.")
+        b = self._buckets.get(zoom)
+        if b is None:
+            raise KeyError(f"Zoom bucket z{zoom} does not exist.")
+        return b.read_at(local_off, length)
 
     def _cleanup_targets(self) -> list[Path]:
         if self._owns_temp_dir:

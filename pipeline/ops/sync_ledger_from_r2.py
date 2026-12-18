@@ -83,11 +83,16 @@ def is_sat_state_complete(
         layers=layers,
         auto_load_regions_r2=False,
     )
-    expected = {
-        str(s["filename"])
-        for s in (plan.get("shards") or [])
-        if not s.get("skipped_policy") and s.get("filename")
-    }
+    expected: set[str] = set()
+    for s in (plan.get("shards") or []):
+        if s.get("skipped_policy"):
+            continue
+        primary = str(s.get("filename") or "").strip()
+        if primary:
+            expected.add(primary)
+        secondary = str(s.get("secondaryFilename") or "").strip()
+        if secondary:
+            expected.add(secondary)
     if not expected:
         return False
     return expected.issubset(ready_names)

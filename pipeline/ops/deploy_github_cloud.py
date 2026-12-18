@@ -151,13 +151,13 @@ def scan_repo_hygiene(root: Path) -> dict[str, Any]:
     }
 
 
-def load_r2_credentials_masked() -> tuple[dict[str, str], dict[str, bool]]:
+def load_r2_credentials_masked(*, allow_rclone_conf: bool = True) -> tuple[dict[str, str], dict[str, bool]]:
     """Load R2 secrets from env or rclone.conf [r2]; return (raw_values_memory_only, presence_flags)."""
     acct = os.environ.get("R2_ACCOUNT_ID", "").strip()
     ak = os.environ.get("R2_ACCESS_KEY_ID", "").strip()
     sk = os.environ.get("R2_SECRET_ACCESS_KEY", "").strip()
 
-    if not (acct and ak and sk):
+    if allow_rclone_conf and not (acct and ak and sk):
         for rc in (
             Path(os.environ.get("APPDATA", "")) / "rclone" / "rclone.conf",
             Path.home() / ".config" / "rclone" / "rclone.conf",
@@ -302,6 +302,7 @@ def main() -> int:
     parser.add_argument("--repo", default=None, help=f"Explicit target GitHub repo (default: {DEFAULT_REPO})")
     parser.add_argument("--remote-name", default=None, help="Git remote name (defaults to 'org-staging' for dedicated org, 'origin' otherwise)")
     parser.add_argument("--dry-run", action="store_true", help="Preflight checks only (default when --execute omitted)")
+    parser.add_argument("--offline", action="store_true", help="Skip live gh CLI / GitHub API probes and local rclone.conf reads (dry-run only)")
     parser.add_argument("--execute", action="store_true", help="Actually create public repo, push, seed secrets, and optionally dispatch")
     parser.add_argument(
         "--confirm-public-repo",
@@ -327,14 +328,36 @@ def main() -> int:
     remote_name = args.remote_name or ("org-staging" if dedicated_org else "origin")
 
     is_dry = args.dry_run or not args.execute
+    if args.offline and args.execute:
+        print("REFUSED: --offline cannot be combined with --execute.", file=sys.stderr)
+        return 2
     if args.execute and not args.confirm_public_repo:
         print("REFUSED: --execute requires --confirm-public-repo to create/push a public repository.", file=sys.stderr)
         return 2
 
     hygiene = scan_repo_hygiene(ROOT)
-    raw_secrets, secret_presence = load_r2_credentials_masked()
-    gh_status = check_gh_auth(target_repo)
-    slots = probe_active_z17_slots(target_owner)
+    raw_secrets, secret_presence = load_r2_credentials_masked(allow_rclone_conf=not args.offline)
+    if args.offline:
+        gh_status = {
+            "authenticated": False,
+            "skipped_offline": True,
+            "target_owner": target_owner,
+            "target_is_dedicated_org": dedicated_org,
+            "target_org_accessible": None,
+            "visible_orgs": [],
+            "remote_repo_exists": False,
+            "remote_repo_info": None,
+        }
+        slots = {
+            "gh_found": False,
+            "skipped_offline": True,
+            "dedicated_org_pool": dedicated_org,
+            "recommended_max_parallel": 8 if dedicated_org else 4,
+            "recommended_target_runners": 16 if dedicated_org else 4,
+        }
+    else:
+        gh_status = check_gh_auth(target_repo)
+        slots = probe_active_z17_slots(target_owner)
     max_par = args.max_parallel if args.max_parallel > 0 else slots["recommended_max_parallel"]
 
     plan = {

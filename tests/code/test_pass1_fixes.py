@@ -886,12 +886,19 @@ class TestPass1P1Fixes(unittest.TestCase):
         # All blocks + base -> completed!
         self.assertTrue(sync_ledger_from_r2.is_lidar_state_complete("vt", {"vt_terrain_z0_12.pmtiles", *all_lidar_files}))
 
-        # Sat: single HD + single z17 shard when state has multiple shards MUST NOT mark completed
+        # Sat: single shard or missing secondaryFilename (z14_16 HD) MUST NOT mark completed
         vt_sat = cog_engine.plan_state_sat("vt", registry_path=REGISTRY_PATH, layers="hd,z17", auto_load_regions_r2=False)
-        all_sat_files = {s["filename"] for s in vt_sat["shards"] if not s.get("skipped_policy") and s.get("filename")}
-        self.assertGreaterEqual(len(all_sat_files), 2)
-        one_sat = next(iter(all_sat_files))
+        primary_sat_files = {s["filename"] for s in vt_sat["shards"] if not s.get("skipped_policy") and s.get("filename")}
+        secondary_sat_files = {
+            s["secondaryFilename"] for s in vt_sat["shards"] if not s.get("skipped_policy") and s.get("secondaryFilename")
+        }
+        all_sat_files = primary_sat_files | secondary_sat_files
+        self.assertGreaterEqual(len(primary_sat_files), 2)
+        self.assertGreaterEqual(len(secondary_sat_files), 2)
+        one_sat = next(iter(primary_sat_files))
         self.assertFalse(sync_ledger_from_r2.is_sat_state_complete("vt", {"vt_sat_base_z0_13.pmtiles", one_sat}))
+        # All z17 primary files WITHOUT z14_16 secondaryFilename shards MUST NOT mark completed!
+        self.assertFalse(sync_ledger_from_r2.is_sat_state_complete("vt", {"vt_sat_base_z0_13.pmtiles", *primary_sat_files}))
         self.assertTrue(sync_ledger_from_r2.is_sat_state_complete("vt", {"vt_sat_base_z0_13.pmtiles", *all_sat_files}))
 
     def test_p1_10_legacy_ca_tx_corridors_skipped_in_plan_kept_in_r2_sync(self) -> None:

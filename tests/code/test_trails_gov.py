@@ -670,13 +670,23 @@ class TestTrailsGovETL(unittest.TestCase):
             }
             self.assertIsNone(normalize_usfs_mtb_feature(feat, state_code=st), f"Should exclude Gov MTB: {bad_nm}")
 
-        # W4L2-04: KY Turkey Bay OHV bbox hard-excluded from mtb_trails even if TERRA_MOTORIZED='N'
+        # W4L2-04: KY Turkey Bay OHV bbox hard-excluded from mtb_trails even if TERRA_MOTORIZED='N',
+        # but MUST remain INCLUDED in ohv_trails (Pass 3 P1-1 regression guard)!
         tb_feat = {
             "type": "Feature",
             "geometry": {"type": "LineString", "coordinates": [[-88.07, 36.75], [-88.05, 36.77]]},
             "properties": {"TRAIL_NAME": "3204", "TRAIL_TYPE": "TERRA", "BICYCLE_MANAGED": "01/01-12/31", "SEGMENT_LENGTH": 1.2},
         }
         self.assertIsNone(normalize_usfs_mtb_feature(tb_feat, state_code="ky"))
+        tb_ohv_feat = {
+            "type": "Feature",
+            "geometry": {"type": "LineString", "coordinates": [[-88.07, 36.75], [-88.06, 36.76]]},
+            "properties": {"NAME": "Turkey Bay Trail 1", "ID": "TB-01", "ATV": "open", "SEASONAL": "yearlong", "ADMINORG": "0860"},
+        }
+        tb_ohv_res = normalize_usfs_ohv_feature(tb_ohv_feat, route_type="trail", state_code="ky")
+        self.assertIsNotNone(tb_ohv_res)
+        assert tb_ohv_res is not None
+        self.assertEqual(tb_ohv_res["properties"]["vehicleClass"], "atv_50")
 
         # W4L1-10 / W4L2-10 / W4L3-09: Unbalanced parens fixed; Saylorville/boat landings/Ranger Districts/MS Rattle Snake Bay blocked from OHV_STAGING
         self.assertEqual(sanitize_trail_text("Sutton Bluff Atv 11 Th (Ohv Staging Area"), "Sutton Bluff Atv 11 Th (Ohv Staging Area)")
