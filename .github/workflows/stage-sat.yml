@@ -264,6 +264,7 @@ jobs:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
           sudo apt-get update -qq
@@ -279,7 +280,7 @@ jobs:
             sudo chmod +x /usr/local/bin/pmtiles
             rm -f /tmp/linux_x86_64_tools.tar.gz
           else
-            PMTILES_URL=$(curl -fsSL -H "User-Agent: Outland35StateBuilder/1.0" -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            PMTILES_URL=$(curl -fsSL -H "User-Agent: Outland35StateBuilder/1.0" -H "Authorization: Bearer $GITHUB_TOKEN" \
               https://api.github.com/repos/protomaps/go-pmtiles/releases/latest \
               | grep -Eo 'https://[^"]+Linux_x86_64\.tar\.gz' | head -n 1)
             curl -fsSL "$PMTILES_URL" | sudo tar -xz -C /usr/local/bin pmtiles

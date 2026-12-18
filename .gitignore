@@ -17,8 +17,12 @@ Launch-Tracker.cmd
 *.tif
 *.tiff
 *.zip
-.env
+.env*
 *.key
+*.pem
+*.p8
+*credentials*.json
+*service*account*.json
 __pycache__/
 *.pyc
 .pytest_cache/

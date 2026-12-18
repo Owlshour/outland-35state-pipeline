@@ -242,10 +242,6 @@ def publish_trails_manifest_for_state(
     s3 = client or r2_sync.create_r2_client()
     bucket, manifest_key = manifest_r2_target_for_state(st)
 
-    raw_manifest = s3.get_object(Bucket=bucket, Key=manifest_key)["Body"].read().decode("utf-8")
-    orig_manifest = json.loads(raw_manifest)
-    new_manifest = json.loads(raw_manifest)
-
     tiers = STATE_COVERAGE_TIERS.get(st, {"mtbTier": "C", "ohvTier": "D"})
     new_files = [
         {
@@ -269,7 +265,7 @@ def publish_trails_manifest_for_state(
             "sha256": str(osm_stats["searchDb"]["sha256"]),
         },
     ]
-    new_manifest["trailsRec"] = {
+    trails_rec_section = {
         "version": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
         "coverage": {
             "mtbTier": str(osm_stats.get("mtbTier") or tiers["mtbTier"]),
@@ -282,20 +278,42 @@ def publish_trails_manifest_for_state(
         "files": new_files,
     }
 
-    # Strict preservation invariant: ZERO mutation to any non-trailsRec section!
-    for k, v in orig_manifest.items():
-        if k != "trailsRec" and new_manifest.get(k) != v:
-            raise RuntimeError(f"Manifest preservation failure on {st}: key {k!r} mutated!")
+    m_sha = ""
+    new_manifest: dict[str, Any] = {}
+    max_cas_attempts = 5
+    for cas_attempt in range(max_cas_attempts):
+        resp = s3.get_object(Bucket=bucket, Key=manifest_key)
+        raw_etag = resp.get("ETag") if isinstance(resp, dict) else None
+        etag = raw_etag.strip() if isinstance(raw_etag, str) and raw_etag.strip() else None
+        raw_manifest = resp["Body"].read().decode("utf-8")
+        orig_manifest = json.loads(raw_manifest)
+        new_manifest = json.loads(raw_manifest)
+        new_manifest["trailsRec"] = trails_rec_section
 
-    manifest_bytes = (json.dumps(new_manifest, indent=2) + "\n").encode("utf-8")
-    m_sha = hashlib.sha256(manifest_bytes).hexdigest()
-    s3.put_object(
-        Bucket=bucket,
-        Key=manifest_key,
-        Body=manifest_bytes,
-        ContentType="application/json; charset=utf-8",
-        Metadata={"sha256": m_sha},
-    )
+        # Strict preservation invariant: ZERO mutation to any non-trailsRec section!
+        for k, v in orig_manifest.items():
+            if k != "trailsRec" and new_manifest.get(k) != v:
+                raise RuntimeError(f"Manifest preservation failure on {st}: key {k!r} mutated!")
+
+        manifest_bytes = (json.dumps(new_manifest, indent=2) + "\n").encode("utf-8")
+        m_sha = hashlib.sha256(manifest_bytes).hexdigest()
+        put_kw: dict[str, Any] = {
+            "Bucket": bucket,
+            "Key": manifest_key,
+            "Body": manifest_bytes,
+            "ContentType": "application/json; charset=utf-8",
+            "Metadata": {"sha256": m_sha},
+        }
+        if etag:
+            put_kw["IfMatch"] = etag
+        try:
+            s3.put_object(**put_kw)
+            break
+        except Exception as exc:
+            if r2_sync._is_precondition_failed_exc(exc) and cas_attempt + 1 < max_cas_attempts:
+                time.sleep(0.25 * (cas_attempt + 1))
+                continue
+            raise
 
     cdn_checks: dict[str, Any] = {}
     if verify_cdn:
@@ -707,10 +725,12 @@ def compile_trails_pmtiles(
     if tippe and total_input > 0 and work_dir is not None:
         tmp_dir = Path(work_dir) / f"_tippe_{out_pmtiles.stem}"
         tmp_dir.mkdir(parents=True, exist_ok=True)
+        tmp_pm = out_pmtiles.with_suffix(".pmtiles.tmp")
         try:
+            tmp_pm.unlink(missing_ok=True)
             cmd = [
                 tippe,
-                "-o", str(out_pmtiles),
+                "-o", str(tmp_pm),
                 "--force",
                 f"-Z{min_zoom}",
                 f"-z{max_zoom}",
@@ -736,9 +756,13 @@ def compile_trails_pmtiles(
             }
             pmtiles_bin = find_pmtiles_bin()
             if pmtiles_bin:
-                subprocess.run([pmtiles_bin, "verify", str(out_pmtiles)], check=True, capture_output=True)
+                subprocess.run([pmtiles_bin, "verify", str(tmp_pm)], check=True, capture_output=True)
                 info["pmtiles_verified"] = True
+            os.replace(tmp_pm, out_pmtiles)
             return info
+        except Exception:
+            tmp_pm.unlink(missing_ok=True)
+            raise
         finally:
             import shutil
             shutil.rmtree(tmp_dir, ignore_errors=True)
@@ -750,6 +774,7 @@ def compile_trails_pmtiles(
 
     minx = miny = 180.0
     maxx = maxy = -180.0
+    lon_bins: dict[int, list[float]] = {}
     total_feats = 0
 
     for lname in layer_names:
@@ -781,6 +806,21 @@ def compile_trails_pmtiles(
                 maxx = b[2]
             if b[3] > maxy:
                 maxy = b[3]
+            bw_c = max(-180.0, min(180.0, float(b[0])))
+            be_c = max(-180.0, min(180.0, float(b[2])))
+            if be_c - bw_c < 180.0:
+                mid_lon = 0.5 * (bw_c + be_c)
+                bkey = max(-180, min(179, int(math.floor(mid_lon))))
+                rec = lon_bins.get(bkey)
+                if rec is None:
+                    lon_bins[bkey] = [bw_c, be_c, 1.0, mid_lon]
+                else:
+                    if bw_c < rec[0]:
+                        rec[0] = bw_c
+                    if be_c > rec[1]:
+                        rec[1] = be_c
+                    rec[2] += 1.0
+                    rec[3] += mid_lon
 
             raw_pr = feat.get("properties") or {}
             clean_pr: dict[str, Any] = {}
@@ -966,17 +1006,51 @@ def compile_trails_pmtiles(
             }
             for lname in layer_names
         ]
+        # Compute shortest-arc longitudinal bounds and mainland-weighted center_lon when straddling ±180°
+        hdr_minx, hdr_maxx = minx, maxx
+        center_lon = (minx + maxx) * 0.5
+        if lon_bins:
+            intervals = sorted((float(v[0]), float(v[1])) for v in lon_bins.values())
+            merged: list[list[float]] = [[intervals[0][0], intervals[0][1]]]
+            for iw, ie in intervals[1:]:
+                if iw <= merged[-1][1] + 1e-9:
+                    if ie > merged[-1][1]:
+                        merged[-1][1] = ie
+                else:
+                    merged.append([iw, ie])
+            wrap_gap = (merged[0][0] + 360.0) - merged[-1][1]
+            best_gap = -1.0
+            best_idx = -1
+            for idx in range(len(merged) - 1):
+                gap = merged[idx + 1][0] - merged[idx][1]
+                if gap > best_gap:
+                    best_gap = gap
+                    best_idx = idx
+            if len(merged) > 1 and best_gap > wrap_gap + 1e-9:
+                hdr_minx = max(-179.999, min(179.999, merged[best_idx + 1][0]))
+                hdr_maxx = max(-179.999, min(179.999, merged[best_idx][1]))
+                total_w = 0.0
+                sum_u = 0.0
+                for _bw, _be, cnt, s_mid in lon_bins.values():
+                    if cnt <= 0:
+                        continue
+                    mean_b = s_mid / cnt
+                    u = mean_b if mean_b >= hdr_minx else (mean_b + 360.0)
+                    sum_u += u * cnt
+                    total_w += cnt
+                center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (hdr_minx + hdr_maxx + 360.0)
+                center_lon = ((center_u + 180.0) % 360.0) - 180.0
         header = {
             "tile_type": TileType.MVT,
             "tile_compression": Compression.GZIP,
             "min_zoom": min_zoom,
             "max_zoom": max_zoom,
-            "min_lon_e7": int(round(minx * 1e7)),
+            "min_lon_e7": int(round(hdr_minx * 1e7)),
             "min_lat_e7": int(round(miny * 1e7)),
-            "max_lon_e7": int(round(maxx * 1e7)),
+            "max_lon_e7": int(round(hdr_maxx * 1e7)),
             "max_lat_e7": int(round(maxy * 1e7)),
             "center_zoom": min_zoom,
-            "center_lon_e7": int(round(((minx + maxx) * 0.5) * 1e7)),
+            "center_lon_e7": int(round(center_lon * 1e7)),
             "center_lat_e7": int(round(((miny + maxy) * 0.5) * 1e7)),
         }
         metadata = {
@@ -1003,7 +1077,7 @@ def compile_trails_pmtiles(
         "tiles_written": len(encoded_tiles),
         "min_zoom": min_zoom,
         "max_zoom": max_zoom,
-        "bbox": [round(minx, 6), round(miny, 6), round(maxx, 6), round(maxy, 6)],
+        "bbox": [round(hdr_minx, 6), round(miny, 6), round(hdr_maxx, 6), round(maxy, 6)],
         "layers": layer_names,
         "feature_counts": layer_counts,
         "pmtiles_verified": verified,

@@ -68,7 +68,15 @@ def bboxes_intersect(
     a: tuple[float, float, float, float] | list[float],
     b: tuple[float, float, float, float] | list[float],
 ) -> bool:
-    return a[0] < b[2] and a[2] > b[0] and a[1] < b[3] and a[3] > b[1]
+    if a[0] <= a[2] and b[0] <= b[2] and -180.0 <= a[0] and a[2] <= 180.0 and -180.0 <= b[0] and b[2] <= 180.0:
+        return a[0] < b[2] and a[2] > b[0] and a[1] < b[3] and a[3] > b[1]
+    boxes_a = split_antimeridian_bboxes(a)
+    boxes_b = split_antimeridian_bboxes(b)
+    for pa in boxes_a:
+        for pb in boxes_b:
+            if pa[0] < pb[2] and pa[2] > pb[0] and pa[1] < pb[3] and pa[3] > pb[1]:
+                return True
+    return False
 
 
 def intersect_bboxes(
@@ -181,7 +189,8 @@ def lonlat_to_utm(
     N = a / np.sqrt(1.0 - e2 * sin_phi * sin_phi)
     T = tan_phi * tan_phi
     C = ep2 * cos_phi * cos_phi
-    A = cos_phi * (lam - lon0)
+    dlon = (lam - lon0 + math.pi) % (2.0 * math.pi) - math.pi
+    A = cos_phi * dlon
 
     e4 = e2 * e2
     e6 = e4 * e2
@@ -247,7 +256,8 @@ def lonlat_to_alaska_albers(lon_deg: np.ndarray, lat_deg: np.ndarray) -> tuple[n
     lam = np.radians(lon_deg)
     q = _q_arr(phi)
     rho = a * np.sqrt(np.maximum(0.0, C - n * q)) / n
-    theta = n * (lam - lam0)
+    dlon = (lam - lam0 + math.pi) % (2.0 * math.pi) - math.pi
+    theta = n * dlon
     x = rho * np.sin(theta)
     y = rho0 - rho * np.cos(theta)
     return x, y
@@ -292,7 +302,10 @@ def utm_to_lonlat_scalar(easting: float, northing: float, zone: int, south: bool
         - (1.0 + 2.0 * T1 + C1) * (D ** 3) / 6.0
         + (5.0 - 2.0 * C1 + 28.0 * T1 - 3.0 * C1 * C1 + 8.0 * ep2 + 24.0 * T1 * T1) * (D ** 5) / 120.0
     ) / cos_p
-    return (math.degrees(lon), math.degrees(lat))
+    lon_deg = math.degrees(lon)
+    if lon_deg < -180.0 or lon_deg > 180.0:
+        lon_deg = ((lon_deg + 180.0) % 360.0) - 180.0
+    return (lon_deg, math.degrees(lat))
 
 
 def alaska_albers_to_lonlat_scalar(x: float, y: float) -> tuple[float, float]:
@@ -333,7 +346,10 @@ def alaska_albers_to_lonlat_scalar(x: float, y: float) -> tuple[float, float]:
         if abs(delta) < 1e-11:
             break
     lon = lam0 + theta / n
-    return (math.degrees(lon), math.degrees(phi))
+    lon_deg = math.degrees(lon)
+    if lon_deg < -180.0 or lon_deg > 180.0:
+        lon_deg = ((lon_deg + 180.0) % 360.0) - 180.0
+    return (lon_deg, math.degrees(phi))
 
 
 # ---------------------------------------------------------------------------

@@ -15,6 +15,7 @@ or PNG) at 512x512 pixels to match MapLibre tileSize=512 and engine.html's
 from __future__ import annotations
 
 import io
+import math
 import struct
 from dataclasses import dataclass
 from pathlib import Path
@@ -276,6 +277,7 @@ class DirectTerrariumPMTilesWriter:
         self.max_lat: float = -90.0
         # Track tight bounds per zoom so low overview tiles (e.g. z0/0/0) never blow up header bbox
         self._zoom_bounds: dict[int, list[float]] = {}
+        self._zoom_lon_bins: dict[int, dict[int, list[float]]] = {}
         self.header_summary: dict[str, Any] = {}
 
     def __enter__(self) -> "DirectTerrariumPMTilesWriter":
@@ -324,6 +326,58 @@ class DirectTerrariumPMTilesWriter:
             self.max_lon = e
         if n > self.max_lat:
             self.max_lat = n
+        mid_lon = 0.5 * (w + e)
+        bkey = max(-180, min(179, int(math.floor(mid_lon))))
+        bins = self._zoom_lon_bins.setdefault(z, {})
+        rec = bins.get(bkey)
+        if rec is None:
+            bins[bkey] = [w, e, 1.0, mid_lon]
+        else:
+            if w < rec[0]:
+                rec[0] = w
+            if e > rec[1]:
+                rec[1] = e
+            rec[2] += 1.0
+            rec[3] += mid_lon
+
+    @staticmethod
+    def _compute_shortest_arc_lon(lon_bins: dict[int, list[float]]) -> tuple[float, float, float]:
+        if not lon_bins:
+            return (-180.0, 180.0, 0.0)
+        intervals = sorted((float(v[0]), float(v[1])) for v in lon_bins.values())
+        merged: list[list[float]] = [[intervals[0][0], intervals[0][1]]]
+        for w, e in intervals[1:]:
+            if w <= merged[-1][1] + 1e-9:
+                if e > merged[-1][1]:
+                    merged[-1][1] = e
+            else:
+                merged.append([w, e])
+        wrap_gap = (merged[0][0] + 360.0) - merged[-1][1]
+        best_gap = -1.0
+        best_idx = -1
+        for idx in range(len(merged) - 1):
+            gap = merged[idx + 1][0] - merged[idx][1]
+            if gap > best_gap:
+                best_gap = gap
+                best_idx = idx
+        if len(merged) == 1 or best_gap <= wrap_gap + 1e-9:
+            min_lon = max(-180.0, merged[0][0])
+            max_lon = min(180.0, merged[-1][1])
+            return (min_lon, max_lon, 0.5 * (min_lon + max_lon))
+        min_lon = max(-180.0, merged[best_idx + 1][0])
+        max_lon = min(180.0, merged[best_idx][1])
+        total_w = 0.0
+        sum_u = 0.0
+        for _bw, _be, cnt, s_mid in lon_bins.values():
+            if cnt <= 0:
+                continue
+            mean_b = s_mid / cnt
+            u = mean_b if mean_b >= min_lon else (mean_b + 360.0)
+            sum_u += u * cnt
+            total_w += cnt
+        center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (min_lon + max_lon + 360.0)
+        center_lon = ((center_u + 180.0) % 360.0) - 180.0
+        return (min_lon, max_lon, center_lon)
 
     def write_tile(self, z: int, x: int, y: int, data: bytes) -> None:
         self.write_tile_by_id(zxy_to_tileid(z, x, y), z, x, y, data)
@@ -341,11 +395,15 @@ class DirectTerrariumPMTilesWriter:
 
             # Use tightest geographic bounds from max_zoom tiles (so z0/0/0 never inflates state bbox to world)
             tb = self._zoom_bounds.get(self.max_zoom, [self.min_lon, self.min_lat, self.max_lon, self.max_lat])
-            min_lon = max(-180.0, tb[0])
+            lon_bins = self._zoom_lon_bins.get(self.max_zoom)
+            if lon_bins:
+                min_lon, max_lon, center_lon = self._compute_shortest_arc_lon(lon_bins)
+            else:
+                min_lon = max(-180.0, tb[0])
+                max_lon = min(180.0, tb[2])
+                center_lon = 0.5 * (min_lon + max_lon)
             min_lat = max(-85.0511287, tb[1])
-            max_lon = min(180.0, tb[2])
             max_lat = min(85.0511287, tb[3])
-            center_lon = 0.5 * (min_lon + max_lon)
             center_lat = 0.5 * (min_lat + max_lat)
             center_zoom = self.min_zoom
 

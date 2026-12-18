@@ -22,6 +22,76 @@ from pipeline.orchestrator import r2_sync
 BUCKET = "outland-35state-staging"
 
 
+REGISTRY_PATH = ROOT / "catalog" / "registry_35states.json"
+LIDAR_CATALOG_PATH = ROOT / "catalog" / "sat_lidar_sources.json"
+
+
+def is_lidar_state_complete(
+    st: str,
+    ready_names: set[str],
+    *,
+    registry_path: Path = REGISTRY_PATH,
+    lidar_catalog_path: Path = LIDAR_CATALOG_PATH,
+) -> bool:
+    """Return True only when base terrain AND every planned HD LiDAR block (or its in-bounds z8 split) exist in ready/."""
+    if f"{st}_terrain_z0_12.pmtiles" not in ready_names:
+        return False
+    from pipeline.lidar.engine import plan_state_lidar
+    from pipeline.lidar.geo import bboxes_intersect, parse_block_key, tile_bbox_ll, z7_to_z8_children
+
+    plan = plan_state_lidar(st, registry_path=registry_path, lidar_catalog_path=lidar_catalog_path)
+    blocks = plan.get("blocks") or []
+    if not blocks:
+        return False
+    state_bboxes = [tuple(float(v) for v in b) for b in (plan.get("bboxes") or [])]
+    for blk in blocks:
+        fname = str(blk.get("filename") or "")
+        if fname and fname in ready_names:
+            continue
+        bkey = str(blk.get("blockKey") or "")
+        if not bkey:
+            return False
+        bz, bx, by = parse_block_key(bkey)
+        if bz != 7:
+            return False
+        in_bounds_z8 = [
+            f"{st}_terrain_hd_8-{sx}-{sy}.pmtiles"
+            for _, sx, sy in z7_to_z8_children(bx, by)
+            if not state_bboxes or any(bboxes_intersect(tile_bbox_ll(8, sx, sy), sb) for sb in state_bboxes)
+        ]
+        if not in_bounds_z8 or not all(cfn in ready_names for cfn in in_bounds_z8):
+            return False
+    return True
+
+
+def is_sat_state_complete(
+    st: str,
+    ready_names: set[str],
+    *,
+    registry_path: Path = REGISTRY_PATH,
+) -> bool:
+    """Return True only when sat_base AND every planned non-skipped HD/z17 shard exist in ready/."""
+    if f"{st}_sat_base_z0_13.pmtiles" not in ready_names:
+        return False
+    from pipeline.sat.cog_engine import plan_state_sat
+
+    layers = "hd" if st == "ak" else "hd,z17"
+    plan = plan_state_sat(
+        st,
+        registry_path=registry_path,
+        layers=layers,
+        auto_load_regions_r2=False,
+    )
+    expected = {
+        str(s["filename"])
+        for s in (plan.get("shards") or [])
+        if not s.get("skipped_policy") and s.get("filename")
+    }
+    if not expected:
+        return False
+    return expected.issubset(ready_names)
+
+
 def sync_from_r2(active_jobs: list[dict[str, Any]] | None = None) -> dict[str, Any]:
     cur = ledger.load_ledger()
     cur["staging_target"] = f"r2://{BUCKET}/"
@@ -103,26 +173,18 @@ def sync_from_r2(active_jobs: list[dict[str, Any]] | None = None) -> dict[str, A
             slot["artifacts"] = arts
             if n > 0:
                 slot["updated_at"] = now
-                ready_names = [a.rsplit("/", 1)[-1] for a in arts if "/ready/" in a]
+                ready_set = {a.rsplit("/", 1)[-1] for a in arts if "/ready/" in a}
                 if tr == "core":
                     has_all_core = (
-                        f"{st}_basemap.pmtiles" in ready_names
-                        and f"{st}_public_hunt.pmtiles" in ready_names
-                        and f"{st}_search.db" in ready_names
+                        f"{st}_basemap.pmtiles" in ready_set
+                        and f"{st}_public_hunt.pmtiles" in ready_set
+                        and f"{st}_search.db" in ready_set
                     )
                     slot["status"] = "completed" if has_all_core else "in_progress"
                 elif tr == "lidar":
-                    has_base = f"{st}_terrain_z0_12.pmtiles" in ready_names
-                    has_hd = any(r.startswith(f"{st}_terrain_hd_") for r in ready_names)
-                    slot["status"] = "completed" if (has_base and has_hd) else "in_progress"
+                    slot["status"] = "completed" if is_lidar_state_complete(st, ready_set) else "in_progress"
                 elif tr == "sat":
-                    has_base = f"{st}_sat_base_z0_13.pmtiles" in ready_names
-                    has_hd = any("_z14_16" in r or "_z14_15" in r for r in ready_names)
-                    has_z17 = any("_z17" in r for r in ready_names)
-                    if st == "ak":
-                        slot["status"] = "completed" if (has_base and has_hd) else "in_progress"
-                    else:
-                        slot["status"] = "completed" if (has_base and has_hd and has_z17) else "in_progress"
+                    slot["status"] = "completed" if is_sat_state_complete(st, ready_set) else "in_progress"
 
     if active_jobs is not None:
         cur["active_jobs"] = active_jobs

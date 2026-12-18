@@ -236,6 +236,7 @@ class DirectPMTilesWriter:
         self._bytes_written: int = 0
         self._last_disk_check_bytes: int = 0
         self._zoom_bounds: dict[int, list[float]] = {}
+        self._zoom_lon_bins: dict[int, dict[int, list[float]]] = {}
         self._finalized: bool = False
         self._closed: bool = False
 
@@ -266,15 +267,71 @@ class DirectPMTilesWriter:
         bb = self._zoom_bounds.get(z)
         if bb is None:
             self._zoom_bounds[z] = [w, s, e, n]
-            return
-        if w < bb[0]:
-            bb[0] = w
-        if s < bb[1]:
-            bb[1] = s
-        if e > bb[2]:
-            bb[2] = e
-        if n > bb[3]:
-            bb[3] = n
+        else:
+            if w < bb[0]:
+                bb[0] = w
+            if s < bb[1]:
+                bb[1] = s
+            if e > bb[2]:
+                bb[2] = e
+            if n > bb[3]:
+                bb[3] = n
+        mid_lon = 0.5 * (w + e)
+        bkey = max(-180, min(179, int(math.floor(mid_lon))))
+        bins = self._zoom_lon_bins.setdefault(z, {})
+        rec = bins.get(bkey)
+        if rec is None:
+            bins[bkey] = [w, e, 1.0, mid_lon]
+        else:
+            if w < rec[0]:
+                rec[0] = w
+            if e > rec[1]:
+                rec[1] = e
+            rec[2] += 1.0
+            rec[3] += mid_lon
+
+    @staticmethod
+    def _compute_shortest_arc_lon(lon_bins: dict[int, list[float]]) -> tuple[float, float, float]:
+        """Compute shortest-arc `(min_lon, max_lon, center_lon)` from 1-deg longitude bins."""
+        if not lon_bins:
+            return (-180.0, 180.0, 0.0)
+        intervals = sorted((float(v[0]), float(v[1])) for v in lon_bins.values())
+        merged: list[list[float]] = [[intervals[0][0], intervals[0][1]]]
+        for w, e in intervals[1:]:
+            if w <= merged[-1][1] + 1e-9:
+                if e > merged[-1][1]:
+                    merged[-1][1] = e
+            else:
+                merged.append([w, e])
+
+        wrap_gap = (merged[0][0] + 360.0) - merged[-1][1]
+        best_gap = -1.0
+        best_idx = -1
+        for idx in range(len(merged) - 1):
+            gap = merged[idx + 1][0] - merged[idx][1]
+            if gap > best_gap:
+                best_gap = gap
+                best_idx = idx
+
+        if len(merged) == 1 or best_gap <= wrap_gap + 1e-9:
+            min_lon = max(-180.0, merged[0][0])
+            max_lon = min(180.0, merged[-1][1])
+            return (min_lon, max_lon, 0.5 * (min_lon + max_lon))
+
+        min_lon = max(-180.0, merged[best_idx + 1][0])
+        max_lon = min(180.0, merged[best_idx][1])
+        total_w = 0.0
+        sum_u = 0.0
+        for _bw, _be, cnt, s_mid in lon_bins.values():
+            if cnt <= 0:
+                continue
+            mean_b = s_mid / cnt
+            u = mean_b if mean_b >= min_lon else (mean_b + 360.0)
+            sum_u += u * cnt
+            total_w += cnt
+        center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (min_lon + max_lon + 360.0)
+        center_lon = ((center_u + 180.0) % 360.0) - 180.0
+        return (min_lon, max_lon, center_lon)
 
     def _load_resume_journal(self) -> None:
         """Restore committed super-tiles/tiles from a previous interrupted run."""
@@ -488,14 +545,20 @@ class DirectPMTilesWriter:
         min_zoom = tileid_to_zxy(global_entries[0].tile_id)[0]
         max_zoom = tileid_to_zxy(global_entries[-1].tile_id)[0]
         # Use tight bounds strictly from the highest zoom level present (avoids z0/0/0 inflating header bbox to world!).
-        tight_bb = self._zoom_bounds.get(max_zoom) or self._zoom_bounds.get(min_zoom) or [-180.0, -85.051129, 180.0, 85.051129]
+        target_z = max_zoom if max_zoom in self._zoom_bounds else min_zoom
+        tight_bb = self._zoom_bounds.get(target_z) or [-180.0, -85.051129, 180.0, 85.051129]
+        lon_bins = self._zoom_lon_bins.get(target_z)
+        if lon_bins:
+            arc_min_lon, arc_max_lon, center_lon = self._compute_shortest_arc_lon(lon_bins)
+        else:
+            arc_min_lon, arc_max_lon = tight_bb[0], tight_bb[2]
+            center_lon = (arc_min_lon + arc_max_lon) / 2.0
         bbox = [
-            round(tight_bb[0], 6),
+            round(arc_min_lon, 6),
             round(tight_bb[1], 6),
-            round(tight_bb[2], 6),
+            round(arc_max_lon, 6),
             round(tight_bb[3], 6),
         ]
-        center_lon = (bbox[0] + bbox[2]) / 2.0
         center_lat = (bbox[1] + bbox[3]) / 2.0
 
         meta_obj: dict[str, Any] = dict(metadata or {})

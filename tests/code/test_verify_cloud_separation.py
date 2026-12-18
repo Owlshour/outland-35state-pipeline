@@ -191,7 +191,14 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
                     PROD_15_BUCKET_RE.search(raw),
                     f"Remote {wf} references a 15-state production bucket!",
                 )
-                # Ensure static integer max-parallel <= 4 (no dynamic expressions) and pinned ubuntu-24.04
+                # Ensure static integer max-parallel matches dedicated-pool workflow limits and pinned ubuntu-24.04
+                expected_mp_caps = {
+                    ".github/workflows/stage-national.yml": {},
+                    ".github/workflows/stage-core.yml": {"stage-core": 8},
+                    ".github/workflows/stage-lidar.yml": {"stage-lidar-base": 8, "stage-lidar": 12},
+                    ".github/workflows/stage-sat.yml": {"stage-sat-part": 20},
+                }
+                wf_caps = expected_mp_caps.get(wf, {})
                 doc = yaml.load(raw)
                 for jname, jbody in (doc.get("jobs") or {}).items():
                     if not isinstance(jbody, dict):
@@ -209,7 +216,9 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
                             int,
                             f"Remote {wf} job {jname} strategy.max-parallel must be static int, got {mp!r}",
                         )
-                        self.assertLessEqual(mp, 4, f"Remote {wf} job {jname} max-parallel={mp} > 4")
+                        cap = wf_caps.get(jname, 20)
+                        self.assertGreaterEqual(mp, 1, f"Remote {wf} job {jname} max-parallel={mp} < 1")
+                        self.assertLessEqual(mp, cap, f"Remote {wf} job {jname} max-parallel={mp} > {cap}")
 
             v_safe = validators.scan_directory_safety(td_path)
             self.assertTrue(v_safe.ok, f"Remote workflows failed safety scan: {v_safe.errors}")

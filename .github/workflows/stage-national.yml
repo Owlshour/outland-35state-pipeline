@@ -46,6 +46,7 @@ jobs:
 
       - name: Install System & Python Geospatial Dependencies
         run: |
+          set -euo pipefail
           sudo apt-get update -qq
           sudo apt-get install -y -qq gdal-bin libgdal-dev sqlite3 aria2 zstd build-essential libsqlite3-dev zlib1g-dev curl unzip python3-pip
           python3 -m pip install --break-system-packages --prefer-binary -q \
@@ -57,10 +58,11 @@ jobs:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DRY_RUN: ${{ inputs.dry_run }}
         run: |
           set -euo pipefail
-          PMTILES_URL=$(curl -fsSL -H "User-Agent: Outland35StateBuilder/1.0" -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+          PMTILES_URL=$(curl -fsSL -H "User-Agent: Outland35StateBuilder/1.0" -H "Authorization: Bearer $GITHUB_TOKEN" \
             https://api.github.com/repos/protomaps/go-pmtiles/releases/latest \
             | grep -Eo 'https://[^"]+Linux_x86_64\.tar\.gz' | head -n 1)
           curl -fsSL "$PMTILES_URL" | tar -xz -C /tmp/tools_stage pmtiles

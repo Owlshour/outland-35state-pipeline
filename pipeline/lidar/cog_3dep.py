@@ -497,7 +497,14 @@ class RemoteCOGReader:
         x0, x1 = ox, ox + w * sx
         y0, y1 = oy - h * sy, oy
         if self.is_geographic:
-            self.bbox_4326 = (min(x0, x1), min(y0, y1), max(x0, x1), max(y0, y1))
+            lo_min, lo_max = min(x0, x1), max(x0, x1)
+            la_min, la_max = min(y0, y1), max(y0, y1)
+            if lo_min < -180.0 or lo_max > 180.0:
+                w_norm = ((lo_min + 180.0) % 360.0) - 180.0
+                e_norm = ((lo_max + 180.0) % 360.0) - 180.0
+                self.bbox_4326 = (w_norm, la_min, e_norm, la_max)
+            else:
+                self.bbox_4326 = (lo_min, la_min, lo_max, la_max)
             return
         corners = [(x0, y0), (x1, y0), (x1, y1), (x0, y1)]
         lons, lats = [], []
@@ -511,7 +518,14 @@ class RemoteCOGReader:
             lons.append(lo)
             lats.append(la)
         if lons and lats:
-            self.bbox_4326 = (min(lons), min(lats), max(lons), max(lats))
+            if max(lons) - min(lons) > 180.0:
+                # COG straddles ±180° antimeridian: emit RFC 7946 shortest-arc (w > e) bbox
+                shifted = [lo + 360.0 if lo < 0.0 else lo for lo in lons]
+                w_arc = min(shifted)
+                e_arc = max(shifted) - 360.0
+                self.bbox_4326 = (w_arc, min(lats), e_arc, max(lats))
+            else:
+                self.bbox_4326 = (min(lons), min(lats), max(lons), max(lats))
 
     def select_overview_ifd(self, target_res_m: float) -> tuple[int, CogIfd]:
         """Select coarsest internal overview IFD whose pixel size <= target_res_m * 1.15."""

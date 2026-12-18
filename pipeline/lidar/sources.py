@@ -296,57 +296,80 @@ def query_tnm_cogs(
     priority: int = 1,
     max_items: int = 80,
     timeout: float = 25.0,
+    max_pages: int = 50,
 ) -> list[ElevationSourceItem]:
-    """Query USGS TNM API for direct `prd-tnm` GeoTIFF COGs intersecting bbox."""
+    """Query USGS TNM API for direct `prd-tnm` GeoTIFF COGs intersecting bbox (with offset pagination)."""
     w, s, e, n = bbox
-    params = urllib.parse.urlencode({
-        "datasets": dataset,
-        "bbox": f"{w:.6f},{s:.6f},{e:.6f},{n:.6f}",
-        "prodFormats": "GeoTIFF",
-        "max": str(max_items),
-    })
-    url = f"{TNM_PRODUCTS_API}?{params}"
-    raw = _http_get_bytes(url, timeout=timeout, retries=3)
-    payload = json.loads(raw.decode("utf-8", errors="replace"))
+    page_size = max(1, int(max_items))
+    page_cap = max(1, int(max_pages))
     out: list[ElevationSourceItem] = []
     seen: set[str] = set()
-    for it in payload.get("items") or []:
-        href = str(it.get("downloadURL") or "").strip()
-        if not href or not href.lower().endswith((".tif", ".tiff")):
-            continue
-        if href in seen:
-            continue
-        assert_allowed_source_url(href)
-        seen.add(href)
-        bb = it.get("boundingBox") or {}
+    offset = 0
+
+    for _page in range(page_cap):
+        params_dict: dict[str, str] = {
+            "datasets": dataset,
+            "bbox": f"{w:.6f},{s:.6f},{e:.6f},{n:.6f}",
+            "prodFormats": "GeoTIFF",
+            "max": str(page_size),
+        }
+        if offset > 0:
+            params_dict["offset"] = str(offset)
+        params = urllib.parse.urlencode(params_dict)
+        url = f"{TNM_PRODUCTS_API}?{params}"
+        raw = _http_get_bytes(url, timeout=timeout, retries=3)
+        payload = json.loads(raw.decode("utf-8", errors="replace"))
+        items = payload.get("items") or []
+        total_raw = payload.get("total")
         try:
-            ibbox = (
-                float(bb.get("minX", w)),
-                float(bb.get("minY", s)),
-                float(bb.get("maxX", e)),
-                float(bb.get("maxY", n)),
-            )
+            total_count: int | None = int(total_raw) if total_raw is not None else None
         except (TypeError, ValueError):
-            ibbox = bbox
-        pub_date = str(it.get("publicationDate") or it.get("lastUpdated") or "")
-        out.append(
-            ElevationSourceItem(
-                item_id=str(it.get("sourceId") or Path(urllib.parse.urlparse(href).path).stem),
-                source_kind=source_kind,
-                href=href,
-                bbox=ibbox,
-                resolution_m=resolution_m,
-                crs="EPSG:26900" if source_kind == "tnm_1m_cog" else "EPSG:3338",
-                vertical_datum="NAVD88",
-                vertical_units="meter",
-                priority=priority,
-                extra={
-                    "title": it.get("title"),
-                    "publicationDate": pub_date,
-                    "sizeInBytes": it.get("sizeInBytes"),
-                },
+            total_count = None
+
+        for it in items:
+            href = str(it.get("downloadURL") or "").strip()
+            if not href or not href.lower().endswith((".tif", ".tiff")):
+                continue
+            if href in seen:
+                continue
+            assert_allowed_source_url(href)
+            seen.add(href)
+            bb = it.get("boundingBox") or {}
+            try:
+                ibbox = (
+                    float(bb.get("minX", w)),
+                    float(bb.get("minY", s)),
+                    float(bb.get("maxX", e)),
+                    float(bb.get("maxY", n)),
+                )
+            except (TypeError, ValueError):
+                ibbox = bbox
+            pub_date = str(it.get("publicationDate") or it.get("lastUpdated") or "")
+            out.append(
+                ElevationSourceItem(
+                    item_id=str(it.get("sourceId") or Path(urllib.parse.urlparse(href).path).stem),
+                    source_kind=source_kind,
+                    href=href,
+                    bbox=ibbox,
+                    resolution_m=resolution_m,
+                    crs="EPSG:26900" if source_kind == "tnm_1m_cog" else "EPSG:3338",
+                    vertical_datum="NAVD88",
+                    vertical_units="meter",
+                    priority=priority,
+                    extra={
+                        "title": it.get("title"),
+                        "publicationDate": pub_date,
+                        "sizeInBytes": it.get("sizeInBytes"),
+                    },
+                )
             )
-        )
+
+        offset += len(items)
+        if len(items) < page_size:
+            break
+        if total_count is not None and offset >= total_count:
+            break
+
     # Prefer newest publication date first when overlapping 1m projects exist
     out.sort(key=lambda x: (x.priority, x.resolution_m, -_pub_date_sort_key(x), x.item_id))
     return out

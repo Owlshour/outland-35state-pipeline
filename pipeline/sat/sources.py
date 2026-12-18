@@ -60,7 +60,15 @@ USER_AGENT = "OutlandMaps-35StateSatPipeline/1.0"
 
 
 def bbox_intersects(a: list[float] | tuple[float, ...], b: list[float] | tuple[float, ...]) -> bool:
-    return a[0] < b[2] and a[2] > b[0] and a[1] < b[3] and a[3] > b[1]
+    if a[0] <= a[2] and b[0] <= b[2] and -180.0 <= a[0] and a[2] <= 180.0 and -180.0 <= b[0] and b[2] <= 180.0:
+        return a[0] < b[2] and a[2] > b[0] and a[1] < b[3] and a[3] > b[1]
+    parts_a = split_antimeridian_bbox(a)
+    parts_b = split_antimeridian_bbox(b)
+    for pa in parts_a:
+        for pb in parts_b:
+            if pa[0] < pb[2] and pa[2] > pb[0] and pa[1] < pb[3] and pa[3] > pb[1]:
+                return True
+    return False
 
 
 def split_antimeridian_bbox(bbox: list[float] | tuple[float, ...]) -> list[list[float]]:
@@ -215,18 +223,29 @@ class SasTokenManager:
             if not force and self._is_token_fresh(now):
                 return self._token
 
+            prev_token = self._token
+            prev_fetched_at = self._fetched_at
+            prev_expires_at = self._expires_at
             # Fast path: reuse freshly cached 45-min anonymous NAIP token from R2 (20ms, zero MPC load)
             cached = self._try_load_r2_cache(now)
-            if cached and (not force or cached != self._token):
+            if cached and (not force or cached != prev_token):
                 return cached
+            if force and cached == prev_token:
+                self._token = prev_token
+                self._fetched_at = prev_fetched_at
+                self._expires_at = prev_expires_at
 
             last_err: Exception | None = None
             for attempt in range(30):
                 # Re-check R2 cache on retries in case another runner or feeder just refreshed it!
                 if attempt > 0 and (attempt % 2 == 0):
                     cached = self._try_load_r2_cache(time.time())
-                    if cached:
+                    if cached and (not force or cached != prev_token):
                         return cached
+                    if force and cached == prev_token:
+                        self._token = prev_token
+                        self._fetched_at = prev_fetched_at
+                        self._expires_at = prev_expires_at
                 url = self._fallback_urls[attempt % len(self._fallback_urls)]
                 try:
                     resp = requests.get(
@@ -321,8 +340,12 @@ def _stac_search_pages(
             url = next_link.get("href")
             if next_link.get("method", "GET").upper() == "POST":
                 method = "POST"
-                if isinstance(next_link.get("body"), dict):
-                    cur_body = next_link["body"]
+                next_body = next_link.get("body")
+                if isinstance(next_body, dict):
+                    if next_link.get("merge", True) is False:
+                        cur_body = dict(next_body)
+                    else:
+                        cur_body = {**cur_body, **next_body}
             else:
                 method = "GET"
 

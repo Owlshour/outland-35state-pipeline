@@ -18,6 +18,7 @@ import asyncio
 import datetime
 import itertools
 import json
+import math
 import os
 import shutil
 import sqlite3
@@ -352,6 +353,196 @@ def build_state_regions_geojson(
     return {"path": out_path, "region_defs": region_defs, "feature_count": len(features)}
 
 
+def _compute_shortest_arc_lon_bounds(
+    lon_bins: dict[int, list[float]],
+) -> tuple[float, float, float]:
+    """Compute shortest-arc `(min_lon, max_lon, center_lon)` from 1-deg longitude bins.
+
+    Each bin stores `[min_w, max_e, count, sum_mid]` in `[-180, 180]`.
+    When coverage straddles ±180° (e.g. Alaska + Western Aleutians), returns RFC 7946 /
+    PMTiles v3 antimeridian bounds (`min_lon > 0 > max_lon`) and a tile-weighted
+    `center_lon` over the dominant landmass instead of `[-180, 180]` / `0.0`.
+    """
+    if not lon_bins:
+        return (-180.0, 180.0, 0.0)
+    intervals = sorted((float(v[0]), float(v[1])) for v in lon_bins.values())
+    merged: list[list[float]] = [[intervals[0][0], intervals[0][1]]]
+    for w, e in intervals[1:]:
+        if w <= merged[-1][1] + 1e-9:
+            if e > merged[-1][1]:
+                merged[-1][1] = e
+        else:
+            merged.append([w, e])
+
+    wrap_gap = (merged[0][0] + 360.0) - merged[-1][1]
+    best_gap = -1.0
+    best_idx = -1
+    for idx in range(len(merged) - 1):
+        gap = merged[idx + 1][0] - merged[idx][1]
+        if gap > best_gap:
+            best_gap = gap
+            best_idx = idx
+
+    if len(merged) == 1 or best_gap <= wrap_gap + 1e-9:
+        min_lon = max(-180.0, merged[0][0])
+        max_lon = min(180.0, merged[-1][1])
+        return (min_lon, max_lon, 0.5 * (min_lon + max_lon))
+
+    min_lon = max(-180.0, merged[best_idx + 1][0])
+    max_lon = min(180.0, merged[best_idx][1])
+    total_w = 0.0
+    sum_u = 0.0
+    for _bw, _be, cnt, s_mid in lon_bins.values():
+        if cnt <= 0:
+            continue
+        mean_b = s_mid / cnt
+        u = mean_b if mean_b >= min_lon else (mean_b + 360.0)
+        sum_u += u * cnt
+        total_w += cnt
+    center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (min_lon + max_lon + 360.0)
+    center_lon = ((center_u + 180.0) % 360.0) - 180.0
+    return (min_lon, max_lon, center_lon)
+
+
+def _merge_pmtiles_archives(src_paths: list[Path], out_path: Path) -> None:
+    """Stream-merge multiple Hilbert-sorted PMTiles v3 archives with antimeridian-safe header bounds."""
+    import mmap
+    from pmtiles.reader import Reader, all_tiles
+    from pmtiles.tile import Compression, TileType, zxy_to_tileid
+    from pmtiles.writer import Writer as PMTilesWriter
+
+    fhs = []
+    mmaps = []
+    try:
+        readers = []
+        iters = []
+        first_hdr: dict[str, Any] | None = None
+        first_meta: dict[str, Any] = {}
+        for p in src_paths:
+            fh = p.open("rb")
+            fhs.append(fh)
+            mm = mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ)
+            mmaps.append(mm)
+            src = lambda off, length, _m=mm: _m[off : off + length]
+            rdr = Reader(src)
+            hdr = rdr.header()
+            if first_hdr is None:
+                first_hdr = hdr
+                first_meta = dict(rdr.metadata() or {})
+            readers.append(rdr)
+            iters.append(all_tiles(src))
+
+        assert first_hdr is not None
+        # 2+-way streaming merge ordered strictly by ascending Hilbert tile_id (deduplicating shared tiles)
+        heads: list[tuple[int, int, int, int, bytes] | None] = []
+        for it in iters:
+            try:
+                (z, x, y), data = next(it)
+                heads.append((zxy_to_tileid(z, x, y), z, x, y, data))
+            except StopIteration:
+                heads.append(None)
+
+        min_z = 99
+        max_z = -1
+        zoom_lat: dict[int, list[float]] = {}
+        zoom_lon_bins: dict[int, dict[int, list[float]]] = {}
+
+        def _track_tile(z: int, x: int, y: int) -> None:
+            nonlocal min_z, max_z
+            if z < min_z:
+                min_z = z
+            if z > max_z:
+                max_z = z
+            n_tiles = float(1 << z)
+            w = (x / n_tiles) * 360.0 - 180.0
+            e = ((x + 1) / n_tiles) * 360.0 - 180.0
+            no = math.degrees(math.atan(math.sinh(math.pi * (1.0 - 2.0 * y / n_tiles))))
+            so = math.degrees(math.atan(math.sinh(math.pi * (1.0 - 2.0 * (y + 1) / n_tiles))))
+            lb = zoom_lat.get(z)
+            if lb is None:
+                zoom_lat[z] = [so, no]
+            else:
+                if so < lb[0]:
+                    lb[0] = so
+                if no > lb[1]:
+                    lb[1] = no
+            mid_lon = 0.5 * (w + e)
+            bkey = max(-180, min(179, int(math.floor(mid_lon))))
+            bins = zoom_lon_bins.setdefault(z, {})
+            rec = bins.get(bkey)
+            if rec is None:
+                bins[bkey] = [w, e, 1.0, mid_lon]
+            else:
+                if w < rec[0]:
+                    rec[0] = w
+                if e > rec[1]:
+                    rec[1] = e
+                rec[2] += 1.0
+                rec[3] += mid_lon
+
+        last_tid = -1
+        with out_path.open("wb") as out_fh:
+            writer = PMTilesWriter(out_fh)
+            while True:
+                best_i = -1
+                best_tid = -1
+                for i, item in enumerate(heads):
+                    if item is None:
+                        continue
+                    if best_i == -1 or item[0] < best_tid:
+                        best_i = i
+                        best_tid = item[0]
+                if best_i == -1:
+                    break
+                tid, z, x, y, data = heads[best_i]  # type: ignore[misc]
+                # Advance cursor (and any duplicate cursor with the same tile_id)
+                for i, item in enumerate(heads):
+                    if item is not None and item[0] == tid:
+                        try:
+                            (nz, nx, ny), ndata = next(iters[i])
+                            heads[i] = (zxy_to_tileid(nz, nx, ny), nz, nx, ny, ndata)
+                        except StopIteration:
+                            heads[i] = None
+                if tid <= last_tid:
+                    continue
+                writer.write_tile(tid, data)
+                last_tid = tid
+                _track_tile(z, x, y)
+
+            if max_z < 0:
+                raise RuntimeError("Merged PMTiles archive contained 0 tiles")
+            min_lon, max_lon, center_lon = _compute_shortest_arc_lon_bounds(
+                zoom_lon_bins.get(max_z) or zoom_lon_bins.get(min_z) or {}
+            )
+            min_lat, max_lat = zoom_lat.get(max_z) or zoom_lat.get(min_z) or [-85.051129, 85.051129]
+            center_lat = 0.5 * (min_lat + max_lat)
+            hdr_out = {
+                "tile_type": TileType(first_hdr["tile_type"]),
+                "tile_compression": Compression(first_hdr["tile_compression"]),
+                "min_zoom": min_z,
+                "max_zoom": max_z,
+                "min_lon_e7": int(round(min_lon * 1e7)),
+                "min_lat_e7": int(round(min_lat * 1e7)),
+                "max_lon_e7": int(round(max_lon * 1e7)),
+                "max_lat_e7": int(round(max_lat * 1e7)),
+                "center_zoom": min_z,
+                "center_lon_e7": int(round(center_lon * 1e7)),
+                "center_lat_e7": int(round(center_lat * 1e7)),
+            }
+            writer.finalize(hdr_out, first_meta)
+    finally:
+        for mm in mmaps:
+            try:
+                mm.close()
+            except Exception:
+                pass
+        for fh in fhs:
+            try:
+                fh.close()
+            except Exception:
+                pass
+
+
 def extract_state_basemap(
     state_code: str,
     state_cfg: dict[str, Any],
@@ -397,21 +588,52 @@ def extract_state_basemap(
             out_pmtiles.unlink(missing_ok=True)
 
     tmp_out = out_pmtiles.with_suffix(".pmtiles.tmp")
+    tmp_main = out_pmtiles.with_suffix(".main.pmtiles.tmp")
+    tmp_anti = out_pmtiles.with_suffix(".anti.pmtiles.tmp")
+    antimeridian_bbox = state_cfg.get("antimeridianBbox") if clip_bbox is None else None
     last_err: Exception | None = None
     for attempt in range(1, 4):
         tmp_out.unlink(missing_ok=True)
-        cmd = [pmtiles_bin, "extract", ofm_url, str(tmp_out), f"--download-threads={download_threads}"]
-        if clip_bbox is not None:
-            cmd.append(f"--bbox={clip_bbox[0]},{clip_bbox[1]},{clip_bbox[2]},{clip_bbox[3]}")
-        elif state_poly_path is not None and state_poly_path.exists() and state_code != "ak":
-            cmd.append(f"--region={state_poly_path}")
-        else:
-            w, s, e, n = state_cfg["bbox"]
-            pad = 0.05
-            cmd.append(f"--bbox={max(-179.99, w - pad):.5f},{max(-85.0, s - pad):.5f},{min(179.99, e + pad):.5f},{min(85.0, n + pad):.5f}")
+        tmp_main.unlink(missing_ok=True)
+        tmp_anti.unlink(missing_ok=True)
 
         try:
-            subprocess.run(cmd, check=True, capture_output=True, text=True)
+            if clip_bbox is None and antimeridian_bbox and len(antimeridian_bbox) == 4:
+                # Extract BOTH Western-hemisphere mainland AND Eastern-hemisphere Western Aleutians (+172.35..+179.99)
+                pad = 0.05
+                w, s, e, n = state_cfg["bbox"]
+                aw, as_, ae, an = antimeridian_bbox
+                main_bbox_str = (
+                    f"{max(-179.99, w - pad):.5f},{max(-85.0, s - pad):.5f},"
+                    f"{min(179.99, e + pad):.5f},{min(85.0, n + pad):.5f}"
+                )
+                anti_bbox_str = (
+                    f"{max(-179.99, aw - pad):.5f},{max(-85.0, as_ - pad):.5f},"
+                    f"{min(179.99, ae + pad):.5f},{min(85.0, an + pad):.5f}"
+                )
+                subprocess.run(
+                    [pmtiles_bin, "extract", ofm_url, str(tmp_main), f"--download-threads={download_threads}", f"--bbox={main_bbox_str}"],
+                    check=True, capture_output=True, text=True,
+                )
+                subprocess.run(
+                    [pmtiles_bin, "extract", ofm_url, str(tmp_anti), f"--download-threads={download_threads}", f"--bbox={anti_bbox_str}"],
+                    check=True, capture_output=True, text=True,
+                )
+                _merge_pmtiles_archives([tmp_main, tmp_anti], tmp_out)
+                tmp_main.unlink(missing_ok=True)
+                tmp_anti.unlink(missing_ok=True)
+            else:
+                cmd = [pmtiles_bin, "extract", ofm_url, str(tmp_out), f"--download-threads={download_threads}"]
+                if clip_bbox is not None:
+                    cmd.append(f"--bbox={clip_bbox[0]},{clip_bbox[1]},{clip_bbox[2]},{clip_bbox[3]}")
+                elif state_poly_path is not None and state_poly_path.exists() and state_code != "ak":
+                    cmd.append(f"--region={state_poly_path}")
+                else:
+                    w, s, e, n = state_cfg["bbox"]
+                    pad = 0.05
+                    cmd.append(f"--bbox={max(-179.99, w - pad):.5f},{max(-85.0, s - pad):.5f},{min(179.99, e + pad):.5f},{min(85.0, n + pad):.5f}")
+                subprocess.run(cmd, check=True, capture_output=True, text=True)
+
             subprocess.run([pmtiles_bin, "verify", str(tmp_out)], check=True, capture_output=True, text=True)
             os.replace(tmp_out, out_pmtiles)
             hdr = _parse_pmtiles_header_basic(out_pmtiles)
@@ -426,6 +648,8 @@ def extract_state_basemap(
         except Exception as exc:
             last_err = exc
             tmp_out.unlink(missing_ok=True)
+            tmp_main.unlink(missing_ok=True)
+            tmp_anti.unlink(missing_ok=True)
             if attempt < 3:
                 time.sleep(attempt * 5)
     raise RuntimeError(f"OpenFreeMap basemap extract failed for {state_code}: {last_err}")
@@ -945,7 +1169,16 @@ async def _harvest_public_hunt(
     wildlife_code = derive_wildlife_agency_code(state_code, agency_label)
     unit_label = str(state_cfg.get("unitLabel") or "Unit")
     extra_headers = state_cfg.get("bulkDownloadHeaders")
-    eff_bbox = clip_bbox or tuple(state_cfg["bbox"])
+    # When a state has an antimeridianBbox (Alaska Western Aleutians +172.35..+179.99) and no
+    # caller clip_bbox is active, pass bbox_4=None (plus extra_bboxes) so national layers are not
+    # pre-filtered out east of 180 deg while state_clip_geom includes both hemispheres.
+    has_antimeridian = bool(state_cfg.get("antimeridianBbox")) and clip_bbox is None
+    eff_bbox = None if has_antimeridian else (clip_bbox or tuple(state_cfg["bbox"]))
+    eff_extra_bboxes = (
+        [tuple(state_cfg["bbox"]), tuple(state_cfg["antimeridianBbox"])]
+        if has_antimeridian
+        else None
+    )
 
     layers_data: dict[str, list[dict[str, Any]]] = {k: [] for k in PUBLIC_HUNT_LAYERS}
     provenance_urls: list[str] = []
@@ -1099,7 +1332,7 @@ async def _harvest_public_hunt(
     # 5-8. National-Once Clipped Layers: Wilderness, USFS Trails, USFS MVUM, NIFC Burns
     wild_pq = national_dir / "usfws" / "nwps_wilderness.parquet"
     if wild_pq.exists():
-        for ft in clip_geoparquet_to_geometry(wild_pq, state_clip_geom, bbox_4=eff_bbox):
+        for ft in clip_geoparquet_to_geometry(wild_pq, state_clip_geom, bbox_4=eff_bbox, extra_bboxes=eff_extra_bboxes):
             nf = normalize_wilderness_feature(ft)
             if nf:
                 layers_data["wilderness"].append(nf)
@@ -1110,7 +1343,7 @@ async def _harvest_public_hunt(
 
     trails_pq = national_dir / "usfs" / "edw_trails.parquet"
     if trails_pq.exists():
-        for ft in clip_geoparquet_to_geometry(trails_pq, state_clip_geom, bbox_4=eff_bbox):
+        for ft in clip_geoparquet_to_geometry(trails_pq, state_clip_geom, bbox_4=eff_bbox, extra_bboxes=eff_extra_bboxes):
             nf = normalize_trail_feature(ft)
             if nf:
                 layers_data["usfs_trails"].append(nf)
@@ -1119,7 +1352,7 @@ async def _harvest_public_hunt(
     for mvum_name, default_rt in (("edw_mvum_roads.parquet", "road"), ("edw_mvum_trails.parquet", "trail")):
         mpq = national_dir / "usfs" / mvum_name
         if mpq.exists():
-            for ft in clip_geoparquet_to_geometry(mpq, state_clip_geom, bbox_4=eff_bbox):
+            for ft in clip_geoparquet_to_geometry(mpq, state_clip_geom, bbox_4=eff_bbox, extra_bboxes=eff_extra_bboxes):
                 nf = normalize_mvum_feature(ft, route_type=default_rt)
                 if nf:
                     layers_data["usfs_mvum"].append(nf)
@@ -1127,7 +1360,7 @@ async def _harvest_public_hunt(
 
     burns_pq = national_dir / "nifc" / "fire_perimeters_2000plus.parquet"
     if burns_pq.exists():
-        for ft in clip_geoparquet_to_geometry(burns_pq, state_clip_geom, bbox_4=eff_bbox):
+        for ft in clip_geoparquet_to_geometry(burns_pq, state_clip_geom, bbox_4=eff_bbox, extra_bboxes=eff_extra_bboxes):
             nf = normalize_burn_feature(ft)
             if nf:
                 layers_data["mt_burns"].append(nf)
@@ -1836,21 +2069,32 @@ async def build_state_core_async(
             rec["verificationStatus"] = "verified_r2"
             rec["verifiedAtUtc"] = _utc_now_iso()
 
-    sm_path.write_text(json.dumps(staging_manifest, indent=2), encoding="utf-8")
-    dm_path.write_text(json.dumps(dropin_manifest, indent=2), encoding="utf-8")
-    cs_body = ("\n".join(checksum_lines) + "\n") if checksum_lines else "# no verified ready artifacts yet\n"
-    cs_path.write_text(cs_body, encoding="utf-8")
-
     if config.upload_r2:
         from pipeline.orchestrator import r2_sync
 
-        for lp, rk in [
-            (sm_path, f"states/{st}/staging_manifest.json"),
-            (dm_path, f"states/{st}/manifest.dropin.json"),
-            (cs_path, f"states/{st}/checksums.sha256"),
-        ]:
-            validate_staging_target(STAGING_BUCKET, rk)
-            r2_sync.upload_file(lp, rk, verify_pmtiles=False, delete_local=False)
+        # Delegate R2 manifest publishing to r2_sync.publish_state_manifests so existing live
+        # trailsRec, prospect, refreshOffer, regions (hdFiles/lidarFiles/ultraZ17Files), and
+        # tiersStatus (lidar/sat_hd/sat_z17) are NEVER overwritten from scratch.
+        pub = r2_sync.publish_state_manifests(
+            st,
+            state_cfg,
+            core_staging_metadata=staging_manifest,
+            regions_geojson_path=(regions_path if regions_path.exists() else None),
+            dry_run=False,
+        )
+        staging_manifest = pub["staging_manifest"]
+        dropin_manifest = pub["dropin_manifest"]
+        cs_body = pub.get("checksums_text") or (
+            ("\n".join(checksum_lines) + "\n") if checksum_lines else "# no verified ready artifacts yet\n"
+        )
+        sm_path.write_text(json.dumps(staging_manifest, indent=2), encoding="utf-8")
+        dm_path.write_text(json.dumps(dropin_manifest, indent=2), encoding="utf-8")
+        cs_path.write_text(cs_body, encoding="utf-8")
+    else:
+        sm_path.write_text(json.dumps(staging_manifest, indent=2), encoding="utf-8")
+        dm_path.write_text(json.dumps(dropin_manifest, indent=2), encoding="utf-8")
+        cs_body = ("\n".join(checksum_lines) + "\n") if checksum_lines else "# no verified ready artifacts yet\n"
+        cs_path.write_text(cs_body, encoding="utf-8")
 
     if config.cleanup_temp and qa_passed and state_work.exists():
         shutil.rmtree(state_work, ignore_errors=True)

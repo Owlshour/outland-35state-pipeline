@@ -357,10 +357,11 @@ def build_vector_pmtiles_python(
             for z in range(min_zoom, max_zoom + 1):
                 for t in mercantile.tiles(bw, bs, be, bn, zooms=[z]):
                     tile_coords.add((t.z, t.x, t.y))
-                if len(tile_coords) > max_tiles_budget:
-                    break
-            if len(tile_coords) > max_tiles_budget:
-                break
+                    if len(tile_coords) > max_tiles_budget:
+                        raise RuntimeError(
+                            f"Pure-Python vector tiler exceeded max_tiles_budget ({max_tiles_budget}) "
+                            f"for {out_pmtiles.name} (layer={lname}, zoom={z}); refusing silent truncation"
+                        )
 
     # If feature set is completely empty (e.g. unavailable-parcel stub), emit 1 minimal valid tile
     if not tile_coords:
@@ -481,9 +482,11 @@ def compile_parcels_pmtiles(
 
     tippe = find_tippecanoe_bin()
     if tippe and feature_count > 0:
+        tmp_out = out_pmtiles.with_suffix(".pmtiles.tmp")
+        tmp_out.unlink(missing_ok=True)
         cmd = [
             tippe,
-            "-o", str(out_pmtiles),
+            "-o", str(tmp_out),
             "--force",
             "-l", "parcels",
             f"-Z{min_zoom}",
@@ -496,13 +499,25 @@ def compile_parcels_pmtiles(
             "--read-parallel",
             str(parcels_geojsonl),
         ]
-        subprocess.run(cmd, check=True)
+        try:
+            subprocess.run(cmd, check=True)
+            pmtiles_bin = find_pmtiles_bin()
+            verified = False
+            if pmtiles_bin:
+                subprocess.run([pmtiles_bin, "verify", str(tmp_out)], check=True, capture_output=True)
+                verified = True
+            os.replace(tmp_out, out_pmtiles)
+        except Exception:
+            tmp_out.unlink(missing_ok=True)
+            raise
         info = {
             "backend": "tippecanoe",
             "min_zoom": min_zoom,
             "max_zoom": max_zoom,
             "layers": ["parcels"],
+            "pmtiles_verified": verified,
         }
+        return info
     else:
         info = build_vector_pmtiles_python(
             {"parcels": parcels_geojsonl},
@@ -537,9 +552,11 @@ def compile_public_hunt_pmtiles(
 
     tippe = find_tippecanoe_bin()
     if tippe:
+        tmp_out = out_pmtiles.with_suffix(".pmtiles.tmp")
+        tmp_out.unlink(missing_ok=True)
         cmd = [
             tippe,
-            "-o", str(out_pmtiles),
+            "-o", str(tmp_out),
             "--force",
             f"-Z{min_zoom}",
             f"-z{max_zoom}",
@@ -548,13 +565,25 @@ def compile_public_hunt_pmtiles(
         ]
         for lname, lpath in layer_paths.items():
             cmd.append(f"-L{lname}:{lpath}")
-        subprocess.run(cmd, check=True)
+        try:
+            subprocess.run(cmd, check=True)
+            pmtiles_bin = find_pmtiles_bin()
+            verified = False
+            if pmtiles_bin:
+                subprocess.run([pmtiles_bin, "verify", str(tmp_out)], check=True, capture_output=True)
+                verified = True
+            os.replace(tmp_out, out_pmtiles)
+        except Exception:
+            tmp_out.unlink(missing_ok=True)
+            raise
         info = {
             "backend": "tippecanoe",
             "min_zoom": min_zoom,
             "max_zoom": max_zoom,
             "layers": list(layer_paths.keys()),
+            "pmtiles_verified": verified,
         }
+        return info
     else:
         info = build_vector_pmtiles_python(
             layer_paths,

@@ -695,13 +695,15 @@
         "id": "r3",
         "title": "Full Corridor — Bay Area, Sacramento & North Sierra (3A + 3B)",
         "subtitle": "Optional 1-tap combined bundle: San Francisco, Sacramento, Tahoe & Stanislaus NFs",
-        "bbox": [-123.8591, 37.2, -117.7, 39.5]
+        "bbox": [-123.8591, 37.2, -117.7, 39.5],
+        "legacy": true
       },
       {
         "id": "r5",
         "title": "Full Corridor — Southern Sierra, Owens Valley & Mojave (5A + 5B)",
         "subtitle": "Optional 1-tap combined bundle: Bishop, Sequoia, Inyo, Death Valley & Mojave",
-        "bbox": [-119.0, 34.4, -114.2142, 37.2]
+        "bbox": [-119.0, 34.4, -114.2142, 37.2],
+        "legacy": true
       }
     ],
     "seedPlaces": [
@@ -5210,13 +5212,15 @@
         "id": "r3",
         "title": "Full Region — Rolling Plains & Big Country (3A + 3B)",
         "subtitle": "Optional 1-tap combined bundle: Abilene, Wichita Falls, San Angelo, Midland & Matador WMA",
-        "bbox": [-102.3, 30.8, -97.9, 34.6]
+        "bbox": [-102.3, 30.8, -97.9, 34.6],
+        "legacy": true
       },
       {
         "id": "r6",
         "title": "Full Region — Hill Country & Edwards Plateau (6A + 6B)",
         "subtitle": "Optional 1-tap combined bundle: Austin, San Antonio, Kerrville, Del Rio & Edwards Plateau",
-        "bbox": [-101.7, 29.2, -95.9, 31.5]
+        "bbox": [-101.7, 29.2, -95.9, 31.5],
+        "legacy": true
       }
     ],
     "seedPlaces": [

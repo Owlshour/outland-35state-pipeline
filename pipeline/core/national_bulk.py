@@ -1171,6 +1171,7 @@ def clip_geoparquet_to_geometry(
     clip_geom,
     *,
     bbox_4: tuple[float, float, float, float] | None = None,
+    extra_bboxes: list[tuple[float, float, float, float]] | None = None,
 ) -> list[dict[str, Any]]:
     """Fast bbox + prepared-geometry spatial filter over a normalized national GeoParquet."""
     if not parquet_path.exists():
@@ -1179,14 +1180,20 @@ def clip_geoparquet_to_geometry(
     if not feats:
         return []
     prepared = prep(clip_geom)
-    b = bbox_4 or clip_geom.bounds
-    bw, bs, be, bn = b
+    if extra_bboxes:
+        filter_boxes = [tuple(float(v) for v in bb) for bb in extra_bboxes if len(bb) == 4]
+    else:
+        b = bbox_4 or clip_geom.bounds
+        filter_boxes = [(float(b[0]), float(b[1]), float(b[2]), float(b[3]))]
     kept: list[dict[str, Any]] = []
     for f in feats:
         try:
             shp = shape(f["geometry"])
             sb = shp.bounds
-            if sb[2] < bw or sb[0] > be or sb[3] < bs or sb[1] > bn:
+            if not any(
+                not (sb[2] < bw or sb[0] > be or sb[3] < bs or sb[1] > bn)
+                for (bw, bs, be, bn) in filter_boxes
+            ):
                 continue
             if prepared.intersects(shp):
                 kept.append(f)

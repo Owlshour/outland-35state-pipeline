@@ -164,6 +164,7 @@ def load_state_regions(
                     "bbox": [float(v) for v in r["bbox"]],
                     "geom": None,
                     "polygon_clipped": False,
+                    "legacy": bool(r.get("legacy", False)),
                 }
 
     if regions_geojson and Path(regions_geojson).exists():
@@ -209,6 +210,7 @@ def load_state_regions(
                 "bbox": bbox,
                 "geom": geom,
                 "polygon_clipped": geom is not None,
+                "legacy": bool(props.get("legacy", reg_entries.get(rid, {}).get("legacy", False))),
             }
             prev = by_id.get(rid)
             if prev is None or priority >= prev[0]:
@@ -1138,36 +1140,38 @@ class _SpatialCogIndex:
         self._cell = cell_deg
         self._grid: dict[tuple[int, int], list[CogAsset]] = {}
         for cog in cogs:
-            w, s, e, n = cog.bbox
-            gx1, gx2 = int(math.floor(w / cell_deg)), int(math.floor(e / cell_deg))
-            gy1, gy2 = int(math.floor(s / cell_deg)), int(math.floor(n / cell_deg))
-            for gx in range(gx1, gx2 + 1):
-                for gy in range(gy1, gy2 + 1):
-                    self._grid.setdefault((gx, gy), []).append(cog)
+            for w, s, e, n in split_antimeridian_bbox(cog.bbox):
+                gx1, gx2 = int(math.floor(w / cell_deg)), int(math.floor(e / cell_deg))
+                gy1, gy2 = int(math.floor(s / cell_deg)), int(math.floor(n / cell_deg))
+                for gx in range(gx1, gx2 + 1):
+                    for gy in range(gy1, gy2 + 1):
+                        self._grid.setdefault((gx, gy), []).append(cog)
 
     def query(self, bbox_ll: tuple[float, float, float, float]) -> list[CogAsset]:
-        w, s, e, n = bbox_ll
-        gx1, gx2 = int(math.floor(w / self._cell)), int(math.floor(e / self._cell))
-        gy1, gy2 = int(math.floor(s / self._cell)), int(math.floor(n / self._cell))
+        q_boxes = split_antimeridian_bbox(bbox_ll)
         seen: set[str] = set()
         hits: list[CogAsset] = []
-        for gx in range(gx1, gx2 + 1):
-            for gy in range(gy1, gy2 + 1):
-                for c in self._grid.get((gx, gy), ()):
-                    if c.id not in seen and bbox_intersects(bbox_ll, c.bbox):
-                        seen.add(c.id)
-                        hits.append(c)
+        for qw, qs, qe, qn in q_boxes:
+            gx1, gx2 = int(math.floor(qw / self._cell)), int(math.floor(qe / self._cell))
+            gy1, gy2 = int(math.floor(qs / self._cell)), int(math.floor(qn / self._cell))
+            for gx in range(gx1, gx2 + 1):
+                for gy in range(gy1, gy2 + 1):
+                    for c in self._grid.get((gx, gy), ()):
+                        if c.id not in seen and bbox_intersects(bbox_ll, c.bbox):
+                            seen.add(c.id)
+                            hits.append(c)
         # Prefer lowest cloud score (for S2), newest year (for NAIP), finest GSD, and HIGHEST
         # overlap area with this super-tile so full-coverage quads always run BEFORE 300m edge collars!
-        tw = max(1e-9, e - w)
-        th = max(1e-9, n - s)
-        tile_area = tw * th
+        tile_area = sum(max(1e-9, qb[2] - qb[0]) * max(1e-9, qb[3] - qb[1]) for qb in q_boxes)
 
         def _overlap_frac(c: CogAsset) -> float:
-            cw, cs, ce, cn = c.bbox
-            ow = max(0.0, min(e, ce) - max(w, cw))
-            oh = max(0.0, min(n, cn) - max(s, cs))
-            return (ow * oh) / tile_area
+            ov = 0.0
+            for cw, cs, ce, cn in split_antimeridian_bbox(c.bbox):
+                for qw, qs, qe, qn in q_boxes:
+                    ow = max(0.0, min(qe, ce) - max(qw, cw))
+                    oh = max(0.0, min(qn, cn) - max(qs, cs))
+                    ov += ow * oh
+            return ov / tile_area
 
         hits.sort(key=lambda c: (c.cloud_cover, -c.year, c.gsd, -round(_overlap_frac(c), 3), c.id))
         return hits
@@ -1652,6 +1656,8 @@ def plan_state_sat(
     regional_layers = [l for l in parsed_layers if l in ("hd", "z17")]
     if regional_layers:
         for reg in regions:
+            if reg.get("legacy"):
+                continue
             rid = reg["id"]
             r_bbox = reg["bbox"]
             r_geom = reg["geom"]

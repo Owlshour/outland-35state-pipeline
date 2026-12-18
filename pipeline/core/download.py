@@ -16,6 +16,7 @@ from __future__ import annotations
 import asyncio
 import hashlib
 import os
+import re
 import shutil
 import subprocess
 import time
@@ -237,14 +238,17 @@ async def _download_single_stream(
     min_free_gb: float,
     max_retries: int,
     timeout_sec: float,
+    remote_len: int | None = None,
     poll_202_max: int = 18,
 ) -> int:
     """Single-connection streaming download with HTTP 202 polling, 403 UA fallback, and disk guard."""
     last_err: Exception | None = None
     extra_ua_override: str | None = None
     polls_202 = 0
+    error_attempts = 0
+    restarted_from_zero = False
 
-    for attempt in range(max_retries + poll_202_max):
+    while True:
         try:
             await _pace_host(url)
             existing = part_path.stat().st_size if part_path.exists() else 0
@@ -264,23 +268,38 @@ async def _download_single_stream(
                 allow_redirects=True,
                 timeout=aiohttp.ClientTimeout(total=None, sock_connect=30, sock_read=timeout_sec),
             ) as resp:
-                # ArcGIS Hub v1 cache-warm HTTP 202 polling
-                if resp.status == 202 and polls_202 < poll_202_max:
-                    polls_202 += 1
-                    await asyncio.sleep(4.0)
-                    continue
+                # ArcGIS Hub v1 cache-warm HTTP 202 polling (tracked independently of network errors)
+                if resp.status == 202:
+                    if polls_202 < poll_202_max:
+                        polls_202 += 1
+                        await asyncio.sleep(4.0)
+                        continue
+                    raise RuntimeError(f"HTTP 202 cache-warm timed out after {polls_202} polls for {url}")
                 if resp.status == 403 and extra_ua_override is None:
                     # CloudFront / WAF browser UA fallback (e.g., TxGIO)
                     extra_ua_override = BROWSER_USER_AGENT
                     continue
                 if resp.status == 429:
-                    ra = resp.headers.get("Retry-After")
-                    wait_s = float(ra) if ra and ra.isdigit() else min(30.0, 3.0 * (attempt + 1))
-                    await asyncio.sleep(wait_s)
+                    error_attempts += 1
                     last_err = RuntimeError("HTTP 429 rate limited")
+                    if error_attempts >= max_retries:
+                        break
+                    ra = resp.headers.get("Retry-After")
+                    wait_s = float(ra) if ra and ra.isdigit() else min(30.0, 3.0 * error_attempts)
+                    await asyncio.sleep(wait_s)
                     continue
                 if resp.status == 416 and existing > 0:
-                    return existing
+                    if remote_len is not None and existing == remote_len and not restarted_from_zero:
+                        cr = str(resp.headers.get("Content-Range") or "").strip()
+                        m_cr = re.search(r"/(\d+)\Z", cr)
+                        if not m_cr or int(m_cr.group(1)) == remote_len:
+                            return existing
+                    # Stale, unknown-length, or mismatched .part file: discard and restart from byte 0
+                    part_path.unlink(missing_ok=True)
+                    if not restarted_from_zero:
+                        restarted_from_zero = True
+                        continue
+                    raise RuntimeError(f"HTTP 416 persisted after restarting from byte 0 for {url}")
                 if resp.status == 200 and mode == "ab":
                     mode = "wb"
                     existing = 0
@@ -310,8 +329,9 @@ async def _download_single_stream(
             raise
         except Exception as exc:
             last_err = exc
-            if attempt + 1 < max_retries:
-                await asyncio.sleep(min(20.0, (2 ** min(attempt, 5)) * 1.2))
+            error_attempts += 1
+            if error_attempts < max_retries:
+                await asyncio.sleep(min(20.0, (2 ** min(error_attempts - 1, 5)) * 1.2))
             else:
                 break
     raise RuntimeError(f"Stream download failed for {url}: {last_err}")
@@ -383,8 +403,19 @@ async def download_file_async(
         )
 
         # Optional fast-path: aria2c CLI (ONLY when Range is confirmed safe and allowed!)
+        method: str | None = None
         aria2_bin = shutil.which("aria2c") if (prefer_aria2 and not avoid_range and connections > 1) else None
-        if aria2_bin and supports_ranges and remote_len and remote_len >= min_multipart_bytes:
+        extra_non_ua_headers = [
+            (k, v)
+            for k, v in req_headers.items()
+            if k.lower() != "user-agent"
+        ]
+        headers_safe_for_aria2 = all(
+            "\r" not in k and "\n" not in k and "\r" not in v and "\n" not in v
+            for k, v in extra_non_ua_headers
+        )
+        if aria2_bin and headers_safe_for_aria2 and supports_ranges and remote_len and remote_len >= min_multipart_bytes:
+            aria2_tmp = dest.with_suffix(dest.suffix + ".aria2tmp")
             cmd = [
                 aria2_bin,
                 "--continue=true",
@@ -396,73 +427,90 @@ async def download_file_async(
                 "--max-tries=5",
                 "--retry-wait=2",
                 f"--user-agent={req_headers['User-Agent']}",
-                "--dir", str(dest.parent),
-                "--out", dest.name,
-                url,
             ]
+            for hk, hv in extra_non_ua_headers:
+                cmd.append(f"--header={hk}: {hv}")
+            cmd.extend(["--dir", str(aria2_tmp.parent), "--out", aria2_tmp.name, url])
             proc = await asyncio.to_thread(subprocess.run, cmd, check=False, capture_output=True, text=True)
-            if proc.returncode == 0 and dest.exists() and dest.stat().st_size > 0:
-                sz = dest.stat().st_size
-                sha = compute_sha256(dest)
-                elapsed = max(0.001, time.monotonic() - t0)
-                return DownloadResult(
-                    url=url, dest=dest, size_bytes=sz, sha256=sha,
-                    elapsed_sec=elapsed, throughput_mb_s=(sz / (1024 * 1024)) / elapsed,
-                    resumed=False, method="aria2c",
-                )
-
-        part_path = dest.with_suffix(dest.suffix + ".part")
-        try:
-            if (
-                not avoid_range
-                and supports_ranges
-                and remote_len
-                and remote_len >= min_multipart_bytes
-                and connections > 1
-            ):
-                with part_path.open("wb") as fh:
-                    fh.truncate(remote_len)
-
-                ranges: list[tuple[int, int]] = []
-                pos = 0
-                while pos < remote_len:
-                    end = min(remote_len - 1, pos + chunk_bytes - 1)
-                    ranges.append((pos, end))
-                    pos = end + 1
-
-                sem = asyncio.Semaphore(connections)
-
-                async def worker(r_start: int, r_end: int) -> None:
-                    async with sem:
-                        if get_free_disk_gb(dest.parent) < min_free_gb:
-                            part_path.unlink(missing_ok=True)
-                            raise DiskSpaceGuardError(f"Free space fell below {min_free_gb} GiB during range download")
-                        await _download_range_chunk(
-                            session, url, part_path, r_start, r_end,
-                            max_retries=max_retries, timeout_sec=timeout_sec,
-                        )
-
-                await asyncio.gather(*(worker(s, e) for s, e in ranges))
-                method = f"aiohttp-range-{connections}x"
+            if proc.returncode == 0 and aria2_tmp.exists() and aria2_tmp.stat().st_size > 0:
+                os.replace(aria2_tmp, dest)
+                method = "aria2c"
             else:
-                await _download_single_stream(
-                    session,
-                    url,
-                    part_path,
-                    supports_ranges=supports_ranges,
-                    avoid_range=avoid_range,
-                    min_free_gb=min_free_gb,
-                    max_retries=max_retries,
-                    timeout_sec=timeout_sec,
-                )
-                method = "aiohttp-stream-norange" if avoid_range else "aiohttp-stream"
+                aria2_tmp.unlink(missing_ok=True)
+                aria2_ctrl = Path(str(aria2_tmp) + ".aria2")
+                aria2_ctrl.unlink(missing_ok=True)
 
-            assert_disk_space(dest.parent, min_free_gb=min_free_gb, context=f"post-download {dest.name}")
-            os.replace(part_path, dest)
-        except Exception:
-            if part_path.exists() and (avoid_range or get_free_disk_gb(dest.parent) < min_free_gb):
-                part_path.unlink(missing_ok=True)
-            raise
+        if method is None:
+            part_path = dest.with_suffix(dest.suffix + ".part")
+            mp_part_path = dest.with_suffix(dest.suffix + ".mp.part")
+            used_multipart = False
+            try:
+                if (
+                    not avoid_range
+                    and supports_ranges
+                    and remote_len
+                    and remote_len >= min_multipart_bytes
+                    and connections > 1
+                ):
+                    used_multipart = True
+                    try:
+                        with mp_part_path.open("wb") as fh:
+                            fh.truncate(remote_len)
+
+                        ranges: list[tuple[int, int]] = []
+                        pos = 0
+                        while pos < remote_len:
+                            end = min(remote_len - 1, pos + chunk_bytes - 1)
+                            ranges.append((pos, end))
+                            pos = end + 1
+
+                        sem = asyncio.Semaphore(connections)
+
+                        async def worker(r_start: int, r_end: int) -> None:
+                            async with sem:
+                                if get_free_disk_gb(dest.parent) < min_free_gb:
+                                    mp_part_path.unlink(missing_ok=True)
+                                    raise DiskSpaceGuardError(
+                                        f"Free space fell below {min_free_gb} GiB during range download"
+                                    )
+                                await _download_range_chunk(
+                                    session, url, mp_part_path, r_start, r_end,
+                                    max_retries=max_retries, timeout_sec=timeout_sec,
+                                )
+
+                        await asyncio.gather(*(worker(s, e) for s, e in ranges))
+                        assert_disk_space(dest.parent, min_free_gb=min_free_gb, context=f"post-download {dest.name}")
+                        os.replace(mp_part_path, dest)
+                        method = f"aiohttp-range-{connections}x"
+                    except DiskSpaceGuardError:
+                        mp_part_path.unlink(missing_ok=True)
+                        raise
+                    except BaseException:
+                        # ALWAYS remove pre-allocated zero-filled multipart file before falling back or raising
+                        mp_part_path.unlink(missing_ok=True)
+                        part_path.unlink(missing_ok=True)
+                        raise
+                else:
+                    await _download_single_stream(
+                        session,
+                        url,
+                        part_path,
+                        supports_ranges=supports_ranges,
+                        avoid_range=avoid_range,
+                        min_free_gb=min_free_gb,
+                        max_retries=max_retries,
+                        timeout_sec=timeout_sec,
+                        remote_len=remote_len,
+                    )
+                    assert_disk_space(dest.parent, min_free_gb=min_free_gb, context=f"post-download {dest.name}")
+                    os.replace(part_path, dest)
+                    method = "aiohttp-stream-norange" if avoid_range else "aiohttp-stream"
+            except Exception:
+                if used_multipart:
+                    mp_part_path.unlink(missing_ok=True)
+                if part_path.exists() and (avoid_range or get_free_disk_gb(dest.parent) < min_free_gb):
+                    part_path.unlink(missing_ok=True)
+                raise
 
     sz = dest.stat().st_size
     if sz == 0:

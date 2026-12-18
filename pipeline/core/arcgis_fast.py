@@ -353,7 +353,16 @@ async def harvest_arcgis_layer_async(
                                         continue
                                 got_lines.append(json.dumps(ft, separators=(",", ":")) + "\n")
 
-                            if len(feats) < max_rec or max_seen <= cur_oid:
+                            exceeded = False
+                            if isinstance(raw, dict):
+                                exceeded = bool(
+                                    raw.get("exceededTransferLimit")
+                                    or (
+                                        isinstance(raw.get("properties"), dict)
+                                        and raw["properties"].get("exceededTransferLimit")
+                                    )
+                                )
+                            if (len(feats) < max_rec and not exceeded) or max_seen <= cur_oid:
                                 break
                             cur_oid = max_seen
 
