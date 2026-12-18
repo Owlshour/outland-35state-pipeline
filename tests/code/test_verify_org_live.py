@@ -56,6 +56,10 @@ def _gh_json(args: list[str], *, check: bool = True) -> Any:
 
 
 class TestDedicatedOrgLiveCutover(unittest.TestCase):
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_01_org_remote_tree_hygiene(self) -> None:
         repo = _gh_json(["repo", "view", ORG_REPO, "--json", "nameWithOwner,isPrivate,defaultBranchRef"])
         self.assertEqual(repo["nameWithOwner"], ORG_REPO)
@@ -82,6 +86,10 @@ class TestDedicatedOrgLiveCutover(unittest.TestCase):
                 bad.append(f"oversized: {p}")
         self.assertEqual(bad, [], f"Hygiene violations on {ORG_REPO}: {bad}")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_02_org_remote_workflows_max_parallel_8(self) -> None:
         from ruamel.yaml import YAML
 
@@ -117,6 +125,10 @@ class TestDedicatedOrgLiveCutover(unittest.TestCase):
             vs = validators.scan_directory_safety(td_path)
             self.assertTrue(vs.ok and not vs.warnings, f"Remote workflows safety: {vs.errors} {vs.warnings}")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_03_org_secrets_staging_only(self) -> None:
         secrets = _gh_json(["secret", "list", "-R", ORG_REPO, "--json", "name"]) or []
         names = {str(s["name"]) for s in secrets}

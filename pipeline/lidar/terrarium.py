@@ -364,20 +364,21 @@ class DirectTerrariumPMTilesWriter:
             min_lon = max(-180.0, merged[0][0])
             max_lon = min(180.0, merged[-1][1])
             return (min_lon, max_lon, 0.5 * (min_lon + max_lon))
-        min_lon = max(-180.0, merged[best_idx + 1][0])
-        max_lon = min(180.0, merged[best_idx][1])
+        arc_min_lon = max(-180.0, merged[best_idx + 1][0])
+        arc_max_lon = min(180.0, merged[best_idx][1])
         total_w = 0.0
         sum_u = 0.0
         for _bw, _be, cnt, s_mid in lon_bins.values():
             if cnt <= 0:
                 continue
             mean_b = s_mid / cnt
-            u = mean_b if mean_b >= min_lon else (mean_b + 360.0)
+            u = mean_b if mean_b >= arc_min_lon else (mean_b + 360.0)
             sum_u += u * cnt
             total_w += cnt
-        center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (min_lon + max_lon + 360.0)
+        center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (arc_min_lon + arc_max_lon + 360.0)
         center_lon = ((center_u + 180.0) % 360.0) - 180.0
-        return (min_lon, max_lon, center_lon)
+        # PMTiles v3 / go-pmtiles verify requires min_lon_e7 < max_lon_e7 (positive area)
+        return (-180.0, 180.0, center_lon)
 
     def write_tile(self, z: int, x: int, y: int, data: bytes) -> None:
         self.write_tile_by_id(zxy_to_tileid(z, x, y), z, x, y, data)

@@ -62,7 +62,12 @@ if str(REPO_ROOT) not in sys.path:
 from pipeline.core.config import find_pmtiles_bin
 from pipeline.core.schema import GOV_KEYWORDS
 from pipeline.core.vector_tiler import _encode_mvt_value, _encode_varint, _pb_bytes, _pb_packed_uint32, _pb_varint
-from pipeline.orchestrator.r2_sync import STAGING_BUCKET, compute_sha256, load_r2_credentials
+from pipeline.orchestrator.r2_sync import (
+    STAGING_BUCKET,
+    _is_precondition_failed_exc,
+    compute_sha256,
+    load_r2_credentials,
+)
 from pipeline.trails_rec.common_trails import PROD_15_STATES, STATE_NAMES as ALL_STATE_NAMES
 from tests.code import validators as V
 
@@ -1440,6 +1445,9 @@ def upload_r2_pmtiles_and_patch_manifest(
     local_pmtiles: Path,
     *,
     dry_run: bool = False,
+    verify_cdn: bool = True,
+    client=None,
+    max_cas_retries: int = 5,
 ) -> dict[str, Any]:
     st = state_code.lower()
     cfg = r2_coords_for_state(st)
@@ -1450,31 +1458,37 @@ def upload_r2_pmtiles_and_patch_manifest(
 
     new_size = local_pmtiles.stat().st_size
     new_sha = compute_sha256(local_pmtiles)
-    s3 = make_s3_client()
+    s3 = client or make_s3_client()
 
-    # Read current live manifest first
-    orig_manifest_bytes = s3.get_object(Bucket=bucket, Key=manifest_key)["Body"].read()
-    orig_manifest = json.loads(orig_manifest_bytes.decode("utf-8"))
-    new_manifest = copy.deepcopy(orig_manifest)
+    def _patch_manifest(orig_manifest: dict[str, Any]) -> tuple[dict[str, Any], Any, Any]:
+        new_manifest = copy.deepcopy(orig_manifest)
+        core_files = new_manifest.get("core", {}).get("files", [])
+        matched = [f for f in core_files if f.get("name") == fname]
+        if len(matched) != 1:
+            raise RuntimeError(
+                f"[{st.upper()}] Expected exactly 1 '{fname}' entry in manifest core.files, found {len(matched)}"
+            )
+        o_size = matched[0].get("sizeBytes")
+        o_sha = matched[0].get("sha256")
+        matched[0]["sizeBytes"] = int(new_size)
+        matched[0]["sha256"] = new_sha
 
-    core_files = new_manifest.get("core", {}).get("files", [])
-    matched = [f for f in core_files if f.get("name") == fname]
-    if len(matched) != 1:
-        raise RuntimeError(f"[{st.upper()}] Expected exactly 1 '{fname}' entry in manifest core.files, found {len(matched)}")
-    old_size = matched[0].get("sizeBytes")
-    old_sha = matched[0].get("sha256")
-    matched[0]["sizeBytes"] = int(new_size)
-    matched[0]["sha256"] = new_sha
+        # Strict preservation assertions: ZERO lost keys/files/regions/trailsRec/prospect!
+        assert set(new_manifest.keys()) == set(orig_manifest.keys()), "Top-level manifest keys changed!"
+        for k, v in orig_manifest.items():
+            if k != "core":
+                assert new_manifest.get(k) == v, f"Manifest key {k!r} mutated!"
+        assert len(new_manifest["core"]["files"]) == len(orig_manifest["core"]["files"]), "core.files length changed!"
+        for a, b in zip(orig_manifest["core"]["files"], new_manifest["core"]["files"]):
+            assert a.get("name") == b.get("name"), "core.files order/names mutated!"
+            if a.get("name") != fname:
+                assert a == b, f"Unrelated core file mutated: {a.get('name')}"
+        return new_manifest, o_size, o_sha
 
-    # Strict preservation assertions: ZERO lost keys/files/regions/trailsRec!
-    assert set(new_manifest.keys()) == set(orig_manifest.keys()), "Top-level manifest keys changed!"
-    assert new_manifest.get("regions") == orig_manifest.get("regions"), "Manifest regions mutated!"
-    assert new_manifest.get("trailsRec") == orig_manifest.get("trailsRec"), "Manifest trailsRec mutated!"
-    assert len(new_manifest["core"]["files"]) == len(orig_manifest["core"]["files"]), "core.files length changed!"
-    for a, b in zip(orig_manifest["core"]["files"], new_manifest["core"]["files"]):
-        assert a.get("name") == b.get("name"), "core.files order/names mutated!"
-        if a.get("name") != fname:
-            assert a == b, f"Unrelated core file mutated: {a.get('name')}"
+    # Read & validate current live manifest first (fail-fast before uploading large PMTiles)
+    init_resp = s3.get_object(Bucket=bucket, Key=manifest_key)
+    orig_manifest = json.loads(init_resp["Body"].read().decode("utf-8"))
+    _, old_size, old_sha = _patch_manifest(orig_manifest)
 
     if dry_run:
         return {
@@ -1501,29 +1515,48 @@ def upload_r2_pmtiles_and_patch_manifest(
     if int(head["ContentLength"]) != new_size:
         raise RuntimeError(f"R2 HEAD ContentLength mismatch: {head['ContentLength']} != {new_size}")
 
-    # 2. Atomically upload patched manifest
-    payload = (json.dumps(new_manifest, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
-    s3.put_object(
-        Bucket=bucket,
-        Key=manifest_key,
-        Body=payload,
-        ContentType="application/json; charset=utf-8",
-        Metadata={"sha256": hashlib.sha256(payload).hexdigest()},
-    )
+    # 2. Atomically upload patched manifest using conditional If-Match ETag CAS + bounded 412 retry
+    cas_attempts = max(1, max_cas_retries)
+    for cas_attempt in range(cas_attempts):
+        resp = s3.get_object(Bucket=bucket, Key=manifest_key)
+        raw_etag = resp.get("ETag") if isinstance(resp, dict) else None
+        etag = raw_etag.strip() if isinstance(raw_etag, str) and raw_etag.strip() else None
+        cur_manifest = json.loads(resp["Body"].read().decode("utf-8"))
+        new_manifest, _, _ = _patch_manifest(cur_manifest)
+        payload = (json.dumps(new_manifest, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+        put_kw: dict[str, Any] = {
+            "Bucket": bucket,
+            "Key": manifest_key,
+            "Body": payload,
+            "ContentType": "application/json; charset=utf-8",
+            "Metadata": {"sha256": hashlib.sha256(payload).hexdigest()},
+        }
+        if etag:
+            put_kw["IfMatch"] = etag
+        try:
+            s3.put_object(**put_kw)
+            break
+        except Exception as exc:
+            if _is_precondition_failed_exc(exc) and cas_attempt + 1 < cas_attempts:
+                time.sleep(0.25 * (cas_attempt + 1))
+                continue
+            raise
 
     # 3. Verify live HTTPS manifest + live HTTPS HEAD Content-Length == sizeBytes!
-    r_man = requests.get(cfg["live_manifest_url"], headers={"Cache-Control": "no-cache"}, timeout=20)
-    r_man.raise_for_status()
-    live_man = r_man.json()
-    live_entry = [f for f in live_man["core"]["files"] if f.get("name") == fname][0]
-    if int(live_entry["sizeBytes"]) != new_size or live_entry["sha256"] != new_sha:
-        raise RuntimeError(f"Live manifest mismatch: {live_entry} vs expected size={new_size} sha={new_sha}")
+    live_cl: int | None = None
+    if verify_cdn:
+        r_man = requests.get(cfg["live_manifest_url"], headers={"Cache-Control": "no-cache"}, timeout=20)
+        r_man.raise_for_status()
+        live_man = r_man.json()
+        live_entry = [f for f in live_man["core"]["files"] if f.get("name") == fname][0]
+        if int(live_entry["sizeBytes"]) != new_size or live_entry["sha256"] != new_sha:
+            raise RuntimeError(f"Live manifest mismatch: {live_entry} vs expected size={new_size} sha={new_sha}")
 
-    r_head = requests.head(cfg["live_parcels_url"], headers={"Cache-Control": "no-cache"}, timeout=20)
-    r_head.raise_for_status()
-    live_cl = int(r_head.headers["Content-Length"])
-    if live_cl != new_size:
-        raise RuntimeError(f"Live HTTPS HEAD Content-Length mismatch: {live_cl} != {new_size}")
+        r_head = requests.head(cfg["live_parcels_url"], headers={"Cache-Control": "no-cache"}, timeout=20)
+        r_head.raise_for_status()
+        live_cl = int(r_head.headers["Content-Length"])
+        if live_cl != new_size:
+            raise RuntimeError(f"Live HTTPS HEAD Content-Length mismatch: {live_cl} != {new_size}")
 
     return {
         "bucket": bucket,
@@ -1534,7 +1567,7 @@ def upload_r2_pmtiles_and_patch_manifest(
         "old_sha": old_sha,
         "new_sha": new_sha,
         "live_head_cl": live_cl,
-        "live_manifest_verified": True,
+        "live_manifest_verified": bool(verify_cdn),
     }
 
 

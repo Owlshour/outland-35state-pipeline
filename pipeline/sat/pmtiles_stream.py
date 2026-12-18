@@ -292,7 +292,11 @@ class DirectPMTilesWriter:
 
     @staticmethod
     def _compute_shortest_arc_lon(lon_bins: dict[int, list[float]]) -> tuple[float, float, float]:
-        """Compute shortest-arc `(min_lon, max_lon, center_lon)` from 1-deg longitude bins."""
+        """Compute PMTiles-valid `(min_lon, max_lon, center_lon)` from 1-deg longitude bins.
+
+        When tiles straddle ±180°, emits `(-180.0, 180.0)` so `min_lon_e7 < max_lon_e7`
+        passes `go-pmtiles verify`, while keeping mainland-weighted `center_lon`.
+        """
         if not lon_bins:
             return (-180.0, 180.0, 0.0)
         intervals = sorted((float(v[0]), float(v[1])) for v in lon_bins.values())
@@ -318,20 +322,20 @@ class DirectPMTilesWriter:
             max_lon = min(180.0, merged[-1][1])
             return (min_lon, max_lon, 0.5 * (min_lon + max_lon))
 
-        min_lon = max(-180.0, merged[best_idx + 1][0])
-        max_lon = min(180.0, merged[best_idx][1])
+        arc_min_lon = max(-180.0, merged[best_idx + 1][0])
+        arc_max_lon = min(180.0, merged[best_idx][1])
         total_w = 0.0
         sum_u = 0.0
         for _bw, _be, cnt, s_mid in lon_bins.values():
             if cnt <= 0:
                 continue
             mean_b = s_mid / cnt
-            u = mean_b if mean_b >= min_lon else (mean_b + 360.0)
+            u = mean_b if mean_b >= arc_min_lon else (mean_b + 360.0)
             sum_u += u * cnt
             total_w += cnt
-        center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (min_lon + max_lon + 360.0)
+        center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (arc_min_lon + arc_max_lon + 360.0)
         center_lon = ((center_u + 180.0) % 360.0) - 180.0
-        return (min_lon, max_lon, center_lon)
+        return (-180.0, 180.0, center_lon)
 
     def _load_resume_journal(self) -> None:
         """Restore committed super-tiles/tiles from a previous interrupted run."""

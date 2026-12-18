@@ -27,6 +27,7 @@ import re
 import shutil
 import sys
 import tempfile
+import time
 from pathlib import Path
 from typing import Any
 
@@ -734,7 +735,7 @@ def cmd_publish_manifest(args: argparse.Namespace) -> int:
     s3 = r2_sync.create_r2_client()
 
     manifest_key = f"states/{st}/manifest.dropin.json"
-    existing = r2_sync.read_json_object(manifest_key, client=s3)
+    existing, manifest_etag = r2_sync.read_json_object_with_etag(manifest_key, client=s3)
     if not existing:
         raise RuntimeError(f"Missing live {manifest_key}")
 
@@ -785,7 +786,26 @@ def cmd_publish_manifest(args: argparse.Namespace) -> int:
     else:
         print(f"Preserving existing pre-split manifest backup at {backup_key}", flush=True)
 
-    r2_sync.upload_json(updated, manifest_key, client=s3)
+    cas_attempts = 5
+    for cas_attempt in range(cas_attempts):
+        if cas_attempt > 0:
+            existing, manifest_etag = r2_sync.read_json_object_with_etag(manifest_key, client=s3)
+            if not existing:
+                raise RuntimeError(f"Missing live {manifest_key} on CAS retry {cas_attempt}")
+            updated = build_updated_manifest(
+                state=st,
+                existing_manifest=existing,
+                ready_file_index=ready_index,
+                spec=spec,
+            )
+        try:
+            r2_sync.upload_json(updated, manifest_key, client=s3, if_match=manifest_etag)
+            break
+        except Exception as exc:
+            if r2_sync._is_precondition_failed_exc(exc) and cas_attempt + 1 < cas_attempts:
+                time.sleep(0.25 * (cas_attempt + 1))
+                continue
+            raise
     print(f"PUBLISHED {manifest_key} cleanly!", flush=True)
     return 0
 

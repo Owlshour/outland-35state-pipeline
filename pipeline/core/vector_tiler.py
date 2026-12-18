@@ -482,7 +482,8 @@ def compile_parcels_pmtiles(
 
     tippe = find_tippecanoe_bin()
     if tippe and feature_count > 0:
-        tmp_out = out_pmtiles.with_suffix(".pmtiles.tmp")
+        # Tippecanoe selects PMTiles v3 output strictly when `-o` ends in `.pmtiles` (`pmtiles_has_suffix`).
+        tmp_out = out_pmtiles.with_name(f".{out_pmtiles.stem}.tmp.pmtiles")
         tmp_out.unlink(missing_ok=True)
         cmd = [
             tippe,
@@ -552,7 +553,8 @@ def compile_public_hunt_pmtiles(
 
     tippe = find_tippecanoe_bin()
     if tippe:
-        tmp_out = out_pmtiles.with_suffix(".pmtiles.tmp")
+        # Tippecanoe selects PMTiles v3 output strictly when `-o` ends in `.pmtiles` (`pmtiles_has_suffix`).
+        tmp_out = out_pmtiles.with_name(f".{out_pmtiles.stem}.tmp.pmtiles")
         tmp_out.unlink(missing_ok=True)
         cmd = [
             tippe,

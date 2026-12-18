@@ -173,6 +173,10 @@ async def probe_url(
     return None, False, None
 
 
+class _RangeUnsupportedError(RuntimeError):
+    """Raised when an HTTP server ignores Range (e.g. HTTP 200 for start > 0) or sends a mismatched Content-Range."""
+
+
 async def _download_range_chunk(
     session: aiohttp.ClientSession,
     url: str,
@@ -202,7 +206,18 @@ async def _download_range_chunk(
                     await asyncio.sleep(wait_s)
                     last_err = RuntimeError("HTTP 429 rate limited")
                     continue
-                if resp.status not in (200, 206):
+                if resp.status == 200:
+                    if start > 0:
+                        raise _RangeUnsupportedError(
+                            f"Server returned HTTP 200 instead of 206 for Range bytes={start}-{end}"
+                        )
+                elif resp.status == 206:
+                    cr = (resp.headers.get("Content-Range") or "").strip()
+                    if not cr.lower().startswith(f"bytes {start}-"):
+                        raise _RangeUnsupportedError(
+                            f"Mismatched Content-Range {cr!r} for Range bytes={start}-{end}"
+                        )
+                else:
                     raise RuntimeError(f"HTTP {resp.status} for Range {start}-{end}")
                 written = 0
                 with part_path.open("r+b") as fh:
@@ -221,6 +236,8 @@ async def _download_range_chunk(
                 if written != expected:
                     raise RuntimeError(f"Short range read: got {written}, expected {expected}")
                 return written
+        except _RangeUnsupportedError:
+            raise
         except Exception as exc:
             last_err = exc
             if attempt + 1 < max_retries:
@@ -478,10 +495,37 @@ async def download_file_async(
                                     max_retries=max_retries, timeout_sec=timeout_sec,
                                 )
 
-                        await asyncio.gather(*(worker(s, e) for s, e in ranges))
+                        tasks = [asyncio.create_task(worker(s, e)) for s, e in ranges]
+                        try:
+                            await asyncio.gather(*tasks)
+                        except BaseException:
+                            for t in tasks:
+                                if not t.done():
+                                    t.cancel()
+                            await asyncio.gather(*tasks, return_exceptions=True)
+                            raise
                         assert_disk_space(dest.parent, min_free_gb=min_free_gb, context=f"post-download {dest.name}")
                         os.replace(mp_part_path, dest)
                         method = f"aiohttp-range-{connections}x"
+                    except _RangeUnsupportedError:
+                        # Server ignored Range or returned mismatched Content-Range; clean up pre-allocated file
+                        # and fall back to single-stream download without Range headers!
+                        mp_part_path.unlink(missing_ok=True)
+                        part_path.unlink(missing_ok=True)
+                        await _download_single_stream(
+                            session,
+                            url,
+                            part_path,
+                            supports_ranges=False,
+                            avoid_range=True,
+                            min_free_gb=min_free_gb,
+                            max_retries=max_retries,
+                            timeout_sec=timeout_sec,
+                            remote_len=remote_len,
+                        )
+                        assert_disk_space(dest.parent, min_free_gb=min_free_gb, context=f"post-download {dest.name}")
+                        os.replace(part_path, dest)
+                        method = "aiohttp-stream-range-fallback"
                     except DiskSpaceGuardError:
                         mp_part_path.unlink(missing_ok=True)
                         raise

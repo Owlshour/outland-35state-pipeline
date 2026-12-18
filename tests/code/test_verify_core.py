@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -517,6 +518,10 @@ class TestEngCoreContractAndBugChecks(unittest.TestCase):
 
 
 class TestEngCoreLiveSmoke(unittest.TestCase):
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_live_de_core_micro_smoke_and_independent_validation(self):
         """Real E2E micro-smoke test: fetch-national (openfreemap,tiger,gnis) + build-state DE small bbox."""
         with tempfile.TemporaryDirectory() as td:

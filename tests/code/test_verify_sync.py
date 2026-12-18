@@ -649,6 +649,10 @@ class TestEngSyncR2AndOrchestratorLogic(unittest.TestCase):
                 f"Expected sat status 'completed' after skipped_existing hd + completed z17, got {data['states']['tx']['sat']}",
             )
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_live_r2_tmp_roundtrip(self):
         """Live smoke test against outland-35state-staging/tmp/ (upload, HEAD, exists, download, delete)."""
         key = "tmp/verify_code_r2_smoke_test.bin"

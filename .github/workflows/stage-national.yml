@@ -64,7 +64,8 @@ jobs:
           set -euo pipefail
           PMTILES_URL=$(curl -fsSL -H "User-Agent: Outland35StateBuilder/1.0" -H "Authorization: Bearer $GITHUB_TOKEN" \
             https://api.github.com/repos/protomaps/go-pmtiles/releases/latest \
-            | grep -Eo 'https://[^"]+Linux_x86_64\.tar\.gz' | head -n 1)
+            | grep -Eo 'https://[^"]+Linux_x86_64\.tar\.gz' | sed -n '1p')
+          test -n "$PMTILES_URL"
           curl -fsSL "$PMTILES_URL" | tar -xz -C /tmp/tools_stage pmtiles
           chmod +x /tmp/tools_stage/pmtiles
           sudo cp /tmp/tools_stage/pmtiles /usr/local/bin/pmtiles

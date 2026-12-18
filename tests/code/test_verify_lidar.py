@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import sys
 import tempfile
 import unittest
@@ -173,6 +174,10 @@ class TestEngLidarConcurrencyAndResumeBugs(unittest.TestCase):
 
 
 class TestEngLidarLiveSmoke(unittest.TestCase):
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_live_ri_base_and_resume(self):
         """Live Mapterhorn RI build-base + independent VP8L/Terrarium/schema verification + resume skip."""
         with tempfile.TemporaryDirectory() as td:
@@ -206,6 +211,10 @@ class TestEngLidarLiveSmoke(unittest.TestCase):
             res2 = engine.build_terrain_base("ri", out_dir=td_p, download_threads=16, resume=True)
             self.assertEqual(res2["status"], "skipped_existing")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_live_vt_prd_tnm_1m_cog_and_benchmark_fairness(self):
         """Live USGS prd-tnm 1m/10m COG build on Vermont default bbox + benchmark fairness audit."""
         vt_bbox = (-72.62, 44.24, -72.57, 44.28)

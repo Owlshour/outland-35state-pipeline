@@ -353,7 +353,7 @@ class TestSplitRegionPmtiles(unittest.TestCase):
         fake_s3.head_object.side_effect = ConnectionError("R2 unavailable")
         pub_ns = argparse.Namespace(state="ca", dry_run=True)
         with mock.patch.object(srp.r2_sync, "create_r2_client", return_value=fake_s3), \
-             mock.patch.object(srp.r2_sync, "read_json_object", return_value=base_existing), \
+             mock.patch.object(srp.r2_sync, "read_json_object_with_etag", return_value=(base_existing, '"etag-1"')), \
              mock.patch.object(srp.r2_sync, "list_objects", return_value=[{"key": "states/ca/ready/ca_basemap.pmtiles", "name": "ca_basemap.pmtiles", "size_bytes": 100}]), \
              mock.patch("time.sleep"):
             with self.assertRaises(RuntimeError):

@@ -125,6 +125,10 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
         free_gib = usage.free / (1024**3)
         self.assertGreaterEqual(free_gib, 15.0, f"Local C: free space {free_gib:.2f} GiB < 15.0 GiB hard floor!")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_02_remote_repo_exists_and_tree_is_clean(self) -> None:
         repo = _gh_json(["repo", "view", NEW_REPO, "--json", "name,owner,isPrivate,defaultBranchRef,url"])
         self.assertIsNotNone(repo)
@@ -166,6 +170,10 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
         missing_wfs = expected_wfs - set(paths)
         self.assertEqual(missing_wfs, set(), f"Missing remote workflows: {missing_wfs}")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_03_remote_workflows_live_validation(self) -> None:
         from ruamel.yaml import YAML
 
@@ -224,6 +232,10 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
             self.assertTrue(v_safe.ok, f"Remote workflows failed safety scan: {v_safe.errors}")
             self.assertEqual(v_safe.warnings, [], f"Remote workflows safety warnings: {v_safe.warnings}")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_04_secrets_and_variables_isolation(self) -> None:
         secrets = _gh_json(["secret", "list", "-R", NEW_REPO, "--json", "name"]) or []
         names = {str(s["name"]) for s in secrets}
@@ -248,6 +260,10 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
                 )
             self.assertIsNone(PROD_15_BUCKET_RE.search(vv), f"Variable {vn} references a prod bucket!")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_05_runner_headroom_and_zero_interference(self) -> None:
         # Count active (in_progress + queued) jobs across ALL existing repos + new repo!
         active_by_repo: dict[str, int] = {}
@@ -288,6 +304,10 @@ class TestCloudRepoSeparationAndHygiene(unittest.TestCase):
                 f"have {existing_active_jobs} active jobs! active_by_repo={active_by_repo}",
             )
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_06_green_ubuntu_runs_and_public_log_secret_audit(self) -> None:
         runs = _gh_json(
             ["run", "list", "-R", NEW_REPO, "--limit", "30", "--json", "databaseId,status,conclusion,workflowName,url"],

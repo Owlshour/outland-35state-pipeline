@@ -20,6 +20,7 @@ import progress_ledger as ledger
 from pipeline.orchestrator import r2_sync
 
 BUCKET = "outland-35state-staging"
+STAGING_LIST_PREFIXES: tuple[str, ...] = ("national/", "states/", "checkpoints/", "benchmarks/")
 
 
 REGISTRY_PATH = ROOT / "catalog" / "registry_35states.json"
@@ -96,7 +97,9 @@ def sync_from_r2(active_jobs: list[dict[str, Any]] | None = None) -> dict[str, A
     cur = ledger.load_ledger()
     cur["staging_target"] = f"r2://{BUCKET}/"
 
-    objs = r2_sync.list_objects("")
+    objs: list[dict[str, Any]] = []
+    for prefix in STAGING_LIST_PREFIXES:
+        objs.extend(r2_sync.list_objects(prefix))
     now = datetime.now(timezone.utc).isoformat()
 
     # Reset dynamic buckets from ground-truth R2 listing while preserving notes/running states

@@ -132,7 +132,8 @@ jobs:
             sudo apt-get install -y -qq build-essential libsqlite3-dev zlib1g-dev
             PMTILES_URL=$(curl -fsSL -H "User-Agent: Outland35StateBuilder/1.0" -H "Authorization: Bearer $GITHUB_TOKEN" \
               https://api.github.com/repos/protomaps/go-pmtiles/releases/latest \
-              | grep -Eo 'https://[^"]+Linux_x86_64\.tar\.gz' | head -n 1)
+              | grep -Eo 'https://[^"]+Linux_x86_64\.tar\.gz' | sed -n '1p')
+            test -n "$PMTILES_URL"
             curl -fsSL "$PMTILES_URL" | sudo tar -xz -C /usr/local/bin pmtiles
             sudo chmod +x /usr/local/bin/pmtiles
             git clone --depth 1 https://github.com/felt/tippecanoe.git /tmp/tippecanoe_src

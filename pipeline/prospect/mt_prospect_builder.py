@@ -2855,33 +2855,55 @@ def publish_mt_prospect_to_r2(
     coverage: dict[str, int],
     *,
     verify_cdn: bool = True,
+    client=None,
+    max_cas_retries: int = 5,
 ) -> dict[str, Any]:
-    s3 = r2_sync.create_r2_client()
+    s3 = client or r2_sync.create_r2_client()
     pm_meta = upload_to_state_r2(pmtiles_path, "mt", verify_pmtiles=True, delete_local=False, client=s3)
     db_meta = upload_to_state_r2(search_db_path, "mt", verify_pmtiles=False, delete_local=False, client=s3)
     print(f"[r2] Uploaded {pm_meta['name']} ({pm_meta['sizeBytes']:,} B) & {db_meta['name']} ({db_meta['sizeBytes']:,} B)")
 
     bucket, _ = r2_target_for_state("mt", pmtiles_path.name)
     manifest_key = "manifest.json"
-    raw_manifest = s3.get_object(Bucket=bucket, Key=manifest_key)["Body"].read().decode("utf-8")
-    manifest = json.loads(raw_manifest)
-    manifest["prospect"] = {
-        "version": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
-        "coverage": coverage,
-        "files": [
-            {"name": pm_meta["name"], "sizeBytes": pm_meta["sizeBytes"], "sha256": pm_meta["sha256"]},
-            {"name": db_meta["name"], "sizeBytes": db_meta["sizeBytes"], "sha256": db_meta["sha256"]},
-        ],
-    }
-    manifest_bytes = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
-    m_sha = hashlib.sha256(manifest_bytes).hexdigest()
-    s3.put_object(
-        Bucket=bucket,
-        Key=manifest_key,
-        Body=manifest_bytes,
-        ContentType="application/json; charset=utf-8",
-        Metadata={"sha256": m_sha},
-    )
+    m_sha = ""
+    cas_attempts = max(1, max_cas_retries)
+    for cas_attempt in range(cas_attempts):
+        resp = s3.get_object(Bucket=bucket, Key=manifest_key)
+        raw_etag = resp.get("ETag") if isinstance(resp, dict) else None
+        etag = raw_etag.strip() if isinstance(raw_etag, str) and raw_etag.strip() else None
+        raw_manifest = resp["Body"].read().decode("utf-8")
+        orig_manifest = json.loads(raw_manifest)
+        manifest = json.loads(raw_manifest)
+        manifest["prospect"] = {
+            "version": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
+            "coverage": coverage,
+            "files": [
+                {"name": pm_meta["name"], "sizeBytes": pm_meta["sizeBytes"], "sha256": pm_meta["sha256"]},
+                {"name": db_meta["name"], "sizeBytes": db_meta["sizeBytes"], "sha256": db_meta["sha256"]},
+            ],
+        }
+        for k, v in orig_manifest.items():
+            if k != "prospect" and manifest.get(k) != v:
+                raise RuntimeError(f"Manifest preservation failure on mt: key {k!r} mutated!")
+        manifest_bytes = (json.dumps(manifest, indent=2) + "\n").encode("utf-8")
+        m_sha = hashlib.sha256(manifest_bytes).hexdigest()
+        put_kw: dict[str, Any] = {
+            "Bucket": bucket,
+            "Key": manifest_key,
+            "Body": manifest_bytes,
+            "ContentType": "application/json; charset=utf-8",
+            "Metadata": {"sha256": m_sha},
+        }
+        if etag:
+            put_kw["IfMatch"] = etag
+        try:
+            s3.put_object(**put_kw)
+            break
+        except Exception as exc:
+            if r2_sync._is_precondition_failed_exc(exc) and cas_attempt + 1 < cas_attempts:
+                time.sleep(0.25 * (cas_attempt + 1))
+                continue
+            raise
     print(f"[r2] Updated r2://{bucket}/{manifest_key} with prospect section (sha256={m_sha[:16]}...)")
 
     if verify_cdn:

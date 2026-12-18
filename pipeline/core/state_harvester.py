@@ -356,12 +356,13 @@ def build_state_regions_geojson(
 def _compute_shortest_arc_lon_bounds(
     lon_bins: dict[int, list[float]],
 ) -> tuple[float, float, float]:
-    """Compute shortest-arc `(min_lon, max_lon, center_lon)` from 1-deg longitude bins.
+    """Compute PMTiles-valid `(min_lon, max_lon, center_lon)` from 1-deg longitude bins.
 
     Each bin stores `[min_w, max_e, count, sum_mid]` in `[-180, 180]`.
-    When coverage straddles ±180° (e.g. Alaska + Western Aleutians), returns RFC 7946 /
-    PMTiles v3 antimeridian bounds (`min_lon > 0 > max_lon`) and a tile-weighted
-    `center_lon` over the dominant landmass instead of `[-180, 180]` / `0.0`.
+    When coverage straddles ±180° (e.g. Alaska + Western Aleutians), computes a
+    tile-weighted `center_lon` over the dominant landmass (e.g. ~-152° instead of 0°)
+    while emitting `(-180.0, 180.0)` for header bounds so `min_lon_e7 < max_lon_e7`
+    passes `go-pmtiles verify` (which rejects `min_lon_e7 > max_lon_e7` with area <= 0).
     """
     if not lon_bins:
         return (-180.0, 180.0, 0.0)
@@ -388,20 +389,20 @@ def _compute_shortest_arc_lon_bounds(
         max_lon = min(180.0, merged[-1][1])
         return (min_lon, max_lon, 0.5 * (min_lon + max_lon))
 
-    min_lon = max(-180.0, merged[best_idx + 1][0])
-    max_lon = min(180.0, merged[best_idx][1])
+    arc_min_lon = max(-180.0, merged[best_idx + 1][0])
+    arc_max_lon = min(180.0, merged[best_idx][1])
     total_w = 0.0
     sum_u = 0.0
     for _bw, _be, cnt, s_mid in lon_bins.values():
         if cnt <= 0:
             continue
         mean_b = s_mid / cnt
-        u = mean_b if mean_b >= min_lon else (mean_b + 360.0)
+        u = mean_b if mean_b >= arc_min_lon else (mean_b + 360.0)
         sum_u += u * cnt
         total_w += cnt
-    center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (min_lon + max_lon + 360.0)
+    center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (arc_min_lon + arc_max_lon + 360.0)
     center_lon = ((center_u + 180.0) % 360.0) - 180.0
-    return (min_lon, max_lon, center_lon)
+    return (-180.0, 180.0, center_lon)
 
 
 def _merge_pmtiles_archives(src_paths: list[Path], out_path: Path) -> None:
@@ -1411,7 +1412,7 @@ async def _harvest_public_hunt(
         compile_info = compile_public_hunt_pmtiles(
             temp_layer_paths,
             out_pmtiles,
-            fallback_bbox=list(eff_bbox),
+            fallback_bbox=list(eff_bbox or state_cfg["bbox"]),
             min_free_gb=min_free_gb,
         )
 

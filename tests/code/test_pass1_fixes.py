@@ -577,9 +577,16 @@ class TestPass1P1Fixes(unittest.TestCase):
                 finally:
                     mm.close()
             self.assertEqual(len(tiles), 4)
-            self.assertGreater(hdr["min_lon_e7"] / 1e7, 160.0)
-            self.assertLess(hdr["max_lon_e7"] / 1e7, -135.0)
+            # PMTiles header bounds MUST satisfy min_lon_e7 < max_lon_e7 (-180..180 for antimeridian)
+            # while keeping mainland-weighted center_lon (~-150 deg, not 0 deg Greenwich)
+            self.assertEqual(hdr["min_lon_e7"], -1800000000)
+            self.assertEqual(hdr["max_lon_e7"], 1800000000)
+            self.assertLess(hdr["min_lon_e7"], hdr["max_lon_e7"])
             self.assertLess(hdr["center_lon_e7"] / 1e7, -140.0)
+            pmtiles_bin = vector_tiler.find_pmtiles_bin()
+            if pmtiles_bin:
+                proc = subprocess.run([pmtiles_bin, "verify", str(out_pm)], capture_output=True, text=True)
+                self.assertEqual(proc.returncode, 0, f"pmtiles verify failed on merged AK basemap: {proc.stderr or proc.stdout}")
 
             # 2. clip_geoparquet_to_geometry with extra_bboxes preserves Western Aleutian (+173 deg) features!
             pq_path = td_p / "wilderness.parquet"
@@ -620,6 +627,7 @@ class TestPass1P1Fixes(unittest.TestCase):
         self.assertEqual(idx.query((-100.0, 51.6, -99.0, 52.0)), [])
 
     def test_p1_4_antimeridian_pmtiles_headers_shortest_arc_and_mainland_center(self) -> None:
+        pmtiles_bin = vector_tiler.find_pmtiles_bin()
         with tempfile.TemporaryDirectory() as td:
             td_p = Path(td)
             # 1. DirectPMTilesWriter (sat)
@@ -630,10 +638,14 @@ class TestPass1P1Fixes(unittest.TestCase):
                         w.write_tile(6, x, 18, b"RIFF1234WEBPVP8 ")
                     w.write_tile(6, 62, 20, b"RIFF1234WEBPVP8 ")
                     res = w.finalize()
-            self.assertGreater(res.bbox[0], 165.0)
-            self.assertLess(res.bbox[2], -130.0)
+            self.assertEqual(res.bbox[0], -180.0)
+            self.assertEqual(res.bbox[2], 180.0)
+            self.assertLess(res.bbox[0], res.bbox[2])
             hdr_sat = pmtiles_stream.parse_pmtiles_v3_header(sat_pm)
             self.assertLess(hdr_sat["center"][0], -140.0)
+            if pmtiles_bin:
+                proc = subprocess.run([pmtiles_bin, "verify", str(sat_pm)], capture_output=True, text=True)
+                self.assertEqual(proc.returncode, 0, f"pmtiles verify failed on AK sat: {proc.stderr or proc.stdout}")
 
             # 2. DirectTerrariumPMTilesWriter (lidar)
             ter_pm = td_p / "ak_ter.pmtiles"
@@ -642,15 +654,20 @@ class TestPass1P1Fixes(unittest.TestCase):
                 for tid, z, x, y in tile_coords:
                     tw.write_tile_by_id(tid, z, x, y, b"RIFF1234WEBPVP8L")
                 summary = tw.finalize()
-            self.assertGreater(summary["bbox"][0], 165.0)
-            self.assertLess(summary["bbox"][2], -130.0)
+            self.assertEqual(summary["bbox"][0], -180.0)
+            self.assertEqual(summary["bbox"][2], 180.0)
+            self.assertLess(summary["bbox"][0], summary["bbox"][2])
             with ter_pm.open("rb") as fh:
                 mm_t = mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ)
                 try:
                     thdr = Reader(lambda off, length, _m=mm_t: _m[off : off + length]).header()
                 finally:
                     mm_t.close()
+            self.assertLess(thdr["min_lon_e7"], thdr["max_lon_e7"])
             self.assertLess(thdr["center_lon_e7"] / 1e7, -140.0)
+            if pmtiles_bin:
+                proc = subprocess.run([pmtiles_bin, "verify", str(ter_pm)], capture_output=True, text=True)
+                self.assertEqual(proc.returncode, 0, f"pmtiles verify failed on AK terrain: {proc.stderr or proc.stdout}")
 
             # 3. compile_trails_pmtiles (trails_rec)
             tr_pm = td_p / "ak_trails.pmtiles"
@@ -665,18 +682,22 @@ class TestPass1P1Fixes(unittest.TestCase):
             with (
                 mock.patch("pipeline.trails_rec.common_trails.ensure_free_disk"),
                 mock.patch("pipeline.trails_rec.common_trails.find_tippecanoe_bin", return_value=None),
-                mock.patch("pipeline.trails_rec.common_trails.find_pmtiles_bin", return_value=None),
             ):
                 tr_res = common_trails.compile_trails_pmtiles(layer_feats, tr_pm, min_zoom=7, max_zoom=7)
-            self.assertGreater(tr_res["bbox"][0], 170.0)
-            self.assertLess(tr_res["bbox"][2], -145.0)
+            self.assertEqual(tr_res["bbox"][0], -180.0)
+            self.assertEqual(tr_res["bbox"][2], 180.0)
+            self.assertLess(tr_res["bbox"][0], tr_res["bbox"][2])
             with tr_pm.open("rb") as fh:
                 mm_tr = mmap.mmap(fh.fileno(), 0, access=mmap.ACCESS_READ)
                 try:
                     tr_hdr = Reader(lambda off, length, _m=mm_tr: _m[off : off + length]).header()
                 finally:
                     mm_tr.close()
+            self.assertLess(tr_hdr["min_lon_e7"], tr_hdr["max_lon_e7"])
             self.assertLess(tr_hdr["center_lon_e7"] / 1e7, -140.0)
+            if pmtiles_bin:
+                proc = subprocess.run([pmtiles_bin, "verify", str(tr_pm)], capture_output=True, text=True)
+                self.assertEqual(proc.returncode, 0, f"pmtiles verify failed on AK trails: {proc.stderr or proc.stdout}")
 
     def test_p1_5_sas_token_manager_force_refresh_r2_cache(self) -> None:
         mgr = sat_sources.SasTokenManager()
@@ -828,7 +849,8 @@ class TestPass1P1Fixes(unittest.TestCase):
                     )
             self.assertIn("max_tiles_budget", str(ctx.exception))
 
-            # 2. Tippecanoe writes to .pmtiles.tmp and atomically replaces on success; preserves existing file on failure
+            # 2. Tippecanoe writes to .<stem>.tmp.pmtiles (ends in .pmtiles so tippecanoe emits PMTiles v3!)
+            #    and atomically replaces on success; preserves existing file on failure
             out_pm.write_bytes(b"ORIGINAL_GOOD_ARCHIVE")
             seen_out_args: list[str] = []
 
@@ -846,8 +868,9 @@ class TestPass1P1Fixes(unittest.TestCase):
             ):
                 with self.assertRaises(subprocess.CalledProcessError):
                     vector_tiler.compile_parcels_pmtiles(gj, out_pm, feature_count=10)
-            self.assertTrue(seen_out_args[0].endswith(".pmtiles.tmp"))
-            self.assertFalse(out_pm.with_suffix(".pmtiles.tmp").exists())
+            self.assertTrue(seen_out_args[0].endswith(".tmp.pmtiles"))
+            self.assertNotEqual(Path(seen_out_args[0]), out_pm)
+            self.assertFalse(out_pm.with_name(f".{out_pm.stem}.tmp.pmtiles").exists())
             self.assertEqual(out_pm.read_bytes(), b"ORIGINAL_GOOD_ARCHIVE")
 
     def test_p1_9_sync_ledger_checks_full_planned_lidar_and_sat_shards(self) -> None:

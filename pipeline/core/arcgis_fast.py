@@ -302,6 +302,7 @@ async def harvest_arcgis_layer_async(
                             clause = f"{oid_field} > {cur_oid} AND {oid_field} <= {e_oid}"
                             if where and where.strip() != "1=1":
                                 clause = f"({clause}) AND ({where})"
+                            req_fmt = "json" if use_esri_json else "geojson"
                             params: dict[str, str] = {
                                 "where": clause,
                                 "outFields": eff_fields,
@@ -309,7 +310,7 @@ async def harvest_arcgis_layer_async(
                                 "resultRecordCount": str(max_rec),
                                 "outSR": "4326",
                                 "geometryPrecision": "6",
-                                "f": "json" if use_esri_json else "geojson",
+                                "f": req_fmt,
                             }
                             if geometry_bbox:
                                 params.update(
@@ -322,11 +323,12 @@ async def harvest_arcgis_layer_async(
                                 )
                             try:
                                 raw = await _get_json(session, f"{layer_url}/query", params, timeout_sec=timeout_sec)
-                                feats = esri_to_geojson(raw) if use_esri_json else (raw.get("features") or [])
+                                feats = esri_to_geojson(raw) if req_fmt == "json" else (raw.get("features") or [])
                             except Exception:
-                                if not use_esri_json:
+                                if req_fmt != "json":
                                     use_esri_json = True
-                                    params["f"] = "json"
+                                    req_fmt = "json"
+                                    params["f"] = req_fmt
                                     raw = await _get_json(session, f"{layer_url}/query", params, timeout_sec=timeout_sec)
                                     feats = esri_to_geojson(raw)
                                 else:

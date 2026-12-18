@@ -470,6 +470,10 @@ class TestDirectPMTilesWriterAndVerifier(unittest.TestCase):
 
 
 class TestSatLiveMicroIntegration(unittest.TestCase):
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_08_live_conus_single_pass_hd_z17_and_resume(self) -> None:
         from pipeline.sat import build_sat_part
 
@@ -565,6 +569,10 @@ class TestSatLiveMicroIntegration(unittest.TestCase):
                         "R2 upload when local files existed even though remote R2 object was MISSING!",
                     )
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_09_live_ak_sentinel2_z14_15(self) -> None:
         from pipeline.sat import build_sat_part
 
@@ -604,6 +612,10 @@ class TestSatLiveMicroIntegration(unittest.TestCase):
             )
             self.assertTrue(v_ak.ok, f"AK Sentinel-2 PMTiles validation errors: {v_ak.errors}")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_10_live_benchmark_cli_and_fairness(self) -> None:
         with tempfile.TemporaryDirectory(prefix="verify_sat_bench_") as td:
             out_json = Path(td) / "bench_sat.json"

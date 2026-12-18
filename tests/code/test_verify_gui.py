@@ -14,6 +14,7 @@ Verifies:
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import unittest
@@ -87,6 +88,10 @@ class TestGuiTrackerVerification(unittest.TestCase):
             with self.assertRaises(ValueError, msg=f"watchdog.py accepted non-loopback host {bad_host}"):
                 run_watchdog_loop(host=bad_host, port=18787)
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_03_live_health_and_watchdog_running(self) -> None:
         status, _, body = _http_get("/api/health")
         self.assertEqual(status, 200, f"/api/health returned HTTP {status}")
@@ -101,6 +106,10 @@ class TestGuiTrackerVerification(unittest.TestCase):
         self.assertTrue(wd["watchdog_alive"], f"Watchdog not alive: {wd}")
         self.assertTrue(wd["server_healthy"], f"Server not healthy via watchdog: {wd}")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_04_security_path_traversal_and_prod15_rejection(self) -> None:
         # Path traversal attempts must NEVER return 200
         for bad_path in (
@@ -117,6 +126,10 @@ class TestGuiTrackerVerification(unittest.TestCase):
             st, _, _ = _http_get(f"/api/state/{prod_st}")
             self.assertEqual(st, 404, f"Prod-15 state /api/state/{prod_st} returned HTTP {st} instead of 404!")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_05_live_snapshot_html_assets_and_zero_secret_leaks(self) -> None:
         # 1) HTML & local static assets
         st_idx, _, b_idx = _http_get("/")
@@ -167,6 +180,10 @@ class TestGuiTrackerVerification(unittest.TestCase):
                 self.assertIsNone(pat.search(text), f"Secret pattern {pat_name} leaked in {label}!")
             self.assertIsNone(PROD_15_BUCKET_RE.search(text), f"Prod-15 bucket name leaked in {label}!")
 
+    @unittest.skipUnless(
+        os.environ.get("RUN_LIVE_TESTS") == "1",
+        "Live external/R2/GitHub/GUI test; set RUN_LIVE_TESTS=1 to run",
+    )
     def test_06_live_sse_stream_pushes_snapshot(self) -> None:
         req = urllib.request.Request(BASE_URL + "/api/stream", headers={"Accept": "text/event-stream"})
         with urllib.request.urlopen(req, timeout=8.0) as resp:

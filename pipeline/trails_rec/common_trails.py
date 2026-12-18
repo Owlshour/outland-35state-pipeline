@@ -725,7 +725,8 @@ def compile_trails_pmtiles(
     if tippe and total_input > 0 and work_dir is not None:
         tmp_dir = Path(work_dir) / f"_tippe_{out_pmtiles.stem}"
         tmp_dir.mkdir(parents=True, exist_ok=True)
-        tmp_pm = out_pmtiles.with_suffix(".pmtiles.tmp")
+        # Tippecanoe selects PMTiles v3 output strictly when `-o` ends in `.pmtiles` (`pmtiles_has_suffix`).
+        tmp_pm = out_pmtiles.with_name(f".{out_pmtiles.stem}.tmp.pmtiles")
         try:
             tmp_pm.unlink(missing_ok=True)
             cmd = [
@@ -1027,19 +1028,21 @@ def compile_trails_pmtiles(
                     best_gap = gap
                     best_idx = idx
             if len(merged) > 1 and best_gap > wrap_gap + 1e-9:
-                hdr_minx = max(-179.999, min(179.999, merged[best_idx + 1][0]))
-                hdr_maxx = max(-179.999, min(179.999, merged[best_idx][1]))
+                arc_minx = max(-179.999, min(179.999, merged[best_idx + 1][0]))
+                arc_maxx = max(-179.999, min(179.999, merged[best_idx][1]))
                 total_w = 0.0
                 sum_u = 0.0
                 for _bw, _be, cnt, s_mid in lon_bins.values():
                     if cnt <= 0:
                         continue
                     mean_b = s_mid / cnt
-                    u = mean_b if mean_b >= hdr_minx else (mean_b + 360.0)
+                    u = mean_b if mean_b >= arc_minx else (mean_b + 360.0)
                     sum_u += u * cnt
                     total_w += cnt
-                center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (hdr_minx + hdr_maxx + 360.0)
+                center_u = (sum_u / total_w) if total_w > 0 else 0.5 * (arc_minx + arc_maxx + 360.0)
                 center_lon = ((center_u + 180.0) % 360.0) - 180.0
+                # PMTiles v3 / go-pmtiles verify requires min_lon_e7 < max_lon_e7 (positive area)
+                hdr_minx, hdr_maxx = -180.0, 180.0
         header = {
             "tile_type": TileType.MVT,
             "tile_compression": Compression.GZIP,
